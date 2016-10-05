@@ -2,6 +2,7 @@ On this page you can find presentations about SymPy that were given at conferenc
 
 | **Date** | **Author** | **Venue** | **Slides** | **Video** |
 |:---------|:-----------|:----------|:-----------|:----------|
+| 2016-18-09 | Sartaj Singh | [PyConUK 2016](http://2016.pyconuk.org/) Conference, Cardiff, UK | [Slides] (https://slides.com/leosartaj/sympy/live#/) | [Video](https://www.youtube.com/watch?v=f4cXX0wa9VM)|
 | 2012-16-11 | Guru Devanla | GCoC 2012/Sympy-My experience | [Slides/Pdf] (https://github.com/gdevanla/stash/blob/master/gsoc/talks/ff_talk/gsoc_gtalk.pdf)|| 
 | 2012-23-05 | Guru Devanla | Google Chicago GSoC Meet-Up | [Slides](https://raw.github.com/gdevanla/stash/master/gsoc/talks/past_talks/gsoc_gtalk.pdf)||
 | 2011-12-07 | Mateusz Paprocki | [SciPy.In 2011](http://www.scipy.in/scipyin/2011) Conference, Mumbai, India | [Tutorial](http://mattpap.github.com/scipy-2011-tutorial/html/index.html) | |
