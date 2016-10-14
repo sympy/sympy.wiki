@@ -4,7 +4,7 @@ The first and the most important thing is that you should understand that git is
 
 * git project page: http://git-scm.com/
 * git faq explaining many things: https://git.wiki.kernel.org/index.php/GitFaq
-  * make sure to read mails referenced from the faq -- they are really brilliant, e.g. [Linus on git and renames](http://web.archive.org/web/20160305002725/http://permalink.gmane.org/gmane.comp.version-control.git/217)
+*: make sure to read mails referenced from the faq -- they are really brilliant, e.g. [http://web.archive.org/web/20160305002725/http://permalink.gmane.org/gmane.comp.version-control.git/217 Linus on git and renames]
 
 * git wiki: https://git.wiki.kernel.org/index.php/Main_Page
 * git documentation: http://git-scm.com/doc
