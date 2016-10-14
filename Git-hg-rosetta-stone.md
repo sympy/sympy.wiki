@@ -1,10 +1,10 @@
 The sympy git server is at https://github.com/sympy/sympy . The main Sympy repository may be cloned with <code>git clone git://github.com/sympy/sympy.git</code>.
 
-The first and the most important thing is that you should understand that git is '''different'''. For example it uses staging area (so called index) for iteratively preparing commits. This and other great and unique features of git make it the preference of many developers, so go read its documentation - you would not regret!
+The first and the most important thing is that you should understand that git is '''different'''. For example it uses staging area (so called index) for iteratively preparing commits. This and other great and unique features of git make it the preference of many developers, so go read its documentation!
 
 * git project page: http://git-scm.com/
 * git faq explaining many things: https://git.wiki.kernel.org/index.php/GitFaq
-*: make sure you read mails referenced from the faq - they are really brilliant, e.g. this mail by Linus about git and renames: http://permalink.gmane.org/gmane.comp.version-control.git/217
+  * make sure to read mails referenced from the faq -- they are really brilliant, e.g. [Linus on git and renames](http://web.archive.org/web/20160305002725/http://permalink.gmane.org/gmane.comp.version-control.git/217)
 
 * git wiki: https://git.wiki.kernel.org/index.php/Main_Page
 * git documentation: http://git-scm.com/doc
