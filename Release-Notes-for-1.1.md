@@ -17,4 +17,4 @@ A new helper function called `differentiate_finite` helps the user to differenti
 
 # Minor changes
 
-- `nsolve` now has a `prec` option, which can be used to set the number of digits of precision of the result.
+- `nsolve` now has a `prec` option, which can be used to set the number of digits of precision of the result. To facilitate this change, `nsolve` now returns `Float` objects (see above).
