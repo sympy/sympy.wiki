@@ -6,6 +6,7 @@
 - `as_finite_diff` is now deprecated. Users are encouraged to use `Derivative.as_finite_difference` instead.
 A new helper function called `differentiate_finite` helps the user to differentiate an expression and replace
 `Derivative` instances with finite difference approximations.
+- `nsolve` now returns `Float` and `Matrix` objects (it previously returned `mpmath.mpf` and `mpmath.matrix` objects). 
 
 # New features
 
@@ -15,3 +16,5 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - SymEngine can be used as the symbolic core in `sympy.physics.mechanics` by setting the environment variable `USE_SYMENGINE=1`. ([#11002](https://github.com/sympy/sympy/pull/11002))
 
 # Minor changes
+
+- `nsolve` now has a `prec` option, which can be used to set the number of digits of precision of the result.
