@@ -14,7 +14,7 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - ReferenceFrame.orient() accepts rotation matrices manually ([#11552](https://github.com/sympy/sympy/pull/11552))
 - Solutions to radical equations that return a ComplementSet no longer raise an error and solutions to the same which cannot be affirmatively verified to be solutions are returned in a ConditionSet ([#11537](https://github.com/sympy/sympy/pull/11537))
 - SymEngine can be used as the symbolic core in `sympy.physics.mechanics` by setting the environment variable `USE_SYMENGINE=1`. ([#11002](https://github.com/sympy/sympy/pull/11002))
-
-# Minor changes
+- Support for holonomic functions. ([#10793](https://github.com/sympy/sympy/pull/10793))
+- Implementation of finitely presented groups. Todd-Coxeter algorithm for coset enumeration. Reidemeister-Schreier presentation. ([#11140](https://github.com/sympy/sympy/pull/11140))
 
 - `nsolve` now has a `prec` option, which can be used to set the number of digits of precision of the result. To facilitate this change, `nsolve` now returns `Float` objects (see above).
