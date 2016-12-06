@@ -18,3 +18,8 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - Implementation of finitely presented groups. Todd-Coxeter algorithm for coset enumeration. Reidemeister-Schreier presentation. ([#11140](https://github.com/sympy/sympy/pull/11140))
 
 - `nsolve` now has a `prec` option, which can be used to set the number of digits of precision of the result. To facilitate this change, `nsolve` now returns `Float` objects (see above).
+
+- support for symbolic probability expressions (symbolically express probability, expectation, variance and covariance) and some rewriting rules to switch from one to the other or getting the equivalent integral/summation form.
+- more work on _N_-dimensional arrays (axes permutation, derivatives by other arrays).
+- matrices can now have symbolic indices.
+- indexed symbols can now be derived, example: `A[i].diff(A[j])` giving `KroneckerDelta(i, j)`.
