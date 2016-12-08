@@ -21,6 +21,6 @@ A new helper function called `differentiate_finite` helps the user to differenti
 
 - support for symbolic probability expressions (symbolically express probability, expectation, variance and covariance) and some rewriting rules to switch from one to the other or getting the equivalent integral/summation form. ([#10247](https://github.com/sympy/sympy/pull/10247), [#11160](https://github.com/sympy/sympy/pull/11160))
 - more work on _N_-dimensional arrays (axes permutation, derivatives by other arrays).
-- matrices can now have symbolic indices.
+- matrices can now have symbolic indices. ([#11748](https://github.com/sympy/sympy/pull/11748))
 - matrix symbols can (in some cases) now be derived [#11571](https://github.com/sympy/sympy/pull/11571).
 - indexed symbols can now be derived, example: `A[i].diff(A[j])` giving `KroneckerDelta(i, j)` ([#11144](https://github.com/sympy/sympy/pull/11144)).
