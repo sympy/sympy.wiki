@@ -63,7 +63,7 @@ You can however do:
 
 It's going to be standard in Python, hopefully soon...
 
-We also have some special constants, like `e` and `pi`, that are treated as symbols (<code>1+pi</code> won't evaluate to something numeric, rather it will remain as `1+pi`), and have arbitrary precision:
+We also have some special constants, like `E` and `pi`, that are treated as symbols (<code>1+pi</code> won't evaluate to something numeric, rather it will remain as `1+pi`), and have arbitrary precision:
 
 ```py
 >>> pi**2
