@@ -100,6 +100,7 @@ with. Finally, list your name with any
 projects below that you would be willing to mentor.
 
 * Aaron Meurer (asmeurer@gmail.com)
+* Ondřej Čertík (ondrej.certik@gmail.com)
 
 # Table of Contents
 
