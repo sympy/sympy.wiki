@@ -101,6 +101,7 @@ projects below that you would be willing to mentor.
 
 * Aaron Meurer (asmeurer@gmail.com)
 * Ondřej Čertík (ondrej.certik@gmail.com)
+* Sudhanshu Mishra (sudmishra01@gmail.com)
 
 # Table of Contents
 
