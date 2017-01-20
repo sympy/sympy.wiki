@@ -103,6 +103,7 @@ projects below that you would be willing to mentor.
 * Ondřej Čertík (ondrej.certik@gmail.com)
 * Sudhanshu Mishra (sudmishra01@gmail.com)
 * Shivam Vats (shivamvats.iitkgp@gmail.com)
+* Isuru Fernando (isuruf@gmail.com)
 
 # Table of Contents
 
