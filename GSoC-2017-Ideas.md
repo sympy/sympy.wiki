@@ -104,6 +104,7 @@ projects below that you would be willing to mentor.
 * Sudhanshu Mishra (sudmishra01@gmail.com)
 * Shivam Vats (shivamvats.iitkgp@gmail.com)
 * Isuru Fernando (isuruf@gmail.com)
+* Amit Kumar (dtu.amit@gmail.com)
 
 # Table of Contents
 
