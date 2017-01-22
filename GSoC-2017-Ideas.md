@@ -322,12 +322,21 @@ Also take a look at the Permutation class already implemented in SymPy.
 
 **Status**
 
-Some work is already done on discrete groups. Nonetheless there is still much
+Previous projects done on topic of (Computational)Group Theory include:
+
+- [GSoC 2012 Aleksandar Makelov: Computational Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory)
+- [GSoC 2016 Gaurav Dhingra: Computational Group Theory](https://gxyd.github.io/gsoc2016/gsoc2016_project.html)
+
+Some work on Permutation Group is already done in combinatorics module,
+but still some more things can be done as have been explained in the
+[GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc). Some work is already done on discrete groups. Nonetheless there is still much
 that can be done both for discrete groups and for Lie groups.
 
-**Difficulty**
+**Difficulty**: Medium/Difficult
 
-**Prerequisite Knowledge**
+**Resources**: *Handbook of Computational Group Theory* by *Derek F. Holt* and *Eamonn A. O'Brien*
+
+**Prerequisite Knowledge**: Basic knowledge of Abstract Algebra
 
 ## Risch algorithm for symbolic integration
 
