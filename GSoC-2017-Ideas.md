@@ -105,6 +105,7 @@ projects below that you would be willing to mentor.
 * Shivam Vats (shivamvats.iitkgp@gmail.com)
 * Isuru Fernando (isuruf@gmail.com)
 * Amit Kumar (dtu.amit@gmail.com)
+* Kalevi Suominen (jksuom@gmail.com)
 
 # Table of Contents
 
