@@ -272,6 +272,7 @@ know why we did what we did. Here are some links:
 * [solveset pull request](https://github.com/sympy/sympy/pull/7523)
 * [Amit's blog for GSoC](http://iamit.in/blog/)
 * [Solveset Documentation](https://github.com/sympy/sympy/blob/master/doc/src/modules/solvers/solveset.rst)
+* [GSoC 2016 Solvers Progress and blog links](https://github.com/sympy/sympy/wiki/GSoC-2016-Solvers-Progress)
 
 Here's a brief list of things that needs to be done:
 * Solveset only solves a single equations for a single variable. It should be
