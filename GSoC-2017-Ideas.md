@@ -1201,7 +1201,7 @@ Please contact the [SymEngine](http://groups.google.com/group/symengine) list (o
 SymEngine related topics. You can also ask on SymEngine's gitter:
 https://gitter.im/symengine/symengine and propose something that is not listed
 below.
-
+<!--
 ## Full fledged Calculus module for SymEngine
 
 **Idea**
@@ -1255,32 +1255,6 @@ Intermediate
 **Prerequisite Knowledge**
 
 
-## Implement Fast Series Expansion
-
-**Idea**
-
-Implement all important differentiable symbolic functions from SymPy and use
-differentiation to provide expansions for them, and for multivariate symbolic
-expressions.
-
-**Status**
-
-Series expansion, as implemented in SymEngine, lack several features like full
-multivariate expansion through differentiation, and the whole function zoo
-available in SymPy.
-
-**Involved Software**
-
-C++, CMake, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-Intermediate
-
 ## Port SymPy's fast sparse polynomials to C++
 
 **Idea**
@@ -1327,7 +1301,7 @@ C++, CMake, Git
 Intermediate
 
 **Prerequisite Knowledge**
-
+-->
 
 ## Implement solvers for SymEngine
 
