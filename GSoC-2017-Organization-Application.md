@@ -13,7 +13,7 @@ Each answer can be no more than 1000 characters long.
 **Why does your org want to participate in Google Summer of Code?**
 *[No more than 1000 characters]*
 
-SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 54 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, many of the projects which have been implemented would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
+SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 62 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, many of the projects which have been implemented would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
 
 **How many potential mentors have agreed to mentor this year?**
@@ -32,7 +32,7 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 12 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2016-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailinglist and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+We currently have 12 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2017-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailinglist and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
 
 
@@ -97,13 +97,11 @@ accepted as an independent mentoring organization in 2011, 2012, 2013,
 and 2014. The other years, it participated under various umbrella
 organizations (PSF, PSU, the Space Telescope Science Institute, and SciRuby).
 
-# Links (This is not part of the application)
-
-- [[GSoC-2016-Ideas]] -- Ideas for Google Summer of Code projects
-- [[GSoC-2016-Application-Template]] -- The template for student applications
+# Links (This is not part of the application) - [[GSoC-2017-Ideas]] -- Ideas for Google Summer of Code projects
+- [[GSoC-2017-Application-Template]] -- The template for student applications
   for Google Summer of Code.
 - [[GSoC-2016-Current-Applications]] -- A list of active proposals.
-- [[GSoC-2015-Report]] -- Report for the GSoC 2015
+- [[GSoC-2016-Report]] -- Report for GSoC 2016
 - [[GSoC-Previous-Applications]] -- Some examples of successful Google Summer
   of Code applications from the past.
 
