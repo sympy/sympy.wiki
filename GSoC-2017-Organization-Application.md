@@ -16,6 +16,15 @@ Each answer can be no more than 1000 characters long.
 SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 54 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, many of the projects which have been implemented would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
 
+**How many potential mentors have agreed to mentor this year?**
+*[Popup]*
+
+1-5
+**6-10**
+11-15
+16-20
+20+
+
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
@@ -52,22 +61,7 @@ Yes
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
 
-2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015
-
-
-**What is your success/fail rate per year?**
-*[No more than 500 characters]*
-
-2007: PSF, PSU, and Space Telescope Institute umbrellas. 5/5 passed.
-2008: PSF umbrella. 1/1 passed.
-2009: PSF and PSU umbrellas. 4/5 passed.
-2010: PSF and PSU umbrellas. 5/5 passed.
-2011: 9/9 passed.
-2012: 6/6 passed.
-2013: 7/7 passed.
-2014: 10/10 passed.
-2015: PSF, SciRuby. 7/7 passed.
-(The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
+2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
 
 
 **If your org has applied for GSoC before but not been accepted, select the
@@ -82,12 +76,6 @@ previously participating organization who will vouch for you? If so, please
 enter their name, contact email, and relationship to your
 organization. (optional)**
 *[No more than 500 characters]*
-
-
-**Are you part of a foundation/umbrella organization?**
-*[Yes or no]*
-
-No
 
 
 **What year was your project started?**
