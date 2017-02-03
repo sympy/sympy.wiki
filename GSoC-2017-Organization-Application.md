@@ -20,9 +20,13 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 *[Popup]*
 
 1-5
+
 **6-10**
+
 11-15
+
 16-20
+
 20+
 
 **How will you keep mentors engaged with their students?**
