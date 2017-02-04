@@ -93,8 +93,8 @@ organization. (optional)**
 
 
 SymPy has participated in GSoC every year since 2007, but has only been
-accepted as an independent mentoring organization in 2011, 2012, 2013,
-and 2014. The other years, it participated under various umbrella
+accepted as an independent mentoring organization in 2011, 2012, 2013, 2014,
+and 2016. The other years, it participated under various umbrella
 organizations (PSF, PSU, the Space Telescope Science Institute, and SciRuby).
 
 # Links (This is not part of the application) - [[GSoC-2017-Ideas]] -- Ideas for Google Summer of Code projects
