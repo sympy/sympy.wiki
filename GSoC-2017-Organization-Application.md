@@ -67,6 +67,20 @@ Yes
 
 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
 
+**For each year your organization has participated, provide the counts of
+successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
+
+2007: PSF, PSU, and Space Telescope Institute umbrellas. 5/5.
+2008: PSF umbrella. 1/1.
+2009: PSF and PSU umbrellas. 4/5.
+2010: PSF and PSU umbrellas. 5/5.
+2011: 9/9.
+2012: 6/6.
+2013: 7/7.
+2014: 10/10.
+2015: PSF, SciRuby. 7/7.
+2016: 8/8.
+(The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
 
 **If your org has applied for GSoC before but not been accepted, select the
 years:**
