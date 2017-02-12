@@ -16,7 +16,6 @@ TODO: finish the table
 
 | Type | API In Sympy | Example Image | Elsewhere |
 |:-----|:-------------|:-------------:|:---------:|
-| 2D line plot of a list of points | `plot(list_x, list_y)` | | [Mathematica's `ListPlot`](http://reference.wolfram.com/mathematica/ref/ListPlot.html) |
 | 2D line plot of an expression    | `plot(expr, (var, from, to))` | | [Mathematica's `Plot`](http://reference.wolfram.com/mathematica/ref/Plot.html) |
 | 2D parametric line plot          | `plot(expr_x, expr_y, (param, from, to))` | | [Mathematica's `ParamatricPlot`](http://reference.wolfram.com/mathematica/ref/ParametricPlot.html)
 | 3D parametric line plot          | `plot(expr_x, expr_y, expr_z, (param, from, to))` | | [Mathematica's `ParametricPlot3D`](http://reference.wolfram.com/mathematica/ref/ParametricPlot3D.html)
