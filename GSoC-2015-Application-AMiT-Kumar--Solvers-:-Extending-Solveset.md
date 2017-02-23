@@ -394,7 +394,7 @@ Out[]: x ≥ 0 ∧ y ≥ 0 ∧ x ≤ 1 ∧ y ≤ 3
 In [0] linsolve([x + y == 1, x - y == 0], (x,y))
 Out[1] {(1/2, 1/2)}   # FinteSet of ordered tuple.
 
-In []: linsolve([3*x + 2*y - z - 1, 2*x - 2*y + 4*z = -2, -x + (1/2)*y - z], (x, y, z)) 
+In []: linsolve([3*x + 2*y - z - 1, 2*x - 2*y + 4*z == -2, -x + (1/2)*y - z], (x, y, z)) 
 Out[]: {(1, -2, -2)}
 
 # Input can be Matrix as well
