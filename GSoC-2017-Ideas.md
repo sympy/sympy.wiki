@@ -275,14 +275,17 @@ know why we did what we did. Here are some links:
 * [GSoC 2016 Solvers Progress and blog links](https://github.com/sympy/sympy/wiki/GSoC-2016-Solvers-Progress)
 
 Here's a brief list of things that needs to be done:
+* **Transcendental Equation solver** : Solver uses _tsolve and bivariate.py to handle transcendental equation. _tsolve does a very good job in solving a large space of transcendental equations. After the discussion I found that the problem lies in the fact that it's very messy and not very extensible. It is difficult to add solving of more class of transcendental equations, so it's very important to write a more modular and extensible transcendental equation solver. _tsolve also uses bivariate.py for most of the processing, though you can note that there aren't many direct calls to solve in the bivariate.py except one or two, So it would be great if we could directly call bivariate.py methods for writing transcendental equation solver in solveset
+
 * Solveset only solves a single equations for a single variable. It should be
-  capable to solving a system of equations and for more than one variable.
-* Implement more equation solvers for univariate algebraic equations. For example
-  equations solvable by LambertW function.
+  capable to solving a system of equations and for more than one variable. `linsolve` and `nonlinsolve` have been implemented. After Transcendental Equation solver, `solveset` can use them.
+
 * Build the set infrastructure: This includes implementing functions to handle
   multidimensional ImageSet etc., This part must go hand in hand with the
   improvements in the solvers as set module can be a universe in itself. Also
   there can be fundamental limits on the things you can do.
+
+* `nonlinsolve` is not able to handle system having trigonometric/transcendental equations correctly all the time. Improve solveset's trigonometric solver and handle trig system of equations separately in `nonlinsolve`.
 
 **Involved Software**
 
