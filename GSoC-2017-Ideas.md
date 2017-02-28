@@ -1242,6 +1242,23 @@ Intermediate
 
 **Prerequisite Knowledge**
 
+## Implement common sub-expression elimination (CSE)
+
+**Idea**
+Ability to factor out common sub-expressions of a set of expressions is used for fast evaluation of expressions. SymPy-1.0 has a CSE implementation, but performance is an issue. Idea is to implement this in symengine and benchmark with existing software that implement symbolic CSE. CSE can also be integrated into LambdaVisitor and LLVMDoubleVisitor. For LLVMDoubleVisitor, this is done through LLVM for real numbers, but for complex numbers, LLVM is not able to recognize common-subexpressions.
+
+**Involved Software**
+
+C++, Git
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+
+
 
 ## Improve Python wrappers
 
