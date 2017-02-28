@@ -151,14 +151,6 @@ doctoc --title " " GSoC-2016-Ideas.md
 - [User Application Projects](#user-application-projects)
   - [SymPy Live and SymPy Gamma (on Google App Engine)](#sympy-live-and-sympy-gamma-on-google-app-engine)
 - [SymEngine Projects](#symengine-projects)
-  - [Full fledged Calculus module for SymEngine](#full-fledged-calculus-module-for-symengine)
-  - [Port SymPy's new Assumptions to C++](#port-sympys-new-assumptions-to-c)
-  - [Implement Fast Series Expansion](#implement-fast-series-expansion)
-  - [Port SymPy's fast sparse polynomials to C++](#port-sympys-fast-sparse-polynomials-to-c)
-  - [Implement solvers for SymEngine](#implement-solvers-for-symengine)
-  - [Improve Python wrappers](#improve-python-wrappers)
-  - [Improve Ruby wrappers](#improve-ruby-wrappers)
-  - [Improve Julia wrappers](#improve-julia-wrappers)
 - [Idea Prompts](#idea-prompts)
 - [Other Related Projects](#other-related-projects)
   - [Theano](#theano)
@@ -1217,30 +1209,6 @@ Intermediate
 
 **Prerequisite Knowledge**
 -->
-## Implement solvers for SymEngine
-
-
-**Idea**
-
-A lot of work is actively going on in SymPy as to the design of solvers. In
-this project, the student will be expected to implement expression solvers for
-SymEngine along the lines of those in SymPy. At least implement most of the
-robust solvers that are done right in SymPy.
-
-**Status**
-
-Solvers are not present currently in SymEngine
-
-**Involved Software**
-
-C++, Cython, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
 
 ## Implement common sub-expression elimination (CSE)
 
