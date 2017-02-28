@@ -101,7 +101,7 @@ projects below that you would be willing to mentor.
 
 * Aaron Meurer (asmeurer@gmail.com)
 * Ondřej Čertík (ondrej.certik@gmail.com)
-* Sudhanshu Mishra (sudmishra01@gmail.com)
+* [Sudhanshu Mishra](https://github.com/debugger22) (sudmishra01@gmail.com)
 * Shivam Vats (shivamvats.iitkgp@gmail.com)
 * Isuru Fernando (isuruf@gmail.com)
 * Amit Kumar (dtu.amit@gmail.com)
