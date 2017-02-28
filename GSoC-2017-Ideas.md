@@ -1217,6 +1217,68 @@ Intermediate
 
 **Prerequisite Knowledge**
 -->
+## Implement solvers for SymEngine
+
+
+**Idea**
+
+A lot of work is actively going on in SymPy as to the design of solvers. In
+this project, the student will be expected to implement expression solvers for
+SymEngine along the lines of those in SymPy. At least implement most of the
+robust solvers that are done right in SymPy.
+
+**Status**
+
+Solvers are not present currently in SymEngine
+
+**Involved Software**
+
+C++, Cython, Git
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+
+
+## Implement common sub-expression elimination (CSE)
+
+**Idea**
+Ability to factor out common sub-expressions of a set of expressions is used for fast evaluation of expressions. SymPy-1.0 has a CSE implementation, but performance is an issue. Idea is to implement this in symengine and benchmark with existing software that implement symbolic CSE. CSE can also be integrated into LambdaVisitor and LLVMDoubleVisitor. For LLVMDoubleVisitor, this is done through LLVM for real numbers, but for complex numbers, LLVM is not able to recognize common-subexpressions.
+
+**Involved Software**
+
+C++, Git
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+
+
+
+## Improve SymPy integration
+
+**Idea**
+
+SymEngine can be used as the symbolic backend for all the functions in sympy.physics.mechanics instead of SymPy's core by setting a environment variable. This project is to expand it to more modules in SymPy and also implement missing features from SymPy core in SymEngine.
+
+Related issues:
+https://github.com/symengine/symengine/issues/1087
+https://github.com/symengine/symengine/issues/912
+
+**Involved Software**
+
+C++, Cython, Python, Git
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
 
 ## Implement solvers for SymEngine
 
@@ -1239,54 +1301,6 @@ C++, CMake, Git
 **Difficulty**
 
 Intermediate
-
-**Prerequisite Knowledge**
-
-## Implement common sub-expression elimination (CSE)
-
-**Idea**
-Ability to factor out common sub-expressions of a set of expressions is used for fast evaluation of expressions. SymPy-1.0 has a CSE implementation, but performance is an issue. Idea is to implement this in symengine and benchmark with existing software that implement symbolic CSE. CSE can also be integrated into LambdaVisitor and LLVMDoubleVisitor. For LLVMDoubleVisitor, this is done through LLVM for real numbers, but for complex numbers, LLVM is not able to recognize common-subexpressions.
-
-**Involved Software**
-
-C++, Git
-
-**Difficulty**
-
-Medium
-
-**Prerequisite Knowledge**
-
-
-
-
-## Improve Python wrappers
-
-**Idea**
-
-Make `SymEngine` work with `Sage`. See [this
-branch](https://github.com/isuruf/sage/tree/symengine) for initial work. This
-project is not particularly difficult, but one needs to carefully check all
-corner cases and make sure that `SymEngine` works out of the box in both SymPy
-and Sage (for example making sure that we can use the plotting facilities in
-SymPy with SymEngine). As part of it would be to create an SPKG package for
-Sage and get it into the optional packages section of Sage. Part of the project
-would also be improving the documentation of the Python wrappers in form of
-docstrings. The general idea is that after this project is implemented, we can
-use SymPy for all the functionality (like plots, conversions etc.), and
-SymEngine only implements very fast symbolic manipulation.
-
-**Status**
-
-Currently the basic Python wrappers provide seamless integration with SymPy.
-
-**Involved Software**
-
-C++, CMake, Git
-
-**Difficulty**
-
-Beginner
 
 **Prerequisite Knowledge**
 
