@@ -196,6 +196,13 @@ Advanced
 
 Number theory, Boolean algebra, etc.
 
+
+## Improve SymPy Integration
+
+See here for more details:
+
+https://github.com/sympy/sympy/wiki/GSoC-2017-Ideas#improve-sympy-integration
+
 # Mathematics Projects
 
 ## Integration
