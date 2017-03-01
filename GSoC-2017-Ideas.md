@@ -121,6 +121,7 @@ doctoc --title " " GSoC-2016-Ideas.md
 
 - [High Priority](#high-priority)
   - [Assumptions](#assumptions)
+  - [Speed: Improve SymEngine - SymPy integration](#speed-improve-symengine---sympy-integration)
 - [Mathematics Projects](#mathematics-projects)
   - [Solvers](#solvers)
   - [Group theory](#group-theory)
