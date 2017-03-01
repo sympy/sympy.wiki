@@ -198,11 +198,13 @@ Number theory, Boolean algebra, etc.
 
 # Mathematics Projects
 
-## Solvers
+## Integration
 
 **Idea**
 
 Rubi integrator. See https://github.com/sympy/sympy/issues/12233 for more details and preliminary work.
+
+## Solvers
 
 **Idea**
 
