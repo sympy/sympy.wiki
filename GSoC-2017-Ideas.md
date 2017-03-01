@@ -202,6 +202,10 @@ Number theory, Boolean algebra, etc.
 
 **Idea**
 
+Rubi integrator. See https://github.com/sympy/sympy/issues/12233 for more details and preliminary work.
+
+**Idea**
+
 SymPy already has a pretty powerful `solve` function. But it has a lot of major
 issues
 
