@@ -197,7 +197,9 @@ Advanced
 Number theory, Boolean algebra, etc.
 
 
-## Improve SymPy Integration
+## Speed: Improve SymEngine - SymPy Integration
+
+SymPy can be slow. SymEngine provides a very fast implementation of core symbolic algorithms, and SymPy should use it to gain speed.
 
 See here for more details:
 
