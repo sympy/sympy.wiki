@@ -106,6 +106,7 @@ projects below that you would be willing to mentor.
 * Isuru Fernando (isuruf@gmail.com)
 * Amit Kumar (dtu.amit@gmail.com)
 * Kalevi Suominen (jksuom@gmail.com)
+* [Kshitij Saraogi](https://github.com/debugger22) (kshitijsaraogi@gmail.com)
 
 # Table of Contents
 
