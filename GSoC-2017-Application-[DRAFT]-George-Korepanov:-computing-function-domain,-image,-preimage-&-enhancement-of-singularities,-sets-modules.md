@@ -3,7 +3,7 @@
 * [#5: looking for any references to maths papers](#5)
 * [#6: how much it is possible to implement](#6)
 * [#1: new assumptions support](#1)
-* [#2: the general API for real/complex functions](#2)
+* [#2: the general API for real/complex analysis](#2)
 * [#3: multivariate representation of domain](#3)
 * [#4: NotImplemetedError or unevaluated Object](#4)
 
@@ -222,6 +222,7 @@ According to my views, the real functions are used more often, so probably the A
 domain(expr)     -->    domain(expr, complex=True)
 realdomain(expr) -->    domain(expr)
 ```
+or somewhat else. Anyway, there should be a way to limit yourself to real analysis.
 ---
 
 
