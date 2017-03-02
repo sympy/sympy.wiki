@@ -17,8 +17,8 @@
 * [The Problem and Motivations](#problem)
 * [Detailed Output API](#api)
   * domain()
-  * codomain()
-  * image()
+  * image() of a function
+  * image() of a subset
   * preimage()
   * relations between functions
   
@@ -61,11 +61,11 @@ SymPy is lacking the **domain & range** functionality.
     Out[]: (-∞, 1]
     ```
 
-2.  Moreover, it would be great to know which values the function might fall into
-    (**function codomain**):
+2.  Moreover, it would be great to know which values the function falls into
+    (**function image**):
 
     ```
-    In []: realcodomain(sqrt(1-x))
+    In []: realimage(sqrt(1-x))
     Out[]: (-∞, 1]
     ```
     
@@ -88,7 +88,7 @@ SymPy is lacking the **domain & range** functionality.
     So having something what can tell us the **set image** in such cases would be great:
     
     ```
-    In []: realimage(Lambda(x, sin(x)), Interval(1, 2))
+    In []: realimage(sin(x), Interval(1, 2))
     Out[]: [sin(1), 1]
     ```
 
@@ -107,7 +107,7 @@ SymPy is lacking the **domain & range** functionality.
 4.  The **preimage** operation is an obvious continuation of the previous point:
 
     ```
-    In []: realpreimage(Lambda(x, log(x)), x, Interval(1, 2))
+    In []: realpreimage(log(x), x, Interval(1, 2))
     Out[]: ⎡    2⎤
            ⎣ℯ, ℯ ⎦
     ```
@@ -281,11 +281,11 @@ Out[]:
 ---
 
 
-### codomain()
+### image() of a function
 *   Just get all the values the function might fall into, given all possible arguments:
 
     ```
-    In []: codomain(sqrt(x))
+    In []: image(sqrt(x))
     Out[]: 
     ⎧                                        ⎛⎡   π⎤   ⎛3⋅π     ⎞⎞⎫
     ⎨r⋅(ⅈ⋅sin(θ) + cos(θ)) | r, θ ∊ [0, ∞) × ⎜⎢0, ─⎥ ∪ ⎜───, 2⋅π⎟⎟⎬
@@ -293,13 +293,13 @@ Out[]:
     ```
     And real-valued one as well:
     ```
-    In []: realcodomain(sqrt(7+24*sqrt(x))-sqrt(9*x))
+    In []: realimage(sqrt(7+24*sqrt(x))-sqrt(9*x))
     Out[]: (-∞, 23/8]
     ```
-    The remark about real field is true for codomain as well (consider the image of S.Reals for the last expression -- it would return a ComplexRegion, and even limited onto real axis it might produces wrong result). 
+    The remark about real field is true for image() as well (consider the image of S.Reals for the last expression -- it would return a ComplexRegion, and even limited onto real axis it might produces wrong result). 
     
-### image()
-*   It is reasonable to extend `codomain()` into the function which is able to find the image of any set under some mapping. Fortunately, SymPy already has such a function -- `imageset()`, but unfortunately it is designed to represent some complex sets, and produce the pretty results only for simple cases (it doesn't work with complexes at all and fails to return intervals for simplest transcendential functions):
+### image() of a subset
+*   It is reasonable to extend `image()` into the function which is able to find the image of any set under some mapping. Fortunately, SymPy already has such a function -- `imageset()`, but unfortunately it is designed to represent some complex sets, and produce the pretty results only for simple cases (it doesn't work with complexes at all and fails to return intervals for simplest transcendential functions):
     So it is wise to try to extend it's capabilities to process as wide range of functions as possible (starting :
     
     ```
@@ -313,7 +313,7 @@ Out[]:
 
     ```
      
-    Apparently, there would be cases in which `image` would return the unevaluated result (as well as codomain). Probably:
+    Apparently, there would be cases in which `image()` of a set would return the unevaluated result (as well as image of a function). Probably:
     
     ```
     In []: realimage(sin(log(x))
@@ -360,10 +360,10 @@ Out[]:
     According to what have been said,
     
     ```
-    In []: image(func, S.Complexes) == codomain(func)
+    In []: image(func, S.Complexes) == image(func)
     Out[]: True
     
-    In []: realimage(func, S.Reals) == realcodomain(func)
+    In []: realimage(func, S.Reals) == realimage(func)
     Out[]: True
     
     In []: preimage(func, S.Complexes) == domain(func)
