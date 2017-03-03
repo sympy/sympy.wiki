@@ -413,7 +413,7 @@ I'm new to computational mathematics (as a developer, not as user), so it's a co
 
 
 
-## What do we have for now
+## What we have for now
 
 * [SymPy's great Sets module](http://docs.sympy.org/dev/modules/sets.html)
 
