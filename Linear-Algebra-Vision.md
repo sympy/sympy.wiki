@@ -126,6 +126,8 @@ This would work toward SymPy's goal of writing clear code that reflects the math
 Just as a small side note, what about symmetrized/antisymmetrized index tuples?
 These may even span over multiple objects. Probably gets really difficult here.
 
+Other option: integrate it with the existing class `Tensor`.
+
 ### Abstract representation of algorithms
 
 The two functions above represent matrix algorithms abstractly. This has several benefits and could turn into a theme in a linear algebra system. 
