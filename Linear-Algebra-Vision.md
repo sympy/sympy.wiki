@@ -144,15 +144,15 @@ Here are some ideas on how this work can be split up.
 
 This framework needs to be built so that other projects can build off of it. This requires work and feedback from the community. 
 
-### A Good NDArray container object
+### Integrate and expand N-dim arrays.
 
-To reduce complexity we should separate the storage from the algorithms. A good NDArray container object might include the following
+In `sympy.tensor.array` there are four classes to store N-dim arrays (dense and sparse, mutable and immutable).
 
-* NumPy like syntax including strides X[:,:2:, 0] 
-* Dense container objects 
-* Sparse container objects
+* NumPy like syntax including strides X[:,:2:, 0] - **Done - check more cases**
+* Dense container objects - **Done**
+* Sparse container objects - **Done - but algorithms keep transforming it to dense and back**
 * Functional container objects
-* Views like transposes, slices, or reshapings that refer back to the same data
+* Views like transposes, slices, or reshapings that refer back to the same data - **Partly done**
 * Integration of numpy and scipy sparse
 * Efficiency
 
