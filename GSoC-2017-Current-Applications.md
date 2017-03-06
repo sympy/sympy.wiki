@@ -3,4 +3,4 @@
 Students, add links to your applications here.
 
 <!-- Please try to keep the proposals alphabetised by surname -->
-[GSoC 2017 Application Shikhar Jaiswal: Improving Python Wrappers and SymPy SymEngine Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-Python-Wrappers-and-SymPy-SymEngine-Integration)
+* [GSoC 2017 Application Shikhar Jaiswal: Improving Python Wrappers and SymPy SymEngine Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-Python-Wrappers-and-SymPy-SymEngine-Integration)
