@@ -245,13 +245,7 @@ issues
    critical points where it is important to know if it has returned all the
    solutions. `solve` does not guarantee this.
 
-**Status**
-
-During the summer of 2014 Harsh Gupta worked to improve solvers as part of his
-GSoC project. Instead of making changes in the current `solve` function a new
-submodule named `solveset` was written. In the summer of 2015 Amit Kumar worked
-on this project to improve solveset, implement complex sets as a part of his
-GSoC project. There is still a lot that can be done.
+**Sailent Features of `solveset`**
 
 * `solveset` has a cleaner input and output interface: `solveset` returns a set
   object and a set object take care of all the types of the output. For cases
@@ -272,6 +266,43 @@ GSoC project. There is still a lot that can be done.
 * `solveset` returns a solution only when it can guarantee that it is returning
   all the solutions.
 
+**Status**
+
+###### [GSoC 2014 Project: Harsh Gupta](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Harsh-Gupta:-Solvers)
+During the summer of 2014 Harsh Gupta worked to improve solvers as part of his
+GSoC project. Instead of making changes in the current `solve` function a new
+submodule named `solveset` was written. 
+
+###### [GSoC 2015 Project: Amit Kumar](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-AMiT-Kumar--Solvers-:-Extending-Solveset)
+In the summer of 2015 Amit Kumar worked on this project to improve solveset, implement complex sets as a part of his GSoC project. 
+
+###### [GSoC 2016 Project: Kshitij Saraogi](https://docs.google.com/document/d/1GljN3hj_qDzMvTAUW2X7idcsoDPhJ0uAqmMrqykSGGg/edit?usp=sharing) | [GSoC 2016 Project: Shekhar Rajak](https://github.com/sympy/sympy/wiki/GSoC-2016-Shekhar-Prasad-Rajak-Application:-Solvers:-Completing-Solveset)
+In the summer of 2016, two projects were selected to participate in Google Summer of Code to work on the Solvers.
+New solver helper functions such as `solve_decomposition` and `nonlinsolve` were implemented to facilitate the porting from `solve` to `solveset`. Also, the inequality solver `solve_univariate_inequality` was refactored and added to `solveset`. Several methods related to functional analysis, such as `periodicty`, `continuous_domain` and `function_range` were implemented.
+
+**TODOs**
+
+* **Transcendental Equation solver** : 
+`solve` uses `_tsolve` and `bivariate.py` to handle transcendental equation. 
+`_tsolve` does a very good job in solving a large space of transcendental equations. 
+The problem lies in the fact that it's codebase is very messy and not extensible. Also, adding a `Set` output interface to `_tsolve` is quite complicated. Hence, it's very important to write a more modular and extensible transcendental equation solver. We encourage you to leverage the power of `bivariate` module to implement the new `transolve`.
+
+* Integrating helper solvers with `solveset`: 
+Currently, `solveset` only solves a single equation for a single variable. In the future, we expect it to be capable of solving a system of equations and for more than one variable. 
+`linsolve`: Solves a system of linear equations
+`nonlinsolve`: Solves a system of non-linear equations
+`solve_decomposition`: Solves a varied class of equations using the concept of Rewriting and Decomposition
+These are the helper functions that have been implemented in `solveset` during the past few years. We would like to have all these solvers(including `transolve`) to be integrating in `solveset` so as to increase its power.
+
+* Build the set infrastructure: This includes implementing functions to handle
+  multidimensional ImageSet etc., This part must go hand in hand with the
+  improvements in the solvers as set module can be a universe in itself. Also
+  there can be fundamental limits on the things you can do.
+
+* `nonlinsolve` is not able to handle system having trigonometric/transcendental equations correctly all the time. Improve solveset's trigonometric solver and handle trig system of equations separately in `nonlinsolve`.
+
+
+**References**  
 There had been a lot of discussion during and before the project and you should
 know why we did what we did. Here are some links:
 
@@ -284,18 +315,6 @@ know why we did what we did. Here are some links:
 * [Solveset Documentation](https://github.com/sympy/sympy/blob/master/doc/src/modules/solvers/solveset.rst)
 * [GSoC 2016 Solvers Progress and blog links](https://github.com/sympy/sympy/wiki/GSoC-2016-Solvers-Progress)
 
-Here's a brief list of things that needs to be done:
-* **Transcendental Equation solver** : Solver uses _tsolve and bivariate.py to handle transcendental equation. _tsolve does a very good job in solving a large space of transcendental equations. After the discussion I found that the problem lies in the fact that it's very messy and not very extensible. It is difficult to add solving of more class of transcendental equations, so it's very important to write a more modular and extensible transcendental equation solver. _tsolve also uses bivariate.py for most of the processing, though you can note that there aren't many direct calls to solve in the bivariate.py except one or two, So it would be great if we could directly call bivariate.py methods for writing transcendental equation solver in solveset
-
-* Solveset only solves a single equations for a single variable. It should be
-  capable to solving a system of equations and for more than one variable. `linsolve` and `nonlinsolve` have been implemented. After Transcendental Equation solver, `solveset` can use them.
-
-* Build the set infrastructure: This includes implementing functions to handle
-  multidimensional ImageSet etc., This part must go hand in hand with the
-  improvements in the solvers as set module can be a universe in itself. Also
-  there can be fundamental limits on the things you can do.
-
-* `nonlinsolve` is not able to handle system having trigonometric/transcendental equations correctly all the time. Improve solveset's trigonometric solver and handle trig system of equations separately in `nonlinsolve`.
 
 **Involved Software**
 
