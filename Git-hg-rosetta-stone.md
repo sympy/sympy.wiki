@@ -278,6 +278,8 @@ rm -r $work
 
 to convert all patches between master..HEAD to mercurial repository sitting at ~/repos/sympy.hg/.
 
+Alternatively, you could use the [hg-git Mercurial plugin](http://hg-git.github.io/).
+
 == how to checkout remote branch ==
 
 Start with some repository, for example create a new one from scratch:
