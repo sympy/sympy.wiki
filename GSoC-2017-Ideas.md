@@ -1146,7 +1146,7 @@ Please contact the [SymEngine](http://groups.google.com/group/symengine) list (o
 SymEngine related topics. You can also ask on SymEngine's gitter:
 https://gitter.im/symengine/symengine and propose something that is not listed
 below.
-<!--
+
 ## Full fledged Calculus module for SymEngine
 
 **Idea**
