@@ -1199,54 +1199,62 @@ Intermediate
 
 **Prerequisite Knowledge**
 
+## Polynomials and the rest of SymEngine
 
-## Port SymPy's fast sparse polynomials to C++
+**Idea**:
 
-**Idea**
-
-The polynomials should support more operations and allow seamless conversion to
-and from SymEngine's symbolic expression. The sparse polys in SymPy use a tuple
-of ints `(5, 2, 3)` to represent the monomial `x^5 y^2 z^3`. Then you have a
-dictionary (hashtable) where you simply store the coefficients, so
-`3x^5y^2z^3+x` becomes `{(5, 2, 3): 3, (1, 0, 0):1}` and that's your sparse
-representation.  The exponents however can be packed into one integer, e.g. if
-each requires 8 bits, then you need total of 24 bits and you can use up to
-64bit integers (or perhaps 128bit using the `__int128` type in C++). So you
-pack them into one integer, that's called Kronecker substitution, and then you
-use just that integer as the key in the hashtable, so everything becomes much
-faster. Also, multiplying two monomials then just becomes adding the ints of
-exponents, etc. Of course, if the exponents are too large to be packed, then
-the code needs to notice this and raise an exception, the user then needs to
-use the tuple representation (std::vector<int> in C++, though std::array is
-faster, as std::vector is allocating on heap, so Piranha implements its own
-fast small vector that uses static allocation).  The integer arithmetic, the
-coefficients of the monomials, must be very fast. SymPy uses either Python ints
-(slow) or gmpy (fast). In C++, we also use GMP, but even faster is to use
-machine integers for small integers and then switch to GMP for large integers.
-This trick can and should be used for all SymEngine integers, it should speed
-things up considerably.  The hashtable should be tailored for this purpose, so
-[Piranha](https://github.com/bluescarni/piranha/) stores the values directly in
-the array (if there is only one value in a bucket), only if there is more
-values in a bucket, it uses a linked list I think. Also, there is a trick to
-use a 1:1 hash function, Piranha uses that.  finally, we also need polynomials
-with rational coefficients and probably rational exponents as well, etc.
+Build on the already existing univariate/multivariate polynomial module and have seamless interop with the rest of SymEngine. Keeping in mind the eventual goal of being a fast core, this is of high importance for SymPy as well.
 
 **Status**
 
-For now we use Piranha (LGPL) and Flint (GPL) libraries to handle polynomial
-arithmetics. Piranha works very well in general, so it's not as high priority
-to have our own (BSD licensed) implementation.
+* Interop Proposal
+     - https://groups.google.com/forum/#!topic/symengine/nBx1IhhCThA
+     - https://github.com/symengine/symengine/pull/1058
+* Univariate class improvements: 
+     - GCD and LCM functions for the SymEngine polynomials
+Few convenience functions remain (set_coeff, is_zero, is_one etc.)
+Interop with the rest of the SymEngine
+https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine
+Multivariate class improvements    
+Currently implemented as a hashmap from vector of ints (degrees of respective symbols) to the coefficient.
+For any operations between two multivariate polynomials, the vectors of all of the entries in the map must be updated to a common format (representing the union of the two symbols sets)
+This is slow
+We can try and use a ordered_map/hashmap instead of a vector for storing the degree of each symbol (in a particular monomial)
+Operations should become much faster
+Multivariate bindings for Piranha
+Write wrappers for the multivariate piranha class for easy use within SymEngine 
+Miscellaneous
+Groebner basis
+Square free decomposition
+Factorization
+
 
 **Involved Software**
 
-C++, CMake, Git
+C++, Cython, Python, Git
+* For implementing/testing as an interface one may need to kindle with SymEngine.py and SymPy as well.
 
 **Difficulty**
 
 Intermediate
 
 **Prerequisite Knowledge**
--->
+
+One needs to go through the code of the currently existing Polynomial module in SymEngine.
+
+**Additional reading**
+
+* [En route to Polynomial](https://github.com/sympy/symengine/wiki/En-route-to-Polynomial)
+* [Univariate Polynomials in SymEngine](https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine)
+* [Functionalities of Univariable & Multivariable Polynomials and Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series)
+* [UC Davis Series Expansion Project Multivariable Polynomial Benchmarks](https://github.com/symengine/symengine/wiki/UC-Davis-Series-Expansion-Project-Multivariable-Polynomial-Benchmarks)
+* [Sumith's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sumith-:-Implementing-polynomial-module-in-CSymPy)
+* [Shivam's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application--Shivam-Vats-:-Series-expansions)
+* [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
+
+**Potential Mentors**
+
+
 
 ## Implement common sub-expression elimination (CSE)
 
