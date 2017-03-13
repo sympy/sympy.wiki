@@ -1147,6 +1147,48 @@ SymEngine related topics. You can also ask on SymEngine's gitter:
 https://gitter.im/symengine/symengine and propose something that is not listed
 below.
 
+## Polynomials and the rest of SymEngine
+
+**Idea**
+
+Build on the already existing univariate/multivariate polynomial module and have seamless interop with the rest of SymEngine. Keeping in mind the eventual goal of being a fast core, this is of high importance for SymPy as well.
+
+**Status**
+
+* Interop Proposal
+..* https://groups.google.com/forum/#!topic/symengine/nBx1IhhCThA
+..* https://github.com/symengine/symengine/pull/1058
+* Univariate class improvements: 
+..* GCD and LCM functions for the SymEngine polynomials
+..* Few convenience functions remain (set_coeff, is_zero, is_one etc.)
+..* Interop with the rest of the SymEngine
+..* https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine
+* Multivariate class improvements    
+..* Currently implemented as a hashmap from vector of ints (degrees of respective symbols) to the coefficient.
+..* For any operations between two multivariate polynomials, the vectors of all of the entries in the map must be updated to a common format (representing the union of the two symbols sets)
+..* This is slow
+..* We can try and use a ordered_map/hashmap instead of a vector for storing the degree of each symbol (in a particular monomial)
+..* Operations should become much faster
+* Multivariate bindings for Piranha
+..* Write wrappers for the multivariate piranha class for easy use within SymEngine 
+* Miscellaneous
+..* Groebner basis
+..* Square free decomposition
+..* Factorization
+
+**Involved Software**
+
+C++, Cython, Python, Git
+
+* For implementing/testing as an interface one may need to kindle with SymEngine.py and SymPy as well.
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+
+
 ## Full fledged Calculus module for SymEngine
 
 **Idea**
