@@ -1156,25 +1156,25 @@ Build on the already existing univariate/multivariate polynomial module and have
 **Status**
 
 * Interop Proposal
-..* https://groups.google.com/forum/#!topic/symengine/nBx1IhhCThA
-..* https://github.com/symengine/symengine/pull/1058
+	* https://groups.google.com/forum/#!topic/symengine/nBx1IhhCThA
+	* https://github.com/symengine/symengine/pull/1058
 * Univariate class improvements: 
-..* GCD and LCM functions for the SymEngine polynomials
-..* Few convenience functions remain (set_coeff, is_zero, is_one etc.)
-..* Interop with the rest of the SymEngine
-..* https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine
+	* GCD and LCM functions for the SymEngine polynomials
+	* Few convenience functions remain (set_coeff, is_zero, is_one etc.)
+	* Interop with the rest of the SymEngine
+	* https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine
 * Multivariate class improvements    
-..* Currently implemented as a hashmap from vector of ints (degrees of respective symbols) to the coefficient.
-..* For any operations between two multivariate polynomials, the vectors of all of the entries in the map must be updated to a common format (representing the union of the two symbols sets)
-..* This is slow
-..* We can try and use a ordered_map/hashmap instead of a vector for storing the degree of each symbol (in a particular monomial)
-..* Operations should become much faster
+	* Currently implemented as a hashmap from vector of ints (degrees of respective symbols) to the coefficient.
+	* For any operations between two multivariate polynomials, the vectors of all of the entries in the map must be updated to a common format (representing the union of the two symbols sets)
+	* This is slow
+	* We can try and use a ordered_map/hashmap instead of a vector for storing the degree of each symbol (in a particular monomial)
+	* Operations should become much faster
 * Multivariate bindings for Piranha
-..* Write wrappers for the multivariate piranha class for easy use within SymEngine 
+	* Write wrappers for the multivariate piranha class for easy use within SymEngine 
 * Miscellaneous
-..* Groebner basis
-..* Square free decomposition
-..* Factorization
+	* Groebner basis
+	* Square free decomposition
+	* Factorization
 
 **Involved Software**
 
@@ -1199,6 +1199,7 @@ One needs to go through the code of the currently existing Polynomial module in 
 * [Sumith's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sumith-:-Implementing-polynomial-module-in-CSymPy)
 * [Shivam's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application--Shivam-Vats-:-Series-expansions)
 * [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
+
 
 ## Full fledged Calculus module for SymEngine
 
