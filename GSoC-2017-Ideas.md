@@ -1188,6 +1188,17 @@ Intermediate
 
 **Prerequisite Knowledge**
 
+One needs to go through the code of the currently existing Polynomial module in SymEngine.
+
+**Additional reading**
+
+* [En route to Polynomial](https://github.com/sympy/symengine/wiki/En-route-to-Polynomial)
+* [Univariate Polynomials in SymEngine](https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine)
+* [Functionalities of Univariable & Multivariable Polynomials and Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series)
+* [UC Davis Series Expansion Project Multivariable Polynomial Benchmarks](https://github.com/symengine/symengine/wiki/UC-Davis-Series-Expansion-Project-Multivariable-Polynomial-Benchmarks)
+* [Sumith's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sumith-:-Implementing-polynomial-module-in-CSymPy)
+* [Shivam's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application--Shivam-Vats-:-Series-expansions)
+* [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
 
 ## Full fledged Calculus module for SymEngine
 
