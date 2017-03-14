@@ -40,7 +40,7 @@ Ondřej is the original author of SymPy, that he started in 2007. He earned his 
 
 ### Aaron Meurer
 
-Aaron is the lead developer of SymPy. He work with Anthony Scopatz at ERGS. He used to work at Continuum Analytics on Anaconda and the conda package manager. He has co-taught tutorials on SymPy as previous SciPy conferences (2011, 2013, 2014 and 2016).
+Aaron is the lead developer of SymPy. He works with Anthony Scopatz at ERGS. He used to work at Continuum Analytics on Anaconda and the conda package manager. He has co-taught tutorials on SymPy as previous SciPy conferences (2011, 2013, 2014 and 2016).
 
 
 ### Links to previous tutorials/talks
