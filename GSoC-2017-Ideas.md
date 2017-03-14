@@ -1201,7 +1201,7 @@ One needs to go through the code of the currently existing Polynomial module in 
 * [Shivam's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application--Shivam-Vats-:-Series-expansions)
 * [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
 
-
+<!--
 ## Full fledged Calculus module for SymEngine
 
 **Idea**
@@ -1253,6 +1253,7 @@ C++, CMake, Git
 Intermediate
 
 **Prerequisite Knowledge**
+-->
 
 ## Implement common sub-expression elimination (CSE)
 
