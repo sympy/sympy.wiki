@@ -33,4 +33,40 @@ Well I started contributing to _Sympy_ about 3 months back and in this short per
 
 The most interesting feature of Sympy that I found was the `solvers` module. It is a module that is capable of solving all types of equations, making it one of the powerful features. To make it more powerful and efficient I decided to work on this particular module. I mainly focused on its newest module solveset.
 
+- **(merged)** [PR #12141](https://github.com/sympy/sympy/pull/12141) Just fixes [issue#7615](https://github.com/sympy/sympy/issues/7615) that required documentation in accordance with the stack overflow question: [http://stackoverflow.com/q/24281298/161801](http://stackoverflow.com/q/24281298/161801) and [http://stackoverflow.com/q/21371093/161801](http://stackoverflow.com/q/21371093/161801) 
+
+- **(closed)** [PR #12225](https://github.com/sympy/sympy/pull/12225) this PR just wanted to add few more functions to the public API.
+
+- **(merged)** [PR #12240](https://github.com/sympy/sympy/pull/12240) it was created to remove example that was repeated and to explain the importance of the variable.
+
+- **(unmerged)** [PR #12147](https://github.com/sympy/sympy/pull/12147) it is in reference to [issue #12146](https://github.com/sympy/sympy/issues/12146) that added a bit more functionality in check_assumptions function.
+
+- **(unmerged)** [PR #12224](https://github.com/sympy/sympy/pull/12224) it was in reference to [issue #12217](https://github.com/sympy/sympy/issues/12217) that pointed out a bug in solveset.
+
+- **(merged)** [PR #12311](https://github.com/sympy/sympy/pull/12311) this PR just fixes a typo error in bivariate.py module.
+
+- **(unmerged)** [PR #12245](https://github.com/sympy/sympy/pull/12245) it was i reference to [issue #12239](https://github.com/sympy/sympy/issues/12239) that required solveset to support symbolic functions.
+
+```
+#real domain
+>>> solveset(f(1)**2 - 1, f(1), S.Reals)
+{-1, 1}
+
+#complex domain
+
+>>> solveset(f(1)**2 + 1, f(1))
+{-I, I}
+```
+
+## issues/bugs reported
+
+- [Issue #12146](https://github.com/sympy/sympy/issues/12146): this issue was created to add more functionality to check_assumption function. (PR #12147](https://github.com/sympy/sympy/pull/12147) was created in its reference.
+
+- [Issue #12217](https://github.com/sympy/sympy/issues/12217) this was created to report a issue that solveset does'nt solve for a constant number like solve does. The discussion resulted that `solveset` should be made to solve only for symbols. Also it resulted in a bug that `solveset` should raise `ValueError` when a constant is specified as symbol rather than an `EmptySet` which resulted in [PR #12224](https://github.com/sympy/sympy/pulls/12224)
+
+- [Issue #12243](https://github.com/sympy/sympy/issues/12243) this is a discussion for the issue of `solveset` to implement `transcendental equation solver`. Previous year kshitij10496 created [PR #]() that raised similar points.
+Still it is not implemented. Implementing this issue would be one of my `major task` during GSoC.
+
+
+
    
