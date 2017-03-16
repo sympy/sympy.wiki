@@ -169,6 +169,54 @@ The solution(s) write:
 
 where,  ![](https://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20t%20%3D%20%5Cfrac%7BB%7D%7BCE%7Dexp%28%5Cfrac%7BBD%20-%20AE%7D%7BCE%7D%29)
 
+**Execution**
+
+Basically there are three variants for equation `A + Bx + Clog(D + Ex) = 0`, namely
+
+```
+a.1) b**b = r, for r not {0, 1}
+
+a.2) b*(E*log(b) + D)**C = r
+
+a.3) C*log(E*b + D) + D*b = r
+
+They are already in the general form of logs.
+```
+
+```
+b.1) (E*b + D)*exp(B*b + G) = R
+
+b.2) -E*b + G*exp(B*b + H) = D
+
+These form have exponents that must be converted to logs.
+```
+
+```
+c) B*P**(C*b + G) - E*b = D
+
+`pow` type form, also needs to be converted to logs
+```
+We only need to simplify the problem into these forms and get the required values accordingly and the solution can thus be formed.
+
+taking, 
+       
+        log(x) + 2**x = 0
+ 
+        this problem is of the form `a.3)` .
+ 
+        it is in the standard form therefore
+
+        A = 0, B = 2, C = 1, D = 0, E = 1
+
+        substituting these values we get
+
+        x = 0 + 1/2(W(t))
+
+        t = 2*exp(0)  =>  t = 2
+
+        therefore, x = 1/2(W(2)) 
+
+Similarly many different varaints can be solved.
 
 **1.2) Exponential Equation Solvers**
 
