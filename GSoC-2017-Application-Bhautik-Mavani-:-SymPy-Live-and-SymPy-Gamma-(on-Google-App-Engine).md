@@ -1,4 +1,4 @@
-### About me
+# About me
 ## Contact Information
 **Name** : Bhautik Mavani
 
@@ -13,7 +13,8 @@
 ## Personal Background
 I am a 4th year undergraduate student pursuing B.Tech. in Computer Science and Engineering at DA-IICT, India. I like to develop scalable websites and web applications. I am good on mathematics and algorithms. I have done one research internship in NLP. I like to work on new technology. I am familiar with data analysis and statistics.
 
-### Programming details
+# Programming details
+
 ## Platform details
 I use Linux mint 17.3 "Rosa" as my primary work machine and Atom as my primary text editor because it's very promising new editor and provide a lot of new functionality. Sometimes I also use Sublime Text 3. I am very much familiar with Git and Github.
 
@@ -57,7 +58,7 @@ I like to solve web related issues.Here is another list of all the merged, unmer
 server and add all version in `sphinxsidebarwrapper`. I also add `popup` menu for all version.
 - **(Open)** [PR #18](https://github.com/sympy/sympy_doc/pull/18) : I add `latest` docs link on all old versions header.
 
-### The Project
+# The Project
 
 ## Overview
 The website is a major face of the project which is the knowledge base where people understand about the project, learn and see the resources and consider a chance to join the community of growing developers and contribute back to the project. It helps reach a wider audience and a well designed website always attracts more users thus increasing the users and the chance of providing feedback and patches to the project. 
