@@ -1,6 +1,6 @@
-#About me
+# About me
 
-##Contact Information
+## Contact Information
 
 **Name** : Shivam Vats  
 **University** : [Indian Institute of Technology, Kharagpur](http://www.iitkgp.ac.in/)  
@@ -9,7 +9,7 @@
 **Blog** : [shivamvats.github.io](http://shivamvats.github.io/)  
 **Time-zone** : UTC + 5:30
 
-##Personal Information
+## Personal Information
 
 My name is Shivam Vats, a second year undergraduate student at IIT Kharagpur, India. I am pursuing a degree in Mathematics and Computing. 
 
@@ -19,7 +19,7 @@ I am very much interested in robotics and work for the Autonomous Ground Vehicle
 
 My mathematical background is sufficient for the project, with relevant courses taken being Discrete Mathematics, Computational Number Theory, Linear Algebra, Numerical Methods, ODE and PDE. I am also familiar with real and complex analysis and abstract algebra.
 
-#Contributions
+# Contributions
 
 I was introduced to Sympy by Harsh Gupta in October, 2014 and have been contributing ever since. Here is a list of all the merged and unmerged pull requests in chronological order.
 
@@ -36,7 +36,7 @@ I was introduced to Sympy by Harsh Gupta in October, 2014 and have been contribu
 
 * (**Unmerged**) `Modified default range to interpret the assumptions of free_vars` [#8701](https://github.com/sympy/sympy/pull/8701). This was an attempt to integrate assumptions with plotting, with a hack. However, the hack was not good enough and wrong in some sense.
 
-###CSymPy
+### CSymPy
 
 I liked the idea of having a fast C++ library and started working on CSymPy in December, 2014
 
@@ -50,7 +50,7 @@ I liked the idea of having a fast C++ library and started working on CSymPy in D
 
 * (**Unmerged**) ` [WIP] Implementation of the basic structure of Polynomial class` [#406](https://github.com/sympy/csympy/pull/406). It is an initial structure of the proposed Polynomial class. 
 
-#Theory
+# Theory
 
 A series is the sum of the terms of a sequence, usually involving the powers of a variable. 
 
@@ -79,7 +79,7 @@ By doing so, we are effectively converting the problem to one of polynomial arit
 A polynomial is an expression consisting of variables (or indeterminates) and coefficients, where the variable can have only non-negative integer exponents. eg:  
 ![p(x)](https://github.com/shivamvats/sandbox/blob/master/Images/quad.gif)
 
-##Some Definitions
+## Some Definitions
 
 There are two ways to store polynomials:
 * **Dense representation:** Storing an array of all the coefficients even if it is zero, starting from the highest degree down to the constant term.
@@ -88,17 +88,17 @@ There are two ways to store polynomials:
 ![p(a)](https://github.com/shivamvats/sandbox/blob/master/Images/kromul.gif) 
 Now take p evaluated at ![10^5](https://github.com/shivamvats/sandbox/blob/master/Images/xval.gif) and square this integer to get 1156038080844014856161641404008100. The coefficients can be easily read off from the integer (by modulo operation).
 
-#The Project  
+# The Project  
 
 My proposal is to implement a fast, class-based, sparse series expansion infrastructure in CSymPy and Sympy, along with a fast Polynomial module for CSymPy, that can handle series related operations. The proposed series and Polynomials module for CSymPy will be among the fastest and comparable in speed with or faster GiNac, Mathematica, Maple. The new Series class in Sympy will significantly improve the performance of series expansion.
 
-##Motivation
+## Motivation
 
-###Series-expansion
+### Series-expansion
 
 Most advanced algorithms for computation of limits, including Gruntz[4] (that Sympy uses), make heavy use of series expansion. Further, applications are in solving differential equations, partial differential equations, integration, and others. Projects such as PyDy need very fast trigonometric calculations and series expansions. A slow series expansion, written in Python, will always be a speed bottleneck for it. A much faster solution is to implement optimal algorithms in C++ and then use Python wrappers for use with PyDy, which is what I (and CSymPy in general) am proposing.
 
-#####Why series expansion in CSymPy
+##### Why series expansion in CSymPy
 
 Sage currently uses Pynac as its main symbolic engine. The core of Pynac, in turn is GiNac.
 
@@ -138,32 +138,32 @@ The goal of CSymPy is to be have a speed comparable or better than other CAS, in
 
 * Series expansion and polynomials are the core modules of any CAS, over which rest of the functionality is built. My proposal will build the core of CSymPy and prepare the base for addition of more advanced modules, all of which will benefit from the fast core. Effectively, it will give Sage a much faster alternative for symbolic computation.
 
-###Polynomials
+### Polynomials
 
 A polynomial module is the backbone of any CAS. It finds application in solving equations, factorization, series expansion, mechanics, Physics, and so on. Series expansion, when used for functions evaluations  and approximation, is effectively a polynomial. Thus, the core of series expansion will be CSymPy's polynomial module. All the optimized algorithms will be implemented in this module. The series module will merely be its client. This way, as and when Polynomials are improved, series expansion will improve automatically. Sympy's current `poly` module is quite robust and extensive and hence should serve as a model for CSymPy too. 
 
-##Audit of other CAS
+## Audit of other CAS
 
-###Series Representation
+### Series Representation
 
 * Mathematica uses a class called `SeriesData` to represent a class. It uses dense representation and stores all the coefficients of the series in a list (even if some of them are zero), series variable and the expansion point.
 * GiNac uses sparse representation and stores the series in a class called `pseries` in a list of (coefficient, power) pairs. The class also stores other information about the series like expansion point, etc. They have a function that lets the user to convert a series into a normal expression and vice versa.
 
 It is clear that most popular CAS favour a class based representation of series. However, there is no consensus on whether to use dense or sparse representation.
 
-###Polynomial representation
+### Polynomial representation
 
 * Piranha is quite similar to what we want Polynomial to be capable of, in CSymPy. Piranha uses templates everywhere in its code. Consequently, its polynomials are totally generic, i.e, one can create a polynomial over any ring and with any type of exponents. It uses Kronecker's substitution trick for polynomial multiplication and also has a special static implementation of vectors that is faster than `std::vector`.
 
-#Proposed Design
+# Proposed Design
 
-##Sparse Polynomials
+## Sparse Polynomials
 
 However, Polynomial representation is predominantly dense in Sympy. Using a dense representation makes sense only for univariate polynomials. The number of terms of a dense multivariate polynomial is huge. Consider a completely dense polynomial in k variables of total degree ![n_1..n_k](https://github.com/shivamvats/sandbox/blob/master/Images/mulvar.gif). Then the number of terms of this polynomial is as large as ![frac](https://github.com/shivamvats/sandbox/blob/master/Images/densfrac.gif). Suppose k = 5 and n = 50, assuming that coefficients are native 32–bit integers and are stored in an array, then we would need almost 80 GiB of memory to hold this kind of polynomial in a true dense representation[7]. Though such a purely dense polynomial is rarely encountered, a sparse representation will be faster and more efficient than a dense one. Even for polynomials of small degrees, sparse representation gives comparable speed[5].
 
 Moreover, multiplication algorithms in Sympy are not optimised, and in many cases are naive. Kronecker substitution can give significant speed gains.
 
-#####A speed comparison
+##### A speed comparison
 ```py
 expr = (2*x + 1)**1000
 R.dup_mul(expr, expr)   #Sympy's univariate multiplication, using Karatsuba
@@ -176,14 +176,14 @@ The timings are with an unoptimised Kronecker substitution implementation, but d
 
 Hence, a combination of sparse representation and Kronecker substitution should give the fastest possible result in CSymPy[6].
 
-##Class for Series Expansion 
+## Class for Series Expansion 
 
 The current approach in Sympy in which a series is simply a core object, i.e, a sum of core objects, has worked quite well till now. Its design is very simple, yet it supports a wide range of operations. However, the current design puts a lot of constraints on it, the most important being, slow speed. Due to this, the Sympy series design cannot be used in CSymPy. Following are the major issues with it and my comments about them:
 
-#####1. All types of series are grouped under the same name
+##### 1. All types of series are grouped under the same name
 The user never knows what series to expect when, he calls the `series` function and he has absolutely no information about the properties of the series from its data type. There are different types of series, with markedly different properties. In many cases, it is advantageous to know what series to expect, so that one can make series specific optimizations in one's code. For example, if one knows that one should expect a Taylor series, on calling a function, he need not bother about handling negative exponents, if he, let's assume, wants to transfer the series to a different data structure.
 
-#####2. Series expansion is slow and naive.  
+##### 2. Series expansion is slow and naive.  
 
 ```py
 In [51]: %timeit s = (1/cos(y/log(y))).series(y,0, 10)
@@ -196,7 +196,7 @@ It takes 2.5 seconds for just 10 terms!
 ```
 Now, 0.58 s might not seem much, but when used in an algorithm that needs repeated calls for series expansion, for example PyDy, the total time taken is exorbitant.    
 
-######Why series expansion is slow 
+###### Why series expansion is slow 
 All elementary functions like, `log`, `exp`, `sin`, etc have their series expansion calculated by naively using their Taylor expansion formula. However, much more efficient algorithms do exist. In fact, `rs_log` and `rs_exp` are already implemented in `ring_series` and are much faster than the naive methods that are currently used. A comparison:
 ```py
 In [53]: %timeit t = log(1+y).series(y, 0, 100)
@@ -207,7 +207,7 @@ In [54]: %timeit s = rs_log(1+x, x, 100)
 ```
 A factor of 2300 is simply too much to ignore. Similar efficient methods to calculate power series of elementary functions do exist.
 
-#####3. Series expansions are stored as sum of core objects        
+##### 3. Series expansions are stored as sum of core objects        
 
 I will implement sparse representation for series, on top of polynomial rings in `ring_series`. `ring_series` already uses dictionaries and lists, hence it won't be difficult. For univariate monomials the key is just the exponent of the monomial, while for multivariate polynomials, a tuple of their exponents is used. Kronecker's trick will give significant speed improvement, especially for univariate polynomials.
 ```py
@@ -233,14 +233,14 @@ Manipulation over core objects is slow by a factor of 50. This, of course is a s
 
 Sparse representation based power series based polynomial rings is partially implemented in `polys/ring_series.py` based on the work of Mario Pernici. However, a greater part of his work is unmerged (https://github.com/sympy/sympy/pull/609/files). The best approach is to build on his representation and complete it. Such an approach will give the best speed[2].  
 
-#####4. Core has to deal with order.   
+##### 4. Core has to deal with order.   
 Core should not bother about the `order` of the series. Core does not have specialized data structures and algorithms to handle the Order term. Hence, we can treat the `Order` term as another series, on which the regular rules of series expansion work. When required to be printed, the series can be printed along with its order term in the proper format.
 
-#Implementation Details
+# Implementation Details
 
 I plan to divide my project into three phases. At the end of each phase, we'll have something that can be merged directly into the code base. 
 
-###Phase I
+### Phase I
 
 **I'll start by implementing a basic fast polynomial module in CSymPy**.   
 
@@ -255,7 +255,7 @@ There are two common ways to implement sparse multivariate polynomials-
 * Hashtable implementation using Kronecker substitution: We pack the exponents into one integer, e.g. if each requires 8 bits, then we need a total of 24 bits and we can use up to 64bit integers (or perhaps 128bit using the __int128 type in C++). So we pack them into one integer, and then use that integer as the key in the hashtable. Then, multiplying two monomials means, the final key is got by adding the keys of the operands. For example, if we have a monomial ![monomial](https://github.com/shivamvats/sandbox/blob/master/Images/poly.gif), we can use 502030 as its key in the hashtable that maps (5,2,3) with (3).
 
 Corresponding to these two methods, there will be two layers of implementation:
-#####The interface layer
+##### The interface layer
  CSymPy uses [`Teuchos::RCP`](http://trilinos.org/docs/dev/packages/teuchos/doc/html/RefCountPtrBeginnersGuideSAND.pdf) smart pointer for reference counting. To make `Polynomials` work with Sympy, it needs to use `RCP` and hence will  be subclassed from `Basic`. Further, this will use `std::vector` to store the exponents. [Here is a working implementation of a univariate Polynomial class](https://github.com/sympy/csympy/pull/406). It broadly follows the proposed structure, except that we don't need a `vector` for univariate polynomials
 ```cpp
 namespace CSymPy {
@@ -307,7 +307,7 @@ However, use of templates leads to a less readable code. I will decide the best 
 * The `dict_` will eventually use a fast integer type that switches between machine `int` and `mpz`, depending on the size.[Implementation of smart integer class](https://github.com/certik/piranha/tree/intmpz)
 * The class will have user functions like `eval`, `invert`, `poly_from_list`. More functions will be added to give this module a similar level of functionality as Piranha
 
-#####The fast layer: 
+##### The fast layer: 
 
 It will basically be a wrapper around a fast hashtable implemented using Kronecker substitution. Consequently, it will be much faster. 
 ```cpp
@@ -323,7 +323,7 @@ Now, all the keys are integer. Multiplication is an addition of keys and multipl
 
 One possible issue with Kronecker substitution is that the exponents may be too large to be packed  in `__int64` or `__int128` or there might be an overflow due to operations. In those cases, an exception will be raised with the help of a guard bit that gets switched to 1 and the user will need to use the vector implementation.
 
-###Phase II
+### Phase II
 **Implement Series class in Sympy.**
 
 The best way to represent a series class is debatable and not so straightforward. One goal of this phase is to discuss and try different possible class structures for series. I have not yet decided which structure to use, but I do have the following as a starting point:
@@ -416,18 +416,18 @@ I plan to implement them by using Modern Computer Arithmetic by Richard P. Brent
 2. Add more user functions to finish `ring_series`.
 3. Add methods to the series class so that it can use the functions of `ring_series`
 
-###Phase III
+### Phase III
 
 By the time I reach this phase of my project, I'll already have implemented a fast polynomial module in CSymPy and figured out the right approach to implement class based series expansion. 
 
-####Port series expansion to C++
+#### Port series expansion to C++
 
 The series class written in Phase II will serve as a model for CSymPy. It is much easier to experiment with code structure in Python. However, I will also make use of the speed benefit of working in  C++
 
 * In Python, we can not customise Python dictionary and list to become faster. In C++, there is  no such restriction. Series will be stored in a fast hashtable that uses Kronecker's trick with multivariate series.
 * Series will use the fast `vector` of polynomial module and the fast `integer` class.
 
-####Write Sage wrappers
+#### Write Sage wrappers
 
 To allow CSymPy to be used with Sage, I will write Python wrappers. This won't be particularly difficult as the basic steps will be similar to interfacing SymPy with CSymPy, for which wrappers have already been written:           
 * Convert Sage data types to CSymPy's types   
@@ -435,7 +435,7 @@ To allow CSymPy to be used with Sage, I will write Python wrappers. This won't b
 * Add missing methods required by Sage objects, like `as_real_imag`, etc    
 Part of this stage will also be to write extensive tests as all corner cases will need to be covered. The wrapper will allow sage to use the fast core of CSymPy.   
 
-##Timeline
+## Timeline
 
 * **Note 1:** I have no major plans for summer. Contributing 40-50 hours a week will not be a problem as I will try my best to learn as much as I can, during the project. My summer vacation starts on 30th April. Hence, I will start coding a month earlier than the GSoC coding period, effectively giving me 4 months to complete the project. Though my classes start in mid July, it won't be an issue as I won't have any tests or exams then.
 
@@ -449,7 +449,7 @@ I have been contributing to Sympy-CSymPy for over 6 months now. I am very much f
 * Get in touch with Mario and other contributors for their views    
 * Implement static vector    
 
-###Community Bonding Period Week 1 & 2
+### Community Bonding Period Week 1 & 2
 
 * Get the interface-layer of polynomials ready for merge
 * Finish fast integer implementation 
@@ -458,18 +458,18 @@ I have been contributing to Sympy-CSymPy for over 6 months now. I am very much f
 ### Week 3 
 * Implement Kronecker substitution along with fast polynomials.
 
-###Week 4
+### Week 4
 * Benchmark the fast poly and optimise it
 * Write Python wrappers
 
-###Week 5
+### Week 5
 * Complete `ring_series`
 
 ### Week 6 and 7 
 * Finalize series class design and set up basic structure
 * Buffer to finish all pending tasks for mid term evaluation
 
-###Week 8
+### Week 8
 * Implement basic series functionality in Sympy and get it merged 
 
 ### Week 9 and 10
@@ -484,16 +484,16 @@ I have been contributing to Sympy-CSymPy for over 6 months now. I am very much f
 * Finish pending tasks
 * Buffer period
 
-###Post GSoC
+### Post GSoC
 There will still be a lot of work left, especially in CSymPy's polynomial module. I would help in fixing bugs and reviewing pull requests to Sympy and CSymPy.
  
-##How I fit in
+## How I fit in
 
 I have been involved with the Sympy community for over 6 months and with CSymPy for over 4 months. During this period I have worked on a wide variety of issues and a number of my patches have been accepted. Hence, I am very much familiar with the code and community guidelines. On a number of occasions, whenever I have needed help on issues, the community has been very forthcoming. Consequently, I am familiar with a number of modules and the challenges in building an efficient new code structure.
 
 My project will build entire modules for series expansion and polynomials from scratch in CSymPy. My work in Sympy is also more of a code structure design and optimization problem. While doing so, my experience with Sympy and CSymPy code will complement my proficiency in C++ and Python. I don't claim to have to have covered all the loose ends, given that part of the project is also to identify and implement the most efficient series class structure. But I do have a clear understanding of what the requirements are and have spent time in designing initial code structures. More than anything else, I want to read and learn new things, as and when they come up.
 
-####References
+#### References
 1. http://www.cs.berkeley.edu/~fateman/papers/polysbyGMP.pdf
 2. https://groups.google.com/forum/#!searchin/sympy/series/sympy/hiRuIHa8ImA/JLOBsMr9yUcJ  
 3. http://link.springer.com/chapter/10.1007%2F978-3-319-02297-0_8#page-1: Contains definitions and algorithm for multiplication of DMP (Distributed Multivariate Polynomials)
