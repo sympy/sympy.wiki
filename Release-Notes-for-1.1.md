@@ -8,9 +8,13 @@ A new helper function called `differentiate_finite` helps the user to differenti
 `Derivative` instances with finite difference approximations.
 - `nsolve` now returns `Float` and `Matrix` objects (it previously returned `mpmath.mpf` and `mpmath.matrix` objects). 
 - Using `prec=XX` to denote number of decimal digits in constructing a `Float` is now deprecated.Use `dps=XX` instead for decimal precision, and `precision=XX` for binary precision.If no precision argument is supplied default `dps=15`/`precision=53` is used.([#12227](https://github.com/sympy/sympy/pull/12227))  
+- `CCodePrinter` is now deprecated. Users are encouraged to use `C89CodePrinter` or `C99CodePrinter`.
 # New features
 
 - Tensorflow support in lambdify ([#11439](https://github.com/sympy/sympy/pull/11439))
+- Code-generation for C++ enabled by `cxxcode` and the classes `CXX98CodePrinter` & `CXX11CodePrinter`.
+- `ccode` now takes a kwarg `standard` (either `c89` or `c99`) and can now print `Min`, `Max`.
+- New module `sympy.codegen.cfunctions` with support classes for C99 match functions (`expm1`, `log1p`, `exp2`, `log2`).
 - ReferenceFrame.orient() accepts rotation matrices manually ([#11552](https://github.com/sympy/sympy/pull/11552))
 - Solutions to radical equations that return a ComplementSet no longer raise an error and solutions to the same which cannot be affirmatively verified to be solutions are returned in a ConditionSet ([#11537](https://github.com/sympy/sympy/pull/11537))
 - SymEngine can be used as the symbolic core in `sympy.physics.mechanics` by setting the environment variable `USE_SYMENGINE=1`. ([#11002](https://github.com/sympy/sympy/pull/11002))
