@@ -1,9 +1,13 @@
 ### About me
 ## Contact Information
 **Name** : Bhautik Mavani
+
 **University** : DA-IICT, India
+
 **Email** : mavanibhautik@gmail.com
+
 **Github** : mvnnn
+
 **Time-zone** : UTC + 5:30
 
 ## Personal Background
