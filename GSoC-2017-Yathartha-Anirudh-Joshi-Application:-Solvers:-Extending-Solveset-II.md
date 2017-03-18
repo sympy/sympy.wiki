@@ -275,4 +275,90 @@ General approach to solve any exponential equation is:
 **Step 3**:  2^x = 2^5 
 
 **Step 4**:  x = 5      [since bases are same]
-       `
+
+**1.3) Trignometric Equation Solver**
+
+**Trignometric Equations** are the equations involving `trignometric functions` of a variable.
+
+These equations have two varieties of solutions, namely 
+
+`Principle Solutions` solutions for which 0 <= x < 2⋅π
+
+`General Solutions` solutions involving integer `n`.
+
+`solveset` uses `_solve_trig` to solve such type of equations and focuses on returning `general solutions`.
+But still `_solve_trig` is unable to solve a variety of problems. Following are the issues that it faces and I would like to fix this during my GSoC term.   
+
+- Simplification for some type of problems has to be done, like:
+```
+>>> solveset(sin(2*x) + sin(4*x) + sin(6*x) , x, S.Reals)
+{2⋅n⋅π | n ∊ ℤ} ∪ {2⋅n⋅π + π | n ∊ ℤ} ∪ ⎨2⋅n⋅π + ─ | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π - ─ | n ∊
+                                        ⎩        2        ⎭   ⎩        2      
+
+  ⎫   ⎧        3⋅π        ⎫   ⎧        3⋅π        ⎫   ⎧        π        ⎫   ⎧ 
+ ℤ⎬ ∪ ⎨2⋅n⋅π - ─── | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π + ─── | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π - ─ | n ∊ ℤ⎬ ∪ ⎨2
+  ⎭   ⎩         4         ⎭   ⎩         4         ⎭   ⎩        4        ⎭   ⎩ 
+
+       π        ⎫   ⎧        5⋅π        ⎫   ⎧        5⋅π        ⎫   ⎧        π
+⋅n⋅π + ─ | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π - ─── | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π + ─── | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π - ─
+       4        ⎭   ⎩         6         ⎭   ⎩         6         ⎭   ⎩        6
+
+        ⎫   ⎧        π        ⎫
+ | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π + ─ | n ∊ ℤ⎬
+        ⎭   ⎩        6        ⎭
+
+
+This could be simplified to
+
+(n⋅π / 4) ,  (n⋅π ± π/6)
+
+```
+
+- Improving the result of `solveset(sin(x), x)` from `{2⋅n⋅π | n ∊ ℤ} ∪ {2⋅n⋅π + π | n ∊ ℤ}` to just `{n⋅π | n ∊ ℤ}`
+
+- inability to solve nested trignometric expressions [issue#10217](https://github.com/sympy/sympy/issues/10217)
+```
+>>> eq=cos((sin(x)+1)) - 1
+>>> solveset(eq,domain=S.Reals)
+ConditionSet(x, Eq(cos(sin(x) + 1) - 1, 0), (-oo, oo))
+
+```
+
+- problems like:
+
+```
+>>>  solveset(sin(x)**2 + 1 - 2*sin(x),x )  # raises NotImplementedError
+```
+**Possible fix:** such problems are the ones that can be converted to polynomial equations(by the principle of Decomposition and Rewriting) and thus solved. For these type of problems we can have an internal call to `solve_decomposition` which solves the problem.
+ 
+Previous year @Shekharrajak tried to improve `_solve_trig`, [PR##10733](https://github.com/sympy/sympy/pull/10733), [PR##10898](https://github.com/sympy/sympy/pull/10898), [PR#10713](https://github.com/sympy/sympy/pull/10713) but I guess these problems still prevails.
+
+I summarised all the problems and created an issue for the discussion purpose so as to get the best way to fix them [issue##12340](https://github.com/sympy/sympy/issues/12340).
+
+**2)  Handling symbolic functions**
+
+`solveset` is not able to handle `symbolic functions`, i.e. if functions are specified as variables, whereas `solve` does.
+
+ [issue#12239](https://github.com/sympy/sympy/issues/12239)
+
+```
+solveset(f(1)**2 - 1, f(1))
+ # raises NotImplementeError
+
+whereas `solve` does,
+
+solve(f(1)**2 - 1, f(1))
+[-1, 1]
+
+```
+`solveset` was not able to handle such type probably due to the fact that functions do not show up as `free symbols` therefore a `NotImplementedError` was raised.
+
+I tried to implement this is my [PR#12245](https://github.com/sympy/sympy/pull/12245)
+
+**Implementation logic**
+
+I tried to solve by replacing the `function` term `f(1)` by a `dummy` variable and then calling `_solveset` to solve as normal equations, and thus the problem could be solved.
+
+I would like to enhance this logic a bit more so that the flexibility of the `solveset` is retained.
+ 
+
