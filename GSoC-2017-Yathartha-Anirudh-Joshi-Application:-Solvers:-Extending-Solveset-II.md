@@ -399,10 +399,71 @@ At present some type of such equations are handled. Most of them are either part
 
 I would like the basic math approach to solve such equations as I have mentioned above.
 
-A bit of the following code that justifies my approach(though a lot have to be done in the code). This is just an ad hoc  implementation, but could be the basis of future implementation. Will try to generalize it during the period. 
+A bit of the following code that justifies my approach(though a lot have to be done in the code). This is just an ad hoc  implementation that solves only cases having same bases, but could be the basis of future implementation. Will try to generalize it during the period. 
 
 ```
+from sympy import *
+from sympy.abc import x, y
+from sympy.solvers.solveset import _solveset
+from sympy import perfect_power
 
+def _chk_base(n, m):
+    grt_num = max(n,m)
+    sml_num = min(n,m)
+    try:
+        if perfect_power(grt_num)[0] == sml_num:
+            return perfect_power(grt_num)[1], 0
+        else:
+            p_sml_num = perfect_power(sml_num)
+            g_grt_num = perfect_power(grt_num)
+            if p_sml_num[0] == g_grt_num[0]:
+                return p_sml_num[1], g_grt_num[1]
+            else:
+                return False, False
+    except:
+        return False, False
+    
+def chk_base(f, symbol, domain = S.Reals):
+    f_arg = f.args
+    if len(f_arg) == 2:
+        first_arg = f_arg[0]
+        second_arg = f_arg[1]
+        if second_arg.free_symbols:
+            base, expo = second_arg.args
+            pow_value = second_arg
+        elif first_arg.free_symbol:
+            base, expo = first_arg.args
+            pow_value = first_arg
+
+        number_1 = base
+        number_2 = -(f - pow_value)
+        rhs, rhs_2 = _chk_base(number_1, number_2)
+        if rhs is False:
+            raise NotImplementedError('Not implemented if bases are not same')
+        else:
+            if not rhs_2:
+                try:
+                    if perfect_power(number_1)[1] == rhs:
+                        expo = expo*rhs
+                        try:
+                            rhs = perfect_power(number_2)[1]
+                        except:
+                            rhs = 1
+                except:
+                    rhs = rhs
+                result = _solveset(expo - rhs, symbol, domain)
+            else:
+                if perfect_power(number_1)[1] == rhs:
+                    expo = expo*rhs
+                    result = _solveset(expo - rhs_2, symbol, domain)
+                else:
+                    expo = expo*rhs_2
+                    result = _solveset(expo - rhs, symbol, domain)
+    return result
+       
+def expo_eq(f, symbol, domain=S.Reals):
+    f = sympify(f)
+    return chk_base(f, symbol,domain)
 
 ```
 
