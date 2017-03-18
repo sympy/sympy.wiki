@@ -17,7 +17,7 @@
 
 **Age**: 20
 
-**University**: [International Institute of Information Technology, Hyderabad (IIIT-Hyderabad)](www.iiit.ac.in)
+**University**: [International Institute of Information Technology, Hyderabad (IIIT-Hyderabad)](https://www.iiit.ac.in/)
 
 **E-Mail**: mohit.chandra@research.iiit.ac.in
 
