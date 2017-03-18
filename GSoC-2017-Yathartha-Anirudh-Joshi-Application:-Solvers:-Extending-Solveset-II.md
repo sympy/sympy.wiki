@@ -169,54 +169,6 @@ The solution(s) write:
 
 where,  ![](https://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20t%20%3D%20%5Cfrac%7BB%7D%7BCE%7Dexp%28%5Cfrac%7BBD%20-%20AE%7D%7BCE%7D%29)
 
-**Execution**
-
-Basically there are three variants for equation `A + Bx + Clog(D + Ex) = 0`, namely
-
-```
-a.1) b**b = r, for r not {0, 1}
-
-a.2) b*(E*log(b) + D)**C = r
-
-a.3) C*log(E*b + D) + D*b = r
-
-They are already in the general form of logs.
-```
-
-```
-b.1) (E*b + D)*exp(B*b + G) = R
-
-b.2) -E*b + G*exp(B*b + H) = D
-
-These form have exponents that must be converted to logs.
-```
-
-```
-c) B*P**(C*b + G) - E*b = D
-
-`pow` type form, also needs to be converted to logs
-```
-We only need to simplify the problem into these forms and get the required values accordingly and the solution can thus be formed.
-
-taking, 
-       
-        log(x) + 2**x = 0
- 
-        this problem is of the form `a.3)` .
- 
-        it is in the standard form therefore
-
-        A = 0, B = 2, C = 1, D = 0, E = 1
-
-        substituting these values we get
-
-        x = 0 + 1/2(W(t))
-
-        t = 2*exp(0)  =>  t = 2
-
-        therefore, x = 1/2(W(2)) 
-
-Similarly many different varaints can be solved.
 
 **1.2) Exponential Equation Solvers**
 
@@ -242,7 +194,7 @@ ConditionSet(x, Eq(2**x - 32**(x + 1), 0), (-oo, oo))          # returns Conditi
 ```
 Like these there are other variants of exponential equations which `solveset` does not handles.
 
-**Execution**
+**Implementation**
 
 General approach to solve any exponential equation is:
 
@@ -264,7 +216,7 @@ General approach to solve any exponential equation is:
 
 **Step 3**: Finish solving the problem by isolating the variable. 
 
-**Implementation**
+taking, 
 
      `2**x - 32 = 0`
 
@@ -360,5 +312,144 @@ I tried to implement this is my [PR#12245](https://github.com/sympy/sympy/pull/1
 I tried to solve by replacing the `function` term `f(1)` by a `dummy` variable and then calling `_solveset` to solve as normal equations, and thus the problem could be solved.
 
 I would like to enhance this logic a bit more so that the flexibility of the `solveset` is retained.
+ 
+
+**Execution**
+
+Whatever issues are there, they are not solved unless properly executed and planned. Therefore to get a better result out of what I have proposed I divide my work into three phases.
+
+**Phase I**
+
+**1) Implementing transolve** During the first phase I will try to implement `transolve` which will be one of the major task during the whole period.
+ 
+- In depth study on how `_tsolve` is so powerful and then implementing `transolve` which will be as powerful as `_tsolve`
+but with folllowing enhancement, i.e 
+   
+    - the code will not be messy, rather the whole `transolve` will be smartly and efficiently coded.
+
+    - much more modular and extensible.
+
+Following is the pseudo code representation of `transolve`:
+
+```
+
+
+```
+
+**2) Implementing LambertW Functions** equations solvable by lambertW are an important part of `transolve`.
+
+At present `solveset` is unable to handle such type of equations but implementation of `transolve` will result in its implementation.
+
+`solve` greatly depends on `bivariate.py` module to solve such equations. `transolve` can also leverage the power of this module to implement `lambertW` functions.
+
+**Implementation**
+
+Basically there are three variants for equation `A + Bx + Clog(D + Ex) = 0`, namely
+
+```
+a.1) b**b = r, for r not {0, 1}
+
+a.2) b*(E*log(b) + D)**C = r
+
+a.3) C*log(E*b + D) + D*b = r
+
+They are already in the general form of logs.
+```
+
+```
+b.1) (E*b + D)*exp(B*b + G) = R
+
+b.2) -E*b + G*exp(B*b + H) = D
+
+These form have exponents that must be converted to logs.
+```
+
+```
+c) B*P**(C*b + G) - E*b = D
+
+`pow` type form, also needs to be converted to logs
+```
+We only need to simplify the problem into these forms and get the required values accordingly and the solution can thus be formed.
+
+taking, 
+       
+        log(x) + 2**x = 0
+ 
+        this problem is of the form `a.3)` .
+ 
+        it is in the standard form therefore
+
+        A = 0, B = 2, C = 1, D = 0, E = 1
+
+        substituting these values we get
+
+        x = 0 + 1/2(W(t))
+
+        t = 2*exp(0)  =>  t = 2
+
+        therefore, x = 1/2(W(2)) 
+
+Similarly many different variants can be solved.
+
+**3) Implementing Exponential solver**
+
+Another part while implementing `transolve` will be incorporating `exponential equation solver`. 
+
+At present some type of such equations are handled. Most of them are either partially handled or are not implemented(returns ConditionSet) as mentioned above. 
+
+I would like the basic math approach to solve such equations as I have mentioned above.
+
+A bit of the following code that justifies my approach(though a lot have to be done in the code). This is just an ad hoc  implementation, but could be the basis of future implementation. Will try to generalize it during the period. 
+
+```
+
+
+```
+
+**Phase 2**
+
+Phase 2 will start after `transolve` has been implemented
+
+**1)** First thing will be to complete all the leftovers of `Phase 1` so as to carry out smooth implementation of the things of `Phase 2`
+
+**2) Improving _solve_trig function** As mentioned above about the how flexible present `_solve_trig` is and what are the things that are to be done issues will be solved accordingly.
+
+I have discussion in the [issue#]() regarding `_solve_trig`, and I got the following deductions:
+
+   - Equations that can be converted to polynomial equations can be solved using the principle of `Rewriting and Decomposition(solve_decomposition)`. **@Kshitij10496** suggested that `solve_decomposition` should be used only when `transolve` is implemented so as to increase the coverage of equations solved by `solve_decompisiton` and `solveset` in turn.
+
+```
+solveset(sin(x)**2 + 1 - 2*sin(x),x )
+
+can be solved as replacing sin(x) = y
+
+therfore eq. reduced to -->  y**2 + 1 - 2*y
+```
+
+Therefore for such specific case of `trigonometric equation` we can have an internal call to `solve_decomposition` as the base case when `transolve` is unable to solve the given equation.
+
+   - Another thing will be to try to fix the problem of `simplifying trigonometric equations`. 
+
+     Discussion revealed that this issue is primarily due to the lack proper algorithm for unifying two ImageSet objects     such as 2*n*pi and 2*n*pi + pi. Previous year **@Shekharrajak** and **@Kshitij10496** tried to implement some heuristics(such as `genform`). During my work period I will try to figure out the necessary things that could solve this issue.
+
+3) After successfully implementing `transolve` and improving `solve_trig`, I can try to implement the newly created `nonlinsolve` to make it capable of handling `transcendental and trigonometric system of equations`. 
+
+At present due to lack of capability of `solveset` handling such equations `nonlinsolve` is unable to solve such system of equations.
+
+**Phase 3** 
+
+- This phase would be the one in which I will try to finish off my tasks that are pending. Like, this would include `implementing symbolic functions`
+
+- Also try to solve issues and minor bugs that were raise during `Phase 1` and `Phase 2` implmentation.
+
+
+This would probably be the revision phase, that would require all the things done as per the requirements.
+
+**Timeline**
+
+**Post GSoC**
+
+**References**
+ 
  
 
