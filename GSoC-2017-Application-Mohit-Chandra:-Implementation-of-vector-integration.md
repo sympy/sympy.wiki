@@ -1,7 +1,7 @@
 # Index
 ***
 
-* ### [Personal Background](https://github.com/sympy/sympy/wiki/_new#personal-background)
+* ### [Personal Background](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#personal-background)
   * [Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#details)
   * [About Me](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#about-me)
   * [Platform Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#platform-details)
