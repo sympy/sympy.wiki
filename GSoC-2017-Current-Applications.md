@@ -5,4 +5,6 @@ Students, add links to your applications here.
 <!-- Please try to keep the proposals alphabetised by surname -->
 * [GSoC 2017 Application Shikhar Jaiswal: Improving SymEngine's Python Wrappers and SymPy-SymEngine Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-SymEngine's-Python-Wrappers-and-SymPy-SymEngine-Integration)
 
+* [GSoC 2017 Yathartha Anirudh Joshi Application: Solvers: Extending Solveset II](https://github.com/sympy/sympy/wiki/GSoC-2017-Yathartha-Anirudh-Joshi-Application:-Solvers:-Extending-Solveset-II)
+
 * [GSoC 2017 Application Mohit Chandra: Implementation of vector integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration)
