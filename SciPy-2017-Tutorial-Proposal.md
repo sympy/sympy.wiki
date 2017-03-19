@@ -9,7 +9,7 @@
 
 ## Title
 
-### Symbolic Compution with Python using SymPy
+### Symbolic Computation with Python using SymPy
 
 ## Tutorial Topic 
 SymPy
