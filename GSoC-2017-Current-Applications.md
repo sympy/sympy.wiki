@@ -12,3 +12,5 @@ Students, add links to your applications here.
 * [GSoC 2017 Application Mohit Chandra: Implementation of vector integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration)
 
 * [GSoC 2017 Application Gaurav Dhingra: Risch algorithm for symbolic integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration)
+
+* [GSoC 2017 Application Shikhar: Improve Limits and Series Expansion in Sympy](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar%3A-Improve-Limits-and-Series-Expansion-in-Sympy)
