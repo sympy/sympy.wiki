@@ -68,7 +68,7 @@ I stumbled upon SymPy while searching for Mathematics related projects on GitHub
 ----------
 In the field of Compiler Theory, common subexpression elimination(CSE) is an optimization technique that searches for identical expressions(i.e. evaluates to the same value) within a larger one and analyzes if total evaluation time is decreased when those identical expressions are replaced by a single variable.
 
-From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend to pre-process the input expression and pass on a new optimized one to the solver layer. This in turn , saves computation time [3](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)
+From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend to pre-process the input expression and pass on a new optimized one to the solver layer. This in turn , saves computation time [[3](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)]
 
 
 ### Definitions and Keywords :
@@ -81,12 +81,12 @@ From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend
  - **Co-Kernel** - The cube utilized to obtain a kernel is a co-kernel. In the above example `c = x**4*y**2` is the co-kernel.
 ### The Project Idea :
 ----------------
-My propsal is to implement an efficient algorithm to perform CSE on an input expression. The data structures and workflow is detailed here : [1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
+My propsal is to implement an efficient algorithm to perform CSE on an input expression. The data structures and workflow is detailed here : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
 ### Importance of the Project :
 -----------
 As mentioned earlier, a robust CSE saves computation time by pre-processing expressions thereby making it easier for the solver layer. For a CAS, expressions can be interpreted as polynomials.For example, `(sqrt(sin(a)) - 3)(sin(a) + 4)` can be expressed as a polynomial : `(t - 3)(t**2 + 4)` with `t = sqrt(sin(a))`
 
-Since continuous functions can be approximated by polynomials to a desired degree of accuracy , such polynomials are used as a replacement in many applications.Look at the `Introduction` in : [1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
+Since continuous functions can be approximated by polynomials to a desired degree of accuracy , such polynomials are used as a replacement in many applications.Look at the `Introduction` in : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
 
 The current CSE implementation in SymPy is lacking.Consider the following examples :
 ```
@@ -132,7 +132,7 @@ Optimized:
 Multiplications -> 4
 Additions/Subtractions -> 3
 ```
-As mentioned here [2](https://github.com/sympy/sympy/wiki/Code-Generation-Notes), SymPy's current CSE method is used in many open source projects and as such would greatly benefit if the algorithm is improved.
+As mentioned here [[2](https://github.com/sympy/sympy/wiki/Code-Generation-Notes)], SymPy's current CSE method is used in many open source projects and as such would greatly benefit if the algorithm is improved.
 
 ### Design :
 ---------------------
@@ -211,7 +211,7 @@ The important data structures to be used in this project are :
 
 ### Implementation Details :
 -------------------------
-The pseudocode for the following algorithms can be found in the mentioned paper above[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
+The pseudocode for the following algorithms can be found in the mentioned paper above [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
 
 
  * **Kernelling Algorithm : Generate set of kernels and corresponding co-kernels.**
