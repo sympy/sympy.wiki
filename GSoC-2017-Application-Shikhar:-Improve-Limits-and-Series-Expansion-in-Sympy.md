@@ -2,7 +2,7 @@
 
 Note: This is just a rough outline of my proposal.
 
-These is the work I wish to make to `Limits and Series Expansion` module.
+This is the work I wish to do in `Limits and Series Expansion` module.
 I would be adding the intricacies soon.
 
 **Series:**
