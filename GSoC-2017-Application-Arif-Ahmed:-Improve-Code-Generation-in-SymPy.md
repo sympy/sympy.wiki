@@ -233,14 +233,14 @@ The pseudocode for the following algorithms can be found in the mentioned paper 
 
  * **Condense Algorithm : Single-Cube decomposition.**
                         
-       This is done after the Distill algorithm. In a CIM, single-term common subexpressions appear as rectangles
+      This is done after the Distill algorithm. In a CIM, single-term common subexpressions appear as rectangles
                         where the rectangle entries are non-zero integers.
                         
-       The CIM is updated by subtracting the extracted cube from all rows in the CIM in which it is contained.This 
+      The CIM is updated by subtracting the extracted cube from all rows in the CIM in which it is contained.This 
                         basically extracts the best prime rectangle as decided by the value function described earlier. When no more 
                         favourable rectangles exist the algorithm is done.
                         
-       After this, a new literal(symbol) is added with the extracted value(this value corresponds to the prime rectangle)
+      After this, a new literal(symbol) is added with the extracted value(this value corresponds to the prime rectangle)
                         to the existing literal set.
 
 #### Phase I : Implementing a robust CSE
