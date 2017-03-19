@@ -21,7 +21,7 @@ I am 3rd year undergraduate pursuing Bachelor of Technology in **Computer Scienc
 
 ## Programming Details
 
-I work on **Ubuntu 16.04** and **Windows** operating system with _Sublime Text 3_ as my primary editor. It's been about two year since I started competitive coding. I began coding with C++ and C. I like these languages because of their simplicity and also because I had C++ in my intermediate. Implementation of what we think becomes an easy task in C/C++. I am comfortable with STL and algorithms. I have also coded in Java and soon I switched over to Python. The reason I liked and chose Python was because of its flexibility and simplicity.
+I work on **Ubuntu 16.04** and **Windows** operating system with _Sublime Text 3_ as my primary editor. It's been about more than two year since I started competitive coding. I began coding with C++ and C. I like these languages because of their simplicity and also because I had C++ in my intermediate. Implementation of what we think becomes an easy task in C/C++. I am comfortable with STL and algorithms. I have also coded in Java and soon I switched over to Python. The reason I liked and chose Python was because of its flexibility and simplicity.
 
 I am also familiar with the web development stuff: HTML, CSS, MySQL, PHP, JavaScript and more. I was also given a project to develop a restaurant web application while I was intern at ColoreCow during my summer break previous year.
 
@@ -115,7 +115,7 @@ And the most important case "We don't Know"
 Consequently this `solveset` module was created to fix all such issues and make it more powerful than `solve`.
 For the past 3 years `solveset` is under development of becoming at least as powerful as `solve`.
 In GSoC 2016 **@Shekharrajak** and **@kshitij10496** did a lot of enhancement in `solveset` module, but still many of the things are left and I want to start from where they have left.
-My main are of concern would be:
+My main area of concern would be:
 
 - **Transcendental Equation solver**: solve uses _tsolve and bivariate.py to handle transcendental equation. _tsolve does a very good job in solving a large space of transcendental equations. The problem lies in the fact that it's codebase is very messy and not extensible. Also, adding a Set output interface to _tsolve is quite complicated. Hence, it's very important to write a more modular and extensible transcendental equation solver. We encourage you to leverage the power of bivariate module to implement the new transolve.
 
@@ -183,6 +183,8 @@ Solving,
 
 ![](https://latex.codecogs.com/gif.latex?f%28z%29%20%3D%20y),  where ![](https://latex.codecogs.com/gif.latex?y%20%3D%20ze%5E%7Bz%7D)
 
+![](https://latex.codecogs.com/gif.latex?z%20%3D%20f%5E%7B-1%7D%28y%29)
+
 ![](https://latex.codecogs.com/gif.latex?z%20%3D%20W%28y%29),  where `W` is the Lambert function.
 
 In general and simpler terms, any equation that can be written in the form 
@@ -220,43 +222,9 @@ ConditionSet(x, Eq(2**x - 32**(x + 1), 0), (-oo, oo))          # returns Conditi
 
 ```
 
-**Reason** for partial handling is that `solveset` solve exponents just by converting to `logs` there is no simplification thereafter. 
+**Reason** for partial handling is that `solveset` solve exponents just by converting to `logs` and calling the `_invert` there is no simplification thereafter. 
 
 Like these there are other variants of exponential equations which `solveset` does not handles.
-
-**Implementation**
-
-General approach to solve any exponential equation is:
-
-**Step 1**: Determine whether the equation can be written using the same base.
-
-**Step 2**: If so, rewrite the problem using the same base.
-
-**Step 3**: Use properties of exponents to simplify the problem.
-
-**Step 4**: Once the bases are the same, drop the bases and set the exponents equal to each other. 
-
-**Step 5**: Finish solving the problem by isolating the variable. 
- 
- if the equation cannot be written using same base proceed as:
-
-**Step 1**: Take the common logarithm or natural logarithm of each side.
- 
-**Step 2**: Use the properties of logarithms to rewrite the problem. Specifically, ![](https://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20log_%7Ba%7Dx%5E%7By%7D%20%3D%20ylog_%7Ba%7Dx)
-
-**Step 3**: Finish solving the problem by isolating the variable. 
-
-taking, 
-
-     `2**x - 32 = 0`
-
-**Step 1**: It can be written using same base.
-
-**Step 2**: 2**x = 32
-        
-**Step 3**:  2^x = 2^5 
-
-**Step 4**:  x = 5      [since bases are same]
 
 **1.3) Trignometric Equation Solver**
 
@@ -317,6 +285,18 @@ Previous year @Shekharrajak tried to improve `_solve_trig`, [PR##10733](https://
 
 I summarised all the problems and created an issue for the discussion purpose so as to get the best way to fix them [issue##12340](https://github.com/sympy/sympy/issues/12340).
 
+**1.4) Logarithmic solver**
+
+`solveset` is unable to handle complex `logarithmic problems` . This needs to be implemented as part of `transolve` .
+
+Previously **kshitij10496** tried to implement the `log solver` in his [PR#11540](https://github.com/sympy/sympy/pull/11540) but still it need a lot of work to be done.
+
+```
+>>> solveset(log(x-3) + log(x-2) - log(2*x + 24),x)
+ConditionSet(x, Eq(log(x - 3) + log(x - 2) - log(2*(x + 12)), 0), Complexes((-oo, oo) x (-oo, oo), False))
+
+``` 
+
 **2)  Handling symbolic functions**
 
 `solveset` is not able to handle `symbolic functions`, i.e. if functions are specified as variables, whereas `solve` does.
@@ -361,10 +341,6 @@ but with folllowing enhancement, i.e
 
 Following is the pseudo code representation of `transolve`:
 
-```
-
-
-```
 
 **2) Implementing LambertW Functions** equations solvable by lambertW are an important part of `transolve`.
 
@@ -427,7 +403,31 @@ Another part while implementing `transolve` will be incorporating `exponential e
 
 At present some type of such equations are handled. Most of them are either partially handled or are not implemented(returns ConditionSet) as mentioned above. 
 
-I would like the basic math approach to solve such equations as I have mentioned above.
+Though already `solve` has implemented `exponential equation solver` and handling is done pretty well, such equations are handled by `_tsolve` and `solve_lambert` of `bivariate.py`, and we can implement it in similar fashion in `solveset`as well but I thought of implementing it in a much basic way, so that dependency on `bivarite.py` gets reduced and `transolve` handles it independently.
+
+I would like the basic math approach to solve such equations as I have mentioned above. 
+
+**Implementation**
+
+General approach to solve any exponential equation is:
+
+**Step 1**: Determine whether the equation can be written using the same base.
+
+**Step 2**: If so, rewrite the problem using the same base.
+
+**Step 3**: Use properties of exponents to simplify the problem.
+
+**Step 4**: Once the bases are the same, drop the bases and set the exponents equal to each other. 
+
+**Step 5**: Finish solving the problem by isolating the variable. 
+ 
+ _if the equation cannot be written using same base proceed as_:
+
+**Step 1**: Take the common logarithm or natural logarithm of each side.
+ 
+**Step 2**: Use the properties of logarithms to rewrite the problem. Specifically, ![](https://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20log_%7Ba%7Dx%5E%7By%7D%20%3D%20ylog_%7Ba%7Dx)
+
+**Step 3**: Finish solving the problem by isolating the variable. 
 
 A bit of the following code that justifies my approach(though a lot have to be done in the code). This is just an ad hoc  implementation that solves only cases having same bases, but could be the basis of future implementation. Will try to generalize it during the period. 
 
@@ -505,7 +505,7 @@ Phase 2 will start after `transolve` has been implemented
 
 **2) Improving _solve_trig function** As mentioned above about the how flexible present `_solve_trig` is and what are the things that are to be done issues will be solved accordingly.
 
-I have discussion in the [issue#]() regarding `_solve_trig`, and I got the following deductions:
+I have discussion in the [issue#12340](https://github.com/sympy/sympy/issues/12340) regarding `_solve_trig`, and I got the following deductions:
 
    - Equations that can be converted to polynomial equations can be solved using the principle of `Rewriting and Decomposition(solve_decomposition)`. **@Kshitij10496** suggested that `solve_decomposition` should be used only when `transolve` is implemented so as to increase the coverage of equations solved by `solve_decompisiton` and `solveset` in turn.
 
@@ -566,7 +566,7 @@ This project will definitely extend the functionality of `solveset` and might ta
 
 - Improvement in `_solve_trig` starts.
 
-- Analyzing how `solve` solves and discussing with mentors at arriving at a plan. 
+- Analyzing how `solve` solves and discussing with mentors and arriving at a plan. 
 
 **Week 7,8(July 11 - July 24)**
 
