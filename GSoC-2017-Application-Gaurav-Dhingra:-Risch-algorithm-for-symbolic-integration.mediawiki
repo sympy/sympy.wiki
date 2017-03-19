@@ -1,0 +1,35 @@
+= About Me =
+
+== Name and Contact info ==
+
+Name: Gaurav Dhingra
+
+University: [http://www.iitr.ac.in Indian Institute of Technology Roorkee]
+
+Email: gauravdhingra.gxyd@gmail.com
+
+GitHub user name: [https://github.com/gxyd gxyd]
+
+IRC Handle: gxyd [at] freenode.net
+
+Blog: https://gxyd.github.io
+
+Time Zone: IST (UTC +5:30)
+
+== Personal Background ==
+
+= Contributions to SymPy =
+
+= The Project =
+
+== The Problem and motivation ==
+
+== Implementation Details ==
+
+== Proposed Timeline ==
+
+== How do I fit in? ==
+
+== Notes ==
+
+= Relevant Discussions and References =
