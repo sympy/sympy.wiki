@@ -43,6 +43,11 @@ Ondřej is the original author of SymPy, that he started in 2007. He earned his 
 Aaron is the lead developer of SymPy. He works with Anthony Scopatz at ERGS. He used to work at Continuum Analytics on Anaconda and the conda package manager. He has co-taught tutorials on SymPy as previous SciPy conferences (2011, 2013, 2014 and 2016).
 
 
+### Gaurav Dhingra
+
+Gaurav is a SymPy developer and a student of IIT Roorkee. He worked on Computational Group Theory as a part of his Google Summer of Code project with SymPy in 2016. Gaurav also assisted with the SymPy workshop in his college. He is interested in idea of free knowledge and often edits and creates new wikipedia articles.
+
+
 ### Links to previous tutorials/talks
 * SymPy Tutorial | SciPy 2016: https://www.youtube.com/watch?v=AqnpuGbM6-Q
 * SymPy Tutorial | SciPy 2014: https://www.youtube.com/watch?v=Lgp442bibDM
