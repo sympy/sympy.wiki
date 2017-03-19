@@ -21,7 +21,7 @@ I am 3rd year undergraduate pursuing Bachelor of Technology in **Computer Scienc
 
 ## Programming Details
 
-I work on **Ubuntu 16.04** and **Windows** operating system with _Sublime Text 3_ as my primary editor. It's been about one and a half year since I started competitive coding. I began coding with C++ and C. I like these languages because of their simplicity and also because I had C++ in my intermediate. Implementation of what we think becomes an easy task in C/C++. I am comfortable with STL and algorithms. I have also coded in Java and soon I switched over to Python. The reason I liked and chose Python was because of its flexibility and simplicity.
+I work on **Ubuntu 16.04** and **Windows** operating system with _Sublime Text 3_ as my primary editor. It's been about two year since I started competitive coding. I began coding with C++ and C. I like these languages because of their simplicity and also because I had C++ in my intermediate. Implementation of what we think becomes an easy task in C/C++. I am comfortable with STL and algorithms. I have also coded in Java and soon I switched over to Python. The reason I liked and chose Python was because of its flexibility and simplicity.
 
 I am also familiar with the web development stuff: HTML, CSS, MySQL, PHP, JavaScript and more. I was also given a project to develop a restaurant web application while I was intern at ColoreCow during my summer break previous year.
 
@@ -41,6 +41,14 @@ The most interesting feature of Sympy that I found was the `solvers` module. It 
 
 - **(unmerged)** [PR #12147](https://github.com/sympy/sympy/pull/12147) it is in reference to [issue #12146](https://github.com/sympy/sympy/issues/12146) that added a bit more functionality in check_assumptions function.
 
+```
+>>> check_assumptions(-5, integer=False, positive=True)
+False                  # At present
+
+>>> check_assumptions(-5, True, integer=False, positive=True)
+(False, ('integer', 'positive'))           # After this PR.
+```
+
 - **(unmerged)** [PR #12224](https://github.com/sympy/sympy/pull/12224) it was in reference to [issue #12217](https://github.com/sympy/sympy/issues/12217) that pointed out a bug in solveset.
 
 - **(merged)** [PR #12311](https://github.com/sympy/sympy/pull/12311) this PR just fixes a typo error in bivariate.py module.
@@ -48,7 +56,7 @@ The most interesting feature of Sympy that I found was the `solvers` module. It 
 - **(unmerged)** [PR #12245](https://github.com/sympy/sympy/pull/12245) it was i reference to [issue #12239](https://github.com/sympy/sympy/issues/12239) that required solveset to support symbolic functions.
 
 ```
-#real domain
+# real domain
 >>> solveset(f(1)**2 - 1, f(1), S.Reals)
 {-1, 1}
 
@@ -58,13 +66,27 @@ The most interesting feature of Sympy that I found was the `solvers` module. It 
 {-I, I}
 ```
 
-## issues/bugs reported
+## Issues/bugs reported
 
 - [Issue #12146](https://github.com/sympy/sympy/issues/12146): this issue was created to add more functionality to check_assumption function. (PR #12147](https://github.com/sympy/sympy/pull/12147) was created in its reference.
 
-- [Issue #12217](https://github.com/sympy/sympy/issues/12217) this was created to report a issue that solveset does'nt solve for a constant number like solve does. The discussion resulted that `solveset` should be made to solve only for symbols. Also it resulted in a bug that `solveset` should raise `ValueError` when a constant is specified as symbol rather than an `EmptySet` which resulted in [PR #12224](https://github.com/sympy/sympy/pulls/12224)
+- [Issue #12217](https://github.com/sympy/sympy/issues/12217) this was created to report a issue that solveset does'nt solve for a constant number like solve does. The discussion resulted that `solveset` should be made to solve only for symbols. Also it resulted in a bug that `solveset` should raise `ValueError` when a constant is specified as symbol rather than an `EmptySet` which resulted in [PR #12224](https://github.com/sympy/sympy/pulls/12224). 
+
+I have tried to implement but few test cases are not handled. I am trying to make it possible to handle all test cases.
+
+```
+>>> solveset(sqrt(2) - 1, 1)
+EmptySet()      # At present
+
+>>> solveset(sqrt(2) - 1, 1)
+# raise ValueError  (After implementation)
+```
 
 - [Issue #12243](https://github.com/sympy/sympy/issues/12243) this is a discussion for the issue of `solveset` to implement `transcendental equation solver`. Previous year **kshitij10496** created [PR #11540](https://github.com/sympy/sympy/pull/11540) that raised similar points.
+
+- [Issue#12340](https://github.com/sympy/sympy/issues/12340) a discussion rather than an issue that would help me understand what work has been done so far to implement `trigonometric equation solver`  and would also help me in implementing it.
+
+- Even raised a question in [stackoverflow](http://stackoverflow.com/questions/41860294/what-does-s-signify-in-sympy), that resulted in the documentation of `Singleton`. Here's the [PR](https://github.com/sympy/sympy/pull/12105)
 
 ## The Project
 
@@ -72,6 +94,7 @@ The most interesting feature of Sympy that I found was the `solvers` module. It 
 
 Solving any type of equations is one of the most essential and powerful feature of any Computer Algebra System.
 For Sympy it is **Solvers**. Previously solver used `solve` for solving any type of equations. No doubt `solve` does the work pretty amazingly but it has few issues. Few of the major issues are:
+
 1) It doesn't have a consistent output for various types of solutions It needs to return a lot of types of solutions consistently:
 
    - single solution : x == 1
@@ -106,6 +129,10 @@ My main are of concern would be:
 [PR #12245](https://github.com/sympy/sympy/pull/12245). I hope to implement it in much nicer way so as to maintain the flexibility of `solveset`.
 
 ## The Plan
+
+Basically my intentions would be to make `solveset` at least as powerful as `solve` and closing [#10006](https://github.com/sympy/sympy/issues/10006).
+
+I will also focus on implementing [#11540](https://github.com/sympy/sympy/pull/11540) and [#9774](https://github.com/sympy/sympy/pull/9774).
 
 ### 1) Transcendental Equation Solver(implementing transolve)
 
@@ -174,7 +201,7 @@ where,  ![](https://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20t%20%3D%20%5C
 
 At present `solveset` is not able to handle exponential equations.Some type of equations are partially handled. 
 
-**DEF**: In simpler words
+**Def**: In simpler words
 
 _Exponential equations_ are the ones in which variables occur in the exponent.
 
@@ -192,6 +219,9 @@ ConditionSet(x, Eq(2**x - 32**(x + 1), 0), (-oo, oo))          # returns Conditi
 {-5/4}                    # should return after implementation 
 
 ```
+
+**Reason** for partial handling is that `solveset` solve exponents just by converting to `logs` there is no simplification thereafter. 
+
 Like these there are other variants of exponential equations which `solveset` does not handles.
 
 **Implementation**
@@ -314,11 +344,11 @@ I tried to solve by replacing the `function` term `f(1)` by a `dummy` variable a
 I would like to enhance this logic a bit more so that the flexibility of the `solveset` is retained.
  
 
-**Execution**
+## Execution
 
 Whatever issues are there, they are not solved unless properly executed and planned. Therefore to get a better result out of what I have proposed I divide my work into three phases.
 
-**Phase I**
+### Phase I
 
 **1) Implementing transolve** During the first phase I will try to implement `transolve` which will be one of the major task during the whole period.
  
@@ -467,7 +497,7 @@ def expo_eq(f, symbol, domain=S.Reals):
 
 ```
 
-**Phase 2**
+### Phase 2
 
 Phase 2 will start after `transolve` has been implemented
 
@@ -497,20 +527,103 @@ Therefore for such specific case of `trigonometric equation` we can have an inte
 
 At present due to lack of capability of `solveset` handling such equations `nonlinsolve` is unable to solve such system of equations.
 
-**Phase 3** 
+### Phase 3 
 
 - This phase would be the one in which I will try to finish off my tasks that are pending. Like, this would include `implementing symbolic functions`
 
-- Also try to solve issues and minor bugs that were raise during `Phase 1` and `Phase 2` implmentation.
+- Also try to solve issues and minor bugs that were raise during `Phase 1` and `Phase 2` implementation.
 
 
 This would probably be the revision phase, that would require all the things done as per the requirements.
 
-**Timeline**
+## Timeline
 
-**Post GSoC**
+This project will definitely extend the functionality of `solveset` and might take more time, but I am confident and I assure that I will devote all my time in this project and try to finish what I proposed. I will be having my semester exams till end of May(tentative), but even during this time I will try to give 2-3 hours daily and thereafter I will devote all of my time(about 50 hrs a week or even more). College will be started in August and not enough work happens during the first month so I can work with full devotion.
 
-**References**
+**Community Bonding Period(May 5 - 30, 2017)(exam time)**
+
+- In this period I will have a deep understanding of the `solvers` and other related module and also plan how to implement what I have proposed.
+
+- Also I will have discussions and meetings with the mentors and we will come up with the efficient way.
+
+**Week 1,2,3(May 30 - June 19)**
  
+- Implementing `transolve` on the basis of the discussions.
+
+- Incorporating `LambertW function` using the powerful `bivariate.py` .
+
+- Also incorporating `exponential equation solver` as part of the transolve.
+
+**Week 4,5(June 20 - July 3)**
+
+- Writing test cases.
+
+- Implementing what has been left during first three weeks.
+
+- Fixing bugs and issues that may have raised during previous implementation.
+
+**Week 6(July 4 - July 10)**
+
+- Improvement in `_solve_trig` starts.
+
+- Analyzing how `solve` solves and discussing with mentors at arriving at a plan. 
+
+**Week 7,8(July 11 - July 24)**
+
+- Implementing a specific case of trigonometric equations as a base case using `solve_decomposition`.
+
+- Adding test cases and minor bug fixes.
+
+**Week 9,10,11(July 25 - Aug 14)**
+
+- Implementing `trigonometric equation solver`.
+
+- Simplified general form solution of trigonometric equations.
+
+- Implementing set algorithms and building set infrastructure to arrive at above point.
+
+- Writing tests and fixing minor bugs/isssues.
+
+**Week 12,13(Aug 15 - Aug 29)**
+
+- Finishing above work if it is remaining.
+
+- Implementing other functionalities that were previously raised like `implementing symbolic function`. 
+
+- Replace all internal calls from `solve` to `solveset`.
+
+- Analyzing what all things that can be to improve `transolve` to make it more better.
+
+### Any Commitments/Plans(during GSoC)
+
+- I don't have any specific commitments for the summer, therefore I can devote my whole time.
+
+- I will be writing blogs of what all discussions have taken place and also what and how I have implemented.
+
+- I will only have my exams during the Community Bonding Period, therefore I will spend a bit less of my time but as soon as they get over I will give all of my time(will also try to compensate the time lost due to exams).   
  
+### Post GSoC
+
+- If there are things that are left unimplemented I will try to complete post GSoC and even I will also continue my contributions to `sympy` and help the new contributors.
+
+- As I mentioned I started coding with `C++`, I will also try to contribute to `SymEngine`. 
+
+- Being a Computer Science undergraduate I would love if Sympy supported `Graph Theory` , there are many [Computer Algebra Systems](https://en.wikipedia.org/wiki/List_of_computer_algebra_systems) that support GT. If got chance I would like to implement it( will definitely try).
+
+## References
+
+- Shekhar Prasasd Rajak [GSoC Application](https://github.com/sympy/sympy/wiki/GSoC-2016-Shekhar-Prasad-Rajak-Application%3A-Solvers%3A-Completing-Solveset)
+
+- Amit Kumar's [GSoC Application](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-AMiT-Kumar--Solvers-:-Extending-Solveset)
+
+- Discussion on [stackexchange](http://math.stackexchange.com/questions/2171090/equations-solvable-by-lambertw)
+on lambertW function
+
+- [Wiki resource](https://en.wikipedia.org/wiki/Lambert_W_function) for lambertW function.
+
+- [Discussion](https://github.com/sympy/sympy/issues/12340) on implementing trigonometric equation solver.
+
+- [Discussion](https://github.com/sympy/sympy/issues/12243) on implementing transcendental equation solver.
+ 
+- [Shekhar's Blog](http://s-hacker.info/)
 
