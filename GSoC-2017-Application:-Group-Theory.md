@@ -25,7 +25,10 @@ I only started using git fully 2 months ago but I've pretty much got the hang of
 
 # Patch Requirement
 
-to be added shortly
+*Merged* #12150
+*Merged* #12222
+*Open* #12329 (ready to merge)
+*Open* #12264 (probably ready to merge)
 
 # Project
 
