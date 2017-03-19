@@ -23,9 +23,9 @@ I code on Ubuntu 16.04 and use gedit as my editor (there's no particular reason 
 
 I only started using git fully 2 months ago but I've pretty much got the hang of it now.
 
-# Contributions to SymPy
+# Patch Requirement
 
-<to be added shortly>
+to be added shortly
 
 # Project
 
@@ -37,7 +37,7 @@ There have been two Group Theory GSoC projects in previous years and a lot of im
 
 When this is done, it would make sense to give groups the attribute `.parent` - this could make `.is_subgroup()` a bit more efficient. Currently, `.is_subgroup()` is only available for PermutationGroups. With the introduction of the `.parent` attribute, it can be added for FpGroups as well, albeit with limited functionality. The latter can be later extended with homomorphisms.
 
-<sample output>
+sample output
 
 Once this is done, it remains to go through the functions that take a list of generators for a subgroup as an argument and add the possibility of passing group objects.
 
@@ -61,7 +61,7 @@ GAP also has a function called NewtonInfinityCriterion which sometimes succeeds 
 
 Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. 
 
-<sample output>
+sample output
 
 When this is in place, I can implement isomorphisms of finite FpGroups to PermutationGroups based on coset enumeration.
 
