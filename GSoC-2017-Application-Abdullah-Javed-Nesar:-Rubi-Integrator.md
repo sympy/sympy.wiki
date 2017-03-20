@@ -247,7 +247,7 @@ A list of pattern could be provided:
 >>> match(f(x), [f(wn1), wn2(wn1)])
 {matched: 0, wn1: x}                            # {wn1: x, wn2: f(x)} has lesser priority
 >>> match(g(x), [f(wn1), wn2(wn1)])
-{wn1: x, wn2: g(x)}
+{matched: 1, wn1: x, wn2: g(x)}
 ```
 
 ### Or conditions
