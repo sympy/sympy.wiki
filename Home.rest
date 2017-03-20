@@ -101,6 +101,16 @@ Projects / Ideas
 
 Google Summer of Code
 =====================
+GSoC 2017
+---------
+
+For Students:
+
+* [[GSoC 2017 Student Instructions]] -- How to get started with an application.
+* [[GSoC 2017 Ideas]] -- Ideas for Google Summer of Code projects
+* [[GSoC 2017 Application Template]] -- The template for student applications for Google Summer of Code
+* [[GSoC 2017 Current Applications]] -- A list of active proposals. Link your GSoC 2017 Project Proposal here
+
 
 GSoC 2016
 ---------
