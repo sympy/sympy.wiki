@@ -16,3 +16,5 @@ Students, add links to your applications here.
 * [GSoC 2017 Application Shikhar: Improve Limits and Series Expansion in Sympy](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar%3A-Improve-Limits-and-Series-Expansion-in-Sympy)
 
 * [GSoC 2017 Application Valeriia Gladkova: Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Application:-Group-Theory)
+
+* [GSoC 2017 Application Bhavishya : Efficient Equation of Motion Generation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bhavishya-:-Efficient-Equation-of-Motion-Generation)
