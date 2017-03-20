@@ -9,10 +9,19 @@
   * [Platform Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#platform-details)
   * [Contributions & Issues Raised](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#contributions--issues-raised)
 
+
 * ### [Project Overview](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#project-overview-1)
   * [Problem & Motivation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#problem--motivation)
   * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#discussions)
   * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#how-do-i-fit-in)
+
+
+* ### Implementation
+  * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
+  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
+    * [Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
+  * Surface Area calculation using Green's Theorem
 
 ***
 # Personal Background
@@ -93,5 +102,68 @@ I was recommended the following reading material by Alan Brombosky:
 
 In addition to this, I also followed the book "Vector Calculus" by Susan Jane Colley for a better understanding of concepts. I am also quite comfortable with python and have worked on many projects with coding language as python with different libraries.
 
- 
+***
 
+# Implementation
+***
+
+## Approach
+
+My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into five submodules.
+The five submodules are:
+1. Line integrals.
+2. Surface Area calculation module
+3. Surface Integrals.
+4. Stokes and Gauss Theorem related module.
+5. Module on conservative fields.
+
+Each submodule would be developed using the evolutionary model with unit testing.
+
+## Line integration
+
+### Theory
+
+In this submodule, I would be implementing line integration. I plan to further subdivide line integration into two parts:
+* Scalar Line Integration.
+* Vector Line Integration.
+  
+I have done this because of the different field inputs as well as different orientation properties of the both integrations. 
+```
+For Example:   1.f(x,y,z) = 3*R.x - R.y + R.z [Case of Scalar line integration]
+               2.f(x,y,z) = 3*R.x*R.i - R.y*R.j + R.z*R.k [Case of Vector line integration]
+ 
+where R = CoordSysCartesian('R') (according to sympy conventions)
+```
+Also due to different orientation properties shown by the above two integrals, it is best to keep them separate.
+
+### Functional Implementation
+
+I aim to apply this submodule in **vector/functions.py** as a functions.
+
+```
+def Line_integral(field , param_coor , params , bound_up , bound_low , str_type):
+```
+Here, **field**: The field (which can be scalar or vector) , **params**: Parametric symbol ,  **param_coor**: Parametric Coordinates in terms of "params" (tuple of 3) , **bound_up**: Upper bound of "params" , **bound_low**: Lower bound of "params" , **str_type**: String which defines the type (i.e either 'scalar' or 'vector').
+
+**pseudocode**
+```
+if field is not valid:
+  raise error
+else:
+  if str_type=='scalar':
+    evaluate scalar line integral
+  else:
+    evaluate vector line integral
+```
+
+**working**
+
+```
+>>>R = CoordSysCartesian('R')
+>>>Line_integral(3*R.x - R.y + R.z,(sin(t),cos(t),0),0,pi,'scalar')
+6
+```
+
+
+
+ 
