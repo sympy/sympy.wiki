@@ -17,7 +17,7 @@ I was born and raised in Russia but about 3 years ago I came to the UK to study.
 
 ## Programming background
 
-I started programming about 5 years ago when I was introduced to Pascal at school. I used it for writing some simple tools for code-breaking (frequency analysis, a basic substitution routine, Vigenere cipher encoder/decoder, etc.). Then I discovered Project Euler (https://projecteuler.net/about) which provided me with fun programming puzzles that appealed to my mathematical side as well. By this point I had also learnt Octave and a bit of C. Not having any programming-related courses as part of my degree, I read Computer Science lecture notes in my free time, e.g. I learnt Haskell (which I think is a really cool language) alongside CS undergrads. Additionally, I can now program in Java and Python. I've never formally learnt either of them: I picked up Java while reading the source code for a friend's coding project and tinkering with it, and Python while helping another friend to find and resolve a bug in their code. Until this summer I hadn't really worked on any big projects of my own, so I thought it was time to change that and started writing a Java app that created a bunch of particles on the screen with arbitrary velocities and let them collide around. I don't have much time to work on it so it's still very raw but there are quite a features that I'd like to implement for it when I have time.
+I started programming about 5 years ago when I was introduced to Pascal at school. I used it for writing some simple tools for code-breaking (frequency analysis, a basic substitution routine, Vigenere cipher encoder/decoder, etc.). Then I discovered Project Euler (https://projecteuler.net/about) which provided me with fun programming puzzles that appealed to my mathematical side as well. By this point I had also learnt Octave and a bit of C. Not having any programming-related courses as part of my degree, I read Computer Science lecture notes in my free time, e.g. I learnt Haskell (which I think is a really cool language) alongside CS undergrads. Additionally, I can now program in Java and Python. I've never formally learnt either of them: I picked up Java while reading the source code for a friend's coding project and tinkering with it, and Python while helping another friend to find and resolve a bug in their code. Until this summer I hadn't really worked on any big projects of my own, so I thought it was time to change that and started writing a Java app that created a bunch of particles on the screen with arbitrary velocities and let them collide around. I don't have much time to work on it so it's still very raw but there are quite a few features that I'd like to implement for it when I have time.
 
 I code on Ubuntu 16.04 and use gedit as my editor (there's no particular reason for it: I started with it a while ago and it worked well so far). My experience with Python is somewhat limited but I have full confidence in using it because it has a very intuitive syntax. I used to find it a bit annoying that it was so fussy about indentations but now I think enforcing good-looking programming layout is ultimately a good thing. A lot of people mention how list comprehensions are a cool feature and I definitely agree. I first came across list comprehensions  in Haskell and I was delighted to find them in Python too. 
 
@@ -40,7 +40,7 @@ There have been two Group Theory GSoC projects in previous years and a lot of im
 
 When this is done, it would make sense to give groups the attribute `.parent` - this could make `.is_subgroup()` a bit more efficient. Currently, `.is_subgroup()` is only available for PermutationGroups. With the introduction of the `.parent` attribute, it can be added for FpGroups as well, albeit with limited functionality. The latter can be later extended with homomorphisms.
 
-sample output
+sample output to be added
 
 Once this is done, it remains to go through the functions that take a list of generators for a subgroup as an argument and add the possibility of passing group objects.
 
@@ -52,9 +52,9 @@ Additionally, Sylow subgroups could be of interest to a group theorist and they 
 
 ## Infinite groups handling
 
-Infinite groups are largely a problem. A number of methods for FpGroups depend on coset enumeration which currently doesn't terminate if an infinite group is passed to it. This could be resolved by specifying a maximum table size to allow termination at least. The default number could be changed by the user when calling the function and an error could be raised if it is exceeded with the message "The index of the given subgroup could be infinite". But there is no guarantee that the index is actually infinite just because coset_enumeration takes a long time. There are a couple of techniques that could help determine if a group is infinite from the start to avoid wasting time as it is done in GAP. 
+Infinite groups are largely a problem. A number of methods for FpGroups depend on coset enumeration which currently doesn't terminate if an infinite group is passed to it. This could be resolved by specifying a maximum table size to allow termination at least. The default number could be changed by the user when calling the function and an error could be raised if it is exceeded with the message "The index of the given subgroup could be infinite". But there is no guarantee that the index is actually infinite just because `coset_enumeration` takes a long time. There are a couple of techniques that could help determine if a group is infinite from the start to avoid wasting time as it is done in GAP. 
 
-Firstly, one can consider `G/G'`, the quotient of G by its commutator. This is an abelian group and so the primary decomposition theorem for the integers apply to it, i.e. G/G' is isomorphic to Z^rxZ_r_1x...xZ_r_n where r_1, r_n are prime. If r =/= 0, the quotient is infinite and hence so is G (otherwise we don't learn anything about the finiteness of G). In Gap the coefficients r_1,..., r_n and r zeros are returned by a function called AbelianInvariants. I will implement this and it could be used with integers in the rings module and generalized to all rings. 
+Firstly, one can consider `G/G'`, the quotient of G by its commutator. This is an abelian group and so the primary decomposition theorem for the integers apply to it, i.e. `G/G'` is isomorphic to Z<sup>r</sup>xZ<sub>r<sub>1</sub></sub>x...xZ<sub>r<sub>n</sub></sub> where r<sub>1</sub>,..., r<sub>n</sub> are prime. If r =/= 0, the quotient is infinite and hence so is G (otherwise we don't learn anything about the finiteness of G). In Gap the coefficients r<sub>1</sub>,..., r<sub>n</sub> and r zeros are returned by a function called AbelianInvariants. I will implement this and it could be used with integers in the rings module and generalized to all rings. 
 
 Another thing to check for is if there is a cyclic subgroup of finite index i. If there is, we can calculate the order j for the quotient by it (which will be either smaller than i or infinite) and obtain the order of G by i*j. In GAP, this is achieved by a function that again makes use of coset enumeration.
 
@@ -64,7 +64,7 @@ GAP also has a function called NewtonInfinityCriterion which sometimes succeeds 
 
 Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. 
 
-sample output
+sample output to be added
 
 When this is in place, I can implement isomorphisms of finite FpGroups to PermutationGroups based on coset enumeration.
 
@@ -81,7 +81,7 @@ My last term doesn't finish until June 24, and I am going to have exams in the l
 
 Implement `.subgroup()` method for FpGroups and look into improving the elimination techniques of Reidemeister-Schreier. `.subgroup()` for PermutationGroups. `.parent`. Go through group functions to add support for passing groups. Create a PR.
 
-### Week 2
+### Week 1-2
 
 Sort out infinite groups. Equip the function `order()` with the methods of testing if the group is infinite. Make sure things terminate by supplying a default maximum table size. Create a PR.
 
@@ -115,4 +115,8 @@ Sylow subgroups of Permutation groups. Add the function for FpGroups. Test. PR.
 
 Tidy up, finish documentation, sort out all PR issues, submit a report.
 
-After summer, I have another month before the end of my vacation so I'm going to keep working on any loose threads and fixing leftover bugs. After that I'll probably switch my attention to other issues unless there is something in particular that I'd like to implement for group theory.
+After summer, I have another month before the end of my vacation so I'm going to keep working on any unfinished stuff and fixing leftover bugs. After that I'll probably switch my attention to other issues unless there is something in particular that I'd like to implement for group theory.
+
+# References
+
+To be added shortly
