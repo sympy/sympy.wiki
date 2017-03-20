@@ -65,7 +65,7 @@ Though Sympy is an amazing library but it lacks one very important feature --spe
 
 ## Implementation Timeline : 
 * ### Pre- GSoC(present - May4) : 
-**Increasing Acquaintance with SymEngine and cmake.**Deciding upon the order of implementation of various modules to be implemented in SymEngine and hunt for slower functions in mechanics package in sympy.Discussion with mentors,to weed out any conflicts that may arise in implementation of proposal.Also more stringent workplan.
+Increasing Acquaintance with SymEngine and cmake.Deciding upon the order of implementation of various modules to be implemented in SymEngine and hunt for slower functions in mechanics package in sympy.Discussion with mentors,to weed out any conflicts that may arise in implementation of proposal.Also more stringent workplan.
 * ### Community Bonding Period(May4 - May30) :
 Start code refactoring and under constant vigil(of mentors), implement fixes along the way, Performing speed-tests to find slower functions and, if possible, replace them(or at least perform simplifications over them).Complete the python refactoring part and start implementation for SymEngine.
 * ## Phase - I : 
