@@ -27,8 +27,8 @@ I only started using git fully 2 months ago but I've pretty much got the hang of
 
 * **Merged** [#12150](https://github.com/sympy/sympy/pull/12150)
 * **Merged** [#12222](https://github.com/sympy/sympy/pull/12222)
-* **Open** [#12329](https://github.com/sympy/sympy/pull/12329) (ready to merge)
-* **Open** [#12264](https://github.com/sympy/sympy/pull/12264) (probably ready to merge)
+* **Merged** [#12329](https://github.com/sympy/sympy/pull/12329)
+* **Open** [#12264](https://github.com/sympy/sympy/pull/12264)
 
 # Project
 
