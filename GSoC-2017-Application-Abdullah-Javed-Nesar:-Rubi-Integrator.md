@@ -245,7 +245,7 @@ A list of pattern could be provided:
 
 ```
 >>> match(f(x), [f(wn1), wn2(wn1)])
-{wn1: x}                            # {wn1: x, wn2: f(x)} has lesser priority
+{matched: 0, wn1: x}                            # {wn1: x, wn2: f(x)} has lesser priority
 >>> match(g(x), [f(wn1), wn2(wn1)])
 {wn1: x, wn2: g(x)}
 ```
@@ -392,7 +392,7 @@ def Algebraic_1_1(Expr)               # rule Algebraic_1_1 indicates Algebraic >
     b = wild('b', exclude=[x])
     m = wild('m', exclude=[x])
     type = match(Expr, [((a + b*x)**m), ((b*x)**m)])
-        if type == ((b*x)**m):
+        if type[matched] == 1:
             a = 0
         if (m == -1):
             return log(a + b*x)/b
