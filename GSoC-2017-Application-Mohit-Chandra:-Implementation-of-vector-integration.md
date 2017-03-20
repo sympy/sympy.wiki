@@ -7,7 +7,12 @@
   * [Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#details)
   * [About Me](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#about-me)
   * [Platform Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#platform-details)
-  * Contribution
+  * [Contributions & Issues Raised](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#contributions--issues-raised)
+
+* ### [Project Overview](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#project-overview-1)
+  * [Problem & Motivation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#problem--motivation)
+  * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#discussions)
+  * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#how-do-i-fit-in)
 
 ***
 # Personal Background
@@ -52,3 +57,41 @@ I like coding in python because of it’s sheer power and usability. I am also f
 **Text-Editor**: Sublime Text 3 (because it improves my productivity)
 
 **Hardware**: Intel Core i5 / 8 GB RAM
+
+## Contributions & Issues Raised
+
+** To be Updated Soon**
+
+***
+
+# Project Overview
+***
+
+## Problem & Motivation
+Vector Calculus plays an essential role when it comes to its implementation in various fields of mathematics & physics. Currently, Sympy lacks a well-structured support of a module related to vector calculus and I think that a module related to vector calculus is an essential need for a CAS.
+
+Vector calculus is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. The proposed module of vector calculus I will focus on:
+
+1. **Implementation of Scalar and Vector Line Integrals**.
+2. **Work on Area and surface area calculation properties implementations (Using Green's Theorem and Stokes Theorem)**.
+3. **Implementation of Scalar and Vector Surface Integrals**.
+4. **Work on Conservative fields and their applications (if time permits)**.
+
+My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I feel there is a need for a module which would handle vector calculus due to its immense applications in physics and mathematics. A successful implementation would mean Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus. Another reason fo choosing this project was the fact that I really like vector mathematics due to its awesome applications and the ideas behind it.
+
+## Discussions
+
+** To be updated soon **
+
+## How do I fit in?
+
+I have been contributing in Sympy from last three months and the journey has been great, I have learned a lot from working in different modules and also discovered many mathematical ideas behind some modules. I have taken basic "Vector Mathematics" course at my university and with the help of people at Sympy (who recommended some research papers and books to me) I have read about the theorems, concepts and the ideas behind vector calculus with its applications.
+
+I was recommended the following reading material by Alan Brombosky:
+1. [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak)
+2. [Research Paper](https://arxiv.org/abs/math/9807024)
+
+In addition to this, I also followed the book "Vector Calculus" by Susan Jane Colley for a better understanding of concepts. I am also quite comfortable with python and have worked on many projects with coding language as python with different libraries.
+
+ 
+
