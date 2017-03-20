@@ -264,7 +264,7 @@ The pseudocode for the following algorithms can be found in the mentioned paper 
  
  * Write unit tests for CSE.
  
-#### Phase II : Imporve codegen dependencies 
+#### Phase II : Improve codegen dependencies 
 
 ### Timeline :
 -----------
