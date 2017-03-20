@@ -35,7 +35,9 @@ There should also be support for exhaustive replacement, meaning a replacement r
 
 # Proposals
 
-## Wildcard objects
+## Wildcard objects (old idea)
+
+**NOTE: this idea may be too cumbersome.**
 
 Create wildcard objects such as
 
@@ -122,7 +124,23 @@ TODO: decide how to distinguish subtypes and exact type matches.
 {wn1: x}
 ```
 
-### Pattern dispatch
+## Alternative: a Match object
+
+A `Match` object could represent an alternative without wildcard classes. Consider
+this example:
+
+```python
+>>> a, b, x, y = symbols("a b x y")
+>>> m = Match(a+sin(b), wild=(b,), wildseq=(a,))
+>>> m.match(3+x+sin(y))
+{a: 3+x, b: y}
+```
+
+No Wildcard objects have been used. That is, first argument of `Match` has
+an expression to match, its parameters define which variables should behave as wildcards and
+which type of wildcards they should be.
+
+## Pattern dispatch
 
 Using decorators to define a function `f` to be dispatched according to pattern matching rules:
 
