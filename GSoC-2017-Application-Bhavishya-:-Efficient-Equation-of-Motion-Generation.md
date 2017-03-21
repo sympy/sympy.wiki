@@ -16,7 +16,7 @@
 I am a Computer Science (C.S.E) Freshman at Indian Institute of Technology Kanpur,India.There is great tradition of FOSS at my college and which motivated me to pursue open-source development, and finally leading to G-SoC.
 It seems to me that I might do open source probably for my whole life-time.And GSoC could be my first big opportunity.The idea that code written by myself could be a part of industry(and hence could reach to so many users) intrigues me.
 ## Why sympy
-To achieve the aforementioned, I started looking out for organisations, and with sympy I got my perfect match.The versatility of sympy really struck me, it is capable of doing almost all the stuff that very heavy-weight(like matlab,octave etc.) do.And another major region for me choosing sympy has been Physics. Physics and open-source ,at the same time would be simply too fun.
+To achieve the aforementioned, I started looking out for organisations, and with sympy I got my perfect match.The versatility of sympy really struck me, it is capable of doing almost all the stuff that very heavy-weight(like matlab,octave etc.) software do.And another major reason for me choosing sympy has been Physics. Physics and open-source ,at the same time would be simply too fun.
 
 ## SKILLS : 
 * Languages : Python, C, C++, bash, HTML(& CSS), javascript(beginner)
