@@ -723,6 +723,19 @@ structure too, to allow for different vector behaviours in different systems -
 for example, vectors in spherical systems add differently than vectors in
 rectangular coordinate systems.
 
+**Alternative idea**
+
+Implement a single coordinate system class that can act for any coordinate system.
+Its constructor should accept proper parameters to determine the differential 
+behaviour of the coordinate system (i.e. whether its gradient, divergence, curl, 
+and laplacian follow the expression for Cartesian, spherical, cylinder or other 
+coordinate systems).
+
+Lamé parameters are a candidate for such parameters. See discussions in
+
+- https://github.com/sympy/sympy/pull/9937
+- https://github.com/sympy/sympy/pull/12020
+
 **Status**
 
 The `sympy.vector` package is a new generalized re-implementation of the
