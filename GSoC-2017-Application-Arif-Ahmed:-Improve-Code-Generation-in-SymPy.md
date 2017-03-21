@@ -58,7 +58,7 @@ I stumbled upon SymPy while searching for Mathematics related projects on GitHub
 ##### Unmerged :
  -  [matrices:Matrix**exponent stays unevaluated for non-integer exponent](https://github.com/sympy/sympy/pull/11648) **(Needs Decision)**
  -  [matrices : Add an optional key 'evaluate' for MatPow.](https://github.com/sympy/sympy/pull/11843) **(Needs Decision)**
- -  [[WIP]sympify : Added support for translating basic numpy datatypes](https://github.com/sympy/sympy/pull/11666)
+ -  [sympify : Added support for translating basic numpy datatypes](https://github.com/sympy/sympy/pull/11666)
  -  [Matrix : transpose of non-complex symbol returns the same symbol](https://github.com/sympy/sympy/pull/11733)
  -  [solve : Solutions with spurious real/imaginary terms are discarded)](https://github.com/sympy/sympy/pull/11815)
  -  [Add contour plot function](https://github.com/sympy/sympy/pull/12049)
@@ -81,7 +81,7 @@ From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend
  - **Co-Kernel** - The cube utilized to obtain a kernel is a co-kernel. In the above example `c = x**4*y**2` is the co-kernel.
 ### The Project Idea :
 ----------------
-My propsal is to implement an efficient algorithm to perform CSE on an input expression. The data structures and workflow is detailed here : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
+My propsal is to implement an efficient algorithm to perform CSE on an input expression. The data structures and workflow is explained here : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)]. The complete details of the algorithm and well as comparison with some other existing techniques are written in this thesis : [[4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)]
 ### Importance of the Project :
 -----------
 As mentioned earlier, a robust CSE saves computation time by pre-processing expressions thereby making it easier for the solver layer. For a CAS, expressions can be interpreted as polynomials.For example, `(sqrt(sin(a)) - 3)(sin(a) + 4)` can be expressed as a polynomial : `(t - 3)(t**2 + 4)` with `t = sqrt(sin(a))`
@@ -297,3 +297,5 @@ Subexpression	Elimination - A.Hosangadi, F.Fallah, R.Kastner](http://cseweb.ucsd
 2. [Code Generation Notes](https://github.com/sympy/sympy/wiki/Code-Generation-Notes)
 
 3. [EUROCAL '87](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)
+
+4. [Optimization Techniques for Arithmetic Expressions(Thesis of A.Hosangadi)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)
