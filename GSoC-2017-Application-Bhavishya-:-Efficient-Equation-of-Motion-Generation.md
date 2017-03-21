@@ -21,7 +21,7 @@ To achieve the aforementioned, I started looking out for organisations, and with
 ## SKILLS : 
 * Languages : Python, C, C++, bash, HTML(& CSS), javascript(beginner)
 * Tools : vim, git, github, cmake(x-code)
-* Frameworks : Django(beginner)(made a blog too)
+* Frameworks : Django(beginner)(made a blog too),Docker(beginner),Kubernetes(beginner)
 * OS : Arch Linux,Mac -OS(Sierra),Ubuntu,CentOS
 
 ### Achievements
@@ -31,7 +31,7 @@ To achieve the aforementioned, I started looking out for organisations, and with
 2. [#issue11967](https://github.com/sympy/sympy/pull/12354#issuecomment-287689792)
 * To [hyper -h2](https://github.com/bhavishyagopesh/hyper-h2/pulls?q=is%3Apr+is%3Aclosed) : Wrote tests for hyper-h2-protocol stack.
 * To [coala](https://github.com/bhavishyagopesh/coala/pulls) : Discussed various issues, wrote example bears and also contributed to documentation.
-* To [Mailman](https://gitlab.com/bhavish_grayhat/) : Read about internet protocols,RFCs and various implementations to solve security issues of Mailman(To generate encrypted lists,using python crypto libraries like OpenSSL).Also suggested various threat models and their remedies.Also deployed mailman on specific domain by using POSTFIX.
+* To [Mailman](https://gitlab.com/bhavish_grayhat/) : Read about internet protocols,RFCs and various implementations to solve security issues of Mailman(To generate encrypted lists,using python crypto libraries like OpenSSL).Also suggested various threat models and their remedies.Also deployed mailman on specific domain by using POSTFIX.Also deployed docker(containers) to test my code.
 
 ## General Programming : 
 * Linux : I am a linux junkie with experience with **Arch Linux** and various distros(ubuntu,CentOS etc.).I have also done LFS(Linux from Scratch,implementing and compiling all packages from scratch).
