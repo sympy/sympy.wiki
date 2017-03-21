@@ -70,7 +70,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 
 ### SymEngine
 
-* [Removed](https://github.com/symengine/symengine/pull/1221) unimplemented constructor declaration in `SymEngine::Min` **(Pending)**
+* [Removed](https://github.com/symengine/symengine/pull/1221) unimplemented constructor declaration in `SymEngine::Min` **(Merged)**
 * [Added](https://github.com/symengine/symengine/pull/1220) more functions to `LLVMDoubleVisitor` **(Pending)**
 * [Worked](https://github.com/symengine/symengine/pull/1215) on changing the test clause to `CHECK()` **(Pending)**
 * [Worked](https://github.com/symengine/symengine/pull/1200) on increasing code coverage **(Merged)**
@@ -104,12 +104,18 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 
 ### SymEngine.py
 
+* [Wrapped](https://github.com/symengine/symengine.py/pull/134) `sech`, `csch`, `acsch` and `asech` functions **(Pending)**
+* [Wrapped](https://github.com/symengine/symengine.py/pull/133) `DenseMatrix::reshape()` function **(Merged)**
+* [Formatted](https://github.com/symengine/symengine.py/pull/131) `.py` files according to PEP8 **(Merged)** 
+* [Refactored](https://github.com/symengine/symengine.py/pull/129) `DenseMatrix` class and introduced `MutableDenseMatrix` and `ImmutableDenseMarix` classes **(Pending)**
+* [Refactored](https://github.com/symengine/symengine.py/pull/128) `Subs` and `Derivative` classes **(Pending)**
 * [Added](https://github.com/symengine/symengine.py/pull/127) `CySignals` as an optional dependency **(Pending)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/126) `SymEngine::Min` and `SymEngine::Max` functions and added tests **(Pending)**
 * [Minor](https://github.com/symengine/symengine.py/pull/125) improvement in `atoms()` function and added tests  **(Merged)**
 
 ### SymPy
 
+* [Refactored](https://github.com/sympy/sympy/pull/12291) `printing/pretty/pretty.py` to use `pretty_symbology.py` **(Pending)**
 * [Introduced](https://github.com/sympy/sympy/pull/12231) `physics/constants.py` module and added `Bohr Radius` and `Wein Displacement` constants **(Pending)**
 * [Worked](https://github.com/sympy/sympy/pull/12118) on porting `SymEngine` to `phyics/optics` **(Pending)**
 
