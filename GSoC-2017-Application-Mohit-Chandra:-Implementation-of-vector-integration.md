@@ -18,10 +18,14 @@
 
 * ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
-  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
+  * Theory for higher dimensional vector calculus
+  * Line Integration
+  * Surface Integration
+  * Stokes Theorem
+  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
     * [Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
-  * Surface Area calculation using Green's Theorem
+  * Surface Integration in 3-D
 
 ***
 # Personal Background
@@ -79,12 +83,14 @@ I like coding in python because of it’s sheer power and usability. I am also f
 ## Problem & Motivation
 Vector Calculus plays an essential role when it comes to its implementation in various fields of mathematics & physics. Currently, Sympy lacks a well-structured support of a module related to vector calculus and I think that a module related to vector calculus is an essential need for a CAS.
 
-Vector calculus is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. The proposed module of vector calculus I will focus on:
+Vector calculus is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector calculus I will focus of (differential k-form) n-dimensional vector calculus and would work on:
 
-1. **Implementation of Scalar and Vector Line Integrals**.
-2. **Work on Area and surface area calculation properties implementations (Using Green's Theorem and Stokes Theorem)**.
-3. **Implementation of Scalar and Vector Surface Integrals**.
-4. **Work on Conservative fields and their applications (if time permits)**.
+1. **Implementation of Line Integrals (In n-dimensional differential k-form)**.
+2. **Work on implementation of Stokes Theorem**.
+3. **Implementation of Surface Integrals (In n-dimensional differential k-form)**.
+4. **Application of Line and surface integration in 3-D(if time permits)**.
+
+In addition to the above ideas, I would work 3-Dimensional specific application of Line integrals and surface integrals due to their immense application in general physics.
 
 My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I feel there is a need for a module which would handle vector calculus due to its immense applications in physics and mathematics. A successful implementation would mean Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus. Another reason fo choosing this project was the fact that I really like vector mathematics due to its awesome applications and the ideas behind it.
 
@@ -109,15 +115,17 @@ In addition to this, I also followed the book "Vector Calculus" by Susan Jane Co
 
 ## Approach
 
-My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into five submodules.
-The five submodules are:
+My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 4 subparts.
+The four submodules/subparts are:
 1. Line integrals.
-2. Surface Area calculation module
-3. Surface Integrals.
-4. Stokes and Gauss Theorem related module.
-5. Module on conservative fields.
+2. Surface integrals
+3. Stokes and Gauss Theorem related module.
+4. Module on 3-D application of Line and Surface integration (if time permits)
 
 Each submodule would be developed using the evolutionary model with unit testing.
+
+## Theory for Higher Dimension Vector Calculus
+
 
 ## Line integration
 
