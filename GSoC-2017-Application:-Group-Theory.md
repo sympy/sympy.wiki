@@ -107,15 +107,15 @@ PermutationGroup representation for finite FpGroups using coset enumeration. Tes
 
 Add PermutationGroup functionality to FpGroups. Test using GAP.
 
-### Week 11-12
+### Week 11
 
 Sylow subgroups of Permutation groups. Add the function for FpGroups. Test. PR.
 
-### Week 13.
+### Week 12
 
 Tidy up, finish documentation, sort out all PR issues, submit a report.
 
-After summer, I have another month before the end of my vacation so I'm going to keep working on any unfinished stuff and fixing leftover bugs. After that I'll probably switch my attention to other issues unless there is something in particular that I'd like to implement for group theory.
+After summer, I have another month before the end of my vacation so I'm going to keep working on any unfinished stuff and fixing leftover bugs. After that I'll probably switch my attention to other issues, e.g. solvers unless there is something in particular that I'd like to implement for group theory.
 
 # References
 
