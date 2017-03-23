@@ -1,8 +1,8 @@
-Adding Someone to AUTHORS/aboutus
-=================================
+Adding Someone to AUTHORS
+=========================
 
 Whenever a new contributor has code pushed in, they need to be added to the
-AUTHORS and doc/src/aboutus files. It doesn't matter how small the
+AUTHORS file. It doesn't matter how small the
 contribution is. We give attribution to everyone. This encourages people to
 contribute further, and it makes it easier to keep the AUTHORS file up to date
 if everyone is listed in it.
