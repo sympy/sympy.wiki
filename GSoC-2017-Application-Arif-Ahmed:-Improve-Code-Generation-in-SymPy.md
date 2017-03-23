@@ -136,7 +136,7 @@ Optimized:
 Multiplications -> 4
 Additions/Subtractions -> 3
 ```
-As mentioned here [[2]](https://github.com/sympy/sympy/wiki/Code-Generation-Notes), SymPy's current CSE method is used in many open source projects and as such would greatly benefit if the algorithm is improved.
+As mentioned here [[2](https://github.com/sympy/sympy/wiki/Code-Generation-Notes)], SymPy's current CSE method is used in many open source projects and as such would greatly benefit if the algorithm is improved.
 
 There are various issues with `codegen` and related utilities in SymPy such as `autowrap`, `ufuncify` and `lambdify`. Such modules are important as they are useful in the scientific community as can be understood from the following issues : [[#11456](https://github.com/sympy/sympy/issues/11456)], [[#11991](https://github.com/sympy/sympy/issues/11991)], [[#10522](https://github.com/sympy/sympy/issues/10522)].
 
@@ -199,12 +199,12 @@ The important data structures to be used in this project are :
         
 * **Cube Literal Incidence Matrix(CIM)**
 
-    Used in detection of single-cube common sub-expressions.
+   Used in detection of single-cube common sub-expressions.
     
-    Once again , we find the rectangle that yields a maximum-valued covering of the CIM. A similar algorithm that was used for KCM
+   Once again , we find the rectangle that yields a maximum-valued covering of the CIM. A similar algorithm that was used for KCM
     will be used again.
 
-    The common cube corresponding to the prime rectangle is obtained by finding the minimum value in each column of the rectangle.
+   The common cube corresponding to the prime rectangle is obtained by finding the minimum value in each column of the rectangle.
 
     Calculating the value of the rectangle :
 
