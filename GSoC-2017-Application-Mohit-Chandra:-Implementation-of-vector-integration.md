@@ -18,12 +18,12 @@
 
 * ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
-  * Theory for higher dimensional vector calculus
-  * Line Integration
+  * [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory-for-higher-dimension-vector-calculus)
+  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
+    * [Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory)
   * Surface Integration
   * Stokes Theorem
-  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
-    * [Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory)
+  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration-in-3-d)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
   * Surface Integration in 3-D
 
@@ -123,13 +123,46 @@ The four submodules/subparts are:
 4. Module on 3-D application of Line and Surface integration (if time permits)
 
 Each submodule would be developed using the evolutionary model with unit testing.
+***
 
 ## Theory for Higher Dimension Vector Calculus
 
+### Theory for Differential k-form expressions
 
-## Line integration
 
-### Theory
+**1.** Basic (differential) k-form on ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n}) is an expression of the form: ![](https://latex.codecogs.com/gif.latex?\large&space;{\displaystyle&space;dx^{i_{1}}\wedge&space;dx^{i_{2}}\wedge&space;\cdots&space;\wedge&space;dx^{i_{k}}}) where 
+1<= ![](https://latex.codecogs.com/gif.latex?\large&space;i_{j}) <= n for j = , .... ,k and '^' denotes the exterior derivative.
+Properties shown by the differential k-forms are:
+  * ![](https://latex.codecogs.com/gif.latex?\large&space;{\displaystyle&space;dx^{i_{1}}\wedge&space;dx^{i_{2}}}) = - ![](https://latex.codecogs.com/gif.latex?\large&space;{\displaystyle&space;dx^{i_{2}}\wedge&space;dx^{i_{1}}})
+  * ![](https://latex.codecogs.com/gif.latex?\large&space;{\displaystyle&space;dx^{i_{1}}\wedge&space;dx^{i_{1}}}) = 0
+
+**2.** For calculation purpose of k-differential expression we have: ![](https://latex.codecogs.com/gif.latex?\large&space;{\displaystyle&space;dx^{i_{1}}\wedge&space;dx^{i_{2}}\wedge&space;\cdots&space;\wedge&space;dx^{i_{k}}})(![](https://latex.codecogs.com/gif.latex?\large&space;a_{1}&space;,&space;a_{2}&space;,&space;.....&space;,&space;a_{k})) = 
+
+**det**   ![](https://latex.codecogs.com/gif.latex?\large&space;{\begin{bmatrix}dx^1(a_{1})&dx^1(a_{2})&\dots&space;&dx^1(a_{k})\\\vdots&\vdots&\dots&space;&\vdots\\\dx^k(a_{1})&dx^k(a_{2})&\dots&space;&dx^k(a_{k})\end{bmatrix}}) 
+
+where det is the determinant and ![](https://latex.codecogs.com/gif.latex?\large&space;a_{1}&space;,&space;a_{2}&space;,...&space;,&space;a_{k}) are vectors in n dimension.
+
+**3.** A general (differential) k-form on ![](https://latex.codecogs.com/gif.latex?\large&space;U&space;\subseteq&space;\mathbb{R}^n) is representated as 
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;_{x_{0}}(a_{1},a_{2},....,a_{k})&space;=&space;\sum_{i_{1},...,i_{k}=1}^{n}&space;F_{i_{1},...i_{k}}(x_{0})dx^1&space;\wedge&space;dx^2&space;\wedge&space;.....&space;\wedge&space;dx^k(a_{1},a_{2},.....,a_{k}))
+
+where **F** is a function defined on ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n}) and **![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;_{x_{0}})** is a k-differential expression evaluated at ![](https://latex.codecogs.com/gif.latex?\large&space;x_{0})
+
+### Theory for Vector Integration in Higher Dimension
+
+**1**. General definition of vector integration for n-dimensional differential k-form requires a detailed analysis of the field/function and also of the the n-dimensional vectors involved. Here, the concept of parameterization plays a major role as we can define the path/surface for integration in terms of these parameterized variables.
+
+**2**. For a general vector integration over a bounded region  ![](https://latex.codecogs.com/gif.latex?\large&space;D\subseteq&space;\mathbb{R}^n) , we can represent the co-ordinates in terms of n  parametrization variables say ![](https://latex.codecogs.com/gif.latex?\large&space;(&space;s_{1}&space;,&space;s_{2}&space;,&space;....&space;,&space;s_{n}&space;)) . We further use these parametrized variables for differentiation  of the Parametrized co-odinates (which are provided).
+
+**3**. Vector integration for n-dimensional (differential k-form) expression with n-1 paramtrization variables would be:
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\int_{x}&space;\omega&space;=&space;\int&space;....\int&space;_{D}&space;\omega&space;_{x(u_{1},u_{2},....,u_{n-1})}(T_{u_{1}},T_{u_{2}},....,T_{u_{n-1}})&space;du_{1}du_{2}....du_{n-1})
+
+where ![](https://latex.codecogs.com/gif.latex?\large&space;u_{1},&space;u_{2},....,u_{n-1}) are the parametrization variables , ![](https://latex.codecogs.com/gif.latex?\large&space;T_{u_{1}},T_{u_{2}},....,T_{u_{n-1}}) represents the differentiated co-odinates w.r.t the parametrized variables and ![](https://latex.codecogs.com/gif.latex?\large&space;\omega) represents differential k-form expression.
+
+*** 
+
+## Line Integration
 
 In this submodule, I would be implementing line integration. I plan to further subdivide line integration into two parts:
 * Scalar Line Integration.
@@ -142,7 +175,12 @@ For Example:   1.f(x,y,z) = 3*R.x - R.y + R.z [Case of Scalar line integration]
  
 where R = CoordSysCartesian('R') (according to sympy conventions)
 ```
-Also due to different orientation properties shown by the above two integrals, it is best to keep them separate.
+### Theory
+
+
+*** 
+ 
+## Line integration in 3-D
 
 ### Functional Implementation
 
