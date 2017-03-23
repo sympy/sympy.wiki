@@ -277,51 +277,51 @@ After this, a new literal(symbol) is added with the extracted value(this value c
  * Implement [other improvements](https://github.com/sympy/sympy/wiki/Code-Generation-Optimizations) if time permits.
 ### Timeline :
 -----------
-###Phase I :
+### Phase I :
 
 Pull requests will be made at the end of Week 2(after implementing helper functions), 3 and 4.
 
-**Week 1 : **
+** Week 1 : **
  
  * Implement classes for KCM and CIM.
 
-**Week 2: **
+** Week 2: **
 
  * Implement and test helper functions : `Divide`, `Merge`, `Collapse`. Start code for kernel/co-kernel extraction.
 
-**Week 3: **
+** Week 3: **
 
  * Finish implementation of Kernel/co-Kernel extraction and Kernel intersections.
 
-**Week 4: **
+** Week 4: **
 
  * Finish code for cube intersections and unit tests. Make sure CSE implemented is robust and all unit tests pass.
 
 
 ------------------
-###Phase II :
+### Phase II :
 
 A pull request will be made at the end of Week 5, 6, 8, 9, 12.
 
-**Week 5: **
+** Week 5: **
 
   * Run extensive benchmark tests on Horner vs. CSE for polynomial evaluation. Implement whichever one is better in codegen 
 
-**Week 6: **
+** Week 6: **
 
   * Include support for complex numbers for ufuncify.[[#10522](https://github.com/sympy/sympy/issues/10522)]
 
-**Week 7, 8: **
+** Week 7, 8: **
 
   * Include support for matrices in codegen[[#11456](https://github.com/sympy/sympy/issues/11456)]
 
-**Week 9, 10 , 11, 12: **
+** Week 9, 10 , 11, 12: **
 
   * Pre-compute constant expressions for code generation.
   * Use techniques mentioned [here](https://kukuruku.co/post/using-the-quick-raise-of-matrices-to-power-to-write-a-very-fast-interpreter-of-a-simple-programming-language/) to reduce runtime complexity of loops.
   * Make lambdify handle derivatives[[#10844](https://github.com/sympy/sympy/issues/10844)]
 
-**Week 13: **
+** Week 13: **
 
   * Buffer period. Write up documentation and extra tests(if necessary). 
 
