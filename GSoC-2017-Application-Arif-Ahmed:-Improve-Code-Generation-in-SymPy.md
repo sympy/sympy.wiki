@@ -1,12 +1,12 @@
 # Improve Code Generation in SymPy
 ------------------------
 
-**Note : This is currently incomplete and only includes the procedure for improving the CSE function in SymPy(a major part of the project). I will add more improvements to codegen soon.**
+**Note : This is currently incomplete and does not include a lot of implementation details.**
 
 ### About Me :
 #### Contact Information :
  - **Name** : Arif Ahmed
- - **University** : [Birla Institute of Technology and Science, Pilani](http://www.bits-pilani.ac.in/)
+ - **University** : [Birla Institute of Technology and Science, Pilani, Goa Campus](http://www.bits-pilani.ac.in/goa/)
  - **Short Bio** : Undergraduate Student of **MSc(Hons.)Mathematics** and **B.E(Hons.)Computer Science**
  - **Email-Id** : arif.ahmed.5.10.1995@gmail.com
  - **GitHub username** : [ArifAhmed1995](https://github.com/ArifAhmed1995)
@@ -58,7 +58,7 @@ I stumbled upon SymPy while searching for Mathematics related projects on GitHub
 ##### Unmerged :
  -  [matrices:Matrix**exponent stays unevaluated for non-integer exponent](https://github.com/sympy/sympy/pull/11648) **(Needs Decision)**
  -  [matrices : Add an optional key 'evaluate' for MatPow.](https://github.com/sympy/sympy/pull/11843) **(Needs Decision)**
- -  [sympify : Added support for translating basic numpy datatypes](https://github.com/sympy/sympy/pull/11666)
+ -  [[WIP]sympify : Added support for translating basic numpy datatypes](https://github.com/sympy/sympy/pull/11666)
  -  [Matrix : transpose of non-complex symbol returns the same symbol](https://github.com/sympy/sympy/pull/11733)
  -  [solve : Solutions with spurious real/imaginary terms are discarded)](https://github.com/sympy/sympy/pull/11815)
  -  [Add contour plot function](https://github.com/sympy/sympy/pull/12049)
@@ -68,7 +68,7 @@ I stumbled upon SymPy while searching for Mathematics related projects on GitHub
 ----------
 In the field of Compiler Theory, common subexpression elimination(CSE) is an optimization technique that searches for identical expressions(i.e. evaluates to the same value) within a larger one and analyzes if total evaluation time is decreased when those identical expressions are replaced by a single variable.
 
-From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend to pre-process the input expression and pass on a new optimized one to the solver layer. This in turn , saves computation time [[3](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)]
+From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend to pre-process the input expression and pass on a new optimized one to the solver layer. This in turn , saves computation time [[3]](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)
 
 
 ### Definitions and Keywords :
@@ -79,14 +79,18 @@ From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend
  - **Cube-Free** - A SOP expression is cube-free when there is no cube(except for the cube `1`) that divides all cubes of the expression.
  - **Kernel** - Given a polynomial `P` and a cube `c`, the expression `P/c` is a kernel if it is cube-free and is constituted of at least two terms.(e.g : If `P = 3*x**4*y**2 - 4*x**5*y**3` and `c = x**4*y**2` then `P/c = 3 - 4*x*y` is a kernel).
  - **Co-Kernel** - The cube utilized to obtain a kernel is a co-kernel. In the above example `c = x**4*y**2` is the co-kernel.
+
 ### The Project Idea :
 ----------------
-My propsal is to implement an efficient algorithm to perform CSE on an input expression. The data structures and workflow is explained here : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)]. The complete details of the algorithm and well as comparison with some other existing techniques are written in this thesis : [[4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)]
+My propsal is to improve the Code Generation module in SymPy of which an important part would be to implement an efficient CSE algorithm. The data structures and workflow to implement a robust CSE is detailed here : [[1]](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf). The complete details of the algorithm and well as comparison with some other existing techniques are written in this thesis : [[4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)].
+
+Next is to incorporate CSE into the code generation module, which has not been done with the existing CSE. Apart from CSE, there are various issues related to Code Generation which I plan to fix as mentioned below in Implementation Details.
+
 ### Importance of the Project :
 -----------
 As mentioned earlier, a robust CSE saves computation time by pre-processing expressions thereby making it easier for the solver layer. For a CAS, expressions can be interpreted as polynomials.For example, `(sqrt(sin(a)) - 3)(sin(a) + 4)` can be expressed as a polynomial : `(t - 3)(t**2 + 4)` with `t = sqrt(sin(a))`
 
-Since continuous functions can be approximated by polynomials to a desired degree of accuracy , such polynomials are used as a replacement in many applications.Look at the `Introduction` in : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
+Since continuous functions can be approximated by polynomials to a desired degree of accuracy , such polynomials are used as a replacement in many applications.Look at the `Introduction` in : [[1]](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
 
 The current CSE implementation in SymPy is lacking.Consider the following examples :
 ```
@@ -132,7 +136,9 @@ Optimized:
 Multiplications -> 4
 Additions/Subtractions -> 3
 ```
-As mentioned here [[2](https://github.com/sympy/sympy/wiki/Code-Generation-Notes)], SymPy's current CSE method is used in many open source projects and as such would greatly benefit if the algorithm is improved.
+As mentioned here [[2]](https://github.com/sympy/sympy/wiki/Code-Generation-Notes), SymPy's current CSE method is used in many open source projects and as such would greatly benefit if the algorithm is improved.
+
+There are various issues with `codegen` and related utilities in SymPy such as `autowrap`, `ufuncify` and `lambdify`. Such modules are important as they are useful in the scientific community as can be understood from the following issues : [[#11456](https://github.com/sympy/sympy/issues/11456)], [[#11991](https://github.com/sympy/sympy/issues/11991)], [[#10522](https://github.com/sympy/sympy/issues/10522)].
 
 ### Design :
 ---------------------
@@ -211,7 +217,7 @@ The important data structures to be used in this project are :
 
 ### Implementation Details :
 -------------------------
-The pseudocode for the following algorithms can be found in the mentioned paper above [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
+The pseudocode for the following algorithms can be found in the mentioned paper above[[1]](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
 
 
  * **Kernelling Algorithm : Generate set of kernels and corresponding co-kernels.**
@@ -233,18 +239,18 @@ The pseudocode for the following algorithms can be found in the mentioned paper 
 
  * **Condense Algorithm : Single-Cube decomposition.**
                         
-      This is done after the Distill algorithm. In a CIM, single-term common subexpressions appear as rectangles
+       This is done after the Distill algorithm. In a CIM, single-term common subexpressions appear as rectangles
                         where the rectangle entries are non-zero integers.
                         
-      The CIM is updated by subtracting the extracted cube from all rows in the CIM in which it is contained.This 
+       The CIM is updated by subtracting the extracted cube from all rows in the CIM in which it is contained.This 
                         basically extracts the best prime rectangle as decided by the value function described earlier. When no more 
                         favourable rectangles exist the algorithm is done.
                         
-      After this, a new literal(symbol) is added with the extracted value(this value corresponds to the prime rectangle)
+       After this, a new literal(symbol) is added with the extracted value(this value corresponds to the prime rectangle)
                         to the existing literal set.
 
 #### Phase I : Implementing a robust CSE
- * I will start off by implementing classes for KCM and CIM data structures :
+ * Start off by implementing classes for KCM and CIM data structures :
  
            Prototype for KCM/CIM: 
            ```python
@@ -264,30 +270,65 @@ The pseudocode for the following algorithms can be found in the mentioned paper 
  
  * Write unit tests for CSE.
  
-#### Phase II : Improve codegen dependencies 
-
+#### Phase II : Improve codegen 
+ * Make codegen work for matrices(`Matrices`, `SparseMatrices`, `MatrixSymbol`,etc)
+ * Pre-process the generated math expressions using improved CSE
+ * Support for complex numbers.
+ * Benchmark Horner vs. CSE for polynomial evaluation.Use whichever turns out to be better.
+ * Implement [other improvements](https://github.com/sympy/sympy/wiki/Code-Generation-Optimizations) if time permits.
 ### Timeline :
 -----------
+###Phase I :
+
 **Week 1 : **
  
  * Implement classes for KCM and CIM.
 
 **Week 2: **
- 
+
  * Implement and test helper functions : `Divide`, `Merge`, `Collapse`.Start code for kernel/co-kernel extraction.
 
 **Week 3: **
- 
+
  * Finish implementation of Kernel/co-Kernel extraction and Kernel intersections.
 
 **Week 4: **
- 
+
  * Finish code for cube intersections and unit tests. Make sure CSE implemented is robust and all unit tests pass.
 
-**Week 5,6,7,8,9,10,11,12** 
+
+------------------
+###Phase II :
+
+A pull request will be made at the end of Week 5, 6, 8, 9, 12.
+
+**Week 5: **
+
+  * Run extensive benchmark tests on Horner vs. CSE for polynomial evaluation. Implement whichever one is better in codegen 
+
+**Week 6: **
+
+  * Include support for complex numbers for ufuncify.[[#10522](https://github.com/sympy/sympy/issues/10522)]
+
+**Week 7, 8: **
+
+  * Include support for matrices in codegen[[#11456](https://github.com/sympy/sympy/issues/11456)]
+
+**Week 9, 10 , 11, 12: **
+
+  * Pre-compute constant expressions for code generation.
+  * Use techniques mentioned [here](https://kukuruku.co/post/using-the-quick-raise-of-matrices-to-power-to-write-a-very-fast-interpreter-of-a-simple-programming-language/) to reduce runtime complexity of loops.
+  * Make lambdify handle derivatives[[#10844](https://github.com/sympy/sympy/issues/10844)]
+
+**Week 13: **
+
+  * Buffer period. Write up documentation and extra tests(if necessary). 
 
 ### How do I fit in ?
 -------------
+
+I have been studying SymPy code and contributing for about 8 months now. 
+
 ### References :
 ------------------
 1. [Optimizing	Polynomial	Expressions	by
