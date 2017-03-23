@@ -90,7 +90,7 @@ Next is to incorporate CSE into the code generation module, which has not been d
 -----------
 As mentioned earlier, a robust CSE saves computation time by pre-processing expressions thereby making it easier for the solver layer. For a CAS, expressions can be interpreted as polynomials.For example, `(sqrt(sin(a)) - 3)(sin(a) + 4)` can be expressed as a polynomial : `(t - 3)(t**2 + 4)` with `t = sqrt(sin(a))`
 
-Since continuous functions can be approximated by polynomials to a desired degree of accuracy , such polynomials are used as a replacement in many applications.Look at the `Introduction` in : [[1]](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
+Since continuous functions can be approximated by polynomials to a desired degree of accuracy , such polynomials are used as a replacement in many applications.Look at the `Introduction` in : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
 
 The current CSE implementation in SymPy is lacking.Consider the following examples :
 ```
@@ -239,14 +239,13 @@ The pseudocode for the following algorithms can be found in the mentioned paper 
 
  * **Condense Algorithm : Single-Cube decomposition.**
                         
-       This is done after the Distill algorithm. In a CIM, single-term common subexpressions appear as rectangles
+This is done after the Distill algorithm. In a CIM, single-term common subexpressions appear as rectangles
                         where the rectangle entries are non-zero integers.
-                        
-       The CIM is updated by subtracting the extracted cube from all rows in the CIM in which it is contained.This 
+The CIM is updated by subtracting the extracted cube from all rows in the CIM in which it is contained.This 
                         basically extracts the best prime rectangle as decided by the value function described earlier. When no more 
                         favourable rectangles exist the algorithm is done.
                         
-       After this, a new literal(symbol) is added with the extracted value(this value corresponds to the prime rectangle)
+After this, a new literal(symbol) is added with the extracted value(this value corresponds to the prime rectangle)
                         to the existing literal set.
 
 #### Phase I : Implementing a robust CSE
