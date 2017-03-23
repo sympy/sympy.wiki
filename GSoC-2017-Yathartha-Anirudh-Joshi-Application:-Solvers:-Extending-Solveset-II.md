@@ -53,7 +53,7 @@ False                  # At present
 
 - **(merged)** [PR #12311](https://github.com/sympy/sympy/pull/12311) this PR just fixes a typo error in bivariate.py module.
 
-- **(unmerged)** [PR #12245](https://github.com/sympy/sympy/pull/12245) it was i reference to [issue #12239](https://github.com/sympy/sympy/issues/12239) that required solveset to support symbolic functions.
+- **(unmerged)** [PR #12245](https://github.com/sympy/sympy/pull/12245) it was a reference to [issue #12239](https://github.com/sympy/sympy/issues/12239) that required solveset to support symbolic functions.
 
 ```
 # real domain
@@ -65,6 +65,10 @@ False                  # At present
 >>> solveset(f(1)**2 + 1, f(1))
 {-I, I}
 ```
+
+- **(unmerged)** [PR #12395](https://github.com/sympy/sympy/pull/12395) this PR was created to implement the logic of `log solver` i.e. implementing logarithmic equations solver as part of the `transolve`. I tried to implement the helper function for it `_logsolver`.
+
+- **(unmerged)** [PR #12394](https://github.com/sympy/sympy/pull/12394) this PR added few examples to the docs to increase the understanding of the functionality of `FiniteSet`, so that one finds it easy to implement.
 
 ## Issues/bugs reported
 
@@ -281,7 +285,7 @@ ConditionSet(x, Eq(cos(sin(x) + 1) - 1, 0), (-oo, oo))
 ```
 **Possible fix:** such problems are the ones that can be converted to polynomial equations(by the principle of Decomposition and Rewriting) and thus solved. For these type of problems we can have an internal call to `solve_decomposition` which solves the problem.
  
-Previous year @Shekharrajak tried to improve `_solve_trig`, [PR##10733](https://github.com/sympy/sympy/pull/10733), [PR##10898](https://github.com/sympy/sympy/pull/10898), [PR#10713](https://github.com/sympy/sympy/pull/10713) but I guess these problems still prevails.
+Previous year **@Shekharrajak** tried to improve `_solve_trig`, [PR##10733](https://github.com/sympy/sympy/pull/10733), [PR##10898](https://github.com/sympy/sympy/pull/10898), [PR#10713](https://github.com/sympy/sympy/pull/10713) but I guess these problems still prevails.
 
 I summarised all the problems and created an issue for the discussion purpose so as to get the best way to fix them [issue##12340](https://github.com/sympy/sympy/issues/12340).
 
@@ -296,6 +300,8 @@ Previously **kshitij10496** tried to implement the `log solver` in his [PR#11540
 ConditionSet(x, Eq(log(x - 3) + log(x - 2) - log(2*(x + 12)), 0), Complexes((-oo, oo) x (-oo, oo), False))
 
 ``` 
+
+I too tried to implement `_logsolver` (a helper function for `transolve`) in my [PR #12395](https://github.com/sympy/sympy/pull/12395). This will increase the capability of `solveset` to solve `logarithmic equations` efficiently and precisely. I am working on it to make it merge.
 
 **2)  Handling symbolic functions**
 
@@ -403,7 +409,7 @@ Another part while implementing `transolve` will be incorporating `exponential e
 
 At present some type of such equations are handled. Most of them are either partially handled or are not implemented(returns ConditionSet) as mentioned above. 
 
-Though already `solve` has implemented `exponential equation solver` and handling is done pretty well, such equations are handled by `_tsolve` and `solve_lambert` of `bivariate.py`, and we can implement it in similar fashion in `solveset`as well but I thought of implementing it in a much basic way, so that dependency on `bivarite.py` gets reduced and `transolve` handles it independently.
+_Though already `solve` has implemented `exponential equation solver` and handling is done pretty well, such equations are handled by `_tsolve` and even `solve_lambert` of `bivariate.py`, and we can implement it in similar fashion in `solveset`as well but I thought of implementing it in a much basic way, so that dependency on `bivarite.py` gets reduced and `transolve` handles it independently. I will try to make my method more efficient and robust._
 
 I would like the basic math approach to solve such equations as I have mentioned above. 
 
@@ -523,22 +529,25 @@ Therefore for such specific case of `trigonometric equation` we can have an inte
 
      Discussion revealed that this issue is primarily due to the lack proper algorithm for unifying two ImageSet objects     such as 2*n*pi and 2*n*pi + pi. Previous year **@Shekharrajak** and **@Kshitij10496** tried to implement some heuristics(such as `genform`). During my work period I will try to figure out the necessary things that could solve this issue.
 
-3) After successfully implementing `transolve` and improving `solve_trig`, I can try to implement the newly created `nonlinsolve` to make it capable of handling `transcendental and trigonometric system of equations`. 
+Recently **@Shekharrajak** implemented `ImageSet Union` in his [PR #12011](https://github.com/sympy/sympy/pull/12011) so as to make `solve_trig` more efficient. I am trying to work with him to make the PR merge so that implementation of the above mentioned issue can be resolved.
 
-At present due to lack of capability of `solveset` handling such equations `nonlinsolve` is unable to solve such system of equations.
+**3) Improvement in handling transcendental and trigonometric system of equations** After successfully implementing `transolve` and improving `_solve_trig`, I can try to implement the newly created `nonlinsolve` to make it capable of handling `transcendental and trigonometric system of equations`. 
+
+At present due to lack of capability of `solveset` handling such equations `nonlinsolve` is unable to solve such system of equations. But once `transolve` is perfectly implemented work on this particular functionality can be done. 
+I will try to implement it during my `GSoC` period.
 
 ### Phase 3 
 
-- This phase would be the one in which I will try to finish off my tasks that are pending. Like, this would include `implementing symbolic functions`
+- This phase would be the one in which I will try to finish off my tasks that are pending and also the tasks remaining during `Phase 1` and `Phase 2`. Like, `implementing symbolic functions`. I will also try to explore `solveset`(things that solveset can't do right now and also the things it is capable of doing) to make it more robust and finally closing the [issue #10006](https://github.com/sympy/sympy/issues/10006).
 
 - Also try to solve issues and minor bugs that were raise during `Phase 1` and `Phase 2` implementation.
 
 
-This would probably be the revision phase, that would require all the things done as per the requirements.
+This would probably be the revision and exploration phase, that would require all the things done as per the requirements.
 
 ## Timeline
 
-This project will definitely extend the functionality of `solveset` and might take more time, but I am confident and I assure that I will devote all my time in this project and try to finish what I proposed. I will be having my semester exams till end of May(tentative), but even during this time I will try to give 2-3 hours daily and thereafter I will devote all of my time(about 50 hrs a week or even more). College will be started in August and not enough work happens during the first month so I can work with full devotion.
+This project will definitely extend the functionality of `solveset` and might take more time, but I am confident and I assure that I will devote all my time in this project and try to finish what I proposed. I will be having my semester exams till end of May(tentative), but even during this time I will try to give 2-3 hours daily and thereafter I will devote all of my time(about 40-50 hrs a week or even more). College will be started in August and not enough work happens during the first month so I can work with full devotion.
 
 **Community Bonding Period(May 5 - 30, 2017)(exam time)**
 
@@ -552,7 +561,7 @@ This project will definitely extend the functionality of `solveset` and might ta
 
 - Incorporating `LambertW function` using the powerful `bivariate.py` .
 
-- Also incorporating `exponential equation solver` as part of the transolve.
+- Also incorporating `exponential equation solver` and `log solver` as part of the transolve.
 
 **Week 4,5(June 20 - July 3)**
 
@@ -570,6 +579,8 @@ This project will definitely extend the functionality of `solveset` and might ta
 
 **Week 7,8(July 11 - July 24)**
 
+- Work on `ImageSet Union`, make it efficient and try to merge it. 
+
 - Implementing a specific case of trigonometric equations as a base case using `solve_decomposition`.
 
 - Adding test cases and minor bug fixes.
@@ -582,7 +593,7 @@ This project will definitely extend the functionality of `solveset` and might ta
 
 - Implementing set algorithms and building set infrastructure to arrive at above point.
 
-- Writing tests and fixing minor bugs/isssues.
+- Writing tests and fixing minor bugs/issues.
 
 **Week 12,13(Aug 15 - Aug 29)**
 
@@ -627,3 +638,10 @@ on lambertW function
  
 - [Shekhar's Blog](http://s-hacker.info/)
 
+- [Solveset and Solver Discussion](https://github.com/sympy/sympy/wiki/Solveset-and-Solver-Discussion#simplified-general-form-for-trigonometric-solution)
+
+- [Harsh Gupta's PR on ImageSet Union](https://github.com/sympy/sympy/pull/7673)
+
+- [Shekhar Rajak's PR on ImageSet Union](https://github.com/sympy/sympy/pull/12011)
+
+- [Kshitij's PR on transolve](https://github.com/sympy/sympy/pull/11540) 
