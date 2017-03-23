@@ -68,7 +68,7 @@ I stumbled upon SymPy while searching for Mathematics related projects on GitHub
 ----------
 In the field of Compiler Theory, common subexpression elimination(CSE) is an optimization technique that searches for identical expressions(i.e. evaluates to the same value) within a larger one and analyzes if total evaluation time is decreased when those identical expressions are replaced by a single variable.
 
-From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend to pre-process the input expression and pass on a new optimized one to the solver layer. This in turn , saves computation time [[3]](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)
+From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend to pre-process the input expression and pass on a new optimized one to the solver layer. This in turn , saves computation time [[3](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)]
 
 
 ### Definitions and Keywords :
@@ -82,7 +82,7 @@ From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend
 
 ### The Project Idea :
 ----------------
-My propsal is to improve the Code Generation module in SymPy of which an important part would be to implement an efficient CSE algorithm. The data structures and workflow to implement a robust CSE is detailed here : [[1]](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf). The complete details of the algorithm and well as comparison with some other existing techniques are written in this thesis : [[4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)].
+My propsal is to improve the Code Generation module in SymPy of which an important part would be to implement an efficient CSE algorithm. The data structures and workflow to implement a robust CSE is detailed here : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)]. The complete details of the algorithm and well as comparison with some other existing techniques are written in this thesis : [[4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)].
 
 Next is to incorporate CSE into the code generation module, which has not been done with the existing CSE. Apart from CSE, there are various issues related to Code Generation which I plan to fix as mentioned below in Implementation Details.
 
@@ -217,7 +217,7 @@ The important data structures to be used in this project are :
 
 ### Implementation Details :
 -------------------------
-The pseudocode for the following algorithms can be found in the mentioned paper above[[1]](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf).
+The pseudocode for the following algorithms can be found in the mentioned paper above[[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)].
 
 
  * **Kernelling Algorithm : Generate set of kernels and corresponding co-kernels.**
@@ -280,13 +280,15 @@ The pseudocode for the following algorithms can be found in the mentioned paper 
 -----------
 ###Phase I :
 
+Pull requests will be made at the end of Week 2(after implementing helper functions), 3 and 4.
+
 **Week 1 : **
  
  * Implement classes for KCM and CIM.
 
 **Week 2: **
 
- * Implement and test helper functions : `Divide`, `Merge`, `Collapse`.Start code for kernel/co-kernel extraction.
+ * Implement and test helper functions : `Divide`, `Merge`, `Collapse`. Start code for kernel/co-kernel extraction.
 
 **Week 3: **
 
@@ -327,7 +329,9 @@ A pull request will be made at the end of Week 5, 6, 8, 9, 12.
 ### How do I fit in ?
 -------------
 
-I have been studying SymPy code and contributing for about 8 months now. 
+I have been studying SymPy code and contributing for about 8 months now. I have gone through a large part of the code in `codegen.py` and related `printing` files. Although I wanted to address the `codegen` related issues right away, it was difficult due to the continuous evaluation pattern followed in my university. I wish to take this summer as an opportunity to get them addressed.
+
+I do have the algorithmic background to complete this project as I have completed online courses where writing concise modular code was a priority. I have no such other plans for the summer and can easily devote 50+ hours per week in order to stick to the proposed timeline and hopefully implement other new features to the `codegen` module.
 
 ### References :
 ------------------
@@ -339,4 +343,4 @@ Subexpression	Elimination - A.Hosangadi, F.Fallah, R.Kastner](http://cseweb.ucsd
 
 3. [EUROCAL '87](https://books.google.co.in/books?id=mB_9g2c29ikC&pg=PA66&dq=EUROCAL+%2787:+European+Conference+on+Computer+Algebra,+Leipzig+Page+66&hl=en&sa=X&ved=0ahUKEwjTyMjYxt_SAhUMpo8KHZhcBOEQ6AEIGzAA#v=onepage&q&f=false)
 
-4. [Optimization Techniques for Arithmetic Expressions(Thesis of A.Hosangadi)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)
+4. [Optimization Techniques for Arithmetic Expressions (Thesis of A.Hosangadi)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)
