@@ -1,3 +1,42 @@
+# Table of Contents
+
+- [About Me](#about-me)
+  
+  - [Basic Information](#basic-information)
+
+  - [Personal Background](#personal-background)
+
+  - [Programming Details](#programming-details)
+
+- [Contributions to sympy](#contributions-to-sympy)
+
+  - [Issues/bugs reported](#issuesbugs-reported)
+
+- [The Project](#the-project)
+
+  - [Brief Overview](#brief-overview)
+
+- [The Plan](#the-plan)
+
+  - [Transcendental Equation Solver](#1-transcendental-equation-solverimplementing-transolve)
+
+  - [Handling symbolic functions](#2-handling-symbolic-functions)
+
+- [Execution](#execution)
+
+  - [Phase 1](#phase-i)
+
+  - [Phase 2](#phase-2)
+
+  - [Phase 3](#phase-3)
+
+- [Timeline](#timeline)
+ 
+- [Commitments/Plans(during GSoC)](#any-commitmentsplansduring-gsoc)
+
+- [Post GSoC](#post-gsoc)
+
+- [References](#references)
 # About Me
 
 ## Basic Information
@@ -303,7 +342,7 @@ ConditionSet(x, Eq(log(x - 3) + log(x - 2) - log(2*(x + 12)), 0), Complexes((-oo
 
 I too tried to implement `_logsolver` (a helper function for `transolve`) in my [PR #12395](https://github.com/sympy/sympy/pull/12395). This will increase the capability of `solveset` to solve `logarithmic equations` efficiently and precisely. I am working on it to make it merge.
 
-**2)  Handling symbolic functions**
+### 2) Handling symbolic functions
 
 `solveset` is not able to handle `symbolic functions`, i.e. if functions are specified as variables, whereas `solve` does.
 
@@ -324,7 +363,6 @@ solve(f(1)**2 - 1, f(1))
 I tried to implement this is my [PR#12245](https://github.com/sympy/sympy/pull/12245)
 
 **Implementation logic**
-
 I tried to solve by replacing the `function` term `f(1)` by a `dummy` variable and then calling `_solveset` to solve as normal equations, and thus the problem could be solved.
 
 I would like to enhance this logic a bit more so that the flexibility of the `solveset` is retained.
