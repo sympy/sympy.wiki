@@ -99,16 +99,28 @@ The current CSE implementation in SymPy is lacking.Consider the following exampl
 >>> cse(P)
 ([(x0, u**2), (x1, 4*u*v), (x2, v**2)], [a*x0*x1 + 6*b*x0*x2 + q*v**4 + u**4*z + w*x1*x2])
 ```
+```
+Multiplications : 19
+Additions/Subtractions : 4
+```
 Normally a implementation of CSE should yield : 
 ```
 >>> cse(P)
 ([(x0, u**2), (x1, u*v), (x2, v**2)], [4*a*x0*x1 + 6*b*x0*x2 + q*x2**2 + x0**2*z + 4*w*x1*x2])
+```
+```
+Multiplications : 16
+Additions/Subtractions : 4
 ```
 The algorithm mentioned in the paper would yield a more optimized result : 
 
 ```
 >>> cse(P)
 ([(x0, u**2), (x1, 4*u)], [u*(u*z + a*x1)*x0 + v**2*(u*(x1*w + v*q) + 6*b*x0)])
+```
+```
+Multiplications : 13
+Additions/Subtractions : 4
 ```
 In some cases SymPy's existing CSE doesn't work at all : 
 
@@ -118,6 +130,10 @@ In some cases SymPy's existing CSE doesn't work at all :
 >>> cse(p)
 ([], [-x**7 + x**5 - x**3 + x])
 ```
+```
+Multiplications : 12
+Additions/Subtractions : 4
+```
 As per the algorithm we get a far more optimized result :
 
 ```
@@ -126,13 +142,7 @@ As per the algorithm we get a far more optimized result :
 >>> cse(p)
 ([(x0, x**2)], [x*(1 - x0*(1 - x0*(1-x0)))])
 ```
-
 ```
-Original:
-Multiplications -> 12
-Additions/Subtractions -> 3
-
-Optimized:
 Multiplications -> 4
 Additions/Subtractions -> 3
 ```
