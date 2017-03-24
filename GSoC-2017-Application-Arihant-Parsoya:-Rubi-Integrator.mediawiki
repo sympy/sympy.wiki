@@ -1,0 +1,508 @@
+= About Me =
+
+== Name and Contact Info ==
+
+Name: Arihant Parsoya
+
+University: [http://iitb.ac.in Indian Institute of Technology Bombay]
+
+Major: Civil Engineering
+
+email: parsoyaarihant@gmail.com
+
+github username: [https://github.com/parsoyaarihant parsoyaarihant]
+
+Blog: https://parsoyaarihant.github.io/blog
+
+Time Zone: IST (UTC +5:30)
+
+== Personal Background ==
+
+Hello, I am Arihant Parsoya a second year undergraduate student at IIT Bombay, India. I am pursuing bachelors degree in Civil Engineering. I work on macOS Sierra with Vim as my primary text editor. Using Vim over sublime drastically improved my productivity. I want to help other people to solve problems using SymPy easily by making its integration module faster and easier to use. I started using Python when I was working on an image processing project using openCV. I like Python for its user intuitive API and large community which is always there to help when needed.
+
+I know Git as I have been using it for over a year now to contribute towards SymPy and other programming projects.
+
+== Programming Experience ==
+
+I have been programming in Python since past 2 years and have greatly improved my knowledge from when I began. I mostly use Python for data analysis in my projects. Python has powerful libraries and good documentation which help any newbie quickly implement his ideas. I began using SymPy around a year ago to recheck my calculations and solve problems which would take long time doing by hand. This helped to improve my productivity in learning courses. I used <code>Singularity Functions</code> extensively while I was taking Solid Mechanics course. Singularity functions are helpful because it gave all the relevant things I needed(such as slope, deviation, etc).
+
+I like building new stuff and tinkering with new ideas. I created things like scrumtracker, open source gaming website, etc. I also participate in coding hackathons very frequently(my team secured 3rd position in Kandy.io).
+
+= Contributions =
+
+I started contributing to SymPy in May 2015. I already had some exposure to open source since I used it extensively for my coding projects. As I submitted my first PR to SymPy, the community was very encouraging and then I realised that being a part of SymPy community is one of the best opportunity I can get to improve myself as programmer and solve real world problems.
+
+Here is the list of all of my contributions in chronological order:
+
+* ('''Open''') <code>Improved pattern matching for is_Pow patterns</code>[https://github.com/sympy/sympy/pull/12396 #12396]
+* ('''Merged''') <code>Improved manual integrate for manualintegrate(x**y, x)</code> [https://github.com/sympy/sympy/pull/12253 #12253]
+* ('''Merged''') <code>Updated expr.coeff() doctstring</code> [https://github.com/sympy/sympy/pull/12201 #12201]
+* ('''Merged''') <code>Empty intersection returns UniversalSet</code> [https://github.com/sympy/sympy/pull/12183 #12183]
+* ('''Merged''') <code>Implemented recursive calling of evalf() function</code> [https://github.com/sympy/sympy/pull/12096 #12096]
+* ('''Merged''') <code>Improved Latex Printing of Piecewise Functions</code> [https://github.com/sympy/sympy/pull/11897 #11897]
+* ('''Merged''') <code>Interval(oo, oo) returns S.EmptySet</code> [https://github.com/sympy/sympy/pull/11796 #11796]
+* ('''Merged''') <code>Enabled ASCII printing of Singularity Functions</code> [https://github.com/sympy/sympy/pull/11794 #11794]
+* ('''Open''') <code>Enabled Non Integer `nu` values in bessel.rewrite()</code> [https://github.com/sympy/sympy/pull/11785 #11785]
+* ('''Closed''') <code>Raises Error instead of RuntimeWarning</code> [https://github.com/sympy/sympy/pull/11729 #11729]
+* ('''Merged''') <code>Improved distance() Function</code> [https://github.com/sympy/sympy/pull/11618 #11618]
+* ('''Merged''') <code>Improved ITE() function</code> [https://github.com/sympy/sympy/pull/11535 #11535]
+* ('''Merged''') <code>Added check_assumptions in Main Namespace</code> [https://github.com/sympy/sympy/pull/11509 #11509]
+* ('''Open''') <code>Changed Printing of Logic Expressions </code> [https://github.com/sympy/sympy/pull/11448 #11448]
+* ('''Open''') <code>Implemented Ellipsis in slicing Sympy Matrices</code> [https://github.com/sympy/sympy/pull/11392 #11392]
+* ('''Open''') <code>Creating Reals set as an alternative to S.Reals</code> [https://github.com/sympy/sympy/pull/11383 #11383]
+* ('''Merged''') <code>Enabled refine_MatMul to accept non Matrix arguments</code> [https://github.com/sympy/sympy/pull/11365 #11365]
+* ('''Merged''') <code>Making is_Mul LaTeX expressions consistent with Pretty Printer</code> [https://github.com/sympy/sympy/pull/11298 #11298]
+* ('''Merged''') <code>Assumptions in assumptions expr.__gt__</code> [https://github.com/sympy/sympy/pull/11276 #11276]
+* ('''Open''') <code>Partial derivative support for as_finite_diff</code> [https://github.com/sympy/sympy/pull/11242 #11242]
+* ('''Merged''') <code>Implemented floordiv in sympy</code> [https://github.com/sympy/sympy/pull/11213 #11213]
+* ('''Merged''') <code>Improving Floor and Ceiling functions</code> [https://github.com/sympy/sympy/pull/11210 #11210]
+* ('''Open''') <code>Enabled support for partial derivatives in as_finite_diff</code> [https://github.com/sympy/sympy/pull/11177 #11177]
+* ('''Open''') <code>Implemented Spherical Coordinate System</code> [https://github.com/sympy/sympy/pull/11133 #11133]
+* ('''Open''') <code>Improved solve_univariate_inequality function</code> [https://github.com/sympy/sympy/pull/11109 #11109]
+* ('''Merged''') <code>Enabled commutative property for MatrixElement</code> [https://github.com/sympy/sympy/pull/ #11084]
+* ('''Merged''') <code>imported missing Poly function in trigsimp.py file </code> [https://github.com/sympy/sympy/pull/11067 #11067]
+
+== Contribution to Symengine ==
+
+* ('''Merged''') <code>Improved sec(x) and csc(x) functions for x = 0 case</code> [https://github.com/symengine/symengine/pull/1020 #1020]
+* ('''Merged''') <code>Moving clang-format back to main tests</code> [https://github.com/symengine/symengine/pull/1004 #1004]
+
+== Issues Reported ==
+
+* ('''Open''') <code>Mathematica Parser Error</code> [https://github.com/sympy/sympy/issues/12309 #12309]
+* ('''Closed''') <code>manualintegrate doesn't check domain of variables</code> [https://github.com/sympy/sympy/issues/12251 #12251]
+* ('''Closed''') <code>Unable to solve heaviside equations</code> [https://github.com/sympy/sympy/issues/11216 #11216]
+* ('''Closed''') <code>Set range of a Symbol</code> [https://github.com/sympy/sympy/issues/11217 #11217]
+
+= The Plan =
+
+== Overview ==
+
+Rule based integration (rubi) consists of ~10,000 transformation rules which have been tabulated since last two centuries. CAS can match the integrand with the right rule to directly solve the integration without using general integration algorithms. Adding rubi to SymPy can be very helpful to SymPys integration module since it frees developers of algorithms from having to worry about the annoying and trivial problems and the special cases, and instead focus on the genuinely hard and interesting problems. Rubi rules are designed such that it always result in simpler expressions, which is helpful to SymPy users.
+
+[[Ondřej Čertík|https://github.com/certik]] has previously [[worked|https://github.com/sympy/sympy/pull/8036]] on implementing rubi, which partially implements a subset of Rubi trigonometric rules in SymPy using if/then/else decision tree. Much of my ideas are inspired from his work.
+
+My intention is to implement Rubi Integrator in SymPy which includes doing the following:
+
+# Improve SymPys pattern matching.
+# Implement ways to automatically generate decision tree by parsing rules implemented in Mathematica.
+# Build tools that check consistency of the rules.
+# Writing and generating documentation of rules.
+# Measuring the speed of module after each module is implemented.
+
+
+== Approach ==
+
+Multiple approaches have been proposed to implement rule based integration(Rubi). Such as:
+
+''' Pattern Matching '''
+
+In this approach, the given expression is matched with all ~10,000 rules until it finds its match. Once matched, rule transformation is applied on the expression. This approach has O(n) time complexity. We need to define new class <code>TransformationRule</code> which is capable of transforming a matching expression when certain conditions are satisfied.
+
+Example(taken from Francesco Bonazzi's proposal)
+``` python
+>>> a, b, x, y = symbols("a b x y")
+>>> tr = TransformationRule(a+sin(b), sin(a)*cos(b), wild=(b,), wildseq=(a,))
+>>> tr.transform(3+x+sin(y))
+sin(3+x)*cos(y)
+```
+
+''' Decision Tree '''
+
+This approach requires implementing decision tree for a known pattern. We need to do some pattern matching beforehand to identify which pattern does the expression belong to and apply rules based on the conditions of <code>Wild</code> variables. Pattern matching in this case will be very localised to small subset of expressions which can be handled easily.
+
+I will be using decision tree approach to implement Rubi integration in SymPy as it allows us to add additional functionality on rules such as returning <code>Piecewise</code> function and narrow down the number of patterns to be matched while searching for correct transformation rule.
+
+== Improve Pattern matching in SymPy ==
+
+SymPy already has <code>.match()</code> functionality which can be used to match expression to patterns. However, it has bugs and we need faster and more optimised pattern matching that can be used to match many patterns. 
+
+Pattern matching in SymPy is limited to structural matching of expressions. It is possible that pattern matching doesn't match the expression properly even though rules are available to integrate it. Sometimes, the expression might not be in just the right form to apply pattern matching on it. For Example:
+
+``` python
+>>> expr = 5 * exp(4*(4 + x))
+>>> pattern = a * exp(b*(c + x))
+>>> expr.match(pattern)
+>>> print(expr.match(pattern))
+None         
+```
+
+This happens because <code>expr</code> automatically simplifies to <code>5*exp(4*x + 16)</code>. The improved pattern matching system will be able to match such patterns by applying transformations on pattern based on assumptions on the variables(<code>Q.is_positive(), Q.is_integer(),</code> etc).
+
+``` python
+>>> pattern = a * exp(b*c + b*x)
+>>> print(expr.match(pattern))
+{a_: 5, b_: 4, c_: 4}
+```
+== manualintegrate and Rubi ==
+
+<code>manualintegrate()</code> in SymPy also relies on rule based integration technique. However the number of rules implemented are very less and are implemented in full generality. It also has functionality to return the steps and rules involved in solving the integration.
+```python
+>>> print(repr(integral_steps((x**2 + 3)**2 , x)))
+RewriteRule(rewritten=x**4 + 6*x**2 + 9, substep=AddRule(substeps=[PowerRule(base=x, exp=4, context=x**4, symbol=x), ConstantTimesRule(constant=6, other=x**2, substep=PowerRule(base=x, exp=2, context=x**2, symbol=x), context=6*x**2, symbol=x), ConstantRule(constant=9, context=9, symbol=x)], context=x**4 + 6*x**2 + 9, symbol=x), context=(x**2 + 3)**2, symbol=x)
+```
+
+Implementing <code>rubi_integrate()</code> will be similar to <code>manualintegrate()</code> and it will be [[merged|https://groups.google.com/d/msg/sympy/MIdVFe3VQGg/OEAZcP2AAQAJ]] with <code>manualintegrate()</code>. So, far only 25 rules are implemented in <code>manualintegrate()</code>. We need to replace those rules with 10,000 rubi integration rules and implement decision trees which identifies correct rule for each expression. I will discuss implementation details in later sections.
+
+== Utility Functions ==
+
+Utility functions are required to facilitate integration methods to check conditions or use other integration technique. For example(written in mathematica):
+``` mathematica
+Int[1/(a_+b_.*x_+c_.*x_^2),x_Symbol] :=
+  -2*Subst[Int[1/Simp[b^2-4*a*c-x^2,x],x],x,b+2*c*x] /;
+FreeQ[{a,b,c},x] && NonzeroQ[b^2-4*a*c]
+```
+Require using <code>Subs[Int[],var,subs], NonzeroQ[exp]</code> functions to solve the equation. There are many other functions that needs to be implemented in order to make implementation of rules easier. I will use functions which are already implemented in mathematica as reference to implement these functions in SymPy. I will implement these functions parallelly while implementing the rules.
+
+== Piecewise function ==
+
+Current <code>integrate()</code>in SymPy is smart enough to return the answer in <code>Piecewise</code> function when necessary conditions are unknown to integrate the expression. In some situations, the rules implemented may not match the expression exactly due to insufficient conditions given in the expression. In these cases, the function should return a <code>Piecewise</code> function whenever possible. For example SymPy returns:
+
+``` python
+>>> integrate(x**y, x)
+⎧log(x)  for y = -1
+⎪                  
+⎪ y + 1            
+⎨x                 
+⎪──────  otherwise
+⎪y + 1             
+⎩         
+>>> integrate(cos(x*y),x)
+⎧   x      for y = 0
+⎪                   
+⎨sin(x⋅y)           
+⎪────────  otherwise
+⎩   y            
+```
+This behaviour is handled by <code>heurisch_wrapper()</code> in heurisch integration algorithm which finds the poles of the function and re-evaluates the integration at the poles. However, this approach require calling the <code>integrate</code> function multiple times and it is best to check the validity of each expression in the rule itself. Aaron [[said|https://github.com/sympy/sympy/pull/12253#issuecomment-284266656]]:
+```
+So even though it requires a check in each rule, I think it's better to do it that way.
+It's also more efficient because we aren't calling solve(), and we aren't even calling integrate() again,
+which would have to run through the whole algorithm (even manualintegrate would have
+to do the pattern matching again). Here we just return the full thing in one step.
+In a more complicated case we may still need to call to integrate() or a specific rule.
+```
+
+Similar behaviour is expected from <code>rubi_integrate()</code>. We can return a <code>Piecewise</code> function in the end of most decision tree (usually in <code>else:</code> condition) depending on the hierarchy of rules.
+
+= Execution =
+
+== Improve Pattern Matching ==
+
+Francesco Bonazzi said:
+
+```
+There should be minimal mathematical sensitive behavior, provided by the canonicalization of the pattern. 
+For example the pattern w+x should match x+y yielding {w: y}, even if the order is not the same. 
+It is better to avoid all complications derived by the mathematically-sensitive pattern matcher in SymPy's core,
+that means, w1*z matched against the expression y should return {} (no match), 
+and not expressions such as {w1: y/z}. The only mathematical sensitive operations should be
+the canonicalizations of the pattern and the expression, after that only structural matching should happen.
+```
+Pattern matching in SymPy needs to be restructured to match the pattern lazily which will be faster and will give simpler answers. Mathematica provides allows adding assumptions to the variables during pattern matching. Improving assumption system of the variables is crutial to improve pattern matching. Currently the <code>.match()</code> function returns same answer, but it is not correct since it doesnt check the assumptions on the variables. When structural matching is not obtained, the function will simplify the pattern itself to check for better match. Example:
+
+``` python
+>>> expr = (4*x)**2
+>>> print(expr.match((b*x)**m), assumptions=(Q.is_positive(b)))
+{m_: 2, b_: 4}
+```
+
+== manualintegrate and Rubi ==
+
+It is important to implement <code>Algebraic</code> module first as many rules in other modules has dependency to integration of Algebraic functions(while using substitution techniques). I plan to implement rules in the order stated in the [[rubi|http://www.apmaths.uwo.ca/%7Earich/IntegrationRules/PortableDocumentFiles/PortableDocumentFiles.html]] website:
+
+# <code>Algebraic</code>
+# <code>Exponential</code>
+# <code>Logarithmic</code>
+# <code>Trigonometric</code>
+# <code>Inverse Trigonometric</code>
+# <code>Hyperbolic</code>
+# <code>Inverse Hyperbolic</code>
+# <code>Special Functions </code>
+# <code>Miscellaneous</code>
+
+```python
+def rubi_integrator(func, var, showRules=False, exprtype=None, hints=None)
+```
+
+I have written a gist [[here|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]] which uses most of <code>manualintegrate()</code> code to implement a subset of Rubi integration rules. We first identify the type of expression(Algebraic, Exponential, etc.) and decide which subset of rules apply for that expression. Pseudo code for classification:
+
+``` python
+def integral_steps(integrand, symbol, **options):
+    integral = IntegralInfo(integrand, symbol)
+    def key(integral):
+        '''
+        Function which categorises integrand into Algebraic, Exponential, etc.
+        '''
+        integrand = integral.integrand
+        elif integrand.has(sympy.sin):
+            return sympy.functions.elementary.trigonometric.sin
+        elif integrand.has(cos):
+            return sympy.functions.elementary.trigonometric.cos
+        elif symbol not in integrand.free_symbols:
+            return sympy.Number
+        else:
+            for cls in (sympy.Pow, sympy.Symbol, sympy.exp, sympy.log,
+                        sympy.Add, sympy.Mul, sympy.atan, sympy.asin, sympy.acos, sympy.Heaviside):
+                if isinstance(integrand, cls):
+                    return cls
+    ...
+    result = do_one(
+        null_safe(switch(key, {
+            sympy.Add: add_rule,
+            sympy.sin: sin_rule,
+            sympy.cos: cos_rule,
+            sympy.Number: constant_rule
+        })),
+        fallback_rule)(integral)
+    return result
+```
+Sometimes we already know the type of expression we are dealing with, in that case, we can pass a <code>exprType</code> argument to the function.
+
+'''Additional Functionality:'''
+
+#  <code>showRules</code> argument can be passed to the function <code>rubi_integrate</code> to show the rule used to evaluate the expression.
+
+#  <code>showSteps</code> argument can be passed to the function <code>rubi_integrate</code> to intermediate steps in the evaluation of the integration.
+
+<code>key()</code> classifies the class of the function and returns the class of the expression. Using<code> do_one()</code>we find the rule which applies to the integrand. Example of decision tree for <code>sin_rule</code>:
+
+``` python
+def sin_rule(integral):
+    integrand, symbol = integral
+    base, exp = integrand.as_base_exp()
+    a = sympy.Wild('a', exclude=[symbol])
+    b = sympy.Wild('b', exclude=[symbol])
+    c = sympy.Wild('c', exclude=[symbol])
+    n = sympy.Wild('n', exclude=[symbol])
+    if integrand.match(c*sympy.sin(a+b*x)**n):
+        cn = integrand.match(c*sympy.sin(a+b*x)**n)
+        if eq(cn[n],0) or eq(cn[b],0) or eq(cn[c],0):
+            return SineRule1(integrand, symbol)
+        else:
+            if ge(cn[n],1):
+                if eq(cn[n],1):
+                    return SineRule2(cn[a],cn[b],cn[c], integrand, symbol)
+    ...
+```
+
+Sample output of <code>integral_steps()</code>:
+
+``` python 
+>>> integral_steps((2*sympy.sin(3 + 0*x))**1,x)
+SineRule1(context=2*sin(3), symbol=x)
+```
+
+''' Implementation of Rules '''
+
+We can implement rules directly in the decision tree itself. Example:
+``` python
+def rubi_linear_rational_integrator(a,b,m,x):
+    if eq(a,0):
+        if eq(m,-1):
+            return log(x)/b
+        else:
+            return x**(m+1)/(m+1)*(b**(m))
+    ...
+```
+Or, define each rule as individual function:
+``` python
+def rubi_linear_rational_integrator(a,b,m,x):
+    if eq(a,0):
+        if eq(m,-1):
+            return rational_linear1(b, integrand, x)
+        else:
+            return rational_linear2(b, m, integrand, x)
+    ...
+
+@evaluates(RationalLinearRule1)
+def rational_linear1(a, integrand, symbol):
+    '''
+    Integral((a*x)**(-1), x) -> log(x)/a
+    '''
+    return log(x/a)
+
+@evaluates(RationalLinearRule2)
+def eval_sine2(a, m, integrand, symbol):
+    '''
+    Integral((a*x)**m, x) -> x**(m+1)/(m+1)*(a**(m))
+    '''
+    return x**(m+1)/(m+1)*(a**(m))
+```
+Defining each rule as a function is a better approach as it allow us to do two additional things:
+# Check consistency of rules after they are implemented.
+# Writing documentation for each rule after function definition.
+
+''' Consistency Check of Rules '''
+
+My goal will be to minimize the number of rules, by making them mutually exclusive while at the same time maximizing their generality.
+
+Defining each rules as separate function allows us to check the rule applied for a particular integrand(For complete sample code please refer [[this gist|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]]):
+``` python
+assert integral_steps((2*sympy.sin(3 + 2*x))**1,x).__class__ == SineRule2
+assert integral_steps((2*sympy.sin(3 + 0*x))**1,x).__class__ == SineRule1
+```
+
+I will develop tests which checks:
+# At most one of the rules can be applicable to any given expression
+# Conditions on a properly defined rule must restrict its application to the domain over which it is valid.
+# Applications of rules must eventually result in an expression that can be made no simpler (i.e. an expression to which no rules applies)
+
+== Decision Tree Generation ==
+
+Rubi integrator has ~10,000 rules which needs to be implemented in python. To enhance my productivity, I am working on generating rules in python by parsing Rubi integration rules  [[written|http://www.apmaths.uwo.ca/%7Earich/DownloadRubi.html]] in Mathematica. I have written a gist [[here|https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac]] which parses some subset of rules. 
+
+Code generation also helps us to add our own rules easily as compared to manual implementation where it becomes difficult to check SymPy code for thousands of rules.
+
+Rubi rules in mathematica are implemented in increasing order of their conditions:
+``` Mathematica
+Int[1/((a_+b_.*x_)*(c_+d_.*x_)),x_Symbol] :=
+  Int[1/(a*c+b*d*x^2),x] /;
+FreeQ[{a,b,c,d},x] && ZeroQ[b*c+a*d]
+
+
+Int[1/((a_.+b_.*x_)*(c_.+d_.*x_)),x_Symbol] :=
+  b/(b*c-a*d)*Int[1/(a+b*x),x] - d/(b*c-a*d)*Int[1/(c+d*x),x] /;
+FreeQ[{a,b,c,d},x] && NonzeroQ[b*c-a*d]
+
+
+Int[(a_.+b_.*x_)^m_.*(c_+d_.*x_)^n_,x_Symbol] :=
+  (a+b*x)^(m+1)*(c+d*x)^(n+1)/((b*c-a*d)*(m+1)) /;
+FreeQ[{a,b,c,d,m,n},x] && NonzeroQ[b*c-a*d] && ZeroQ[m+n+2] && NonzeroQ[m+1]
+```
+We can get individual rules for the above code as(after using pattern matching to get conditions on the variables):
+``` python
+{'pattern': 'Int[1/((a_+b_.*x_)*(c_+d_.*x_)),x_Symbol]', 'transform': 'Int[1/(a*c+b*d*x^2),x]', 'condition': ['n == -1', 'm == -1', 'FreeQ[{a,b,c,d},x]', 'ZeroQ[b*c+a*d]']}
+{'pattern': 'Int[1/((a_.+b_.*x_)*(c_.+d_.*x_)),x_Symbol]', 'transform': 'b/(b*c-a*d)*Int[1/(a+b*x),x] - d/(b*c-a*d)*Int[1/(c+d*x),x]', 'condition': ['n == -1', 'm == -1', 'FreeQ[{a,b,c,d},x]', 'NonzeroQ[b*c-a*d]']}
+{'pattern': 'Int[(a_.+b_.*x_)^m_.*(c_+d_.*x_)^n_,x_Symbol]', 'transform': '(a+b*x)^(m+1)*(c+d*x)^(n+1)/((b*c-a*d)*(m+1))', 'condition': ['FreeQ[{a,b,c,d,m,n},x]', 'NonzeroQ[b*c-a*d]', 'ZeroQ[m+n+2]', 'NonzeroQ[m+1]']}
+{'pattern': 'Int[(a_+b_.*x_)^m_*(c_+d_.*x_)^m_,x_Symbol]', 'transform': 'x*(a+b*x)^m*(c+d*x)^m/(2*m+1) + 2*a*c*m/(2*m+1)*Int[(a+b*x)^(m-1)*(c+d*x)^(m-1),x]', 'condition': ['FreeQ[{a,b,c,d},x]', 'ZeroQ[b*c+a*d]', 'PositiveIntegerQ[m+1/2]']}
+```
+
+After obtaining individual rules and their conditions, we construct a tree using those conditions. Each node in the tree represents a condition. Each parent in the tree can have multiple children  and the leaves of the tree will store the transformed expression. By doing a preorder traversal, it is possible to construct python code for the rules:
+
+``` python
+def _construct_tree(root):
+    '''
+    Function which implements decision tree in SymPy syntax by traversing the decision tree
+    '''
+    if len(root.children) == 0: # Base Case
+        return 'return ' + root.rule
+    if len(root.children) == 1:
+        return 'if ' + str(root.children[0]) + ':' + shift_tab(_construct_tree(root.children[0]))
+    elif len(root.children) == 2:
+        e = 'if ' + str(root.children[0]) + ':'
+        e = e + shift_tab(_construct_tree(root.children[0]))
+        e = e + '\nelse:'
+        e = e + shift_tab(_construct_tree(root.children[1]))
+        return e
+    else:
+        e = 'if ' + str(root.children[0]) + ':'
+        e = e + shift_tab(_construct_tree(root.children[0]))
+        for i in range(1, len(root.children) - 1):
+            e = e + '\nelif:'
+            e = e + shift_tab(_construct_tree(root.children[i]))
+        e = e + '\nelse:'
+        e = e + shift_tab(_construct_tree(root.children[len(root.children) - 1]))
+        return e
+```
+Output for the above function is:
+
+``` python
+if n == -1:
+    if m == -1:
+        if FreeQ({a,b,c,d},x):
+            if ZeroQ(b*c+a*d):
+                return Int(1/(a*c+b*d*x**2),x)
+            else:
+                return b/(b*c-a*d)*Int(1/(a+b*x),x) - d/(b*c-a*d)*Int(1/(c+d*x),x)
+elif:
+    if NonzeroQ(b*c-a*d):
+        if ZeroQ(m+n+2):
+            if NonzeroQ[m+1]:
+                return (a+b*x)**(m+1)*(c+d*x)**(n+1)/((b*c-a*d)*(m+1))
+else:
+    if ZeroQ(b*c+a*d):
+        if PositiveIntegerQ(m+1/2):
+            return x*(a+b*x)**m*(c+d*x)**m/(2*m+1) + 2*a*c*m/(2*m+1)*Int((a+b*x)**(m-1)*(c+d*x)**(m-1),x)
+```
+''' Notes '''
+# The tree generation algorithm needs to be improved further to accommodate for <code>Piecewise</code> functions.
+# The function syntax needs to be improved further using SymPy's Mathematica parser.
+# The current output can be made more efficient by merging two consecutive if statements in the tree to get conditions like: 
+``` python
+if NonzeroQ(b*c-a*d) & ZeroQ(m+n+2) & NonzeroQ(m+1)
+```
+3. Helper functions such as <code>PositiveIntegerQ</code> and <code>NonzeroQ</code> will also be implemented simultaneously while implementing decision tree in sympy.
+
+For complete sample code please refer this [[gist|https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac]].
+
+
+= Timeline =
+
+''' Community Bonding Period (5-30 May) '''
+My vacations will start from 5th May. I will use that time to learn more about pattern matching in SymPy and understand its implementation better. I will begin my work on <code>rubi_integrate</code> parallely to get a head start and implement it for some subset of integrals(probably for Algebraic Linear Products) with complete documentation and testing of rules. This will help me get prepared for the coding period.
+
+''' Week 1 and 2 (30 May - 12 June) '''
+* Rewrite pattern matching algorithm in SymPy
+* Write tests and documentation
+* Submit PR
+
+''' Week 3 (13 June - 19 June) '''
+* Implement parsing functions for Algebraic rules
+* Write tests for <code>rubi_integrate()</code> and consistency check of rules
+* Measure speed of integration as compared to already implemented algorithms in SymPy
+* Write documentation and submit PR
+
+''' Week 4 (20 June - 26 June) '''
+* Implement Logarithmic rules
+
+''' Week 5 (27 June - 3 July) '''
+* Implement Exponential rules
+
+''' Week 6 (4 July - 10 July) '''
+* Implement Trigonometric rules
+
+''' Week 7 (11 July - 17 July) '''
+* Implement Inverse Trigonometric rules
+
+''' Week 8 (18 July - 24 July) '''
+* Implement Hyperbolic and Inverse Hyperbolic rules
+
+''' Week 9 (25 July - 31 July) '''
+* Implement rules for Special functions
+
+''' Week 10 (1 August - 7 August) '''
+* Implement rules for Miscellaneous functions
+
+''' Week 11 (8 August - 14 August) '''
+* Complete Sphinx documentation and produce LaTeX documentation of all rules implemented
+
+''' Week 12 (15 August - 21 August) '''
+* Buffer Period
+
+= How do I fit in? =
+
+I have been working with SymPy for around a year now. I have learnt the algorithms <code>manualintegrate</code> uses and how to integrate Rubi integrator with it. I have been doing calculus for more than four years and I have taken courses in Calculus which covers most of what is required in this project. I am reading up more about pattern matching and algorithms by myself to get more understanding and come up with better ideas of how they can be implemented for expressions. I am comfortable in using Mathics and I have been reading their code to understand how their pattern matching works.
+
+I have worked out my ideas for subset of rules and implemented them in gists([[code generation|https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac]], [[implementation|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]]) to have better understanding of the implementation. I want to use GSoC as a platform to implement my ideas and improve my skills while working closely with SymPy community.
+
+= Notes =
+
+I don't have any commitments during summer and I want to work 50-60 hours per week. My college restarts in August hence I have planned the project timeline in decreasing order of priority. I will commit myself to complete most of my work before August. I will not major have exams till mid September, hence I will still be able to contribute around 30 hours in a week during college.
+
+The work done in this project will form a platform for future rubi based projects such as solvers, matrix algebra, etc. I '''will''' still be closely involved with development of those ideas and fixing any issues and bugs found in this module. It will be interesting to see how the project turns out in the end.
+I believe that this project will be a huge boost for integration module as well as other rubi based projects which are currently under development.
+
+= Relevant Discussions and References =
+
+# [[Ondřej Čertík's PR on Rubi #8036 |https://github.com/sympy/sympy/pull/8036]]
+# Github issues on Rubi integrator [[#12233|https://github.com/sympy/sympy/issues/12233]], [[#7749|https://github.com/sympy/sympy/issues/7749]]
+# [http://www.apmaths.uwo.ca/%7Earich/ Rubi Website]
+# [https://groups.google.com/d/msg/sympy/tZkSSN1fYgo/2lFvLkZJ8XYJ Google Group dicsussion on Pattern Matching]
+# [[Francesco Bonazzi's PR on Sort key for rule pattern dispatch|https://github.com/sympy/sympy/pull/8055]]
+# [[Proposal for a new pattern matching by Francesco Bonazzi's|https://github.com/sympy/sympy/wiki/Proposal-for-a-new-pattern-matching]]
+# [[A Knowledge Repository for Indefinite Integration Based on Transformation Rules by D.J. Jeffrey and A.D. Rich |http://www.apmaths.uwo.ca/%7Earich/A%20Rule-based%20Knowledge%20Repository.pdf]]
+# [[Searching Techniques for Intergral Tables by Richard J Fateman | http://www.academia.edu/156058/Searching_Techniques_for_Integral_Tables]]
+# [[Pattern Matching in Mathematica - Wikipedia | https://en.wikipedia.org/wiki/Pattern_matching#Pattern_matching_in_Mathematica]]
+# [[Patter Matching Functions in Mathematica | http://reference.wolfram.com/language/guide/PatternMatchingFunctions.html]]
+# [[Rules and Patterns in Mathematica|http://reference.wolfram.com/language/guide/RulesAndPatterns.html]]
