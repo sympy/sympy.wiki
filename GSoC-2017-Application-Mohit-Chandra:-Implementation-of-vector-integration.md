@@ -15,16 +15,16 @@
   * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#discussions)
   * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#how-do-i-fit-in)
 
+* ### [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory-for-higher-dimension-vector-calculus)
 
 * ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
-  * [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory-for-higher-dimension-vector-calculus)
   * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
-    * [Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
   * Surface Integration
   * Stokes Theorem
   * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration-in-3-d)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-1)
   * Surface Integration in 3-D
 
 ***
@@ -110,25 +110,10 @@ In addition to this, I also followed the book "Vector Calculus" by Susan Jane Co
 
 ***
 
-# Implementation
+# Theory for Higher Dimension Vector Calculus
+
 ***
-
-## Approach
-
-My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 4 subparts.
-The four submodules/subparts are:
-1. Line integrals.
-2. Surface integrals
-3. Stokes and Gauss Theorem related module.
-4. Module on 3-D application of Line and Surface integration (if time permits)
-
-Each submodule would be developed using the evolutionary model with unit testing.
-***
-
-## Theory for Higher Dimension Vector Calculus
-
-### Theory for Differential k-form expressions
-
+## Theory for Differential k-form expressions
 
 **1.** Basic (differential) k-form on ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n}) is an expression of the form: ![](https://latex.codecogs.com/gif.latex?\large&space;{\displaystyle&space;dx^{i_{1}}\wedge&space;dx^{i_{2}}\wedge&space;\cdots&space;\wedge&space;dx^{i_{k}}}) where 
 1<= ![](https://latex.codecogs.com/gif.latex?\large&space;i_{j}) <= n for j = , .... ,k and '^' denotes the exterior derivative.
@@ -148,7 +133,8 @@ where det is the determinant and ![](https://latex.codecogs.com/gif.latex?\large
 
 where **F** is a function defined on ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n}) and **![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;_{x_{0}})** is a k-differential expression evaluated at ![](https://latex.codecogs.com/gif.latex?\large&space;x_{0})
 
-### Theory for Vector Integration in Higher Dimension
+## Theory for Vector Integration in Higher Dimension
+
 
 **1**. General definition of vector integration for n-dimensional differential k-form requires a detailed analysis of the field/function and also of the the n-dimensional vectors involved. Here, the concept of parameterization plays a major role as we can define the path/surface for integration in terms of these parameterized variables.
 
@@ -162,7 +148,82 @@ where ![](https://latex.codecogs.com/gif.latex?\large&space;u_{1},&space;u_{2},.
 
 *** 
 
+# Implementation
+***
+
+## Approach
+
+My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 4 subparts.
+The four submodules/subparts are:
+1. Line integrals.
+2. Surface integrals
+3. Stokes and Gauss Theorem related module.
+4. Module on 3-D application of Line and Surface integration (if time permits)
+
+Each submodule would be developed using the evolutionary model with unit testing.
+***
+
+
+
 ## Line Integration
+
+In this subpart, I would work on the implementation of Line integration of vector field over a given path in n dimensions. This would allow the user to perform `Line integration in n-dimension` using 0-form expressions.
+
+* **`Line Integration`** in higher dimensions: Let  ![](https://latex.codecogs.com/gif.latex?\large&space;x:\left&space;[&space;a&space;\;&space;b&space;\right&space;]\rightarrow&space;\mathbb{R}^n) be a ![](https://latex.codecogs.com/gif.latex?\large&space;C^1) path in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n}) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega) is a 1-form defined over an open set ![](https://latex.codecogs.com/gif.latex?\large&space;U\subseteq&space;\mathbb{R}^n) such as 
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;=&space;F_{1}dx_{1}&space;&plus;&space;F_{2}dx_{2}&space;&plus;&space;....&space;&plus;&space;F_{n}dx_{n})  where ![](https://latex.codecogs.com/gif.latex?\large&space;F) is a vector field.
+
+& ![](https://latex.codecogs.com/gif.latex?\large&space;F&space;\equiv&space;(F_{1},F_{2},....,F_{n}))
+
+   * Then , **Line Integration is given by**
+
+     ![](https://latex.codecogs.com/gif.latex?\large&space;\int&space;_{x}&space;\omega&space;=&space;\int_{a}^{b}&space;F(x(t))\cdot&space;x'(t)&space;dt&space;=&space;\int&space;_{x}&space;F\cdot&space;ds)
+
+
+### Functional Implementation
+
+* The **`line_integral`** function would be defined as:
+
+`def line_integral(field , para_path , para_var , dim , lower_b , upper_b):`
+
+**Here**
+
+   * **field** is the vector field in `dimension = dim` and represented as a tuple.
+   * **para_path** is the path defined in terms of `para_var` and represented as a tuple.
+   * **para_var** is the variable for parametrization.
+   * **dim** is the dimension.
+   * **lower_b** represents the lower bound for `para_var`.
+   * **upper_b** represents the upper bound for `para_var`.
+
+**pseudocode**
+
+```
+Step 1. Check for conditions whether: 1. the inputs are in required forms.
+                                      2. len(field)==dim.
+                                      3. Field is an instance of vector.
+
+Step 2. for element in para_path:
+            diff_path.append(diff(element,para_var))
+
+Step 3. for element in field:
+            substitute para_var in element according to para_path
+
+Step 4. i=0
+        while i<dim:
+              new_expr = new_expr + field[i]*diff_path[i]
+
+Step 5. value = integrate(new_expr , (para_var , lower_b , upper_b))
+        return value
+``` 
+
+**Example**
+```
+To be updated
+
+``` 
+*** 
+ 
+## Line integration in 3-D
 
 In this submodule, I would be implementing line integration. I plan to further subdivide line integration into two parts:
 * Scalar Line Integration.
@@ -175,13 +236,6 @@ For Example:   1.f(x,y,z) = 3*R.x - R.y + R.z [Case of Scalar line integration]
  
 where R = CoordSysCartesian('R') (according to sympy conventions)
 ```
-### Theory
-
-
-*** 
- 
-## Line integration in 3-D
-
 ### Functional Implementation
 
 I aim to apply this submodule in **vector/functions.py** as a functions.
