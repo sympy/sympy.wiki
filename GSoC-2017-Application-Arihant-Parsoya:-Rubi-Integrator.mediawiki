@@ -18,21 +18,18 @@ Time Zone: IST (UTC +5:30)
 
 == Personal Background ==
 
-Hello, I am Arihant Parsoya a second year undergraduate student at IIT Bombay, India. I am pursuing bachelors degree in Civil Engineering. I work on macOS Sierra with Vim as my primary text editor. Using Vim over sublime drastically improved my productivity. I want to help other people to solve problems using SymPy easily by making its integration module faster and easier to use. I started using Python when I was working on an image processing project using openCV. I like Python for its user intuitive API and large community which is always there to help when needed.
-
-I know Git as I have been using it for over a year now to contribute towards SymPy and other programming projects.
+I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am pursuing Bachelors degree in Civil Engineering. I work on macOS Sierra with Vim as my primary text editor. Using Vim over sublime drastically improved my productivity. I want to help others solve problems using SymPy effortlessly by making its integration module faster and easier to use. I started using Python when I was working on an image processing project using openCV. I like Python for its user intuitive API and large community which is readily available for help. I have been using Git for over a year now to contribute towards SymPy and other programming projects based on openCV and data analysis.
 
 == Programming Experience ==
 
-I have been programming in Python since past 2 years and have greatly improved my knowledge from when I began. I mostly use Python for data analysis in my projects. Python has powerful libraries and good documentation which help any newbie quickly implement his ideas. I began using SymPy around a year ago to recheck my calculations and solve problems which would take long time doing by hand. This helped to improve my productivity in learning courses. I used <code>Singularity Functions</code> extensively while I was taking Solid Mechanics course. Singularity functions are helpful because it gave all the relevant things I needed(such as slope, deviation, etc).
-
-I like building new stuff and tinkering with new ideas. I created things like scrumtracker, open source gaming website, etc. I also participate in coding hackathons very frequently(my team secured 3rd position in Kandy.io).
+I have been programming in Python since the last two years and have I like to believe I have garnered a good amount of knowledge. I use Python most of the times for data analysis in my projects. Python has powerful libraries and good documentation which help any beginners implement ideas easily. I began using SymPy around a year ago to recheck my calculations and solve problems with tedious hand calculations. This helped improve my productivity in learning courses. I used Singularity Functions extensively while I was taking Solid Mechanics course. Singularity functions are helpful because it gave all the relevant parameters I needed(such as slope, deviation, etc).
+I like building new things and tinkering with ideas. I have created things like scrumtracker, open source gaming website, etc. I also participate in coding hackathons very frequently. My team secured 3rd position in Kandy.io hackathon where we built online medical checkup system.
 
 = Contributions =
 
-I started contributing to SymPy in May 2015. I already had some exposure to open source since I used it extensively for my coding projects. As I submitted my first PR to SymPy, the community was very encouraging and then I realised that being a part of SymPy community is one of the best opportunity I can get to improve myself as programmer and solve real world problems.
+I started contributing to SymPy in May 2015. I already had some exposure to open source since I used it extensively for my coding projects. When I submitted my first PR to SymPy, the community was very encouraging and that is when I realised that being a part of SymPy community would be one of the best opportunity to improve myself as a  programmer and solve real world problems.
 
-Here is the list of all of my contributions in chronological order:
+Here is the list of my contributions in chronological order:
 
 * ('''Open''') <code>Improved pattern matching for is_Pow patterns</code>[https://github.com/sympy/sympy/pull/12396 #12396]
 * ('''Merged''') <code>Improved manual integrate for manualintegrate(x**y, x)</code> [https://github.com/sympy/sympy/pull/12253 #12253]
@@ -482,16 +479,15 @@ My vacations will start from 5th May. I will use that time to learn more about p
 
 = How do I fit in? =
 
-I have been working with SymPy for around a year now. I have learnt the algorithms <code>manualintegrate</code> uses and how to integrate Rubi integrator with it. I have been doing calculus for more than four years and I have taken courses in Calculus which covers most of what is required in this project. I am reading up more about pattern matching and algorithms by myself to get more understanding and come up with better ideas of how they can be implemented for expressions. I am comfortable in using Mathics and I have been reading their code to understand how their pattern matching works.
+I have been working with SymPy for around a year now. I have learnt the algorithms manualintegrate uses and how to integrate Rubi integrator with it. I have been doing courses of calculus for more than four years now, which covers most of what is required in this project. I am reading up more about pattern matching and algorithms to get more understanding of the topic and to come up with better ideas on implementation of expressions. I am comfortable in using Mathics and have been reading their code to understand how their pattern matching works.
 
 I have worked out my ideas for subset of rules and implemented them in gists([[code generation|https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac]], [[implementation|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]]) to have better understanding of the implementation. I want to use GSoC as a platform to implement my ideas and improve my skills while working closely with SymPy community.
 
 = Notes =
 
-I don't have any commitments during summer and I want to work 50-60 hours per week. My college restarts in August hence I have planned the project timeline in decreasing order of priority. I will commit myself to complete most of my work before August. I will not major have exams till mid September, hence I will still be able to contribute around 30 hours in a week during college.
+I don't have any commitments during summer and I amg to work 50-60 hours per week during Summers. My college restarts in August hence I have planned the project timeline in decreasing order of priority. I will commit myself to complete most of my work before August. I will not have major exams till mid September and thus will still be able to contribute around 30 hours in a week during college.
 
-The work done in this project will form a platform for future rubi based projects such as solvers, matrix algebra, etc. I '''will''' still be closely involved with development of those ideas and fixing any issues and bugs found in this module. It will be interesting to see how the project turns out in the end.
-I believe that this project will be a huge boost for integration module as well as other rubi based projects which are currently under development.
+The work done in this project will form a platform for future rubi based projects such as solvers, matrix algebra, etc. I wish to be closely involved with development of those ideas and fixing any issues and bugs found in this module. I believe that this project will be a huge boost for integration module as well as other Rubi based projects which are currently under development.
 
 = Relevant Discussions and References =
 
