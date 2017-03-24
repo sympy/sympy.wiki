@@ -84,7 +84,9 @@ From the perspective of a Computer Algebra System(CAS) , CSE serves as a backend
 ----------------
 My propsal is to improve the Code Generation module in SymPy of which an important part would be to implement an efficient CSE algorithm. The data structures and workflow to implement a robust CSE is detailed here : [[1](http://cseweb.ucsd.edu/~kastner/papers/tech-poly_factorization_cse.pdf)]. The complete details of the algorithm and well as comparison with some other existing techniques are written in this thesis : [[4](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.113.4151&rep=rep1&type=pdf)].
 
-Next is to incorporate CSE into the code generation module, which has not been done with the existing CSE. Apart from CSE, there are various issues related to Code Generation which I plan to fix as mentioned below in Implementation Details.
+It seems that some organizations have a [dedicated bug-fixing project](https://groups.google.com/forum/#!msg/sympy/nA55exR976Q/vD7DqTVODgAJ) offered during the summer. According to me, it's better if such a project is focused on a particular functionality or module. In Phase II of my project, I plan to take up and fix various important issues related to `codegen` and associated utilities.
+ 
+Phase I will end with the incorporation of CSE into the code generation module, which has not been done with the existing CSE. This should be an option which the user will be allowed to set, as it is debatable whether this makes generated code better or not. Sometimes it [does](https://groups.google.com/d/msg/sympy/omYuHN68-_U/faQiIWPuAAAJ) , sometimes most compilers are good enough and CSE is [not really required](https://groups.google.com/d/msg/sympy/CqGMUEaSj3I/G9Bv2so-odkJ).
 
 ### Importance of the Project :
 -----------
