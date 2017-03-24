@@ -54,15 +54,15 @@ I stumbled upon SymPy while searching for Mathematics related projects on GitHub
  - [ntheory : Add functionality to return list of all factors](https://github.com/sympy/sympy/pull/12194)
  - [integrals : Add singularity test for Zero denominator](https://github.com/sympy/sympy/pull/12142)
  - [core : Float constructor allows to set binary or decimal precision](https://github.com/sympy/sympy/pull/12227)
+ - [sympify : Added support for translating basic numpy datatypes](https://github.com/sympy/sympy/pull/11666)
 
 ##### Unmerged :
  -  [matrices:Matrix**exponent stays unevaluated for non-integer exponent](https://github.com/sympy/sympy/pull/11648) **(Needs Decision)**
  -  [matrices : Add an optional key 'evaluate' for MatPow.](https://github.com/sympy/sympy/pull/11843) **(Needs Decision)**
- -  [[WIP]sympify : Added support for translating basic numpy datatypes](https://github.com/sympy/sympy/pull/11666)
  -  [Matrix : transpose of non-complex symbol returns the same symbol](https://github.com/sympy/sympy/pull/11733)
  -  [solve : Solutions with spurious real/imaginary terms are discarded)](https://github.com/sympy/sympy/pull/11815)
  -  [Add contour plot function](https://github.com/sympy/sympy/pull/12049)
- -  [vector : Add Laplacian and Vector Laplacian support](https://github.com/sympy/sympy/pull/12261)
+ -  [vector : Add Laplacian support](https://github.com/sympy/sympy/pull/12261)
  
 ### Introduction :
 ----------
