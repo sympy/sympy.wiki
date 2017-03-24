@@ -36,6 +36,7 @@ I work on Ubuntu 16.04 LTS with Atom and Sublime Text as my primary text editors
 I love working and contributing in python because of it's simple syntax and powerful functions for text and expression processing. It's design philosophy which emphasizes code readability (notably using whitespace indentation to delimit code blocks rather than curly braces or keywords), and a syntax which allows programmers to express concepts in fewer lines of code than possible in languages such as C++ or Java particularly interests me to work in it.
 
 I have been working on sympy for quite some time now and I found these features to be very interesting and are my favorites:
+
 1. Ability to make and use various geometrical objects as variables like a line, ellipse, polygon etc. Also use many such geometrical objects to find intersections, areas of common portion etc. with other objects.
 
 `````
@@ -98,21 +99,21 @@ I have been working on sympy for quite some time now and I found these features 
 sympy already has a very powerful `solve` function which takes parameters `(function, symbols, flags)` as input and algebraically solves equations and system of equations.
 Currently, the supported types include:
 
-* polynomial
-* transcendental
-* piecewise combinations of the above
-* systems of linear and polynomial equations
-* systems containing relational expressions.
+- polynomial
+- transcendental
+- piecewise combinations of the above
+- systems of linear and polynomial equations
+- systems containing relational expressions.
 
 The output varies according to the input and can be seen by examples:
-* boolean or univariate Relational
+- boolean or univariate Relational
 
 ````
 >>> solve(x < 3)
     (-oo < x) & (x < 3)
 ````
 
-* single expression and single symbol that is in the expression
+- single expression and single symbol that is in the expression
 
 ````
 >>> solve(x - y, x)
@@ -123,7 +124,7 @@ The output varies according to the input and can be seen by examples:
     [3]
 ````
 
-* single expression and more than 1 symbol
+- single expression and more than 1 symbol
 
 ````
 >>> solve(x - y**2, x, y)
@@ -136,36 +137,52 @@ The output varies according to the input and can be seen by examples:
     [{y: -x*sqrt(exp(x))}, {y: x*sqrt(exp(x))}]
 ````
 
-* to always get a list of solution mappings, use flag dict=True
+- to always get a list of solution mappings, use flag dict=True
 ````
 >>> solve(x - 3, dict=True)
     [{x: 3}]
 ````
 
-* to get a list of symbols and set of solution(s) use flag set=True
+- to get a list of symbols and set of solution(s) use flag set=True
 ````
 >>> solve([x**2 - 3, y - 1], set=True)
     ([x, y], {(-sqrt(3), 1), (sqrt(3), 1)})
 ````
 
 But it has a lot of major issues like:
+
 1. It doesn't have a consistent output for various types of solutions & it needs to return a lot of types of solutions consistently:
 
-* Multiple solutions: `x**2 == 1`
-* No Solution: `x**2 + 1 == 0; x is real`
-* Interval of solution: `floor(x) == 0`
-* Infinitely many solutions: `sin(x) == 0`
-* Multivariate functions with point solutions `x**2 + y**2 == 0`
-* Multivariate functions with non point solution `x**2 + y**2 == 1`
-* System of equations `x + y == 1` and `x - y == 0`
-* Relational `x > 0`
-* And the most important case "We don't Know"
+- Multiple solutions: `x**2 == 1`
+- No Solution: `x**2 + 1 == 0; x is real`
+- Interval of solution: `floor(x) == 0`
+- Infinitely many solutions: `sin(x) == 0`
+- Multivariate functions with point solutions `x**2 + y**2 == 0`
+- Multivariate functions with non point solution `x**2 + y**2 == 1`
+- System of equations `x + y == 1` and `x - y == 0`
+- Relational `x > 0`
+- And the most important case "We don't Know"
 
 2. The input API is a mess, there are a lot of parameters. Many of them are not needed and they makes it hard for the user and the developers to work on solvers.
 
 3. There are cases like finding the maxima and minima of function using critical points where it is important to know if it has returned all the solutions. `solve` does not guarantee this.
 
+`solveset` was implemented as a GSOC Project in 2014 by [Harsh Gupta](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Harsh-Gupta:-Solvers) and has a much cleaner input and output interface. The problem with `solveset` is that it is not yet at par in functionality with the `solve` function and cannot calculate solutions for many cases for which it raises `Not Implemented Error`.
 
+It solved many of the above listed issues like returning multiple and infinitely many solutions.For example:
+for `sin(x) = 0`, `solveset` returns `{2⋅n⋅π | n ∊ ℤ} ∪ {2⋅n⋅π + π | n ∊ ℤ}` whereas `solve` only returns `[0, π]`.
+Also, `solveset` returns a solution only when it can guarantee that it returns all solutions.
+
+My project would be mainly concerned with:
+
+- Making a new transcendental equation solver (`transolve`) which will effectively use `bivariate.py` and will be much more modular and extensible as compared to the present method (`_tsolve`). Also, I would like to add a `Set` output interface to `transolve` which would enable it to be used by `solveset` to solve Transcendental equations much more effectively and quickly and also make the code base for the solvers module much more cleaner and efficient.
+
+- Integrating helper solvers like `linsolve`, `nonlinsolve` and `solve_decomposition` with `solveset` which will make it capable of solving a system of equations and for more than one variable.
+
+- Building the set infrastructure to handle multidimensional ImageSet along with the development in solvers to ensure that the set functionality is maintained in `solveset` with the updated set infrastructure.
+
+- Improve the trigonometric solver of `solveset` and handle trigonometric system of equations seperately in `nonlinsolve` so that it handles trigonometric and transcendental equations correctly all the time. 
+ 
 ## Progress & Discussions till now
 ## My Plan
 ## Execution
