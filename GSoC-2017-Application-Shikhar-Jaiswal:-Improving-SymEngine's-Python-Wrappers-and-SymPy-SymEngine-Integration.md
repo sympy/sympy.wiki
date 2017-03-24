@@ -104,7 +104,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 
 ### SymEngine.py
 
-* [Wrapped](https://github.com/symengine/symengine.py/pull/134) `sech`, `csch`, `acsch` and `asech` functions **(Pending)**
+* [Wrapped](https://github.com/symengine/symengine.py/pull/134) `sech`, `csch`, `acsch` and `asech` functions **(Merged)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/133) `DenseMatrix::reshape()` function **(Merged)**
 * [Formatted](https://github.com/symengine/symengine.py/pull/131) `.py` files according to PEP8 **(Merged)** 
 * [Refactored](https://github.com/symengine/symengine.py/pull/129) `DenseMatrix` class and introduced `MutableDenseMatrix` and `ImmutableDenseMarix` classes **(Pending)**
