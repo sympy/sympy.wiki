@@ -29,6 +29,7 @@ To achieve the aforementioned, I started looking out for organisations, and with
 * To sympy : 
 1. [#issue12300(**merged**)](https://github.com/bhavishyagopesh/sympy/pulls?q=is%3Apr+is%3Aclosed)
 2. [#issue11967](https://github.com/sympy/sympy/pull/12354#issuecomment-287689792)
+3.[#issue9506](https://github.com/sympy/sympy/pull/12415)
 * To [hyper -h2](https://github.com/bhavishyagopesh/hyper-h2/pulls?q=is%3Apr+is%3Aclosed) : Wrote tests for hyper-h2-protocol stack.
 * To [coala](https://github.com/bhavishyagopesh/coala/pulls) : Discussed various issues, wrote example bears and also contributed to documentation.
 * To [Mailman](https://gitlab.com/bhavish_grayhat/) : Read about internet protocols,RFCs and various implementations to solve security issues of Mailman(To generate encrypted lists,using python crypto libraries like OpenSSL).Also suggested various threat models and their remedies.Also deployed mailman on specific domain by using POSTFIX.Also deployed docker(containers) to test my code.
@@ -123,5 +124,5 @@ And at last push the changes.
 I would like to explore the complex mathematical portions of sympy and as I read more about Number Theory, Combinatorics and Graph Theory, would contribute in that domain too.Though I haven't done much Machine Learning till now but I would love to work on incorporating some kind of ML API in sympy.Also I'll be maintaining a blog to help for future G-SoCers. I would also like to participate in various events organised by sympy.
 
 NOTE : 
-* The timeline proposed would be flexible(I'll try hard to finish work before the committed dates so that so that I could document and test everything properly.) 
+* The timeline proposed would be flexible(I'll try hard to finish work before the committed dates so that I could document and test everything properly.) 
 * Also I dont have any commitments During this summers and I can give any amount of time(humanely possible) to complete this project.
