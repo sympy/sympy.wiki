@@ -13,6 +13,7 @@
 
 
 **Programming preferences and experience**:
+
 I have taken an introductory CS course in Python at my school, and while I am not enrolled in any programming classes this semester, I recently set up my GitHub account and am independently working on becoming more proficient in Python and Git through Code Academy. I would say that by the end of the semester and the start of the program I will be a solid beginner in both.  I am a second-year pure math major and would put my math level at “intermediate”  I also have an on-site mentor, Christelle Vincent, PhD, who would be available over the summer.
 
 My computer platform is a PC running Ubuntu.  I have only used Python to code, and I use Idle as an editor.  My CS class used Python in Idle, so it was my first exposure to coding, and I’ve stuck with the same language and editor.  Although I have not tried any other languages yet and don’t have another language to compare it to, a feature of Python that I like is how beginner-friendly it is.  It was a great starting point for me to get into coding and while it is easier to learn than other languages, it can still build complex software such as SymPy.  I plan on trying other languages and have an interest in learning Java through Codecademy.  I have not used any other version-control software except Git, which I am still new to.  Once I am more advanced in Git, then I would be open to exploring other version-control systems.
@@ -30,6 +31,7 @@ My other PR was testing for this function.  I actually unknowingly tried to crea
 
 
 **Project**:
+
 Currently, SymPy only accepts vectors in Cartesian coordinates.  However, a user may wish to use another system such as cylindrical, spherical, or polar (essentially 2D spherical) coordinates.  These systems can be applied to certain problems in calculus and other areas of higher math which is why they are useful tools to include in SymPy.  As a math major, vectors interest me because lines and vectors are simple elements that are well-understood, but they can be used to solve very complicated problems.  I took linear algebra and calculus I-III, all of which heavily emphasized vectors.  
 
 To implement a system that divides the coordinate systems into classes would be helpful so that a user may define which system they would like to use.  The framework for each class would parallel the existing class CoordSysCartesian for both consistency and readability. Once the classes have been created, creating functions to convert between them would be a logical next step.  The creation of each class is a natural place for a pull request to break the project into manageable branches.  Adding functions to convert between them could be a pull request as well.
@@ -38,8 +40,10 @@ As an extension to this project, once the classes handling different coordinate 
 
 
 **Timeline**:
+
 For a timeline, this project can be broken up into four distinct parts: creation of polar/spherical coordinate class, creation of cylindrical coordinate class, creation of conversion functions, and the handling for allowing these new classes to work with existing vector functions such as dot and cross.  I would think that the creation of the classes would be the majority of the work, as the latter two parts would draw heavily on existing architecture within SymPy.  I have no other commitments or any vacations planned during the course of this program, so I will be available and willing to work a minimum of 40 hours per week.
 
 
 **What I Hope to Get**:
+
 I view Summer of Code as an opportunity to immerse myself in coding.  I view SymPy as an opportunity to merge coding with my passion for math.  I hope that by coding mathematical concepts and problems, I will emerge with a deeper understanding of the mathematics involved because in order to code math, you must understand every aspect of the problem, otherwise the code won’t run or it will give unexpected errors.  I hope that the learning experience of participating in Summer of Code will allow me to be a better coder and mathematician.
