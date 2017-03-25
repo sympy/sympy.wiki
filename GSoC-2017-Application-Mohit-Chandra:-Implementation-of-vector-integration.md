@@ -15,7 +15,7 @@
   * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#discussions)
   * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#how-do-i-fit-in)
 
-* ### [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory-for-higher-dimension-vector-calculus)
+* ### [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory-for-higher-dimension-vector-calculus-1)
 
 * ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
@@ -271,20 +271,20 @@ Step 2). for var in para_var:
                diff_path.append(diff(element, var))
 
 Step 3.1). if str_type=='vector':
-           if not type(field)==tuple or len(tup)!=3:
-              Raise error
-           else:
-              new_expr = S.Zero
-              for element in diff_path.append:
-                  substitute the values in variables according to para_path
-              for element in field:
-                  substitute the values in variables according to para_path
+             if not type(field)==tuple or len(tup)!=3:
+                Raise error
+             else:
+                new_expr = S.Zero
+                for element in diff_path.append:
+                    substitute the values in variables according to para_path
+                for element in field:
+                    substitute the values in variables according to para_path
               
-              new_expr = field[0]*(diff_path[1]*diff_path[5]-diff_path[2]*diff_path[4]) + 
-                         field[1]*(diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5]) + 
-                         field[2]*(diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])
+                new_expr = field[0]*(diff_path[1]*diff_path[5]-diff_path[2]*diff_path[4]) + 
+                           field[1]*(diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5]) + 
+                           field[2]*(diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])
 
-              result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
+                result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
 
 
 Step 3.2). if str_type=='scalar':
