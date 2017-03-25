@@ -51,9 +51,10 @@ To achieve the aforementioned, I started looking out for organisations, and with
 1. Got AIR(all india rank) - 169 in JEE Advanced(Entrance Test for getting admission to IITs)
 2. Got selected for INPHO(Indian national Physics Olympiad, path to IPhO)(top 1% in India)
 3. Cleared INAO(Astronomy olympiad,involved huge portions of classical mechanics)
-## Experience with Physics : 
+## Experience with Physics, Python and C++ : 
 * Books Read (Core Physics) : Feynman Lectures,I.E Irodov, Krotov, Klepner ,David Morin, Griffiths.
-
+* For Python(following) : The hitchhiker's guide, official docs.
+* For C++(following) : Book from Bjarne Stroustrup.
 # Project Proposal : 
 ## Abstract : 
 To improve efficiency of EoM(Eq. of motion generation) by improving upon the sympy(mechanics package),refactoring code,profiling slow functions and implementing similar modules in C++(for SymEngine).Providing wrappers for(these modules in C++) ease of use in Sympy and reaching certain benchmarks(complex multibody problems in python for now.)
