@@ -21,10 +21,11 @@
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
   * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
-  * Surface Integration
+  * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#surface-integration)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-1)
   * Stokes Theorem
   * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration-in-3-d)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-1)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-2)
   * Surface Integration in 3-D
 
 ***
@@ -167,7 +168,7 @@ Each submodule would be developed using the evolutionary model with unit testing
 
 ## Line Integration
 
-In this subpart, I would work on the implementation of Line integration of vector field over a given path in n dimensions. This would allow the user to perform `Line integration in n-dimension` using 0-form expressions.
+In this subpart, I would work on the implementation of Line integration of vector field over a given path in n dimensions. This would allow the user to perform `Line integration in n-dimension` using 1-form expressions.
 
 * **`Line Integration`** in higher dimensions: Let  ![](https://latex.codecogs.com/gif.latex?\large&space;x:\left&space;[&space;a&space;\;&space;b&space;\right&space;]\rightarrow&space;\mathbb{R}^n) be a ![](https://latex.codecogs.com/gif.latex?\large&space;C^1) path in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n}) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega) is a 1-form defined over an open set ![](https://latex.codecogs.com/gif.latex?\large&space;U\subseteq&space;\mathbb{R}^n) such as 
 
@@ -198,31 +199,120 @@ In this subpart, I would work on the implementation of Line integration of vecto
 **pseudocode**
 
 ```
-Step 1. Check for conditions whether: 1. the inputs are in required forms.
+Step 1). Check for conditions whether: 1. the inputs are in required forms.
                                       2. len(field)==dim.
                                       3. Field is an instance of vector.
 
-Step 2. for element in para_path:
+Step 2). for element in para_path:
             diff_path.append(diff(element,para_var))
 
-Step 3. for element in field:
+Step 3). for element in field:
             substitute para_var in element according to para_path
 
-Step 4. i=0
-        while i<dim:
-              new_expr = new_expr + field[i]*diff_path[i]
+Step 4). i=0
+         new_expr = S.Zero
+         while i<dim:
+               new_expr = new_expr + field[i]*diff_path[i]
 
-Step 5. value = integrate(new_expr , (para_var , lower_b , upper_b))
+Step 5). value = integrate(new_expr , (para_var , lower_b , upper_b))
         return value
 ``` 
 
-**Example**
+**WOrking Example**
 ```
 To be updated
 
 ``` 
 *** 
+
+## Surface Integration
+
+In this subpart, I would work on the surface integrations using the 2-form differential expressions. After having discussions with Kalevi Suominen, I realized that surface integation when considered beyond 3- dimensions would not represent the curl given by the the pair of vectors/basis . Therefore I have kept Surface integration limited to 3-D (unlike Line integration). In addition to this, the proposed `Surface Integration` function would allow both scalar and vector fields for integration.
+
+* **`Vector Surface Integration:`**  Let D be a bounded connected region in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^2) & let ![](https://latex.codecogs.com/gif.latex?\large&space;X:D\rightarrow&space;\mathbb{R}^3) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;=&space;F_{1}dy\wedge&space;dz&space;&plus;&space;F_{2}dz\wedge&space;dx&space;&plus;&space;F_{3}dx\wedge&space;dy) where ![](https://latex.codecogs.com/gif.latex?\large&space;F&space;=&space;F_{1}i&space;&plus;&space;F_{2}j&space;&plus;&space;F_{3}k). Then **Vector surface integration is given by**
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;\omega&space;_{s,t}&space;(T_{s},T_{t})&space;ds&space;dt)  where s & t are parametrized variables.
+
+* **`Scalar Surface Integration`** For this type of integration we have a scalar Field in terms of variables (x,y,z) then ** Scalar surface integration is given by **
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;F(x(s,t))*\left&space;\|&space;N(s,t)&space;\right&space;\|dsdt) where **x(t)** represents the parametrized path in terms of parametrized variables , **N** represents the normal.
+
+Example of different types of fields
+```
+               1.f(x,y,z) = 3*R.x - R.y + R.z [Case of Scalar surface integration]
+               2.f(x,y,z) = 3*R.x*R.i - R.y*R.j + R.z*R.k [Case of Vector surface integration]
  
+where R = CoordSysCartesian('R') (according to sympy conventions)
+```
+
+### Functional Implementation
+
+* The **`surface_integral`** function would be defined as:
+
+`def line_integral(field , para_path , para_var, lower_b_1 , lower_b_2, upper_b_1, upper_b_2, str_type):`
+
+**Here**
+
+   * **field** is the field in and represented as a tuple (if `str_type=='vector') else it is an expression.
+   * **para_path** is the path defined in terms of `para_var` and represented as a tuple.
+   * **para_var** representes the variable for parametrization and represented as tuple.
+   * **lower_b_1** represents the lower bound for first variable in `para_var`.
+   * **upper_b_1** represents the upper bound for first variable in `para_var`.
+   * **lower_b_2** represents the lower bound for second variable in `para_var`.
+   * **upper_b_2** represents the upper bound for second variable in `para_var`.
+   * **str_type** represents whether the intergration is `scalar` or `vector`.
+
+**pseudocode**
+```
+Step 1). Check for conditions whether: 1. the inputs are in required forms.
+
+Step 2). for var in para_var:
+           for element in para_path:
+               diff_path.append(diff(element, var))
+
+Step 3.1). if str_type=='vector':
+           if not type(field)==tuple or len(tup)!=3:
+              Raise error
+           else:
+              new_expr = S.Zero
+              for element in diff_path.append:
+                  substitute the values in variables according to para_path
+              for element in field:
+                  substitute the values in variables according to para_path
+              
+              new_expr = field[0]*(diff_path[1]*diff_path[5]-diff_path[2]*diff_path[4]) + 
+                         field[1]*(diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5]) + 
+                         field[2]*(diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])
+
+              result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
+
+
+Step 3.2). if str_type=='scalar':
+              if isinstance(field,vector):
+                  Raise error
+            
+              else:
+                  new_expr = S.Zero
+                  for element in diff_path.append:
+                     substitute the values in variables according to para_path
+                  field = field.subs(x,'expression acc. to para_path')
+                  field = field.subs(y,'expression acc. to para_path')
+                  field = field.subs(z,'expression acc. to para_path')
+
+                  normal_mod = sqrt((diff_path[1]*diff_path[5]-diff_path[2]*diff_path[4])**2 + 
+                                    (diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5])**2 +
+                                    (diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])**2)
+
+                  result = integrate(integrate(new_expr,(para_var[0],lower_b_1,upper_b_1)),(para_var[1],lower_b_2,upper_b_2))
+
+Step 4).  return value
+
+``` 
+
+** Working Example**
+```
+To be updated
+```
 ## Line integration in 3-D
 
 In this submodule, I would be implementing line integration. I plan to further subdivide line integration into two parts:
