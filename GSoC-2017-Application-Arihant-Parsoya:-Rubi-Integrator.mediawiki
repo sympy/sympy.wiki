@@ -485,7 +485,7 @@ I have worked out my ideas for subset of rules and implemented them in gists([[c
 
 = Notes =
 
-I don't have any commitments during summer and I amg to work 50-60 hours per week during Summers. My college restarts in August hence I have planned the project timeline in decreasing order of priority. I will commit myself to complete most of my work before August. I will not have major exams till mid September and thus will still be able to contribute around 30 hours in a week during college.
+I don't have any commitments during summer and I am going to work 50-60 hours per week during Summers. My college restarts in August hence I have planned the project timeline in decreasing order of priority. I will commit myself to complete most of my work before August. I will not have major exams till mid September and thus will still be able to contribute around 30 hours in a week during college.
 
 The work done in this project will form a platform for future rubi based projects such as solvers, matrix algebra, etc. I wish to be closely involved with development of those ideas and fixing any issues and bugs found in this module. I believe that this project will be a huge boost for integration module as well as other Rubi based projects which are currently under development.
 
