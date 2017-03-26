@@ -19,7 +19,7 @@
          2. https://github.com/SatyaPrakashDwibedi/TEXTEDITOR   :- A simple Text Editor  
          3. https://github.com/SatyaPrakashDwibedi/Proposal_card:- A proposal card to ask a girl out.  
      I love open source coding as it helps to know other developers and improve coding as well as innovating ideas to solve problems and lets the students and developers like us to use codes for free.  
- * **Flavours of sympy**
+ * **Flavours of sympy**  
      Consider the following code snippet
 ```
 >>> x,y=symbols('x y',integer=True)
@@ -81,7 +81,7 @@ It's harder to code in LISP(Lots of Irritating Single Parentheses) in comparison
  ##  Qualifications I do have to implement the idea
 I have thoroughly gone through `printing` and `utilities,codegen` module which interact among them to generate target language code and opened some issues:
 * https://github.com/sympy/sympy/issues/12356 :- found to be dupe of https://github.com/sympy/sympy/issues/10194
-* https://github.com/sympy/sympy/issues/12423 :- under discussion phase.
+* https://github.com/sympy/sympy/issues/12423 :- under discussion phase.  
 **Following are the courses taken by me**
 1. completed intro to javascript(Udacity)
 2. Currently having Javascript as my sem subject
@@ -94,9 +94,9 @@ I can invest up to 56hrs. per week during GSOC period and 20hrs. per week before
 ##  Planning
 ###  FOR ADDING JAVASCRIPT
 **01. Week 1**  
-Learn Javascript thoroughly and have an idea of how it can be optimized
+Learn Javascript thoroughly and have an idea of how it can be optimized  
 **02. Week 2**  
-          Add JavascriptCodegenerator class in utilities.test.codegen Module and documentation
+          Add JavascriptCodegenerator class in utilities.test.codegen Module and documentation  
       **03. Week 3**  
           Add test cases     
       **04. Week 4**  
