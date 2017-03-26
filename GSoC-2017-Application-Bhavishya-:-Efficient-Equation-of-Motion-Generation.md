@@ -27,9 +27,10 @@ To achieve the aforementioned, I started looking out for organisations, and with
 ### Achievements
 ## Contributions to Open-Source : 
 * To sympy : 
-1. [#issue12300(**merged**)](https://github.com/bhavishyagopesh/sympy/pulls?q=is%3Apr+is%3Aclosed)
-2. [#issue11967](https://github.com/sympy/sympy/pull/12354#issuecomment-287689792)
-3. [#issue9506](https://github.com/sympy/sympy/pull/12415)
+1. [#issue12300(**merged**)](https://github.com/bhavishyagopesh/sympy/pulls?q=is%3Apr+is%3Aclosed)(PR)
+2. [#issue11967](https://github.com/sympy/sympy/pull/12354#issuecomment-287689792)(PR)
+3. [#issue9506](https://github.com/sympy/sympy/pull/12415)(PR)
+4. [#issue11759](https://github.com/sympy/sympy/pull/12424)(PR)
 * To [hyper -h2](https://github.com/bhavishyagopesh/hyper-h2/pulls?q=is%3Apr+is%3Aclosed) : Wrote tests for hyper-h2-protocol stack.
 * To [coala](https://github.com/bhavishyagopesh/coala/pulls) : Discussed various issues, wrote example bears and also contributed to documentation.
 * To [Mailman](https://gitlab.com/bhavish_grayhat/) : Read about internet protocols,RFCs and various implementations to solve security issues of Mailman(To generate encrypted lists,using python crypto libraries like OpenSSL).Also suggested various threat models and their remedies.Also deployed mailman on specific domain by using POSTFIX.Also deployed docker(containers) to test my code.
@@ -67,7 +68,7 @@ Though Sympy is an amazing library but it lacks one very important feature --spe
 
 ## Implementation Timeline : 
 * ### Pre- GSoC(present - May4) : 
-Increasing Acquaintance with SymEngine and cmake.Deciding upon the order of implementation of various modules to be implemented in SymEngine and hunt for slower functions in mechanics package in sympy.Discussion with mentors,to weed out any conflicts that may arise in implementation of proposal.Also more stringent workplan.
+Increasing Acquaintance with SymEngine and cmake.Deciding upon the order of implementation of various modules to be implemented in SymEngine and hunt for slower functions in mechanics package in sympy.Discussion with mentors,to weed out any conflicts that may arise in implementation of proposal.Also deciding upon a more stringent workplan.
 * ### Community Bonding Period(May4 - May30) :
 Start code refactoring and under constant vigil(of mentors), implement fixes along the way, Performing speed-tests to find slower functions and, if possible, replace them(or at least perform simplifications over them).Complete the python refactoring part and start implementation for SymEngine.
 * ## Phase - I : 
