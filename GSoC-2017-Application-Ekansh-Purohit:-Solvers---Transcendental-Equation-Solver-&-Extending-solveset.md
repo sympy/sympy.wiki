@@ -283,8 +283,23 @@ whereas the solution for `cos(x) = 0` can be written in much simplified form as:
 ⎧      π        ⎫
 ⎨n⋅π - ─ | n ∊ ℤ⎬
 ⎩      2        ⎭
-`````
+`````    
+
+* **Exponential / Logarithmic solver :**    
+I am considering a single case for equations containing either exponential or logarithmic  or both functions because one can easily  be converted to another.    
+I intend to create this helper function for `solveset` by leveraging the power of the `bivariate` module. This solver will firstly collect and convert the non-trivial exponential forms into logarithmic ones and then use the `_invert` function to decompose into sub-parts which then can be solved independently.    
+After decomposition I would first use the `bivariate` module  to recognize whether any sub-part is any of _**Lambert**_ forms and solve them accordingly using various helper functions in `bivariate` module.    
+--    
+Currently, `solveset` either partially handles such types of equations or returns `ConditionSet` as shown by the following examples:    
+````
+    >>> solveset(4**x - 16,x)    
+    ConditionSet(x, Eq(4**x - 16, 0), Complexes((-oo, oo) x (-oo, oo), False))    
+    >>> solveset(3**x - 2**x - 1,x)    
+    ConditionSet(x, Eq(-2**x + 3**x - 1, 0), Complexes((-oo, oo) x (-oo, oo), False))    
+````    
+The correct answer for the examples can be calculated in very simple manner and are given by `x = 2` and `x = 1`. After my implementation of `transolve` these errors are expected to be resolved.
 
 ## Execution
+
 ## How do I fit in ?
 ## References
