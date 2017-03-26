@@ -1,4 +1,4 @@
-**NOTE: This proposal is not yet complete and will be updated soon**
+**NOTE: This proposal is not yet complete and will be updated continuously till 3rd April**
 ## About Me
 ### Username and Contact Information
 
@@ -170,21 +170,121 @@ But it has a lot of major issues like:
 `solveset` was implemented as a GSOC Project in 2014 by [Harsh Gupta](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Harsh-Gupta:-Solvers) and has a much cleaner input and output interface. The problem with `solveset` is that it is not yet at par in functionality with the `solve` function and cannot calculate solutions for many cases for which it raises `Not Implemented Error`.
 
 It solved many of the above listed issues like returning multiple and infinitely many solutions.For example:
-for `sin(x) = 0`, `solveset` returns `{2⋅n⋅π | n ∊ ℤ} ∪ {2⋅n⋅π + π | n ∊ ℤ}` whereas `solve` only returns `[0, π]`.
+
+For `sin(x) = 0`, `solveset` returns `{2⋅n⋅π | n ∊ ℤ} ∪ {2⋅n⋅π + π | n ∊ ℤ}` whereas `solve` only returns `[0, π]`.
 Also, `solveset` returns a solution only when it can guarantee that it returns all solutions.
 
 My project would be mainly concerned with:
 
-- Making a new transcendental equation solver (`transolve`) which will effectively use `bivariate.py` and will be much more modular and extensible as compared to the present method (`_tsolve`). Also, I would like to add a `Set` output interface to `transolve` which would enable it to be used by `solveset` to solve Transcendental equations much more effectively and quickly and also make the code base for the solvers module much more cleaner and efficient.
+- **Making a new transcendental equation solver** (`transolve`) which will effectively use `bivariate.py` and will be much more modular and extensible as compared to the present method (`_tsolve`). Also, I would like to add a `Set` output interface to `transolve` which would enable it to be used by `solveset` to solve Transcendental equations much more effectively and quickly and also make the code base for the solvers module much more cleaner and efficient.
 
 - Integrating helper solvers like `linsolve`, `nonlinsolve` and `solve_decomposition` with `solveset` which will make it capable of solving a system of equations and for more than one variable.
 
-- Building the set infrastructure to handle multidimensional ImageSet along with the development in solvers to ensure that the set functionality is maintained in `solveset` with the updated set infrastructure.
+- **Building the set infrastructure** to handle multidimensional ImageSet along with the development in solvers to ensure that the set functionality is maintained in `solveset` with the updated set infrastructure.
 
-- Improve the trigonometric solver of `solveset` and handle trigonometric system of equations seperately in `nonlinsolve` so that it handles trigonometric and transcendental equations correctly all the time. 
+- **Improve the trigonometric solver** of `solveset` and handle trigonometric system of equations seperately in `nonlinsolve` so that it handles trigonometric and transcendental equations correctly all the time. This would also include some work on `_solve_trig` and `_invert` method if required, to close the issues [#10217](https://github.com/sympy/sympy/issues/10217) and [#10733](https://github.com/sympy/sympy/pull/10733)
+
+- Change `solveset` appropriately to treat symbolic functions correctly in equations and solve those without an error.(As stated in issues [#12239](https://github.com/sympy/sympy/issues/12239) and [#12169](https://github.com/sympy/sympy/issues/12169)) This will increase the power of `solveset` so that it can be at par with `solve` in the future and maybe even replace it completely.
+
+- Lastly, my goal would be also to edit `solveset` so that it gives solution if it exists in a much more simplified manner similar to `solve` for transcendental as well as as algebraic equations.(which would close issues like [#12032](https://github.com/sympy/sympy/issues/12032))
+
+I believe that successful implementation of my ideas will eventually help in closing issues [#10006](https://github.com/sympy/sympy/issues/10006) and [#8711](https://github.com/sympy/sympy/issues/8711) and hence make `solveset` more powerful and comparable to `solve` in functionality.
  
 ## Progress & Discussions till now
+`solveset` was implemented as a [GSoC project in 2014 by Harsh Gupta](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Harsh-Gupta:-Solvers) and it has since then grew in functionality. There has been a lot of work since:
+ 
+Shekar Rajak worked on `nonlinsolve` to solve non linear system of equations in `solveset` ([#PR 11111](https://github.com/sympy/sympy/pull/11111)) which was merged into the main branch. He also worked on simplification of solutions for trigonometric equations for `solveset` ([PR #11188](https://github.com/sympy/sympy/pull/11188)). I will do some more work as `ImageSet` union doesn't work well for the simplification for all trigonometric solutions and also on `nonlinsolve` so that it is able to handle transcendental equations correctly all the time.
+
+Kshitij Saraogi worked on `Intersection` for `ImageSet` and other ranges([PR#11149](https://github.com/sympy/sympy/pull/11149), [PR#11164](https://github.com/sympy/sympy/pull/11164)). Also, he worked on `function_range` to find range of a function free of singularities (removed using `continuous_in`)in a given real interval range([PR #11224](https://github.com/sympy/sympy/pull/11224)). I am planning to use these in my project as described in my project plan.
+
+Moreover, the [discussion on the mailing list](https://groups.google.com/forum/#!searchin/sympy/solvers/sympy/Oyz8SkR2fRk/RMpooqwu3oMJ), [action plan for solvers](https://github.com/sympy/sympy/pull/2948), [`solveset` pull request](https://github.com/sympy/sympy/pull/7523) and [`solveset` documentation](https://github.com/sympy/sympy/blob/master/doc/src/modules/solvers/solveset.rst) have given me great insight to the current problem and I have developed a better approach to tackle them properly in the proposed `transolve` and `nonlinsolve` function to be implemented in `solveset`.
+
+Currently, `solveset` returns a `ConditionSet` even for simple cases of trigonometric equations like:
+`````
+>>> solveset(cos(x)-x,x)
+ConditionSet(x, Eq(-x + cos(x), 0), Complexes((-oo, oo) x (-oo, oo), False))
+>>> solveset(x-exp(x),x)
+ConditionSet(x, Eq(x - exp(x), 0), Complexes((-oo, oo) x (-oo, oo), False))
+`````
+Such trivial cases need to be solved in `solveset` as the solution for first is a real solution `x ≈ 0.739085` and for the second one has 'No real solutions' as `exp(x) > x` for all real values  of `x`. This behavior can be attributed to the fact that `nonlinsolve` is not able to handle trigonometric and other types of transcendental equations as can be seen:
+`````
+>>> nonlinsolve([x+exp(x)],x)
+{(ConditionSet(x, Eq(x + exp(x), 0), Complexes((-oo, oo) x (-oo, oo), False)),)}
+````` 
+
+There also exist some issues with  `_solve_trig` and `_invert` methods and need to be changed to make solutions for `solveset` better and more simplified. For example:
+`````
+>>> solveset(eq,domain=S.Reals)
+ConditionSet(x, Eq(cos(sin(x) + 1) - 1, 0), (-oo, oo))
+`````
+In this, as we see the nested trigonometric function cannot be solved by the `solveset` using the present `nonlinsolve`, `_solve_trig` and `_invert` methods.
+
+`solve_decomposition` has already been implemented up to great optimization and gives accurate results and will be very helpful in implementing the `transolve` if the method of Rewriting and Decomposition can be applied to a given transcendental equation. Also, `bivariate.py` module is very well implemented as a helper for solving transcendental equations and will also be very helpful in implementation of `transolve`.
+
 ## My Plan
+As I stated earlier, my plan would mainly consist of:
+
+1. **Making a new transcendental equation solver** (`transolve`).
+
+2. **Integrating helper solvers in `solveset` including `transolve`**.
+
+3. **Improving the trigonometric solver in `solveset`**.
+
+4. **Building the set infrastructure**.
+
+5. **Changing `solveset` or helper functions so that the final solution is much more simplified just like in `solve`.** 
+
+This will be intended to close the issues: [#10217](https://github.com/sympy/sympy/issues/10217), [#10733](https://github.com/sympy/sympy/pull/10733), [#12239](https://github.com/sympy/sympy/issues/12239), [#12169](https://github.com/sympy/sympy/issues/12169), [#12032](https://github.com/sympy/sympy/issues/12032), [#10006](https://github.com/sympy/sympy/issues/10006) and [#8711](https://github.com/sympy/sympy/issues/8711).
+
+### **Making a new transcendental equation solver `transolve` :**
+
+**Transcendental Equation :** A transcendental equation is an equation containing a **_transcendental function_** of the variable(s) being solved for. Such equations often do not have closed-form solutions. Examples include:
+
+_`exp(x) = x`_ and _`sin(x) = x`_
+
+**Transcendental Function:** A transcendental function is an _analytic function_ that does not satisfy a polynomial equation, in contrast to an algebraic function.
+Formally, an analytic function ƒ(z) of one real or complex variable z is transcendental if it is algebraically independent of that variable.[3] This can be extended to functions of several variables. Examples:
+
+_`f(x) = sin(x)`_ and _`g(x) = x**(1/x)`_
+
+I have classified transcendental functions into 3 basic categories:
+- Trigonometric
+- Exponential
+- Logarithmic
+
+and hence the helper solvers required to solve a transcendental equation are:    
+
+* **Trigonometric solver (`_solve_trig` - Already present):**    
+I am planning to use this only when the equation contains trigonometric or a piecewise combination of algebraic and trigonometric equations. For example:    
+_`sin(x) = 0`_ , _`sin(x) = cos(2*x)`_ and _`sin(x) = x`_     
+1) If the equation is purely trigonometric or piecewise combination of only algebraic and trigonometric functions then I propose to apply the `solve_decomposition` function to check whether the equation is solvable using the method of Rewriting and Decomposition. This method could possibly be applied also for finding solutions to nested purely trigonometric equations for which the current method in `solveset` returns `ConditionSet`.Examples:    
+_`cos(x)**2 + 1 - 2*cos(x)`_, _`sin(x)**2 + 1 - 2*sin(x)`_ and `_(cos(sin(x)+1/2))-2`_   
+
+2) If a solution cannot be returned or this takes too much time to solve I would `simplify` the equation if possible using various identities and properties, convert `sin` and `cos` into their respective exponential forms and then pass onto the `_invert` function which would then try and decompose this into smaller or sub-parts. From this point, I would try and solve the sub-parts independently and then later take union of various `ImageSet` obtained as solutions to these sub-parts.    
+
+3) If it is not purely trigonometric or piecewise combination of only algebraic and trigonometric functions then I would just try and `simplify` the trigonometric parts followed by `_invert` and then solving the sub-problems independently and later take union of various `ImageSet` obtained as solutions to these sub-parts.    
+So if no trigonometric term is found, the equation will not be passed onto this helper function.
+
+Once this part is done, my next aim would be to try and make the solutions obtained as `ImageSet` from Trigonometric Solver much more simplified if possible. For example, currently:    
+`````
+>>> solveset(sin(x),x)
+{2⋅n⋅π | n ∊ ℤ} ∪ {2⋅n⋅π + π | n ∊ ℤ}
+`````    
+whereas the solution for `sin(x) = 0` can be written in a much simplified form as `{n⋅π| n ∊ ℤ}`    
+Similarly, in this example:    
+`````
+>>> solveset(cos(x),x)
+⎧        π        ⎫   ⎧        3⋅π        ⎫
+⎨2⋅n⋅π + ─ | n ∊ ℤ⎬ ∪ ⎨2⋅n⋅π + ─── | n ∊ ℤ⎬
+⎩        2        ⎭   ⎩         2         ⎭
+`````    
+whereas the solution for `cos(x) = 0` can be written in much simplified form as:    
+`````
+⎧      π        ⎫
+⎨n⋅π - ─ | n ∊ ℤ⎬
+⎩      2        ⎭
+`````
+
 ## Execution
 ## How do I fit in ?
 ## References
