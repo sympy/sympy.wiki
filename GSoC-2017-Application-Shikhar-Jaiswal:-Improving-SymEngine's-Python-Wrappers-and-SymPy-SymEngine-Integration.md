@@ -109,7 +109,6 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 * [Formatted](https://github.com/symengine/symengine.py/pull/131) `.py` files according to PEP8 **(Merged)** 
 * [Refactored](https://github.com/symengine/symengine.py/pull/129) `DenseMatrix` class and introduced `MutableDenseMatrix` and `ImmutableDenseMarix` classes **(Pending)**
 * [Refactored](https://github.com/symengine/symengine.py/pull/128) `Subs` and `Derivative` classes **(Pending)**
-* [Added](https://github.com/symengine/symengine.py/pull/127) `CySignals` as an optional dependency **(Closed)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/126) `SymEngine::Min` and `SymEngine::Max` functions and added tests **(Pending)**
 * [Minor](https://github.com/symengine/symengine.py/pull/125) improvement in `atoms()` function and added tests  **(Merged)**
 
