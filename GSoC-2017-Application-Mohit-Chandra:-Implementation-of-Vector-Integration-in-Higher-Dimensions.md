@@ -1,4 +1,7 @@
-**Note: This is an incomplete application and would be updated soon**
+**Note: This is an incomplete application and would be continuously updated till April 3, 2017**
+
+**Note**
+* The term **Higher Dimension** means the dimension beyond 3-D (Like 4-D , 7-D)
 
 # Index
 ***
@@ -19,6 +22,7 @@
 
 * ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
+  * Class for Handling Higher Dimension Vectors
   * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
   * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#surface-integration)
@@ -26,7 +30,6 @@
   * Stokes Theorem
   * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration-in-3-d)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-2)
-  * Surface Integration in 3-D
 
 ***
 # Personal Background
@@ -51,18 +54,20 @@
 
 ## About Me
 
-Hi, I am Mohit Chandra. I am currently in my second year and pursuing (B.Tech + M.S) in Computer Science and Engineering from International Institute of Information Technology, Hyderabad. I was interested in programming from a small age and was first introduced with Java in 8th standard. From then I have learned C, C++ and python, but python is what I prefer the most when it comes to coding or programming.
+Hi, I am Mohit Chandra. I am currently in my second year and pursuing (B.Tech + M.S) in Computer Science and Engineering from International Institute of Information Technology, Hyderabad. I was interested in programming from a small age and was first introduced with Java in 8th standard. From then I have never looked back and have learned many technologies and languages.
 
-I have been working in python for almost 1 and a half year now and in the time being I have explored many libraries and worked on many projects. I had the opportunity to create:
-1.  A tetris Game (using pygame)
-2.  A blogging website like “Quora” (using Django web framework)
-3.  Another quizing webapp (using web2py)
-4.  Web-scrapper (using beautiful soup library) 
+I was introduced to python as part of the university curriculum and I liked the philosophy behind python so good that it has become my preferred choice of language.I have been working in python for almost 1 and a half year now and in the time being I have explored many libraries and worked on many projects. I had the opportunity to create:
+1. A Tetris Game (using pygame)
+2. A blogging website like “Quora” (using Django web framework)
+3. Another quizzing web app (using web2py)
+4. Web-scrapper (using beautiful soup library)
+5. Project on Fine-grained Data Visualisation
 
-My journey till now in my university has been really wonderful, I have learned variety of things from designing OS system calls to creating Open-GL games and this has really opened a new dimension in CS for me.
+and many more. 
 
-I like coding in python because of it’s sheer power and usability. I am also familiar with git version control and have been using it for quite a sometime now. I have a great interest in learning new things and nowadays I'm learning MATLAB for Machine Learning purposes.
+My journey till now in my university has been really wonderful, I have learned a variety of things from designing OS system calls to creating Open-GL games and I definitely believe that there's much more to learn & explore.
 
+I came to know about Sympy in around November 2016 when I was looking for libraries in python which could support me in mathematical works. The first thing which I found really interesting was that Sympy was based on symbolic mathematics and secondly it had a really well documented website with a live shell. This helped me to further explore Sympy and finally I started contributing to it in December 2016.
 
 ## Platform Details
 
@@ -84,16 +89,21 @@ I like coding in python because of it’s sheer power and usability. I am also f
 ## Problem & Motivation
 Vector Calculus plays an essential role when it comes to its implementation in various fields of mathematics & physics. Currently, Sympy lacks a well-structured support of a module related to vector calculus and I think that a module related to vector calculus is an essential need for a CAS.
 
-Vector calculus is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector calculus I will focus of (differential k-form) n-dimensional vector calculus and would work on:
+Also, Sympy currently has the provision for 3-D dimensional vectors which is good but certainly not sufficient, currently the user cannot work with vectors in more 3 dimensions and therefore there is a need for a system which would provide the ability to create and work with vectors in **n dimensions**.    
 
-1. **Implementation of Line Integrals (In n-dimensional differential k-form)**.
-2. **Work on implementation of Stokes Theorem**.
-3. **Implementation of Surface Integrals (In n-dimensional differential k-form)**.
-4. **Application of Line and surface integration in 3-D(if time permits)**.
+A solution to the above problems would be to create a structure/class for handling higher dimension vectors and this class would also help in the purpose of **vector calculus (mainly vector integration)**.
 
-In addition to the above ideas, I would work 3-Dimensional specific application of Line integrals and surface integrals due to their immense application in general physics.
+Vector calculus is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, I believe that will focussing on the following would somewhat provide a solution to the existing problem in Sympy:
 
-My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I feel there is a need for a module which would handle vector calculus due to its immense applications in physics and mathematics. A successful implementation would mean Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus. Another reason fo choosing this project was the fact that I really like vector mathematics due to its awesome applications and the ideas behind it.
+1. **Implementation of a structure/class for handling `n-dimensional` vectors and their methods**.
+2. **Implementation of Line Integrals (In n-dimensional differential 1-form)**.
+3. **Work on implementation of Stokes Theorem**.
+4. **Implementation of Surface Integrals (In 3-dimensional differential 2-form)**.
+5. **Application of Line integration in 3-D(if time permits)**.
+
+My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I face many problems which require concepts of vector calculus and integration due to its immense applications in physics and mathematics. A successful implementation of the proposed project would mean that Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus.
+
+Another reason for choosing this project was the fact that I really like vector mathematics due to its awesome applications and the ideas behind it. The real beauty of vector mathematics lies in the fact that how it relates physics to mathematics. Secondly, I like working in Python a lot because of its ease and efficient coding style and functionalities. So, through this project, I would be able to explore two of my favorite things (i.e mathematics and python) more.
 
 ## Discussions
 
@@ -101,13 +111,21 @@ My motivation for choosing this project was that as an undergraduate student of 
 
 ## How do I fit in?
 
-I have been contributing in Sympy from last three months and the journey has been great, I have learned a lot from working in different modules and also discovered many mathematical ideas behind some modules. I have taken basic "Vector Mathematics" course at my university and with the help of people at Sympy (who recommended some research papers and books to me) I have read about the theorems, concepts and the ideas behind vector calculus with its applications.
+* I have been contributing in Sympy from last three months and the journey has been great, I have learned a lot from working in different modules and also got an opportunity to discover many mathematical ideas behind some modules.While contributing I have learned about techniques of development like modularity, test-driven approach etc and thus this project would provide me an excellent opportunity to apply the learned skills.
 
-I was recommended the following reading material by Alan Brombosky:
-1. [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak)
-2. [Research Paper](https://arxiv.org/abs/math/9807024)
+* Vector Mathematics has been a subject of interest for me and fortunately, I have taken basic "Vector Mathematics" course at my university. While working on the idea for the project I was greatly helped by the Sympy community who recommended some research papers and books to me. Also, I took help from my Professor at IIIT Hyderabad regarding vector calculus. Thus, I am in a position where I can say that I have a clear idea of the topics and the subject involved.
+ 
+ I was recommended the following reading material by Mr. Alan Brombosky:
+ 1. [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak)
+ 2. [Research Paper](https://arxiv.org/abs/math/9807024)
+ 
+ In addition to this, I also followed the book "Vector Calculus" by Susan Jane Colley (which referred by my Professor) for a better understanding of concepts.
 
-In addition to this, I also followed the book "Vector Calculus" by Susan Jane Colley for a better understanding of concepts. I am also quite comfortable with python and have worked on many projects with coding language as python with different libraries.
+* I have worked on many projects having python as the main language and been exposed to many different libraries and technologies and thus I am quite familiar as well as confident with python.
+
+* I would be completing my second year this summer and I am planning to stay back at my college for my research work in Machine Learning. Apart from research work, I don't have anything else to work on and thus I would be able to devote **`6-7 hours daily`** `which fulfills the 40 hours requirement criteria`.
+
+* Lastly, I am hardworking and sincere & would do my best to do justice with the assigned task.   
 
 ***
 
@@ -137,7 +155,7 @@ where **F** is a function defined on ![](https://latex.codecogs.com/gif.latex?\l
 ## Theory for Vector Integration in Higher Dimension
 
 
-**1**. General definition of vector integration for n-dimensional differential k-form requires a detailed analysis of the field/function and also of the the n-dimensional vectors involved. Here, the concept of parameterization plays a major role as we can define the path/surface for integration in terms of these parameterized variables.
+**1**. The general definition of vector integration for n-dimensional differential k-form requires a detailed analysis of the field/function and also of the n-dimensional vectors involved. Here, the concept of parameterization plays a major role as we can define the path/surface for integration in terms of these parameterized variables.
 
 **2**. For a general vector integration over a bounded region  ![](https://latex.codecogs.com/gif.latex?\large&space;D\subseteq&space;\mathbb{R}^n) , we can represent the co-ordinates in terms of n  parametrization variables say ![](https://latex.codecogs.com/gif.latex?\large&space;(&space;s_{1}&space;,&space;s_{2}&space;,&space;....&space;,&space;s_{n}&space;)) . We further use these parametrized variables for differentiation  of the Parametrized co-odinates (which are provided).
 
@@ -154,14 +172,29 @@ where ![](https://latex.codecogs.com/gif.latex?\large&space;u_{1},&space;u_{2},.
 
 ## Approach
 
-My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 4 subparts.
-The four submodules/subparts are:
-1. Line integrals.
-2. Surface integrals
-3. Stokes and Gauss Theorem related module.
-4. Module on 3-D application of Line and Surface integration (if time permits)
+My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 5 subparts.
+**The five submodules/subparts are:**
+1. Creating a structure/class for higher dimension (higher than 3-D) vectors and methods related to it.
+1. Implementation of Line integrals (in n dimensions).
+2. Surface integrals in (3-Dimensions)
+3. Stokes Theorem related module.
+4. Module on 3-D application of Line integration (if time permits)
 
-Each submodule would be developed using the evolutionary model with unit testing.
+* My approach to tackling this issue would be based on **phase evolutionary model of development**, which means that I would be developing the modules in phases and first focussing on core functionalities in a module first.
+This would ensure that each module gets proper time and more time is spent on implementation & refinement of core functionalities.
+
+* **Division of Phases**
+  
+  * **Phase-1:** This phase would include the work on the class related to higher dimension vectors and their methods.
+  * **Phase-2:** This phase would focus on the implementation of Line integrals (in n-dimensions).
+  * **Phase-3:** This phase would be dedicated to the implementation of the Surface integral.
+  * **Phase-4:** This phase would focus on the implementation of Stokes theorem.
+  * **Phase-5:** This phase would be for dealing with bugs and errors and if time permits then I would work on the implementation of 3-D line integration.
+
+* While **developing a module** , Then ,I would focus on **test-driven approach**, which means that I would be writing tests first based on examples and conditions. This would ensure that errors are identified at the root level and it would save time & effort.
+
+* I would be keeping a buffer time at the last for any type of unforeseen errors and mistakes because when any new module/functionality is implemented then errors/failures are bound to come. 
+
 ***
 
 
@@ -176,7 +209,7 @@ In this subpart, I would work on the implementation of Line integration of vecto
 
 & ![](https://latex.codecogs.com/gif.latex?\large&space;F&space;\equiv&space;(F_{1},F_{2},....,F_{n}))
 
-   * Then , **Line Integration is given by**
+Then, **Line Integration is given by**
 
      ![](https://latex.codecogs.com/gif.latex?\large&space;\int&space;_{x}&space;\omega&space;=&space;\int_{a}^{b}&space;F(x(t))\cdot&space;x'(t)&space;dt&space;=&space;\int&space;_{x}&space;F\cdot&space;ds)
 
@@ -353,7 +386,3 @@ else:
 >>>Line_integral(3*R.x - R.y + R.z,(sin(t),cos(t),0),0,pi,'scalar')
 6
 ```
-
-
-
- 
