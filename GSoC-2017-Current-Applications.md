@@ -13,7 +13,7 @@ Students, add links to your applications here.
 
 * [GSoC 2017 Application Yathartha Anirudh Joshi: Solvers: Extending Solveset II](https://github.com/sympy/sympy/wiki/GSoC-2017-Yathartha-Anirudh-Joshi-Application:-Solvers:-Extending-Solveset-II)
 
-* [GSoC 2017 Application Mohit Chandra: Implementation of vector integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration)
+* [GSoC 2017 Application Mohit Chandra:  Implementation of Vector Integration in Higher Dimensions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration)
 
 * [GSoC 2017 Application Gaurav Dhingra: Risch algorithm for symbolic integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration)
 
