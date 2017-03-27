@@ -340,7 +340,7 @@ The modules list has been added only to portray the potential benefit of impleme
 
 ## Increasing Code Coverage in SymEngine
 
-Code coverage is one of the most fundamental methods of software testing. A program with high code coverage, has a lower chance of containing undetected bugs. Currently, the `SymEngine` master branch stands at ~73.45% coverage as reported by `Codecov`. Raising code coverage, though not explicitly challenging, is a very time consuming task, requiring the implementation of proper test cases and conditions, and subsequently, debugging the errors obtained, if any. Though `SymEngine` currently deploys the `Codecov` check as pre-condition for the incoming pull requests, some of the already existing files in the code-base have a coverage as low as 20-25%. Hence I would like to devote some time in implementing tests to increase `SymEngine`’s coverage.
+Code coverage is one of the most fundamental methods of software testing. A program with high code coverage, has a lower chance of containing undetected bugs. Currently, the `SymEngine` master branch stands at ~82.75% coverage as reported by `Codecov`. Raising code coverage, though not explicitly challenging, is a very time consuming task, requiring the implementation of proper test cases and conditions, and subsequently, debugging the errors obtained, if any. Though `SymEngine` currently deploys the `Codecov` check as pre-condition for the incoming pull requests, some of the already existing files in the code-base have a coverage as low as 20-25%. Hence I would like to devote some time in implementing tests to increase `SymEngine`’s coverage.
 
 ## Adding (Partial) Documentation
 
