@@ -51,6 +51,10 @@ Gaurav is a SymPy developer and a student of IIT Roorkee. He worked on Computati
 
 Sumith is currently a third year computer science undergraduate student at IIT Bombay. He is a contributor to SymPy as well as SymEngine. He is primarily interested in Programming Languages research and related areas. He has also collaborated research at EPFL, birthplace of the Scala functional programming language. He has delivered talks and co-taught tutorials on SymPy as well as SymEngine at PyCon India 2015 and SciPy India 2015.
 
+### Shekhar Prasad Rajak
+
+Shekhar is a SymPy developer (GSoC 2016) and currently a final year Computer Science and Engineering undergraduate student at NIT Warangal, India. His most of the works are related to Solvers, Solveset and Set module in SymPy. Shekhar has given  [presentation](https://shekharrajak.github.io/Final-Year-Seminar-on-GSoC-Work/) on his GSoC'16 project work in his college. He has contributed open source projects, written in Python or Ruby. He has very much interested in programming, computer technologies.
+
 
 ### Links to previous tutorials/talks
 * SymPy Tutorial | SciPy 2016: https://www.youtube.com/watch?v=AqnpuGbM6-Q
