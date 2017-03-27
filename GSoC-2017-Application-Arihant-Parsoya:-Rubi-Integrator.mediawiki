@@ -79,7 +79,6 @@ Rule based integration (rubi) consists of ~10,000 transformation rules which hav
 
 My intention is to implement Rubi Integrator in SymPy which includes doing the following:
 
-# Improve SymPys pattern matching.
 # Implement ways to automatically generate decision tree by parsing rules implemented in Mathematica.
 # Build tools that check consistency of the rules.
 # Writing and generating documentation of rules.
@@ -108,27 +107,6 @@ This approach requires implementing decision tree for a known pattern. We need t
 
 I will be using decision tree approach to implement Rubi integration in SymPy as it allows us to add additional functionality on rules such as returning <code>Piecewise</code> function and narrow down the number of patterns to be matched while searching for correct transformation rule.
 
-== Improve Pattern matching in SymPy ==
-
-SymPy already has <code>.match()</code> functionality which can be used to match expression to patterns. However, it has bugs and we need faster and more optimised pattern matching that can be used to match many patterns. 
-
-Pattern matching in SymPy is limited to structural matching of expressions. It is possible that pattern matching doesn't match the expression properly even though rules are available to integrate it. Sometimes, the expression might not be in just the right form to apply pattern matching on it. For Example:
-
-``` python
->>> expr = 5 * exp(4*(4 + x))
->>> pattern = a * exp(b*(c + x))
->>> expr.match(pattern)
->>> print(expr.match(pattern))
-None         
-```
-
-This happens because <code>expr</code> automatically simplifies to <code>5*exp(4*x + 16)</code>. The improved pattern matching system will be able to match such patterns by applying transformations on pattern based on assumptions on the variables(<code>Q.is_positive(), Q.is_integer(),</code> etc).
-
-``` python
->>> pattern = a * exp(b*c + b*x)
->>> print(expr.match(pattern))
-{a_: 5, b_: 4, c_: 4}
-```
 == manualintegrate and Rubi ==
 
 <code>manualintegrate()</code> in SymPy also relies on rule based integration technique. However the number of rules implemented are very less and are implemented in full generality. It also has functionality to return the steps and rules involved in solving the integration.
@@ -182,25 +160,6 @@ Similar behaviour is expected from <code>rubi_integrate()</code>. We can return 
 
 = Execution =
 
-== Improve Pattern Matching ==
-
-Francesco Bonazzi said:
-
-```
-There should be minimal mathematical sensitive behavior, provided by the canonicalization of the pattern. 
-For example the pattern w+x should match x+y yielding {w: y}, even if the order is not the same. 
-It is better to avoid all complications derived by the mathematically-sensitive pattern matcher in SymPy's core,
-that means, w1*z matched against the expression y should return {} (no match), 
-and not expressions such as {w1: y/z}. The only mathematical sensitive operations should be
-the canonicalizations of the pattern and the expression, after that only structural matching should happen.
-```
-Pattern matching in SymPy needs to be restructured to match the pattern lazily which will be faster and will give simpler answers. Mathematica provides allows adding assumptions to the variables during pattern matching. Improving assumption system of the variables is crutial to improve pattern matching. Currently the <code>.match()</code> function returns same answer, but it is not correct since it doesnt check the assumptions on the variables. When structural matching is not obtained, the function will simplify the pattern itself to check for better match. Example:
-
-``` python
->>> expr = (4*x)**2
->>> print(expr.match((b*x)**m), assumptions=(Q.is_positive(b)))
-{m_: 2, b_: 4}
-```
 
 == manualintegrate and Rubi ==
 
