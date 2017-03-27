@@ -87,7 +87,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 * [Incorporated](https://github.com/symengine/symengine/pull/1151) the derivative of `Zeta`, `UpperGamma` and `LowerGamma` functions and added tests (with [@isuruf](https://github.com/isuruf)) **(Merged)**
 * [Restructured](https://github.com/symengine/symengine/pull/1150) the code-base to convert `public` and `protected` data members of select classes to `private` **(Merged)**
 * [Applied](https://github.com/symengine/symengine/pull/1147) `-Wconversion` flag and reported the errors (with [@isuruf](https://github.com/isuruf)) **(Pending)**
-* [Restructured](https://github.com/symengine/symengine/pull/1146) the `mul_dense_dense()` function **(Pending)**
+* [Restructured](https://github.com/symengine/symengine/pull/1146) the `mul_dense_dense()` function **(Merged)**
 * [Added](https://github.com/symengine/symengine/pull/1145) `-ftrapv` flag to `clang` builds for checking integer overflows **(Merged)**
 * [Wrapped](https://github.com/symengine/symengine/pull/1144) `as_numer_denom()` function in `C` **(Merged)**
 * [Added](https://github.com/symengine/symengine/pull/1142) a `GCC 6` build to `TravisCI` (with [@certik](https://github.com//certik)) **(Merged)**
