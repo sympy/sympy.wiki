@@ -22,14 +22,17 @@
 
 * ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
   * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
-  * Class for Handling Higher Dimension Vectors
-  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
+  * [Class for Handling Higher Dimension Vectors](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#class-for-handling-higher-dimension-vectors)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
-  * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#surface-integration)
+  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-1)
+  * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#surface-integration)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-2)
   * Stokes Theorem
   * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration-in-3-d)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-2)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-3)
+
+* ### [Timeline](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#timeline-1)
 
 ***
 # Personal Background
@@ -191,14 +194,132 @@ This would ensure that each module gets proper time and more time is spent on im
   * **Phase-4:** This phase would focus on the implementation of Stokes theorem.
   * **Phase-5:** This phase would be for dealing with bugs and errors and if time permits then I would work on the implementation of 3-D line integration.
 
-* While **developing a module** , Then ,I would focus on **test-driven approach**, which means that I would be writing tests first based on examples and conditions. This would ensure that errors are identified at the root level and it would save time & effort.
+* While **developing a module**, I would focus on **test-driven approach**, which means that I would be writing tests first based on examples and conditions. This would ensure that errors are identified at the root level and it would save time & effort.
 
 * I would be keeping a buffer time at the last for any type of unforeseen errors and mistakes because when any new module/functionality is implemented then errors/failures are bound to come. 
 
 ***
 
+## Class for Handling Higher Dimension Vectors
 
+In this proposed subpart I would work on **definition and usage of higher dimension vector** `(Dimension > 3)`. The idea here is to introduce a class structure which would be responsible for holding the coordinates of the vector and using them for various methods related to vectors.
 
+### **Note:**
+
+* When we consider cases beyond 3 dimensions then certain assumptions and conditions become really important. Like we have to assume that variables for defining various functions in `n-dimensions` are of the type **`{x_1, x_2, x_3, ...., x_n}`**. This convention would ensure that we maintain a common standard across dimensions. But, if the user wants to explicitly use different sets of variables then I have provided that functionality too.
+
+* The `basis vectors` in `n-dimension` are of the type **`{e_1, e_2, e_3, ...., e_n}`** . This is also for the standardization purposes.
+
+* In `n-dimensions`(n>3), we can represent a `vector` **(say v1)** as:
+
+      v1 = c_1*e_1 + c_2*e_2 + .... + c_n*e_n
+
+Here , **`{c_1, c_2, .... , c_n}`** representes the components toward respective basis vectors and can contain constant or variables in n-dimensions.
+
+### Functional Implementation
+
+**Parameters of Class**
+
+* **`Component:`** This is a tuple which represents component along each basis vector. The tuple would be ordered for ease of working with vectors.
+
+* **`Dim:`** This represents the dimension in which we want to work (eg. 4 for 4th dimension).
+
+* **`Varibale:`** This is a tuple representing the variables in the dimension (this can be defined the user).
+
+Example for defining a vector:
+
+```
+# Assuming we have already defined varibales x_1,x_2,x_3,x_4
+>>> v1 = dim_vector((2, x_2*x_3, 0, x_1), 4, (x_1, x_2, x_3, x_4))
+>>> v1
+(2*e_1, x_2*x_3*e_2, 0, x_1*e_4) 
+
+```
+**Methods for the Vectors**
+
+**Note:** It is not possible to provide pseudocode for all listed methods as the proposal would become too long , therefore I would give example and provide pseudocode for some of the methods. Also , I have **named the class dim_vector** as an adhoc name.
+
+* **`Vector Addition:`** This method would be used for component-wise vector addition of the vectors. In case of two vectors being of different dimension then it would give an error.
+
+```
+Working Example: 
+
+>>>v1 = dim_vector((2, x_2*x_3, 0, x_1), 4, (x_1, x_2, x_3, x_4))
+>>>v2 = dim_vector((x_1, 0, 1, x_2), 4, (x_1, x_2, x_3, x_4))
+>>>v1.Add(v2)
+(2+x_1, x_2*x_3, 1, x_1+x_2)
+
+```
+
+* **`Vector Subtraction:`** This method would be used for component-wise vector subtraction of the vectors. In-case of two vectors being of different dimension then it would give an error.
+
+* **`Scalar Multiplication:`** This method would be used for scaling a vector by a constant or a symbol. In case that symbol is a part of variables that define the space.
+
+**pseudocode**
+```
+def scalar_mul(self, expr) 
+    #Assuming we get an expression which can be constant or made up of symbols
+
+    free_symbols = expr.freesymbols
+    dim = self.Dim
+    basis_list = self.get_basis()
+    for element in free_symbol:
+        if element in basis_list:
+             Raise Error
+    for element in self.list:
+        element = element*expr
+
+    return self.list
+```
+
+* **`Get Basis`:** This method would be used for getting the list of basis vectors for a vector.
+
+```
+Working Example:
+
+>>>v1 = dim_vector((2, x_2*x_3, 0, x_1), 4, (x_1, x_2, x_3, x_4))
+>>>v1.get_basis
+(e_1, e_2, e_3, e_4)
+
+```
+
+* **`Get Components`:** This method would be used for getting the list of components along the basis vectors for a given vector. Working would be similar to `get_basis`.
+
+* **`Dot Product`:** This method would be used for performing component-wise dot product of two vectors. Issue would be raised the vectors are not of same dimension.
+
+```
+Working Example:
+
+>>>v1 = dim_vector((2, x_2*x_3, 0, x_1), 4, (x_1, x_2, x_3, x_4))
+>>>v2 = dim_vector((x_1, 0, 1, x_2), 4, (x_1, x_2, x_3, x_4))
+>>>v1.Dot(v2)
+(2*x_1, 0, 0, x_1*x_2)
+
+```
+
+* **`Differentiation`:** This method would perform differentiation over each component wrt a variable. The variable should be a symbol(including those used in class).
+
+```
+Woking Example:
+
+>>>v1 = dim_vector((2, x_2*x_3, 0, x_1), 4, (x_1, x_2, x_3, x_4))
+>>>v1.diff(x_1)
+(0, 0, 0, 1)
+
+```
+
+* **`Restore_3D:`** This would be a special method for vectors which would have dimension=3. This method would convert the vectors from the `new n-dimensional vector class` to the `existing vector class`.
+
+```
+Working Example:
+
+>>>v1 = dim_vector((2*x_1, x_2*x_3, 0), 3, (x_1, x_2, x_3))
+>>>v2 = v1.restore_3d()
+>>>v2
+2*R.x*R.i + R.y*R.z*R.j      # R = CoordSysCartesian('R')
+
+```
+*** 
 ## Line Integration
 
 In this subpart, I would work on the implementation of Line integration of vector field over a given path in n dimensions. This would allow the user to perform `Line integration in n-dimension` using 1-form expressions.
@@ -210,8 +331,7 @@ In this subpart, I would work on the implementation of Line integration of vecto
 & ![](https://latex.codecogs.com/gif.latex?\large&space;F&space;\equiv&space;(F_{1},F_{2},....,F_{n}))
 
 Then, **Line Integration is given by**
-
-     ![](https://latex.codecogs.com/gif.latex?\large&space;\int&space;_{x}&space;\omega&space;=&space;\int_{a}^{b}&space;F(x(t))\cdot&space;x'(t)&space;dt&space;=&space;\int&space;_{x}&space;F\cdot&space;ds)
+ ![](https://latex.codecogs.com/gif.latex?\large&space;\int&space;_{x}&space;\omega&space;=&space;\int_{a}^{b}&space;F(x(t))\cdot&space;x'(t)&space;dt&space;=&space;\int&space;_{x}&space;F\cdot&space;ds)
 
 
 ### Functional Implementation
@@ -251,7 +371,7 @@ Step 5). value = integrate(new_expr , (para_var , lower_b , upper_b))
         return value
 ``` 
 
-**WOrking Example**
+**Working Example**
 ```
 To be updated
 
@@ -386,3 +506,9 @@ else:
 >>>Line_integral(3*R.x - R.y + R.z,(sin(t),cos(t),0),0,pi,'scalar')
 6
 ```
+***
+
+# Timeline
+***
+
+This project requires implementation of  
