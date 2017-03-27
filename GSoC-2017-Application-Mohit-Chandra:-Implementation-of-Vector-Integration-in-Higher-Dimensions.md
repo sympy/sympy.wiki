@@ -6,33 +6,33 @@
 # Index
 ***
 
-* ### [Personal Background](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#personal-background)
-  * [Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#details)
-  * [About Me](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#about-me)
-  * [Platform Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#platform-details)
-  * [Contributions & Issues Raised](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#contributions--issues-raised)
+* ### [Personal Background](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#personal-background)
+  * [Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#details)
+  * [About Me](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#about-me)
+  * [Platform Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#platform-details)
+  * [Contributions & Issues Raised](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#contributions--issues-raised)
 
 
-* ### [Project Overview](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#project-overview-1)
-  * [Problem & Motivation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#problem--motivation)
-  * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#discussions)
-  * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#how-do-i-fit-in)
+* ### [Project Overview](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#project-overview-1)
+  * [Problem & Motivation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#problem--motivation)
+  * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#discussions)
+  * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#how-do-i-fit-in)
 
-* ### [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#theory-for-higher-dimension-vector-calculus-1)
+* ### [Theory for Higher Dimension Vector Calculus](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#theory-for-higher-dimension-vector-calculus-1)
 
-* ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#implementation-1)
-  * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#approach)
-  * [Class for Handling Higher Dimension Vectors](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#class-for-handling-higher-dimension-vectors)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation)
-  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-1)
-  * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#surface-integration)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-2)
+* ### [Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#implementation-1)
+  * [Approach](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#approach)
+  * [Class for Handling Higher Dimension Vectors](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#class-for-handling-higher-dimension-vectors)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation)
+  * [Line Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#line-integration)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-1)
+  * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#surface-integration)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-2)
   * Stokes Theorem
-  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#line-integration-in-3-d)
-    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#functional-implementation-3)
+  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#line-integration-in-3-d)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-3)
 
-* ### [Timeline](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-vector-integration#timeline-1)
+* ### [Timeline](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#timeline-1)
 
 ***
 # Personal Background
@@ -44,7 +44,7 @@
 
 **Age**: 20
 
-**University**: [International Institute of Information Technology, Hyderabad (IIIT-Hyderabad)](https://www.iiit.ac.in/)
+**University**: [International Institute of Information Technology, Hyderabad, India (IIIT-Hyderabad)](https://www.iiit.ac.in/)
 
 **E-Mail**: mohit.chandra@research.iiit.ac.in
 
@@ -57,7 +57,7 @@
 
 ## About Me
 
-Hi, I am Mohit Chandra. I am currently in my second year and pursuing (B.Tech + M.S) in Computer Science and Engineering from International Institute of Information Technology, Hyderabad. I was interested in programming from a small age and was first introduced with Java in 8th standard. From then I have never looked back and have learned many technologies and languages.
+Hi, I am Mohit Chandra. I am currently in my second year and pursuing (B.Tech + M.S) in Computer Science and Engineering from International Institute of Information Technology, Hyderabad, India. I was interested in programming from a small age and was first introduced with Java in 8th standard. From then I have never looked back and have learned many technologies and languages.
 
 I was introduced to python as part of the university curriculum and I liked the philosophy behind python so good that it has become my preferred choice of language.I have been working in python for almost 1 and a half year now and in the time being I have explored many libraries and worked on many projects. I had the opportunity to create:
 1. A Tetris Game (using pygame)
@@ -511,4 +511,66 @@ else:
 # Timeline
 ***
 
-This project requires implementation of  
+This project requires implementation of new definition of vector class (`in n-dimensions`) with vector integration. Thus , starting early would be the preferred way as implementation of new modules/functionalities from root level require time, effort & planning.
+
+## Pre-GSoC Period
+
+During the pre-GSoC period (1-30 April, 2017) , I would be busy with my academics curricullum as I would be having my end-emester exam as well as some project submissions. But, I would be able to solve some issues and explore further into the vector module in Sympy. Therefore, I would be in constant touch with the Sympy community , I would further discuss on my ideas and way of implementation.
+
+## GSoC Period
+
+* **Community Bonding Period (5 - 30 May ,2017)**
+
+  * I consider bonding period to be an excellent time for discussion of new ideas and expansion of existing ones. Though this time is more than required as I am already familiar with the Sympy community and the way of working here.
+
+  * During this period I would try to work on the refinement of my proposal in terms of the efficiency of code, the quality of tests. I would further try to explore alternative ideas for implementation so as to keep them as backups if something goes wrong in the further process.
+
+* **Week 1,2 (31 May - 14 June ,2017)**
+  
+  * In this period my prime focus would be on developing the class for defining `n-dimensional vectors` and its methods.
+  * Methods to be implemented first would be: `Vector Addition`, `Vector Subtraction`, `Scalar Multiplication`, `Get Basis`, `Get Components`, `Dot Product`, `Differentiation`.
+  * The development would include the tests written.
+
+* **Week 3 (15 - 22 June, 2017)**
+
+  * In this week I would work on `Restore_3D` method of the new class. This work would also include the work for ensuring the backward compatibility of vectors in the existing system.
+  * I'm devoting the whole week for compatibility issue as there may come problems while ensuring that vectors produced & handled by the `new class` can be handled by the `existing class` **(in case of 3-D vectors only)**. 
+
+* **Week 4,5 (23 June - 7 July , 2017)**
+
+  * During `week 4`, my primary focus would be on implementation of line integrals along with its written tests.
+  * During `week 5`, I would work on extra feature of `indefinite line integrals` and would start my work on `Surface integral module`
+
+* **Week 6,7 (8 - 22 July , 2017)**
+
+  * During these two weeks, I will focus on Surface integrals and writing tests for it.
+  * I would also work on adding the functionality of `indefinite surface integration` to this module with tests.
+
+* **Week 8,9 (23 July - 6 August , 2017)**
+
+  * The work on `Stokes Theorem` is probably the hardest module and it would require time as well as effort for correct implementation.
+
+  * I would work on linking the `surface integral` with `volume integral` using stokes theorem with written tests **based on real life examples**.
+  * I have kept a buffer period of around 4-5 days in the `week 9` for correcting errors.
+
+* **Week 10 (7 - 14 August, 2017)**
+
+  * In `week 10` I would work on the implementation of Line integrals in `existing vector module` of Sympy as I believe that mostly a user would prefer to use this function in case he/she is working in 3 dimensions.
+
+  * The work would include writing tests for it.
+
+* **Week 11,12 (15 - 29 August, 2017)**
+ 
+  * I would work on Documentation part and I have kept a buffer period for unforeseen errors.
+
+### Pull Requests
+
+* **First PR:** After the completion of `Week 5`.
+* **Second PR:** After the completion of `Week 9`.
+* **Third PR:** After completion of `Week 12`. 
+
+## Post-GSoC Period
+
+* After starting to contribute in Sympy , I have realized that my passion lies in open-source contribution and thus I would continue my journey with Sympy.
+
+* I would like to become an active member of this organization and bring progress through my contributions.    
