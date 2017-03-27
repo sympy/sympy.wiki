@@ -6,8 +6,6 @@ Name: Arihant Parsoya
 
 University: [http://iitb.ac.in Indian Institute of Technology Bombay]
 
-Major: Civil Engineering
-
 email: parsoyaarihant@gmail.com
 
 github username: [https://github.com/parsoyaarihant parsoyaarihant]
@@ -18,7 +16,7 @@ Time Zone: IST (UTC +5:30)
 
 == Personal Background ==
 
-I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am pursuing Bachelors degree in Civil Engineering. I work on macOS Sierra with Vim as my primary text editor. Using Vim over sublime drastically improved my productivity. I want to help others solve problems using SymPy effortlessly by making its integration module faster and easier to use. I started using Python when I was working on an image processing project using openCV. I like Python for its user intuitive API and large community which is readily available for help. I have been using Git for over a year now to contribute towards SymPy and other programming projects based on openCV and data analysis.
+I am Arihant Parsoya, a second year undergraduate student at Indian Institute of Technology Bombay, India. I am interested in theoretical physics and computer science. I work on macOS Sierra with Vim as my primary text editor. Using Vim over sublime drastically improved my productivity. I want to help others solve problems using SymPy effortlessly by making its integration module faster and easier to use. I started using Python when I was working on an image processing project using openCV. I like Python for its user intuitive API and large community which is readily available for help. I have been using Git for over a year now to contribute towards SymPy and other programming projects based on openCV and data analysis.
 
 == Programming Experience ==
 
