@@ -5,7 +5,7 @@
  **University**: Biju Patnaik University of Technology  
  **GitHub username**: SatyaPrakashDwibedi  
 ##  Short Bio  
-   I am pursuing the bachelor in technology in Information Technology. I love to make systems work as fast as possible and as efficient as possible and coding them in the different languages with different efficiencies and runtime and make them fight in my mind about which one is more efficient and how can it be is fun.  
+   I am pursuing the bachelor of technology in Information Technology. I love to make systems work as fast as possible and as efficient as possible and coding them in the different languages with different efficiency and run time and make them fight in my mind about which one is more efficient and how can it be is fun.  
 # Me the programmer
   * **Platform and Editor**  
       I work on windows platform and prefer IDLE(Python GUI) as primary editor for python and sometimes Sublimetext3.
@@ -19,7 +19,7 @@
          2. https://github.com/SatyaPrakashDwibedi/TEXTEDITOR   :- A simple Text Editor  
          3. https://github.com/SatyaPrakashDwibedi/Proposal_card:- A proposal card to ask a girl out.  
      I love open source coding as it helps to know other developers and improve coding as well as innovating ideas to solve problems and lets the students and developers like us to use codes for free.  
- * **Flavours of sympy**  
+ * **Flavors of sympy**  
      Consider the following code snippet
 ```
 >>> x,y=symbols('x y',integer=True)
@@ -73,7 +73,7 @@ Solving issue https://github.com/sympy/sympy/issues/11495
 ###  Additional Goals  
 Solving issue https://github.com/sympy/sympy/issues/12356   
 ##  Why did I chose it  
-I personally find it really confusing when I switch between languages as different purposes. So I always thought if  learning one language can serve the purpose then it would be awesome and `sympy` package does that and enhancing it i.e   adding more and more functionalities to it means increasing the super power of the package which will increase it's user   count and students like me will be greatly benefitted from it as we don't have to run from languages to languages and   wasting time to remember the syntax and get acquainted with it.    
+I personally find it really confusing when I switch between languages as different purposes. So I always thought if  learning one language can serve the purpose then it would be awesome and `sympy` package does that and enhancing it i.e   adding more and more functionalities to it means increasing the super power of the package which will increase it's user   count and students like me will be greatly benefited from it as we don't have to run from languages to languages and   wasting time to remember the syntax and get acquainted with it.    
 **I chose to add JavaScript functionality because**  
 It is vastly used in web designing to add dynamic functionalities into the web page and as Javascript code length is almost same as C code which is too much but if we write one line of code in `sympy` and it can generate equivalent Javascript code then we can just refer to the file from HTML code which will help `sympy` users a lot in web designing.  
 **I chose to add LISP functionality because**  
@@ -84,13 +84,13 @@ I have thoroughly gone through `printing` and `utilities,codegen` module which i
 * https://github.com/sympy/sympy/issues/12423 :- under discussion phase.  
 **Following are the courses taken by me**
 1. completed intro to javascript(Udacity)
-2. Currently having Javascript as my sem subject
-3. To have LISP by MIT after end of sem exam.
+2. Currently having Javascript as my semester subject
+3. To have LISP by MIT after end of semester exam.
 ##  what other people have done on idea
 The `jscode.py` has already been implemented in `printing` module which generates equivalent Javascript statement from `sympy` expression and I plan to make some enhancements in `utilities.codegen.py` by adding a class for `Javascript codegenerator`.
 Like `jscode.py` I would like to add `lispcode.py` in `printing` module to print equivalent lisp statement from sympy expression and then adding class`lispcodegenerator`.
 ##  Time I can invest
-I can invest up to 56hrs. per week during GSOC period and 20hrs. per week before and after the summer of code.
+I can invest up to 56 hrs. per week during GSOC period and 20 hrs. per week before and after the summer of code.
 ##  Planning
 ###  FOR ADDING JAVASCRIPT
 **01. Week 1**  
