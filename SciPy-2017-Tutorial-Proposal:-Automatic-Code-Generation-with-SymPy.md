@@ -48,32 +48,43 @@ Attendees will be able to:
 ## Outline
 
 Intro to SymPy Expressions [30 minutes]
+
 - Description: Writing common domain specific mathematical expressions with
   SymPy.
 - Motivating Examples: Long expressions, Matrix operations, and Loop Fusion
   from classical mechanics, chemical kinetics, nuclear dynamics, and materials
   science.
+
 Code Printers [30 minutes]
+
 - Description: Printing expressions in multiple languages (C, Fortran, Rust,
   Julia, Octave, Javascript, etc)
 - Motivating Example: 2D interactive plot in a Jupyter notebook by javascript
   injection
+
 The Easy Way: High Level Generation (lambdify, ufuncify) [30 minutes]
+
 - Description: Generate loop fused NumPy ufuncs and compare to automatically
   generated NumPy code. Show how you can extend lambdify with custom Python
   functions.
 - Motivating Example: Generate a Jacobian function for a chemical kinetic
   problem.
+
 The Harder Way: Code generation and compilation [1 hour]
+
 - Description: Write a tight low level loop with an indexed type and a long
   expressions with knowing C.
 - Motivating Example: Evaluate the chemical kinetic Jacobian in a loop.
+
 Cythonizing Your Code (manually and autowrap) [30 minutes]
+
 - Description: Generate C code to evaluate the gradient and Jacobian of an
   ordinary differential equation and wrap it for use with SciPy’s odeint
   function.
 - Motivating Example: Chaotic triple pendulum example from classical mechanics.
+
 Extending SymPy’s classes [1 hour]
+
 - Description: Show how to use external C libraries and optimize your code with
   common sub-expression elimination.
 - Motivating Example: Speed up triple pendulum execution with CSE and GSL
@@ -134,7 +145,7 @@ Talks:
 
 Numpy basics, Numpy advanced, SciPy
 
-#If other topics are a prerequisite, please explain further.
+# If other topics are a prerequisite, please explain further.
 
 This tutorial assumes a basic knowledge of the SymPy library (note: if a basic
 SymPy tutorial is submitted and accepted, it should be a prerequisite of this
