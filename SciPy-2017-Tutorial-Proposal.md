@@ -47,6 +47,10 @@ Aaron is the lead developer of SymPy. He works with Anthony Scopatz at ERGS. He 
 
 Gaurav is a SymPy developer and a student of IIT Roorkee. He worked on Computational Group Theory as a part of his Google Summer of Code project with SymPy in 2016. Gaurav also assisted with the SymPy workshop in his college. He is interested in idea of free knowledge and often edits and creates new wikipedia articles.
 
+### Sumith Kulal
+
+Sumith is currently a third year computer science undergraduate student at IIT Bombay. He is a contributor to SymPy as well as SymEngine. He is primarily interested in Programming Languages research and related areas. He has also collaborated research at EPFL, birthplace of the Scala functional programming language. He has delivered talks and co-taught tutorials on SymPy as well as SymEngine at PyCon India 2015 and SciPy India 2015.
+
 
 ### Links to previous tutorials/talks
 * SymPy Tutorial | SciPy 2016: https://www.youtube.com/watch?v=AqnpuGbM6-Q
