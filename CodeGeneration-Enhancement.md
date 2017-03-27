@@ -115,7 +115,7 @@ Learn Javascript thoroughly and have an idea of how it can be optimized
       **10. Week 10**  
           add test cases   
       **11. Week 11**  
-          testing and debugging them and fixing them 
+          testing and debugging them and fixing them   
       **12. Week 12**  
           keeping this extra week on hand in case any extension required as per the issues because I am new to this field so I would say this week as my backup
      After passing all the test cases a PR will be issued.  
