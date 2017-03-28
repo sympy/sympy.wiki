@@ -49,7 +49,7 @@ Cylindrical polar coordinates and scale factors:
 
 The creation of each class is a natural place for a pull request to break the project into manageable branches.  Adding functions to convert between them could be a pull request as well.
 
-Looking at some previous work done on vector coordinate systems, it seems that there have been two major trains of thought:  Either we should have each coordinate system be its own class or have a superclass that has subclasses within it (see PR [#10109](https://github.com/sympy/sympy/pull/10109)).  I'm favoring the former because of the issues raised in the comments in PR #10109. Via email contact with [@Upabjojr](https://github.com/Upabjojr) who has done prior work on the topic (PR [#9937](https://github.com/sympy/sympy/pull/9937)), it seems that he too is interested in having individual classes.  
+Looking at some previous work done on vector coordinate systems, it seems that there have been two major trains of thought:  Either we should have each coordinate system be its own class or have a superclass that has subclasses within it (see PR [#10109](https://github.com/sympy/sympy/pull/10109)).  I'm favoring the former because of the issues raised in the comments in PR #10109. Via email contact with [Francesco Bonazzi](https://github.com/Upabjojr) who has done prior work on the topic (PR [#9937](https://github.com/sympy/sympy/pull/9937)), it seems that he too is interested in having individual classes.  
 
 In the work with the superclass,there was some prior exploration in allowing for user-defined coordinate systems.  This in itself could be its own class.
 
