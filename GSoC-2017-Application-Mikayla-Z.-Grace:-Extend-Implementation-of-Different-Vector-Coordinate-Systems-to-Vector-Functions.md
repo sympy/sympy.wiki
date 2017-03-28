@@ -43,15 +43,13 @@ Spherical polar coordinates and scale factors:
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/029633ac6e096c22eefdcaef9f6ab95ae37ec27d) ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/c6db1d38b537ac912259c3c79c80b53fe416311d)
 
 Cylindrical polar coordinates and scale factors:
-
+ 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4498af1254c7e0c845bb392263b5c1d7ea0b83b4) ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/20fd699898ee19f83b5f2d1116f680ad6f36dff1)
 
 
 The creation of each class is a natural place for a pull request to break the project into manageable branches.  Adding functions to convert between them could be a pull request as well.
 
-Looking at some previous work done on vector coordinate systems, it seems that there have been two major trains of thought:  Either we should have each coordinate system be its own class or have a superclass that has subclasses within it (see PR [#10109](https://github.com/sympy/sympy/pull/10109)).  I'm favoring the former because of the issues raised in the comments in PR #10109. Via email contact with [Francesco Bonazzi](https://github.com/Upabjojr) who has done prior work on the topic (PR [#9937](https://github.com/sympy/sympy/pull/9937)), it seems that he too is interested in having individual classes.  
-
-In the work with the superclass,there was some prior exploration in allowing for user-defined coordinate systems.  This in itself could be its own class.
+Looking at some previous work done on vector coordinate systems, it seems that there have been two major trains of thought:  Either we should have each coordinate system be its own class or have a superclass that has subclasses within it (see PR [#10109](https://github.com/sympy/sympy/pull/10109)).  Via email contact with [Francesco Bonazzi](https://github.com/Upabjojr) who has done prior work on the topic (PR [#9937](https://github.com/sympy/sympy/pull/9937)), it seems that he has worked on creating a single superclass that would encompass all the coordinate systems.  In the previous work with the superclass,there was some prior exploration in allowing for user-defined coordinate systems, which would be good to include and create a specific subclass for, so as to allow greater freedom for the user.
 
 As an extension to this project, once the classes handling different coordinate systems are in place, it makes sense to modify the vector functions like dot, cross, etc. so that they too may handle different coordinate systems.  This could easily be implemented since the functions already take Cartesian coordinates.  This means other coordinate systems could use those same functions if we converted all classes to Cartesian coordinates, performed the function, and then converted the vector back into its originally inputted class before returning it. This would be optimal as it would reduce the internal redundancy of defining the functions again in each coordinate system.  This extension could be a pull request.
 
