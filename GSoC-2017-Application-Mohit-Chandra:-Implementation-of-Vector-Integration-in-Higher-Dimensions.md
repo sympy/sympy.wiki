@@ -1,12 +1,13 @@
 **Note: This is an incomplete application and would be continuously updated till April 3, 2017**
 
-**Note**
-* The term **Higher Dimension** means the dimension beyond 3-D (Like 4-D , 7-D)
+**Note: Important things to remember before reading**
+* The term **Higher Dimension** means the dimension beyond 3-D (Like 4-Dimension, 7-Dimension etc.)
+* Unless mentioned assume that I will use the `new vector class` **(Which is a part of my proposal)** for defining vectors and functions. 
 
 # Index
 ***
 
-* ### [Personal Background](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#personal-background)
+* ### [Personal Background](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#personal-background-1)
   * [Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#details)
   * [About Me](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#about-me)
   * [Platform Details](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#platform-details)
@@ -34,6 +35,8 @@
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-4)
 
 * ### [Timeline](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#timeline-1)
+
+* ### [References](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#references-1)
 
 ***
 # Personal Background
@@ -121,12 +124,12 @@ Vector Calculus plays an essential role when it comes to its implementation in v
 
 Also, Sympy currently has the provision for 3-D dimensional vectors which is good but certainly not sufficient, currently the user cannot work with vectors in more 3 dimensions and therefore there is a need for a system which would provide the ability to create and work with vectors in **n dimensions**.    
 
-A solution to the above problems would be to create a structure/class for handling higher dimension vectors and this class would also help in the purpose of **vector calculus (mainly vector integration)**. What I believe is that in future this class would replace the existing vector class which is limited to `3 dimensions`.
+A **solution to the above problems would be to create a structure/class for handling higher dimension vectors** and this class would also help in the purpose of **vector calculus (mainly vector integration)**. What I believe is that in future this class would replace the existing vector class which is limited to `3 dimensions`.
 
-Vector calculus (and Vector integration) is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, I believe that will focussing on the following would somewhat provide a solution to the existing problem in Sympy:
+Vector calculus (and Vector integration) is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, **I believe that will focussing on the following would somewhat provide a solution to the existing problem in Sympy**:
 
 1. **Implementation of a structure/class for handling `n-dimensional` vectors and their methods**.
-2. **Implementation of Line Integrals (In 3-dimensional differential 1-form)**.
+2. **Implementation of Line Integrals (In n-dimensional differential 1-form)**.
 3. **Work on implementation of Stokes Theorem**.
 4. **Implementation of Surface Integrals (In 3-dimensional differential 2-form)**.
 5. **Application of Line integration in 3-D(if time permits)**.
@@ -401,7 +404,7 @@ Step 4). i=0
                new_expr = new_expr + field[i]*diff_path[i]
                i = i+1
 Step 5). if args:
-           value = integrate(new_expr , (para_var , lower_b , upper_b)) #Case of definite Line integration
+           value = integrate(new_expr , (para_var , args[0] , args[1])) #Case of definite Line integration
            return value
          else:
            value = integrate(new_expr, para_var)    #Case of indefinite Line Integration
@@ -474,7 +477,7 @@ Step 3.1). if str_type=='vector':
                            field[2]*(diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])
 
                 if args:   #Means if the bounds are given then do definite surface integration
-                   result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
+                   result = integrate(integrate(new_expr , (para_var[0] , args[0][0], args[0][1])),(para_var[1], args[1][0], args[1][1]))
 
                 else:
                   result = integrate(integrate(new_expr , para_var[0]),para_var[1])
@@ -584,11 +587,13 @@ Step 5). Return Result
 
 **Note:**
 
-* 
+* This is probably the hardest module and would require further analysis. What I have provided here is a pseudocode which would be needing some improvements.
+
+* But, conceptually this code is correct and would require good amount of time for its implementation. 
 ***
 ## Line integration in 3-D
 
-In this submodule, I would be implementing line integration. I plan to further subdivide line integration into two parts:
+In this submodule, I would be implementing line integration for the existing Co-ordinate & Vector system in Sympy. I have done this because most of the user would require to work in 3 dimensions and thus it would be tedious for the user to first define vector through the new proposed class and then perform line integration through the generalized line integration proposed before (n dimensional).I plan to further subdivide line integration into two parts:
 * Scalar Line Integration.
 * Vector Line Integration.
   
@@ -598,25 +603,53 @@ For Example:   1.f(x,y,z) = 3*R.x - R.y + R.z [Case of Scalar line integration]
                2.f(x,y,z) = 3*R.x*R.i - R.y*R.j + R.z*R.k [Case of Vector line integration]
  
 where R = CoordSysCartesian('R') (according to sympy conventions)
+
+**Note:** Here I would be using the existing vector class and co-ordinate system of Sympy and not the new proposed class.
 ```
 ### Functional Implementation
 
 I aim to apply this submodule in **vector/functions.py** as a function.
 
 ```
-def Line_integral(field , param_coor , params , bound_up , bound_low , str_type):
+def line_integral_3d(field , para_path , para_var, str_type, *args):
 ```
-Here, **field**: The field (which can be scalar or vector) , **params**: Parametric symbol ,  **param_coor**: Parametric Coordinates in terms of "params" (tuple of 3) , **bound_up**: Upper bound of "params" , **bound_low**: Lower bound of "params" , **str_type**: String which defines the type (i.e either 'scalar' or 'vector').
+**Here** 
+
+* **`field:`**: The field (which can be scalar or vector).In case of Vector field `type(field)=='tuple'`.
+* **`para_var:`** Parametric variable.
+* **`para_path:`** Parametric Coordinates in terms of para_var `(tuple of len==3)`.
+* **`str_type:`** String which defines the type (i.e either 'scalar' or 'vector').
+* **`*args:`** Represents the upper and lower bounds of `para_var` (if provided by the user).
 
 **pseudocode**
 ```
-if field is not valid:
+if not type(para_path)==tuple or not len(para_path)==3: 
   raise error
 else:
+  for element in para_path:
+      diff_path.append(diff(element,para_var)) #diff_path has each component of para_path differentiated by para_var
   if str_type=='scalar':
-    evaluate scalar line integral
+    substitute values according to para_path in the field.
+    expr = field*sqrt(diff_path[0]**2 + diff_path[1]**2 + diff_path[2])
+    if args:
+       result = integrate(expr, (para_var, args[0], args[1]))
+    else:
+       result = integrate(expr, para_var)
   else:
-    evaluate vector line integral
+    if not len(field)==3:
+       Raise error
+    else:
+       i=0
+       expr = S.Zero
+       while i<3:
+          expr = expr + field[i]*diff_path[i]
+           i = i+1
+       if args:
+           result = integrate(expr, (para_var, args[0], args[1]))
+       else:
+           result = integrate(expr, para_var)
+
+return result
 ```
 
 **working**
@@ -693,6 +726,19 @@ During this period I would be able to devote **`6-7 Hours Daily`** which fulfill
 
 ## Post-GSoC Period
 
-* After starting to contribute in Sympy , I have realized that my passion lies in open-source contribution and thus I would continue my journey with Sympy.
+* After starting to contribute in Sympy , I have realized that my passion lies in open-source contribution and thus I would continue my journey with Sympy.I would like to work and explore otheer modules and try to work on them too.
 
-* I would like to become an active member of this organization and bring progress through my contributions.    
+* I would like to become an active member of this organization and bring progress through my contributions.
+
+***
+
+# References
+***
+
+* [Research Paper on Vector Integration](https://arxiv.org/abs/math/9807024).
+* [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak).
+* Vector Calculus by Susan Jane Colley.
+* [Surface Integral Wikipedia](https://en.wikipedia.org/wiki/Surface_integral)
+* [Stokes Theorem](https://en.wikipedia.org/wiki/Stokes%27_theorem)
+* [GSoC 2013 PR](https://github.com/sympy/sympy/pull/2208/files)
+    
