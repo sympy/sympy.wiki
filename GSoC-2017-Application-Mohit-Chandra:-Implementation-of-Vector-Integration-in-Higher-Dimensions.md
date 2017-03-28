@@ -28,9 +28,10 @@
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-1)
   * [Surface Integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#surface-integration)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-2)
-  * Stokes Theorem
-  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#line-integration-in-3-d)
+  * [Generalised Stokes Theorem](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#generalised-stokes-theorem)
     * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-3)
+  * [Line Integration in 3-D](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#line-integration-in-3-d)
+    * [Functional Implementation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#functional-implementation-4)
 
 * ### [Timeline](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#timeline-1)
 
@@ -82,7 +83,33 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 
 ## Contributions & Issues Raised
 
-** To be Updated Soon**
+### Contributions
+
+* [Typo in docs of printing](https://github.com/sympy/sympy/pull/11912) **#11912** **(Merged)**
+
+* [Fixes #11981](https://github.com/sympy/sympy/pull/12009) **#12009** **(Closed)**
+
+* [Fixes issue #9464](https://github.com/sympy/sympy/pull/12030) **#12030** **(Closed) (Was already fixed)**
+
+* [Simplification of combinatorial expressions](https://github.com/sympy/sympy/pull/12145) **#12145** **(Open)**
+
+* [Added Mathematica printer for derivatives](https://github.com/sympy/sympy/pull/12171) **#12171** **(Merged)**
+
+* [Adding UnevaluatedExpr() Tutorial](https://github.com/sympy/sympy/pull/12232) **#12232** **(Merged)**
+
+* [Simplifications in Dirac Delta function](https://github.com/sympy/sympy/pull/12355) **#12355** **(Closed)**
+
+* [Addition of Laplacian operation](https://github.com/sympy/sympy/pull/12382) **#12382** **(Closed)**
+
+* [Addition of Directional derivatives](https://github.com/sympy/sympy/pull/12417) **#12417** **(Open)**
+
+### Issues Raised
+
+* [Simplifications in Dirac Delta function](https://github.com/sympy/sympy/issues/12257): In this issue, I suggested automation in the working of DiracDelta function due to its properties in Sympy. I also submitted a PR for this but, there came some problem during the automation process due to failing tests. After taking the suggestion from Kalevi Suominen I closed the issue.
+
+* [Addition of the Laplacian Operator](https://github.com/sympy/sympy/issues/12381): In this issue, I suggested the addition of Laplacian operator, but this issue was reported earlier too. I also submitted a PR regarding this issue but due to the other issue being older I closed this issue.
+
+* [Addition of Directional Derivative Function](https://github.com/sympy/sympy/issues/12416): In this issue, I suggested addition of Directional derivative function. I have submitted a PR regarding this issue and this PR is still open.
 
 ***
 
@@ -90,16 +117,16 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 ***
 
 ## Problem & Motivation
-Vector Calculus plays an essential role when it comes to its implementation in various fields of mathematics & physics. Currently, Sympy lacks a well-structured support of a module related to vector calculus and I think that a module related to vector calculus is an essential need for a CAS.
+Vector Calculus plays an essential role when it comes to its implementation in various fields of mathematics & physics. Currently, Sympy lacks a well-structured support of a module related to vector integration and I think that a module related to vector integration is an essential need for a CAS.
 
 Also, Sympy currently has the provision for 3-D dimensional vectors which is good but certainly not sufficient, currently the user cannot work with vectors in more 3 dimensions and therefore there is a need for a system which would provide the ability to create and work with vectors in **n dimensions**.    
 
-A solution to the above problems would be to create a structure/class for handling higher dimension vectors and this class would also help in the purpose of **vector calculus (mainly vector integration)**.
+A solution to the above problems would be to create a structure/class for handling higher dimension vectors and this class would also help in the purpose of **vector calculus (mainly vector integration)**. What I believe is that in future this class would replace the existing vector class which is limited to `3 dimensions`.
 
-Vector calculus is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, I believe that will focussing on the following would somewhat provide a solution to the existing problem in Sympy:
+Vector calculus (and Vector integration) is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, I believe that will focussing on the following would somewhat provide a solution to the existing problem in Sympy:
 
 1. **Implementation of a structure/class for handling `n-dimensional` vectors and their methods**.
-2. **Implementation of Line Integrals (In n-dimensional differential 1-form)**.
+2. **Implementation of Line Integrals (In 3-dimensional differential 1-form)**.
 3. **Work on implementation of Stokes Theorem**.
 4. **Implementation of Surface Integrals (In 3-dimensional differential 2-form)**.
 5. **Application of Line integration in 3-D(if time permits)**.
@@ -110,7 +137,13 @@ Another reason for choosing this project was the fact that I really like vector 
 
 ## Discussions
 
-** To be updated soon **
+After choosing this project as a part of my proposal. I tried to get guidance & help through the [discussion forum](https://groups.google.com/forum/#!topic/sympy/9GFdlK3btwo) , where I was helped by Mr. Alan Bromborsky.
+
+Alan, initially helped me by providing a [Research Paper on Vector Integration](https://arxiv.org/abs/math/9807024) and [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak). He also asked me to look through the generalised Stokes theorem as a reference.Meanwhile I also approached my professor at the university for help in vector calculus and he suggested me a book **Vector Calculus by Susan Jane Colley** for better understanding with examples.
+
+Initially, I was a little bit confused and also misinterpreted the point of this project. But, thanks to Alan Bromborsky and Kalevi Suominen who corrected me and helped in shaping the idea. While working towards this proposal I was in constant touch with Kalevi Suominen through **email and gitter**. Through these conversations I cleared my various doubts & also discussed my ideas.
+
+[Link to email conversations](https://docs.google.com/document/d/1_Kh1IVz09QXthM_1jAitJiTZZ5NE5mbzC_KOoEt7_g4/edit?usp=sharing)
 
 ## How do I fit in?
 
@@ -338,42 +371,48 @@ Then, **Line Integration is given by**
 
 * The **`line_integral`** function would be defined as:
 
-`def line_integral(field , para_path , para_var , dim , lower_b , upper_b):`
+`def line_integral(field , para_path , para_var , dim , *args):`
 
 **Here**
 
-   * **field** is the vector field in `dimension = dim` and represented as a tuple.
-   * **para_path** is the path defined in terms of `para_var` and represented as a tuple.
-   * **para_var** is the variable for parametrization.
-   * **dim** is the dimension.
-   * **lower_b** represents the lower bound for `para_var`.
-   * **upper_b** represents the upper bound for `para_var`.
+   * **`field:`** is the vector field in `dimension = dim` and represented as a `tuple`.
+   * **`para_path:`** is the path defined in terms of `para_var` and represented as a `tuple`.
+   * **`para_var:`** is the variable for parametrization.
+   * **`dim:`** is the dimension.
+   * **`*args:`** is the `tuple` for upper and lower bound of para_var (if provided by user).
 
 **pseudocode**
 
 ```
-Step 1). Check for conditions whether: 1. the inputs are in required forms.
-                                      2. len(field)==dim.
-                                      3. Field is an instance of vector.
+Step 1). #Check for conditions whether:
+         if len(field)==dim or not isinstance(Field, vector) or type(para_path)!='tuple':
+            Raise Error
+                                      
 
 Step 2). for element in para_path:
-            diff_path.append(diff(element,para_var))
+            diff_path.append(diff(element,para_var)) #diff_path has each component of para_path differentiated by para_var
 
 Step 3). for element in field:
-            substitute para_var in element according to para_path
+            substitute para_var in element according to para_path  #Substituting values of variables in n-dimensions according to para_path
 
 Step 4). i=0
          new_expr = S.Zero
          while i<dim:
                new_expr = new_expr + field[i]*diff_path[i]
-
-Step 5). value = integrate(new_expr , (para_var , lower_b , upper_b))
-        return value
+               i = i+1
+Step 5). if args:
+           value = integrate(new_expr , (para_var , lower_b , upper_b)) #Case of definite Line integration
+           return value
+         else:
+           value = integrate(new_expr, para_var)    #Case of indefinite Line Integration
+           return value
 ``` 
 
 **Working Example**
 ```
-To be updated
+#Assumming x_1, x_2, x_3, t are symbols
+>>>line_integral((x_1, -x_2, x_1+x_2+x_3), (t, 3*t**2, 0), t, 3, (0,2))
+-70 
 
 ``` 
 *** 
@@ -402,18 +441,15 @@ where R = CoordSysCartesian('R') (according to sympy conventions)
 
 * The **`surface_integral`** function would be defined as:
 
-`def line_integral(field , para_path , para_var, lower_b_1 , lower_b_2, upper_b_1, upper_b_2, str_type):`
+`def surface_integral(field , para_path , para_var, str_type, *args):`
 
 **Here**
 
-   * **field** is the field in and represented as a tuple (if `str_type=='vector') else it is an expression.
-   * **para_path** is the path defined in terms of `para_var` and represented as a tuple.
-   * **para_var** representes the variable for parametrization and represented as tuple.
-   * **lower_b_1** represents the lower bound for first variable in `para_var`.
-   * **upper_b_1** represents the upper bound for first variable in `para_var`.
-   * **lower_b_2** represents the lower bound for second variable in `para_var`.
-   * **upper_b_2** represents the upper bound for second variable in `para_var`.
-   * **str_type** represents whether the intergration is `scalar` or `vector`.
+   * **`field`** is the field in and represented as a tuple (if `str_type=='vector') else it is an expression.
+   * **`para_path`** is the path defined in terms of `para_var` and represented as a tuple.
+   * **`para_var`** representes the variable for parametrization and represented as tuple.
+   * **`str_type`** represents whether the intergration is `scalar` or `vector`.
+   * **`*args`** it is a `tuple of tuples` which represent the lower and upper bounds for `para_var`.
 
 **pseudocode**
 ```
@@ -437,7 +473,11 @@ Step 3.1). if str_type=='vector':
                            field[1]*(diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5]) + 
                            field[2]*(diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])
 
-                result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
+                if args:   #Means if the bounds are given then do definite surface integration
+                   result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
+
+                else:
+                  result = integrate(integrate(new_expr , para_var[0]),para_var[1])
 
 
 Step 3.2). if str_type=='scalar':
@@ -456,16 +496,96 @@ Step 3.2). if str_type=='scalar':
                                     (diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5])**2 +
                                     (diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])**2)
 
-                  result = integrate(integrate(new_expr,(para_var[0],lower_b_1,upper_b_1)),(para_var[1],lower_b_2,upper_b_2))
+                  new_expr = new_expr + field*normal_mod
+                  if args:   #Means if the bounds are given then do definite surface integration
+                    result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
+
+                  else:
+                    result = integrate(integrate(new_expr , para_var[0]),para_var[1])
 
 Step 4).  return value
 
 ``` 
 
-** Working Example**
+**Working Example**
 ```
-To be updated
+#For Scalar surface integral (Assumming x_1,x_2,x_3,s,t,a defined as symbol)
+
+>>>surface_integral(x_3**3 , (a*cos(s)*sin(t),a*sin(s)*sin(t),a*cos(t)), (s,t), 'scalar', ((0,2*pi),(0,pi)))
+0
+
+#For Vector surface integral
+
+>>>surface_integral((x_1*e_1, x_2*e_2, x_3*e_3-2*x_2*e_3) ,(s*cos(t), s*sin(t), t) , (s, t), 'vector', ((0, 1), (0, 2*pi))
+pi**2
 ```
+*** 
+
+## Generalised Stokes Theorem
+
+In this module, I would be working on the implementation of `Stokes' Theorem`. Stokes' theorem is of immense importance as it can be used for relating `Surface Integration` with the `Volume Integral` when we consider differential `2-form` expressions. I would be working on the implementation of `2-form` in `3 Dimesions` due to the constraint that when we consider higher dimensions then curl doesn't give the same answer as the dimension. 
+
+* In-general Stokes' Theorem for differential `k-form` expressions is given by:
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\int&space;_{M}d\omega&space;=&space;\int&space;_{\partial&space;M}\omega)
+
+Where **M** represents the region for integration , ![](https://latex.codecogs.com/gif.latex?\large&space;\omega) represents the differential `k-form` expression & ![](https://latex.codecogs.com/gif.latex?\large&space;d\omega) represents the differential `k+1 -form` expression.
+
+### Functional Implementation
+
+Similar to my other modules this would also take vectors from the **`new vector class`**. The functions would be defined as:
+
+`def(omega, manifold, para_path, para_var, *args):`
+
+**Here**
+   * **`omega:`** represents the differential `2-form` expression provided as a `tuple`.
+   * **`manifold:`** represents the 3 dimensional manifold (would be scalar).
+   * **`var:`** represents the variables used for defining manifold, provided as `(tuple) of length=3`.
+   * **`para_path:`** represents the parametrized path of the boundary provided as a `tuple`.
+   * **`para_var:`** represents the variables used for parametrization provided as `tuple of length=2`.
+   * **`*args:`** If the lower and upper bounds are given for para_var tuple. Would be given as Tuple.
+
+**pseudocode**
+```
+
+Step 1). if len(para_var)!=2 or len(para_path)!=3 or len(var)!=3 or type(omega)!='tuple':
+           Raise error   #There are more checking condition but not written here for simplicity
+         else:
+           general_cood = (var[0], var[1], var[2], manifold)  #This represents co-ordinates in 4-D (tuple) and will be used in step 2
+
+Step 2). #Checking whether the given `para_path` is valid for applying Stokes Theorem.
+
+Step 2.1). norm_mod = sqrt(diff(manifold, var[0])**2 + diff(manifold, var[1])**2 + diff(manifold, var[2])**2 + 1)
+           norm_comp = (diff(manifold, var[0])/norm_mod, diff(manifold, var[2])/norm_mod, diff(manifold, var[2])/norm_mod, -1/norm_mod)
+
+Step 2.2) #Get partially diferentiated co-ordinates
+          T_1 = diff each element of genral_cood wrt var[0]
+          T_2 = diff each element of genral_cood wrt var[1]
+          T_3 = diff each element of genral_cood wrt var[2]
+
+Step 2.3) a_1 = substitute the values in T_1 according to para_path
+          a_2 = substitute the values in T_2 according to para_path
+          a_3 = substitute the values in T_3 according to para_path
+
+Step 2.4) if det[norm_comp, a_1, a_2, a_3] >0: #This step takes the determinant of a 4X4 Matrix
+             parametrization is valid
+          else:
+             Raise error
+
+If parametrization is valid:
+           
+Step 4). if args:
+            Perform Vector Triple Integration with bounds
+         else:
+            Perform Indefinite Triple Integration
+
+Step 5). Return Result         
+```
+
+**Note:**
+
+* 
+***
 ## Line integration in 3-D
 
 In this submodule, I would be implementing line integration. I plan to further subdivide line integration into two parts:
@@ -481,7 +601,7 @@ where R = CoordSysCartesian('R') (according to sympy conventions)
 ```
 ### Functional Implementation
 
-I aim to apply this submodule in **vector/functions.py** as a functions.
+I aim to apply this submodule in **vector/functions.py** as a function.
 
 ```
 def Line_integral(field , param_coor , params , bound_up , bound_low , str_type):
@@ -511,13 +631,15 @@ else:
 # Timeline
 ***
 
-This project requires implementation of new definition of vector class (`in n-dimensions`) with vector integration. Thus , starting early would be the preferred way as implementation of new modules/functionalities from root level require time, effort & planning.
+This project requires implementation of new definition of vector class (`in n-dimensions`) with vector integration. Thus , starting early would be the preferred way as the implementation of new modules/functionalities from root level require time, effort & planning.
 
 ## Pre-GSoC Period
 
 During the pre-GSoC period (1-30 April, 2017) , I would be busy with my academics curricullum as I would be having my end-emester exam as well as some project submissions. But, I would be able to solve some issues and explore further into the vector module in Sympy. Therefore, I would be in constant touch with the Sympy community , I would further discuss on my ideas and way of implementation.
 
 ## GSoC Period
+
+During this period I would be able to devote **`6-7 Hours Daily`** which fulfills the requirement of minimum 40 hours of work per week. Apart from GSoC I would be doing researchin Machine Learning at my university but that work won't have effect on this project.
 
 * **Community Bonding Period (5 - 30 May ,2017)**
 
