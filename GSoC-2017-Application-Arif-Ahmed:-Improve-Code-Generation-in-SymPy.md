@@ -1,7 +1,7 @@
 # Improve Code Generation in SymPy
 ------------------------
 
-**Note : This is currently incomplete and does not include a lot of implementation details.**
+**Updated Application : https://docs.google.com/document/d/18pLah093CgClXM9i1LTPfkBjBvFDGhqQrR5TkkG8F2E/edit#**
 
 ### About Me :
 #### Contact Information :
