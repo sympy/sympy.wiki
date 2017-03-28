@@ -130,36 +130,59 @@ The pattern  For Algebraic Expression is given Below<br>
 the pattern for exponential and algebraic expression is<br>
 
 
-Algorithm Pattern matcher<br>
+Rules:-<br>
+1:- if "(" occur igore <br>
+2 :-put the function()  in stack with its node index<br>
+2:-it "," occur backtrack to the node at the top of the stack<br>
+3:-if ")" occur remove the top of the stack and move the node at stack [new top]<br>
+4:- put the index of every node in the list uniq<br>
+5:- Tree always start with muliply `(a+bx)**m  = 1*(a + bx)**m` <br>
+Example:- from the tree reffernce www.clavoir.com/1.html<br>
 
-:Stack[s]:= Null  //initiate stack<br>
+`expr = (a + bx)**m` <br>
+`transform_Algo(expr) = mul ( pow (add (a , mul ( b , x ) ) , m) )`<br>
+###pass 1<br>
+`mul ( pow (add (a , mul ( b , x ) ) , m) )`<br>
+`stack = mul`<br>
+`uniq = oo`<br>
+###pass 2<br>
+`pow (add (a , mul ( b , x ) ) , m) )`<br>
+`stack = mul,pow`<br>
+`uniq = 00,10`<br>
+###pass 3<br>
+`add (a , mul ( b , x ) ) , m) )`<br>
+`stack = mul,pow,add`<br>
+`uniq = 00,10,24`<br>
+###pass 4<br>
+`a , mul ( b , x ) ) , m) )`<br>
+`stack = mul,pow,add`<br>
+`uniq = 00,10,24,36`<br>
+###pass 5<br>
+, mul ( b , x ) ) , m) )`        // backtrack to node 24<br>
+`stack = mul,pow,add,mul`<br>
+`uniq = 00,10,24,36,34,`<br>
+###pass 6<br>
+`b , x ) ) , m) )// backtrack to node 24`<br>
+`stack = mul,pow,add,mul`<br>
+`uniq = 00,10,24,36,34,46`<br>
+###pass 7<br>
+`x ) ) , m) )// backtrack to node 34`<br>
+`stack = mul,pow,add,mul`<br>
+uniq = 00,10,24,36,34,46,45`<br>
+###pass 8<br>
+) ) , m) )// pop[top]from stack<br>
+ ) , m) )// pop[top]from stack<br>
+, m) )// backtrack to node stack[top]<br>
+m) )// backtrack to node stack[top]<br>
 
-:Traverse the tree by matching according to node  //if mul go to childnode contain multiply<br>
-
-:push node[value] to stack<br>
-
-:while s = null<br>
-
-:Push[node[value]] in stack while traversing  //if pow occur push[pow[index]]<br>
-
-:if , occur backtrack the pointer to the top of the stack<br>
-
-:if ) occur pop stack [top] move pointer to new stack[top]<br>
-
-:array[i] = node[index] <br>
-
-
-the array of unique key is produced<br>
-
-example :`(a + b*x)**m (c + d*x)**n<br>
-
-transform algorithm() = mul (pow (add (a, mul(b ,x) ) ,m) ,(pow (add (c, mul(d ,x) ) ,n))<br>
-
-pattern matcher(): uniq = array[]<br>
-
-uniq  = <br>
-
-`
+`stack = mul,pow<br>
+uniq = 00,10,24,36,34,46,45,25`<br>
+###pass 9<br>
+) )// remove stack[top]<br>
+)// remove stack[top]<br>
+`stack =  null<br>
+uniq = 00,10,24,36,34,46,45,25`<br>
+ 
 Note :- this uniq key is used for traversing decision tree of integration rule<br>
 
 ***
