@@ -140,48 +140,48 @@ Rules:-<br>
 Example:- from the tree reffernce www.clavoir.com/1.html<br>
 
 `expr = (a + bx)**m` <br>
-`transform_Algo(expr) = mul ( pow (add (a , mul ( b , x ) ) , m) )`<br>
-###pass 1<br>
-`mul ( pow (add (a , mul ( b , x ) ) , m) )`<br>
-`stack = mul`<br>
-`uniq = oo`<br>
-###pass 2<br>
-`pow (add (a , mul ( b , x ) ) , m) )`<br>
+`transform_Algo(expr) = mul ( pow (add (a , mul ( b , x ) ) , m) )` <br>
+### pass 1<br>
+`mul ( pow (add (a , mul ( b , x ) ) , m) )` <br>
+`stack = mul` <br>
+`uniq = oo` <br>
+### pass 2<br>
+`pow (add (a , mul ( b , x ) ) , m) )` <br>
 `stack = mul,pow`<br>
 `uniq = 00,10`<br>
-###pass 3<br>
-`add (a , mul ( b , x ) ) , m) )`<br>
-`stack = mul,pow,add`<br>
-`uniq = 00,10,24`<br>
-###pass 4<br>
-`a , mul ( b , x ) ) , m) )`<br>
-`stack = mul,pow,add`<br>
-`uniq = 00,10,24,36`<br>
-###pass 5<br>
-, mul ( b , x ) ) , m) )`        // backtrack to node 24<br>
-`stack = mul,pow,add,mul`<br>
-`uniq = 00,10,24,36,34,`<br>
-###pass 6<br>
-`b , x ) ) , m) )// backtrack to node 24`<br>
-`stack = mul,pow,add,mul`<br>
-`uniq = 00,10,24,36,34,46`<br>
-###pass 7<br>
-`x ) ) , m) )// backtrack to node 34`<br>
+### pass 3<br>
+`add (a , mul ( b , x ) ) , m) )` <br>
+`stack = mul,pow,add` <br>
+`uniq = 00,10,24` <br>
+### pass 4<br>
+`a , mul ( b , x ) ) , m) )` <br>
+`stack = mul,pow,add` <br>
+`uniq = 00,10,24,36` <br>
+### pass 5<br>
+`, mul ( b , x ) ) , m) )`        // backtrack to node 24  <br>
+`stack = mul,pow,add,mul`  <br>
+`uniq = 00,10,24,36,34,`  <br>
+### pass 6<br>
+`b , x ) ) , m) )// backtrack to node 24` <br>
+`stack = mul,pow,add,mul` <br>
+`uniq = 00,10,24,36,34,46` <br>
+### pass 7<br>
+`x ) ) , m) )// backtrack to node 34` <br>
 `stack = mul,pow,add,mul`<br>
 uniq = 00,10,24,36,34,46,45`<br>
-###pass 8<br>
-) ) , m) )// pop[top]from stack<br>
- ) , m) )// pop[top]from stack<br>
-, m) )// backtrack to node stack[top]<br>
-m) )// backtrack to node stack[top]<br>
+### pass 8<br>
+`) ) , m) )// pop[top]from stack` <br>
+ `) , m) )// pop[top]from stack` <br>
+`, m) )// backtrack to node stack[top]` <br>
+`m) )// backtrack to node stack[top]` <br>
 
-`stack = mul,pow<br>
-uniq = 00,10,24,36,34,46,45,25`<br>
-###pass 9<br>
-) )// remove stack[top]<br>
-)// remove stack[top]<br>
-`stack =  null<br>
-uniq = 00,10,24,36,34,46,45,25`<br>
+`stack = mul,pow` <br>
+`uniq = 00,10,24,36,34,46,45,25` <br>
+### pass 9<br>
+`) )// remove stack[top]` <br>
+`)// remove stack[top]` <br>
+`stack =  null` <br>
+`uniq = 00,10,24,36,34,46,45,25` <br>
  
 Note :- this uniq key is used for traversing decision tree of integration rule<br>
 
