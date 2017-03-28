@@ -3,7 +3,9 @@
 
 **Name**: Mikayla Z. Grace
 
-**University**: University of Vermont in Burlington, Vermont, USA
+**University**: University of Vermont in Burlington, Vermont, USA, class of 2019
+
+**Concentrations**: Pure math major, writing minor, mathematical applications of computer science minor
 
 **Current skill set**: New to GitHub; beginner in Python; intermediate in math
 
