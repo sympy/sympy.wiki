@@ -95,8 +95,8 @@ Things to do For implementing Rubi Integrator in Sympy :- <br>
 2:- **rubi engine**<br>
 
 **Rubi Engine** is introduced based on the following steps :-<br>
-Step 1:-**Transform algorithm** :- for converting expression into Sympy Expression <br> eg `( a + b * x )**n =pow (add (a ,mul (b ,x) ) ,n)`
-Step 2:- A **Pattern Matcher** based on general n-trees with  index
+Step 1:-**Transform algorithm** :- for converting expression into Sympy Expression <br> eg `( a + b * x )**n =pow (add (a ,mul (b ,x) ) ,n)`<br>
+Step 2:- A **Pattern Matcher** based on general n-trees with  index<br>
 Step 3:- A decision Tree which collect all the Integral rules
 ***
 # Elaborating Each Steps
@@ -126,7 +126,7 @@ The **Pattern Matcher** takes the **expression** and convert it into the Transfo
 The pattern Matcher is the general n-tree with contain also contain index value at each node<br>
 The pattern  For Algebraic Expression is given Below<br>
 
-  ![](http://www.clavoir.com/Aalgebraic.html)http://www.clavoir.com/algebraic.html
+  ![](http://www.clavoir.com/1.html)http://www.clavoir.com/1.html
 the pattern for exponential and algebraic expression is<br>
 
 
@@ -167,12 +167,12 @@ Note :- this uniq key is used for traversing decision tree of integration rule<b
 ## Decision Tree
 ***
 The pure decision is made with the layers as<br>
-![demo1](http://www.clavoir.com/patt%20rubi2)
-image:http://www.clavoir.com/patt3![demo tree](http://www.clavoir.com/patt3)
+![demo1](http://www.clavoir.com/2)www.clavoir.com/2.html
+image:http://www.clavoir.com/3![demo tree](http://www.clavoir.com/3.html)
 layer 0: Root Node contain unique key<br>
 
-layer 1: it contain sub category of integration is devided eg (algebraic,exponential,...)<br>
+layer 1: it contain sub category of integration is divided eg (algebraic,exponential,...)<br>
 
-layer 3: the sub category further devided into general expressions<br>
+layer 3: the sub category further divided into general expressions<br>
 
 layer 4: the decision from layer 3 to 4 depend upon conditions given on rubi integrator website for exact match<br>
