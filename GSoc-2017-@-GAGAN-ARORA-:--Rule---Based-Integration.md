@@ -21,12 +21,12 @@ I am a 3rd year undergraduate pursuing Bachelor of Technology in  Computer Scien
 ***
 ## Programming Experience
 ***
-I work on Windows 10 home edition with Intel(R) Core(TM) i5 - 4210U CPU @ 1.70 GHz 2.40 GHz machine with JetBrains PyCharm as a python IDE because of it's user-friendliness and quick learning curve. I am very much familiar with version control system and been using Git(command line) and GitHub for quite some time now. I have been programming for over 3 years now, I started with C and then learnt some Object Oriented Concepts and tried C++ and Due my my keen interest in Cyber Security start learning Python.<br> I switched to Python over an year ago due to the fact that there is little difference between Pseudo Code and Python code, which makes life of a Programmer much easier.I ranked #521 at https://www.hackerrank.com/. in python practice track. and also have begginers level knowledge of Wolfram language<br>
-Favorite Features of Python: Is its Split() function and beautifulSoup library basically used from developing Web crawlers. I was introduced to sympy from GSoC Website from where i start learning sympy from the tutorials On youtube and modules reference and documentation help me in understanding Sympy Source Code.
+I work on Windows 10 home edition with Intel(R) Core(TM) i5 - 4210U CPU @ 1.70 GHz 2.40 GHz machine with JetBrains PyCharm as a python IDE because of it's user-friendliness and quick learning curve. I am very much familiar with version control system and been using Git(command line) and GitHub for quite some time now. I have been programming for over 3 years now, I started with C and then learnt some Object Oriented Concepts and tried C++ and Due my my keen interest in Cyber Security  So i started learning Python.<br> I switched totally  to Python over an year ago due to the fact that there is little difference between Pseudo Code and Python code, which makes life of a Programmer much easier.I have secured  rank #521 at https://www.hackerrank.com/. in python practice track. and also have begginers level knowledge of Wolfram language<br>
+Favorite Features of Python: Is its Split() function and beautifulSoup library basically used from developing Web crawlers. I was introduced to sympy from GSoC Website from where i start learning sympy from the tutorials On youtube and modules reference and documentation helped me in understanding Sympy Source Code.
 ***
 # 
 ***
-The Project
+# The Project
 ***
 ## Overview
 ***
@@ -90,11 +90,11 @@ form.<br>
 ## Plan
 
 ***
-things to do For implementing Rubi Integrator in Sympy :- 
-1:- Wolfram to Sympy Convertor :- Converting Integral rule from Mathemaica code to python code
-2:- rubi engine
+Things to do For implementing Rubi Integrator in Sympy :- <br>
+1:- **Wolfram to Sympy Convertor** :- Converting Integral rule from Mathemaica code to python code<br>
+2:- **rubi engine**<br>
 
-Rubi Engine is introduced based on the following steps :-
+**Rubi Engine** is introduced based on the following steps :-<br>
 Step 1:-**Transform algorithm** :- for converting expression into Sympy Expression <br> eg `( a + b * x )**n =pow (add (a ,mul (b ,x) ) ,n)`
 Step 2:- A **Pattern Matcher** based on general n-trees with  index
 Step 3:- A decision Tree which collect all the Integral rules
@@ -103,9 +103,7 @@ Step 3:- A decision Tree which collect all the Integral rules
 ***
 ## Wolfram to Sympy Convertor
 ***
-The Itegration Rules are available at[Rubi Website](http:
-***
-//www.apmaths.uwo.ca/~arich/IntegrationRules/PortableDocumentFiles/PortableDocumentFiles.html) are written in wolfram language .<br>
+The Itegration Rules are available at[Rubi Website](http://www.apmaths.uwo.ca/~arich/IntegrationRules/PortableDocumentFiles/PortableDocumentFiles.html) are written in wolfram language .<br>
 There is a parser fullform2sympy.py which transform Wolfram Fullform Expression to sympy expressions but it is limited to some subsets only .My goal is to improve the given Draft so it can parse every Integral Rule<br>
 ***
 ## Rubi Engine
@@ -124,7 +122,7 @@ There Are some rules for transforming the given expression :- <br>
 ***
 ## Step 2 :- Pattern Matcher
 ***
-The Pattern Matcher takes the expression takes the Transformed Expression from Transform Algorithm and generate the Array of unique Key used in making decision in decision tree containing Integration Rule<br>
+The **Pattern Matcher** takes the **expression** and convert it into the Transformed Expression from **Transform Algorithm** and generate the Array of **unique Key** used in making decision in decision tree containing Integration Rule<br>
 The pattern Matcher is the general n-tree with contain also contain index value at each node<br>
 The pattern  For Algebraic Expression is given Below<br>
 
