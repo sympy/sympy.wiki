@@ -210,11 +210,11 @@ class Match(ExpressionPattern):
     # Class of Match object.
 
     def __init__(self, pattern, transform, wild=None, wildseq=None)
-    # Creates pattern object of `pattern`.
+    # Creates pattern object of `Pattern`.
 
     def match(self, expr):
     # returns transformed expression if `pattern` and `expr` are matched.
-    # uses `match_wildnodes()` and `wildsequence()` to match the pattern recursively.
+    # uses `match_wildnodes()` and `wildsequence()` to match the pattern using backtracking.
 
     def match_wildnodes(self, pattern_leaf, expr_leaf):
     # compares `pattern_leaf` of pattern with `expr_leaf` leaf to determine a match.
