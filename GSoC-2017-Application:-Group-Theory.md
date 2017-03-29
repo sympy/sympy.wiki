@@ -58,7 +58,7 @@ Additionally, Sylow subgroups could be of interest to a group theorist and they 
 
 ## Infinite groups handling
 
-Infinite groups are largely a problem. A number of methods for FpGroups depend on coset enumeration which currently can take a really long time to terminate if an infinite group is passed to it. This could be resolved by specifying a smaller maximum table size to allow termination in sensible time at least. The default number should be possible to change by the user when calling the function and an error could be raised if it is exceeded with the message "The index of the given subgroup could be infinite". But there is no guarantee that the index is actually infinite just because `coset_enumeration` takes a long time. There are a couple of techniques that could help determine if a group is infinite from the start to avoid wasting time as it is done in GAP. 
+Infinite groups are largely a problem. A number of methods for FpGroups depend on coset enumeration which currently can take a really long time to terminate if an infinite group is passed to it. This could be resolved by specifying a smaller maximum table size to allow termination in sensible time at least. The default number should be possible to change by the user when calling the function and an error could be raised if it is exceeded with the message "The index of the given subgroup could be infinite". But there is no guarantee that the index is actually infinite just because `coset_enumeration` takes a long time. There are a couple of techniques that could help determine if a group is infinite from the start to avoid wasting time as it is done in GAP (see [2]).
 
 Firstly, one can consider `G/G'`, the quotient of G by its commutator. This is an abelian group and so the primary decomposition theorem for the integers apply to it, i.e. `G/G'` is isomorphic to Z<sup>r</sup>xZ<sub>r<sub>1</sub></sub>x...xZ<sub>r<sub>n</sub></sub> where r<sub>1</sub>,..., r<sub>n</sub> are prime. If r =/= 0, the quotient is infinite and hence so is G (otherwise we don't learn anything about the finiteness of G). In Gap the coefficients r<sub>1</sub>,..., r<sub>n</sub> and r zeros are returned by a function called AbelianInvariants. I will implement this and it could be used with integers in the rings module and generalized to all rings. 
 
@@ -72,7 +72,14 @@ The algorithms for all of these functions can be found in the source code of GAP
 
 Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. I have made a start on this already by writing Permutation Group methods for finding a right coset transversal, coset representatives in the transversal for a given element and I am working on the coset table for permutation groups and will hopefully soon create a PR for all of that.
 
-    >>> theta = homomorphism(G, 
+    >>> G=PermutationGroup((0,1,2,3),(0,1))
+    >>> H=PemutationGroup((0,1,2),(0,1))
+    >>> theta = homomorphism(G,H,G.generators,[(0,1),(0,2)])
+    >>> theta.apply((0,3))
+    (1,2)
+    >>> K = theta.kernel()
+    >>> K.is_subgroup(G)
+    True
 
 When this is in place, I can implement isomorphisms of finite FpGroups to PermutationGroups based on coset enumeration.
 
@@ -127,8 +134,8 @@ After summer, I have another month before the end of my vacation so I'm going to
 
 # References
 
-[1] Derek F.Holt, Bettina Fick, Eamonn A.O'Brian. _Handbook of Computational Group Theory_, 2005
-[2] GAP Manual on testing finiteness of FpGroups(https://www.gap-system.org/Manuals/doc/ref/chap47.html#X86C43E3B81ED25DC)
-[3] [Gaurav Dhungra's GSoC 2017 proposal](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Gaurav-Dhingra%3A-Group-Theory)
-[4] GAP Manual on Knuth-Bendix rewriting systems(https://www.gap-system.org/Manuals/pkg/kbmag-1.5.3/doc/manual.pdf)
-[5] [A thesis on Knuth-Bendix Algorithm](http://homepage.cs.uiowa.edu/~astump/papers/thesis-wehrman.pdf)
+* [1] Derek F.Holt, Bettina Fick, Eamonn A.O'Brian. _Handbook of Computational Group Theory_, 2005
+* [2] GAP Manual on testing finiteness of FpGroups(https://www.gap-system.org/Manuals/doc/ref/chap47.html#X86C43E3B81ED25DC)
+* [3] [Gaurav Dhungra's GSoC 2017 proposal](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Gaurav-Dhingra%3A-Group-Theory)
+* [4] GAP Manual on Knuth-Bendix rewriting systems(https://www.gap-system.org/Manuals/pkg/kbmag-1.5.3/doc/manual.pdf)
+* [5] [A thesis on Knuth-Bendix Algorithm](http://homepage.cs.uiowa.edu/~astump/papers/thesis-wehrman.pdf)
