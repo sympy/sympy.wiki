@@ -175,7 +175,7 @@ Similar behaviour is expected from <code>rubi_integrate()</code>. We can return 
 
 == Match object ==
 
-Mathics is an open-source clone of Mathematica. Its code is open source and available. Most ideas of <code>match</code> object is inspired from Mathics.
+Mathics is an open-source clone of Mathematica. Its code is open source and available. Most ideas of <code>match</code> object is inspired from Mathics. Mathics is GPL lisensed, it's code cannot be copied into SymPy, it has to be written from scratch.
 
 ''' Basic structure of pattern matcher '''
 
@@ -202,7 +202,8 @@ class ExpressionPattern(Pattern):
         self.expr = pattern
 ```
 
-Each node in the expression tree is stored as a <code>Pattern</code> object.
+Each node in the expression tree is stored as a <code>Pattern</code> object. Leaves of each <code>Pattern</code> object are sorted in order of expression head(<code>Add, Mul,<code> etc.) to better compare leaves of pattern and 
+expressionto be matched.
 
 ``` python
 class Match(ExpressionPattern):
@@ -215,17 +216,19 @@ class Match(ExpressionPattern):
     # returns transformed expression if `pattern` and `expr` are matched.
     # uses `match_wildnodes()` and `wildsequence()` to match the pattern recursively.
 
-    def match_wildnodes(self, leaf, expr):
+    def match_wildnodes(self, pattern_leaf, expr_leaf):
+    # compares `pattern_leaf` of pattern with `expr_leaf` leaf to determine a match.
     # match for wildcard happens here
     # The function traverses the expression tree of `leaf` to match wildnodes in `expr`
 
-    def match_sildseq(self, leaf, expr)
+    def match_sildseq(self, pattern_leaf, expr_leaf)
+    # compares `pattern_leaf` of pattern to match nodes or sequence of nodes in a expression.
     # match for wildsequence happens here
     # The function traverses the expression tree of `leaf` to find match in `expr`
 
 ```
 
-Time complexity of matcher can rapidly increase with length of expression. Partitioning of Algebraic Subexpressions can help increase efficiency of matcher. Implementing pattern matcher where <code>expr</code> can be divided into different leaves based on the nature of symbols present. Example:
+Time complexity of matcher can rapidly increase with length of expression. Partitioning of Algebraic Subexpressions can help increase efficiency of matcher. Implementing pattern matcher where <code>expr</code> can be divided into different leaves based on the nature of symbols present. Such as:
 
 * Collect constant terms in a sum:
 ``` python
@@ -244,7 +247,7 @@ Time complexity of matcher can rapidly increase with length of expression. Parti
 [{3*x,4*x**5},{7*x**10}]
 ```
 
-Constructing the <code>Pattern</code> object using partition technique can drastically reduce the search space of <code>match()</code> function.
+Constructing the <code>Pattern</code> object using partition technique can help reduce the search space of <code>match()</code> function.
 
 == manualintegrate and Rubi ==
 
