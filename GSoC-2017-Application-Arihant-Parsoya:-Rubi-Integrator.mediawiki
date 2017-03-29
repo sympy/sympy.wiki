@@ -107,6 +107,19 @@ This approach requires implementing decision tree for a known pattern. We need t
 
 I will be using decision tree approach to implement Rubi integration in SymPy as it allows us to add additional functionality on rules such as returning <code>Piecewise</code> function and narrow down the number of patterns to be matched while searching for correct transformation rule.
 
+== Improve Pattern Matching ==
+
+Sympy already has two pattern matchers <code>.match()</code> and <code>unify</code> which can be used to match patterns. However, they doesnt allow pattern matching on subexpressions. We need a pattern matcher which can match the expression structurally. Francesco Bonazzi suggested to create a <code>match</code>:
+
+```python
+>>> a, b, x, y = symbols("a b x y")
+>>> m = Match(a+sin(b), wild=(b,), wildseq=(a,))
+>>> m.match(3+x+sin(y))
+{a: 3+x, b: y}
+```
+
+<code>wild</code> signifies a <code>wildnode</code> and <code>wildseq</code> can match a tuple of wildnodes. In the above API, we can control which symbols should be used as <code>wildcards</code> and which should be used as <code>wildseq</code> without using <code>Wild</code> symbols.
+
 == manualintegrate and Rubi ==
 
 <code>manualintegrate()</code> in SymPy also relies on rule based integration technique. However the number of rules implemented are very less and are implemented in full generality. It also has functionality to return the steps and rules involved in solving the integration.
@@ -160,6 +173,78 @@ Similar behaviour is expected from <code>rubi_integrate()</code>. We can return 
 
 = Execution =
 
+== Match object ==
+
+Mathics is an open-source clone of Mathematica. Its code is open source and available. Most ideas of <code>match</code> object is inspired from Mathics.
+
+''' Basic structure of pattern matcher '''
+
+A <code>Pattern</code> object is used to store each node in the expression tree. These objects are used while matching a expression pattern. Structure can be defined as follows:
+
+``` python
+def Pattern_create(expr):
+    # Identifies the type of expression and creates appropriate pattern object.
+    if expr.is_atom():
+        return AtomPattern(expr)
+    else:
+        return ExpressionPattern(expr)
+    ...
+
+class Pattern(Basic):
+    # Base class for all pattern objects
+    create = staticmethod(Pattern_create)
+
+class ExpressionPattern(Pattern):
+
+    def __init__(self, pattern):
+        self.head = Pattern.create(pattern)
+        self.leaves = [Pattern.create(leaf) for leaf in partition(pattern)]
+        self.expr = pattern
+```
+
+Each node in the expression tree is stored as a <code>Pattern</code> object.
+
+``` python
+class Match(ExpressionPattern):
+    # Class of Match object.
+
+    def __init__(self, pattern, transform, wild=None, wildseq=None)
+    # Creates pattern object of `pattern`.
+
+    def match(self, expr):
+    # returns transformed expression if `pattern` and `expr` are matched.
+    # uses `match_wildnodes()` and `wildsequence()` to match the pattern recursively.
+
+    def match_wildnodes(self, leaf, expr):
+    # match for wildcard happens here
+    # The function traverses the expression tree of `leaf` to match wildnodes in `expr`
+
+    def match_sildseq(self, leaf, expr)
+    # match for wildsequence happens here
+    # The function traverses the expression tree of `leaf` to find match in `expr`
+
+```
+
+Time complexity of matcher can rapidly increase with length of expression. Partitioning of Algebraic Subexpressions can help increase efficiency of matcher. Implementing pattern matcher where <code>expr</code> can be divided into different leaves based on the nature of symbols present. Example:
+
+* Collect constant terms in a sum:
+``` python
+>>> partition(a+b+c+x+y+3)
+[a+b+a+3,y+x]
+```
+* Collect factors in a product
+``` python
+>>> partition(a*b*3*x*y)
+[3*a*b,x*y]
+```
+
+* Separate even and odd explicit powers:
+``` python
+>>> partition(3*x+4*x**5+7*x**10)
+[{3*x,4*x**5},{7*x**10}]
+```
+
+Constructing the <code>Pattern</code> object using partition technique can drastically reduce the search space of <code>match()</code> function.
 
 == manualintegrate and Rubi ==
 
