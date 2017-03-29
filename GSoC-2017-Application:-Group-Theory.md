@@ -40,7 +40,12 @@ There have been two Group Theory GSoC projects in previous years and a lot of im
 
 When this is done, it would make sense to give groups the attribute `.parent` - this could make `.is_subgroup()` a bit more efficient. Currently, `.is_subgroup()` is only available for PermutationGroups. With the introduction of the `.parent` attribute, it can be added for FpGroups as well, albeit with limited functionality. The latter can be later extended with homomorphisms.
 
-sample output to be added
+    >>> G = SymmetricGroup(5)
+    >>> H = G.subgroup([Permutation(1,2,3),Permutation(2,3)])
+    >>> H.parent == G
+    True
+    >>> G.parent
+    None
 
 Once this is done, it remains to go through the functions that take a list of generators for a subgroup as an argument and add the possibility of passing group objects.
 
@@ -52,7 +57,7 @@ Additionally, Sylow subgroups could be of interest to a group theorist and they 
 
 ## Infinite groups handling
 
-Infinite groups are largely a problem. A number of methods for FpGroups depend on coset enumeration which currently doesn't terminate if an infinite group is passed to it. This could be resolved by specifying a maximum table size to allow termination at least. The default number could be changed by the user when calling the function and an error could be raised if it is exceeded with the message "The index of the given subgroup could be infinite". But there is no guarantee that the index is actually infinite just because `coset_enumeration` takes a long time. There are a couple of techniques that could help determine if a group is infinite from the start to avoid wasting time as it is done in GAP. 
+Infinite groups are largely a problem. A number of methods for FpGroups depend on coset enumeration which currently can take a really long time to terminate if an infinite group is passed to it. This could be resolved by specifying a smaller maximum table size to allow termination in sensible time at least. The default number should be possible to change by the user when calling the function and an error could be raised if it is exceeded with the message "The index of the given subgroup could be infinite". But there is no guarantee that the index is actually infinite just because `coset_enumeration` takes a long time. There are a couple of techniques that could help determine if a group is infinite from the start to avoid wasting time as it is done in GAP. 
 
 Firstly, one can consider `G/G'`, the quotient of G by its commutator. This is an abelian group and so the primary decomposition theorem for the integers apply to it, i.e. `G/G'` is isomorphic to Z<sup>r</sup>xZ<sub>r<sub>1</sub></sub>x...xZ<sub>r<sub>n</sub></sub> where r<sub>1</sub>,..., r<sub>n</sub> are prime. If r =/= 0, the quotient is infinite and hence so is G (otherwise we don't learn anything about the finiteness of G). In Gap the coefficients r<sub>1</sub>,..., r<sub>n</sub> and r zeros are returned by a function called AbelianInvariants. I will implement this and it could be used with integers in the rings module and generalized to all rings. 
 
@@ -62,7 +67,7 @@ GAP also has a function called NewtonInfinityCriterion which sometimes succeeds 
 
 ## Homomorphisms.
 
-Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. 
+Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. I have made a start on this already by writing Permutation Group methods for finding a right coset transversal, coset representatives in the transversal for a given element and I am working on the coset table for permutation groups and will hopefully soon create a PR for all of that.
 
 sample output to be added
 
