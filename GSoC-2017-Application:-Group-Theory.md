@@ -29,6 +29,7 @@ I only started using git fully 2 months ago but I've pretty much got the hang of
 * **Merged** [#12222](https://github.com/sympy/sympy/pull/12222)
 * **Merged** [#12329](https://github.com/sympy/sympy/pull/12329)
 * **Open** [#12264](https://github.com/sympy/sympy/pull/12264)
+* **Open** [#12455](https://github.com/sympy/sympy/pull/12455) - group theory thing which would be useful in implementing things in this proposal
 
 # Project
 
@@ -65,17 +66,19 @@ Another thing to check for is if there is a cyclic subgroup of finite index i. I
 
 GAP also has a function called NewtonInfinityCriterion which sometimes succeeds when the above methods fail but its implementation depends on homomorphisms, certain quotient group and central series which are not yet possible for FpGroups. This could be something to think about implementing once the homomorphisms are in place.
 
-## Homomorphisms.
+The algorithms for all of these functions can be found in the source code of GAP.
+
+## Homomorphisms
 
 Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. I have made a start on this already by writing Permutation Group methods for finding a right coset transversal, coset representatives in the transversal for a given element and I am working on the coset table for permutation groups and will hopefully soon create a PR for all of that.
 
-sample output to be added
+    >>> theta = homomorphism(G, 
 
 When this is in place, I can implement isomorphisms of finite FpGroups to PermutationGroups based on coset enumeration.
 
 ### Rewriting systems
 
-This is necessary for computations with homomorphisms and will allow to test if two elements in the group are the same which is another feature one would expect to find in a group theory module. This was proposed by Gaurav Dhingra in last year's GSoC Group Theory project (see [3]) but wasn't implemented. As was suggested there, a method `.rewriting_system()` should be implemented using techniques similar to those used in GAP, in particular the Knuth-Bendix algorithm (see [2]).
+This is necessary for computations with homomorphisms and will allow to test if two elements in the group are the same which is another feature one would expect to find in a group theory module. This was proposed by Gaurav Dhingra in last year's GSoC Group Theory project (see [3]) but wasn't implemented. As was suggested there, a method `.rewriting_system()` should be implemented using techniques similar to those used in GAP, in particular the Knuth-Bendix algorithm (see [4], [5]). This should return a `RewritingSystem` object which would be a separate class with attributes such as `.alphabet` (returning the list of the generators of the group it belongs to) and `.rules` (a list of reduction rules used by the system), and a method reducing a given word of the parent group. 
 
 
 # Proposed Timeline
@@ -98,7 +101,7 @@ Start writing the GroupHomomorphism class. .apply, kernel, image, is_homomorphis
 
 ### Week 5-6
 
-Choosing random elements. Rewriting systems. Knuth-Bendix. By the end of this functions written for homomorphisms can be tested.
+Choosing random elements of FpGroups. Rewriting systems. Knuth-Bendix. By the end of this functions written for homomorphisms can be tested.
 
 ### Week 7-8
 
@@ -124,4 +127,8 @@ After summer, I have another month before the end of my vacation so I'm going to
 
 # References
 
-To be added shortly
+[1] Derek F.Holt, Bettina Fick, Eamonn A.O'Brian. _Handbook of Computational Group Theory_, 2005
+[2] GAP Manual on testing finiteness of FpGroups(https://www.gap-system.org/Manuals/doc/ref/chap47.html#X86C43E3B81ED25DC)
+[3] [Gaurav Dhungra's GSoC 2017 proposal](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Gaurav-Dhingra%3A-Group-Theory)
+[4] GAP Manual on Knuth-Bendix rewriting systems(https://www.gap-system.org/Manuals/pkg/kbmag-1.5.3/doc/manual.pdf)
+[5] [A thesis on Knuth-Bendix Algorithm](http://homepage.cs.uiowa.edu/~astump/papers/thesis-wehrman.pdf)
