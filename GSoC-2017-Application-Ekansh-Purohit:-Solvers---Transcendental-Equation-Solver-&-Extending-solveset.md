@@ -48,6 +48,8 @@ I have been working on sympy for quite some time now and I found these features 
 >>> zp = Point(1, 0)
 >>> Point.is_collinear(x, y, z)
     True
+`````
+`````
 >>> t = Triangle(zp, y, x)
 >>> t.area
     1/2
@@ -56,6 +58,8 @@ I have been working on sympy for quite some time now and I found these features 
 >>> m = t.medians
 >>> intersection(m[x], m[y], m[zp])
     [Point2D(2/3, 1/3)]
+`````
+`````
 >>> c = Circle(x, 5)
 >>> l = Line(Point(5, -5), Point(5, 5))
 >>> c.is_tangent(l)
@@ -67,7 +71,7 @@ I have been working on sympy for quite some time now and I found these features 
     [Point2D(-5*sqrt(2)/2, -5*sqrt(2)/2), Point2D(5*sqrt(2)/2, 5*sqrt(2)/2)]
 ``````
 
-2. The quantum harmonic oscillator in 3-D in Physics module in which we can find various attributes for a harmonica oscillator like it's energy and radial wave-function.
+2. The quantum harmonic oscillator in 3-D in Physics module in which we can find various attributes for a harmonic oscillator like it's energy and radial wave-function.
 
 ``````
 >> from sympy.physics.sho import E_nl
@@ -221,7 +225,7 @@ In this, as we see the nested trigonometric function cannot be solved by the `so
 
 `solve_decomposition` has already been implemented up to great optimization and gives accurate results and will be very helpful in implementing the `transolve` if the method of Rewriting and Decomposition can be applied to a given transcendental equation. Also, `bivariate.py` module is very well implemented as a helper for solving transcendental equations and will also be very helpful in implementation of `transolve`.
 
-## My Plan
+## My Plan & Execution
 As I stated earlier, my plan would mainly consist of:
 
 1. **Making a new transcendental equation solver** (`transolve`).
@@ -258,7 +262,7 @@ and hence the helper solvers required to solve a transcendental equation are:
 I am planning to use this only when the equation contains trigonometric or a piecewise combination of algebraic and trigonometric equations. For example:    
 _`sin(x) = 0`_ , _`sin(x) = cos(2*x)`_ and _`sin(x) = x`_     
 1) If the equation is purely trigonometric or piecewise combination of only algebraic and trigonometric functions then I propose to apply the `solve_decomposition` function to check whether the equation is solvable using the method of Rewriting and Decomposition. This method could possibly be applied also for finding solutions to nested purely trigonometric equations for which the current method in `solveset` returns `ConditionSet`.Examples:    
-_`cos(x)**2 + 1 - 2*cos(x)`_, _`sin(x)**2 + 1 - 2*sin(x)`_ and `_(cos(sin(x)+1/2))-2`_   
+_`cos(x)**2 + 1 - 2*cos(x)`_, _`sin(x)**2 + 1 - 2*sin(x)`_ and _`(cos(sin(x)+1/2))-2`_   
 
 2) If a solution cannot be returned or this takes too much time to solve I would `simplify` the equation if possible using various identities and properties, convert `sin` and `cos` into their respective exponential forms and then pass onto the `_invert` function which would then try and decompose this into smaller or sub-parts. From this point, I would try and solve the sub-parts independently and then later take union of various `ImageSet` obtained as solutions to these sub-parts.    
 
@@ -299,7 +303,76 @@ Currently, `solveset` either partially handles such types of equations or return
 ````    
 The correct answer for the examples can be calculated in very simple manner and are given by `x = 2` and `x = 1`. After my implementation of `transolve` these errors are expected to be resolved.
 
-## Execution
+## Timeline
+The project requires a lot of thought and effort and will take a lot of time to complete but will definitely extend the functionality of `solveset` and I am pretty confident that I can complete it well before the final submissions.    
+I will be having my end-semester examination from 20th April to 28th April and hence will start working for the project  much well in advance to the start of Community Bonding.
+
+**Community Bonding Period - (5th - 30th May, 2017)**:
+
+* I will start the Pre-Project planning and start studying the code base in a much detailed, well-planned and well-documented manner so that I am able to understand the functioning of various modules properly directly or indirectly related to my project.
+
+* Start discussions with the mentors and other people of the community to come up with an efficient strategy to implement the plan and also make suitable changes to proposed execution if it doesn't satisfy the mentor or the organization.
+
+* Searching for various other problems and issues with the current `solve` module and their implementation and making a detailed list of the same which will eventually help in the extension of `solveset` in a much more cleaner and efficient way.
+
+* Writing detailed test cases that currently don't produce the correct output for `solveset` and understanding the reasons for the same. This will help in rigorous testing of any updates in `solveset` regularly.
+
+**Week 1 and 2 - (30th May - 13th June):**
+* Initiation of implementation of `transolve` by studying the function `_tsolve` properly and analyzing why it is so effective.
+
+* Implementation of `transolve` for the simpler cases which include purely logarithmic and exponential transcendental equations using `solve_decomposition` and `_invert` helper functions and various approximation techniques(if required) as explained in execution of project.
+
+* Documentation of the analysis for `_tsolve` and the basic implementation of `transolve`, writing test cases for work done till now and submission of a PR for review of work done.
+
+* Doing all this, while keeping in mind from the beginning that the code must be more modular and extensible as compared to `_tsolve` and also that it should include the set output interface.
+
+* Fixing bugs and issues due the previous PR. 
+
+**Week 3,4 and 5 - (14th June - 4th July):**
+
+* Incorporating various special values and identities of `Lambert W` function as base cases to improve the performance of `transolve` for functions in any Lambert form.
+
+* Implementation of `transolve` for equations that are in a Lambert form using the power of `bivariate` module and the identities and special values incorporated earlier.
+
+* Documentation of work done till now and writing test cases for equations that are in a Lambert form.
+Submission of a PR for review after major work for logarithmic/exponential solver is complete.
+
+* Fixing issues and bugs in the submitted PR.
+
+* Improvement in `_solve_trig` and `_invert` helper functions which would fix various issues like incorrect solutions for nested trigonometric functions (Issue [#10217](https://github.com/sympy/sympy/issues/10217) and Issue [#10733](https://github.com/sympy/sympy/pull/10733)). This would use helper functions like `solve_decomposition` for simplification of the equation, various approximation algorithms(when the solution is real) and also use some ideas from the `solve` function to tackle trigonometric transcendental equations.
+
+**Week 6 and 7 - (5th - 18th July, 2017):**
+* Implementation of `Trigonometric Solver` for purely trigonometric transcendental equations using updated `_solve_trig`and `solve_decomposition` helper functions as described in the execution of my plan.
+
+* Implementation for more complex cases of trigonometric transcendental equations which may include piecewise combination of various trigonometric, algebraic and exponential functions using `simplify` followed by `_invert` and then taking `ImageSet` Union for solutions of sub-parts.
+
+* Improve trigonometric solver for `solveset` to handle trigonometric system of equations separately in `nonlinsolve`. Also, make suitable changes in `nonlinsolve` to handle transcendental equations in a better way using the new transcendental solvers.
+
+* Testing and documentation of the completed trigonometric solver and submitting a PR for the same for review.
+
+**Week 8 and 9 - (19th July - 1st August):**
+* Fixing bugs and issues pending till now.
+
+* Building up the set infrastructure to handle multidimensional `ImageSet` and also improve the `ImageSet Union` operation so that the output is consistently correct and simplified. This will solve [Issue #12032](https://github.com/sympy/sympy/issues/12032) and other similar issues.
+
+* Writing tests and documentation for multidimensional `ImageSet` and submit a PR for review.
+
+**Week 10 and 11 - (1st - 14th August, 2017):**
+* Fixing bugs and issues due to the updated `ImageSet` and compatibilty issues that may arise.
+
+* Changes in solveset to treat symbolic functions correctly to solve the issues: [#12239](https://github.com/sympy/sympy/issues/12239) and [#12169](https://github.com/sympy/sympy/issues/12169).
+
+* Simplification of `ImageSet` output so that the solution is displayed in a much less complicated manner similar to `solve` to solve the issues like [#12032](https://github.com/sympy/sympy/issues/12032)
+
+* Writing tests and documentation for the updates.
+
+**Week 12 and 13 - (15th - 28th August, 2017):**
+* Finishing up with any work left which involving coding or any changes in code.
+
+* Writing documentation and project summary.
+
+* Final PR submission and attempt to merge without conflicts.
+ 
 
 ## How do I fit in ?
 ## References
