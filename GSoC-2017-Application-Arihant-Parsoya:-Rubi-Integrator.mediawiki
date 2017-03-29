@@ -278,14 +278,7 @@ def integral_steps(integrand, symbol, **options):
             return sympy.functions.elementary.trigonometric.sin
         elif integrand.has(cos):
             return sympy.functions.elementary.trigonometric.cos
-        elif symbol not in integrand.free_symbols:
-            return sympy.Number
-        else:
-            for cls in (sympy.Pow, sympy.Symbol, sympy.exp, sympy.log,
-                        sympy.Add, sympy.Mul, sympy.atan, sympy.asin, sympy.acos, sympy.Heaviside):
-                if isinstance(integrand, cls):
-                    return cls
-    ...
+        ...
     result = do_one(
         null_safe(switch(key, {
             sympy.Add: add_rule,
@@ -310,10 +303,6 @@ Sometimes we already know the type of expression we are dealing with, in that ca
 def sin_rule(integral):
     integrand, symbol = integral
     base, exp = integrand.as_base_exp()
-    a = sympy.Wild('a', exclude=[symbol])
-    b = sympy.Wild('b', exclude=[symbol])
-    c = sympy.Wild('c', exclude=[symbol])
-    n = sympy.Wild('n', exclude=[symbol])
     if integrand.match(c*sympy.sin(a+b*x)**n):
         cn = integrand.match(c*sympy.sin(a+b*x)**n)
         if eq(cn[n],0) or eq(cn[b],0) or eq(cn[c],0):
