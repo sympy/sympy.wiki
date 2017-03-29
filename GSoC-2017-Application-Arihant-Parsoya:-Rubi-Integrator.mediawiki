@@ -202,7 +202,7 @@ class ExpressionPattern(Pattern):
         self.expr = pattern
 ```
 
-Each node in the expression tree is stored as a <code>Pattern</code> object. Leaves of each <code>Pattern</code> object are sorted in order of expression head(<code>Add, Mul,<code> etc.) to better compare leaves of pattern and 
+Each node in the expression tree is stored as a <code>Pattern</code> object. Leaves of each <code>Pattern</code> object are sorted in order of expression head(<code>Add, Mul,</code> etc.) to better compare leaves of pattern and 
 expressionto be matched.
 
 ``` python
