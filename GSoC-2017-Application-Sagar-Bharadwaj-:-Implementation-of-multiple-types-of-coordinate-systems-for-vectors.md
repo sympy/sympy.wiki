@@ -145,7 +145,9 @@ Other implementation details like some updates that may be required for `sympy.v
 # Timeline     
 I would be able to set aside around 40 hours for SymPy per week on an average. 
 - I'll devote around 4-5 hours on weekdays and 7-8 hours on weekends.
-- My college reopens at the end of July. But that would not limit the number of hours I can work as the beginning of the semester would not involve a hectic schedule.     
+- My college reopens at the end of July. But that would not limit the number of hours I can work as the beginning of the semester would not involve a hectic schedule.    
+
+    
 **To be updated**
 
 # Contributions to SymPy
