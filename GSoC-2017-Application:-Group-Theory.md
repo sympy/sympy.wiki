@@ -64,7 +64,7 @@ Firstly, one can consider `G/G'`, the quotient of G by its commutator. This is a
 
 Another thing to check for is if there is a cyclic subgroup of finite index i. If there is, we can calculate the order j for the quotient by it (which will be either smaller than i or infinite) and obtain the order of G by i*j. In GAP, this is achieved by a function that again makes use of coset enumeration.
 
-GAP also has a function called NewtonInfinityCriterion which sometimes succeeds when the above methods fail but its implementation depends on homomorphisms, certain quotient group and central series which are not yet possible for FpGroups. This could be something to think about implementing once the homomorphisms are in place.
+GAP also has a function called NewtonInfinityCriterion which sometimes succeeds when the above methods fail but its implementation depends on homomorphisms, certain quotient groups and central series which are not yet possible for FpGroups. This could be something to think about implementing once the homomorphisms are in place.
 
 The algorithms for all of these functions can be found in the source code of GAP.
 
