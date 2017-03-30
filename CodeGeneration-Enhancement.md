@@ -27,8 +27,10 @@ This involves Solving issue https://github.com/sympy/sympy/issues/11495
 Implementing this will take comparatively more time as I am new to this language.  
 TODO:
 - [ ] adding a module `lispcode.py` inside printing module.  
+  - [ ] converting infix Sympy expression to prefix expression  
+  - [ ] implementing power using recursion  
+  - [ ] implementing LISP specific datatypes
 - [ ] adding a class `lispcodegenerator` inside `codegen.py`.
-- [ ] adding methods; to be discussed.
 ###  Enhancing generated C code  
 - Solving issue https://github.com/sympy/sympy/issues/12453  
 TODOs:  
