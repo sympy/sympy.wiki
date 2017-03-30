@@ -79,10 +79,11 @@ Rule based integration (rubi) consists of ~10,000 transformation rules which hav
 
 My intention is to implement Rubi Integrator in SymPy which includes doing the following:
 
-# Implement ways to automatically generate decision tree by parsing rules implemented in Mathematica.
-# Build tools that check consistency of the rules.
-# Writing and generating documentation of rules.
-# Measuring the speed of module after each module is implemented.
+* Create new <code>Match</code> match object for pattern matching in SymPy.
+* Implement ways to automatically generate decision tree by parsing rules implemented in Mathematica.
+* Build tools that check consistency of the rules.
+* Writing and generating documentation of rules.
+* Measuring the speed of module after each module is implemented.
 
 
 == Approach ==
@@ -138,7 +139,7 @@ Int[1/(a_+b_.*x_+c_.*x_^2),x_Symbol] :=
   -2*Subst[Int[1/Simp[b^2-4*a*c-x^2,x],x],x,b+2*c*x] /;
 FreeQ[{a,b,c},x] && NonzeroQ[b^2-4*a*c]
 ```
-Require using <code>Subst[Int[],var,subs], NonzeroQ[exp]</code> functions to solve the equation. There are many other functions that needs to be implemented in order to make implementation of rules easier. I will use functions which are already implemented in mathematica as reference to implement these functions in SymPy. I will implement these functions parallelly while implementing the rules.
+Require using <code>Subst[Int[],var,subs], NonzeroQ[exp]</code> functions to solve the equation. There are many other functions that needs to be implemented in order to make implementation of rules easier. I will use functions which are already implemented in mathematica as reference to implement these functions in SymPy.
 
 == Piecewise function ==
 
@@ -175,6 +176,7 @@ Similar behaviour is expected from <code>rubi_integrate()</code>. We can return 
 
 == Match object ==
 
+
 Mathics is an open-source clone of Mathematica. Its code is open source and available. Most ideas of <code>match</code> object is inspired from Mathics. Mathics is GPL licensed, it's code cannot be copied into SymPy, it has to be written from scratch.
 
 ''' Basic structure of pattern matcher '''
@@ -198,12 +200,36 @@ class ExpressionPattern(Pattern):
 
     def __init__(self, pattern):
         self.head = Pattern.create(pattern)
-        self.leaves = [Pattern.create(leaf) for leaf in partition(pattern)]
+        self.leaves = [partition(pattern)]
         self.expr = pattern
+	…
 ```
 
-Each node in the expression tree is stored as a <code>Pattern</code> object. Leaves of each <code>Pattern</code> object are sorted in order of expression head(<code>Add, Mul,</code> etc.) to better compare leaves of pattern and 
-expressionto be matched.
+Each node in the expression tree is stored as a <code>Pattern</code> object. Leaves of each <code>Pattern</code> object are sorted in order of expression head(<code>Add, Mul</code>, etc.) to better compare leaves of pattern and expression to be matched.
+
+Time complexity of matcher can rapidly increase with length of expression. [https://people.eecs.berkeley.edu/~fateman/papers/partition-new2.pdf Partitioning of Algebraic Subexpressions] can help increase efficiency of matcher. <code>partition()</code> is used to separate the function into list of subexpressions which contains <code>wildnodes</code>, <code>wildseq</code> and which doesn’t. This reduces the number or leaves which needs to be matched during matching.
+
+Example:
+
+* Collect constant terms in a sum:
+``` python
+>>> partition(a+b+c+x+cos(y)+3, ‘Add’)
+[a+b+a+3, cos(y), x]
+```
+* Collect factors in a product
+``` python
+>>> partition(a*b*3*x*exp(y), ‘Mul’)
+[3*a*b, x, exp(y)]
+```
+
+* Separate even and odd explicit powers:
+``` python
+>>> partition(3*x+4*x**5+7*x**10, ‘Poly’)
+[{3*x,4*x**5},{7*x**10}]
+```
+
+<code>Match</code> object will do a structural matching of expression and pattern by traversing down the leaves of each node until it finds a match. If a match is not possible, it uses backtracking to traverse another leaf having same head(<code>Add, Mul</code>, etc.).
+
 
 ``` python
 class Match(ExpressionPattern):
@@ -219,35 +245,14 @@ class Match(ExpressionPattern):
     def match_wildnodes(self, pattern_leaf, expr_leaf):
     # compares `pattern_leaf` of pattern with `expr_leaf` leaf to determine a match.
     # match for wildcard happens here
-    # The function traverses the expression tree of `leaf` to match wildnodes in `expr`
+    # The function traverses the expression tree of `pattern_leaf ` to match wildnodes in `expr`
 
     def match_wildseq(self, pattern_leaf, expr_leaf)
     # compares `pattern_leaf` of pattern to match nodes or sequence of nodes in a expression.
     # match for wildsequence happens here
-    # The function traverses the expression tree of `leaf` to find match in `expr`
+    # The function traverses the expression tree of `pattern_leaf ` to find match in `expr`
 
 ```
-
-Time complexity of matcher can rapidly increase with length of expression. Partitioning of Algebraic Subexpressions can help increase efficiency of matcher. Implementing pattern matcher where <code>expr</code> can be divided into different leaves based on the nature of symbols present. Such as:
-
-* Collect constant terms in a sum:
-``` python
->>> partition(a+b+c+x+y+3)
-[a+b+a+3,y+x]
-```
-* Collect factors in a product
-``` python
->>> partition(a*b*3*x*y)
-[3*a*b,x*y]
-```
-
-* Separate even and odd explicit powers:
-``` python
->>> partition(3*x+4*x**5+7*x**10)
-[{3*x,4*x**5},{7*x**10}]
-```
-
-Constructing the <code>Pattern</code> object using partition technique can help reduce the search space of <code>match()</code> function.
 
 == manualintegrate and Rubi ==
 
@@ -296,9 +301,9 @@ Sometimes we already know the type of expression we are dealing with, in that ca
 
 '''Additional Functionality:'''
 
-#  <code>showRules</code> argument can be passed to the function <code>rubi_integrate</code> to show the rule used to evaluate the expression.
+*  <code>showRules</code> argument can be passed to the function <code>rubi_integrate</code> to show the rule used to evaluate the expression.
 
-#  <code>showSteps</code> argument can be passed to the function <code>rubi_integrate</code> to intermediate steps in the evaluation of the integration.
+*  <code>showSteps</code> argument can be passed to the function <code>rubi_integrate</code> to intermediate steps in the evaluation of the integration.
 
 <code>key()</code> classifies the class of the function and returns the class of the expression. Using<code> do_one()</code>we find the rule which applies to the integrand. Example of decision tree for <code>sin_rule</code>:
 
@@ -361,8 +366,9 @@ def eval_sine2(a, m, integrand, symbol):
     return x**(m+1)/(m+1)*(a**(m))
 ```
 Defining each rule as a function is a better approach as it allow us to do two additional things:
-# Check consistency of rules after they are implemented.
-# Writing documentation for each rule after function definition.
+
+* Check consistency of rules after they are implemented.
+* Writing documentation for each rule after function definition.
 
 ''' Consistency Check of Rules '''
 
@@ -375,9 +381,10 @@ assert integral_steps((2*sympy.sin(3 + 0*x))**1,x).__class__ == SineRule1
 ```
 
 I will develop tests which checks:
-# At most one of the rules can be applicable to any given expression
-# Conditions on a properly defined rule must restrict its application to the domain over which it is valid.
-# Applications of rules must eventually result in an expression that can be made no simpler (i.e. an expression to which no rules applies)
+
+* At most one of the rules can be applicable to any given expression
+* Conditions on a properly defined rule must restrict its application to the domain over which it is valid.
+* Applications of rules must eventually result in an expression that can be made no simpler (i.e. an expression to which no rules applies)
 
 == Decision Tree Generation ==
 
@@ -495,6 +502,7 @@ My vacations will start from 5th May. I will use community bonding period to dis
 * Implement Algebraic and Logarithmic rules.
 * Implement Sphinx and LaTeX pdf documentation.
 * Add tests. RUBI already has large set of tests written in mathematica syntax. I will parse them into SymPy syntax.
+* Measure speed of integration w.r.t. normal SymPy integration.
 * Submit PR for algebraic rules.
 
 ''' Week 10 and 11 (1 August - 14 August ) '''
@@ -502,6 +510,7 @@ My vacations will start from 5th May. I will use community bonding period to dis
 * Add tests.
 
 ''' Week 12 (15 August - 21 August) '''
+* Measure speed of Rubi Module.
 * Buffer period.
 * Fix bugs and complete documentation of all rules.
 
@@ -530,3 +539,4 @@ The work done in this project will form a platform for future rubi based project
 # [[Pattern Matching in Mathematica - Wikipedia | https://en.wikipedia.org/wiki/Pattern_matching#Pattern_matching_in_Mathematica]]
 # [[Patter Matching Functions in Mathematica | http://reference.wolfram.com/language/guide/PatternMatchingFunctions.html]]
 # [[Rules and Patterns in Mathematica|http://reference.wolfram.com/language/guide/RulesAndPatterns.html]]
+# [[Partitioning of algebraic subexpressions in computer algebra systems: an alternative to matching with an application to symbolic integration by Richard Fateman|https://people.eecs.berkeley.edu/~fateman/papers/partition-new2.pdf]]
