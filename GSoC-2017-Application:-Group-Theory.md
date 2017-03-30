@@ -85,7 +85,7 @@ When this is in place, I can implement isomorphisms of finite FpGroups to Permut
 
 ### Rewriting systems
 
-This is necessary for computations with homomorphisms and will allow to test if two elements in the group are the same which is another feature one would expect to find in a group theory module. This was proposed by Gaurav Dhingra in last year's GSoC Group Theory project (see [3]) but wasn't implemented. As was suggested there, a method `.rewriting_system()` should be implemented using techniques similar to those used in GAP, in particular the Knuth-Bendix algorithm (see [4], [5]). This should return a `RewritingSystem` object which would be a separate class with attributes such as `.alphabet` (returning the list of the generators of the group it belongs to) and `.rules` (a list of reduction rules used by the system), and a method reducing a given word of the parent group. 
+This is necessary for computations with homomorphisms and will allow to test if two elements in the group are the same which is another feature one would expect to find in a group theory module. This was proposed by Gaurav Dhingra in last year's GSoC Group Theory project (see [3]) but wasn't implemented. As was suggested there, a method `.rewriting_system()` should be implemented using techniques similar to those used in GAP, in particular the Knuth-Bendix algorithm (see [4], [5]). This should return a `RewritingSystem` object which would be a separate class with attributes such as `.alphabet` (returning the list of the generators of the group it belongs to) and `.rules` (a list of reduction rules used by the system), and a method for reducing a given word of the parent group. 
 
 
 # Proposed Timeline
