@@ -3,6 +3,7 @@
 **Note: Important things to remember before reading**
 * The term **Higher Dimension** means the dimension beyond 3-D (Like 4-Dimension, 7-Dimension etc.)
 * Unless mentioned assume that I will use the `new vector class` **(Which is a part of my proposal)** for defining vectors and functions. 
+* The term **`n-dimensional vector`** refers to a vector in `n-dimensions` where `n` is an positive integer.
 
 # Index
 ***
@@ -16,6 +17,7 @@
 
 * ### [Project Overview](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#project-overview-1)
   * [Problem & Motivation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#problem--motivation)
+  * [Idea Behind The Project](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#idea-behind-the-project)
   * [Discussions](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#discussions)
   * [How do I fit in?](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Mohit-Chandra:-Implementation-of-Vector-Integration-in-Higher-Dimensions#how-do-i-fit-in)
 
@@ -92,7 +94,7 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 
 * [Fixes #11981](https://github.com/sympy/sympy/pull/12009) **#12009** **(Closed)**
 
-* [Fixes issue #9464](https://github.com/sympy/sympy/pull/12030) **#12030** **(Closed) (Was already fixed)**
+* [Fixes issue #9464](https://github.com/sympy/sympy/pull/12030) **#12030** **(Closed) (Was already fixed but not closed)**
 
 * [Simplification of combinatorial expressions](https://github.com/sympy/sympy/pull/12145) **#12145** **(Open)**
 
@@ -105,6 +107,8 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 * [Addition of Laplacian operation](https://github.com/sympy/sympy/pull/12382) **#12382** **(Closed)**
 
 * [Addition of Directional derivatives](https://github.com/sympy/sympy/pull/12417) **#12417** **(Open)**
+
+* [Fix Out of Index Error for is_upper()](https://github.com/sympy/sympy/pull/12454) **#12454** **(Open)**
 
 ### Issues Raised
 
@@ -137,6 +141,12 @@ Vector calculus (and Vector integration) is a very fundamental tool for analyzin
 My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I face many problems which require concepts of vector calculus and integration due to its immense applications in physics and mathematics. A successful implementation of the proposed project would mean that Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus.
 
 Another reason for choosing this project was the fact that I really like vector mathematics due to its awesome applications and the ideas behind it. The real beauty of vector mathematics lies in the fact that how it relates physics to mathematics. Secondly, I like working in Python a lot because of its ease and efficient coding style and functionalities. So, through this project, I would be able to explore two of my favorite things (i.e mathematics and python) more.
+
+## Idea Behind The Project
+
+The idea behind this project is to implement vector integration in Sympy which is possible for **`n-dimensions fields`** . But, to implement it correctly I would be needing a class which would provide the facilitly for creation and manipulation of `n-dimensional` vectors. For now Sympy doesn't allow creation of vectors in `dimension > 3` , therefore I have proposed a class which would help in this cause with some of its methods for manipulation.
+
+I have further tried to cover scalar as well as vector intergration of fields in both **`Line`** and **`Surface`** intergrals and have also included `Stokes` theorem for relation between surface and Volume integrals.
 
 ## Discussions
 
