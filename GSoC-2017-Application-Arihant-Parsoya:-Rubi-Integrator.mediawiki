@@ -470,46 +470,37 @@ For complete sample code please refer this [[gist|https://gist.github.com/parsoy
 
 = Timeline =
 
-''' Community Bonding Period (5-30 May) '''
-My vacations will start from 5th May. I will use that time to learn more about pattern matching in SymPy and understand its implementation better. I will begin my work on <code>rubi_integrate</code> parallely to get a head start and implement it for some subset of integrals(probably for Algebraic Linear Products) with complete documentation and testing of rules. This will help me get prepared for the coding period.
+My vacations will start from 5th May. I will use community bonding period to discuss more about implementation of pattern matcher with my mentors. I will start working as soon as my vacations start and implement basic framework of <code>match</code> object in SymPy.
 
-''' Week 1 and 2 (30 May - 12 June) '''
-* Rewrite pattern matching algorithm in SymPy
-* Write tests and documentation
-* Submit PR
+''' Community bonding period and Week 1 (30 May - 5 June) '''
+* Create basic <code>Pattern</code> class and implement <code>partition()</code> function.
 
-''' Week 3 (13 June - 19 June) '''
-* Implement parsing functions for Algebraic rules
-* Write tests for <code>rubi_integrate()</code> and consistency check of rules
-* Measure speed of integration as compared to already implemented algorithms in SymPy
-* Write documentation and submit PR
+''' Week 2 (6 - 12 June) '''
+* Implement <code>ExpressionPattern</code> and start work on <code>Match</code> object.
+* Submit PR with tests of partition function.
 
-''' Week 4 (20 June - 26 June) '''
-* Implement Logarithmic rules
+''' Week 3 and 4 (13 June - 26 June) '''
+* Implement <code>match()</code> function which matches <code>wildnodes</code> and <code>wildcards</code>.
+* Add tests and Submit PR.
 
-''' Week 5 (27 June - 3 July) '''
-* Implement Exponential rules
+''' Week 5 and 6 (27 June - 10 July) '''
+* Implement parser for RUBI helper functions written in Mathematica and implement them in SymPy.
+* Add tests for helper functions and submit PR.
 
-''' Week 6 (4 July - 10 July) '''
-* Implement Trigonometric rules
-
-''' Week 7 (11 July - 17 July) '''
-* Implement Inverse Trigonometric rules
-
-''' Week 8 (18 July - 24 July) '''
-* Implement Hyperbolic and Inverse Hyperbolic rules
+''' Week 7 and 8 (11 July - 24 July) '''
+* Create compiler which can compile RUBI rules into if/then/else decision tree. 
 
 ''' Week 9 (25 July - 31 July) '''
-* Implement rules for Special functions
+* Implement Algebraic rules.
+* Implement Sphinx and LaTeX pdf documentation.
+* Submit PR for algebraic rules.
 
-''' Week 10 (1 August - 7 August) '''
-* Implement rules for Miscellaneous functions
-
-''' Week 11 (8 August - 14 August) '''
-* Complete Sphinx documentation and produce LaTeX documentation of all rules implemented
+''' Week 10 and 11 (1 August - 14 August ) '''
+* Implement RUBI rules of remaining expression types.
 
 ''' Week 12 (15 August - 21 August) '''
-* Buffer Period
+* Buffer period. 
+* Fix bugs and complete documentation of all rules.
 
 = How do I fit in? =
 
