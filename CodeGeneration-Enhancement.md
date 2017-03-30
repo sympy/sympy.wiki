@@ -6,6 +6,10 @@
  **GitHub username**: SatyaPrakashDwibedi  
 ##  Short Bio  
    I am currently pursuing bachelor of technology in Information Technology. I love to make systems work as fast as possible and as efficiently as possible and coding them in the different languages with different efficiency and run time and make them fight in my mind about which one is more efficient and how the other one can be is fun.  
+##  Student's Python Knowledge level  
+  - [ ] Beginner
+  - [x] Intermediate
+  - [ ] Advanced  
 # Me the programmer
   * **Platform and Editor**  
       I work on windows platform and prefer IDLE(Python GUI) as primary editor for python and sometimes Sublimetext3.
