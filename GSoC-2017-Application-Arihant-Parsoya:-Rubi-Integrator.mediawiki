@@ -138,7 +138,7 @@ Int[1/(a_+b_.*x_+c_.*x_^2),x_Symbol] :=
   -2*Subst[Int[1/Simp[b^2-4*a*c-x^2,x],x],x,b+2*c*x] /;
 FreeQ[{a,b,c},x] && NonzeroQ[b^2-4*a*c]
 ```
-Require using <code>Subs[Int[],var,subs], NonzeroQ[exp]</code> functions to solve the equation. There are many other functions that needs to be implemented in order to make implementation of rules easier. I will use functions which are already implemented in mathematica as reference to implement these functions in SymPy. I will implement these functions parallelly while implementing the rules.
+Require using <code>Subst[Int[],var,subs], NonzeroQ[exp]</code> functions to solve the equation. There are many other functions that needs to be implemented in order to make implementation of rules easier. I will use functions which are already implemented in mathematica as reference to implement these functions in SymPy. I will implement these functions parallelly while implementing the rules.
 
 == Piecewise function ==
 
@@ -221,7 +221,7 @@ class Match(ExpressionPattern):
     # match for wildcard happens here
     # The function traverses the expression tree of `leaf` to match wildnodes in `expr`
 
-    def match_sildseq(self, pattern_leaf, expr_leaf)
+    def match_wildseq(self, pattern_leaf, expr_leaf)
     # compares `pattern_leaf` of pattern to match nodes or sequence of nodes in a expression.
     # match for wildsequence happens here
     # The function traverses the expression tree of `leaf` to find match in `expr`
@@ -457,13 +457,13 @@ else:
             return x*(a+b*x)**m*(c+d*x)**m/(2*m+1) + 2*a*c*m/(2*m+1)*Int((a+b*x)**(m-1)*(c+d*x)**(m-1),x)
 ```
 ''' Notes '''
-# The tree generation algorithm needs to be improved further to accommodate for <code>Piecewise</code> functions.
-# The function syntax needs to be improved further using SymPy's Mathematica parser.
-# The current output can be made more efficient by merging two consecutive if statements in the tree to get conditions like: 
+* The tree generation algorithm needs to be improved further to accommodate for <code>Piecewise</code> functions.
+* The function syntax needs to be improved further using SymPy's Mathematica parser.
+* The current output can be made more efficient by merging two consecutive if statements in the tree to get conditions like: 
 ``` python
 if NonzeroQ(b*c-a*d) & ZeroQ(m+n+2) & NonzeroQ(m+1)
 ```
-3. Helper functions such as <code>PositiveIntegerQ</code> and <code>NonzeroQ</code> will also be implemented simultaneously while implementing decision tree in sympy.
+* Helper functions such as <code>PositiveIntegerQ</code> and <code>NonzeroQ</code> will also be implemented simultaneously while implementing decision tree in sympy.
 
 For complete sample code please refer this [[gist|https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac]].
 
@@ -481,6 +481,7 @@ My vacations will start from 5th May. I will use community bonding period to dis
 
 ''' Week 3 and 4 (13 June - 26 June) '''
 * Implement <code>match()</code> function which matches <code>wildnodes</code> and <code>wildcards</code>.
+* Implement <code>match_wildnodes()</code> and <code>match_wildseq()</code>
 * Add tests and Submit PR.
 
 ''' Week 5 and 6 (27 June - 10 July) '''
@@ -491,15 +492,17 @@ My vacations will start from 5th May. I will use community bonding period to dis
 * Create compiler which can compile RUBI rules into if/then/else decision tree. 
 
 ''' Week 9 (25 July - 31 July) '''
-* Implement Algebraic rules.
+* Implement Algebraic and Logarithmic rules.
 * Implement Sphinx and LaTeX pdf documentation.
+* Add tests. RUBI already has large set of tests written in mathematica syntax. I will parse them into SymPy syntax.
 * Submit PR for algebraic rules.
 
 ''' Week 10 and 11 (1 August - 14 August ) '''
 * Implement RUBI rules of remaining expression types.
+* Add tests.
 
 ''' Week 12 (15 August - 21 August) '''
-* Buffer period. 
+* Buffer period.
 * Fix bugs and complete documentation of all rules.
 
 = How do I fit in? =
