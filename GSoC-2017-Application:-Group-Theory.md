@@ -70,7 +70,7 @@ The algorithms for all of these functions can be found in the source code of GAP
 
 ## Homomorphisms
 
-Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. I have made a start on this already by writing Permutation Group methods for finding a right coset transversal, coset representatives in the transversal for a given element and I am working on the coset table for permutation groups and will hopefully soon create a PR for all of that.
+Create a GroupHomomorphism class. There are similar objects defined for rings and modules in sympy.polys.agca but none are group specific, e.g. they wouldn't work for noncommutative groups. A homomorphism can be defined by specifying the images of the generators of the group under the homomorphism. `homomorphism(G, gens, images)` will return a GroupHomomorphism object. Here `gens` is a list of generators of G and `images` is the list of their images under the homomorphism. If `gens` is supplied as a proper subset of all the generators of `G`, the other generators will be assumed to be mapped to the identity. A call to `homomorphism()` will first check if the specified arguments indeed induce a homomorphism using a procedure described in [1], Chapter 3. GroupHomomorphism will have `.apply()` (application of the homomorphism to a group element or a list of elements), `.kernel` and `.image` methods (which return subgroups of either codomain or domain). For permutation groups, an FpGroup representation is necessary for this purpose. The methods for finding relators for a given PermutationGroup are described in [1], Chapter 6 and is among the things that need to be implemented. I have made a start on this already by writing Permutation Group methods for finding a right coset transversal, coset representatives in the transversal for a given element and finally the standardised coset table for a given permutation group (this is the nature of the last PR in the Patch Requirement section).
 
     >>> G=PermutationGroup((0,1,2,3),(0,1))
     >>> H=PemutationGroup((0,1,2),(0,1))
@@ -81,7 +81,7 @@ Create a GroupHomomorphism class. There are similar objects defined for rings an
     >>> K.is_subgroup(G)
     True
 
-When this is in place, I can implement isomorphisms of finite FpGroups to PermutationGroups based on coset enumeration.
+When this is in place, I can implement isomorphisms of finite FpGroups to PermutationGroups based on coset enumeration and thus make it possible to use PermutationGroup methods on FpGroups.
 
 ### Rewriting systems
 
@@ -90,7 +90,9 @@ This is necessary for computations with homomorphisms and will allow to test if 
 
 # Proposed Timeline
 
-My last term doesn't finish until June 24, and I am going to have exams in the last week. I will do minimum amount of work in the actual exam week and I am likely to spend only about 30 hours a week in the run-up to it. However, after that I'm completely free and plan to do 50+ a week so on average it'll be at least 40 hours a week over the whole summer.
+My last term doesn't finish until June 24, and I am going to have exams in the last week. I will do minimum amount of work in the actual exam week and I am likely to spend only about 30 hours a week in the run-up to it. However, after that I'm completely free and will do 50+ hours a week so on average it'll be at least 40 hours a week over the whole summer.
+
+In this timeline, when the weeks reserved for parts of the project overlap, I am going to work on two parts in parallel or spend the start of the overlapping week doing one thing and the rest doing the other.
 
 ### Week 1
 
@@ -114,7 +116,7 @@ Choosing random elements of FpGroups. Rewriting systems. Knuth-Bendix. By the en
 
 FpGroup representation for PermutationGroups.
 
-### Week 8-9
+### Week 8-10
 
 PermutationGroup representation for finite FpGroups using coset enumeration. Tests for homomorphisms using GAP. Create a PR.
 
