@@ -42,7 +42,7 @@
 
 I am a second year undergraduate student pursuing Computer Science and Engineering at Indian Institute of Technology, Kharagpur.
 
-I have been programming for about 2 years now. I started with C and C++. I've used C++ mainly for competitive programming contests where i got comfortable with STL. I learnt Python last year. I like the ease with which one can code in python. I also learnt web-scraping as a part of [mini-project](https://github.com/ranjithkumar007/PatternMatch) under [Harsh Gupta](https://github.com/hargup). I developed an Image Processing based project that analyses the impact of colors in movie posters. Apart from C++/C and Python, I did projects in Java and JavaScript. I am quite comfortable using git and github for version control.
+I have been programming for about 2 years now. I started with C and C++. I've used C++ mainly for competitive programming contests where i got comfortable with STL. I learnt Python last year. I like the ease with which one can code in python. I also learnt web-scraping as a part of [mini-project](https://github.com/ranjithkumar007/PatternMatch) under [Harsh Gupta](https://github.com/hargup). I developed an Image Processing based project that analyses the impact of colors in movie posters and also mentored junior students in an IEEE certified Image Processing workshop. Apart from C++/C and Python, I did projects in Java and JavaScript. I am quite comfortable using git and github for version control.
 
 I am also a robotics enthusiast and have been part of Kharagpur Robosoccer Students' Group ([KRSSG](http://www.krssg.in)) team as Artificial Intelligence team member. KRSSG made India's first ever participation in RoboCup's Humanoid Simulation League last year in Germany. I am working on Humanoid simulation since March 2016 and have implemented startegies for goalkeeper and positioning using vornoi and delaunay triangulation.
 
@@ -62,9 +62,9 @@ My educational background is sufficient for the project. I have taken the follow
 
 * (**Open**) `Hensel lift and zassenhaus in Integer Domain` [#1227](https://github.com/symengine/symengine/pull/1227); This is a rebase over [#1066](https://github.com/symengine/symengine/pull/1066). Completed Hensel-lift in integer-domain. This is important for implementing solvers as `factor()` method needs `hensel_lift` in integer domain.
 
-* (**Open**) `increase coverage and minor bug fixes` [#1217](https://github.com/symengine/symengine/pull/1217); Several bugs were fixed along the due course of adding through test cases. CodeCoverage would increase by more than 9.3% with this PR.
+* (**Merged**) `increase coverage and minor bug fixes` [#1217](https://github.com/symengine/symengine/pull/1217); Several bugs were fixed along the due course of adding thorough test cases. CodeCoverage increased by more than 9.3% with this PR.
 
-* (**Merged**) `Fix for #1154` [#1165](https://github.com/symengine/symengine/pull/1165); It fixed a bug in pow. Earlier, pow(base, expo) returned zero if base is zero but it should depend on the sign of expo.  Apparently, this fixed issue #1154.
+* (**Merged**) `Fix for #1154` [#1165](https://github.com/symengine/symengine/pull/1165); It fixed a bug in pow. Earlier, pow(base, expo) returned zero if base is zero but it should depend on the sign of expo.  Apparently, this fixed issue [#1154](https://github.com/symengine/symengine/issues/1154).
 
 * (**Merged**) `use ComplexInf instead of throwing DivisionByZero error` [#1170](https://github.com/symengine/symengine/pull/1170); Instead of throwing error if denominator is zero, It is advisable to return ComplexInf or Nan depending on the numerator.
 
@@ -103,6 +103,8 @@ My educational background is sufficient for the project. I have taken the follow
 
 * (**Merged**) `remove outdated comments` [#1193](https://github.com/symengine/symengine/pull/1193);
 
+* (**Merged**) `Make formatting test fail more clear` [#1240](https://github.com/symengine/symengine/pull/1240); Added a travis test dedicated only for checking formatting.
+
 * (**Merged**) `fix bug in eval mpc ` [#1210](https://github.com/symengine/symengine/pull/1210);
  Earlier, acsc and asec evaluated inverses of acos and asin. But It should be reverse. This trivial bug existed because of lack of test cases. So I started working on [#1217](https://github.com/symengine/symengine/pull/1217).
 
@@ -119,7 +121,7 @@ My educational background is sufficient for the project. I have taken the follow
 
 Solving equations and system of equations is a crucial feature of Computer Algebra Systems and Polynomial factorization is one of the fundamental tools to implement solvers. Currently, SymEngine has implementation of Univariate Polyomials, MultiVariate Polynomials, Sets and Finite Fields. Most of the necessary tools for Solvers have been developed last year by [Srajan Garg](https://github.com/srajangarg) and [Nishant Nikhil](https://github.com/nishnik).
 
-SymPy has a robust solvers module. I would like to port basic solvers like univariate solvers, trigonometric solvers and System of linear Equations to SymEngine. SymEngine's Set module is not matured enough, So I will also improve Sets to facilitate Solvers. In SymPy, Currently Major work is going around replacing ```solve``` with ```solveset```. So, rather that porting```solve```, I would port ```solveset``` to SymEngine. After implementing basic solvers module, I would also implement some applications of solvers like ```eigen vectors``` and ```eigen values``` of a matrix.
+SymPy has a robust solvers module. I would like to port basic solvers like univariate solvers, trigonometric solvers and System of linear Equations to SymEngine. SymEngine's Set module is not matured enough, So I will also improve Sets to facilitate Solvers. In SymPy, Currently Major work is going around replacing ```solve``` with ```solveset```. So, rather that porting```solve```, I would port ```solveset``` to SymEngine. After implementing basic solvers module, I would also implement some applications of solvers like ```eigenvectors``` and ```eigenvalues``` of a matrix.
 
 ----------
 
@@ -207,9 +209,7 @@ We need a more robust implementation of Sets to facilitate solvers module. For t
 
 - `Complement`
 - `ConditionSet`
-- `ProductSet`
 - `ImageSet`
-- `ComplexRegion`
 
 #### Complement : <br>
 It is the relative complement of a set with another set. All elements that are present in A and not in B come under Complement(A,B).
@@ -242,23 +242,6 @@ setC = ConditionSet(x, x**2 > 4, Interval(0,100))
 setC->contains(5) #True
 setC->contains(2) #False
 ```
-<!-- 
-#### ProductSet : <br>
-This set represents a Cartesian Product of Sets.
-
-Prototype :
-```
-class ProductSet : public Set {};
-```
-
-Example : 
-```
-In[] : ProductSet([1,2],[4,5])
-Out[] : [1,2] x [4,5]
-
-In[] : ProductSet([1,2],[4,5])->Contains([1,4]) 
-Out[] : True
-``` -->
 
 #### ImageSet :<br>
 It is an Image of a set under a mathematical function. If this function can't compute the image, it returns an unevaluated ImageSet object.
@@ -274,25 +257,6 @@ Example :
 In[] : imageset(x, x**2, Interval(0, 4))
 Out[] : [0, 16]
 ```
-<!-- 
-#### ComplexRegion : <br>
-It is to represent a region of Complex Plane in both the standard forms Polar and Rectangular coordinates.ComplexRegion is neccessary to represent the solution if the domain given to solve() is Complexes.
-
-Second Parameter determines the representation of Complex Region.It is Polar if param is set to ```false``` and rectangular if otherwise.
-Prototype : 
-```
-class ComplexRegion : public Set {};   
-```
-Example : 
-```
-In[] : ComplexRegion(ProductSet([1,2],[4,5]),false)->Contains(2+3*I)
-Out[] : True
-
-In[] : ComplexRegion(ProductSet([1,2],[4,5]),true)->Contains(2+3*I)
-Out[] : False
-
-```
- -->
 
 ### Univariate Solvers - <br>
 
@@ -451,8 +415,8 @@ Out[] : EmptySet()
 
 Solvers have wide range of Applications. Some of them are addressed here.
 
-**Eigen Vectors and Eigen Values**  <br>
-Eigen Vectors and Eigen Values are frequently computed in Matrix Algebra. Currently SymEngine has a matrix module but due to lack of solvers, Eigen vectors couldn't be implemented. This issue is also raised [here](https://github.com/symengine/symengine/issues/268) by [Thilina](https://github.com/thilinarmtb). Computing them is easy and the algorithm is the [standard](http://math.mit.edu/~gs/linearalgebra/ila0601.pdf) text-book one.
+**EigenVectors and EigenValues**  <br>
+EigenVectors and EigenValues are frequently computed in Matrix Algebra. Currently SymEngine has a matrix module but due to lack of solvers, Eigenvectors couldn't be implemented. This issue is also raised [here](https://github.com/symengine/symengine/issues/268) by [Thilina](https://github.com/thilinarmtb). Computing them is easy and the algorithm is the [standard](http://math.mit.edu/~gs/linearalgebra/ila0601.pdf) text-book one.
 Breifly , 
 * Compute the determinant of `A - (lamda)*I` .It is a polynomial in `lamda` of degree atmost `n`.
 * Find the roots of this polynomial, by solving `det(A - (lamda)*I = 0`. The `n` roots are
@@ -470,13 +434,13 @@ Trignometric Simplification is implemeted at `sympy.simplify` and `fu` algorithm
 
 Sets module is implemented at `sympy.sets`.
 
-### Discussions
-TO-DO
+#### Discussions
+* SymEngine's [Mailing List](https://groups.google.com/forum/#!topic/symengine/vRKtOR_tnhI)
 
 ----------
 
 # Timeline
-I have my summer vacations starting from 1st May. I am already well-acquainted with the community.In between, I have no other commitments and will be easily able to give 40 - 50 hours a week.My college will restart in mid July but I will still be able to contribute atleast 40 hours since there will be no exams or tests until GSoC period ends.
+I have my summer vacations starting from 1st May. I am already well-acquainted with the community.In between, I have no other commitments and will be easily able to give 40 - 50 hours a week.My college will restart in mid July but I will still be able to contribute atleast 35-40 hours since there will be no exams or tests until GSoC period ends.
 I will also maintain a [blog](https://ranjithkumar007.github.io/) so that my mentors can regulate my work, and also monitor my progress.
 
 #### Pre-GSoC
@@ -496,8 +460,7 @@ I will also maintain a [blog](https://ranjithkumar007.github.io/) so that my men
   - `Complement`
   - `ConditionSet`
   - `ImageSet`
-  <!-- - `productset` -->
-  <!-- - `complexregion` -->
+  
 Before Phase 1 Evaluations,Set-Up for Solvers would be finished.
 
 #### Week 5
@@ -525,7 +488,7 @@ Implement System of Linear equations
 - implement ```linsolve()``` for solving system of equations. 
  
 #### Week 12
-- Implement some Applications of Solvers Like Finding Eigen Values and Eigen Vectors
+- Implement some Applications of Solvers Like Finding EigenValues and EigenVectors
 - Make report of all the work done on Solvers during the GSoC period.
 
 #### Week 13
