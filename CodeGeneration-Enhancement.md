@@ -74,7 +74,7 @@ So, basically it's awsome.
             return test_result;
       }
 ```  
-###  Adding Numba codegeneration ability in codegen  
+###  Adding LISP codegeneration ability in codegen  
 Solving issue https://github.com/sympy/sympy/issues/11495  
 ###  Additional Goals  
 Solving issue https://github.com/sympy/sympy/issues/12356   
