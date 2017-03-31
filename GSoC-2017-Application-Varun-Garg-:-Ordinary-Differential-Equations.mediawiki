@@ -59,7 +59,7 @@ It took me some time to get acquainted to GitHub. For example I started with the
 
 * ('''Merged''') <code>More test cases have been added in `test_clebsch_gordan.py`</code>[https://github.com/sympy/sympy/pull/12368 #12368]
 
-* ('''Unmerged''') <code>Use of `spherical_jn` introduced</code>[https://github.com/sympy/sympy/pull/12377 #12377]
+* ('''Merged''') <code>Use of `spherical_jn` introduced</code>[https://github.com/sympy/sympy/pull/12377 #12377]
 
 * ('''Unmerged''') <code>Result in doctest for `ellipse.normal_lines.py` corrected</code>[https://github.com/sympy/sympy/pull/12378 #12378]
 
