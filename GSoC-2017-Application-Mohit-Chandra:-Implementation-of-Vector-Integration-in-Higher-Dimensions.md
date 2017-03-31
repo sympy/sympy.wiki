@@ -250,6 +250,8 @@ This would ensure that each module gets proper time and more time is spent on im
 
 In this proposed subpart I would work on **definition and usage of higher dimension vector** `(Dimension > 3)`. The idea here is to introduce a class structure which would be responsible for holding the coordinates of the vector (**`in n-dimensions where n is a positive integer`**) and using them for various methods related to vectors.
 
+**I would be using this class to create vectors and fields for `line integration`, `surface integration`.**  
+
 ### **Note:**
 
 * When we consider cases beyond 3 dimensions then certain assumptions and conditions become really important. Like we have to assume that variables for defining various functions in `n-dimensions` are of the type **`{x_1, x_2, x_3, ...., x_n}`**. This convention would ensure that we maintain a common standard across dimensions. But, if the user wants to explicitly use different sets of variables then I have provided that functionality too.
@@ -264,7 +266,7 @@ Here , **`{c_1, c_2, .... , c_n}`** representes the components toward respective
 
 ### Functional Implementation
 
-**Parameters of Class**
+**Parameters of Class (Adhoc Name `dim_vector`)**
 
 * **`Component:`** This is a tuple which represents component along each basis vector. The tuple would be ordered for ease of working with vectors.
 
@@ -388,7 +390,7 @@ Then, **Line Integration is given by**
 
 **Here**
 
-   * **`field:`** is the vector field in `dimension = dim` and represented as a `tuple`.
+   * **`field:`** is the vector field in `dimension = dim` and represented as a `tuple` obtained from `dim_vector`.
    * **`para_path:`** is the path defined in terms of `para_var` and represented as a `tuple`.
    * **`para_var:`** is the variable for parametrization.
    * **`dim:`** is the dimension.
@@ -460,7 +462,7 @@ where R = CoordSysCartesian('R') (according to sympy conventions)
 
 **Here**
 
-   * **`field`** is the field and represented as a tuple.
+   * **`field`** is the field and represented as a `tuple` , obtained from `dim_vector`.
    * **`omega`** it is the `2-form` expression in `n-dimension` (given as tuple of tuple).
    * **`dim`** represents the dimension (integer).
    * **`para_path`** is the path defined in terms of `para_var` and represented as a tuple.
