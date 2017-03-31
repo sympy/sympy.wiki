@@ -111,7 +111,8 @@ Complete any function implementation left.Implement Kaneâ€™s Method & Lagrangeâ€
 2. ### Week6 (July 4-July 10) :
 Implement various constructs like rigid-body, finally completing the systems package.For example,The sympy docs have got a portion dedicated to potential issues with linearization, similar realisations could be achieved for symengine, if tests are also written(not very exhaustive though,since would take much time)
 
-3. ### Week7(July 10-July 17) : Try to complete the tests by this week.Also since a reasonable amount of code would have added by then, thus start benchmarking of code(this could help in achieving those realisations pertaining to speed.)
+3. ### Week7(July 10-July 17) : 
+Try to complete the tests by this week.Also since a reasonable amount of code would have added by then, thus start benchmarking of code(this could help in achieving those realisations pertaining to speed.)
 
 4. ### Week 8(July 18-July 24) :
 This would be a buffer weak.Documentation for whatever done till now also submit report for PHASE -II.  
