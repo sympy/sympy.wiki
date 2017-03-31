@@ -264,7 +264,7 @@ y = (ln(x) - ln( 1 + xC1) + C2) x.
 In Maple, Given a 1st or 2nd order ODE, '''odsolve''''s main goal is to solve it in two steps: first, determine pairs of infinitesimals of 1-parameter symmetry groups which leave the ODE invariant, and then use these infinitesimals to integrate the ODE. My main challenge would be to design a counterpart of '''odsolve''' for SymPy.
 
 For accomplishing the first step,
-We already have <code>sympy.solvers.ode.infinitesimals</code> implemented in SymPy [[here|https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py#L5465]]. I will work on further refining this method and fixing it in case of any type of failures with our input set being second order ODE. 
+We already have <code>sympy.solvers.ode.infinitesimals</code> implemented in SymPy [[here|https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py#L5465]] which serves as functionality of '''symgen'''. I will work on further refining this method and fixing it in case of any type of failures with our input set being second order ODE. 
 We further need to develop a function <code>sympy.solvers.ode.checkinfsol_second </code>
 to check which one satisfies the Eq.(2) as mentioned in Theory.
 
