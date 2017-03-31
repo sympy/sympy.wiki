@@ -182,7 +182,7 @@ is called "differential operator". The coefficient <code>an != 0</code> and <cod
 '''Definition 2:''' A point <code>p</code> is called a "singular point" of the operator <code>L ∈ K[∂]</code> if <code>p</code> is a zero of the leading coefficient of <code>L</code> or if <code>p</code> is a pole of one of the other coefficients. All other points are called regular.
 
 '''Definition 3:''' The solutions V(LB1) of the operator <code>LB1 := (x^2)*(∂^2) + x*∂ + (x^2 - ν^2)</code> 
-with the constant parameter <code>ν ∈ C</code> are called "Bessel functions". The two linearly independent solutions
+with the constant parameter <code>ν ∈ C</code> are called "Bessel functions". The two linearly independent solutions.
 ```
         __n__
         \   `      (-1)^k 
@@ -401,13 +401,13 @@ Sreg         set of exp-regular points
 
 V(L)         solution space of an operator L
 ```
-The steps A and B are done in line 1, step C is done in line 2, steps D and E are separated in the function <code>findBesselνf</code>, and step F is done in line 7. The first solution to step G in line 8 yields a representation of the solutions of Lin. If at the end no pair <code>(ν, f) ∈ P</code> gave an operator <code>M</code> that was equivalent to <code>Lin</code>, then <code>FAIL</code> is
+The steps A and B are done in line 1, step C is done in line 2, steps D and E are separated in the function <code>findBesselνf</code>, and step F is done in line 7. The first solution to step G in line 8 yields a representation of the solutions of <code>Lin</code>. If at the end no pair <code>(ν, f) ∈ P</code> gave an operator <code>M</code> that was equivalent to <code>Lin</code>, then <code>FAIL</code> is
 returned.
 
 
 Here, my main challenge would be to reproduce the functionality of Maple functions <code>besselSubst, findBesselνf, changeOfVar</code> and a <code>tranform_func</code> (for step 8) and to compute the possibilities <code>(ν, f)</code>
 
-I would also try to introduce the checking of specific cases like <code>Logarithmic Case, Integer Case </code> etc. for which Algorithm could be tweaked to work faster using certain Lemmas and Theorems. If time allows, I would also work on the improvisation of the speed of the above algorithm.
+I would also try to introduce the checking of specific cases like <code>Logarithmic Case, Integer Case</code> etc. for which Algorithm could be tweaked to work faster using certain Lemmas and Theorems. If time allows, I would also work on the improvisation of the speed of the above algorithm.
 
 
 
@@ -417,9 +417,41 @@ I want to build robust algorithms and methods which would not only produce corre
 
 = Proposed Timeline =
 
-==Week 1,2 ==
-==Week 3,4,5,6 ==
-== Week 7,8,9 ==
+== Community Bonding (May 4 - May 30) ==
+
+My main aim would be to get comfortable with the source code of <code>ode.py</code> [[here|https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py]]. 
+The most challenging and interesting part of my project would be '''Solving Differential Equations in Terms of Bessel Functions''' and hence I would read as much theory on Bessel Functions and Singularities in Differential Equations followed by the theory required for '''Implementation of Lie Groups for Second Order ODE''' which includes study of Differential Variants and the Integration techniques I plan to implement.
+Since I have covered some of the above mentioned topics during my previous semesters, I will try to get started with the coding part to get a head start.
+
+==Week 1, 2 (May 30 - June 13) ==
+
+During the first two weeks, I plan to implement the Algorithm required to determine the separability of a differential equation. I plan to build a robust Algorithm which would work with every case. Towards the end of the second week I would start working on some sample tests to check the validity of the Algorithm and fix the bugs if any.
+
+==Week 3, 4 (June 13 - June 27)  ==
+
+I would first finish the theory(if left) required for '''Implementation of Lie Groups for Second Order ODE''' since some topics of Bessel Functions seem to be very time consuming since they require thorough understanding of the topic. After that I plan to start working on <code>sympy.solvers.ode.infinitesimals</code> and go through the work done through Week 1 to Week 4 for Phase 1 Evaluation and fix the issues after discussion with the mentors.
+
+
+== Week 5,6, 7 (June 27 - July 18) ==
+
+Implement the function <code>sympy.solvers.ode.checkinfsol_second</code> to check which infinitesimals satisfies the Eq(2) as given in Theory. After this I plan to develop the methods for the three integration techniques <code>Using Diffential Invariants</code>,  <code>Using first integrals</code>, <code>Using canonical coordinates</code>.
+
+== Week 8, 9 (July 18 - August 1) ==
+
+Make a function for generating Bessel Functions. Start working on <code>transform</code> for transformation between two differential operators. 
+Implement <code>exponent_difference</code> for a differential operator L at any point <code>p</code>. After the Phase 2 Evaluation, if time permits I may start working on function <singularity</code> to compute singularities. 
+
+== Week 10, 11 (August 1 - August 15) ==
+
+First I would finish the implementation of <code>singularity</code> and then I would start working on the final Algorithm which would employ the above mentioned methods.
+
+== Week 12 (August 15 - August 22) ==
+
+I would primarily work on testing the above Algorithm for various sample inputs
+
+== Week 13 (August 22 - August 29) ==
+
+My main focus would be to remove any kind of bugs and finishing off any remaining tasks if any.
 
 = How do I fit in? =
 I believe that the idea of Ordinary Differential Equations has been floating since 2014 becuase somewhere or the other, some aspects and many details were missing out. I have done proper study of the above mentioned ideas for my project and mentioned each and every detail required to make this idea implemented as my project. Also due to my prior encounter with ODEs during my second semester and Singularities in third semester, I believe I have an extra edge due to better concepts and understanding. I have also been actively contributing to SymPy and I am quite familiar with the working environment here now thus buying me some extra time to work on proper detailing of my project if I get selected. Also, I would have no ongoing projects during my Summers this year and my semester would be over even before the community bonding period , hence, I would be able to devote myself completely to this project only.
