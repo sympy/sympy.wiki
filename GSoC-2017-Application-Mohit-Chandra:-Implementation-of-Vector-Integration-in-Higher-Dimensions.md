@@ -1,5 +1,3 @@
-**Note: This is an incomplete application and would be continuously updated till April 3, 2017**
-
 **Note: Important things to remember before reading**
 * The term **Higher Dimension** means that it is valid for **`n-dimension where n is a positive integer`**.
 * Unless mentioned assume that I will use the `new vector class` **(Which is a part of my proposal)** for defining vectors and functions. 
