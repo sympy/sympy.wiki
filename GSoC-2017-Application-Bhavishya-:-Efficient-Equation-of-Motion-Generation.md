@@ -30,7 +30,7 @@ To achieve the aforementioned, I started looking out for organisations, and with
 ### PR made : 
 1. [#issue12300(**merged**)](https://github.com/bhavishyagopesh/sympy/pulls?q=is%3Apr+is%3Aclosed)(PR)
 2. [#issue11967](https://github.com/sympy/sympy/pull/12354#issuecomment-287689792)(PR)
-3. [#issue9506](**merged**)(https://github.com/sympy/sympy/pull/12415)(PR)
+3. [#issue9506(**merged**)](https://github.com/sympy/sympy/pull/12415)(PR)
 4. [#issue11759](https://github.com/sympy/sympy/pull/12424)(PR)
 5. [#issue12354](https://github.com/sympy/sympy/pull/12354)(PR)
 
