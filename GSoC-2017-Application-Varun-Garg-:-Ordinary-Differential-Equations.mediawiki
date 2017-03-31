@@ -358,7 +358,7 @@ The Algorithm will follow the mentioned steps :
 
 '''E.''' The set <code>N</code> is a set of possibilities for <code>ν.</code> When not being in the integer case, this set is finite. But the set might depend on the possibility <code>f ∈ F.</code>
 
-'''F.''' For each pair <code>(ν,f) ∈ N×F</code>we can compute an operator <code>M = M(ν, f)</code> suxh that <code>LB−−>(f)C M </code>
+'''F.''' For each pair <code>(ν,f) ∈ N×F</code>we can compute an operator <code>M = M(ν, f)</code> such that <code>LB−−>(f)C M</code>
 
 
 '''G.''' For each <code>M</code> we can decide whether <code>M −−>EG Lin</code> and compute the transformations.
