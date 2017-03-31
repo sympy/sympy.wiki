@@ -140,7 +140,11 @@ where,
 **R** -> Rotation Matrix      
 **K** -> *Cross product vector* for a unit vector denoting rotation of axis        
 
-Other implementation details like some updates that may be required for `sympy.vector.basisindependent` (Which ideally shouldn't be altered), `sympy.vector.scalar` etc will be realised and carried out after commencement of coding.      
+Other implementation details like some updates that may be required for `sympy.vector.basisindependent` (Which ideally shouldn't be altered), `sympy.vector.scalar` etc will be realised and carried out after commencement of coding.     
+
+## Clarifications
+
+- The base vectors   
 
 # Timeline     
 I would be able to set aside around 40 hours for SymPy per week on an average. 
