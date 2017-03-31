@@ -499,7 +499,7 @@ The work done in this project will form a platform for future rubi based project
 # [[Ondřej Čertík's PR on Rubi #8036 |https://github.com/sympy/sympy/pull/8036]]
 # Github issues on Rubi integrator [[#12233|https://github.com/sympy/sympy/issues/12233]], [[#7749|https://github.com/sympy/sympy/issues/7749]]
 # [http://www.apmaths.uwo.ca/%7Earich/ Rubi Website]
-# [https://groups.google.com/d/msg/sympy/tZkSSN1fYgo/2lFvLkZJ8XYJ Google Group dicsussion on Pattern Matching]
+# [https://groups.google.com/d/msg/sympy/tZkSSN1fYgo/2lFvLkZJ8XYJ Google Group discussion on Pattern Matching]
 # [[Francesco Bonazzi's PR on Sort key for rule pattern dispatch|https://github.com/sympy/sympy/pull/8055]]
 # [[Proposal for a new pattern matching by Francesco Bonazzi's|https://github.com/sympy/sympy/wiki/Proposal-for-a-new-pattern-matching]]
 # [[A Knowledge Repository for Indefinite Integration Based on Transformation Rules by D.J. Jeffrey and A.D. Rich |http://www.apmaths.uwo.ca/%7Earich/A%20Rule-based%20Knowledge%20Repository.pdf]]
