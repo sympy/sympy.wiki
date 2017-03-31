@@ -128,7 +128,7 @@ for all <code>(x, y) ∈ D</code> if and only if
 
 '''• Implementation of Lie Groups for Second Order ODE'''
 
-We can summarize the computational task of using Symmetry Methods for solving a given 2nd order ODE, say
+The key point of Lie's method for solving ODEs is that the knowledge of a (Lie) group of transformations which leaves a given ODE invariant may help in reducing the problem of finding its solution to quadratures. We can summarize the computational task of using Symmetry Methods for solving a given 2nd order ODE, say
 
 '''Eq.(1)'''
 
