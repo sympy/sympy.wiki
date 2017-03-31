@@ -144,7 +144,20 @@ Other implementation details like some updates that may be required for `sympy.v
 
 ## Clarifications
 
-- The base vectors   
+- The coordinate systems that can be 'built in' include the orthogonal curvilinear coordinate systems mentioned [here](https://en.wikipedia.org/wiki/Orthogonal_coordinates): 
+  - Spherical polar coordinates
+  - Cylindrical polar coordinates
+  - Parabolic cylindrical coordinates
+  - Paraboloidal coordinates
+  - Elliptic cylindrical coordinates
+  - Prolate spheroidal coordinates
+  - Oblate spheroidal coordinates
+  - Ellipsoidal coordinates
+  - Bipolar coordinates
+  - Toroidal coordinates
+  - Conical coordinates
+
+- The given base vectors are *Covariant basis*. *Contravariant Basis* can also be represented by dividing *covariant basis* vectors by *Lamé Parameters* as they both are in same direction in case of orthogonal curvilinear coordinate systems.
 
 # Timeline     
 I would be able to set aside around 40 hours for SymPy per week on an average. 
