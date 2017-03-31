@@ -26,7 +26,7 @@ Hi, I am a second year undergraduate student pursuing Bachelor of Technology in 
 
 As a part of my current semester project I am working on a Library Faculty Management System for my college campus which would allow students to book their seats in Library and also allow the students to book an appointment with the Faculty. The proposal of this project which has been accepted can be found [[here| https://drive.google.com/open?id=0Bw_Wc5HDlqHCcER2cTZ0dzNNZzA ]]. Currently I am proficient in HTML, CSS, Bootstrap, Django and will be well equipped with JavaScript and JQuery by the end of April'17.
 
-I came across SymPy somwhere around December'16 and have been using it consistently.Sympy was my first open source project I started contributing to. The thing I like most about SymPy is that it can give equal competition to commercial sites like [[Wolfram|https://www.wolframalpha.com/]] in the near future. And what's cheaper than free? See [[SymPy vs. Mathematica|https://github.com/sympy/sympy/wiki/SymPy-vs.-Mathematica]]. Being an active user I also feel obliged to contribute something in return and have been submitting my patches to SymPy every now and then.I have avoided using any softwares/applications to contribute, instead I prefer using Git only and after contributions to SymPy I have also become very familiar with Git and GitHub.
+I came across SymPy somewhere around December'16 and have been using it consistently. Sympy was my first open source project I started contributing to. The thing I like most about SymPy is that it can give equal competition to commercial sites like [[Wolfram|https://www.wolframalpha.com/]] in the near future. And what's cheaper than free? See [[SymPy vs. Mathematica|https://github.com/sympy/sympy/wiki/SymPy-vs.-Mathematica]]. Being an active user I also feel obliged to contribute something in return and have been submitting my patches to SymPy every now and then.I have avoided using any softwares/applications to contribute, instead I prefer using Git only and after contributions to SymPy I have also become very familiar with Git and GitHub.
 
 
 
@@ -40,7 +40,7 @@ Editor : SublimeText 3
 
 = Contributions to SymPy =
 
-It took me some time to get acquainted to GitHub. For example I started with the Issues for which Pull Requests were already submitted like [[this|https://github.com/sympy/sympy/issues/11927#issuecomment-266403649]]. However, due to the friendly environment created by the people here, I was never demovtivated. Following is the list of contribution to Sympy in forms of '''Patches''' and '''Issues''' in chronological order.
+It took me some time to get acquainted to GitHub. For example I started with the Issues for which Pull Requests were already submitted like [[this|https://github.com/sympy/sympy/issues/11927#issuecomment-266403649]]. However, due to the friendly environment created by the people here, I was never demotivated. Following is the list of contribution to Sympy in forms of '''Patches''' and '''Issues''' in chronological order.
 
 == Patches ==
 * ('''Merged''') <code>Unicode issue with sympy.stats.FiniteRV</code>[https://github.com/sympy/sympy/pull/11943 #11943]
@@ -92,7 +92,7 @@ I have always been in love in Mathematics. In my free time, I also try to get ho
 
 Aaron Meurer started the work on ODE Solver as his GSoC project in 2009. More work on ODE was done by Manoj Kumar during GSoC project in 2013 which also included. :
 
-My project proposal would be dealing with the implementation of the follwing features.
+My project proposal would be dealing with the implementation of the following features.
 
 '''• Separation ansatz'''
 
@@ -116,7 +116,7 @@ No work has been done uptill now regarding this topic in ODE in Sympy hence maki
 '''• Separation ansatz'''
 
 A first order differential equation
-<code>dy/dx = f(x, y)</code> is called separable if the right-hand side can be factorized as <code>f(x, y) = φ(x)ψ(y)</code>. When the nonlinearity <code>f(x, y)</code> is not explicitly factorized, it becomes hard to verify if <code>dy/dx = f(x, y)</code> is separable or not.
+<code>dy/dx = f(x, y)</code> is called separable if the right-hand side can be factorized as <code>f(x, y) = φ(x)ψ(y)</code>. When the non linearity <code>f(x, y)</code> is not explicitly factorized, it becomes hard to verify if <code>dy/dx = f(x, y)</code> is separable or not.
 Contrary to the exact equations for which the criterium of exactness is standard, the following test for separability due is much less known :
 Let <code>D</code>  be domain of <code>function f</code>
 <code>f(x, y) = φ(x)ψ(y)</code>
@@ -273,9 +273,9 @@ Now we need to use the infinitesimals to integrate the ODE which is the second a
 '''1. Using Differential Invariants''' :
 
 
-Once a pair of infinitesimals for a given 2nd order ODE is found, it is possible to integrate the ODE if one succeeds in using these infinitesimals to find the differential invariants of order 0 and 1 and in solving an intermediate 1st order ODE. However, if the symmetry is of dynamical type i.e depenedent on y1,  the whole scheme will break down since, to reduce the order, the scheme requires that the differential invariants of order n do not depend on derivatives of order higher than n.
+Once a pair of infinitesimals for a given 2nd order ODE is found, it is possible to integrate the ODE if one succeeds in using these infinitesimals to find the differential invariants of order 0 and 1 and in solving an intermediate 1st order ODE. However, if the symmetry is of dynamical type i.e dependent on y1,  the whole scheme will break down since, to reduce the order, the scheme requires that the differential invariants of order n do not depend on derivatives of order higher than n.
 So we stick to the following approach which would work even in case of dynamical symmetry :
-* put the symmetry in the evolutionary form ( The evolutionaryform is givenby <code>[ξ = 0, η = φ(x, y, y1)])</code>;
+* put the symmetry in the evolutionary form ( The evolutionary form is given by <code>[ξ = 0, η = φ(x, y, y1)])</code>;
 * use u = x as the invariant of order 0 and find the invariant of order 1, <code>v =  v(x, y, y1)</code>;
 * construct the invariant of order 2: <code>(dv/du)</code>;
 * change the variables and write the ODE in terms of u, v and dv/du obtaining the expected reduction of order;
@@ -291,7 +291,7 @@ the original ODE by the right-hand side of this 1st order ODE.<br /> <br />
 
 
 Taking into account the way we use "dynamical symmetries" to solve the 1st order ODE obtained in the reduction
-process  as seen above, the extension of this scheme to work with such symmetries was straightforward. Now, it is also possible to tackle a 2nd order ODE from the knowledge of only 1 pair of infinitesimals (either of point or dynamical type), by looking for firstt integrals, exploiting similar ideas as those of the previous
+process  as seen above, the extension of this scheme to work with such symmetries was straightforward. Now, it is also possible to tackle a 2nd order ODE from the knowledge of only 1 pair of infinitesimals (either of point or dynamical type), by looking for first integrals, exploiting similar ideas as those of the previous
 subsection; that is,
 
 '''(i)''' Put the known symmetry in the evolutionary form.
@@ -336,7 +336,7 @@ X(φ) =0
 
 It is also possible to use a pair of infinitesimals to constructively reduce the order of a 2nd order ODE by
 introducing the canonical variables of the related invariance group. Also, if one knows two or more symmetries
-at once, one can use this information to integrate the ODE in almost only one step . However, in case of dynamical symmetries, it is not much advantageoud if compared to previous two techniques.
+at once, one can use this information to integrate the ODE in almost only one step . However, in case of dynamical symmetries, it is not much advantageous if compared to previous two techniques.
 
 
 '''• Solving Differential Equations in Terms of Bessel Functions'''
@@ -364,7 +364,7 @@ The Algorithm will follow the mentioned steps :
 
 '''G.''' For each <code>M<code> we can decide whether </code>M −−>EG Lin</code> and compute the transformations.
 
-Equivalent Algorithn used in Maple :
+Equivalent Algorithm used in Maple :
 ```
 Input: An operator Lin ∈ K[∂].
 Output: V(Lin) when it can be represented in terms of Bessel functions and FAIL otherwise.
@@ -408,13 +408,13 @@ returned.
 
 Here, my main challenge would be to reproduce the functionality of Maple functions <code>besselSubst, findBesselνf, changeOfVar</code> and a <code>tranform_func</code> (for step 8) and to compute the possibilities <code>(ν, f)</code>
 
-I would also try to introduce the checking of specific cases like <code>Logarithmic Case, Integere Case </code> etc. for which Algorithm could be tweaked to work faster using certain Lemmas and Theorems. If time allows, I would also work on the improvisation of the speed of the above algorithm.
+I would also try to introduce the checking of specific cases like <code>Logarithmic Case, Integer Case </code> etc. for which Algorithm could be tweaked to work faster using certain Lemmas and Theorems. If time allows, I would also work on the improvisation of the speed of the above algorithm.
 
 
 
 = Testing =
 
-I want to build robust algorithms and methods which would not only produce correct results but also take into account as many cases as possible hence giving a legit output everytime. For testing, ,many resources can be found on internet from where I could produce my sample tests to check the validity of my code by verifying the outputs from Maple if possible. 
+I want to build robust algorithms and methods which would not only produce correct results but also take into account as many cases as possible hence giving a legit output every time. For testing, ,many resources can be found on internet from where I could produce my sample tests to check the validity of my code by verifying the outputs from Maple if possible. 
 
 = Proposed Timeline =
 
