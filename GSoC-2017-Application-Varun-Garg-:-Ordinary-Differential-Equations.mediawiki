@@ -121,7 +121,7 @@ Contrary to the exact equations for which the criterium of exactness is standard
 Let <code>D</code>  be domain of <code>function f</code>
 <code>f(x, y) = φ(x)ψ(y)</code>
 for all <code>(x, y) ∈ D</code> if and only if
-<code>f(x0, y0)f(x, y) = f(x, b)f(x0, y0)</code> for all <code>(x0, y0), (x, y) ∈ D</code><br /><br />
+<code>f(x0, y0)f(x, y) = f(x, y0)f(x0, y)</code> for all <code>(x0, y0), (x, y) ∈ D</code><br /><br />
 
 
 
