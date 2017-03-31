@@ -1,7 +1,7 @@
 **Note: This is an incomplete application and would be continuously updated till April 3, 2017**
 
 **Note: Important things to remember before reading**
-* The term **Higher Dimension** means the dimension beyond 3-D (Like 4-Dimension, 7-Dimension etc.)
+* The term **Higher Dimension** means that it is valid for **`n-dimension where n is a positive integer`**.
 * Unless mentioned assume that I will use the `new vector class` **(Which is a part of my proposal)** for defining vectors and functions. 
 * The term **`n-dimensional vector`** refers to a vector in `n-dimensions` where `n` is an positive integer.
 
@@ -106,9 +106,9 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 
 * [Addition of Laplacian operation](https://github.com/sympy/sympy/pull/12382) **#12382** **(Closed)**
 
-* [Addition of Directional derivatives](https://github.com/sympy/sympy/pull/12417) **#12417** **(Open)**
+* [Addition of Directional derivatives](https://github.com/sympy/sympy/pull/12417) **#12417** **(Merged)**
 
-* [Fix Out of Index Error for is_upper()](https://github.com/sympy/sympy/pull/12454) **#12454** **(Open)**
+* [Fix Out of Index Error for is_upper() and is_upper_hessenberg()](https://github.com/sympy/sympy/pull/12454) **#12454** **(Merged)**
 
 ### Issues Raised
 
@@ -116,7 +116,7 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 
 * [Addition of the Laplacian Operator](https://github.com/sympy/sympy/issues/12381): In this issue, I suggested the addition of Laplacian operator, but this issue was reported earlier too. I also submitted a PR regarding this issue but due to the other issue being older I closed this issue.
 
-* [Addition of Directional Derivative Function](https://github.com/sympy/sympy/issues/12416): In this issue, I suggested addition of Directional derivative function. I have submitted a PR regarding this issue and this PR is still open.
+* [Addition of Directional Derivative Function](https://github.com/sympy/sympy/issues/12416): In this issue, I suggested addition of Directional derivative function. I have submitted a PR regarding this issue and this PR is **Merged**.
 
 ***
 
@@ -126,11 +126,11 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 ## Problem & Motivation
 Vector Calculus plays an essential role when it comes to its implementation in various fields of mathematics & physics. Currently, Sympy lacks a well-structured support of a module related to vector integration and I think that a module related to vector integration is an essential need for a CAS.
 
-Also, Sympy currently has the provision for 3-D dimensional vectors which is good but certainly not sufficient, currently the user cannot work with vectors in more 3 dimensions and therefore there is a need for a system which would provide the ability to create and work with vectors in **n dimensions**.    
+Also, Sympy currently has the provision for 3-D dimensional vectors which is good but certainly not sufficient, currently the user cannot work with vectors in more 3 dimensions and therefore there is a need for a system which would provide the ability to create and work with vectors in **`n dimensions where n is a positive integer`**.    
 
 A **solution to the above problems would be to create a structure/class for handling higher dimension vectors** and this class would also help in the purpose of **vector calculus (mainly vector integration)**. What I believe is that in future this class would replace the existing vector class which is limited to `3 dimensions`.
 
-Vector calculus (and Vector integration) is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, **I believe that will focussing on the following would somewhat provide a solution to the existing problem in Sympy**:
+Vector calculus (and Vector integration) is a very fundamental tool for analyzing vector fields and there lies its major applications electrical physics. In my proposal for vector integration in higher dimensions, **I believe that focussing on the following would somewhat provide a solution to the existing problem in Sympy**:
 
 1. **Implementation of a structure/class for handling `n-dimensional` vectors and their methods**.
 2. **Implementation of Line Integrals (In n-dimensional differential 1-form)**.
@@ -144,19 +144,19 @@ Another reason for choosing this project was the fact that I really like vector 
 
 ## Idea Behind The Project
 
-The idea behind this project is to implement vector integration in Sympy which is possible for **`n-dimensions fields`** . But, to implement it correctly I would be needing a class which would provide the facilitly for creation and manipulation of `n-dimensional` vectors. For now Sympy doesn't allow creation of vectors in `dimension > 3` , therefore I have proposed a class which would help in this cause with some of its methods for manipulation.
+The idea behind this project is to implement vector integration in Sympy which is possible for **`n-dimensions fields`** . But, to implement it correctly I would be needing a class which would provide the facilitly for creation and manipulation of `n-dimensional` vectors. For now, Sympy doesn't allow creation of vectors in `dimension > 3` , therefore I have proposed a class which would help in this cause with some of its methods for manipulation.
 
-I have further tried to cover scalar as well as vector intergration of fields in both **`Line`** and **`Surface`** intergrals and have also included `Stokes` theorem for relation between surface and Volume integrals.
+I have further tried to cover fields in **`Line`** and **`Surface`** intergrals and have also included `Stokes` theorem for the relation between surface and Volume integrals.
 
 ## Discussions
 
-After choosing this project as a part of my proposal. I tried to get guidance & help through the [discussion forum](https://groups.google.com/forum/#!topic/sympy/9GFdlK3btwo) , where I was helped by Mr. Alan Bromborsky.
+After choosing this project as a part of my proposal. I tried to get guidance & help through the [discussion forum](https://groups.google.com/forum/#!topic/sympy/9GFdlK3btwo), where I was helped by **Alan Bromborsky**.
 
-Alan, initially helped me by providing a [Research Paper on Vector Integration](https://arxiv.org/abs/math/9807024) and [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak). He also asked me to look through the generalised Stokes theorem as a reference.Meanwhile I also approached my professor at the university for help in vector calculus and he suggested me a book **Vector Calculus by Susan Jane Colley** for better understanding with examples.
+Alan, initially helped me by providing a [Research Paper on The Fundamental Theorem of Geometric Calculus](https://arxiv.org/abs/math/9807024) and [Calculus on Manifolds by Michael Spivak](http://www.ime.unicamp.br/~marcio/ps2009/spivak). He also asked me to look through the generalised Stokes theorem as a reference.Meanwhile I also approached my professor at the university for help in vector calculus and he suggested me a book **Vector Calculus by Susan Jane Colley** for better understanding with examples.
 
-Initially, I was a little bit confused and also misinterpreted the point of this project. But, thanks to Alan Bromborsky and Kalevi Suominen who corrected me and helped in shaping the idea. While working towards this proposal I was in constant touch with Kalevi Suominen through **email and gitter**. Through these conversations I cleared my various doubts & also discussed my ideas.
+Initially, I was a little bit confused and also misinterpreted the point of this project. But, thanks to Alan Bromborsky and **Kalevi Suominen** who corrected me and helped in shaping the idea. While working towards this proposal I was in **constant touch with Kalevi Suominen** through **email and gitter**. Through these conversations I cleared my various doubts & also discussed my ideas.
 
-[Link to email conversations](https://docs.google.com/document/d/1_Kh1IVz09QXthM_1jAitJiTZZ5NE5mbzC_KOoEt7_g4/edit?usp=sharing)
+[Link to email conversations with Kalevi](https://docs.google.com/document/d/1_Kh1IVz09QXthM_1jAitJiTZZ5NE5mbzC_KOoEt7_g4/edit?usp=sharing)
 
 ## How do I fit in?
 
@@ -165,8 +165,8 @@ Initially, I was a little bit confused and also misinterpreted the point of this
 * Vector Mathematics has been a subject of interest for me and fortunately, I have taken basic "Vector Mathematics" course at my university. While working on the idea for the project I was greatly helped by the Sympy community who recommended some research papers and books to me. Also, I took help from my Professor at IIIT Hyderabad regarding vector calculus. Thus, I am in a position where I can say that I have a clear idea of the topics and the subject involved.
  
  I was recommended the following reading material by Mr. Alan Brombosky:
- 1. [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak)
- 2. [Research Paper](https://arxiv.org/abs/math/9807024)
+ 1. [Calculus on Manifolds by Michael Spivak](http://www.ime.unicamp.br/~marcio/ps2009/spivak)
+ 2. [Research Paper The Fundamental Theorem of Geometric Calculus](https://arxiv.org/abs/math/9807024)
  
  In addition to this, I also followed the book "Vector Calculus" by Susan Jane Colley (which referred by my Professor) for a better understanding of concepts.
 
@@ -270,7 +270,7 @@ Here , **`{c_1, c_2, .... , c_n}`** representes the components toward respective
 
 * **`Dim:`** This represents the dimension in which we want to work (eg. 4 for 4th dimension).
 
-* **`Varibale:`** This is a tuple representing the variables in the dimension (this can be defined the user).
+* **`Variable:`** This is a tuple representing the variables in the dimension (this can be defined the user).
 
 Example for defining a vector:
 
@@ -281,7 +281,7 @@ Example for defining a vector:
 (2*e_1, x_2*x_3*e_2, 0, x_1*e_4) 
 
 ```
-**Methods for the Vectors**
+#### Methods for the Vectors
 
 **Note:** It is not possible to provide pseudocode for all listed methods as the proposal would become too long , therefore I would give example and provide pseudocode for some of the methods. Also , I have **named the class dim_vector** as an adhoc name.
 
@@ -394,7 +394,7 @@ Then, **Line Integration is given by**
    * **`dim:`** is the dimension.
    * **`*args:`** is the `tuple` for upper and lower bound of para_var (if provided by user).
 
-**pseudocode**
+**pseudocode (Adhoc Implementation and have to do more work after discussion)**
 
 ```
 Step 1). #Check for conditions whether:
@@ -432,15 +432,17 @@ Step 5). if args:
 
 ## Surface Integration
 
-In this subpart, I would work on the surface integrations using the 2-form differential expressions. After having discussions with Kalevi Suominen, I realized that surface integation when considered beyond 3- dimensions would not represent the curl given by the the pair of vectors/basis . Therefore I have kept Surface integration limited to 3-D (unlike Line integration). In addition to this, the proposed `Surface Integration` function would allow both scalar and vector fields for integration.
+In this subpart, I would work on the surface integrations using the 2-form differential expressions. After having discussions with **Kalevi Suominen**, I realized that surface integration when considered beyond 3- dimensions would not represent the curl given by the pair of vectors/basis. 
 
-* **`Vector Surface Integration:`**  Let D be a bounded connected region in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^2) & let ![](https://latex.codecogs.com/gif.latex?\large&space;X:D\rightarrow&space;\mathbb{R}^3) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;=&space;F_{1}dy\wedge&space;dz&space;&plus;&space;F_{2}dz\wedge&space;dx&space;&plus;&space;F_{3}dx\wedge&space;dy) where ![](https://latex.codecogs.com/gif.latex?\large&space;F&space;=&space;F_{1}i&space;&plus;&space;F_{2}j&space;&plus;&space;F_{3}k). Then **Vector surface integration is given by**
+But, still, I have provided a solution for getting the surface integration for `n-dimensions` **for scalar as well as vector fields**.
 
-![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;\omega&space;_{s,t}&space;(T_{s},T_{t})&space;ds&space;dt)  where s & t are parametrized variables.
-
-* **`Scalar Surface Integration`** For this type of integration we have a scalar Field in terms of variables (x,y,z) then ** Scalar surface integration is given by **
+* **`Scalar Surface Integration`** For this type of integration we have a scalar Field in terms of variables in n-dimensions namely {x_1 , x_2, .... , x_n} then ** Scalar surface integration is given by **
 
 ![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;F(x(s,t))*\left&space;\|&space;N(s,t)&space;\right&space;\|dsdt) where **x(t)** represents the parametrized path in terms of parametrized variables , **N** represents the normal.
+
+* **`Vector Surface Integration:`**  Let D be a bounded connected region in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n-1}) & let ![](https://latex.codecogs.com/gif.latex?\large&space;X:D\rightarrow&space;\mathbb{R}^n) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;=&space;F_{1}dx_{1}\wedge&space;dx_{2}&space;&plus;&space;F_{2}dx_{2}\wedge&space;dx_{3}&space;&plus;&space;...&space;&plus;&space;F_{n-1}dx_{n-1}\wedge&space;dx_{n}&space;&plus;&space;F_{n}dx_{n}\wedge&space;dx_{1}) where **`F`**. Then **Vector surface integration is given by**
+
+![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;\omega&space;_{s,t}&space;(T_{s},T_{t})&space;ds&space;dt)  where s & t are parametrized variables.
 
 Example of different types of fields
 ```
@@ -454,17 +456,19 @@ where R = CoordSysCartesian('R') (according to sympy conventions)
 
 * The **`surface_integral`** function would be defined as:
 
-`def surface_integral(field , para_path , para_var, str_type, *args):`
+`def surface_integral(field , omega, dim, para_path , para_var, str_type, *args):`
 
 **Here**
 
-   * **`field`** is the field in and represented as a tuple (if `str_type=='vector') else it is an expression.
+   * **`field`** is the field and represented as a tuple.
+   * **`omega`** it is the `2-form` expression in `n-dimension` (given as tuple of tuple).
+   * **`dim`** represents the dimension (integer).
    * **`para_path`** is the path defined in terms of `para_var` and represented as a tuple.
-   * **`para_var`** representes the variable for parametrization and represented as tuple.
+   * **`para_var`** represents the variable for parametrization and represented as tuple.
    * **`str_type`** represents whether the intergration is `scalar` or `vector`.
-   * **`*args`** it is a `tuple of tuples` which represent the lower and upper bounds for `para_var`.
+   * **`*args`** it is a `tuple of tuples` which represent the lower and upper bounds for `para_var` (Optional can be provided by user).
 
-**pseudocode**
+**pseudocode (Adhoc Implementation and have to do more work after discussion)**
 ```
 Step 1). Check for conditions whether: 1. the inputs are in required forms.
 
@@ -472,28 +476,7 @@ Step 2). for var in para_var:
            for element in para_path:
                diff_path.append(diff(element, var))
 
-Step 3.1). if str_type=='vector':
-             if not type(field)==tuple or len(tup)!=3:
-                Raise error
-             else:
-                new_expr = S.Zero
-                for element in diff_path.append:
-                    substitute the values in variables according to para_path
-                for element in field:
-                    substitute the values in variables according to para_path
-              
-                new_expr = field[0]*(diff_path[1]*diff_path[5]-diff_path[2]*diff_path[4]) + 
-                           field[1]*(diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5]) + 
-                           field[2]*(diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])
-
-                if args:   #Means if the bounds are given then do definite surface integration
-                   result = integrate(integrate(new_expr , (para_var[0] , args[0][0], args[0][1])),(para_var[1], args[1][0], args[1][1]))
-
-                else:
-                  result = integrate(integrate(new_expr , para_var[0]),para_var[1])
-
-
-Step 3.2). if str_type=='scalar':
+Step 3.1). if str_type=='scalar':
               if isinstance(field,vector):
                   Raise error
             
@@ -501,35 +484,69 @@ Step 3.2). if str_type=='scalar':
                   new_expr = S.Zero
                   for element in diff_path.append:
                      substitute the values in variables according to para_path
-                  field = field.subs(x,'expression acc. to para_path')
-                  field = field.subs(y,'expression acc. to para_path')
-                  field = field.subs(z,'expression acc. to para_path')
-
-                  normal_mod = sqrt((diff_path[1]*diff_path[5]-diff_path[2]*diff_path[4])**2 + 
-                                    (diff_path[2]*diff_path[3]-diff_path[0]*diff_path[5])**2 +
-                                    (diff_path[0]*diff_path[4]-diff_path[1]*diff_path[3])**2)
-
-                  new_expr = new_expr + field*normal_mod
+                  i = 1
+                  j = 0
+                  while j<=len(field):
+                    while i<=n:
+                         field[j] = field[j].subs(x_i,'expression acc. to para_path') #substituting value of each variable according to para_path in jth scalar field.
+                         i = i+1
+                    j = j+1
+                  
+                  i = 1
+                  j = 0
+                  while j<=len(field):         #For creating the final expression which is to be integrated
+                      expr = expr + field[j]*det[diff(Ts, omega[j][0]) diff(Tt, omega[j][0])]  #I have simplified this
+                                                [diff(Ts, omega[j][1]) diff(Tt, omega[j][1])]
+                      j = j+1 
                   if args:   #Means if the bounds are given then do definite surface integration
                     result = integrate(integrate(new_expr , (para_var[0] , lower_b_1 , upper_b_1)),(para_var[1], lower_b_2, upper_b_2))
 
                   else:
                     result = integrate(integrate(new_expr , para_var[0]),para_var[1])
 
-Step 4).  return value
+
+Step 3.2). if str_type=='vector':
+             if not type(field)==tuple:
+                Raise error
+             else:
+                new_expr = S.Zero
+                for element in diff_path.append:
+                    substitute the values in variables according to para_path
+                i = 1
+                j = 0
+                while j<=len(field):
+                    while i<=n:
+                         field[j] = field[j].subs(x_i,'expression acc. to para_path') #substituting value of each variable according to para_path in jth scalar field.
+                         i = i+1
+                    j = j+1
+                j = 0
+                while j<=len(field):         #For creating the final expression which is to be integrated
+                      expr = expr + field[j].dot(det[diff(Ts, omega[j][0]) diff(Tt, omega[j][0])])  #I have simplified this and taken dot product
+                                                    [diff(Ts, omega[j][1]) diff(Tt, omega[j][1])]
+                      j = j+1 
+                
+                if args:   #Means if the bounds are given then do definite surface integration
+                   result = integrate(integrate(new_expr , (para_var[0] , args[0][0], args[0][1])),(para_var[1], args[1][0], args[1][1]))
+
+                else:
+                  result = integrate(integrate(new_expr , para_var[0]),para_var[1])
+
+
+
+Step 4).  return result
 
 ``` 
 
 **Working Example**
 ```
-#For Scalar surface integral (Assumming x_1,x_2,x_3,s,t,a defined as symbol)
+#For Scalar surface integral in 4 dimension (Assumming x_1, x_2, x_3, x_4, s, t, defined as symbol)
 
->>>surface_integral(x_3**3 , (a*cos(s)*sin(t),a*sin(s)*sin(t),a*cos(t)), (s,t), 'scalar', ((0,2*pi),(0,pi)))
-0
+>>>surface_integral((x_2, -x_4) , ((x_1, x_3), (x_3, x_4)), 4, (s, s-t, 3-s+t*s, -3*t), (s,t), 'scalar', ((-sqrt(1-s**2), sqrt(1-s**2)), (-1,1)))
+-2*pi
 
 #For Vector surface integral
 
->>>surface_integral((x_1*e_1, x_2*e_2, x_3*e_3-2*x_2*e_3) ,(s*cos(t), s*sin(t), t) , (s, t), 'vector', ((0, 1), (0, 2*pi))
+>>>surface_integral((x_1*e_1, x_2*e_2, x_3*e_3-2*x_2*e_3) , ((x_1, x_2), (x_2, x_3), (x_3, x_1)), 3, (s*cos(t), s*sin(t), t) , (s, t), 'vector', ((0, 1), (0, 2*pi))
 pi**2
 ```
 *** 
@@ -558,7 +575,7 @@ Similar to my other modules this would also take vectors from the **`new vector 
    * **`para_var:`** represents the variables used for parametrization provided as `tuple of length=2`.
    * **`*args:`** If the lower and upper bounds are given for para_var tuple. Would be given as Tuple.
 
-**pseudocode**
+**pseudocode (Adhoc Implementation and have to do more work after discussion)**
 ```
 
 Step 1). if len(para_var)!=2 or len(para_path)!=3 or len(var)!=3 or type(omega)!='tuple':
@@ -603,9 +620,9 @@ Step 5). Return Result
 ***
 ## Line integration in 3-D
 
-In this submodule, I would be implementing line integration for the existing Co-ordinate & Vector system in Sympy. I have done this because most of the user would require to work in 3 dimensions and thus it would be tedious for the user to first define vector through the new proposed class and then perform line integration through the generalized line integration proposed before (n dimensional).I plan to further subdivide line integration into two parts:
-* Scalar Line Integration.
-* Vector Line Integration.
+In this submodule, I would be implementing line integration for the existing Co-ordinate & Vector system in Sympy. **I have done this because** most of the user would require to work in 3 dimensions and thus it would be tedious for the user to first define vector through the **new proposed class** and then perform line integration through the generalized n-dimensionsl) line integration.I plan to further subdivide line integration into two parts:
+* **Scalar Line Integration.**
+* **Vector Line Integration.**
   
 I have done this because of the different field inputs as well as different orientation properties of the both integrations. 
 ```
@@ -631,7 +648,7 @@ def line_integral_3d(field , para_path , para_var, str_type, *args):
 * **`str_type:`** String which defines the type (i.e either 'scalar' or 'vector').
 * **`*args:`** Represents the upper and lower bounds of `para_var` (if provided by the user).
 
-**pseudocode**
+**pseudocode (Adhoc Implementation and have to do more work after discussion)**
 ```
 if not type(para_path)==tuple or not len(para_path)==3: 
   raise error
@@ -745,10 +762,11 @@ During this period I would be able to devote **`6-7 Hours Daily`** which fulfill
 # References
 ***
 
-* [Research Paper on Vector Integration](https://arxiv.org/abs/math/9807024).
-* [Book on vector calculus](http://www.ime.unicamp.br/~marcio/ps2009/spivak).
+* [Research Paper on The Fundamental Theorem of Geometric Calculus](https://arxiv.org/abs/math/9807024).
+* [Calculus on Manifolds by Michael Spivak](http://www.ime.unicamp.br/~marcio/ps2009/spivak).
 * Vector Calculus by Susan Jane Colley.
 * [Surface Integral Wikipedia](https://en.wikipedia.org/wiki/Surface_integral)
 * [Stokes Theorem](https://en.wikipedia.org/wiki/Stokes%27_theorem)
 * [GSoC 2013 PR](https://github.com/sympy/sympy/pull/2208/files)
+* [Paper on Differential Forms](https://www.rose-hulman.edu/~bryan/lottamath/difform.pdf)
     
