@@ -419,7 +419,7 @@ I want to build robust algorithms and methods which would not only produce corre
 
 == Community Bonding (May 4 - May 30) ==
 
-My main aim would be to get comfortable with the source code of <code>ode.py</code> [[here|https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py]]. 
+My semester would end by the end of April so I would be able to completely devote myself to the project since I would be available from Day 1 (May 4) .My main aim would be to get comfortable with the source code of <code>ode.py</code> [[here|https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py]] and brush up my Python coding skills. 
 The most challenging and interesting part of my project would be '''Solving Differential Equations in Terms of Bessel Functions''' and hence I would read as much theory on Bessel Functions and Singularities in Differential Equations followed by the theory required for '''Implementation of Lie Groups for Second Order ODE''' which includes study of Differential Variants and the Integration techniques I plan to implement.
 Since I have covered some of the above mentioned topics during my previous semesters, I will try to get started with the coding part to get a head start.
 
