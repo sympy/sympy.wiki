@@ -10,8 +10,9 @@
   ###  Abstract  
  Sympy a computer algebra system written in python has utility.codegen as it's submodule; which generates equivalent  
 routines in supported languages from a given Sympy expression. My proposal aims to increase the list of supported   languages in utility.codegen module and to do some changes in previously existing code base in codegen.py which will   increase the efficiency of routine generated in C .
-  ##  Idea and Implementation
-  *  ###  Generating Javascript equivalent routine from given sympy expression     
+  ##  Deliverables  
+For my project I plan on implementing the following:
+  *  Generating Javascript equivalent routine from given sympy expression    
 ```
       >>>[(js_name,js_code)]=codegen(("test",x**y),"Js",empty=False)
       function test(x,y)
@@ -20,29 +21,14 @@ routines in supported languages from a given Sympy expression. My proposal aims 
             return test_result;
       }
 ```  
-  
-**Implementation**  
-Implementing this is going to take comparatively less time because Javascript code printer is already implemented in `printing` module, so I just have to add a class inside `codegen.py` and then add methods inside it to print  
-TODOs: 
-- [ ] function name
-- [ ] function opening and closing
-- [ ] a call to `jscode` of printing module  
-Here I won't have to define functions like `get_header()`,`get_prototype()` etc. as java script doesn't have one.
-* ##  Generating equivalent LISP routine from given Sympy expression 
+As this is not implemented in `codegen` module I would like to implement this.  
+* Generating equivalent LISP routine from given Sympy expression  
 This involves Solving issue https://github.com/sympy/sympy/issues/11495  
-   
-**Implementation**  
-Implementing this will take comparatively more time as I am new to this language.  
-TODOs:
-- [ ] adding a module `lispcode.py` inside printing module.  
-  - [ ] converting Sympy expression which are infix by default to prefix expression  
-  - [ ] adding a `LISPfunctions.py` inside `codegen` module to print corresponding implementation in LISP  
-  - [ ] a dictionary showing mapping of sympy known functions to corresponding LISP functions  
-  - [ ] adding a class `LISPCodePrinter` and adding LISP function ,loop and Macro printing methods inside it.  
-  - [ ] defining a function `lispcode` as API for users to pass arguments to the LISP code module and get the code.
-- [ ] adding a class `lispcodegenerator` inside `codegen.py`.  
-- [ ] overriding `routine` function inside `Codegen` class as it supports multiple return variables.
-- [ ] adding methods inside `lispcodegenerator` class to print function ending, closing and call to `lispcode` printer  
+i.e it should be able to generate 
+```
+>>>[(lisp_name,lisp_code)]=codegen(("test",x**2),"lisp",empty=False)
+      (defun test (x) (* x x))
+```
 * ###  Enhancing generated C code  
  1. Involves solving issue https://github.com/sympy/sympy/issues/12453  
   TODOs are mentioned in issue after discussion.
@@ -57,7 +43,8 @@ an upper hand and I think it would be pretty cool and impressive to generate suc
 C routines printed in `codegen` from sympy expressions involving symbols in complex domain has not been implemented and 
 data type double is printed for all; even when a variable can work with int data type which takes less memory in compairison to double. I think adding datatypes specific to symbols will take less memory and will be efficient.
 
-# Me the programmer
+# How do I fit in  
+ ## **Me as the programmer**
   * **Platform and Editor**  
       I work on windows platform and prefer IDLE(Python GUI) as primary editor for python and sometimes Sublimetext3.
  I prefer IDLE because it gives python type look and I prefer it over other interpreters because it's light and doesn't
