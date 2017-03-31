@@ -248,7 +248,7 @@ This would ensure that each module gets proper time and more time is spent on im
 
 ## Class for Handling Higher Dimension Vectors
 
-In this proposed subpart I would work on **definition and usage of higher dimension vector** `(Dimension > 3)`. The idea here is to introduce a class structure which would be responsible for holding the coordinates of the vector and using them for various methods related to vectors.
+In this proposed subpart I would work on **definition and usage of higher dimension vector** `(Dimension > 3)`. The idea here is to introduce a class structure which would be responsible for holding the coordinates of the vector (**`in n-dimensions where n is a positive integer`**) and using them for various methods related to vectors.
 
 ### **Note:**
 
