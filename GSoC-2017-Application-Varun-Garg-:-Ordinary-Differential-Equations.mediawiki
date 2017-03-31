@@ -161,8 +161,7 @@ followed by the integration of the ODE by either :
 
 
 
-'''• Solving Differential Equations in Terms of Bessel Functions'''
-
+'''• Solving Differential Equations in Terms of Bessel Functions'''<br /><br />
 
 
 Before going towards the implementation part, I would like to put forward some definitions( general and basic definitions have been skipped but could be read from the reference source mentioned ) and theorems necessary for better understanding of the topic.
@@ -242,7 +241,7 @@ Test of separability would be done by following the mentioned steps:
 * The equation is separable if and only if <code>f(x, y) = φ(x)ψ(y)</code>.<br /><br />
 
 
-'''• Implementation of Lie Groups for Second Order ODE'''
+'''• Implementation of Lie Groups for Second Order ODE'''<br /><br />
 
 
 We want a particular solution to the Eq.(2) mentioned in the Theory. Consider for example :
@@ -362,7 +361,7 @@ The Algorithm will follow the mentioned steps :
 '''F.''' For each pair <code>(ν,f) ∈ N×F</code>we can compute an operator <code>M = M(ν, f)</code> suxh that <code>LB−−>(f)C M </code>
 
 
-'''G.''' For each <code>M<code> we can decide whether </code>M −−>EG Lin</code> and compute the transformations.
+'''G.''' For each <code>M</code> we can decide whether <code>M −−>EG Lin</code> and compute the transformations.
 
 Equivalent Algorithm used in Maple :
 ```
