@@ -214,10 +214,10 @@ Implement a <code>partition()</code> function which can partition an expression(
 Example:
 ``` python
 pattern = a + b*cos(x)
-expr = d*cos(x)
+expr = c + d*cos(x)
 
 partition(pattern) = {'Mul' : [b*cos(x)], 'constant' : [a]}
-partition(expr) = {'Mul' : [d*cos(x)]}
+partition(expr) = {'Mul' : [d*cos(x)], 'constant' : [c]}
 
 for key in partition(pattern).keys(): # Match leaves having same head except for ‘constant’ terms
 	match(partition(pattern)[key], partition(expr)[key])
