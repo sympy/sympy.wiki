@@ -36,7 +36,7 @@ By now, I have used quite a few computer algebra systems including GAP, Axiom, M
 
 My proposal is to improve the Symbolic integrator of SymPy.
 
-SymPy's current integrator module does a pretty good job in computing whatever is thrown at it. The main algorithm used in SymPy for symbolic integration is the Risch algorithm, though there are others as well like Risch-Norman algorithm, table look up. The aim of my project is to complete the transcendental function integration of Risch algorithm that includes completing Chetna's work done in GSoC 2013 on transcendental functions integration [1], tying the loose end of previous year's GSoC. [[Mention about other work that remains to be done]] and making a start in the implementation of integration of purely algebraic functions.
+SymPy's current integrator module does a pretty good job in computing whatever is thrown at it. The main algorithm used in SymPy for symbolic integration is the Risch algorithm, though there are others as well like Risch-Norman algorithm, table look up. The aim of my project is to complete the transcendental function integration of Risch algorithm that includes completing Chetna's work done in GSoC 2013 on transcendental functions integration [1], tying the loose end of previous year's GSoC and completing the purely algebraic function integration.
 
 
 == Implementation Details ==
@@ -135,7 +135,7 @@ Considering my last year's experience with GSoC, we didn't followed much accordi
 
 === Week 5 to 13 ===
 
-* Algebraic function integration.
+* Purely algebraic function integration.
 
 * Complete the 
 
