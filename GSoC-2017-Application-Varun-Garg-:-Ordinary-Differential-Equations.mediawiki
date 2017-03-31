@@ -1,0 +1,438 @@
+= About Me =
+
+== Name and Contact Info ==
+
+Name: Varun Garg
+
+University: [https://www.iitp.ac.in/ Indian Institute of Technology, Patna]
+
+Major: Computer Science and Engineering
+
+email: varun.garg03@gmail.com
+
+github username: [https://github.com/mamakancha mamakancha]
+
+Blog: https://mamakancha.github.io
+
+Time Zone: IST (UTC +5:30)
+
+
+== Personal Background and Experience ==
+
+Hi, I am a second year undergraduate student pursuing Bachelor of Technology in Computer Science and Engineering at Indian Institute of Technology, Patna. I wrote my first <code>Hello World</code> program about two years ago and have been intrigued by the beauty of Computer Programs ever since. I am quite efficient in C, C++ and Python. I also did an Internship at Indian Institute of Technology, Ropar during Summer'16 which shows my interest as a developer and researcher. You can find my Internship Report [[here|https://drive.google.com/open?id=0Bw_Wc5HDlqHCaDZ6SlVQV2RSR1k]]. I have also worked with the NetworkX library of Python.I learnt Python from the book : Beginning Python from Novice to Professional by Magnus Lie Hetland. I have also done various courses from [[Coursera|https://coursera.org]] in Python:
+*[[Programming for Everybody (Python)|https://www.coursera.org/learn/python]]
+*[[An Introduction to Interactive Programming in Python (Part 1)|https://www.coursera.org/learn/interactive-python-1 ]]
+*[[An Introduction to Interactive Programming in Python (Part 2)|https://www.coursera.org/learn/interactive-python-2 ]]
+
+As a part of my current semester project I am working on a Library Faculty Management System for my college campus which would allow students to book their seats in Library and also allow the students to book an appointment with the Faculty. The proposal of this project which has been accepted can be found [[here| https://drive.google.com/open?id=0Bw_Wc5HDlqHCcER2cTZ0dzNNZzA ]]. Currently I am proficient in HTML, CSS, Bootstrap, Django and will be well equipped with JavaScript and JQuery by the end of April'17.
+
+I came across SymPy somwhere around December'16 and have been using it consistently.Sympy was my first open source project I started contributing to. The thing I like most about SymPy is that it can give equal competition to commercial sites like [[Wolfram|https://www.wolframalpha.com/]] in the near future. And what's cheaper than free? See [[SymPy vs. Mathematica|https://github.com/sympy/sympy/wiki/SymPy-vs.-Mathematica]]. Being an active user I also feel obliged to contribute something in return and have been submitting my patches to SymPy every now and then.I have avoided using any softwares/applications to contribute, instead I prefer using Git only and after contributions to SymPy I have also become very familiar with Git and GitHub.
+
+
+
+== Platform Details ==
+
+OS : Ubuntu 16.04
+
+Hardware Configuration : i5 4210U/ 4GB
+
+Editor : SublimeText 3 
+
+= Contributions to SymPy =
+
+It took me some time to get acquainted to GitHub. For example I started with the Issues for which Pull Requests were already submitted like [[this|https://github.com/sympy/sympy/issues/11927#issuecomment-266403649]]. However, due to the friendly environment created by the people here, I was never demovtivated. Following is the list of contribution to Sympy in forms of '''Patches''' and '''Issues''' in chronological order.
+
+== Patches ==
+* ('''Merged''') <code>Unicode issue with sympy.stats.FiniteRV</code>[https://github.com/sympy/sympy/pull/11943 #11943]
+
+* ('''Unmerged''') <code>[WIP] expand_mul() : fixed the crash for nilpotent terms</code>[https://github.com/sympy/sympy/pull/11996 #11996]
+
+* ('''Closed''') <code>Corrected the typo error in line 106 of the file mathml.py</code>[https://github.com/sympy/sympy/pull/11987 #11987]
+
+* ('''Unmerged''') <code>The file AUTHORS has been updated.</code>[https://github.com/sympy/sympy/pull/12331 #12331]
+
+* ('''Merged''') <code>Typos in the files in /examples/intermediate have been fixed.</code>[https://github.com/sympy/sympy/pull/12333 #12333]
+
+* ('''Closed''') <code>A few comments have been added to all.py</code>[https://github.com/sympy/sympy/pull/12344 #12344]
+
+* ('''Merged''') <code>Edited the link provided in coupled_cluster.py</code>[https://github.com/sympy/sympy/pull/12343 #12343]
+
+* ('''Merged''') <code>More test cases have been added in `test_clebsch_gordan.py`</code>[https://github.com/sympy/sympy/pull/12368 #12368]
+
+* ('''Unmerged''') <code>Use of `spherical_jn` introduced</code>[https://github.com/sympy/sympy/pull/12377 #12377]
+
+* ('''Unmerged''') <code>Result in doctest for `ellipse.normal_lines.py` corrected</code>[https://github.com/sympy/sympy/pull/12378 #12378]
+
+* ('''Closed''') <code>Travis to use the old version of theano</code>[https://github.com/sympy/sympy/pull/12403 #12403]
+
+* ('''Merged''') <code>More test cases have been added in `test_clebsch_gordan.py`</code>[https://github.com/sympy/sympy/pull/12368 #12368]
+
+* ('''Unmerged''') <code>Typos fixed and link updated in `mathml.py`</code>[https://github.com/sympy/sympy/pull/12401 #12401]
+
+* ('''Unmerged''') <code>IndexError fixed for sqrtdenest.</code>[https://github.com/sympy/sympy/pull/12431 #12431]
+
+* ('''Unmerged''') <code>Guard against recursion error in _can_print_latex</code>[https://github.com/sympy/sympy/pull/12445 #12445]
+
+== Issues ==
+* ('''Closed''') <code>subs() not working properly</code>[https://github.com/sympy/sympy/issues/12302 #12302]
+
+* ('''Closed''') <code>Problem updating AUTHORS</code>[https://github.com/sympy/sympy/issues/12318 #12318]
+
+* ('''Closed''') <code>IndexedBase function limited for diagonalizable matrices</code>[https://github.com/sympy/sympy/issues/12266 #12266]
+
+* ('''Open''') <code>The list of examples is not exhaustive.</code>[https://github.com/sympy/sympy/issues/12341 #12341]
+
+
+= Project Idea =
+
+== Inspiration ==
+I have always been in love in Mathematics. In my free time, I also try to get hold of the books like ''' The Joy of X''' by Steven Strogatz. My interest in Differential Equations developed during the course Mathematics-II in my second semester. The book I followed was '''S. L. Ross, Differential Equations, 3rd Edition'''. I am also inspired by the fact that the last GSoC project on ODE was in 2013 by Manoj Kumar and the idea for further improvement has been lingering since 2014. I would thus like to take this platform as an opportunity to contribute to SymPy on the project of Ordinary Differential Equations.
+
+== Abstract ==
+
+Aaron Meurer started the work on ODE Solver as his GSoC project in 2009. More work on ODE was done by Manoj Kumar during GSoC project in 2013 which also included. :
+
+My project proposal would be dealing with the implementation of the follwing features.
+
+'''• Separation ansatz'''
+
+People often fail to recognize a “hidden” separable equation such as for example the given by 
+<code>(cos(x + y) + cos(x - y))⋅ℯ^(x^2 + y^2)</code>
+An alternative approach which is completely elementary and provides a necessary and sufficient condition for separability, as well as simple formulas for the explicit factors of <code>f(x, y).</code> given by "D. Scott, When is an ordinary differential equation separable?, Amer. Math. Monthly 92 (1985), pp. 422–423)" can be applied here. <br /><br />
+
+'''• Implementation of Lie Groups for Second Order ODE'''
+
+At present, first order ODE can be solved using Lie Groups ( This was implemented by Manoj Kumar) and this is not supported for second order ODE. However, using almost  the same tricks as done for first order ODE, second order ODE could be solved using Lie Groups. <br /><br />
+
+
+
+'''• Solving Differential Equations in Terms of Bessel Functions'''
+
+No work has been done uptill now regarding this topic in ODE in Sympy hence making it an interesting and challenging topic to be worked upon.For differential operators of order 2, I would like to work on a new method that combines generalized exponents to find those solutions that can be represented in terms of Bessel functions.
+
+
+== Theory ==
+
+'''• Separation ansatz'''
+
+A first order differential equation
+<code>dy/dx = f(x, y)</code> is called separable if the right-hand side can be factorized as <code>f(x, y) = φ(x)ψ(y)</code>. When the nonlinearity <code>f(x, y)</code> is not explicitly factorized, it becomes hard to verify if <code>dy/dx = f(x, y)</code> is separable or not.
+Contrary to the exact equations for which the criterium of exactness is standard, the following test for separability due is much less known :
+Let <code>D</code>  be domain of <code>function f</code>
+<code>f(x, y) = φ(x)ψ(y)</code>
+for all <code>(x, y) ∈ D</code> if and only if
+<code>f(x0, y0)f(x, y) = f(x, b)f(x0, y0)</code> for all <code>(x0, y0), (x, y) ∈ D</code><br /><br />
+
+
+
+
+'''• Implementation of Lie Groups for Second Order ODE'''
+
+We can summarize the computational task of using Symmetry Methods for solving a given 2nd order ODE, say
+
+'''Eq.(1)'''
+
+<code>d^2(y)/dx^2 = φ(x,y,dy/dx)</code>
+
+as the finding of the infinitesimal of a one-parameter Lie group which will leave the above equation '''Invariant''' ,i.e. a pair of functions 
+
+<code>{ξ(y, x, y1), η(y, x, y1)}</code> satisfying :
+
+
+'''Eq.(2)'''
+
+```
+(2*y1*(∂^2η/(∂y*∂y1)) + 2*(∂^2η/(∂x*∂y1)) - 3*y1*(∂ξ/∂y) - 2*(∂ξ/∂x) - 2*y1*(∂^2ξ/(∂x*∂y1)) + (∂η/∂y) - 2*y1^2*(∂^2ξ/(∂y*∂y1)))φ 
+
++ (-y1*(∂η/∂y) + y1^2*(∂ξ/∂y) + y1(∂ξ/∂x) - (∂η/∂x))*(∂φ/∂y1) + (∂^2η/∂x^2) + (∂^2η/∂y^2)*y1^2
+
++ ( y1(∂η/∂y1) + y1^2*(∂ξ/∂y1) - η )*(∂φ/∂y) + ( (∂^2η/∂y1^2) - y1(∂^2ξ/∂y1^2) - 2(∂ξ/∂y1) )*φ^2 
+
++ ( (∂η/∂y1) - y1(∂ξ/∂y1) -ξ )*(∂φ/∂x) - (∂^2ξ/∂y^2)*y1^3 - 2*(∂^2ξ/(∂y*∂x))*y1^2 + 2(∂^2η/∂y*∂x)y1 - y1(∂^2ξ/∂x^2) = 0
+```
+
+where <code>y1= dy/dx</code> 
+
+
+followed by the integration of the ODE by either :
+* determining the differential invariants of order 0 and 1 of the symmetry group
+* determining first integrals <code> ψ(x, y, y1) = ψ0 (from the knowledge of ξ and η)</code>
+* determining the canonical coordinates, say <code>{r, s(r)}</code> of the associated Lie group.
+
+
+
+'''• Solving Differential Equations in Terms of Bessel Functions'''
+
+
+
+Before going towards the implementation part, I would like to put forward some definitions( general and basic definitions have been skipped but could be read from the reference source mentioned ) and theorems necessary for better understanding of the topic.
+
+'''Definition 1:''' Let <code>K</code> be a differential field with derivation <code>∂</code>,then
+
+```                      
+   __n__
+   \   `
+L=  )    (ai)*∂^i , ai ∈ K
+   /____,
+   i = 0
+```
+is called "differential operator". The coefficient <code>an != 0</code> and <code>n</code> is the degree of <code>L</code>, denoted by <code>deg(L).</code>. The set of differential operators with coefficients in <code>K</code>, denoted by <code>K[∂]</code>, is a ring. By the solutions of L we mean the solutions of the homogeneous linear differential equation <code>Ly = 0.</code> They are denoted by <code>V(L)</code>.<br /><br />
+
+
+
+'''Definition 2:''' A point <code>p</code> is called a "singular point" of the operator <code>L ∈ K[∂]</code> if <code>p</code> is a zero of the leading coefficient of <code>L</code> or if <code>p</code> is a pole of one of the other coefficients. All other points are called regular.
+
+'''Definition 3:''' The solutions V(LB1) of the operator <code>LB1 := (x^2)*(∂^2) + x*∂ + (x^2 - ν^2)</code> 
+with the constant parameter <code>ν ∈ C</code> are called "Bessel functions". The two linearly independent solutions
+```
+        __n__
+        \   `      (-1)^k 
+Jν(x) =  )    _______________  * (x/2)^(2k+v) and
+        /____, k! * Γ (ν +k +1)
+        i = 0
+
+
+Yν(x) =  Jν(x) * cos(νπ) −  J−ν(x) /(sin(νπ))
+```
+
+generate <code>V(LB1)</code> and they are called "Bessel functions" of first and second kind respectively.
+
+
+'''Definition 4:''' A "transformation" between two differential operators <code>L1,L2 ∈ K[∂ ]</code> is a map from the solution space <code>V(L1)</code> onto the solution space <code>V(L2)</code>.  Let <code>L1 ∈ K[∂]</code> be a differential operator of degree two. We define for <code>y = y(x) ∈ V(L1)</code> the following transformations:
+```
+1. change of variables: y(x) → y(f), f ∈ K,
+2. exp-product: y → exp(Rr)y,r ∈ K, and
+3. gauge transformation: y → r0*y + r1*(dy/dx),r0,r1 ∈ K.
+```
+For the resulting operator <code>L2 ∈ K[∂]</code> we write<br />
+
+<code>L1 −−>((f)C L2, L1 −−>(r)E L2, and  L1 −−>(r0,r1)G L2</code>, respectively. Furthermore, we write <code>L1 −−></code> L2 if there exists a sequence of those transformations which transforms <code>L1</code> into <code>L2.</code>
+The relation <code>−−> EG</code> on two differential operators <code>L1,L2 ∈ K[∂]</code> is
+defined by <code>L1 −−>EG L2 ⇔ ∃M ∈ K[∂] : L1 −−>E M −−>G L2.</code>
+
+'''Theorem:''' Let <code>L1,L2 ∈ K[∂]</code> such that <code>L1 −−> L2.</code> Then there exists an operator <code>M ∈ K[∂]</code> such that <code>L1 −−>C M −−>EG L2.</code>
+
+
+'''Definition 5:''' Let <code>L ∈ K[∂]</code> be a differential operator, let <code>p</code> be any point, and let <code>e1</code> and <code>e2</code> be two generalized exponents of <code>L</code> at <code>p</code>. Then the difference <code>e1 − e2</code> is called an "exponent difference" of <code>L</code> at <code>p.</code>
+If <code>deg(L) = 2</code> there exist just two generalized exponents at each point and we define <code>∆(L, p) := ±(e1 −e2)</code>.
+
+== Implementation ==
+
+'''• Separation ansatz'''
+
+Currently if we run the following code,
+```
+In [1]: from sympy import cos, exp, pprint, classify_ode
+In [2]: from sympy.abc import x
+In [3]: f= Function('f')
+In [4]: exp(x**2+f(x)**2)*(cos(x+f(x))-cos(x-f(x)))
+In [5]: pprint(g)
+                                           2    2   
+                                          x  + f (x)
+Out[5]: (-cos(x - f(x)) + cos(x + f(x)))⋅ℯ          
+In [6]: classify_ode(g)
+Out [6]: ValueError: The function cannot be automatically detected for (-cos(x - f(x)) + cos(x + f(x)))*exp(x**2 + f(x)**2).
+```
+
+However, this error can be rectified if we implement the theory mentioned under '''Separation ansatz''' could be implemented.
+Test of separability would be done by following the mentioned steps:
+
+* Choose any <code>(x0, y0) ∈ D</code> such that <code>f(x0, y0) != 0</code> where D is domain of <code>f</code>.
+* Construct the functions <code>φ(x) = f(x,y0)/f(x0,y0)</code> and <code>ψ(y) = f(x0, y)</code>.
+* The equation is separable if and only if <code>f(x, y) = φ(x)ψ(y)</code>.<br /><br />
+
+
+'''• Implementation of Lie Groups for Second Order ODE'''
+
+
+We want a particular solution to the Eq.(2) mentioned in the Theory. Consider for example :
+
+<code>ODE : d^2y/dx^2 =  ((dy/dx)*x - y )^2/(x^3)</code> 
+
+We can see that this 2nd order ODE is non linear and does not match any particular pattern for which we know how to solve this ODE. However, a polynomial asantz for the infinitesimal made by '''symgen''' routine of Maple
+```
+> symgen(ODE);      # input = ODE, output = pairs of infinitesimals
+[ξ = 0 , η = x], [ξ = x , η = y], [ξ = x2, η = yx].
+```
+
+Passing the ODE directly to '''odsolve''' (of Maple), it will internally call '''symgen''' and use the result above to solve the ODE as follows:
+```
+> odsolve(ODE);
+y = (ln(x) - ln( 1 + xC1) + C2) x.
+```
+
+In Maple, Given a 1st or 2nd order ODE, '''odsolve''''s main goal is to solve it in two steps: first, determine pairs of infinitesimals of 1-parameter symmetry groups which leave the ODE invariant, and then use these infinitesimals to integrate the ODE. My main challenge would be to design a counterpart of '''odsolve''' for SymPy.
+
+For accomplishing the first step,
+We already have <code>sympy.solvers.ode.infinitesimals</code> implemented in SymPy [[here|https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py#L5465]]. I will work on further refining this method and fixing it in case of any type of failures with our input set being second order ODE. 
+We further need to develop a function <code>sympy.solvers.ode.checkinfsol_second </code>
+to check which one satisfies the Eq.(2) as mentioned in Theory.
+
+Now we need to use the infinitesimals to integrate the ODE which is the second and final step to solve second order ODEs. I would primarily work on developing methods for the following three integration techniques for second order ODE:
+
+'''1. Using Differential Invariants''' :
+
+
+Once a pair of infinitesimals for a given 2nd order ODE is found, it is possible to integrate the ODE if one succeeds in using these infinitesimals to find the differential invariants of order 0 and 1 and in solving an intermediate 1st order ODE. However, if the symmetry is of dynamical type i.e depenedent on y1,  the whole scheme will break down since, to reduce the order, the scheme requires that the differential invariants of order n do not depend on derivatives of order higher than n.
+So we stick to the following approach which would work even in case of dynamical symmetry :
+* put the symmetry in the evolutionary form ( The evolutionaryform is givenby <code>[ξ = 0, η = φ(x, y, y1)])</code>;
+* use u = x as the invariant of order 0 and find the invariant of order 1, <code>v =  v(x, y, y1)</code>;
+* construct the invariant of order 2: <code>(dv/du)</code>;
+* change the variables and write the ODE in terms of u, v and dv/du obtaining the expected reduction of order;
+* solve this 1st order ODE, and reintroduce the original variables <code>(x,y, y1)</code>, obtaining another 1st order ODE, which can be integrated straightforwardly since it has the same symmetry of the original 2nd order ODE.
+
+
+
+'''Key Point''':  In this last step is that, when the symmetry is of dynamical type (depends on y1 ), to obtain the symmetry which holds for the 1st order ODE one should replace all occurrences of Yl in the infinitesimals of
+the original ODE by the right-hand side of this 1st order ODE.<br /> <br />
+
+
+'''2. Using first integrals'''
+
+
+Taking into account the way we use "dynamical symmetries" to solve the 1st order ODE obtained in the reduction
+process  as seen above, the extension of this scheme to work with such symmetries was straightforward. Now, it is also possible to tackle a 2nd order ODE from the knowledge of only 1 pair of infinitesimals (either of point or dynamical type), by looking for firstt integrals, exploiting similar ideas as those of the previous
+subsection; that is,
+
+'''(i)''' Put the known symmetry in the evolutionary form.
+
+
+One can then prove that there exists a first integral <code>φ(x, y, y1)</code> which satisfies: 
+
+
+```
+A(φ) = 0
+X(φ) = 0
+```
+where 
+
+```
+A = f -> ∂f/∂x + y1*(∂f/∂y) + φ(x, y, y1)*(∂f/∂y1)
+X = f -> ξ(x, y, y1)*(∂f/∂x) + η(x, y, y1)*(∂f/∂y) + η1(x,y,y1)*(∂/∂y1)
+
+```
+
+
+'''(ii)''' Solve the characteristic strip of X(φ) = 0 to obtain the invariants of order 0 and 1: <code> c0(x, y, y1) and c1(x, y, y1).</code>
+
+Since the symmetry is in evolutionary form, it always happens that <code>c0 = x</code>, and the characteristic strip is reduced to a single 1st order ODE. Now, observing that the solution to <code>X(φ) = 0</code> can always be written as <code>φ(c0, c1).</code><br /><br />
+
+'''(iii)''' Change the variables in <code>A(φ) = 0</code>, from <code>(x, y, y1) to (c0, y, c1).</code>
+
+One can then prove that <code>A(φ) = 0</code> becomes <code>(∂/∂c0 + A(c1)*∂/∂c1)*φ(c0,c1) = 0 </code> that is, a PDE in only two variables. We obtain <code>φ(c0, c1)</code> from here which simultaneously satisfies <br />
+
+```
+A(φ) =0
+X(φ) =0
+
+```
+'''(iv)''' Reintroduce the original variables to obtain <code>φ(x, y, y1)</code>; that is, a 1st order ODE which can be integrated straightforwardly since it already satisfies <code>X(φ) = 0.</code><br /><br />
+
+
+
+
+'''3. Using canonical coordinates''' <br />
+
+
+It is also possible to use a pair of infinitesimals to constructively reduce the order of a 2nd order ODE by
+introducing the canonical variables of the related invariance group. Also, if one knows two or more symmetries
+at once, one can use this information to integrate the ODE in almost only one step . However, in case of dynamical symmetries, it is not much advantageoud if compared to previous two techniques.
+
+
+'''• Solving Differential Equations in Terms of Bessel Functions'''
+
+The idea is to employ an algorithm which expresses the solutions of our ODE with Bessel Functions. I would primarily work on implementing the same.
+
+The input of our algorithm is a differential operator <code>Lin</code> and we want to know whether the solutions can be expressed in terms of Bessel functions. We assume that <code>LB −−> Lin</code> for some transformations. If we find a solution to that problem, then we also find the solution space of <code>Lin</code>
+For a general algorithm, we assume <code>k = C</code>.Let Lin be a differential operator of degree two with coefficients in <code>K = C(x).</code>
+The Algorithm will follow the mentioned steps :
+
+
+'''A.''' We can compute the singularities <code>S</code> of <code>Lin</code> by factoring the leading coefficient of <code>Lin</code> and the denominators of the other coefficients into linear factors.
+
+'''B.''' For each <code>s ∈ S</code> we compute <code>ds = ∆(Lin,s)</code>, isolate exp-apparent points with
+<code>ds ∈ Z</code>, and differ between exp-regular singularities <code>Sreg</code> with <code>ds ∈ C</code> and exp-irregular singularities <code>Sirr</code> with <code>ds ∈ C[ts^-1]\C.</code>
+
+'''C.''' We can use the exponent differences <code>ds</code> for <code>s ∈ Sirr</code> to compute possibilities <code>F</code> for the parameter <code>f</code> up to a constant <code>c ∈ k.</code>
+
+'''D.''' In all cases but the integer case we know at least one zero of <code>f</code> by picking some <code>s0 ∈ Sreg.</code> So we can also compute the missing constant <code>c</code> for each <code>f ∈ F.</code>
+
+'''E.''' The set <code>N</code> is a set of possibilities for <code>ν.</code> When not being in the integer case, this set is finite. But the set might depend on the possibility <code>f ∈ F.</code>
+
+'''F.''' For each pair <code>(ν,f) ∈ N×F</code>we can compute an operator <code>M = M(ν, f)</code> suxh that <code>LB−−>(f)C M </code>
+
+
+'''G.''' For each <code>M<code> we can decide whether </code>M −−>EG Lin</code> and compute the transformations.
+
+Equivalent Algorithn used in Maple :
+```
+Input: An operator Lin ∈ K[∂].
+Output: V(Lin) when it can be represented in terms of Bessel functions and FAIL otherwise.
+1. compute singularities S of Lin and Sreg,Sirr
+2. F = besselSubst(Sirr)
+3. P = {}
+4. for each f ∈ F
+5.    P = P U findBesselνf(f,Sreg)
+6. for each (ν, f) ∈ P
+7.    M = changeOfVar(LB, f)                                
+8.    if ∃r0,r1,r2 ∈ K : M −−>(r0)E M˜ −−>(r1,r2)G Lin for some M˜ ∈ K[∂] then
+9.       return V(Lin)
+10.return FAIL
+```
+
+List of Notations for easy readability:
+```
+−−>          composition of −−> C, −−> E and −−> G 
+ 
+−−>(f)C      change of variables with parameter f 
+ 
+−−>(r)E      exp-product with parameter r 
+
+−−>EG        composition of −−> E and −−> G 
+ 
+−−>(r0,r1)G  gauge transformation with parameters r0 and r1 
+
+∆(L,p)       exponent-difference of L at p
+
+K[∂]         ring of differential operators with coefficients in K
+
+Sirr         set of exp-irregular points
+
+Sreg         set of exp-regular points
+
+V(L)         solution space of an operator L
+```
+The steps A and B are done in line 1, step C is done in line 2, steps D and E are separated in the function <code>findBesselνf</code>, and step F is done in line 7. The first solution to step G in line 8 yields a representation of the solutions of Lin. If at the end no pair <code>(ν, f) ∈ P</code> gave an operator <code>M</code> that was equivalent to <code>Lin</code>, then <code>FAIL</code> is
+returned.
+
+
+Here, my main challenge would be to reproduce the functionality of Maple functions <code>besselSubst, findBesselνf, changeOfVar</code> and a <code>tranform_func</code> (for step 8) and to compute the possibilities <code>(ν, f)</code>
+
+I would also try to introduce the checking of specific cases like <code>Logarithmic Case, Integere Case </code> etc. for which Algorithm could be tweaked to work faster using certain Lemmas and Theorems. If time allows, I would also work on the improvisation of the speed of the above algorithm.
+
+
+
+= Testing =
+
+I want to build robust algorithms and methods which would not only produce correct results but also take into account as many cases as possible hence giving a legit output everytime. For testing, ,many resources can be found on internet from where I could produce my sample tests to check the validity of my code by verifying the outputs from Maple if possible. 
+
+= Proposed Timeline =
+
+==Week 1,2 ==
+==Week 3,4,5,6 ==
+== Week 7,8,9 ==
+
+= How do I fit in? =
+I believe that the idea of Ordinary Differential Equations has been floating since 2014 becuase somewhere or the other, some aspects and many details were missing out. I have done proper study of the above mentioned ideas for my project and mentioned each and every detail required to make this idea implemented as my project. Also due to my prior encounter with ODEs during my second semester and Singularities in third semester, I believe I have an extra edge due to better concepts and understanding. I have also been actively contributing to SymPy and I am quite familiar with the working environment here now thus buying me some extra time to work on proper detailing of my project if I get selected. Also, I would have no ongoing projects during my Summers this year and my semester would be over even before the community bonding period , hence, I would be able to devote myself completely to this project only.
+
+= Post GSoC =
+Being close to my heart, I will always stay a part of SymPy, either as a contributor or maybe a mentor for further GSoCs and keep contributing for years to come. I would always try to keep introducing/adding new functionalities to SymPy for a better experience. Google Summer of Code will prove as a great opportunity for me to be introduced to the open source world and be a part of the community.
+
+= References =
+
+* "A simple method to find out when an ordinary differential equation is separable" by José Ángel Cid
+* "Computer Algebra Solving of First Order ODEs Using Symmetry Methods"(15 pages) by E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota.
+* "Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota
+* "GSoC 2013 Application Manoj Kumar: Improved ODE Solver"
+* "Solving Differential Equations in Terms of Bessel Functions" by  Dr. Wolfram Koepf
+* "Solving Differential Equations in Terms of Bessel Functions" by Ruben Debeerst.
