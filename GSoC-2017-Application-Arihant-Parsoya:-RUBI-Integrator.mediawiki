@@ -123,7 +123,8 @@ Sympy already has two pattern matchers <code>.match()</code> and <code>unify</co
 
 == manualintegrate and Rubi ==
 
-<code>manualintegrate()</code> in SymPy also relies on rule based integration technique. However the number of rules implemented are very less and are implemented in full generality. It also has functionality to return the steps and rules involved in solving the integration.
+<code>manualintegrate()</code> in SymPy also relies on rule based integration technique. However the rules implemented doesn't cover integration of special functions(such as Gamma and Zeta functions). It also has functionality to return the steps and rules involved in solving the integration.
+
 ```python
 >>> print(repr(integral_steps((x**2 + 3)**2 , x)))
 RewriteRule(rewritten=x**4 + 6*x**2 + 9, substep=AddRule(substeps=[PowerRule(base=x, exp=4, context=x**4, symbol=x), ConstantTimesRule(constant=6, other=x**2, substep=PowerRule(base=x, exp=2, context=x**2, symbol=x), context=6*x**2, symbol=x), ConstantRule(constant=9, context=9, symbol=x)], context=x**4 + 6*x**2 + 9, symbol=x), context=(x**2 + 3)**2, symbol=x)
@@ -191,7 +192,7 @@ For example, h[x_ + y_, x_ + z_] could match h[a + b, a + b] with x a, y b, z b 
 Mathematica tries the case x a, y b, z b first, and so uses this match. 
 ```
 
-However, I think their code is very optimised. To intend to implement the pattern matcher specifically for RUBI integration which can be more efficient than a general pattern matcher, I have the following ideas in mind:
+However, I think their code is very optimised. I intend to implement the pattern matcher specifically for RUBI integration which can be more efficient than a general pattern matcher, I have the following ideas in mind:
 
 ''' partition() function '''
 
@@ -318,6 +319,7 @@ def integral_steps(integrand, symbol, **options):
         fallback_rule)(integral)
     return result
 ```
+
 Sometimes we already know the type of expression we are dealing with, in that case, we can pass a <code>exprType</code> argument to the function.
 
 '''Additional Functionality:'''
@@ -362,7 +364,9 @@ def rubi_linear_rational_integrator(a,b,m,x):
             return x**(m+1)/(m+1)*(b**(m))
     ...
 ```
+
 Or, define each rule as individual function:
+
 ``` python
 def rubi_linear_rational_integrator(a,b,m,x):
     if eq(a,0):
@@ -431,14 +435,12 @@ Final output is of the form:
 if (Or(EqQ(n, 0), EqQ(b, 0), EqQ(d, 0))):
     Mul(Pow(Add(a, Mul(b, Sin(Add(c, Mul(d, x))))), n), x)
 else:
-
     if (EqQ(a, 0)):
         IntSin(c, d, b, n, x)
     else:
-
         if (EqQ(n, 1)):
             Add(Mul(a, x), IntSin(c, d, b, n, x))
-        else:
+    ...
 ```
 
 * The parser needs to be improved to define each rule as indivdual function so as to make it compatible with manualintegrate.
