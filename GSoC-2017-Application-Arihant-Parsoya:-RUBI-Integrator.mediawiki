@@ -190,6 +190,7 @@ In such cases, Mathematica just uses the first ordering it finds.
 For example, h[x_ + y_, x_ + z_] could match h[a + b, a + b] with x a, y b, z b or with x b, y a, z a. 
 Mathematica tries the case x a, y b, z b first, and so uses this match. 
 ```
+
 However, I think their code is very optimised. To intend to implement the pattern matcher specifically for RUBI integration which can be more efficient than a general pattern matcher, I have the following ideas in mind:
 
 ''' partition() function '''
@@ -207,7 +208,7 @@ Implement a <code>partition()</code> function which can partition an expression(
 
 ''' match '''
 
-<code>match()</code> function tries to match leaves of <code>pattern</code> to leaves of <code>expr</code> having same head('Mul', 'Trig', etc.). <code>match()</code> terminates when the integration variable(<code>x</code>) of <code>pattern</code> and <code>expr</code> matches as symbols. If a match is not found, it uses backtracking to match another leaf of the node. ''' Note: ''' This pattern matcher can only match linear expressions i.e. the expressions in which no variable(except integration variable)repeats twice. <code>a + b*x</code> is acceptable but <code>a + a*x</code> is not.
+<code>match()</code> function tries to match leaves of <code>pattern</code> to leaves of <code>expr</code> having same head('Mul', 'Trig', etc.). <code>match()</code> terminates when the integration variable(<code>x</code>) of <code>pattern</code> and <code>expr</code> matches as symbols. If a match is not found, it uses backtracking to match another leaf of the node. ''' Note: ''' This pattern matcher can only match linear expressions i.e. the expressions in which no variable(except integration variable) repeats twice. <code>a + b*x</code> is acceptable but <code>a + a*x</code> is not.
 
 Example:
 ``` python
@@ -486,7 +487,7 @@ My vacations will start from 5th May. I will use community bonding period to dis
 
 I have been working with SymPy for around a year now. I have learnt the algorithms manualintegrate uses and how to integrate Rubi integrator with it. I have been doing courses of calculus for more than four years now, which covers most of what is required in this project. I am reading up more about pattern matching and algorithms to get more understanding of the topic and to come up with better ideas on implementation of expressions. I am comfortable in using Mathics and have been reading their code to understand how their pattern matching works.
 
-I have worked out my ideas for subset of rules and implemented them in gists( [[implementation|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]]) to have better understanding of the implementation. I want to use GSoC as a platform to implement my ideas and improve my skills while working closely with SymPy community.
+I have worked out my ideas for subset of rules and implemented them in gists([[implementation|https://gist.github.com/parsoyaarihant/447934dece0b2fba924f5d1e76499c4b]]) to have better understanding of the implementation. I want to use GSoC as a platform to implement my ideas and improve my skills while working closely with SymPy community.
 
 = Notes =
 
