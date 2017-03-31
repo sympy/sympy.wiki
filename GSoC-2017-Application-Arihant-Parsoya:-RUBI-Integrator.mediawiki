@@ -202,7 +202,7 @@ Implement a <code>partition()</code> function which can partition an expression(
 
 ``` python
 >>> partition(a*sqrt(20)*cos(x)*sin(x)*(exp(x) + 10), x)
-{'Trig': [cos(x), sin(x)], 'Add': [exp(x) + 10)], 'constant' : [a*sqrt(20)]}
+{'Trig': [cos(x), sin(x)], 'Add': [exp(x) + 10], 'constant' : [a*sqrt(20)]}
 >>> partition(10 + sin(x)*3 + log(x), x)
 {'Mul': [sin(x) * 3], 'Log': [log(x)], 'constant' : [10]}
 ```
