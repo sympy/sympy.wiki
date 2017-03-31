@@ -80,6 +80,9 @@ That is, *Lamé Parameters* *h1, h2, h3* are defined as :
 Also, the base vectors (which are mutually orthogonal and unit vectors) for this new coordinate system can be defined as :              
 ![Base Vectors](https://image.ibb.co/dW7jgF/Tex2_Img_1490870255.jpg)
 
+Where,         
+![R](https://image.ibb.co/i1EmTv/Code_Cogs_Eqn_1.png[/img)
+
 Now, position vectors and vector fields can be defined in terms of the new base vectors in the new coordinate system.
 
 Expressions for many differential operations in Coordinate systems can be generalised using *Lamé Parameters*.
