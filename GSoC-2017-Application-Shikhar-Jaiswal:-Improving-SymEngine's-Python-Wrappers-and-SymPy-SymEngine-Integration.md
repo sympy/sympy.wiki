@@ -104,6 +104,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 
 ### SymEngine.py
 
+* [Added](https://github.com/symengine/symengine.py/pull/139) `CodeCov` check **(Pending)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/134) `sech`, `csch`, `acsch` and `asech` functions **(Merged)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/133) `DenseMatrix::reshape()` function **(Merged)**
 * [Formatted](https://github.com/symengine/symengine.py/pull/131) `.py` files according to PEP8 **(Merged)** 
@@ -114,6 +115,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 
 ### SymPy
 
+* [Added](https://github.com/sympy/sympy/pull/12450) a bunch of constants to `sympy/physics/units` **(Merged)**
 * [Refactored](https://github.com/sympy/sympy/pull/12291) `printing/pretty/pretty.py` to use `pretty_symbology.py` **(Pending)**
 * [Introduced](https://github.com/sympy/sympy/pull/12231) `physics/constants.py` module and added `Bohr Radius` and `Wein Displacement` constants **(Pending)**
 * [Worked](https://github.com/sympy/sympy/pull/12118) on porting `SymEngine` to `phyics/optics` **(Pending)**
