@@ -306,7 +306,7 @@ def integral_steps(integrand, symbol, **options):
         integrand = integral.integrand
         elif integrand.has(sympy.sin):
             return sympy.functions.elementary.trigonometric.sin
-        elif integrand.has(cos):
+        elif integrand.has(sympy.cos):
             return sympy.functions.elementary.trigonometric.cos
         ...
     result = do_one(
