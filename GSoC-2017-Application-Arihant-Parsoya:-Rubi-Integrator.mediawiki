@@ -205,9 +205,9 @@ Implement a <code>partition()</code> function which can partition an expression(
 {‘Mul’: [sin(x) * 3], ‘Log’: [log(x)], ‘constant’ : [10]}
 ```
 
-''' Match '''
+''' match '''
 
-<code>match()</code> function tries to match leaves of <code>pattern</code> to leaves of <code>expr</code> having same head('Mul', 'Trig', etc.). If a match is not found, it uses backtracking to match another leaf of the node.
+<code>match()</code> function tries to match leaves of <code>pattern</code> to leaves of <code>expr</code> having same head('Mul', 'Trig', etc.). <code>match()</code> terminates when the integration variable(<code>x</code>) of <code>pattern</code> and <code>expr</code> matches as symbols. If a match is not found, it uses backtracking to match another leaf of the node.
 
 Example:
 ``` python
