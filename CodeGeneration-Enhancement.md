@@ -1,3 +1,11 @@
+# Me the person
+ **Name**: Satya Prakash Dwibedi  
+ **Email**: akash581050@gmail.com  
+ **University**: Biju Patnaik University of Technology  
+ **GitHub username**: SatyaPrakashDwibedi  
+ **Phone no.** :- +917751844623
+##  Short Bio  
+   I am currently pursuing bachelor of technology in Information Technology. I love to make systems work as fast as possible and as efficiently as possible and coding them in the different languages with different efficiency and run time and make them fight in my mind about which one is more efficient and how the other one can be is fun.  
 # **Proposal**
   ###  Abstract  
  Sympy a computer algebra system written in python has utility.codegen as it's submodule; which generates equivalent  
@@ -15,42 +23,40 @@ routines in supported languages from a given Sympy expression. My proposal aims 
   
 **Implementation**  
 Implementing this is going to take comparatively less time because Javascript code printer is already implemented in `printing` module, so I just have to add a class inside `codegen.py` and then add methods inside it to print  
-TODO: 
+TODOs: 
 - [ ] function name
 - [ ] function opening and closing
 - [ ] a call to `jscode` of printing module  
-& other necessary functions ; which are to be discussed with mentor 
+Here I won't have to define functions like `get_header()`,`get_prototype()` etc. as java script doesn't have one.
 * ##  Generating equivalent LISP routine from given Sympy expression 
 This involves Solving issue https://github.com/sympy/sympy/issues/11495  
    
 **Implementation**  
 Implementing this will take comparatively more time as I am new to this language.  
-TODO:
+TODOs:
 - [ ] adding a module `lispcode.py` inside printing module.  
-  - [ ] converting infix Sympy expression to prefix expression  
-  - [ ] implementing power using recursion  
-  - [ ] implementing LISP specific datatypes
-- [ ] adding a class `lispcodegenerator` inside `codegen.py`.
-###  Enhancing generated C code  
-- Solving issue https://github.com/sympy/sympy/issues/12453  
-TODOs:  
-     - [ ] adding `complex.h` in generated C routine  
-     - [ ] adding inbulit functions like `cpow` in generated C code for complex manipulation
-- Solving issue https://github.com/sympy/sympy/issues/12356 (if time permits)  
-  
-**Implementation**    
-I will prefer to work on this as early as possible because I have a good and through knowledge about C language so I won't have any problem to work on this early and I would like to discuss the idea of implementation , for that purpose I have opened an issue https://github.com/sympy/sympy/issues/12453  
+  - [ ] converting Sympy expression which are infix by default to prefix expression  
+  - [ ] adding a `LISPfunctions.py` inside `codegen` module to print corresponding implementation in LISP  
+  - [ ] a dictionary showing mapping of sympy known functions to corresponding LISP functions  
+  - [ ] adding a class `LISPCodePrinter` and adding LISP function ,loop and Macro printing methods inside it.  
+  - [ ] defining a function `lispcode` as API for users to pass arguments to the LISP code module and get the code.
+- [ ] adding a class `lispcodegenerator` inside `codegen.py`.  
+- [ ] overriding `routine` function inside `Codegen` class as it supports multiple return variables.
+- [ ] adding methods inside `lispcodegenerator` class to print function ending, closing and call to `lispcode` printer  
+* ###  Enhancing generated C code  
+ 1. Involves solving issue https://github.com/sympy/sympy/issues/12453  
+  TODOs are mentioned in issue after discussion.
+ 2. Solving issue https://github.com/sympy/sympy/issues/12356 (if time permits)  
 ##  Why did I chose it  
 I personally find it really confusing when I switch between languages as different purposes. So I always thought if  learning one language can serve the purpose then it would be awesome and `sympy` package does that. By enhancing it i.e   adding more and more functionalities to it means increasing the super power of the package which will increase it's user   count and students like me will be greatly benefited from it as we won't have to run from languages to languages and   wasting time to remember the syntax and get acquainted with it. 
-# Me the person
-***
- **Name**: Satya Prakash Dwibedi  
- **Email**: akash581050@gmail.com  
- **University**: Biju Patnaik University of Technology  
- **GitHub username**: SatyaPrakashDwibedi  
- **Phone no.** :- +917751844623
-##  Short Bio  
-   I am currently pursuing bachelor of technology in Information Technology. I love to make systems work as fast as possible and as efficiently as possible and coding them in the different languages with different efficiency and run time and make them fight in my mind about which one is more efficient and how the other one can be is fun.  
+As java script is widely used in dynamic web programming I think implementing this will give Sympy users a great deal of 
+benefit to implement complex mathematical operations and functions inside web pages i.e java script implementation with 
+minimum utility of manpower and time.  
+LISP as the name suggests Lots of Irritating Superfluous Parentheses is confusing to write or program with though it is vastly used in the field of Artificial Intelligence and implementing this will give Sympy users as well as python users 
+an upper hand and I think it would be pretty cool and impressive to generate such complex irritating code from a beautiful simple code just through the use of Sympy.  
+C routines printed in `codegen` from sympy expressions involving symbols in complex domain has not been implemented and 
+data type double is printed for all; even when a variable can work with int data type which takes less memory in compairison to double. I think adding datatypes specific to symbols will take less memory and will be efficient.
+
 # Me the programmer
   * **Platform and Editor**  
       I work on windows platform and prefer IDLE(Python GUI) as primary editor for python and sometimes Sublimetext3.
@@ -100,9 +106,7 @@ So, basically it's awsome.
  while solving the issue and I found members to be really helpful and patient.
     * (merged)PR #12267 :- sign in fcode(Easy to Fix) again unmerged for enhancement
 
-   
-##  Benefits to the community
-  This would help sympy users to write effi  
+
  ##  Qualifications I do have to implement the idea
 I have thoroughly gone through `printing` and `utilities.codegen` module which interact among them to generate target language code and opened some issues:
 * https://github.com/sympy/sympy/issues/12356 :- found to be dupe of https://github.com/sympy/sympy/issues/10194
