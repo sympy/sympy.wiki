@@ -1,4 +1,4 @@
-My project will focus on fixing some existing issues and addition of parsers inside parsing module to parse C and FORTRAN expressions to instances of Sympy function.
+My project will focus on fixing some existing issues and the addition of parsers inside parsing module to parse C and FORTRAN expressions to instances of Sympy function.
 1. addition of complex.h header file
    involves solving issue https://github.com/sympy/sympy/issues/12453
 2. wrong output for bitwise and logical operators 
@@ -44,6 +44,6 @@ double f(double x, double y) {
 }
 ```  
 here it is redundant to use `math.h`.
-6. the addition of parsers inside parsing module to parse C-like expressions to instances of Sympy.  
-7. the addition of parsers inside parsing module to parse FORTRAN-like expressions to instances of sympy.
-
+6. the addition of parsers inside parsing module to parse C-like expressions to instances of Sympy.     
+7. the addition of parsers inside parsing module to parse FORTRAN-like expressions to instances of sympy.  
+The addition of parsers will be useful to C and FORTRAN programmers respectively, which will give them the ability to use C-like and FORTRAN-like expressions to interact with Sympy, and it will give sympy the ability to edit the code once generated i.e. consider a case when sympy generates a C routine and writes that into a file and later a condition arises to access that file and edit or read the contents of it, if corresponding parsers not implemented will through parsing errors.
