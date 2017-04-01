@@ -140,7 +140,12 @@ Similarly, vector transformation(passive) would require using the base vector re
 As mentioned in theory section, converting to and fro from Cartesian would be the best method for inter-conversion.     
 
 ## Differential Geometry Functions
-The *Del* operator's definition needs to be changed to a generic one as mentioned in the theory section. The implementation of `gradient`, `curl` and `divergence` in `sympy.vector.functions` conveniently use `delop`. So, they might not need major changes as dot product and cross product definitions will be accordingly changed to suit all coordinate systems. (These definitions also are similar to Cartesian ones already implemented in `sympy.vector` module).       
+The *Del* operator's definition needs to be changed to a generic one as mentioned in the theory section. The implementation of `gradient`, `curl` and `divergence` in `sympy.vector.functions` conveniently use `delop`. So, they might not need major changes as dot product and cross product definitions will be accordingly changed to suit all coordinate systems. (These definitions also are similar to Cartesian ones already implemented in `sympy.vector` module).  
+
+The *Del* class must be rewritten to return the Del operator itself (The current implementation only has differential geometry functions and does not return the actual del operator). This would enable one to overload the * and ^ operators and calculate the differential function results without using the `gradient`, `curl`, `divergence` or `dot` and `cross` functions.
+For example : 
+- divergence = (del operator) * (Vector Filed)
+- curl = (del operator) ^ (Vector Field)
 
 ## Scalar Potential
 The vector fields would now be described by using the new generalised base vectors. The infinitesimals must be and the vector field must be represented in the same coordinate system after which similar integration would follow.
@@ -209,7 +214,8 @@ Write tests and documentation for the altered class. Some basic tests would also
 
 **June 15 - June 22**
 
-Work on `sympy.vector.deloperator.Del` class. This class would need almost a complete redefinition because all differential operations associated with Coordinate systems is done here. This would involve rewriting the `dot`, `cross` and `gradient` functions to suit multiple coordinate systems. A new function to calculate `laplacian` of a scalar function should also be written.
+Work on `sympy.vector.deloperator.Del` class. This class would need almost a complete redefinition because all differential operations associated with Coordinate systems is done here. This would involve rewriting the `dot`, `cross` and `gradient` functions to suit multiple coordinate systems. A new function to calculate `laplacian` of a scalar function should also be written.   
+*Alternative* : The `Del` class can be rewritten so that it only returns the `del` operator. The calculation of differential geometry functions like `gradient`, `curl`, `divergence` and `laplacian` can then be done only in `sympy.vector.functions`. This would also allow calculation of these functions using * and ^ operators and `del` objects directly by the user.
 
 *In Short* : Take care of differential geometry functions in multiple coordinate systems.
 
