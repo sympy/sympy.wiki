@@ -214,7 +214,7 @@ The following functions are to be inspected once for conflicts with their `SymPy
 * `atan2`
 * `MatrixBase`
 * `DenseMatrix`
-* Trigonometric Functions (`sin`, `cos`, `tan`, `cot`, `csc`, `sec`, `asin`, `acos`, `atan`, `acot`, `acsc` `asec`, `sinh`, `cosh`, `tanh`, `coth`, `asinh`, `acosh`, `atanh`, `acoth`)
+* Trigonometric Functions (`sin`, `cos`, `tan`, `cot`, `csc`, `sec`, `asin`, `acos`, `atan`, `acot`, `acsc`, `asec`, `sinh`, `cosh`, `tanh`, `coth`, `asinh`, `acosh`, `atanh`, `acoth`)
 
 ### Currently Unimplemented in SymEngine or SymEngine.py or Both
 
