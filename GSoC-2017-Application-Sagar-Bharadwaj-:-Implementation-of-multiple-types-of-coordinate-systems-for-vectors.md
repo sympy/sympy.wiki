@@ -174,7 +174,7 @@ I would spend this time studying the already existing `sympy.vector` module thor
 
 *In short* : Comprehend thoroughly the existing code and interact with mentors.
 
-**May 30 - June 6**
+**May 31 - June 6**
 
 Rewrite the class `CoordSysCartesian` in `sympy.vector.coordsysrect`. The name of the class would be changed. The class would be rewritten such that it forms the main Python class that represents all Orthogonal Curvilinear coordinate systems (described above). This would involve considerable alterations.  
 *For Example* : The user will no longer prefer to refer to the base scalars as `coordsystem.x`, `coordsystem.y` and `coordsystem.z` as these are cartesian conventions. Rather, provision will have to be made to refer to them using the vector names passed. (Currently they are used only in `str` printing).  
@@ -192,11 +192,11 @@ Write functions to calculate Lame Parameters, Jacobian Matrix and Metric Tensor 
 
 *In Short* : Take care of custom defined coordinate system.  
 
-**June 11 - June 14**
+**June 12 - June 14**
 
 Write tests and documentation for the altered class. Some basic tests would also be written while coding the class. 
 
-**June 14 - June 22**
+**June 15 - June 22**
 
 Work on `sympy.vector.deloperator.Del` class. This class would need almost a complete redefinition because all differential operations associated with Coordinate systems is done here. This would involve rewriting the `dot`, `cross` and `gradient` functions to suit multiple coordinate systems. A new function to calculate `laplacian` of a scalar function should also be written.
 
@@ -229,16 +229,16 @@ The algorithm where position is calculated based on the Point tree will be retai
 
 *In Short* : Redefine the `Point` class  
 
-**July 20 - July 24**  
+**July 21 - July 24**  
 
 Write tests and documentation for the redefined `Point` class. Also write any tests and documentation that were not written earlier due to lack of time and prepare for Evaluation 2.
 
-**July 24 - July 28**
+**July 25 - July 28**
 
 Second Evaluation period.  
 I might be busy in some courses selection and registration for new College semester. So I'll spend this time correcting and completing any previously incomplete work.  
 
-**July 28 - August 5**
+**July 29 - August 5**
 
 Work on `sympy.vector.basisdependent`. This file requires many changes.  
 *For example* : Integration of a vector expressed in Spherical coordinate system can be done using Cartesian coordinates as Integration variables. Such cases might require the use of *Jacobian Matrix* defined earlier. The same holds true for differentiation as well. Details of all changes required in `basisdependent.py` will be collected during community bonding period.
@@ -251,7 +251,7 @@ Some functionality defined earlier might have given wrong results as they depend
 
 More tests are written to exclusively test redefined functionalities in `basisdependent.py`.
 
-**August 10 - August 17**
+**August 11 - August 17**
 
 Work on `sympy.vector.vector` and `sympy.scalar.scalar`. All changes required in these files will be determined in the course of writing other modules. Such changes must be implemented in this period.  
 
@@ -260,7 +260,7 @@ Work on `sympy.vector.vector` and `sympy.scalar.scalar`. All changes required in
 Complete any unfinished work.   
 Write well formatted documentation and tests for the Multiple coordinate system for vectors.   
     
-**August 21 - August 29**  
+**August 22 - August 29**  
 Final evaluation Period
 
 # Contributions to SymPy
