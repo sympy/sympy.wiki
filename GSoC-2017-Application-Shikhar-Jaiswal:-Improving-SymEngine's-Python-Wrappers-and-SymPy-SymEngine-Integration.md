@@ -136,7 +136,7 @@ I initially wanted to implement my proposal on a module-by-module basis (i.e. wo
 
 # Project Details
 
-Currently, there are roughly 33 modules (or specialised directories), out of a total 37, in `SymPy` that are under the possible scope of improvement. Since the period of GSoC may lead to the further development of modules and sub-modules through other contributions, the exact figure would be a variant. I plan on executing this proposal in three inter-mixing phases (list of specific functions is given later):
+Currently, there are roughly 16 modules (or specialised directories), out of a total 37, in `SymPy` that are under the present scope of improvement. Since the period of GSoC may lead to the further development of modules and sub-modules through other contributions, the exact figure would be a variant. I plan on executing this proposal in three inter-mixing phases (list of specific functions is given later):
 
 ## Phase I: Working with Existing Wrapped Functionality
 
@@ -304,37 +304,24 @@ The modules list has been added only to portray the potential benefit of impleme
 
 ### Phase I Modules
 
-* **Interactive**
 * **Parsing**
 * **Physics** 
-* **Vector**
 
 ### Phase I and Phase II Modules
 
-* **Assumptions and Handlers**
-* **Calculus**
 * **Categories**
-* **CodeGen** 
+* **CodeGen**
 * **Combinatronics**
-* **Concrete**
 * **Crypto**
 * **DiffGeom**
 * **Geometry**
-* **Holonomic**
-* **Integrals** 
-* **LieAlgebras** 
-* **Logic** 
-* **Matrices** 
-* **Ntheory** 
-* **Polys** 
-* **Series** 
-* **Sets** 
-* **Simplify** 
-* **Solvers** 
-* **Stats** 
+* **LieAlgebras**
+* **Ntheory**
+* **Polys**
+* **Sets**
+* **Simplify**
 * **Strategies** 
-* **Tensor** 
-* **Unify** 
+* **Tensor**
 * **Utilities**
 
 # Additional Goals (Time Permitting)
@@ -360,7 +347,7 @@ I have no major commitments for the coming summer, except for maybe a couple of 
 
 **Specific Goals**
 * Make all the pre-implemented functions available through `sympy_compat.py`.
-* Introduce `SymEngine` as a backend in `Parsing`, `Interactive`, `Vector` and `Physics` modules (Phase I Modules).  
+* Introduce `SymEngine` as a backend in `Parsing` and `Physics` modules (Phase I Modules).  
 
 **Side Goals**
 * Talk to Isuru Fernando, Ondřej Certik, Aaron Meurer and others regarding the feasibility (with respect to time) of porting functionalities (in addition to the ones mentioned above) from `SymPy` to `SymEngine` and back.
