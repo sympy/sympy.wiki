@@ -143,7 +143,8 @@ where,
 **R** -> Rotation Matrix      
 **K** -> *Cross product vector* for a unit vector denoting rotation of axis        
 
-Other implementation details like some updates that may be required for `sympy.vector.basisindependent` (Which ideally shouldn't be altered), `sympy.vector.scalar` etc will be realised and carried out after commencement of coding.     
+Further details of Implementation in different modules is presented in detail in the Timeline.    
+
 
 ## Clarifications
 
