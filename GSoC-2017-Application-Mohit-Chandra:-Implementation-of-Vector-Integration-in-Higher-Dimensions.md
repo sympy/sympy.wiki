@@ -1,6 +1,6 @@
 **Note: Important things to remember before reading**
 * The term **Higher Dimension** means that it is valid for **`n-dimension where n is a positive integer`**.
-* Unless mentioned assume that I will use the `new vector class` **(Which is a part of my proposal)** for defining vectors and functions. 
+* Unless mentioned assume that I will use the `dim_vector class` **(Which is a part of my proposal)** for defining vectors and functions. 
 * The term **`n-dimensional vector`** refers to a vector in `n-dimensions` where `n` is an positive integer.
 
 # Index
@@ -107,6 +107,8 @@ I came to know about Sympy in around November 2016 when I was looking for librar
 * [Addition of Directional derivatives](https://github.com/sympy/sympy/pull/12417) **#12417** **(Merged)**
 
 * [Fix Out of Index Error for is_upper() and is_upper_hessenberg()](https://github.com/sympy/sympy/pull/12454) **#12454** **(Merged)**
+
+* [Modify dummify in lambdify.py](https://github.com/sympy/sympy/pull/12468) **#12468** **(Open)**
 
 ### Issues Raised
 
