@@ -59,7 +59,9 @@ As an extension to this project, once the classes handling different coordinate 
 For a timeline, this project can be broken up into three parts that would fit with GSoC’s three phases.  
 
 Phase I: Creation of polar coordinate subclass and spherical coordinate subclass, as well as conversions and handling
+
 Phase II: Creation of cylindrical coordinate subclass and creation of conversion functions, as well as conversions and handling
+
 Phase III: Creation of user-defined subclass and integration with other SymPy functions like plotting, integrating, dot product, etc.
 
 I would think that the creation of the class and subclasses would be the majority of the work, as the latter phase would draw heavily on existing architecture within SymPy.  
