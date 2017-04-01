@@ -167,6 +167,48 @@ I would be able to set aside around 40 hours for SymPy per week on an average.
 - I'll devote around 4-5 hours on weekdays and 7-8 hours on weekends.
 - My college reopens at the end of July. But that would not limit the number of hours I can work as the beginning of the semester would not involve a hectic schedule.    
 
+**May 4 - May 30** (Community Bonding Period)
+
+I would spend this time studying the already existing `sympy.vector` module thoroughly and comprehending the changes required to be implemented. I would also spend some time on the `sympy.diffgeom` module which has implementation of some differential geometry functions. I would interact with mentors and get concrete details of expected work to be completed. </br></br>
+
+*In short* : Comprehend thoroughly the existing code and interact with mentors.
+
+**May 30 - June 6**
+
+Rewrite the class `CoordSysCartesian` in `sympy.vector.coordsysrect`. The name of the class would be changed. The class would be rewritten such that it forms the main Python class that represents all Orthogonal Curvilinear coordinate systems (described above). This would involve considerable alterations. 
+*For Example* : The user will no longer prefer to refer to the base scalars as `coordsystem.x`, `coordsystem.y` and `coordsystem.z` as these are cartesian conventions. Rather, provision will have to be made to refer to them using the vector names passed. (Currently they are used only in `str` printing). 
+eg. `coordsystem.r`, `coordsystem.theta`, coordsystem.phi`.
+Same argument would hold true for base vectors. 
+
+The class will also contain hard coded dictionaries with built in coordinate system names (string) mapped to `f`, `g` and `h` functions described above. There will also be dictionaries mapping them to *Lame parameters*. 
+Other `orient_new_*` functions use `sympy.vector.Orienter` class and can remain unchanged.
+
+*In Short* : Change the basic definition of `CoordSysCartesian` so that it can represent any coordinate system.
+
+**June 7 - June 11**
+
+Write functions to calculate Lame Parameters, Jacobian Matrix and Metric Tensor in the new rewritten class. These functions would be used to set these parameters for a custom defined orthogonal curvilinear coordinate system. 
+
+*In Short* : Take care of custom defined coordinate system. 
+
+**June 11 - June 14**
+
+Write tests and documentation for the altered class. Some basic tests would also be written while coding the class.
+
+**June 14 - June 22**
+
+Work on `sympy.vector.deloperator.Del` class. This class would need almost a complete redefinition because all differential operations associated with Coordinate systems is done here. This would involve rewriting the `dot`, `cross` and `gradient` functions to suit multiple coordinate systems. A new function to calculate `laplacian` of a scalar function should also be written.
+
+*In Short* : Take care of differential geometry functions in multiple coordinate systems.
+
+**June 23 - June 25**
+
+Write tests and documentation for the differential geometry functions coded earlier. Some basic tests would be written while coding also.
+
+**June 26 - June 30**
+
+Phase 1 Evaluation time. 
+I would also spend some time writing more tests for differential functions because of the enormous number of cases that should be considered. (As there are many possible coordinate systems and various differential functions for each)  
     
 **To be updated**
 
