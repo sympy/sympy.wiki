@@ -391,7 +391,7 @@ I have no major commitments for the coming summer, except for maybe a couple of 
 ### Week 9 and Week 10 (July 25 – August 08)
 
 **Specific Goals**
-* Update the first 15 mentioned Phase I and II modules in `SymPy` after finishing up on `SymEngine` and `SymEngine.py` work, as a part of Phase 3.
+* Update the first 7 mentioned Phase I and II modules in `SymPy` after finishing up on `SymEngine` and `SymEngine.py` work, as a part of Phase 3.
 * Fix the compatibility issues thrown up.  
 
 **Side Goal**
@@ -400,7 +400,7 @@ I have no major commitments for the coming summer, except for maybe a couple of 
 ### Week 11 and Week 12 (August 08 – August 22)
 
 **Specific Goals**
-* Update the remaining 11 mentioned Phase I and II modules in `SymPy`, bringing an end to Phase III.
+* Update the remaining 7 mentioned Phase I and II modules in `SymPy`, bringing an end to Phase III.
 * Investigate `SparseMatrix` algorithms in `SymPy`, for a possible update on their usage with `SymEngine.py` objects.
 * Final check for any issues or conflicts between the wrapper and `SymPy` repository.
 * Final benchmarking and update to the `SymPy` and `SymEngine` wikis.
