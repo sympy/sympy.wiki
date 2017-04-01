@@ -107,7 +107,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 * [Added](https://github.com/symengine/symengine.py/pull/139) `CodeCov` check **(Pending)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/134) `sech`, `csch`, `acsch` and `asech` functions **(Merged)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/133) `DenseMatrix::reshape()` function **(Merged)**
-* [Formatted](https://github.com/symengine/symengine.py/pull/131) `.py` files according to PEP8 **(Merged)** 
+* [Formatted](https://github.com/symengine/symengine.py/pull/131) `.py` files according to `PEP8` **(Merged)** 
 * [Refactored](https://github.com/symengine/symengine.py/pull/129) `DenseMatrix` class and introduced `MutableDenseMatrix` and `ImmutableDenseMatrix` classes **(Pending)**
 * [Refactored](https://github.com/symengine/symengine.py/pull/128) `Subs` and `Derivative` classes **(Pending)**
 * [Wrapped](https://github.com/symengine/symengine.py/pull/126) `SymEngine::Min` and `SymEngine::Max` functions and added tests **(Pending)**
