@@ -79,7 +79,7 @@ Increasing Acquaintance with SymEngine and cmake(Already started with on various
 Start code refactoring and under constant vigil(of mentors), implement fixes along the way, Performing speed-tests to find slower functions and, if possible, replace them(or at least perform simplifications over them).Complete the python refactoring part and start implementation for SymEngine.
 * ## Phase - I : 
 1. ### Week1(May 31-June 6) :
-* Implementation of basic data types like **ReferenceFrame(CoordinateSystem),dynamic_symbols** etc. This would be followed by implementation of following **curl,divergence,gradient,scalar_potential,scalar_potential_difference.** I think, I would create similar objects in c++, define the corresponding methods.And now we could move to more complex types like **Dyadic,orient angular variables etc.** 
+* Implementation of basic data types like **ReferenceFrame(CoordinateSystem),dynamic_symbols** etc. This would be followed by implementation of following **curl,divergence,gradient,scalar_potential,scalar_potential_difference.** I think, I would create similar objects in c++, define the corresponding methods.And now we could move to more complex types like **Dyadic(complex as it involves tensors and tensor products),orient angular variables etc.** 
 
 
 2. ### Week2(June 7-June 13) :
@@ -109,7 +109,7 @@ Complete addition and also start working on functions(present in function.py,sin
 Complete any function implementation left.Implement Kane’s Method & Lagrange’s method and also the linearization module.So the present algorithms(are appropriate and since have been improved upon in bonding period and python code improvement period) on lines of sympy would be implemented.
 
 2. ### Week6 (July 4-July 10) :
-Implement various constructs like rigid-body, finally completing the systems package.For example,The sympy docs have got a portion dedicated to potential issues with linearization, similar realisations could be achieved for symengine, if tests are also written(not very exhaustive though,since would take much time)
+Implement various constructs like rigid-body, finally completing the systems package.For example,The sympy docs have got a portion dedicated to potential issues with linearization, similar realisations could be achieved for symengine, if tests are also written(not very exhaustive though,since would take much time,but a reasonable standard which could be decided upon during community-bonding.)
 
 3. ### Week7(July 10-July 17) : 
 Try to complete the tests by this week.Also since a reasonable amount of code would have added by then, thus start benchmarking of code(this could help in achieving those realisations pertaining to speed.)
