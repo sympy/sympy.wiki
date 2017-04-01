@@ -449,12 +449,12 @@ Implement the function <code>sympy.solvers.ode.checkinfsol_second</code> to chec
 
 == Week 8, 9 (July 18 - August 1) ==
 
-Make a function for generating Bessel Functions. Start working on <code>transform</code> for transformation between two differential operators. 
-Implement <code>exponent_difference</code> for a differential operator L at any point <code>p</code>. After the Phase 2 Evaluation, if time permits I may start working on function <code>singularity</code> to compute singularities. 
+Make a function for generating Bessel Functions. Implement the functionalities of the Maple functions <code>besselSubst</code>, <code>findBesselνf</code>, <code>changeOfVar</code> for SymPy.
+Implement <code>exponent_difference</code> for a differential operator L at any point <code>p</code>. Meanwhile I would start preparing for Phase 2 Evaluation.
 
 == Week 10, 11 (August 1 - August 15) ==
 
-First I would finish the implementation of <code>singularity</code> and then I would start working on the final Algorithm which would employ the above mentioned methods. Since the methods used by the Algorithm would be made before working on the Algorithm, it should not take much long to implement it. 
+First I would implement <code>singularity</code> to compute singularities and then I would start working on the final Algorithm which would employ the above mentioned methods. Since the methods used by the Algorithm would be made before working on the Algorithm, it should not take much long to implement it. 
 
 == Week 12 (August 15 - August 22) ==
 
