@@ -312,7 +312,7 @@ X = f -> ξ(x, y, y1)*(∂f/∂x) + η(x, y, y1)*(∂f/∂y) + η1(x,y,y1)*(∂/
 ```
 
 
-'''(ii)''' Solve the characteristic strip of X(φ) = 0 to obtain the invariants of order 0 and 1: <code> c0(x, y, y1) and c1(x, y, y1).</code>
+'''(ii)''' Solve the characteristic strip of <code>X(φ) = 0</code> to obtain the invariants of order 0 and 1: <code> c0(x, y, y1) and c1(x, y, y1).</code>
 
 Since the symmetry is in evolutionary form, it always happens that <code>c0 = x</code>, and the characteristic strip is reduced to a single 1st order ODE. Now, observing that the solution to <code>X(φ) = 0</code> can always be written as <code>φ(c0, c1).</code><br /><br />
 
