@@ -76,6 +76,16 @@ My journey till now in my university has been really wonderful, I have learned a
 
 I came to know about Sympy in around November 2016 when I was looking for libraries in python which could support me in mathematical works. The first thing which I found really interesting was that Sympy was based on symbolic mathematics and secondly it had a really well documented website with a live shell. This helped me to further explore Sympy and finally I started contributing to it in December 2016.
 
+### My favorite feature of Sympy
+
+It would surely be the **integration** module of Sympy and in that too, the functionality of **`Fourier and Laplace transform`** as I use them quite often for my academic purposes (It saves quite a lot of effort and time when I deal with complex expressions).
+```
+>>> from sympy import fourier_transform, exp
+>>> from sympy.abc import x, k
+>>> fourier_transform(exp(-x**2), x, k)
+sqrt(pi)*exp(-pi**2*k**2)
+``` 
+
 ## Platform Details
 
 **Operating System**: MacOS X (El Capitan)
@@ -701,7 +711,7 @@ During the pre-GSoC period (1-30 April, 2017) , I would be busy with my academic
 
 ## GSoC Period
 
-During this period I would be able to devote **`6-7 Hours Daily`** which fulfills the requirement of minimum 40 hours of work per week. Apart from GSoC I would be doing researchin Machine Learning at my university but that work won't have effect on this project.
+During this period I would be able to devote **`6-7 Hours Daily`** which fulfills the requirement of minimum 40 hours of work per week. Apart from GSoC I would be doing researchin Machine Learning at my university but that work won't have affect on this project.
 
 * **Community Bonding Period (5 - 30 May ,2017)**
 
