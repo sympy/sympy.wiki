@@ -10,6 +10,7 @@
 * [Project Overview](#project-overview)
 * [Details of Project](#details-of-project)
   * [Set-Up for Solvers](#set-up-for-solvers--)
+    * [Wrappers for Factorisation](#wrappers-for-factorisation)
     * [Implementing GCD](#implementing-gcd--)
     * [Completing Factorisation](#completing-factorisation)
     * [Improve Set Module](#improve-set-module--)
@@ -128,6 +129,34 @@ SymPy has a robust solvers module. I would like to port basic solvers like univa
 # Details of Project
 
 ### Set-Up for Solvers : <br>
+
+### Wrappers for Factorisation
+As [Isuru](https://github.com/isuruf) pointed out in the mailing list [discussion](https://groups.google.com/forum/#!topic/symengine/vRKtOR_tnhI), rather than implementing SymEngine's own implementation of `factorisation` during GSoC period, I would add Flint wrappers for factorising the polynomials.
+
+```
+void fmpz_poly_factor(fmpz_poly_factor_t fac, const fmpz_poly_t G);
+```
+
+and `fmpz_poly_factor_t` is a typedef as defined below :
+```
+typedef struct {
+    fmpz c;
+    fmpz_poly_struct *p;
+    slong *exp;
+    slong num;
+    slong alloc;
+} fmpz_poly_factor_struct;
+```
+
+This struct would be converted into ```std::pair<integer_class, std::set<std::pair<Poly, unsigned>,Poly::FactorLess>>``` to return factors.
+
+SymEngine already has wrappers for `fmpz_poly_struct`.
+
+
+**Earlier Plan for factorisation** (Just for future reference) - 
+
+<Start of Initial Plan>
+
 Before Proceeding to Solvers, I would like to complete Polynomial factorisation. Currently, SymEngine has Cantor Zassenhaus method for factoring polynomials in finite fields and also hensel lifting to convert roots back to integer domain. Remaining Aspect here is implementing a ```factor()``` method that actually returns the factors in integer domain.
 For this, I need to implement the ```get square free part()``` method which in turn needs computation of ```gcd()``` in integer domain which is still unimplemented in SymEngine.
 
@@ -190,6 +219,8 @@ Out[] : [{2,x-1}]
 ```
 
 As it is clear from the function prototype, We need to implement a custom functor ```FactorKeyLess``` for defining the order of storing in set.
+
+<End of Initial Plan>
 
 ### Improve Set module : <br>
 
@@ -370,6 +401,19 @@ In[] : solve_trig(sin(x)**2+cos(x)**2-1,x)
 Out[] : R
 
 ```
+
+#### From Basic to Poly :
+
+Prototype for `solve` :
+```
+template <typename Poly> RCP<const Set> solve(RCP<const Basic> b,RCP<const Symbol> &x,
+                              RCP<const Set> domain = Interval(-Inf,+Inf))
+```
+
+As it is clear from Prototype, `solve()` would take `Basic` as input whereas `solve_poly` and `solve_trig` take `Poly` as input.So while wrapping them in `solve`, We need to go from Basic to polynomial.This can be done using `basiconversions` already implemented in SymEngine.
+
+Say, `RCP<const Basic> inp = add(pow(x, i2), add(mul(x, i3),i2))` and symbol is `x` that becomes the generator,say `gen`.So now we can use `RCP<const UIntPoly> convertedinp = from_basic<UIntPoly>(inp,gen)` to convert to polynomial `x**2+3*x+2`.
+
 ### Linear System of Equations : 
 Solving system of linear equations is an important feature of solvers in a CAS, these arise quite frequently in "real life", problems and can be incredibly complex sometimes. SymPy has ```linsolve()``` for solving such equations. Multivariate Polynomials are currently supported for Integer coefficients only. I am planning to solve only those equations that are representable with this(Integral coefficients).<br><br>
 **Approach** : 
@@ -449,60 +493,65 @@ I will also maintain a [blog](https://ranjithkumar007.github.io/) so that my men
 - Atleast Write and verify Pseudo-Code for `fu` algorithm,`gcd_hueristic` and other complex algorithms so that i can go at full throttle in implementing them.
 
 #### Week 1
-- Implement ```gcd``` function in Integral domain.
-- Implement ```lcm``` using ```gcd``` function
+- Write Flint Wrappers for `factor` and thorough tests.
 
-#### Week 2
-- Implement ```zz_get_square_free_part()``` and ```zz_factor()```.
-
-#### Week 3 & 4
+#### Week 2 & 3
 - Implement the following in set module : 
   - `Complement`
   - `ConditionSet`
   - `ImageSet`
   
-Before Phase 1 Evaluations,Set-Up for Solvers would be finished.
 
-#### Week 5
+#### Week 4
 Implement Polynomial solvers :
 - Start working on Polynomial solvers by implementing solvers for lower degree polynomials(degree <= 4).
 - Implement helper functions for cyclotomic polynomials like ```_inverse_totient```.
 
-#### Week 6
+Before Phase 1 Evaluations,Set-Up for Solvers would be finished and initial work of Polynomial solvers would be initiated.
+
+#### Week 5
 - Implement solvers for cyclotomic polynomials.
 - Integrate ```zz_factor()``` with ```solve_poly()```.
 - Wrap up polynomial solvers into ```solve```.
 
-#### Week 7, 8 & 9
+#### Week 6, 7 & 8
 Implementing trigonometric solvers.
 - Implement ```fu``` algorithm for trigonometric expression simplication.
 - Add ```rewrite_as_exp()``` for all trigonometric and hyperbolic functions
 - Complete trigonometric solvers and wrap it in ```solve()```. 
 
-Before Phase 2 Evaluations,polynomial solvers and major portion of trigonometric solvers would be completed.
+Before Phase 2 Evaluations,polynomial solvers and trigonometric solvers would be completed.
 
-#### Week 10 & 11
+#### Week 9 & 10
 Implement System of Linear equations
 - implement Guass-Jordan Elimination method for solving Matrices of the form Ax=b.
 - implement ```lineareq_to_matrix``` function.
 - implement ```linsolve()``` for solving system of equations. 
  
-#### Week 12
+#### Week 11
 - Implement some Applications of Solvers Like Finding EigenValues and EigenVectors
 - Make report of all the work done on Solvers during the GSoC period.
 
-#### Week 13
+#### Week 12
 Buffer time.
+
+#### Week 13
+* I will try to implement my initial plan for SymEngine's own `factorisation` module.
+- Implement ```gcd``` function in Integral domain.
+- Implement ```lcm``` using ```gcd``` function
 
 #### Post GSoC
 
 I would like to continue contributing to SymEngine and SymPy even after my GSoC period.
-* I will start working on polynomials module after wrapping up my GSoC project. [Isuru](https://github.com/isuruf) already started making polynomials and series classes work with other Symbolic types.I would like to take up the remaining work as given in the TODO list [here](https://github.com/symengine/symengine/pull/1058).
+
+* Complete SymEngine's factorisation module by implementing ```zz_get_square_free_part()``` and ```zz_factor()```.
+* [Isuru](https://github.com/isuruf) already started making polynomials and series classes work with other Symbolic types.I would like to take up the remaining work as given in the TODO list [here](https://github.com/symengine/symengine/pull/1058).
 ----------
 
 
 ## References
 
+* [Flint Documentation](http://www.flintlib.org/flint-2.5.pdf)
 * [Original Paper on Fu et al's algorithm](http://rfdz.ph-noe.ac.at/fileadmin/Mathematik_Uploads/ACDCA/DESTIME2006/DES_contribs/Fu/simplification.pdf)
 * [Algorithm for Hueristic GCD](http://dl.acm.org/citation.cfm?doid=220346.220376)
 * [CyclotomicPolynomials](http://mathworld.wolfram.com/CyclotomicPolynomial.html)
