@@ -1,0 +1,49 @@
+My project will focus on fixing some existing issues and addition of parsers inside parsing module to parse C and FORTRAN expressions to instances of Sympy function.
+1. addition of complex.h header file
+   involves solving issue https://github.com/sympy/sympy/issues/12453
+2. wrong output for bitwise and logical operators 
+```
+>>> ccode('x and y')
+'y'
+```  
+should be `x && y`
+and 
+```
+>>> ccode('x & y')
+'x && y'
+```  
+should be `x & y` in C.
+because `&` is a bitwise operator in python should be mapped to equivalent bitwise operator in C.   
+some of the bitwise operators are not implemented.  
+```
+>>> ccode('x >> y')
+'// Not supported in C:\n// Implies\nImplies(x, y)'
+```  
+some other operators which are not bitwise include:  
+```
+>>> ccode('x,y')
+'// Not supported in C:\n// tuple\n(x, y)'
+>>> ccode('x%y')
+'// Not supported in C:\n// Mod\nMod(x, y)'
+```  
+3. Overriding `routine` module inside `CCodeGen` to return multiple values using a pointer.  
+4. implementing other mathematical functions inside printing like `exp2`(for calculating power of 2 )  
+5. redundant use of `math.h` inside code when not required i.e 
+```
+>>> [(c,d),(e,f)]=codegen(("f",x+y),"c",header=False,empty=True)
+>>> print d
+#include "f.h"
+#include <math.h>
+
+double f(double x, double y) {
+
+   double f_result;
+   f_result = x + y;
+   return f_result;
+
+}
+```  
+here it is redundant to use `math.h`.
+6. the addition of parsers inside parsing module to parse C-like expressions to instances of Sympy.  
+7. the addition of parsers inside parsing module to parse FORTRAN-like expressions to instances of sympy.
+
