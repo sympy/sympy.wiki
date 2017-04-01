@@ -165,7 +165,8 @@ Other implementation details like some updates that may be required for `sympy.v
 # Timeline     
 I would be able to set aside around 40 hours for SymPy per week on an average. 
 - I'll devote around 4-5 hours on weekdays and 7-8 hours on weekends.
-- My college reopens at the end of July. But that would not limit the number of hours I can work as the beginning of the semester would not involve a hectic schedule.    
+- My college reopens at the end of July. But that would not limit the number of hours I can work as the beginning of the semester would not involve a hectic schedule.  
+- The timeline might seem a little non uniform. This is because I have allotted myself sparse work for the period I might have other commitments. 
 
 **May 4 - May 30** (Community Bonding Period)
 
@@ -220,10 +221,47 @@ Work on `sympy.vector.orienter`. This file would require a complete redefinition
 
 Write tests and documentation for the new orienter functionality.
 
-**July 13 - July 14**
- 
+**July 13 - July 20**
+
+Work on `sympy.vector.point.Point` class. Functions such as `position_wrt` and `express_coordiantes` need to be redefined.  
+New parameters indicating the output coordinate system needs to be included. That is, if the user wants the relative position vector in terms of a coordinate system other than Cartesian.  
+The algorithm where position is calculated based on the Point tree will be retained. Additional code should be added that converts the calculated Position vector (which in Cartesian) to the desired system.  
+
+*In Short* : Redefine the `Point` class  
+
+**July 20 - July 24**  
+
+Write tests and documentation for the redefined `Point` class. Also write any tests and documentation that were not written earlier due to lack of time and prepare for Evaluation 2.
+
+**July 24 - July 28**
+
+Second Evaluation period.  
+I might be busy in some courses selection and registration for new College semester. So I'll spend this time correcting and completing any previously incomplete work.  
+
+**July 28 - August 5**
+
+Work on `sympy.vector.basisdependent`. This file requires many changes.  
+*For example* : Integration of a vector expressed in Spherical coordinate system can be done using Cartesian coordinates as Integration variables. Such cases might require the use of *Jacobian Matrix* defined earlier. The same holds true for differentiation as well. Details of all changes required in `basisdependent.py` will be collected during community bonding period.
+
+*In Short* : Work on `basisindependent.py`
+
+**August 6 - August 10**
+
+Some functionality defined earlier might have given wrong results as they depend on functionality defined in `basisdependent.py`. All such wrong results are noted and retested in this period. Any changes that should be reflected back to the previously completed work is also done.  
+
+More tests are written to exclusively test redefined functionalities in `basisdependent.py`.
+
+**August 10 - August 17**
+
+Work on `sympy.vector.vector` and `sympy.scalar.scalar`. All changes required in these files will be determined in the course of writing other modules. Such changes must be implemented in this period.  
+
+**August 18 - August 21**
+
+Complete any unfinished work.   
+Write well formatted documentation and tests for the Multiple coordinate system for vectors.   
     
-**To be updated**
+**August 21 - August 29**  
+Final evaluation Period
 
 # Contributions to SymPy
 ## Pull Requests
