@@ -179,7 +179,8 @@ is called "differential operator". The coefficient <code>an != 0</code> and <cod
 
 
 
-'''Definition 2:''' A point <code>p</code> is called a "singular point" of the operator <code>L ∈ K[∂]</code> if <code>p</code> is a zero of the leading coefficient of <code>L</code> or if <code>p</code> is a pole of one of the other coefficients. All other points are called regular.
+'''Definition 2:''' A point <code>p</code> is called a "singular point" of the operator <code>L ∈ K[∂]</code> if <code>p</code> is a zero of the leading coefficient of <code>L</code> or if <code>p</code> is a pole of one of the other coefficients. 
+The leading coefficient of <code>L</code> refers to the coefficient <code>an</code>. All other points are called regular.
 
 '''Definition 3:''' The solutions V(LB1) of the operator <code>LB1 := (x^2)*(∂^2) + x*∂ + (x^2 - ν^2)</code> 
 with the constant parameter <code>ν ∈ C</code> are called "Bessel functions". The two linearly independent solutions.
@@ -214,6 +215,16 @@ defined by <code>L1 −−>EG L2 ⇔ ∃M ∈ K[∂] : L1 −−>E M −−>G L2
 
 '''Definition 5:''' Let <code>L ∈ K[∂]</code> be a differential operator, let <code>p</code> be any point, and let <code>e1</code> and <code>e2</code> be two generalized exponents of <code>L</code> at <code>p</code>. Then the difference <code>e1 − e2</code> is called an "exponent difference" of <code>L</code> at <code>p.</code>
 If <code>deg(L) = 2</code> there exist just two generalized exponents at each point and we define <code>∆(L, p) := ±(e1 −e2)</code>.
+
+
+'''Definition 6:''' The singular points of an operator <code>L</code> where The solutions of L are not logarithmic and <code>∆(L, p) ∈ Z</code> are called "exp-apparent singularities."
+
+
+'''Definition 7:''' Let <code>p</code> be a singularity of the operator <code>L ∈ K[∂]</code> which is not exp-apparent. Then p is called
+```
+(i) exp-regular ⇔ ∆ (L, p) ∈ C,
+(ii) exp-irregular ⇔ ∆ (L, p) ∈ C[1/tp]\C.
+```
 
 == Implementation ==
 
