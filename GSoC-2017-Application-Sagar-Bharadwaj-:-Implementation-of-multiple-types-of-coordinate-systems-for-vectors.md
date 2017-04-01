@@ -215,6 +215,7 @@ Write tests and documentation for the altered class. Some basic tests would also
 **June 15 - June 22**
 
 Work on `sympy.vector.deloperator.Del` class. This class would need almost a complete redefinition because all differential operations associated with Coordinate systems is done here. This would involve rewriting the `dot`, `cross` and `gradient` functions to suit multiple coordinate systems. A new function to calculate `laplacian` of a scalar function should also be written.   
+
 *Alternative* : The `Del` class can be rewritten so that it only returns the `del` operator. The calculation of differential geometry functions like `gradient`, `curl`, `divergence` and `laplacian` can then be done only in `sympy.vector.functions`. This would also allow calculation of these functions using * and ^ operators and `del` objects directly by the user.
 
 *In Short* : Take care of differential geometry functions in multiple coordinate systems.
