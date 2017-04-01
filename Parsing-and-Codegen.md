@@ -15,18 +15,24 @@ and
 ```  
 should be `x & y` in C.
 because `&` is a bitwise operator in python should be mapped to equivalent bitwise operator in C.   
-some of the bitwise operators are not implemented.  
+bitshift operators are not implemented.  
 ```
 >>> ccode('x >> y')
 '// Not supported in C:\n// Implies\nImplies(x, y)'
 ```  
-some other operators which are not bitwise include:  
+some other operators which are not implemented:  
 ```
->>> ccode('x,y')
-'// Not supported in C:\n// tuple\n(x, y)'
 >>> ccode('x%y')
 '// Not supported in C:\n// Mod\nMod(x, y)'
 ```  
+Implementing `Sum` in C https://github.com/sympy/sympy/issues/12356  
+Implementing `range` in printers:
+```
+>>> ccode('range(9)')
+'// Not supported in C:\n// range\nrange(9)'
+>>> fcode('range(9)')
+'C     Not supported in Fortran:\nC     range\n      range(9.0)'
+```
 3. Overriding `routine` module inside `CCodeGen` to return multiple values using a pointer.  
 4. implementing other mathematical functions inside printing like `exp2`(for calculating power of 2 )  
 5. redundant use of `math.h` inside code when not required i.e 
