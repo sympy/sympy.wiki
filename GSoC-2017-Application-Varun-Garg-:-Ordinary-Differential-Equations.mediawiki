@@ -217,10 +217,10 @@ defined by <code>L1 −−>EG L2 ⇔ ∃M ∈ K[∂] : L1 −−>E M −−>G L2
 If <code>deg(L) = 2</code> there exist just two generalized exponents at each point and we define <code>∆(L, p) := ±(e1 −e2)</code>.
 
 
-'''Definition 6:''' The singular points of an operator <code>L</code> where The solutions of L are not logarithmic and <code>∆(L, p) ∈ Z</code> are called "exp-apparent singularities."
+'''Definition 6:''' The singular points of an operator <code>L</code> where The solutions of <code>L</code> are not logarithmic and <code>∆(L, p) ∈ Z</code> are called "exp-apparent singularities."
 
 
-'''Definition 7:''' Let <code>p</code> be a singularity of the operator <code>L ∈ K[∂]</code> which is not exp-apparent. Then p is called
+'''Definition 7:''' Let <code>p</code> be a singularity of the operator <code>L ∈ K[∂]</code> which is not exp-apparent. Then <code>p</code> is called
 ```
 (i) exp-regular ⇔ ∆ (L, p) ∈ C,
 (ii) exp-irregular ⇔ ∆ (L, p) ∈ C[1/tp]\C.
@@ -450,7 +450,7 @@ Implement the function <code>sympy.solvers.ode.checkinfsol_second</code> to chec
 == Week 8, 9 (July 18 - August 1) ==
 
 Make a function for generating Bessel Functions. Implement the functionalities of the Maple functions <code>besselSubst</code>, <code>findBesselνf</code>, <code>changeOfVar</code> for SymPy.
-Implement <code>exponent_difference</code> for a differential operator L at any point <code>p</code>. Meanwhile I would start preparing for Phase 2 Evaluation.
+Implement <code>exponent_difference</code> for a differential operator <code>L</code> at any point <code>p</code>. Meanwhile I would start preparing for Phase 2 Evaluation.
 
 == Week 10, 11 (August 1 - August 15) ==
 
