@@ -117,7 +117,7 @@ I am comfortable with STL and algorithms. I am also currently improving my skill
 
 * [Added](https://github.com/sympy/sympy/pull/12450) a bunch of constants to `sympy/physics/units` **(Merged)**
 * [Refactored](https://github.com/sympy/sympy/pull/12291) `printing/pretty/pretty.py` to use `pretty_symbology.py` **(Pending)**
-* [Worked](https://github.com/sympy/sympy/pull/12118) on porting `SymEngine` to `phyics/optics` **(Pending)**
+* [Worked](https://github.com/sympy/sympy/pull/12118) on porting `SymEngine` to `physics/optics` **(Pending)**
 
 # Project Overview
 
