@@ -63,12 +63,12 @@
 
 Hi, I am Mohit Chandra. I am currently in my second year and pursuing (B.Tech + M.S) in Computer Science and Engineering from International Institute of Information Technology, Hyderabad, India. I was interested in programming from a small age and was first introduced with Java in 8th standard. From then I have never looked back and have learned many technologies and languages.
 
-I was introduced to python as part of the university curriculum and I liked the philosophy behind python so good that it has become my preferred choice of language.I have been working in python for almost 1 and a half year now and in the time being I have explored many libraries and worked on many projects. I had the opportunity to create:
-1. A Tetris Game (using pygame)
-2. A blogging website like “Quora” (using Django web framework)
-3. Another quizzing web app (using web2py)
-4. Web-scrapper (using beautiful soup library)
-5. Project on Fine-grained Data Visualisation
+I was introduced to **python** as part of the university curriculum and I liked the **philosophy behind python** so good that it has become my preferred choice of language.I have been working in python for almost 1 and a half year now and in the time being I have explored many libraries and worked on many projects. **I had the opportunity to create**:
+1. [A Tetris Game (using pygame library)](https://github.com/mohit3011/Super-Tetris)
+2. [A blogging website like “Quora” (using Django web framework)](https://github.com/mohit3011/django_blog_project)
+3. [Another quizzing web app (using web2py)](https://github.com/mohit3011/Quiz-Mate)
+4. [Block Game on Open-Gl-3d](https://github.com/mohit3011/OpenGl_3D_game)
+5. [Project on Fine-grained Data Visualisation](https://github.com/mohit3011/Fine-Grained-Data-Visualisation)
 
 and many more. 
 
@@ -150,7 +150,7 @@ Vector calculus (and Vector integration) is a very fundamental tool for analyzin
 
 My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I face many problems which require concepts of vector calculus and integration due to its immense applications in physics and mathematics. A successful implementation of the proposed project would mean that Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus.
 
-Another reason for choosing this project was the fact that I really like vector mathematics due to its awesome applications and the ideas behind it. The real beauty of vector mathematics lies in the fact that how it relates physics to mathematics. Secondly, I like working in Python a lot because of its ease and efficient coding style and functionalities. So, through this project, I would be able to explore two of my favorite things (i.e mathematics and python) more.
+Another reason for choosing this project was the fact that **I really like vector mathematics** due to its awesome applications and the ideas behind it. The real beauty of vector mathematics lies in the fact that how it relates physics to mathematics. Secondly, I like working in Python a lot because of its ease and efficient coding style and functionalities. So, through this project, I would be able to explore two of my favorite things (i.e mathematics and python) more.
 
 ## Idea Behind The Project
 
@@ -448,7 +448,7 @@ In this subpart, I would work on the surface integrations using the 2-form diffe
 
 But, still, I have provided a solution for getting the surface integration for `n-dimensions` **for scalar as well as vector fields**.
 
-* **`Scalar Surface Integration`** For this type of integration we have a scalar Field in terms of variables in n-dimensions namely {x_1 , x_2, .... , x_n} then ** Scalar surface integration is given by **
+* **`Scalar Surface Integration`** For this type of integration we have a scalar Field in terms of variables in n-dimensions namely {x_1 , x_2, .... , x_n} then **Scalar surface integration is given by**
 
 ![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;F(x(s,t))*\left&space;\|&space;N(s,t)&space;\right&space;\|dsdt) where **x(t)** represents the parametrized path in terms of parametrized variables , **N** represents the normal.
 
