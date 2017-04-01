@@ -138,6 +138,6 @@ After summer, I have another month before the end of my vacation so I'm going to
 
 * [1] Derek F.Holt, Bettina Fick, Eamonn A.O'Brian. _Handbook of Computational Group Theory_, 2005
 * [2] [GAP Manual on testing finiteness of FpGroups](https://www.gap-system.org/Manuals/doc/ref/chap47.html#X86C43E3B81ED25DC)
-* [3] [Gaurav Dhungra's GSoC 2016 proposal](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Gaurav-Dhingra%3A-Group-Theory)
+* [3] [Gaurav Dhingra's GSoC 2016 proposal](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Gaurav-Dhingra%3A-Group-Theory)
 * [4] [GAP Manual on Knuth-Bendix rewriting systems](https://www.gap-system.org/Manuals/pkg/kbmag-1.5.3/doc/manual.pdf)
 * [5] [A thesis on Knuth-Bendix Algorithm](http://homepage.cs.uiowa.edu/~astump/papers/thesis-wehrman.pdf)
