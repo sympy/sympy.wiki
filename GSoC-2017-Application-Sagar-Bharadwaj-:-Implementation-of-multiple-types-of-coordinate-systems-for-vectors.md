@@ -280,6 +280,7 @@ Final evaluation Period
 - (**Merged**) `fibonacci` rewritten in terms of `GoldenRatio` #12167
 - (**Merged**) Evaluation of a `fibonacci` limit #12167
 - (*Unmerged*) Corrections to `str` set printing #12112
+
 ## Concerned Issues
 - (**Fixed**) Needed to change `str` printing of logic expressions #11435
 - (**Fixed**) `fibonacci` limit evaluation #10382
