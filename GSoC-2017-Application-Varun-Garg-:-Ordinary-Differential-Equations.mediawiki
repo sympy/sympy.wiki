@@ -90,7 +90,7 @@ I have always been in love in Mathematics. In my free time, I also try to get ho
 
 == Abstract ==
 
-Aaron Meurer started the work on ODE Solver as his GSoC project in 2009. More work on ODE was done by Manoj Kumar during GSoC project in 2013 which also included an implementation of Lie Group methods for first order ODEs.
+Aaron Meurer started the work on ODE Solver as his GSoC project in 2009. More work on ODE was done by Manoj Kumar during GSoC project in 2013 which also included an Implementation of Lie Group methods for first order ODEs.
 
 My project proposal would be dealing with the implementation of the following features.
 
