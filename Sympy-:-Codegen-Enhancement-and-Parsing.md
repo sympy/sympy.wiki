@@ -1,6 +1,7 @@
 #  Proposal  
 ##  Abstract
 Sympy a Computer Algebra System written in python has `printing` and `utilities.codegen` as sub modules inside it, which interacts with each other and generate routines in different languages from a given Sympy expression.My Proposal aims to generate optimized and enhanced code by the use of some optimization tricks and add some supports which are not implemented yet.  
+I would also like to work on parsing module to add some parsers which will help non sympy users to gain the benefits of Sympy features.
 ##  Deliverables  
 1. **Generated C codes should support Complex implementation.**
 ```
@@ -96,5 +97,4 @@ The code should be executed like this:
 'x && y'
 ```  
 It is related to issue https://github.com/sympy/sympy/issues/5353, as discussed there the error lies inside the `sympy_parser` which parses `x & y` as And(x,y). So I would like to work on this as this would resolve the anomaly of programmers who want to generate code with both bitwise and logical operators.  
-#  Benefits to the Community  
-
+7. **Parsing of C-like expressions to instances of Sympy**
