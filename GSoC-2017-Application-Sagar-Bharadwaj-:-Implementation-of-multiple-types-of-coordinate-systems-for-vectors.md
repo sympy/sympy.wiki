@@ -193,7 +193,7 @@ I would spend this time studying the already existing `sympy.vector` module thor
 
 Rewrite the class `CoordSysCartesian` in `sympy.vector.coordsysrect`. The name of the class would be changed. The class would be rewritten such that it forms the main Python class that represents all Orthogonal Curvilinear coordinate systems (described above). This would involve considerable alterations.  
 *For Example* : The user will no longer prefer to refer to the base scalars as `coordsystem.x`, `coordsystem.y` and `coordsystem.z` as these are cartesian conventions. Rather, provision will have to be made to refer to them using the vector names passed. (Currently they are used only in `str` printing).  
-eg. `coordsystem.r`, `coordsystem.theta`, coordsystem.phi`.  
+eg. `coordsystem.r`, `coordsystem.theta`, `coordsystem.phi`.  
 Same argument would hold true for base vectors.  
 
 The class will also contain hard coded dictionaries with built in coordinate system names (string) mapped to `f`, `g` and `h` functions described above. There will also be dictionaries mapping them to *Lame parameters*. 
