@@ -66,7 +66,7 @@ By this time I will begin work on implementing linear transformations in w.r.t. 
 
 In this period I plan to work on implementing the algebraic properties of linear transformations.
 
-## Week 10 to Week 12
+## Week 10 to Week 12 (August 6 - End of coding period)
 
 Buffer weeks for final revisions, merging the documentation and adding additional tests if required.
 
