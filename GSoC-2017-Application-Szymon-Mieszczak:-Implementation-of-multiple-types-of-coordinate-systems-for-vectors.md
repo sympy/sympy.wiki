@@ -66,6 +66,8 @@ improved.
 
 #### Pull Requests:
 
+* [Repair is_tangent method in Ellipse class](https://github.com/sympy/sympy/pull/12475)[Open]
+* [Polygon intersection](https://github.com/sympy/sympy/pull/12474)[Open]
 * [Simplification in Ellipse intersection method](https://github.com/sympy/sympy/pull/12470)[Merged]
 * [Clean up test_line](https://github.com/sympy/sympy/pull/12434) [Merged]
 * [Parabola intersection](https://github.com/sympy/AAAAsympy/pull/12347) [Merged]
