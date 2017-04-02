@@ -20,6 +20,8 @@ I'm not sure what I would consider the most advanced feature of Python.  I do re
 
 I've been using git with projects since high school for collaboration with other developers and for version controlling my own software.  I also have some experience with other version control systems (svn and ClearCase).
 
+I have a pending PR here: [Removed lots of bare except clauses #12477](https://github.com/sympy/sympy/pull/12477)
+
 ## The Project
 
 By the end of the project, I would like to have a fast, working implementation of Featherstone's method as part of SymPy.  I'm really interested in learning more about algorithms for this, and I'm also glad for the opportunity to contribute to making SymPy a useful open source alternative for doing computations like this.  I want to work on SymPy because I really love using Python for mathematical applications, but so many people end up using non-free software like MATLAB or Mathematica because they think those applications are better, and I'd like to be a small part of changing that.  I have also tried using Sage in the past, but it wasn't really a good experience because of its reliance on so many external libraries that makes it somewhat cumbersome.  I love the fact that SymPy is written entirely in Python for that reason.
