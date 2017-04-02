@@ -97,4 +97,101 @@ The code should be executed like this:
 'x && y'
 ```  
 It is related to issue https://github.com/sympy/sympy/issues/5353, as discussed there the error lies inside the `sympy_parser` which parses `x & y` as And(x,y). So I would like to work on this as this would resolve the anomaly of programmers who want to generate code with both bitwise and logical operators.  
-7. **Parsing of C-like expressions to instances of Sympy**
+7. **Parsing of C-like expressions to instances of Sympy**  
+I would like to add a parser inside parsing module to parse C-like expressions to the instances of Sympy, which will help C programmers to pass complex mathematical expressions in C to sympy and the parser will parse the C-like expression to instances of Sympy and then Sympy will calculate from the expression and generate the corresponding result or routine in C to the user.  
+8. **Implementation of `Text-based functions`**  
+I would like to add an ability to sympy using which general users can interact with the sympy, e.g. consider that a non-programmer would like to know integration of cos(sin(tan(x))) w.r.t x. So here he need not know the correct syntax for computing this in sympy, He will just write `integrate cos(sin(tan(x))) w.r.t x' and then sympy will parse that into instances of sympy and produce the result after computation.      
+Note : - Reg. last 2 proposals my approach will be to do some edit in sympify i.e add an attribute type so that the sympify will be able to know which parser to call and set python as default.    
+##  Planning   
+I am willing to give approx. 4 hrs per week during pre-GSoC period to get in touch with the mentors and get deeper into parsing codebase and `pycparser` codebase.During GSoC period I am willing to give 8hrs. daily.   
+**Week 1**  
+In this week I will start working on the implementation of `exp2()`,`expml()` and `fma()` inside code printer.As I have already familiarized myself with code printer codebase, SO this won't take much time.      
+**Week 2**    
+In this week I will start working on the implementation of horner's rule in generated C routine.        
+**Week 3**  
+In this week I will start working on the implementation of `complex.h` header file and corresponding printing methods to print functions inside that header file.        
+**Week 4**   
+In this week I will start working on the implementation of Sum function inside code printer and this will require a little bit of thought reg. it's implementation. As discussed in the issue the problem was adding this inside another expression so I am planning on implementing this with the help of function.   
+**Week 5**   
+In this week I will switch my work to parsing module and start working on resolving parsing anomaly of the bitwise operator and logical operator.    
+**Week 6, 7**    
+In this week I will start working on developing parser for C.    
+**Week 8, 9, 10, 11**    
+In this week I will start working on implementing a parser to parse text-based function.As this is a little bit difficult comparative to others I am giving this maximum time of 4 weeks and here I will also work on `core.sympify` as I have to add some attributes to `sympify()` and make proper calls to correct parser and import parsing modules.    
+**Week 12**     
+In this week I will debug the whole project I have done and submit it.    
+**I would like to start work as soon as possible so that I can assure successfull completion of my project and debug it.**   
+## Related Work   
+Related works include the `PLY` package and `pycparser` which parses C-like expressions and PLY has tools i.e lex and Yacc implemented in it.    
+##  About me    
+**Name** : - Satya Prakash Dwibedi     
+**E-mail** :- akash581050@gmail.com      
+**GitHub** :- SatyaPrakashDwibedi    
+**Ph.No**  :- +917751844623    
+##  Biographical Information          
+I am a 3rd. year student at College of Engineering and Technology, BBSR, India in Information Technology. I am an intermediate python programmer. I am passionate about making things work fast, efficient and make them as general as possible.   
+Note: - I belong to TimeZone GMT+5.30.So I would request assigned mentor to give me complete details of his schedule so that I would cope up with him and adjust my time accordingly.   
+##  How do I fit in     
+### **Me as the programmer**
+* **Platform and Editor**  
+I work on windows platform and prefer IDLE(Python GUI) as primary editor for python and sometimes Sublimetext3.
+I prefer IDLE because it gives python type look and I prefer it over other interpreters because it's light and doesn't
+take much CPU space.
+* **Programming Experience**     
+I started coding in C in my first year, then took C++ in the second year and I love C because it has the powerful thing called pointers using which we can manipulate hardware and memory blocks.Then in my third year I just tried to learn this new language called Python but after writing 3-4 lines of code I fell in love with it because as it's said: "SIMPLICITY IS BEAUTY". 
+I also have experience in SQL, Java and now I have Javascript and HTML in my Sem. so I am almost at the end of the completion of these languages.  
+      Projects I have done include:  
+         1. https://github.com/SatyaPrakashDwibedi/File_Reader: -  Reads a text file choose by user; designed using Python  
+         2. https://github.com/SatyaPrakashDwibedi/TEXTEDITOR: -  A simple Text Editor  
+         3. https://github.com/SatyaPrakashDwibedi/Proposal_card: - A proposal card to ask a girl out.  
+    I love open source coding as it helps to know other developers and improve one’s coding abilities as well as innovating ideas to solve problems and lets students and developers like us to manipulate codes according to our requirement.
+* **Flavours of `sympy`**  
+     Consider the following code snippet
+```
+>>> x,y=symbols('x y',integer=True)
+>>> from sympy.utilities.codegen import codegen
+>>> [(c,d),(e,f)]=codegen(("f",x**y),"C",header=False,empty=True)
+>>> print d
+#include "f.h"
+#include <math.h>
+
+double f(int x, int y) {
+
+   double f_result;
+   f_result = pow(x, y);
+   return f_result;
+
+}
+
+``` 
+this is cool because instead of 6 lines in C, I just had to write 4 line in `python` using `Sympy` package. This is just a glimpse of how marvelously it can help to solve complicated mathematical statements.
+This is not just one and It can solve complicated mathematical statements 
+```
+>>> i=symbols('i')
+>>> expr=Sum(sin(cos(sin(i)))**2,(i,0,9))
+>>> expr.doit()
+sin(cos(sin(8)))**2 + sin(cos(sin(5)))**2 + sin(cos(sin(2)))**2 + sin(cos(sin(1)
+))**2 + sin(cos(sin(4)))**2 + sin(cos(sin(7)))**2 + sin(cos(sin(9)))**2 + sin(co
+s(sin(6)))**2 + sin(cos(sin(3)))**2 + sin(1)**2
+```
+So, basically it's awsome.
+* **Qualifications I do have to implement the idea**  
+I have done programming in python and made myself familiarized with code-printer codebase and codegen codebase and solved some issues:   
+1. https://github.com/sympy/sympy/pull/12298 (merged)
+2. https://github.com/sympy/sympy/pull/12433 (to be merged)
+also Opened some issues:       
+1. https://github.com/sympy/sympy/issues/12423 (solved)
+2. https://github.com/sympy/sympy/issues/12453 (work to be carried on during GSoC period)
+3. https://github.com/sympy/sympy/issues/12356 (found duplicate and work to be crried on during GSoC period)
+So I will have less problem in fixing issues I have mentioned and as I have some experience in C I can easily detect my bugs while fixing it.       
+I also have thorough knowledge about how Git, Gitter, Mailing list works and also the code of conduct.      
+As I have made myself familiarized with reading source code, so it won't be difficult for me to read other's source codes so I will face less problem while reading parsing source code.      
+I have taken the compiler design course at the college level and will get deeper into it during the pre-GSoC period and focus mainly on the application part.   
+I am willing to complete my project successfully promise not to leave in between by disappointing you.   
+I am promising to put my best.     
+# References      
+1. Codegen Ideas    
+2. Codegen Notes   
+3. Parsing Wiki   
+4. https://github.com/sympy/sympy/wiki/GSoC-2009-Application-Aaron-Meurer     
+5. Cpp manuals.
