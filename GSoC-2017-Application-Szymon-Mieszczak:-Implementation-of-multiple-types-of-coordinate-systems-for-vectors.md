@@ -262,7 +262,19 @@ system with vector. From **@Upabjojr**
 I know that the Vector has information about its coordinate system. We can get
 it using `args` so it is possible to remove explicit setting `coordinate` in
 a function.
+#### Overloading operators
 
+following the **@brombo** [suggestion](https://groups.google.com/forum/#!topic/sympy/t39U5H-ze5g),
+I would like to introduce overload operator `*` and `^` for differential operation. 
+Operation will look this:
+```python
+gradient(f) = del * f
+divergence(V) = del * V
+curl(V) = del^V
+```
+Where `f` is a scalar field and `V` is a vector field.  
+
+ 
 #### Possible extension:
 
 Using Lamé coefficient, instead of hard typing every coordinates separately, it
@@ -295,6 +307,7 @@ finishing my GSoC project.
 
 #### Additional information
 
+
 Before the beginning of the coding period I have still studies but I will be
 spending as much time as possible to get prepared to work. In that time, I
 would like prepare majority of tests for new classes and methods. Fortunately,
@@ -316,12 +329,13 @@ their time.
 * Create from the beginning or adapt some elements from @jbbskinny PR
   `CoordSystem3D` class.
 * This stage is the longest and the most difficult.
-* At the early beginning or even before GSoC start I will create **PR**, which
+* At the early beginning or even before GSoC starts, I will create **PR**, which
   will be updated.
 
 ### Week 3,4 [June 14th - June 27th]
 * [**PR**] Finishing and polishing previous part. I think ready `CoordSystem3D` class
   with documentation and fully tested is nice thing to evaluation.
+* [**PR**] Create structure for nabla operator, to introduce overloading `*` and `^`
 
 ### Evaluation [June 26th- June 30th]
 
@@ -330,16 +344,16 @@ their time.
   `VectorZero`) and `Point` classes.  This classes have dependency to Cartesian
   system. For example class `Point` has method `express_coordinate`. We need
   to take into account different coordinate system.
-* Rebuild `Orienter` and `Del` classes.
+* [**PR**]Rebuild `Orienter`.
 
 ### Week 7, 8 [July 12th - July 25th]
 * [**PR**] Look into `BassisDependent` classes. These classes have overriden method, but
   I'm still not sure, if we shouldn't change something here. It's better to
   leave some time and look at that problem when previous task will be ready.
 * [**PR**] I would like to change unit vector symbol depending on the coordinate system.
-  For example, for Cartesian unit vector are j, j, k, but for spherical
-  coordinate symbol are r, phi, theta. The changes in `CoordSystem3D`, `Vector`
-  and `BaseScalar` will be needed.
+  For example, for Cartesian unit vector, common symbol are j, j, k, but for spherical
+  coordinate symbol unit vectors are r, phi, theta. The changes in `CoordSystem3D`,
+  `Vector` and `BaseScalar` will be needed.
 
 ### Evaluation [July 24th- July 28th]
 
@@ -354,9 +368,168 @@ their time.
 * Polishing every previous part. I would like spend here the most possible time
   on adding examples to documentation. My ideal example here is Wolfram
   Documentation, where everything what is needed, user can pull out from
-  documentation. I think it' really instructive.
+  documentation. I think it's really instructive.
 
 ## Attachment
+
+I'm presenting here basic concept of introducing Lame coefficient. 
+```python
+from __future__ import division
+from sympy import *
+from sympy import sin, cos
+
+x, y, z = symbols('x y z', real=True)
+
+
+class LameCoef:
+    def __init__(self, *args, **kwargs):
+        pass
+
+    def trasformation_equations(self):
+        pass
+
+    def get_lame_coefficient(self):
+        return self.h1, self.h2, self.h3
+
+    def h1(self):
+        pass
+
+    def h2(self):
+        pass
+
+    def h3(self):
+        pass
+
+
+class CartesianCoef(LameCoef):  # Lame coefficient for Cartesian coordinate system
+    def trasformation_equations(self):
+        return 1, 1, 1
+
+    def h1(self):
+        return 1
+
+    def h2(self):
+        return 1
+
+    def h3(self):
+        return 1
+
+
+class SphericalCoef(LameCoef):  # Lame coefficient for Spherical coordinate system
+    def trasformation_equations(self):
+        return x * sin(y) * cos(z), x * sin(y) * sin(z), x * cos(y)
+
+    def h1(self):
+        return 1
+
+    def h2(self):
+        return x
+
+    def h3(self):
+        return x * cos(y)
+
+
+class CurvilinearCoef(LameCoef):  # General class for any curvilinear system
+    def __init__(self, *args, **kwargs):
+        LameCoef.__init__(self, *args, **kwargs)
+        try:
+            self.eq1, self.eq2, self.eq3 = kwargs['eq1'], \
+                                           kwargs['eq2'], \
+                                           kwargs['eq3']
+        except KeyError:
+            raise ValueError('Wrong set of parameters')
+
+    def trasformation_equations(self):
+        return self.eq1, self.eq2, self.eq3
+
+    def h1(self):
+        return simplify(sqrt(diff(self.eq1, x) ** 2 +
+                             diff(self.eq2, x) ** 2 +
+                             diff(self.eq3, x) ** 2))
+
+    def h2(self):
+        return simplify(sqrt(diff(self.eq1, y) ** 2 +
+                             diff(self.eq2, y) ** 2 +
+                             diff(self.eq3, y) ** 2))
+
+    def h3(self):
+        return simplify(sqrt(diff(self.eq1, z) ** 2 +
+                             diff(self.eq2, z) ** 2 +
+                             diff(self.eq3, z) ** 2))
+
+
+class CoeffProvider:
+    coordinates_mapping = {
+        'cartesian': CartesianCoef,
+        'spherical': SphericalCoef
+    }
+
+    def get_coefficients(self, *args, **kwargs):
+        if len(args) == 1:
+            return CoeffProvider.coordinates_mapping[args[0]]()
+        elif len(kwargs) == 3:
+            self.eq1, self.eq2, self.eq3 = kwargs['eq1'], kwargs['eq2'], kwargs['eq3']
+            return CurvilinearCoef(**kwargs)
+        else:
+            raise ValueError('Wrong set of parameters')
+
+
+class CoordSys3D:
+    def __init__(self, name, *args, **kwargs):
+        self.name = name
+        if len(args) == 1:
+            self.coeff = CoeffProvider().get_coefficients(args[0])
+        else:
+            try:
+                self.coeff = CoeffProvider().get_coefficients(eq1=kwargs['eq1'],
+                                                              eq2=kwargs['eq2'],
+                                                              eq3=kwargs['eq3'])
+            except KeyError:
+                raise ValueError('Wrong set of parameters')
+
+    # Imitation of unit vector
+    @property
+    def q1(self):
+        return symbols('q1')
+
+    @property
+    def q2(self):
+        return symbols('q2')
+
+    @property
+    def q3(self):
+        return symbols('q3')
+
+    def print_coefficients(self):
+        print(self.coeff.h1(), self.coeff.h2(), self.coeff.h3())
+
+
+def gradient(scalar, coordinate):
+    a = 1 / coordinate.coeff.h1() * diff(scalar, x)
+    b = 1 / coordinate.coeff.h2() * diff(scalar, y)
+    c = 1 / coordinate.coeff.h3() * diff(scalar, z)
+    return simplify([coordinate.q1 * a, coordinate.q2 * b, coordinate.q3 * c])
+
+
+if __name__ == '__main__':
+    spherical_1 = CoordSys3D('sph1', 'spherical')
+    spherical_1.print_coefficients()
+
+    cartesian_1 = CoordSys3D('cart', 'cartesian')
+    cartesian_1.print_coefficients()
+
+    spherical_2 = CoordSys3D('sph2', eq1=x * sin(y) * cos(z),
+                             eq2=x * sin(y) * sin(z),
+                             eq3=x * cos(y))
+    spherical_2.print_coefficients()
+
+    cylindrical = CoordSys3D('cyl', eq1=x * cos(y), eq2=x * sin(y), eq3=z)
+    cylindrical.print_coefficients()
+
+    print(gradient(x ** 2 * sin(z), spherical_1))
+    print(gradient(z * cos(y) / x, cylindrical))
+
+```
 [1]: https://arxiv.org/abs/1702.04667
 [2]: https://arxiv.org/abs/1701.09125
 [3]: http://ab-initio.mit.edu/wiki/index.php/MIT_Photonic_Bands
