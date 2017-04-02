@@ -413,25 +413,21 @@ I will develop tests which checks:
 
 == Decision Tree Generation ==
 
-Francesco has already [https://raw.githubusercontent.com/Upabjojr/RUBI_integration_rules/master/RUBI_DownValues_FullForm.txt converted] RUBI rules written in Mathematica into AST syntax. He has also written a [https://gist.github.com/Upabjojr/bc07c49262944f9c1eb0 parser] which converts them to SymPy syntax.
+<code>DownValues</code> in Mathematica allows us to arrange the rules in order of their complexity. By using <code>FullForm[DownValues[ Int ]]</code>, we can generate AST syntax of rules. Francesco has already [https://raw.githubusercontent.com/Upabjojr/RUBI_integration_rules/master/RUBI_DownValues_FullForm.txt converted] RUBI rules written in Mathematica into AST syntax. He has also written a [https://gist.github.com/Upabjojr/bc07c49262944f9c1eb0 parser] which converts them to Python syntax.
 
-Mathematics rules can be converted into AST using <code>FullForm[HoldForm[ expression ]]</code>. <code>HoldForm</code> is used to hold to form of the expression unevaluated:
-
+Example the following Mathematica code: 
 ``` Mathematica
-In[1]:= HoldForm[1 + 1]
-Out[1]:= 1 + 1
+  If[EqQ[n,0] || EqQ[b,0] || EqQ[d,0],
+    (a+b*Sin[c+d*x])^n*x,
+  If[EqQ[a,0],
+    IntSin[c,d,b,n,x],
+  If[EqQ[n,1],
+    a*x + IntSin[c,d,b,n,x]
 ```
 
-And, <code>FullForm</code> is used to convert the expression into its full form which can be parsed using Francesco's parser.
+converts to:
 
-``` Mathematica
-In[1]:= FullForm[a^b]
-Out[1]:= Power[a, b]
-```
-
-Final output is of the form:
-
-``` python
+``` Python
 if (Or(EqQ(n, 0), EqQ(b, 0), EqQ(d, 0))):
     Mul(Pow(Add(a, Mul(b, Sin(Add(c, Mul(d, x))))), n), x)
 else:
@@ -439,11 +435,25 @@ else:
         IntSin(c, d, b, n, x)
     else:
         if (EqQ(n, 1)):
-            Add(Mul(a, x), IntSin(c, d, b, n, x))
-    ...
+            Add(Mul(a, x), IntSin(c, d, b, n, x))a
 ```
 
-* The parser needs to be improved to define each rule as indivdual function so as to make it compatible with manualintegrate.
+I will modify Francesco’s parser to generate decision tree from AST syntax of Mathematica rules. I previously wrote a [https://gist.github.com/parsoyaarihant/12fb3d977bcba3180afcf987e6468fac gist] which generates decision tree from the Mathematica syntax.
+
+Pseudo code for decision tree generator:
+``` python
+
+def decision_tree_generator(ast_string):
+    rules = parse_AST_rules()# get individual rules along with their pattern, 
+        #condition and transformed expression.
+
+    construct_tree(rules) # constructs decision tree based on the rules.
+
+    # construct_tree() creates a tree from the conditions of each rule where each node is a 
+    # condition and the leaves are transformed expression. By doing a inorder traversal of the tree, 
+    # we can generate decision tree.
+
+```
 
 = Timeline =
 
