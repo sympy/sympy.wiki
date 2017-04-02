@@ -231,7 +231,7 @@ where ![](https://latex.codecogs.com/gif.latex?\large&space;u_{1},&space;u_{2},.
 
 ## Approach
 
-My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 5 subparts.
+My approach for the implementation of the proposal,I have roughly divided my work into 5 subparts.
 **The five submodules/subparts are:**
 1. Creating a structure/class for n-dimensions (where n is a positive integer) vectors and methods related to it.
 1. Implementation of Line integrals (in n dimensions).
