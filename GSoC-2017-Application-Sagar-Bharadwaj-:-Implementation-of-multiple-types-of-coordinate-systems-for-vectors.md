@@ -282,6 +282,28 @@ Write well formatted documentation and tests for the Multiple coordinate system 
 **August 22 - August 29**  
 Final evaluation Period
 
+## Pull Request Submissions
+
+In the period mentioned, I'll be sending a new commit to my pull request (or creating a new PR, whatever is appropriate). Some commits might fail many tests and might not be merged because of inter dependencies. But all such anomalies will be cleared eventually.
+
+- After redefinition of `CoordSysCartesian` class before writing tests and docs for it. 
+  - Date : June 12 - June 13
+
+- After redefinition of `Del` class and taking care of differential geometry functions.
+  - Date : June 23 - June 24
+
+- After defining new Orienter classes.
+  - Date : July 10 - July 11
+
+- After redefining `Point` class
+  - Date : July 21 - July 23
+
+- After redefining `basisdependent` and taking care of previous fails that depended on functions in basis dependent.
+  - Date : August 7 - August 10
+
+- Final submission after correcting all previous fails
+  - Date : August 21 - August 22
+
 # Contributions to SymPy
 ## Pull Requests
 - (**Merged**) `str` printing of logic expressions changed #12108
