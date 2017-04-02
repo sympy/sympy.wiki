@@ -27,33 +27,39 @@ double f(double x) {
 ```  
 here it includes header file `math.h` whereas it should be a combination of header file `complex.h`, inbuilt function `cpow()` inside it, the function return type should be `double complex` and the result i.e. `f_result` should also be of `double complex` type as the result of complex power calculation is complex in most of the cases. 
 This also involves solving the issue https://github.com/sympy/sympy/issues/12453; which is actually issued by me.   
-2. **Rewrite expressions using `fma()` fused multiplication addition**  
+2. **Rewrite expressions using `fma()` i.e. fused multiplication addition**  
 Consider the expression `x*y+z`, calculating the expression value with integers is easy but if floating point values are involved then accuracy in the result is low because according to IEEE (http://en.wikipedia.org/wiki/IEEE_floating_point)   standard; after multiplication, the multiplied value should be rounded and checked for exceptions and then addition should be performed.Which may lead to loosing accuracy.  
  What `fma()` does is, it skips the rounding part and calculates the total value and then returns the result thus saving circuit time and gives us more accuracy.    
-3. **Implementing Polynomials inside Code printers using horner's rule**  
+3. **Gnerate routines to evaluate Polynomials using horner's rule**  
 ```
->>> ccode('poly(x*(x**2 + x - 1)**2)')
-"Poly(x**5 + 2*x**4 - x**3 - 2*x**2 + x, x, domain='ZZ')"
->>> fcode('poly(x*(x**2 + x - 1)**2)')
-"      Poly(x**5 + 2*x**4 - x**3 - 2*x**2 + x, x, domain='ZZ')"
->>> octave_code('poly(x*(x**2 + x - 1)**2)')
-"Poly(x**5 + 2*x**4 - x**3 - 2*x**2 + x, x, domain='ZZ')"
->>> [(c,d),(e,f)]=codegen(("f",poly(x*(x**2 + x - 1)**2)),"c",header=False,empty
-=True)
+>>> [(c,d),(e,f)]=codegen(("f",poly(x*(x**2 + x - 1)**2).eval(y)),"c",header=Fal
+se,empty=True)
 >>> print d
 #include "f.h"
 #include <math.h>
 
-double f(int x) {
+double f(double y) {
 
    double f_result;
-   f_result = Poly(x**5 + 2*x**4 - x**3 - 2*x**2 + x, x, domain='ZZ');
+   f_result = pow(y, 5) + 2*pow(y, 4) - pow(y, 3) - 2*pow(y, 2) + y;
    return f_result;
 
 }
 ```  
- As demonstrated above, though polynomials are printed but can't be used inside code; In above generated C routine it represents Polynomial as a Polynomial function but there is no such function in math.h header file or C.
-So In my project I would like to implement them using Horner's algorithm which is most efficient as it have time complexity of O(n) in compairison to naive algorithm for solving polynomials which have time complexity of  O(n^2).   
+ From above generated routine it can be seen that the polynomial is evaluated using naive algorithm or traditional algorithm which has multiple calls to pow and a time complexity of O(n^2) but using horner's rule the polynomial can be evaluated easily with a time complexity of O(n).  
+should be:  
+```
+#include "f.h"
+#include <math.h>
+
+double f(double y) {
+
+   double f_result;
+   f_result = y*(y*(y*(y*(y+2)-1)-2)+1);
+   return f_result;
+
+}
+```
 4. **Implementing Sum in code printers**  
  Consider the following code snippet:  
 ```
@@ -90,4 +96,5 @@ The code should be executed like this:
 'x && y'
 ```  
 It is related to issue https://github.com/sympy/sympy/issues/5353, as discussed there the error lies inside the `sympy_parser` which parses `x & y` as And(x,y). So I would like to work on this as this would resolve the anomaly of programmers who want to generate code with both bitwise and logical operators.  
-7. 
+#  Benefits to the Community  
+
