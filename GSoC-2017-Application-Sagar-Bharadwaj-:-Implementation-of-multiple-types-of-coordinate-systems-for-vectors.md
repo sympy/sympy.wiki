@@ -147,7 +147,7 @@ For example :
 - curl = (del operator) ^ (Vector Field)
 
 ## Scalar Potential
-The vector fields would now be described by using the new generalised base vectors. The infinitesimals must be and the vector field must be represented in the same coordinate system after which similar integration would follow.
+The vector fields would now be described by using the new generalised base vectors. The infinitesimals and the vector field must be represented in the same coordinate system after which similar integration would follow.
 
 ## Orienters
 Orienters would require some reimplementation as they have been primarily written for Cartesian coordinate system.    
