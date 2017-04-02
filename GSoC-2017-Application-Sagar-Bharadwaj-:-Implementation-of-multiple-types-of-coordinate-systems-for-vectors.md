@@ -271,7 +271,7 @@ More tests are written to exclusively test redefined functionalities in `basisde
 
 **August 11 - August 17**
 
-Work on `sympy.vector.vector` and `sympy.scalar.scalar`. All changes required in these files will be determined in the course of writing other modules. Such changes must be implemented in this period.  
+Work on `sympy.vector.vector` and `sympy.vector.scalar`. All changes required in these files will be determined in the course of writing other modules. Such changes must be implemented in this period.  
 
 **August 18 - August 21**
 
