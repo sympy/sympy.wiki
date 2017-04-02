@@ -34,6 +34,10 @@ To achieve the aforementioned, I started looking out for organisations, and with
 4. [#issue11759](https://github.com/sympy/sympy/pull/12424)(PR)
 5. [#issue12354](https://github.com/sympy/sympy/pull/12354)(PR)
 
+* To SymEngine : 
+1. I'm working on CSE(Common Subexpression Elimination)[#issue1219](https://github.com/symengine/symengine/issues/1219)
+
+
 ### Issues made : 
 1.[#issue12425](https://github.com/issues)
 * To [hyper -h2](https://github.com/bhavishyagopesh/hyper-h2/pulls?q=is%3Apr+is%3Aclosed) : Wrote tests for hyper-h2-protocol stack.
