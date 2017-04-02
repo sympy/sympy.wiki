@@ -126,7 +126,7 @@ Related works include the `PLY` package and `pycparser` which parses C-like expr
 ##  About me    
 **Name** : - Satya Prakash Dwibedi     
 **E-mail** :- akash581050@gmail.com      
-**GitHub** :- SatyaPrakashDwibedi    
+**GitHub** :- [SatyaPrakashDwibedi](https://github.com/SatyaPrakashDwibedi)    
 **Ph.No**  :- +917751844623    
 ##  Biographical Information          
 I am a 3rd. year student at College of Engineering and Technology, BBSR, India in Information Technology. I am an intermediate python programmer. I am passionate about making things work fast, efficient and make them as general as possible.   
@@ -190,8 +190,8 @@ I have taken the compiler design course at the college level and will get deeper
 I am willing to complete my project successfully promise not to leave in between by disappointing you.   
 I am promising to put my best.     
 # References      
-1. Codegen Ideas    
-2. Codegen Notes   
-3. Parsing Wiki   
-4. https://github.com/sympy/sympy/wiki/GSoC-2009-Application-Aaron-Meurer     
-5. Cpp manuals.
+1. [Codegen Ideas](https://github.com/sympy/sympy/wiki/Code-Generation-Ideas)    
+2. [Codegen Notes](https://github.com/sympy/sympy/wiki/Code-Generation-Notes)   
+3. [Parsing Wiki](https://github.com/sympy/sympy/wiki/Parsing)   
+4. [Aaron Meurer GSoC application 2009](https://github.com/sympy/sympy/wiki/GSoC-2009-Application-Aaron-Meurer)     
+5. [Cpp manuals.](http://en.cppreference.com/w/c/numeric/math)
