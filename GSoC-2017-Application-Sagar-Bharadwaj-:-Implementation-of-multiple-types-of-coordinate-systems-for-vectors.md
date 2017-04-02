@@ -284,7 +284,7 @@ Final evaluation Period
 
 ## Pull Request Submissions
 
-In the period mentioned, I'll be sending a new commit to my pull request (or creating a new PR, whatever is appropriate). Some commits might fail many tests and might not be merged because of inter dependencies. But all such anomalies will be cleared eventually.
+In the period mentioned under each division, I'll be sending a new commit to my pull request (or creating a new PR, whatever is appropriate). Some commits might fail many tests and might not be merged because of inter dependencies. But all such anomalies will be cleared eventually.
 
 - After redefinition of `CoordSysCartesian` class before writing tests and docs for it. 
   - Date : June 12 - June 13
