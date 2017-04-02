@@ -29,7 +29,7 @@ I only started using git fully 2 months ago but I've pretty much got the hang of
 * **Merged** [#12222](https://github.com/sympy/sympy/pull/12222)
 * **Merged** [#12329](https://github.com/sympy/sympy/pull/12329)
 * **Open** [#12264](https://github.com/sympy/sympy/pull/12264)
-* **Open** [#12455](https://github.com/sympy/sympy/pull/12455) - group theory related; would be useful in implementing some of the things in this proposal
+* **Merged** [#12455](https://github.com/sympy/sympy/pull/12455) - group theory related; would be useful for implementing some of the things in this proposal
 
 # Project
 
