@@ -4,6 +4,9 @@ Students, add links to your applications here.
 
 <!-- Please try to keep the proposals alphabetised by surname -->
 * [GSoC 2017 Application Sagar Bharadwaj : Implementation of multiple types of coordinate systems for vectors](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Sagar-Bharadwaj-:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors)      
+
+* [GSoC 2017 Application Aditya Chetan: Implementing a Vector space module](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Aditya-Chetan:-Implementing-a-Vector-space-module)
+
 * [GSoC 2017 Application Arif Ahmed: Improve Code Generation in SymPy](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Arif-Ahmed:-Improve-Code-Generation-in-SymPy)
 
 * [GSoC 2017 Application Arihant Parsoya: Rubi Integrator](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Arihant-Parsoya%3A-Rubi-Integrator)
