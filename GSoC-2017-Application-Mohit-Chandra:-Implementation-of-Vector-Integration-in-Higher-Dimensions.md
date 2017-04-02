@@ -233,11 +233,11 @@ where ![](https://latex.codecogs.com/gif.latex?\large&space;u_{1},&space;u_{2},.
 
 My approach for the implementation of the proposal would be based on Agile Model of Development. I have roughly divided my work into 5 subparts.
 **The five submodules/subparts are:**
-1. Creating a structure/class for higher dimension (higher than 3-D) vectors and methods related to it.
+1. Creating a structure/class for n-dimensions (where n is a positive integer) vectors and methods related to it.
 1. Implementation of Line integrals (in n dimensions).
-2. Surface integrals in (3-Dimensions)
+2. Surface integrals in (in n-dimensions)
 3. Stokes Theorem related module.
-4. Module on 3-D application of Line integration (if time permits)
+4. Module on 3-D application of Line integration.
 
 * My approach to tackling this issue would be based on **phase evolutionary model of development**, which means that I would be developing the modules in phases and first focussing on core functionalities in a module first.
 This would ensure that each module gets proper time and more time is spent on implementation & refinement of core functionalities.
@@ -765,9 +765,9 @@ During this period I would be able to devote **`6-7 Hours Daily`** which fulfill
 
 ## Post-GSoC Period
 
-* After starting to contribute in Sympy , I have realized that my passion lies in open-source contribution and thus I would continue my journey with Sympy.I would like to work and explore otheer modules and try to work on them too.
+* After starting to contribute in Sympy, I have realized that my passion lies in open-source contribution and thus I would continue my journey with Sympy.I would like to work and explore other modules and try to work on them too.
 
-* I would like to become an active member of this organization and bring progress through my contributions.
+* I would like to become an active member of this organization and conduct events for Sympy and python at my college so that more people can be encouraged to contribute. I would also like to take part in conferences like PyCon , SciPy conference.
 
 ***
 
