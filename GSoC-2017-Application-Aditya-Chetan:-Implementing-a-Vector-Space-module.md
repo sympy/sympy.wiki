@@ -38,21 +38,37 @@ The target is to construct an independent module focusing not only on various me
 
 I will use this time to familiarize myself with the existing code base and chalk out the specifics of my idea by discussing it with my mentors and the rest of the SymPy community. I have already used SymPy before and am pretty confident with using Python, so I can use more of this time to build up on my idea. I also plan to revisit my concepts in Linear Algebra and decide how best to integrate them into SymPy. 
 
-## Week 1 (June 26 - 2 July)
+## Week 1 (May 30 - June 7)
 
 I plan to read up about alternate implementations of vector spaces on other platforms. This will help me decide where do they lack and how I can make my own implementation better. 
 
-## Week 2
+## Week 2 (June 8 - June 15)
 
-I will start coding based on the findings that I make during Week 1. I think that this part of the project should be pretty straightforward and easy to code, so I will proceed to implement the portion that deals with subspaces. I plan to submit at least one PR this week, complete with the implementation of the vector space class at least.
+I will start coding based on the findings that I make during Week 1. I think that this part of the project should be pretty straightforward and easy to code, so I will proceed to implement the portion that deals with subspaces. I plan to submit at least one PR this week, complete with the implementation of the vector space class. The tests and documentation for the same shall be pushed along with the code as well.
 
-## Week 3 - Week 9
+## Week 3 (June 16 - June 24)
 
-I plan to finish my work on implementing Subspaces and study the matrix module to single out what all the methods that I plan to reimplement in my own module. As of now, I am yet to decide how and which all function will I be implementing. I will read up about what is necessary and begin my implementation. Again, I plan to submit a PR at least once every two weeks to avoid much work in resolving conflicts in the end. 
+I plan to finish my work on implementing subspaces and study the matrix module to single out what all the methods that I plan to reimplement in my own module. As of now, I am yet to decide how and which all functions I will be implementing. I will read up about what is necessary and begin my implementation. Again, I plan to submit a PR at least once every two weeks to avoid much work in resolving conflicts in the end. The tests and documentations for the modifications made till this period shall be pushed in this PR itself.
 
-## Week 10 - Week 12
+### Milestone 1 : Finish any unfinished work till this period for first evaluations by the mentor
 
-These two weeks shall be dedicated to creating test files and making functions to enable printing in different environments. 
+## Week 4 and Week 5 (June 27 - July 10)
+
+I plan to start off my work with importing the functions related to matrices into my own module and modify them to work well with my own class of vector spaces. This will lay the foundation for working with vectors belonging to vector spaces of m x n matrices which lie under the real field of numbers. The tests for the modifications made will be pushed along with the code. I will submit a PR at the end of this two week period.
+
+## Week 6 to Week 8 (July 11 - July 25) 
+
+By this time I will begin work on implementing linear transformations in w.r.t. different bases.  This period will be followed by a PR again with tests and documentation for the code added.
+
+### Milestone 2: Complete any unfinished work till this period for second evaluations by the mentor. 
+
+## Week 9 (July 29 - August 5)
+
+In this period I plan to work on implementing the algebraic properties of linear transformations.
+
+## Week 10 to Week 12
+
+Buffer weeks for final revisions, merging the documentation and adding additional tests if required.
 
 # Platforms used
 
