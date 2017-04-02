@@ -28,6 +28,8 @@ Students, add links to your applications here.
 
 * [GSoC 2017 Application Szymon Mieszczak: Implementation of multiple types of coordinate systems for vectors](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mieszczak:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors)
 
+* [GSoC 2017 Application Aaron Miller : Featherstone Method for Equations of Motion](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-:-Aaron-Miller---Featherstone-Method-for-Equations-of-Motion)
+
 * [GSoC 2017 Application Bhavishya : Efficient Equation of Motion Generation](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bhavishya-:-Efficient-Equation-of-Motion-Generation)
 
 * [GSoC 2017 Application Vedarth Sharma : Rewriting Matrices module to make it more organized and faster](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Vedarth-Sharma-:-Rewriting-the-Matrices-module-to-make-matrices-in-Sympy-faster-and-more-usable.)
