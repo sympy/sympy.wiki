@@ -243,7 +243,7 @@ Write tests and documentation for the new orienter functionality.
 
 Work on `sympy.vector.point.Point` class. Functions such as `position_wrt` and `express_coordiantes` need to be redefined.  
 New parameters indicating the output coordinate system needs to be included. That is, if the user wants the relative position vector in terms of a coordinate system other than Cartesian.  
-The algorithm where position is calculated based on the Point tree will be retained. Additional code should be added that converts the calculated Position vector (which in Cartesian) to the desired system.  
+The algorithm where position is calculated based on the Point tree will be retained. Additional code should be added that converts the calculated Position vector (which is in Cartesian) to the desired system.  
 
 *In Short* : Redefine the `Point` class  
 
