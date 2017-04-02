@@ -1,4 +1,3 @@
-**Application not complete yet**
 # Personal Information
 Heading|Details
 ------|-----
