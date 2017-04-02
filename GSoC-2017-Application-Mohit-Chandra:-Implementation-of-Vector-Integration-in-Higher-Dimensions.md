@@ -166,7 +166,9 @@ Alan, initially helped me by providing a [Research Paper on The Fundamental Theo
 
 Initially, I was a little bit confused and also misinterpreted the point of this project. But, thanks to Alan Bromborsky and **Kalevi Suominen** who corrected me and helped in shaping the idea. While working towards this proposal I was in **constant touch with Kalevi Suominen** through **email and gitter**. Through these conversations I cleared my various doubts & also discussed my ideas.
 
-[Link to email conversations with Kalevi](https://docs.google.com/document/d/1_Kh1IVz09QXthM_1jAitJiTZZ5NE5mbzC_KOoEt7_g4/edit?usp=sharing)
+[Link to email conversations with Kalevi Suominen](https://docs.google.com/document/d/1_Kh1IVz09QXthM_1jAitJiTZZ5NE5mbzC_KOoEt7_g4/edit?usp=sharing)
+
+I further got my draft **reviewed by Kalevi Suominen** and modified my proposal after his feedback about the project.
 
 ## How do I fit in?
 
