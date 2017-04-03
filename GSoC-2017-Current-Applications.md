@@ -20,7 +20,7 @@ Students, add links to your applications here.
 
 * [GSoC 2017 Application Gaurav Dhingra: Risch algorithm for symbolic integration](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration)
 
-* [GSoC 2017 Application Rishabh Daal: Risch algorithm for symbolic integration](https://drive.google.com/open?id=0B5fEq5IWDwUNN1pvbW5UOUhwVTg:-Risch-algorithm-for-symbolic-integration)
+* [GSoC 2017 Application Rishabh Daal: Risch algorithm for symbolic integration](https://drive.google.com/open?id=0B5fEq5IWDwUNN1pvbW5UOUhwVTg)
 
 * [GSoC 2017 Application Ranjith Kumar: Implementing Solvers for SymEngine](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Ranjith-Kumar:-Implementing-Solvers-for-SymEngine)
 
