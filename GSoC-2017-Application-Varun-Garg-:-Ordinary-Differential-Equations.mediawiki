@@ -464,15 +464,16 @@ I would primarily work on giving the final touch to the Algorithm and for variou
 
 My main focus would be to remove any kind of bugs and finishing off any remaining tasks if any.
 
-== Brief Description ==
+== Summary ==
+
 As per my Timeline goes, after the Community Bonding period, my first seven weeks go into completing the first two tasks which are '''Separation ansatz''' and '''Implementation of Lie Groups for Second Order ODE''' .
-The next six weeks go into making the third task possible viz. '''Solving Differential Equations in Terms of Bessel Functions'''. The third task is theoretically hardest among all the three but from the resources I went through, it is possible to find sufficient help for a practical implementation to finish it. That being said, my first priority would be to finish the first two tasks completely and then moving forward to the Bessel Functions. I am very optimistic about my Timeline and believe that all the 3 tasks would be completely by the end of term end. However even if one or two are left to be implemented in Bessel Functions, I would take them up as Issues immediately after August 29.
+The next six weeks go into making the third task possible viz. '''Solving Differential Equations in Terms of Bessel Functions'''. The third task is theoretically hardest among all the three but from the resources I went through, it is possible to find sufficient help for a practical implementation to finish it. That being said, my first priority would be to finish the first two tasks completely and then moving forward to the Bessel Functions. I am very optimistic about my Timeline and believe that all the 3 tasks would be completely by the end of term end. However even if one or two methods are left to be implemented in Bessel Functions, I would take them up as Issues immediately after August 29.
 
 = How do I fit in? =
 I believe that the idea of Ordinary Differential Equations has been floating since 2014 because all the previous applications on this topic I followed , somewhere or the other, some aspects or details about Implementations or Theory were missing. I believe have done proper study of the above mentioned ideas for my project and covered each and every detail required to make these ideas implemented as my project. Also due to my prior encounter with ODEs during my second semester and Singularities in third, I believe I have an extra edge due to better concepts and understanding. I have also been actively contributing to SymPy and I am quite familiar with the working environment here now thus buying me some extra time to work on proper detailing of my project if I get selected. Also, I would have no ongoing projects during my Summers this year and my semester would be over even before the community bonding period , hence, I would be able to devote myself completely to this project only.
 
 = Post GSoC =
-Being close to my heart, I will always stay a part of SymPy, either as a contributor or maybe a mentor for further GSoCs and keep contributing for years to come. I would always try to keep introducing/adding new functionalities to SymPy for a better experience. Google Summer of Code will prove as a great opportunity for me to be introduced to the open source world and be a part of the community.
+As mentioned earlier in the Summary of my Timeline, somehow if some part of my GSoC Project is left incomplete,I would be taking it up immediately after the Term End(August 29). Being close to my heart, I will always stay a part of SymPy, either as a contributor or maybe a mentor for further GSoCs and keep contributing for years to come. I would always try to keep introducing/adding new functionalities to SymPy for a better experience. Google Summer of Code will prove as a great opportunity for me to be introduced to the open source world and be a part of the community.
 
 = References =
 
