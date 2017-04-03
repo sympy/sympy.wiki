@@ -182,8 +182,8 @@ Start working on following issues, as I have already worked with code gen codeba
      * Implementing `Sum()` printing ability for code printers using functions.                    
 **June 6 - June 26**    
      * Implementing horner's rule for Polynomials evaluation inside generated code base.        
-     * Here I will switch to working on parsing module and work on resolving parsing issue of bitwise and logical  
-       operators.          
+     * Here I will switch to working on parsing module and work on resolving parsing issue of bitwise and logical      
+      operators.          
                           MID-TERM EVALUATION      
 **June 27 - August 15**       
 As working on parsing module requires a great deal of thought, So I would like to use most time on it.         
