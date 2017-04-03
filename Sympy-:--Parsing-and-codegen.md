@@ -167,7 +167,7 @@ i.e user can interact with Sympy using natural languages and can also know the f
 I am willing to give approx. 4 hrs daily during the pre-GSoC period to get in touch with the mentors and get deeper into parsing codebase and `pycparser` codebase.During GSoC period I am willing to give 8hrs. daily.          
 **Before May 4**       
       * Familiarize me completely with the parsing module's code base.    
-      * Revise Theory of Computation and Compiler Design courses.
+      * Revise Theory of Computation and Compiler Design courses.       
       * Study of implementation of parsing techniques.     
 **May 5 - May 30 (Before Official coding time)**    
       * self-coding and get my doubts cleared from gitter.              
@@ -181,12 +181,12 @@ Start working on following issues, as I have already worked with codegen codebas
   corresponding functions for complex values defined inside `complex.h` header file.     
      * Implementing `Sum()` printing ability for code printers using functions.                    
 **June 6 - June 26**    
-     * Implementing horner's rule for Polynomials evaluation inside generated code base.
+     * Implementing horner's rule for Polynomials evaluation inside generated code base.        
      * Here I will switch to working on parsing module and work on resolving parsing issue of bitwise and logical  
     operators.          
                           MID TERM EVALUATION      
 **June 27 - August 15**       
-As working on parsing module requires a great deal of thought, So I would like to use most time on it.
+As working on parsing module requires a great deal of thought, So I would like to use most time on it.         
      * Start working on adding parser for C-like expressions inside `parsing` module.        
      * Start working on developing parser for text based functions.      
 **August 15 - August 21**    
