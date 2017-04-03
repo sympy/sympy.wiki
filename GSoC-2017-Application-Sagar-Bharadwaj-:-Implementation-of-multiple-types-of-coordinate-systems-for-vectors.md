@@ -308,12 +308,12 @@ In the period mentioned under each division, I'll be sending a new commit to my 
 - (**Merged**) `str` printing of logic expressions changed #12108
 - (**Merged**) `fibonacci` rewritten in terms of `GoldenRatio` #12167
 - (**Merged**) Evaluation of a `fibonacci` limit #12167
-- (*Unmerged*) Corrections to `str` set printing #12112
+- (**Merged**) Corrections to `str` set printing #12112
 
 ## Concerned Issues
 - (**Fixed**) Needed to change `str` printing of logic expressions #11435
 - (**Fixed**) `fibonacci` limit evaluation #10382
-- (*Working on it*) `str` printing of sets #10672
+- (**Fixed** `str` part) `str` printing of sets #10672
 
 # References   
 - [Paper](http://odessa.phy.sdsmt.edu/~andre/homework/Phys481/Lame.pdf) by Victor I. Piercey.
