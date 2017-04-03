@@ -1,9 +1,40 @@
-#  Proposal  
+#  **Proposal**  
 ##  Abstract
-Sympy a Computer Algebra System written in python has `printing` and `utilities.codegen` as sub modules inside it, which interacts with each other and generate routines in different languages from a given Sympy expression.My Proposal aims to generate optimized and enhanced code by the use of some optimization tricks and add some supports which are not implemented yet.  
-I would also like to work on parsing module to add some parsers which will help non sympy users to gain the benefits of Sympy features.
-##  Deliverables  
-1. **Generated C codes should support Complex implementation.**
+Sympy a Computer Algebra System written in python has `parsing` as sub modules inside it, which converts python like expressions to instances of Sympy. My proposal aims to add some improvements in parsing module by adding parsers to parse C-like expressions to Sympy expressions as well as a parser to parse functions in textual format.        
+Sympy also has a submodule `printing` and `utilities.codegen` which interacts with each other and generate routines in different languages from a given Sympy expression.My Proposal aims to generate optimized and enhanced code by the use of some optimization tricks and add some supports which are not implemented yet.  
+##  Deliverables     
+Note:- Reg. next 2 proposals my approach will be to do some edit in sympify function inside `core.sympify` i.e to add an attribute type so that the sympify will be able to know which parser to call and set python as default for e.g:    
+```
+>>>  S('x++',type='C')
+x + 1
+``` 
+1. **Parsing of C-like expressions to instances of sympy**  
+I would like to add a parser inside parsing module to parse C-like expressions to the instances of Sympy, which will help C programmers to pass complex mathematical expressions in C to sympy and the parser will parse the C-like expression to instances of Sympy and then Sympy will calculate from the expression and generate the corresponding result or routine in C to the user.  
+i.e   
+```
+>>> expr =  sympify('x++ + ++x + x++',type='c')# here to pass a type of expression 
+>>> expr.subs(x,5)#here it converts the C-like expression to instances of sympy and returns result
+19  
+>>> x
+8
+>>> [(c,d),(e,f)]=codegen(('complex_sin',S(sin(sin(x++ + ++x + x++)),type='c')),'c',header=False,empty=True)
+>>> print d
+#include "complex_sin.h"
+#include <math.h>
+
+double complex_sin(double x) {
+
+   double f_result;
+   f_result = sin(sin(x++ + ++x + x++));#here it generates equivalent C code containing C-like expressions.
+   return f_result;
+
+}
+```    
+the above I showed just simple C-like expressions and similarly, we can also manipulate complex C-like expressions.     
+It will also help the users to manipulate previously written C file using Sympy.  
+2. **Implementation of `Text-based functions`**  
+I would like to add an ability to sympy using which general users can interact with the sympy, e.g. consider that a non-programmer would like to know integration of cos(sin(tan(x))) w.r.t x. So here he need not know the correct syntax for computing this in sympy, He will just write `integrate cos(sin(tan(x))) w.r.t x'` and then sympy will parse that into instances of sympy and produce the result after computation.        
+3. **Generated C codes should support Complex implementation.**
 ```
 >>> x=symbols('x',complex=True)
 >>> ccode('x**2')
@@ -28,10 +59,10 @@ double f(double x) {
 ```  
 here it includes header file `math.h` whereas it should be a combination of header file `complex.h`, inbuilt function `cpow()` inside it, the function return type should be `double complex` and the result i.e. `f_result` should also be of `double complex` type as the result of complex power calculation is complex in most of the cases. 
 This also involves solving the issue https://github.com/sympy/sympy/issues/12453; which is actually issued by me.   
-2. **Rewrite expressions using `fma()` i.e. fused multiplication addition**  
+4. **Rewrite expressions using `fma()` i.e. fused multiplication addition**  
 Consider the expression `x*y+z`, calculating the expression value with integers is easy but if floating point values are involved then accuracy in the result is low because according to IEEE (http://en.wikipedia.org/wiki/IEEE_floating_point)   standard; after multiplication, the multiplied value should be rounded and checked for exceptions and then addition should be performed.Which may lead to loosing accuracy.  
  What `fma()` does is, it skips the rounding part and calculates the total value and then returns the result thus saving circuit time and gives us more accuracy.    
-3. **Gnerate routines to evaluate Polynomials using horner's rule**  
+5. **Gnerate routines to evaluate Polynomials using horner's rule**  
 ```
 >>> [(c,d),(e,f)]=codegen(("f",poly(x*(x**2 + x - 1)**2).eval(y)),"c",header=Fal
 se,empty=True)
@@ -61,7 +92,7 @@ double f(double y) {
 
 }
 ```
-4. **Implementing Sum in code printers**  
+6. **Implementing Sum in code printers**  
  Consider the following code snippet:  
 ```
 >>> ccode(Sum(x**2,(x,0,9)))
@@ -71,7 +102,7 @@ double f(double y) {
 ```  
 As seen above code printers can't print `Sum`and if they are printing they are printing wrong as in case of octave.
 This is regarding the issue https://github.com/sympy/sympy/issues/10194 opened by asmeurer.  
-5. **Implementing `exp2` in place of `pow(2,x)`**  
+7. **Implementing `exp2` in place of `pow(2,x)`**  
 ```
 >>> ccode('2**x')
 'pow(2, x)'
@@ -80,7 +111,7 @@ Though above-generated code works well, but using `exp2()` instead of `pow()` wi
 Similarly, I would like to add functions:  
 `exp2f()` - for floating point function evaluation.  
 `expml(x)` - for calculating `exp(x)-1`  
-6. **Solving issue reg. bit wise operators and logical operators**  
+8. **Solving issue reg. bit wise operators and logical operators**  
 consider:  
 ```
 >>> ccode('x & y')
@@ -96,12 +127,20 @@ The code should be executed like this:
 >>> ccode('And(x,y)')
 'x && y'
 ```  
-It is related to issue https://github.com/sympy/sympy/issues/5353, as discussed there the error lies inside the `sympy_parser` which parses `x & y` as And(x,y). So I would like to work on this as this would resolve the anomaly of programmers who want to generate code with both bitwise and logical operators.  
-7. **Parsing of C-like expressions to instances of Sympy**  
-I would like to add a parser inside parsing module to parse C-like expressions to the instances of Sympy, which will help C programmers to pass complex mathematical expressions in C to sympy and the parser will parse the C-like expression to instances of Sympy and then Sympy will calculate from the expression and generate the corresponding result or routine in C to the user.  
-8. **Implementation of `Text-based functions`**  
-I would like to add an ability to sympy using which general users can interact with the sympy, e.g. consider that a non-programmer would like to know integration of cos(sin(tan(x))) w.r.t x. So here he need not know the correct syntax for computing this in sympy, He will just write `integrate cos(sin(tan(x))) w.r.t x' and then sympy will parse that into instances of sympy and produce the result after computation.      
-Note : - Reg. last 2 proposals my approach will be to do some edit in sympify i.e add an attribute type so that the sympify will be able to know which parser to call and set python as default.    
+It is related to issue https://github.com/sympy/sympy/issues/5353, as discussed there the error lies inside the `sympy_parser` which parses `x & y` as And(x,y). So I would like to work on this as this would resolve the anomaly of programmers who want to generate code with both bitwise and logical operators.   
+9. **Making Sympy more interactive using NLP techniques**   
+Note:- If time permits      
+Here my idea is to make `sympy` more interactive using NLP techniques:   
+for e.g.   
+```
+>>> sympify('(x+2)**2').subs(x,8)
+100
+>>> why
+8 + 2 = 10 
+10**2 = 100
+```  
+i.e user can interact with Sympy using natural languages and can also know the flow of calculation.
+ 
 ##  Planning   
 I am willing to give approx. 4 hrs per week during pre-GSoC period to get in touch with the mentors and get deeper into parsing codebase and `pycparser` codebase.During GSoC period I am willing to give 8hrs. daily.   
 **Week 1**  
@@ -187,8 +226,11 @@ So I will have less problem in fixing issues I have mentioned and as I have some
 I also have thorough knowledge about how Git, Gitter, Mailing list works and also the code of conduct.      
 As I have made myself familiarized with reading source code, so it won't be difficult for me to read other's source codes so I will face less problem while reading parsing source code.      
 I have taken the compiler design course at the college level and will get deeper into it during the pre-GSoC period and focus mainly on the application part.   
-I am willing to complete my project successfully promise not to leave in between by disappointing you.   
-I am promising to put my best.     
+The courses I have taken include:  
+    1. [Compiler Dsign](https://www.youtube.com/playlist?list=PLbMVogVj5nJQNjkHZgwuAlfQ9tzmQDxjA)    
+    2. [Theory of Computation](https://www.youtube.com/playlist?list=PLbMVogVj5nJSd25WnSU144ZyGmsqjuKr3)      
+**I am willing to complete my project successfully and promise not to leave in between by disappointing you.**   
+**I am promising to put my best.**     
 # References      
 1. [Codegen Ideas](https://github.com/sympy/sympy/wiki/Code-Generation-Ideas)    
 2. [Codegen Notes](https://github.com/sympy/sympy/wiki/Code-Generation-Notes)   
