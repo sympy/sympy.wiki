@@ -1,3 +1,4 @@
+**Updated Docs** [here](https://docs.google.com/document/d/1yCicYJ0hfS8APcXIqoBOacx8n2HnjfSfR7q4OshLGYI/)
 
 # Table Of Contents
 
