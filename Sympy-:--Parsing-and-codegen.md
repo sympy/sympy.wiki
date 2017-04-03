@@ -86,7 +86,7 @@ This also involves solving the issue [12453](https://github.com/sympy/sympy/issu
 5. **Rewrite expressions using `fma()` i.e. fused multiplication addition**  
 Consider the expression `x*y+z`, calculating the expression value with integers is easy but if floating point values are involved then accuracy in the result is low because according to [IEEE](http://en.wikipedia.org/wiki/IEEE_floating_point)   standard; after multiplication, the multiplied value should be rounded and checked for exceptions and then addition should be performed.Which may lead to loosing accuracy.  
  What `fma()` does is, it skips the rounding part and calculates the total value and then returns the result thus saving circuit time and gives us more accuracy.    
-6. **Gnerate routines to evaluate Polynomials using horner's rule**  
+6. **Implementing evaluation of polynomials using horner's rule**  
 ```
 >>> [(c,d),(e,f)]=codegen(("f",poly(x*(x**2 + x - 1)**2).eval(y)),"c",header=Fal
 se,empty=True)
@@ -175,15 +175,15 @@ I am willing to give approx. 4 hrs daily during the pre-GSoC period to get in to
       * With the help of my mentor I will get my goals and implementation techniques finalized.                  
 **May 30 - June 6 (Official coding period starts)**     
 Start working on following issues, as I have already worked with code gen codebase implementing this will be relatively easy for me.      
-     * printing of `exp2()` instead of `pow()` inside generated C routine.     
-     * printing of `fma()` inside generated codebase.         
-     * Printing of header file `complex.h` inside C codebase involving the complex variables and printing of         
-  corresponding functions for complex values defined inside `complex.h` header file.     
+     * Implementing `exp2()` instead of `pow()` inside generated C routine.     
+     * Implementing printer for printing `fma()` inside generated codebase.         
+     * implementing printers for addingheader file `complex.h` inside C codebase involving the complex variables and   
+       printing of corresponding functions for complex values defined inside `complex.h` header file.     
      * Implementing `Sum()` printing ability for code printers using functions.                    
 **June 6 - June 26**    
      * Implementing horner's rule for Polynomials evaluation inside generated code base.        
      * Here I will switch to working on parsing module and work on resolving parsing issue of bitwise and logical  
-    operators.          
+       operators.          
                           MID-TERM EVALUATION      
 **June 27 - August 15**       
 As working on parsing module requires a great deal of thought, So I would like to use most time on it.         
