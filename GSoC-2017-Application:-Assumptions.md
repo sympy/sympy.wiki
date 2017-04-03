@@ -56,12 +56,33 @@ Sudhanshu also used caching to implement new assumptions which fastened up the w
 
 ## What're you going to do?
 
-* I believe one of the first things is to solve few minor inconsistencies between assumption systems that is visible in issues of SymPy assumption module. This might not look difficult but is time taking so I'd be doing other work from this project alongside fixing this so that the conversations can go on at their pace.
+* Task1: I believe one of the first things is to solve few minor inconsistencies between assumption systems that is visible in issues of SymPy assumption module. This might not look difficult but is time taking so I'd be doing other work from this project alongside fixing this so that the conversations can go on at their pace.
 
 * Documentation. An exhaustive documentation for everything will be my first priority as I have been taught by the SymPy community which helped me understand code relatively easily.
 
-* Making old assumptions read mew assumptions internally. Currently we are using `_eval_is_real` method. This also would need some tests(and documentation). Errors can be pretty nasty here is the data leak is present.
+* Task2: Making old assumptions read new assumptions internally. Currently we are using `_eval_is_real` method. This also would need some tests(and documentation). Errors can be pretty nasty here is the data leak is present.
 
-* Expanding new assumptions to matrix( and functions too) would be neccessary this summer to expand usage of new assumptions in codebase. This would not only help it
+* Task3: Expanding new assumptions to matrix( and functions too) would be neccessary this summer to expand usage of new assumptions in codebase. This would not only help it
 
-* Refine: the major culprit of slowing down things would be fixed. The reason for slowing down is the fallback mechanism in ask that was introduced in #2508. This can be fixed but I would need some guidance here.
+* Task4: Refine: the major culprit of slowing down things would be fixed. The reason for slowing down is the fallback mechanism in ask that was introduced in #2508. This can be fixed but I would need some guidance here.
+
+# Timeline
+
+Community Bonding: Discuss improvements that can be implemented on refine.
+
+Phase 1: 
+
+Week 0-1.5: Task 1 
+Week 1.5-4: Task 2+ writing test for task two+ handling errors in case of inconsistency in new and old assumption declaration
+
+Phase 2:
+
+Week 5- 6: Expanding new assumptions to matrix
+
+Week 7-9: Expanding new assumptions to functions
+
+Week 10: Buffer week for any leftover work
+
+Week 11-12: Improve refine the best it's possible through valuable suggestions by my mentors.
+
+Week 13: Buffer week incase exams are scheduled anytime between the GSoC period.
