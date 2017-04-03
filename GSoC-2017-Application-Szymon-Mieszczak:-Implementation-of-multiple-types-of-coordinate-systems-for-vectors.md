@@ -70,7 +70,7 @@ improved.
 * [Polygon intersection](https://github.com/sympy/sympy/pull/12474) [Open]
 * [Simplification in Ellipse intersection method](https://github.com/sympy/sympy/pull/12470) [Merged]
 * [Clean up test_line](https://github.com/sympy/sympy/pull/12434) [Merged]
-* [Parabola intersection](https://github.com/sympy/AAAAsympy/pull/12347) [Merged]
+* [Parabola intersection]https://github.com/sympy/sympy/pull/12347 [Merged]
 * [Simplification `intersection()` in `Ellipse` class](https://github.com/sympy/sympy/pull/12306) [Merged]
 * [Improve plane class](https://github.com/sympy/sympy/pull/12293) [Merged]
 * [Use linsolve to finding intersections in Plane class. Realization of TODO task](https://github.com/sympy/sympy/pull/12289) [Merged]
@@ -537,7 +537,7 @@ if __name__ == '__main__':
 [2]: https://arxiv.org/abs/1701.09125
 [3]: http://ab-initio.mit.edu/wiki/index.php/MIT_Photonic_Bands
 [4]: http://iopscience.iop.org/article/10.1088/0953-8984/26/12/123202/pdf
-[5]: learngitbranching.js.org
+[5]: http://learngitbranching.js.org
 [6]: https://groups.google.com/forum/#!topic/sympy/lGnJxxv-1YE
 [7]: http://www.oodesign.com/
 [8]: https://github.com/sympy/sympy/pull/9937
