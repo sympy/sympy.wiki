@@ -18,6 +18,8 @@ Python was actually my first programming language, so I have quite a lot of expe
 
 I'm not sure what I would consider the most advanced feature of Python.  I do really like how dynamic everything is, allowing for creation of objects or variables based on information at runtime, as well as several constructs that aren't much more than syntactic sugar but are nonetheless incredibly convenient, such as list comprehensions, generator expressions, and list slicing.
 
+My favorite feature of SymPy isn't really single feature, it's the fact that SymPy is completely integrated into Python, allowing it to be used effortlessly in conjunction with Python's extensive collection of other libraries.  My favorite example of this is [here](http://www.moorepants.info/blog/npendulum.html).  I just love the fact that all these modules (especially the ones in the SciPy stack) can be used together to give functionality some people would only expect from non-free software.
+
 I've been using git with projects since high school for collaboration with other developers and for version controlling my own software.  I also have some experience with other version control systems (svn and ClearCase).
 
 PRs:
