@@ -415,8 +415,9 @@ V(L)         solution space of an operator L
 The steps A and B are done in line 1, step C is done in line 2, steps D and E are separated in the function <code>findBesselνf</code>, and step F is done in line 7. The first solution to step G in line 8 yields a representation of the solutions of <code>Lin</code>. If at the end no pair <code>(ν, f) ∈ P</code> gave an operator <code>M</code> that was equivalent to <code>Lin</code>, then <code>FAIL</code> is
 returned.
 
+Here, my main challenge would be to reproduce the functionality of Maple functions <code>besselSubst, findBesselνf, changeOfVar</code> and a <code>tranform_func</code> (for step 8) and to compute the possibilities <code>(ν, f)</code>.
 
-Here, my main challenge would be to reproduce the functionality of Maple functions <code>besselSubst, findBesselνf, changeOfVar</code> and a <code>tranform_func</code> (for step 8) and to compute the possibilities <code>(ν, f)</code>
+
 SymPy has <code>singularities.py</code> but I don't think that would suffice to comute singularities of a differential operator so I would also have to implement <code>singularity</code> method for this purpose.
 
 I would also try to introduce the checking of specific cases like <code>Logarithmic Case, Integer Case</code> etc. for which Algorithm could be tweaked to work faster using certain Lemmas and Theorems. If time allows, I would also work on the improvisation of the speed of the above algorithm.
