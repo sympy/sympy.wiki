@@ -22,4 +22,4 @@ I am a second year undergraduate student pursuing Bachelor of Technology in Comp
 
 My logical skills, and number theory abilities are fine to start contributing to SymPy via this project by standing on the shoulders of the giants who've already improved Assumption module a lot.
 
-As an entrepreneur and coder, I wrote two startups from scratch and with the help of great cofounding team who helped me take the product to customers(both startups are now dysfunctional) we were able to reach a fan base of 5000 people in a short amount of time on one startup(Clevercity) while the other one(Foodustaad) failed.
+As an entrepreneur and coder, I wrote two startups from scratch and with the help of great cofounding team who helped me take the product to customers(both startups are now dysfunctional) we were able to reach a fan base of [5000 people](https://www.facebook.com/clevercity.in/insights/?section=navLikes) in a short amount of time on one startup(Clevercity) while the other one(Foodustaad) failed.
