@@ -36,8 +36,6 @@ Students, add links to your applications here.
 
 * [GSoC 2017 Application Kanchana Ruwanpathirana: Implement Common Subexpression Elimination for SymEngine](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Kanchana-Ruwanpathirana:-Implement-Common-Subexpression-Elimination-for-SymEngine)
 
-* [GSoC 2017 Application Vedarth Sharma : Rewriting Matrices module to make it more organized and faster](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Vedarth-Sharma-:-Rewriting-the-Matrices-module-to-make-matrices-in-Sympy-faster-and-more-usable.)
-
 * [GSoC 2017 Application Varun Garg : Ordinary Differential Equations](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Varun-Garg-:-Ordinary-Differential-Equations)
 
 * [GSOC 2017 Application Maria Zameshina: Lie algebra from the angles of geometry](https://drive.google.com/file/d/0Byi233ZCbnVleHpadUVrNmlTRTA/view)
