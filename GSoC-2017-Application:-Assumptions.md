@@ -86,3 +86,6 @@ Week 10: Buffer week for any leftover work
 Week 11-12: Improve refine the best it's possible through valuable suggestions by my mentors.
 
 Week 13: Buffer week incase exams are scheduled anytime between the GSoC period.
+
+# References:
+`https://github.com/sympy/sympy/pull/2508`
