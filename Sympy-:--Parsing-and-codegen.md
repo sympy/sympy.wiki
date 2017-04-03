@@ -159,9 +159,10 @@ In this week I will start working on developing parser for C.
 In this week I will start working on implementing a parser to parse text-based function.As this is a little bit difficult comparative to others I am giving this maximum time of 4 weeks and here I will also work on `core.sympify` as I have to add some attributes to `sympify()` and make proper calls to correct parser and import parsing modules.    
 **Week 12**     
 In this week I will debug the whole project I have done and submit it.    
-**I would like to start work as soon as possible so that I can assure successfull completion of my project and debug it.**   
+**I would like to start work as soon as possible so that I can assure successful completion of my project and debug it.**   
 ## Related Work   
-Related works include the `PLY` package and `pycparser` which parses C-like expressions and PLY has tools i.e lex and Yacc implemented in it.    
+Related works include [`PLY`](https://en.wikipedia.org/wiki/PLY_(Python_Lex-Yacc)) which implements lex and Yacc tools for parsing purpose in python and [`pycparser`](https://github.com/eliben/pycparser) a parser to parse C language implementing this tool by the implementation of LR parsing technique.     
+My work in pre-GSoC period will be to get into their source code and getting an idea of how it is implemented in python and with reference to that I will implement parser for C expressions only and convert to instances of Sympy and after completion of them I will work on parser for Text based function implementation. 
 ##  About me    
 **Name** : - Satya Prakash Dwibedi     
 **E-mail** :- akash581050@gmail.com      
