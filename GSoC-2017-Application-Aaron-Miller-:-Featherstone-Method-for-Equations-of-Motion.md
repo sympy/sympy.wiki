@@ -20,7 +20,9 @@ I'm not sure what I would consider the most advanced feature of Python.  I do re
 
 I've been using git with projects since high school for collaboration with other developers and for version controlling my own software.  I also have some experience with other version control systems (svn and ClearCase).
 
-I have a pending PR here: [Removed lots of bare except clauses #12477](https://github.com/sympy/sympy/pull/12477)
+PRs:
+- [Removed lots of bare except clauses #12477](https://github.com/sympy/sympy/pull/12477) (Open)
+- [Replaced some asserts in non-test code with exceptions (#5090) #12485](https://github.com/sympy/sympy/pull/12485) (Open)
 
 ## The Project
 
