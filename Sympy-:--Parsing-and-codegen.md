@@ -261,7 +261,7 @@ I have taken the compiler design and Theory of computation course at the college
 The courses I have taken include:  
     1. [Compiler Dsign](https://www.youtube.com/playlist?list=PLbMVogVj5nJQNjkHZgwuAlfQ9tzmQDxjA)    
     2. [Theory of Computation](https://www.youtube.com/playlist?list=PLbMVogVj5nJSd25WnSU144ZyGmsqjuKr3)      
-Working on developing parsers will help me a lot as I am planning on designing a compiler for my semester project.
+Working on developing parsers will help me a lot as I am planning on designing a compiler for my semester project.     
 **I am willing to complete my project successfully and promise not to leave in between by disappointing you.**   
 **I am promising to put my best.**     
 # References      
