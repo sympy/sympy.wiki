@@ -145,8 +145,8 @@ Vector calculus (and Vector integration) is a very fundamental tool for analyzin
 1. **Implementation of a structure/class for handling `n-dimensional` vectors and their methods**.
 2. **Implementation of Line Integrals (In n-dimensional differential 1-form)**.
 3. **Work on implementation of Stokes Theorem**.
-4. **Implementation of Surface Integrals (In 3-dimensional differential 2-form)**.
-5. **Application of Line integration in 3-D(if time permits)**.
+4. **Implementation of Surface Integrals (In n-dimensional differential 2-form)**.
+5. **Application of Line integration in 3-D**.
 
 My motivation for choosing this project was that as an undergraduate student of engineering (or even as a science student) I face many problems which require concepts of vector calculus and integration due to its immense applications in physics and mathematics. A successful implementation of the proposed project would mean that Sympy would provide its user the capability to handle problems related to vector fields which mostly require vector calculus.
 
@@ -761,9 +761,9 @@ During this period I would be able to devote **`6-7 Hours Daily`** which fulfill
 
 ### Pull Requests
 
-* **First PR:** After the completion of `Week 5`.
-* **Second PR:** After the completion of `Week 9`.
-* **Third PR:** After completion of `Week 12`. 
+* **First PR:** After the completion of `Week 4`. (Before Phase-1 evaluation)
+* **Second PR:** After the completion of `Week 7`. (Before Phase-2 evaluation)
+* **Third PR:** After completion of `Week 12`. (Before final evaluation)
 
 ## Post-GSoC Period
 
