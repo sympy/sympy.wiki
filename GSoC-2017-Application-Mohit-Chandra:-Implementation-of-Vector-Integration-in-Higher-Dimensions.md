@@ -456,7 +456,7 @@ But, still, I have provided a solution for getting the surface integration for `
 
 **Note:** `The Function 'F' in the scalar surface integration can take nC2 combination of 2-form differential expression and thus it is valid in every case and is totally general`.
 
-* **`Vector Surface Integration:`**  Let D be a bounded connected region in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n-1}) & let ![](https://latex.codecogs.com/gif.latex?\large&space;X:D\rightarrow&space;\mathbb{R}^n) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;=&space;F_{1}dx_{1}\wedge&space;dx_{2}&space;&plus;&space;F_{2}dx_{2}\wedge&space;dx_{3}&space;&plus;&space;...&space;&plus;&space;F_{n-1}dx_{n-1}\wedge&space;dx_{n}&space;&plus;&space;F_{n}dx_{n}\wedge&space;dx_{1}) where **`F`**. Then **Vector surface integration is given by**
+* **`Vector Surface Integration:`**  Let D be a bounded connected region in ![](https://latex.codecogs.com/gif.latex?\large&space;\mathbb{R}^{n-1}) & let ![](https://latex.codecogs.com/gif.latex?\large&space;X:D\rightarrow&space;\mathbb{R}^n) . If ![](https://latex.codecogs.com/gif.latex?\large&space;\omega&space;=&space;F_{12}dx_{1}\wedge&space;dx_{2}&space;&plus;&space;F_{13}dx_{1}\wedge&space;dx_{3}&space;&plus;&space;......&space;&plus;&space;F_{1n}dx_{1}\wedge&space;dx_{n}&space;&plus;&space;F_{21}dx_{2}\wedge&space;dx_{1}&space;&plus;&space;......&space;(&space;C&space;_{n}^{2}\textrm{}&space;terms)) . Then **Vector surface integration is given by**
 
 ![](https://latex.codecogs.com/gif.latex?\large&space;\iint_{D}&space;\omega&space;_{s,t}&space;(T_{s},T_{t})&space;ds&space;dt)  where s & t are parametrized variables.
 
