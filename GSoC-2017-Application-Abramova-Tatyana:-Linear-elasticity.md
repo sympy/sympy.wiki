@@ -72,4 +72,4 @@ I have found some books and lectures about mathematical model of deformations of
 * Splitting of the body, which form is given by the surface equation, into tetrahedrons and parallelepipeds.
 * Solution of the task for measurable bodies. 
 ### Week 13:
-* Buffer week.
+* Buffer week(appending tests and documentation).
