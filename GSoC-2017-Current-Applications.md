@@ -3,7 +3,7 @@
 Students, add links to your applications here.
 
 <!-- Please try to keep the proposals alphabetised by surname -->
-* [GSoC 2017 Application Satya Prakash Dwibedi : Sympy:Codegen Enhancement and Parsing](https://github.com/sympy/sympy/wiki/Sympy-:-Codegen-Enhancement-and-Parsing)
+* [GSoC 2017 Application Satya Prakash Dwibedi : Sympy: Parsing and Codegen](https://github.com/sympy/sympy/wiki/Sympy-:--Parsing-and-codegen)
 * [GSoC 2017 Application Sagar Bharadwaj : Implementation of multiple types of coordinate systems for vectors](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Sagar-Bharadwaj-:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors)      
 
 * [GSoC 2017 Application Aditya Chetan: Implementing a Vector space module](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Aditya-Chetan:-Implementing-a-Vector-space-module)
