@@ -60,9 +60,9 @@ Sudhanshu also used caching to implement new assumptions which fastened up the w
 
 * Documentation. An exhaustive documentation for everything will be my first priority as I have been taught by the SymPy community which helped me understand code relatively easily.
 
-* Task2: Making old assumptions read new assumptions internally. Currently we are using `_eval_is_real` method. This also would need some tests(and documentation). Errors can be pretty nasty here is the data leak is present.
+* Task2: Making old assumptions read new assumptions internally. Currently we are using `_eval_is_real` method. This also would need some tests(and documentation). Errors can be pretty nasty here if the data leak is present.
 
-* Task3: Expanding new assumptions to matrix( and functions too) would be neccessary this summer to expand usage of new assumptions in codebase.
+* Task3: Expanding new assumptions to matrix( and functions too) would be necessary this summer to expand usage of new assumptions in codebase.
 
 * Task4: Refine: the major culprit of slowing down things would be fixed. The reason for slowing down is the fallback mechanism in ask that was introduced in #2508. This can be fixed but I would need some guidance here.
 
