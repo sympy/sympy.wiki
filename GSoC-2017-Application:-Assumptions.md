@@ -73,6 +73,7 @@ Community Bonding: Discuss improvements that can be implemented on refine.
 Phase 1: 
 
 Week 0-1.5: Task 1 
+
 Week 1.5-4: Task 2+ writing test for task two+ handling errors in case of inconsistency in new and old assumption declaration
 
 Phase 2:
