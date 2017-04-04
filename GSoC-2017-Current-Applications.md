@@ -41,3 +41,5 @@ Students, add links to your applications here.
 * [GSOC 2017 Application Maria Zameshina: Lie algebra from the angles of geometry](https://drive.google.com/file/d/0Byi233ZCbnVleHpadUVrNmlTRTA/view)
 
 * [GSoC 2017 Application Prateek Singh: Polynomials and the rest of SymEngine](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Prateek-Singh:-Polynomials-and-the-rest-of-SymEngine)
+
+* [GSoC 2017 Application Abramova Tatyana: Linear elasticity](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Abramova-Tatyana:-Linear-elasticity)
