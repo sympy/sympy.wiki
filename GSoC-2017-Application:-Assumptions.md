@@ -88,5 +88,9 @@ Week 11-12: Improve refine the best it's possible through valuable suggestions b
 
 Week 13: Buffer week incase exams are scheduled anytime between the GSoC period.
 
+# Disclaimer
+
+I have no other commitments in summer and can contribute 40+ hours per week for SymPy. I have also not applied to any other organisation in GSoC.
+
 # References:
 `https://github.com/sympy/sympy/pull/2508`
