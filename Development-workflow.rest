@@ -1,43 +1,8 @@
 ======================
  Development workflow
 ======================
-
 .. contents::
 ..
-    1  Introduction
-    2  How to send a patch
-    3  Coding conventions in Sympy
-      3.1  Standard Python coding conventions
-      3.2  Documentation strings
-      3.3  Python 3
-    4  Workflow process
-      4.1  Create your environment
-        4.1.1  Install mpmath
-        4.1.2  Install git
-        4.1.3  Install other software
-        4.1.4  Basic git settings
-        4.1.5  Advanced tuning
-        4.1.6  Create GitHub account
-        4.1.7  Cloning SymPy
-        4.1.8  Set up SSH keys
-      4.2  Create separated branch
-      4.3  Code modification
-      4.4  Be sure that all tests of SymPy_ pass
-      4.5  Commit the changes
-      4.6  Writing commit messages
-      4.7  Create a patch file or pull request for GitHub
-      4.8  Writing pull request title and description
-      4.9  Updating your pull request
-      4.10  Synchronization with master `sympy/sympy`
-        4.10.1  Merging
-        4.10.2  Rebasing
-        4.10.3  Changing of commit messages
-    5  Reviewing patches
-      5.1  Manual testing
-      5.2  Sympy-bot
-      5.3  Requirements for inclusion
-    6  FAQ
-    7  References
 
 Introduction
 ============
@@ -79,11 +44,11 @@ as a reviewer too? Anyone regardless of technical skill can help review code,
 and it's an excellent way for newcomers to learn about Sympy's development
 process and community.
 
-
-How to send a patch
-===================
+How to contribute to the code base
+==================================
 
 License: `New BSD License`_ (see the `LICENSE`_ file for details) covers all files in the SymPy repository unless stated otherwise.
+By submitting your patch, you are agreeing to let your work be licensed under this.
 
 There are a few ways to create and send a patch.
 
@@ -100,19 +65,25 @@ forgotten due to inactivity.
 
 The basic work-flow for both variants is a follows:
 
-1. Create your environment, if it was not created earlier.
-2. Create a new branch.
-3. Modify code and/or create tests of it.
-4. Be sure that all tests of SymPy pass.
-5. Only then commit changes.
-6. Create patch file, or pull request from GitHub.
+1. `Create your environment`_, if it was not created earlier.
+2. `Pick an issue to fix`_
+3. `Create a new branch`_.
+4. `Modify code`_ and/or create tests of it.
+5. `Be sure that all tests of SymPy pass`_.
+6. Only then `commit the changes`_.
+7. `Create a patch file or pull request for GitHub`_.
 
-All those are described in the details below `Workflow process`_, but before
+After you've submitted your patch, it will be reviewed by reviewers.
+They may request you to make changes, in which case you may need to:
+
+* `Update your pull request`_
+* `Synchronize with master sympy/sympy`_
+
+All those are described in `Workflow process`_, but before
 you read that, it would be useful to acquaint yourself with `Coding
 conventions in Sympy`_.
 
 If you have any questions you can ask them on the `mailing list`_.
-
 
 Coding conventions in Sympy
 ===========================
@@ -208,23 +179,38 @@ also be aware that all imports are absolute, so ``import module`` will not
 work if ``module`` is a module in the same directory as your file.  You will
 need to use ``import .module``.
 
-Workflow process
-================
-
 Create your environment
------------------------
+=======================
 
-Creating of environment is once-only.
+The first step to contributing to the code base is creating your development environment.
+This is done only once.
+
+Install Python (for Windows users)
+----------------------------------
+
+In Windows systems, install Python from::
+
+    http://python.org/download/
+
+by downloading the "Python 2.7 Windows installer" (or Python 2.6) and running it. Then do not
+forget to add Python to the $PATH environment.
+
+Python comes pre-installed on Mac OS X and most Linux-like systems.
 
 Install mpmath
-~~~~~~~~~~~~~~
+--------------
 
 SymPy has a hard dependency on the `mpmath <http://mpmath.org/>`_ library (version >= 0.19). You should install it first, please refer to the mpmath `installation guide <https://github.com/fredrik-johansson/mpmath#1-download--installation>`_.
+
+Set up git
+----------
 
 Install git
 ~~~~~~~~~~~
 
-To install `git` in Linux-like systems you can do it via your native package management system: ::
+**Linux-like systems**:
+
+Install git via your native package management system: ::
 
     $ yum install git
 
@@ -232,34 +218,18 @@ or::
 
     $ sudo apt-get install git
 
-In Windows systems, first of all, install Python from::
+**Windows and Mac OS X**:
 
-    http://python.org/download/
-
-by downloading the "Python 2.7 Windows installer" (or Python 2.6) and running it. Then do not
-forget to add Python to the $PATH environment.
-
-On Windows and Mac OS X, the easiest way to get git is to download GitHub's
-software, which will install git, and also provide a nice GUI (this tutorial
-will be based on the command line interface). Note, you may need to go into
-the GitHub preferences and choose the "Install Command Line Tools" option to
+The easiest way to get git is to download GitHub's software, 
+which will install git, and also provide a nice GUI (this tutorial will be based on the command line interface). 
+Note, you may need to go into the GitHub preferences and choose the "Install Command Line Tools" option to
 get git installed into the terminal.
 
 If you do decide to use the GitHub GUI, you should make sure that any "sync
 does rebase" option is disabled in the settings.
 
-Install other software
+Configure git settings
 ~~~~~~~~~~~~~~~~~~~~~~
-
-SymPy development uses a few tools that are not included in a basic Python distribution.  You won't really need them until you are getting ready to submit a pull request, but to save time later, you can install:
-
-* Sphinx documentation generator (package sphinx-doc on Debian-based systems)
-* Python coverage library (package python-coverage)
-* Programs needed for building docs, such as rsvg-convert. An up-to-date list is is 
-  maintained in doc/README.rst
-
-Basic git settings
-~~~~~~~~~~~~~~~~~~
 
 Git tracks who makes each commit by checking the user’s name and email.
 In addition, we use this info to associate your commits with your GitHub account.
@@ -292,8 +262,9 @@ You can edit this file to add setup colors and some handy shortcuts: ::
         log1 = log --pretty=oneline --abbrev-commit
         logs = log --stat
 
-Advanced tuning
-~~~~~~~~~~~~~~~
+Tune bash prompt
+~~~~~~~~~~~~~~~~
+
 It can be convenient in future to tune the bash prompt to display the current git branch.
 
 The easiest way to do it, is to add the snippet below to your .bashrc or .bash_profile::
@@ -326,7 +297,17 @@ As you are going to use `GitHub`_  you should have a GitHub account. If you have
 
     - https://github.com/signup/free
 
-Then create your own *fork* of the SymPy project (if you have not yet). Go to the SymPy GitHub repository:
+Set up SSH keys
+~~~~~~~~~~~~~~~
+
+To establish a secure connection between your computer and GitHub see detailed instructions in [11]_.
+
+If you have any problems with SSH access to GitHub, read the troubleshooting instructions at [12]_, or ask us in mail-list.
+
+Fork SymPy project
+~~~~~~~~~~~~~~~~~~
+
+Create your own *fork* of the SymPy project (if you have not yet). Go to the SymPy GitHub repository:
 
     - https://github.com/sympy/sympy
 
@@ -340,8 +321,8 @@ Now you have your own repository for the SymPy project. If your username in GitH
 
     [[img/dev-guide-forking-result.png]]
 
-Cloning SymPy
-~~~~~~~~~~~~~
+Clone SymPy
+~~~~~~~~~~~
 
 On your machine browse to where you would like to store SymPy, and clone (download) the latest
 code from SymPy's original repository (about 20 MiB)::
@@ -354,20 +335,21 @@ Then assign your read-and-write repo to a remote called "github"::
     $ git remote add github git@github.com:mynick/sympy.git
 
 
-
 For more information about GitHub forking and tuning see: [8]_, [9]_ and [11]_.
 
-Set up SSH keys
-~~~~~~~~~~~~~~~
+Install other software
+----------------------
 
-To establish a secure connection between your computer and GitHub see detailed instructions in [11]_.
+SymPy development uses a few tools that are not included in a basic Python distribution.  You won't really need them until you are getting ready to submit a pull request, but to save time later, you can install:
 
-If you have any problems with SSH access to GitHub, read the troubleshooting instructions at [12]_, or ask us in mail-list.
+* Sphinx documentation generator (package sphinx-doc on Debian-based systems)
+* Python coverage library (package python-coverage)
+* Programs needed for building docs, such as rsvg-convert. An up-to-date list is is 
+  maintained in doc/README.rst
 
-And now, do not forget to go to the `Create a separate branch`_ instructions before modifying the code.
+Set up virtual environments
+---------------------------
 
-Virtual Environments
-~~~~~~~~~~~~~~~~~
 You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda has the advantage that all software installs are binary and that you can easily switch between python versions. Here is an example of using conda to create two development virtual environments, one for python 2.7 and one for python 3.4::
 
   $ conda create -n sympy-dev-py27 python=2.7 mpmath
@@ -398,14 +380,28 @@ You can also install SymPy into the environment if you wish (so you can use the 
 
 If you prefer virtualenv, the process is similar, except the switch between Python 2 and 3 isn't as simple.
 
-Create a separate branch
-------------------------
+
+Workflow process
+================
+
+Pick an issue to fix
+--------------------
+
+The best way to start with the main code base is to fix some existing bugs. Peruse the `Easy to fix issues`_ in the issue tracker and see if one interests you. If you'd like to try to fix it, then create a message in the issue saying that you'd like to work on it. If it isn't clear how to fix it, ask for suggestions on how to do it in the issue itself, on the `mailing list`_, or on `Gitter sympy/sympy`_.
+
+SymPy's code is organized into Python packages and modules. The core code is in the ``sympy/core`` directory and other packages in the sympy directory have more specific code, for example ``sympy/printing`` handles how SymPy objects are printed to the terminal, in IPython notebooks, or in our web applications.
+
+If you are looking for a somewhat larger project to implement, check out the Project General Ideas page. This page is a collection of projects that contributors have come up with but have not yet had the time or opportunity to implement themselves.
+
+Create an issue if there isn't one for what you want to do.
+
+Create a new branch
+-------------------
 
 Typically, you will create a new branch to begin work on a new issue. Also pull request related with them.
+See the next section for naming branches.
 
-A branch name should briefly describe the topic of the patch or pull request.
-If you know the issue number, then the branch name could be, for example, `1234_sequences`. To create
-and checkout (that is, make it the working branch) a new branch ::
+To create and checkout (that is, make it the working branch) a new branch, say `1234_sequences` ::
 
     $ git branch 1234_sequences
     $ git checkout 1234_sequences
@@ -420,12 +416,14 @@ To view all branches, with your current branch highlighted, type::
 
 And remember, **never type the following commands in master**: `git merge`, `git commit`, `git rebase`.
 
+Branch names
+~~~~~~~~~~~~
 
+* Briefly describe the topic of the patch or pull request.
+* Include the issue number if you know it, e.g. `1234_sequences` if the branch fixes issue 1234. 
 
-Code modification
------------------
-
-...
+Modify code
+-----------
 
 Do not forget that all new functionality should be tested, and all new methods, functions, and classes should have doctests showing how to use them.
 
@@ -435,6 +433,7 @@ Keep in mind, doctests are *not* tests. Think of them as examples that happen to
 - doctests can be changed at any time; regular tests should not be changed.
 
 In particular, we should be able to change or delete any doctest at any time if it makes the docstring better to understand.
+
 
 Be sure that all tests of SymPy_ pass
 -------------------------------------
@@ -511,20 +510,61 @@ If you want to stage only part of your changes, you can use the interactive comm
 and choose the changes you want in the resulting interface.
 
 Writing commit messages
------------------------
+~~~~~~~~~~~~~~~~~~~~~~~
 
 The commit message has two parts: a title (first line) and the body. The two
 are separated by a blank line.
 
-There are only two formatting rules for commit messages
+Title (summary)
+"""""""""""""""
 
-- There should be a single line summary of 71 characters or less which allows
-  the one-line form of the log to display the summary without wrapping. A
-  common convention is to not end the summary with a period (full stop).
+Commit message titles summarise what the commit does.
+Tools like ``git shortlog`` or even GitHub only show the first line of the commit by
+default, so it is important to convey the most important aspects of the commit in the first line.
 
-- Additional details can be given after the summary. **Make sure to leave a
-  blank line after the summary** and to keep all lines to 78 characters or less
-  so they can be easily be read in terminals which don't automatically wrap lines.
+* Keep to 71 characters or less.
+    
+    This allows the one-line form of the log to display the summary without wrapping.
+
+* Do not end with a period (full stop).
+* Provide context for the commit if possible, 
+
+  e.g. ``integrals: Improved speed of heurisch()``
+  instead of just ``Improved speed of heurisch()``
+  
+    A commit won't always be seen in the context of your branch, so it is often
+    helpful to give each commit some context. This is not required, though, as
+    it is not hard to look at the commit metadata to see what files were
+    modified or at the commit history to see the nearby related commits.
+
+Try to avoid short commit messages, like "Fix", and commit messages that give
+no context, like "Found the bug".  When in doubt, a longer commit message is
+probably better than a short one.
+
+Body
+""""
+
+Commit messages are intended for human readers, both for people who will be reviewing
+your code right now, and for people who might come across your commit in the future
+while researching some change in the code. Thus, include information that helps others 
+understand your commit here, if necessary.
+
+* **Make sure to leave a blank line after the summary**
+* Keep all lines to 78 characters or less
+  (so they can be easily be read in terminals which don't automatically wrap lines.)
+* Give an overview of what the commit does if it is difficult to figure out just 
+  from looking at the diff. 
+* Include other relevant information, e.g.
+
+  * Known issues
+  * A concrete example (for commits that add new features/improve performance etc.)
+
+* Use bullet lists when suitable
+* Feel free to use Unicode characters, such as output from the SymPy Unicode pretty printer.
+* Use plain English
+
+Example of a good commit message
+""""""""""""""""""""""""""""""""
 
 Here is an example commit message (from the commit
 `[bf0e81e12a2f75711c30f0788daf4e58f72b2a41]
@@ -559,39 +599,8 @@ which is part of the SymPy history)::
 
     Previously it took 450 seconds and 4 GB of RAM to compute.
 
-Some things to note about this commit message:
 
-- The first line gives a brief description of what the commit does. Tools like
-  ``git shortlog`` or even GitHub only show the first line of the commit by
-  default, so it is important to convey the most important aspects of the
-  commit in the first line.
 
-- The first line has ``integrals:``, which gives context to the commit. A
-  commit won't always be seen in the context of your branch, so it is often
-  helpful to give each commit some context. This is not required, though, as
-  it is not hard to look at the commit metadata to see what files were
-  modified or at the commit history to see the nearby related commits.
-
-- After the first line, there is a paragraph describing the commit in more
-  detail. This is important, as it describes what the commit does, which might
-  be hard to figure out just from looking at the diff. It also gives
-  information that might not be in the diff at all, such as known issues. Such
-  paragraphs should be written in plain English. Commit messages are intended
-  for human readers, both for people who will be reviewing your code right
-  now, and for people who might come across your commit in the future while
-  researching some change in the code. Sometimes, bullet lists are a good
-  format to convey the changes of a commit.
-
-- Last, there is an example.  It is nice to give a concrete example in commits
-  that add new features.  This particular example is about improving the speed
-  of something, so the example is a benchmark result.
-
-Note that you may feel free to use Unicode characters in commit messages, such
-as output from the SymPy Unicode pretty printer.
-
-Try to avoid short commit messages, like "Fix", and commit messages that give
-no context, like "Found the bug".  When in doubt, a longer commit message is
-probably better than a short one.
 
 Create a patch file or pull request for GitHub
 ----------------------------------------------
@@ -633,10 +642,10 @@ you’re taken to the main pull request discussion and review page. Additionally
 If there isn't an issue that the pull request addresses, one should be created so even if the 
 pull request gets closed there is a redundant reference to it in the issues.
 
-See also `Updating your pull request`_
+See also `Update your pull request`_
 
 Writing pull request title and description
-------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You might feel that all your documentation work is done if you have made good commit messages.
 But a good title and description will help in the review process.
@@ -654,11 +663,12 @@ The description is a good place to:
 
 See also `github's own guidelines for pull requests <https://github.com/blog/1943-how-to-write-the-perfect-pull-request>`_
 
-Updating your pull request
---------------------------
+
+Update your pull request
+------------------------
 
 If you need to make changes to a pull request there is no need to close it.
-The best way to make a change is to add a new commit in you local repository
+The best way to make a change is to add a new commit in your local repository
 and simply repeat push command::
 
     $ git commit
@@ -671,8 +681,8 @@ the `-f` (force) option to the push command for it to work::
 
 You don't need to do this if you merge, which is the recommended way.
 
-Synchronization with master `sympy/sympy`
------------------------------------------
+Synchronize with master `sympy/sympy`
+-------------------------------------
 
 Sometimes, you may need to merge your branch with the upstream master. Usually
 you don't need to do this, but you may need to if
@@ -753,8 +763,8 @@ Rebasing is required if you want to edit your commit history (e.g., squash
 commits, edit commit messages, remove unnecessary commits). **In general, if
 you want to rebase you should only rebase before you submit a pull request.**
 
-Merging
-~~~~~~~
+How to merge
+~~~~~~~~~~~~
 
 First merge your local repository with the remote::
 
@@ -793,8 +803,8 @@ So the result will be like that (automatic merging `c`)::
              \       \
               a---b---M   1234_sequences
 
-Rebasing
-~~~~~~~~
+How to rebase
+~~~~~~~~~~~~~
 
 **If you have already made a pull request, please merge instead of rebasing.**
 
@@ -1093,3 +1103,4 @@ by Sage guide [10]:
 .. _sympy/sympy:        https://github.com/sympy/sympy
 .. _`gitter sympy/sympy`:        https://gitter.im/sympy/sympy
 .. _`#sympy at freenode`:                 irc://irc.freenode.net/sympy
+.. _`Easy to fix issues`: https://github.com/sympy/sympy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Easy+to+Fix%22
