@@ -145,3 +145,37 @@ Yes
 - [ ] Special Purpose Databases
 - [ ] Education
 - [ ] Reproducibility
+
+
+## Reviews received
+
+This proposal was not selected but we received feedback from the reviewers, the names of reviewers have been removed.
+
+**Reviewer 1: 4**
+
+I know this tutorial has been successfully delivered in the past, but I would have liked to see a more detailed outline, with an exercise plan and timing information.
+
+
+**Reviewer 2: 5**
+
+This is a well organized tutorial consisting of introduction and use cases for beginners. Advanced user can also benefit from this tutorial.
+
+
+**Reviewer 3: 4**
+
+A somewhat popular topic, and builds upon previously successful tutorials. The submitter is new, but I am presuming will have the assistance of successful co-presenters, which is a plus.
+
+
+**Reviewer 4: 4**
+
+The team seems extremely experienced when it comes to both the underlying material and presenting it. I would suggest that the abstract be a bit more detailed so that it is clear what exactly will be covered in the talk, but given that it has been successfully presented in the past this seems sufficient.
+
+
+**Reviewer 5: 3**
+
+It is not clear exactly who the instructor would be.  Some people are much more qualified to teach than others.  I don't see exactly what audience this tutorial would like to target.  Education settings?  Industrial applications of symbolic math?  I think that this would make the tutorial more interesting.
+
+
+**Reviewer 6: 4**
+
+This seems like a good choice if we want a beginner level introduction to SymPy.
