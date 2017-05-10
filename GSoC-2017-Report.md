@@ -8,6 +8,10 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Abdullah-
 
 ### Arihant Parsoya (Rubi Integrator): Ondřej Čertík and Francesco Bonazzi
 
+Application: https://github.com/parsoyaarihant/gsoc/wiki/GSoC-2017-Application-Arihant-Parsoya:-Rubi-Integrator
+
+Blog: https://parsoyaarihant.github.io/blog/
+
 ### Björn Dahlgren (Improved code-generation facilities): Aaron Meurer, Jason Moore, Sartaj Singh
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities
