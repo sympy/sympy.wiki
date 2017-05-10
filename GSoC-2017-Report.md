@@ -1,0 +1,29 @@
+### Abdullah Javed Nesar (Rubi Integrator): Ondřej Čertík
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Abdullah-Javed-Nesar:-Rubi-Integrator
+
+### Adha Ranjith Kumar (Implementing Solvers for SymEngine): Srajan Garg, Sumith Kulal, Shivam Vats
+
+### Arif Ahmed (Implementing a SymPy module for Integration of Homogeneous functions over Polytopes): Ondřej Čertík
+
+### Arihant Parsoya (Rubi Integrator): Ondřej Čertík and Francesco Bonazzi
+
+### Björn Dahlgren (Improved code-generation facilities): Aaron Meurer, Jason Moore, Sartaj Singh
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities
+
+### Gaurav Dhingra (Symbolic Integration): Aaron Meurer and Kalevi Suominen
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration
+
+### Shikhar Jaiswal (Improving SymEngine's Python Wrappers and SymPy-SymEngine Integration): Isuru Fernando and Sumith Kulal
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-SymEngine's-Python-Wrappers-and-SymPy-SymEngine-Integration
+
+### Szymon Mieszczak (Implementation of multiple types of coordinate systems for vectors): Sudhanshu Mishra, Jason Moore, Francesco Bonazzi
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mieszczak:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors
+
+### Valeriia Gladkova (Group Theory: Subgroups, Homomorphisms and Presentations): Kshitij Saraogi, Sudhanshu Mishra, and Kalevi Suominen
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory
