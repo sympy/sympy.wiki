@@ -21,6 +21,8 @@ the behavior undefined in that case).
 
 - LaTeX.  The ability to parse LaTeX math into something that can be
 computed would be very useful.  WolframAlpha has support for this.
+The young package, [latex2sympy](https://github.com/augustt198/latex2sympy), supports parsing a subset of latex.
+
 
 - Text based math.  What I mean here is, it should support parsing
 things as you would type them in plain text without trying to follow
