@@ -16,6 +16,10 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bj%C3%B6r
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration
 
+Weekly Meetings: https://gitter.im/jksuom/sympy
+
+Blog: https://gxyd.github.io/gsoc.html
+
 ### Shikhar Jaiswal (Improving SymEngine's Python Wrappers and SymPy-SymEngine Integration): Isuru Fernando and Sumith Kulal
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-SymEngine's-Python-Wrappers-and-SymPy-SymEngine-Integration
