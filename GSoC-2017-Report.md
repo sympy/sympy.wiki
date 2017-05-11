@@ -31,6 +31,7 @@ Blog: https://gxyd.github.io/gsoc.html
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-SymEngine's-Python-Wrappers-and-SymPy-SymEngine-Integration
 
+Weekly Meetings: https://gitter.im/symengine/symengine
 
 Blog: https://ShikharJ.github.io
 
