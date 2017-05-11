@@ -11,6 +11,8 @@ Blog: https://ranjithkumar007.github.io/
 
 Application: https://docs.google.com/document/d/1pIH-HXoAesl34_Qs41Mfmwxa8-2ExYvhVHh9bfS4ijQ/edit
 
+Weekly Meetings: Will update soon(18th May).
+
 Blog: https://arif7blog.wordpress.com/
 
 ### Arihant Parsoya (Rubi Integrator): Ondřej Čertík and Francesco Bonazzi
