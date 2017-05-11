@@ -9,6 +9,10 @@ Blog: https://ranjithkumar007.github.io/
 
 ### Arif Ahmed (Implementing a SymPy module for Integration of Homogeneous functions over Polytopes): Ondřej Čertík
 
+Application: https://docs.google.com/document/d/1pIH-HXoAesl34_Qs41Mfmwxa8-2ExYvhVHh9bfS4ijQ/edit
+
+Blog: https://arif7blog.wordpress.com/
+
 ### Arihant Parsoya (Rubi Integrator): Ondřej Čertík and Francesco Bonazzi
 
 Application: https://github.com/parsoyaarihant/gsoc/wiki/GSoC-2017-Application-Arihant-Parsoya:-Rubi-Integrator
