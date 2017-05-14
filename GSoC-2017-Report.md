@@ -23,6 +23,8 @@ Blog: https://arif7blog.wordpress.com/
 
 Application: https://github.com/parsoyaarihant/gsoc/wiki/GSoC-2017-Application-Arihant-Parsoya:-Rubi-Integrator
 
+Weekly Meetings: https://gitter.im/sympy/Rubi-GSoC17
+
 Blog: https://parsoyaarihant.github.io/blog/
 
 ### Björn Dahlgren (Improved code-generation facilities): Aaron Meurer, Jason Moore, Sartaj Singh
