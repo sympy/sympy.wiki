@@ -54,3 +54,5 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mi
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory
 
 Weekly Meetings: https://gitter.im/sympy/GroupTheory
+
+Blog: https://valglad.github.io/
