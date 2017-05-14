@@ -1,8 +1,10 @@
 ### Abdullah Javed Nesar (Rubi Integrator): Ondřej Čertík
 
-Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Abdullah-Javed-Nesar:-Rubi-Integrator
+Application: https://docs.google.com/document/d/1bYjGrZi04319UA1aXS5qOi9a0Ncq1MGs6Ulg4BljwMk/edit?usp=sharing
 
-Weekly Meeting: https://gitter.im/sympy/Rubi-GSoC17
+Weekly Meetings: https://gitter.im/sympy/Rubi-GSoC17
+
+Blog: https://nesar2017.wordpress.com
 
 ### Adha Ranjith Kumar (Implementing Solvers for SymEngine): Srajan Garg, Sumith Kulal, Shivam Vats
 Application: https://docs.google.com/document/d/1yCicYJ0hfS8APcXIqoBOacx8n2HnjfSfR7q4OshLGYI/
