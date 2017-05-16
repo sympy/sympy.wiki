@@ -51,6 +51,8 @@ Blog: https://ShikharJ.github.io
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mieszczak:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors
 
+Blog: https://szymag.github.io/
+
 ### Valeriia Gladkova (Group Theory: Subgroups, Homomorphisms and Presentations): Kshitij Saraogi, Sudhanshu Mishra, and Kalevi Suominen
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory
