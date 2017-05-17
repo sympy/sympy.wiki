@@ -48,13 +48,13 @@ Axiom
 
 Axiom has been in development since 1971, originally as Scratchpad by researchers at IBM under the direction of Richard Dimick Jenks. Other key early developers were Barry Trager, Stephen Watt, James Davenport, Robert Sutor, and Scott Morrison.
 In the 1990s it was sold to NAG and given its current name. In 2001 it was withdrawn from the market and re-released under the Modified BSD License. Since then, the project lead developer has been Tim Daly.
-In 2007, Axiom was forked into two different open-source projects: OpenAxiom, and FriCAS. Last stable release was in May 2012.
+In 2007, Axiom was forked into two different open-source projects: OpenAxiom, and FriCAS. Last stable release was in August 2014.
 
 - Axiom is a literate program. 
 - The source code is becoming available in a set of volumes which are available on the `Axiom Developer`_ website. 
 These volumes contain the actual source code of the system.
 
-.. _`Axiom Developer`:https://axiom-developer.org/
+.. _`Axiom Developer`: https://axiom-developer.org/
 
 ++++++++++++++++++++++++++++++++++++
 Differences between Sympy and Axiom
