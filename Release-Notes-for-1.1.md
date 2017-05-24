@@ -9,6 +9,9 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - `nsolve` now returns `Float` and `Matrix` objects (it previously returned `mpmath.mpf` and `mpmath.matrix` objects). 
 - Using `prec=XX` to denote number of decimal digits in constructing a `Float` is now deprecated.Use `dps=XX` instead for decimal precision, and `precision=XX` for binary precision.If no precision argument is supplied default `dps=15`/`precision=53` is used.([#12227](https://github.com/sympy/sympy/pull/12227))  
 - `CCodePrinter` is now deprecated. Users are encouraged to use `C89CodePrinter` or `C99CodePrinter`.
+- `ImmutableMatrix`: The base class for `ImmutableMatrix` is now `ImmutableDenseMatrix`.  `ImmutableMatrix` is maintained an alias for `ImmutableDenseMatrix`
+- `Matrix` deprecations: the `'bareis'`keyword is now `'bareiss'` in all locations. The functions `berkowitz_charpoly`, `berkowitz_det`, `berkowitz_eigenvals`, `berkowitz_minors`, `berkowitz`, `cofactorMatrix`, `det_bareis`, `det_bareiss`, `det_LU_decomposition`, `minorEntry`, `minorMatrix`, `permuteBkwd`, `permuteFwd` have all be deprecated in favor of pythonic and consolidated names ([#12389](https://github.com/sympy/sympy/issues/12389))
+
 # New features
 
 - Tensorflow support in lambdify ([#11439](https://github.com/sympy/sympy/pull/11439))
