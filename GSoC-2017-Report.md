@@ -31,6 +31,10 @@ Blog: https://parsoyaarihant.github.io/blog/
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities
 
+Weekly Meetings: https://gitter.im/sympy/codegen-gsoc17
+
+Blog: https://bjodah.github.io/
+
 ### Gaurav Dhingra (Symbolic Integration): Aaron Meurer and Kalevi Suominen
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration
