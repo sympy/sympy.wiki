@@ -35,6 +35,8 @@ Weekly Meetings: https://gitter.im/sympy/codegen-gsoc17
 
 Blog: https://bjodah.github.io/blog/
 
+Wiki-page (work document): https://github.com/sympy/sympy/wiki/codegen-gsoc17
+
 ### Gaurav Dhingra (Symbolic Integration): Aaron Meurer and Kalevi Suominen
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dhingra:-Risch-algorithm-for-symbolic-integration
