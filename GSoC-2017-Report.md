@@ -33,7 +33,7 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bj%C3%B6r
 
 Weekly Meetings: https://gitter.im/sympy/codegen-gsoc17
 
-Blog: https://bjodah.github.io/
+Blog: https://bjodah.github.io/blog/
 
 ### Gaurav Dhingra (Symbolic Integration): Aaron Meurer and Kalevi Suominen
 
