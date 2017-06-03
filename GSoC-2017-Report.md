@@ -43,7 +43,7 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Gaurav-Dh
 
 Weekly Meetings: https://gitter.im/jksuom/sympy
 
-Blog: https://gxyd.github.io/gsoc.html
+Blog: https://gxyd.github.io
 
 ### Shikhar Jaiswal (Improving SymEngine's Python Wrappers and SymPy-SymEngine Integration): Isuru Fernando and Sumith Kulal
 
