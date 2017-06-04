@@ -9,7 +9,11 @@ Blog: https://nesar2017.wordpress.com
 ### Adha Ranjith Kumar (Implementing Solvers for SymEngine): Srajan Garg, Sumith Kulal, Shivam Vats
 Application: https://docs.google.com/document/d/1yCicYJ0hfS8APcXIqoBOacx8n2HnjfSfR7q4OshLGYI/
 
+Weekly Meetings: https://gitter.im/ranjith-gsoc/Lobby
+
 Blog: https://ranjithkumar007.github.io/
+
+Progress report : https://github.com/symengine/symengine/wiki/GSoC-2017-Solvers-Progress-report
 
 ### Arif Ahmed (Implementing a SymPy module for Integration of Homogeneous functions over Polytopes): Ondřej Čertík
 
