@@ -11,6 +11,7 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - `CCodePrinter` is now deprecated. Users are encouraged to use `C89CodePrinter` or `C99CodePrinter`.
 - `ImmutableMatrix`: The base class for `ImmutableMatrix` is now `ImmutableDenseMatrix`.  `ImmutableMatrix` is maintained an alias for `ImmutableDenseMatrix`
 - `Matrix` deprecations: the `'bareis'`keyword is now `'bareiss'` in all locations. The functions `berkowitz_charpoly`, `berkowitz_det`, `berkowitz_eigenvals`, `berkowitz_minors`, `berkowitz`, `cofactorMatrix`, `det_bareis`, `det_bareiss`, `det_LU_decomposition`, `minorEntry`, `minorMatrix`, `permuteBkwd`, `permuteFwd` have all be deprecated in favor of pythonic and consolidated names ([#12389](https://github.com/sympy/sympy/issues/12389))
+- `has_Field` and `has_Ring` attributes for domains are now deprecated and replaced with `is_Field` and `is_Ring` ([#12719](https://github.com/sympy/sympy/pull/12719)).
 
 # New features
 
