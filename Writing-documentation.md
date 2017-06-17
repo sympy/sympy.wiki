@@ -131,10 +131,10 @@ Testing of an example can be skipped by adding a special comment,
 >>> sympy.doctest()      # doctest: +SKIP
 ```
 
-###Notes about the Summary section.
+### Notes about the Summary section.
 The styleguide at http://www.python.org/dev/peps/pep-0257/#what-is-a-docstring suggests that the Summary (if short) is a phrase ending in a period. It *prescribes* the function or method's effect as a command ("Do this", "Return that") not "Returns the pathname..." Again quoting about multi-line docstrings: they "consist of a summary line just like a one-line docstring, followed by a blank line, followed by a more elaborate description." Also, for the multi-line summary it is recommended that "a blank line [be inserted before] its closing quotes." Regarding quotes, also: For consistency, always use """triple double quotes""" around docstrings. Use r"""raw triple double quotes""" if you use any backslashes in your docstrings. For Unicode docstrings, use u"""Unicode triple-quoted strings""".
 
-###Notes about See Also section
+### Notes about See Also section
 Note that in the See Also section, `isprime` is referenced by absolute path while `primerange` and `primepi` just by their names. The reason for this is that the later two functions and `prime` are all in the same file (`sympy/ntheory/generate.py`) and they are all imported relative to that file in `doc/src/modules/ntheory.txt`. On the other hand, `isprime` is from `sympy/ntheory/primetest.py` and is imported relative to `sympy.ntheory.primetest`. Relative imports in `ntheory.txt` are achieved with `.. module::` directive.
 
 If description spans more than one line, subsequent lines must be indented. Here is an example from `sympy.matrices.rot_axis3` function docstring:
