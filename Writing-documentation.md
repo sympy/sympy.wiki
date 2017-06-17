@@ -27,9 +27,15 @@ Note: it seems that some of the doc scripts are broken for Python 3, so if your 
 
 ## Docstrings
 
+Every public function and method should have a docstring that describes what it does. It also often helps to have docstrings on private functions to help other SymPy developers understand how to use the function. 
+
+Furthermore, every docstring should have examples that show how the function works (these are called doctests). Doctests are the most important part of a docstring. A single example showing input and output to a function can be more helpful than a paragraph of descriptive text.
+
+Remember that the primary consumer of docstrings is other human beings, not machines, so the most important part is to describe what the function does in plain English, and to show examples of how to use it. With that being said, there are some formatting guidelines to follow, so that Sphinx will render the docstrings nicely in the HTML documentation. 
+
 Docstrings should follow [PEP 257 - Docstring
 conventions](http://www.python.org/dev/peps/pep-0257/) and [PEP 287 -
-reStructuredText docstring format](http://www.python.org/dev/peps/pep-0287/). For legibililty puposes, module docstrings should not exceed column 73 and function docstrings should not exceed column 77. When wrapped at these lengths, the text (in a console window of width 81) will have the same right margin (4 columns) as on the left. (Python automatically indents module docstrings; that's why its wrapping width is shorter.)
+reStructuredText docstring format](http://www.python.org/dev/peps/pep-0287/). For legibility purposes, module docstrings should not exceed column 73 and function docstrings should not exceed column 77. When wrapped at these lengths, the text (in a console window of width 81) will have the same right margin (4 columns) as on the left. (Python automatically indents module docstrings; that's why its wrapping width is shorter.)
 
 In order to make section underlining work nicely in docstrings,  [numpydoc Sphinx
 extension](http://pypi.python.org/pypi/numpydoc) is used. Sympy docstring also _more or less_ conform to the rules of the **[Numpy/Scipy docstring standard](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)**. _More or less_ means that you should use only constructs supported by the standard (e.g. use only supported sections, respect section order,...), but on the other hand you don't have to comply with all the requirements (you don't have to use all the sections that the standard requires,...).
