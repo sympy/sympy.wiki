@@ -56,7 +56,7 @@ reStructuredText docstring format](http://www.python.org/dev/peps/pep-0287/). Fo
 In order to make section underlining work nicely in docstrings,  [numpydoc Sphinx
 extension](http://pypi.python.org/pypi/numpydoc) is used. Sympy docstring also _more or less_ conform to the rules of the **[Numpy/Scipy docstring standard](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)**. _More or less_ means that you should use only constructs supported by the standard (e.g. use only supported sections, respect section order,...), but on the other hand you don't have to comply with all the requirements (you don't have to use all the sections that the standard requires,...).
 
-###Notes
+### Notes
 
 * Function and method docstrings can be made up of the following sections:
 
