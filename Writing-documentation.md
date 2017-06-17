@@ -1,5 +1,3 @@
-_Note: This document is a draft._
-
 ## General
 
 Sympy documentation found at [docs.sympy.org](http://docs.sympy.org) is
