@@ -23,6 +23,24 @@ Note: it seems that some of the doc scripts are broken for Python 3, so if your 
 ( cd doc && make SPHINXBUILD='PYTHONPATH=..:$(PYTHONPATH) sphinx-build2' html )
 ```
 
+## Some notes about documentation
+
+- Docstrings should contain information aimed for users of the function.  Comments specific to the code, or other notes that would only distract users should go in comments in the code, not in docstrings.
+
+- If you want to write more extensive documentation, or documentation that is not centered around an API reference, write a document in the Sphinx docs (located in `doc/`).
+
+- All public functions, classes, and methods should have docstrings with doctests.  You can use the `./bin/coverage_doctest.py` script to test the docstring/doctest coverage of a file or module.
+
+- All public functions, classes, and methods should be imported into the Sphinx docs.  We presently do not have an easy way to check this, but there is [an issue](http://code.google.com/p/sympy/issues/detail?id=2896) to create one.
+
+- The best way to tell if you've formatted your docstring correctly is to first make sure that it is imported into Sphinx, then build the Sphinx docs (`cd doc; make html`).  First, make sure that Sphinx doesn't output any errors. Second, open the page in `_build/html` and make sure that it is formatted correctly.
+
+- Don't think of doctests as tests.  Think of them as examples that happen to be tested.  They should demonstrate the API of the function to the user, i.e., what the input parameters look like, what the output looks like, and what it does.  If you just want to test something, add a test to the relevant `test_*.py` file.
+
+- Doctests should be complicated enough that they fully demonstrate the API and functionality of the function, but simple enough that a user can understand them without too much thought.  The perfect doctest tells the user exactly what he needs to know about the function without him reading any other part of the docstring.
+
+- Run the doctests with `./bin/doctest`.
+
 ## Docstrings
 
 Every public function and method should have a docstring that describes what it does. It also often helps to have docstrings on private functions to help other SymPy developers understand how to use the function. 
@@ -226,21 +244,3 @@ First namespace is set to particular submodule (file) with `.. module::` directi
 
 All files in `doc/src/modules/` should use this format.
 
-## Other notes
-_TODO: Expand and refactor this section_
-
-- Docstrings should contain information aimed for users of the function.  Comments specific to the code, or other notes that would only distract users should go in comments in the code, not in docstrings.
-
-- If you want to write more extensive documentation, or documentation that is not centered around an API reference, write a document in the Sphinx docs (located in `doc/`).
-
-- All public functions, classes, and methods should have docstrings with doctests.  You can use the `./bin/coverage_doctest.py` script to test the docstring/doctest coverage of a file or module.
-
-- All public functions, classes, and methods should be imported into the Sphinx docs.  We presently do not have an easy way to check this, but there is [an issue](http://code.google.com/p/sympy/issues/detail?id=2896) to create one.
-
-- The best way to tell if you've formatted your docstring correctly is to first make sure that it is imported into Sphinx, then build the Sphinx docs (`cd doc; make html`).  First, make sure that Sphinx doesn't output any errors. Second, open the page in `_build/html` and make sure that it is formatted correctly.
-
-- Don't think of doctests as tests.  Think of them as examples that happen to be tested.  They should demonstrate the API of the function to the user, i.e., what the input parameters look like, what the output looks like, and what it does.  If you just want to test something, add a test to the relevant `test_*.py` file.
-
-- Doctests should be complicated enough that they fully demonstrate the API and functionality of the function, but simple enough that a user can understand them without too much thought.  The perfect doctest tells the user exactly what he needs to know about the function without him reading any other part of the docstring.
-
-- Run the doctests with `./bin/doctest`.
