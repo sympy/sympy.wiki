@@ -72,7 +72,7 @@ extension](http://pypi.python.org/pypi/numpydoc) is used. Sympy docstring also _
   10. Notes
   11. References
 
-  Do not use unsupported sections -- use "Examples" as the section even if there is only one example. (TODO: Add support for variant section names). The above is a suggested order for the sections.  Use this if you are not sure what order to put the sections in, but also use your best judgment.
+  Not all sections are required, although every docstring should have some examples. Do not use unsupported sections -- use "Examples" as the section even if there is only one example. (TODO: Add support for variant section names). The above is a suggested order for the sections.  Use this if you are not sure what order to put the sections in, but also use your best judgment.
 
   For more details see **[A guide to NumPy/SciPy
   documentation](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)**. There is also
