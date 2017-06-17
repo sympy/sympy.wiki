@@ -25,7 +25,7 @@ You will need to read through the [[Development Workflow]] page and follow the i
 Join our mailing list
 =====================
 
-The [SymPy email mailing list](https://groups.google.com/forum/#!forum/sympy) is one place where discussions about SymPy happen. You can ask questions about how to use SymPy, discuss feature requests, discuss software bugs, or share how you are using SymPy. Request to join the list on the Google Groups page.
+The [SymPy email mailing list](https://groups.google.com/forum/#!forum/sympy) is one place where discussions about SymPy happen. You can ask questions about how to use SymPy, discuss feature requests, discuss software bugs, or share how you are using SymPy. Request to join the list on the Google Groups page. Please read http://shakthimaan.com/downloads/book/chapter1.pdf before posting to get familiar with mailing list etiquette.
 
 Join the Gitter chat room
 =========================
