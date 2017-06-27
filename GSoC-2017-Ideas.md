@@ -110,6 +110,7 @@ projects below that you would be willing to mentor.
 * [Sumith Kulal](https://github.com/sumith1896) (sumith1896@gmail.com)
 * [Srajan Garg](https://github.com/srajangarg) (srajan.garg@gmail.com)
 * Sartaj Singh (singhsartaj94@gmail.com)
+* [Nishant Nikhil](https://github.com/nishnik) (i.nishantnikhil@gmail.com)
 
 # Table of Contents
 
