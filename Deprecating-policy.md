@@ -69,9 +69,6 @@ Deprecation removal issues should have the "Deprecation removal" tag. These issu
 
 We have not decided on a formal policy for this yet. For now, it should be considered case-by-case.  Both the number of releases since the deprecation and the length of time since the first release with the deprecation should be considered.
 
-As per @asmeurer :
-> I'd say no longer than a year, as long as a release has been made (so that people actually see the deprecation), and it can be less if the removal of the feature is preventing other things from being implemented (considerations for how heavily used the feature is and how easy it is to transition to something else are important too).
-
 # Release note entry
 
 The deprecation should be added to the relevant section of the release notes for the upcoming release.
