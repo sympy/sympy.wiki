@@ -11,6 +11,8 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - `CCodePrinter` is now deprecated. Users are encouraged to use `C89CodePrinter` or `C99CodePrinter`.
 - `ImmutableMatrix`: The base class for `ImmutableMatrix` is now `ImmutableDenseMatrix`.  `ImmutableMatrix` is maintained an alias for `ImmutableDenseMatrix`
 - `has_Field` and `has_Ring` attributes for domains are now deprecated and replaced with `is_Field` and `is_Ring` ([#12719](https://github.com/sympy/sympy/pull/12719)).
+- `CoordSysCartesian` is now deprecated. User are encouraged to use `CoordSys3D`. 
+- `delop` property in `CoordSys3D` is now deprecated. User are encouraged to use `Del()` class directly. 
 
 # New features
 
@@ -33,3 +35,4 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - matrices now use *smart pivoting* when row reducing.  This means, when looking for a pivot in a column, first `sympy` looks for an entry that can be quickly proved to be non-zero.  If this fails, it tries more sophisticated methods to prove an element is non-zero.  If this fails, it looks for an element that wasn't proved to be zero.  This fixes many row reduction errors, but slows down row reduction for matrices with `symbols` as entries (since they cannot be proved to be non-zero). [#11554](https://github.com/sympy/sympy/pull/11554)
 - matrix symbols can (in some cases) now be derived [#11571](https://github.com/sympy/sympy/pull/11571).
 - indexed symbols can now be derived, example: `A[i].diff(A[j])` giving `KroneckerDelta(i, j)` ([#11144](https://github.com/sympy/sympy/pull/11144)).
+- gradient, curl and divergence in `vector` module could be calculated in different type of coordinate system [#12737](https://github.com/sympy/sympy/pull/12737)
