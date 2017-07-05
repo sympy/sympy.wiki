@@ -325,7 +325,7 @@ Clone SymPy
 ~~~~~~~~~~~
 
 On your machine browse to where you would like to store SymPy, and clone (download) the latest
-code from SymPy's original repository (about 20 MiB)::
+code from SymPy's original repository (about 77 MiB)::
 
     $ git clone git://github.com/sympy/sympy.git
     $ cd sympy
