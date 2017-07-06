@@ -16,7 +16,22 @@ A new helper function called `differentiate_finite` helps the user to differenti
 
 # New features
 
+- A new holonomic submodule, for computing with holonomic functions
+(Shubham Tibra's GSoC project).
+
+- Improvements to the group theory module (Gaurav Dhingra's GSoC project).
+
+- Improvements to the solvers and solveset (Shekhar Prasad Rajak and
+Kshitij Saraogi's GSoC projects).
+
+- Implementation of Singularity Functions to solve Beam Bending
+problems (Sampad Kumar Saha's GSoC project).
+
+- Improvements to the mechanics module (James Brandon Milam's GSoC project).
+
 - Tensorflow support in lambdify ([#11439](https://github.com/sympy/sympy/pull/11439))
+- Addition of llvmJIT code generation.
+- Addition of Rust code generation. 
 - Code-generation for C++ enabled by `cxxcode` and the classes `CXX98CodePrinter` & `CXX11CodePrinter`.
 - `ccode` now takes a kwarg `standard` (either `c89` or `c99`) and can now print `Min` & `Max`.
 - New module `sympy.codegen.cfunctions` with support classes for C99 math functions (`expm1`, `log1p`, `exp2`, `log2`).
