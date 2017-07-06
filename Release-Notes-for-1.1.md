@@ -36,3 +36,199 @@ A new helper function called `differentiate_finite` helps the user to differenti
 - matrix symbols can (in some cases) now be derived [#11571](https://github.com/sympy/sympy/pull/11571).
 - indexed symbols can now be derived, example: `A[i].diff(A[j])` giving `KroneckerDelta(i, j)` ([#11144](https://github.com/sympy/sympy/pull/11144)).
 - gradient, curl and divergence in `vector` module could be calculated in different type of coordinate system [#12737](https://github.com/sympy/sympy/pull/12737)
+
+
+## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 184 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 143 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- Abhinav Agarwal*
+- Sachin Agarwal*
+- Tanay Agrawal*
+- Lakshya Agrawal*
+- Arif Ahmed*
+- Alkiviadis G. Akritas
+- Chaitanya Sai Alaparthi*
+- Alsheh*
+- Christiano Anderson*
+- andreo*
+- arghdos*
+- Alex Argunov*
+- Fabian Ball*
+- Langston Barrett*
+- Thomas Baruchel
+- Phillip Berndt*
+- Dhruv Bhanushali*
+- Sagar Bharadwaj*
+- Johan Blåbäck*
+- bluebrook*
+- Francesco Bonazzi
+- Matthew Brett
+- Marcin Briański*
+- bsdz*
+- Josh Burkart*
+- Matthias Bussonnier*
+- Ondřej Čertík
+- Mohit Chandra*
+- Bao Chau*
+- Nitin Chaudhary*
+- ChristinaZografou*
+- Carlos Cordoba*
+- Jim Crist
+- Rishabh Daal*
+- Björn Dahlgren
+- Aman Deep*
+- Vincent Delecroix*
+- Mark Dewing
+- Gaurav Dhingra
+- Vasiliy Dommes*
+- Mohammad Sadeq Dousti*
+- Satya Prakash Dwibedi*
+- elvis-sik*
+- Isuru Fernando
+- FiachAntaw*
+- Mauro Garavello*
+- Srajan Garg*
+- Abhishek Garg*
+- Varun Garg*
+- geety*
+- Martha Giannoudovardi*
+- Tom Gijselinck*
+- Valeriia Gladkova*
+- Nathan Goldbaum*
+- Angus Griffith
+- Nicolás Guarín-Zapata
+- Yicong Guo*
+- Harsh Gupta
+- Theodore Han*
+- harsh_jain*
+- Danny Hermes*
+- Thomas Hickman*
+- Thomas Hisch
+- Chiu-Hsiang Hsu*
+- Normal Human*
+- Thomas Hunt*
+- Rishat Iskhakov*
+- Dana Jacobsen*
+- Samyak Jain*
+- Shikhar Jaiswal*
+- Raghav Jajodia*
+- Jayjayyy*
+- YiDing Jiang*
+- jtoka*
+- Aditya Kapoor*
+- Nikos Karagiannakis*
+- Krit Karan*
+- karthikchintapalli*
+- Sanya Khurana*
+- Sergey B Kirpichev
+- Dimitra Konomi*
+- Devang Kulshreshtha*
+- Amit Kumar
+- Ranjith Kumar*
+- Peeyush Kushwaha*
+- Ronan Lamy
+- latot*
+- Alex Lindsay
+- Kenneth Lyons*
+- Colin B. Macdonald
+- Rishabh Madan*
+- Daniel Mahler*
+- Shikhar Makhija*
+- Colin Marquardt*
+- Bhautik Mavani
+- G. D. McBain*
+- Dennis Meckel*
+- Harshil Meena*
+- Lejla Metohajrova*
+- Aaron Meurer
+- Micky*
+- Szymon Mieszczak*
+- James Brandon Milam*
+- Sudhanshu Mishra
+- Jason Moore
+- Haruki Moriguchi*
+- Michael Mueller*
+- Markus Müller
+- Nathan Musoke*
+- Akshay Nagar*
+- Robin Neatherway*
+- Abdullah Javed Nesar*
+- Nishant Nikhil*
+- Tommy Olofsson*
+- Gabriel Orisaka*
+- Richard Otis
+- Flamy Owl*
+- Alexey Pakhocmhik*
+- steph papanik*
+- Fermi Paradox*
+- Matthew Parnell*
+- Barun Parruck*
+- Arihant Parsoya*
+- Priyank Patel*
+- Sergey Pestov*
+- Ivan Petuhov*
+- Duc-Minh Phan*
+- Ruslan Pisarev*
+- Vladimir Poluhsin*
+- Ekansh Purohit*
+- rahuldan*
+- Shekhar Prasad Rajak
+- Rohit Rango*
+- Vedant Rathore*
+- Yash Reddy*
+- Aravind Reddy*
+- Timothy Reluga
+- Juha Remes
+- Aditya Rohan*
+- Rehas Sachdeva*
+- Sampad Kumar Saha
+- Kshitij Saraogi
+- Nico Schlömer*
+- Anthony Scopatz*
+- Anish Shah
+- Vedarth Sharma*
+- Karan Sharma*
+- shruti*
+- Jason Siefken
+- Sartaj Singh
+- Prempal Singh*
+- Prabhjot Singh*
+- Akshay Siramdas*
+- Chris Smith
+- Michael Sparapany*
+- Peter Stangl*
+- Ralf Stephan
+- Marcel Stimberg*
+- Sumith
+- Kalevi Suominen
+- Andrew Taber*
+- Pranjal Tale*
+- Chris Tefer*
+- Rajat Thakur*
+- Matthew Thomas*
+- Shubham Tibra
+- Subham Tibra*
+- tools4origins*
+- Akash Trehan*
+- Jainul Vaghasia*
+- Shivam Vats
+- Abhishek Verma*
+- Pauli Virtanen
+- Jakub Wilk*
+- Christopher J. Wright*
+- Chai Wah Wu
+- Hong Xu*
+- Jatin Yadav*
+- yathartha*
+- Yerniyaz*
+- Ka Yi*
+- Michele Zaffalon*
+- Haimo Zhang*
+- Zulfikar*
