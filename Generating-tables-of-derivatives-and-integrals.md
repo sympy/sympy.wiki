@@ -8,12 +8,12 @@ from sympy import *
 def derivative_table(functions, x):
     for f in functions:
         s = printing.latex(Eq(Derivative(f, x), diff(f, x)))
-        print ":<math>" + s[1:-1] + "</math>", "\n"
+        print ":<math>" + s + "</math>", "\n"
 
 def integral_table(functions, x):
     for f in functions:
         s = printing.latex(Eq(Integral(f,x), integrate(f, x)))
-        print ":<math>" + s[1:-1] + "</math>", "\n"
+        print ":<math>" + s + "</math>", "\n"
 
 var('x')
 
