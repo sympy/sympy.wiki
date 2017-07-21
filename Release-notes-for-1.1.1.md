@@ -26,3 +26,29 @@ SymPy 1.1.1 supports Python 2.7, 3.3, 3.4, 3.5, 3.6, and PyPy. It can be downloa
 ## Other
 - Build the docs with the latest version of Sphinx. Fixes the search functionality being broken in the docs.
 - Fix the language classifiers in setup.py
+
+# Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 15 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 1 person contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- Francesco Bonazzi
+- Matthew Brett
+- Gaurav Dhingra
+- Isuru Fernando
+- Jiri Kuncar*
+- Kenneth Lyons
+- Colin B. Macdonald
+- Aaron Meurer
+- Szymon Mieszczak
+- Jason Moore
+- Robin Neatherway
+- Duc-Minh Phan
+- Jason Siefken
+- Chris Smith
+- Kalevi Suominen
