@@ -2,7 +2,7 @@ SymPy 1.1.1 supports Python 2.7, 3.3, 3.4, 3.5, 3.6, and PyPy. It can be downloa
 
 # Changes
 
-## Units submodule
+## Units
 
 - Fix an issue with the Quantity Add postprocessor in Python 3.6.
 - Support functions with quantities and dimensions.
