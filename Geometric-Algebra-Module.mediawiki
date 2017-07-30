@@ -133,6 +133,9 @@ are scalars defining the amplitude of the spinor
 = Module =
 
 == Accessing ==
+
+'''''Attention:''' the <tt>galgebra</tt> module was [https://github.com/sympy/sympy/wiki/release-notes-for-1.0#major-changes removed from SymPy in version 1.0]. It is now maintained separately at https://github.com/brombo/galgebra.''
+
 The geometric algebra module is accessed via <tt>import sympy.galgebra.GAsympy</tt> or <tt>from sympy.galgebra.GAsympy import *</tt>. In the following examples we assume that all start with the code:
 
 <source lang="python">
