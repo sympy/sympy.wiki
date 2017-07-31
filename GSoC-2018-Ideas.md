@@ -1041,7 +1041,7 @@ parsing ideas on this page, as well as [[Parsing]].
 
 **Prerequisite Knowledge**
 
-## Benchmarks
+## Benchmarks and performance
 
 **Idea**
 
@@ -1049,22 +1049,32 @@ Speed is important for SymPy. One issue is that it's difficult to tell what is
 too slow, and, more importantly, if a given change makes things faster or
 slower.
 
-SymPy needs more benchmarks. It also needs an automated system to run them
-(similar to PyPy, you should look at what they are using). That way, when
-someone adds some code that slows things down in an unexpected way, we will
-know about it.
+SymPy needs more benchmarks. It also needs an automated system to run them.
+That way, when someone adds some code that slows things down in an unexpected
+way, we will know about it.
 
-**Status**
+There are already some benchmarks at
+https://github.com/sympy/sympy_benchmarks, and some others in the main SymPy
+repo. But not all benchmarks are in the sympy_benchmarks repo. Also, the repo
+uses asv, but the results are run and hosted *ad hoc*, as we don't have a
+dedicated machine to run the benchmarks.
 
-We have a setup for benchmarking but it has very few benchamrks.
+This project should do the following:
 
-https://github.com/sympy/sympy_benchmarks
+- Move benchmarks from the sympy repo to the sympy_benchmarks repo.
+- Add new benchmarks as needed.
+- Work with the community to set up a dedicated machine that can constantly
+  run asv to warn about benchmarks. It would also be nice if this could be set
+  up to warn for performance regressions on PRs.
+- Make improvements to SymPy to improve performance issues found
+  throughout the project.
 
-**Involved Software**
+Some prior art:
 
-**Difficulty**
-
-**Prerequisite Knowledge**
+- ASV (what we are using now)
+- PyPy benchmarks page
+- See https://www.youtube.com/watch?v=d65dCD3VH9Q for some ideas/warnings
+  about setting up benchmarking.
 
 ## Improve the plotting module
 
