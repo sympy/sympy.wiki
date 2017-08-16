@@ -2,7 +2,9 @@ Here are some best practices for working with classes. The rules here should be 
 
 # Best practices for working with classes
 
-- **If your code will be run in Python 2, every class should subclass from `object`.** That is, avoid `class A:` without declaring a subclass. If your code will not run in Python 2 (Python 3-only), it is not necessary to subclass from `object` as this is done automatically, and in fact it should be avoided. For SymPy, we support Python 2 (but note that almost every SymPy class will actually subclass from a SymPy superclass such as `Basic`, `Expr`, or `Function`.
+- **If your code will be run in Python 2, every class should subclass from `object`.** 
+
+  That is, avoid `class A:` without declaring a subclass. If your code will not run in Python 2 (Python 3-only), it is not necessary to subclass from `object` as this is done automatically, and in fact it should be avoided. For SymPy, we support Python 2 (but note that almost every SymPy class will actually subclass from a SymPy superclass such as `Basic`, `Expr`, or `Function`.
 
   **Why?** In Python 2, a class without a predefined superclass is declared as an "old-style" class. A class that subclasses from `object` is a new-style class. Old-style classes do not support many of the features of new-style classes, such as descriptors, `__slots__`. They also have different behavior when used with multiple inheritance. Furthermore, since old-style classes have been removed in Python 3, if your code is run in both Python 2 and Python 3, it may behave differently if the class is old-style in Python 2 and new-style in Python 3.
 
@@ -86,3 +88,11 @@ Here are some best practices for working with classes. The rules here should be 
   **Always write class code in such a way that things work with potential subclasses.**
 
   This includes both subclasses of your own classes and subclasses of other classes that you reference.
+
+- **Don't put logic for a subclass in a superclass.**
+
+- **Refer to the name of a class implicitly.**
+
+  That is, if you have a class `A`, don't use the variable `A` inside any method of `A`. Instead refer to `self.__class__` (or `cls` for a class method). 
+
+- **Don't reassign `self`.**
