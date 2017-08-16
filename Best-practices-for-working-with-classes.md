@@ -54,7 +54,7 @@ Here are some best practices for working with classes. The rules here should be 
 
   Also be aware that such type checks are often themselves a code smell for two reasons:
 
- - Python is duck-typed, meaning that if an object looks like what you expect it to look like, it generally should just work. For instance, there is no need to check
+  - Python is duck-typed, meaning that if an object looks like what you expect it to look like, it generally should just work. For instance, there is no need to check
 
    ```py
    if isinstance(i, int):
@@ -65,7 +65,7 @@ Here are some best practices for working with classes. The rules here should be 
 
    This rule is not steadfast, as sometimes a class is so large that the easiest way to assume that any object adheres to its full interface is by requiring it to subclass a given class. In SymPy, every object that is used as part of an expression tree should subclass from `sympy.Basic`. 
 
-   - Any code testing `isinstance(self, ...)` is usually wrong. The code for handling the logic of a given class should generally be in the class itself (see below).
+  - Any code testing `isinstance(self, ...)` is usually wrong. The code for handling the logic of a given class should generally be in the class itself (see below).
 
   **Why** `isinstance(obj, A)` differs from `type(obj) is A` in a very fundamental way: if the class of `obj` is a *subclass* of `A`, then `isinstance` will return True, but the type check will return False. 
 
