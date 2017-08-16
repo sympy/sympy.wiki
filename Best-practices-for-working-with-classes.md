@@ -67,7 +67,7 @@ Here are some best practices for working with classes. The rules here should be 
 
   - Any code testing `isinstance(self, ...)` is usually wrong. The code for handling the logic of a given class should generally be in the class itself (see below).
 
-  **Why** `isinstance(obj, A)` differs from `type(obj) is A` in a very fundamental way: if the class of `obj` is a *subclass* of `A`, then `isinstance` will return True, but the type check will return False. 
+  **Why?** `isinstance(obj, A)` differs from `type(obj) is A` in a very fundamental way: if the class of `obj` is a *subclass* of `A`, then `isinstance` will return True, but the type check will return False. 
 
   This is important because subclassing is the primary way that people can extend the functionality of object oriented code that they do not control. 
 
