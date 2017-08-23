@@ -1,5 +1,8 @@
 == Portland State University GSoC Proposal ==
-(This is the one that was accepted).  [http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123854260471 http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123854260471].  I have edited it as well as the PSF one that was not accepted here so that they look nicer in wiki, including adding LaTeX for the math.
+'''http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123854260471''', archived [https://www.google-melange.com/archive/gsoc/2009/orgs/portland_state/projects/asmeurer.html here].
+
+''(This is the one that was accepted.  I have edited it, as well as the PSF one that was not accepted, so that they look nicer in wiki, including adding LaTeX for the math.)''
+
 === Title ===
 '''SymPy: Ordinary Differential Equation Solving Engine'''
 
@@ -79,7 +82,9 @@ I am a first year student at New Mexico Tech. I am double majoring in Mathematic
 I plan on devoting my entire summer to this. I won't have any other kind of job, so I will be able to work a standard 40 hour week for the coding period. Also, my classes will end well before the coding period begins and will not start up again until well after the pencils down date, so I will be totally free for the whole period.
 
 == Python Software Foundation Proposal ==
-'''[http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123855671338 http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123855671338]''' (This is essentially the same proposal as the PSU one, but one that fit the Python template.  The PSU one above was accepted.
+'''[http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123855671338 http://socghop.appspot.com/student_proposal/show/google/gsoc2009/asmeurer/t123855671338]'''
+
+''(This is essentially the same proposal as the PSU one, but one that fit the Python template.  The PSU one above was accepted.)''
 
 === Summary/Proposal ===
 
