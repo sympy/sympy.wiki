@@ -57,6 +57,8 @@ Weekly Meetings: https://gitter.im/symengine/symengine
 
 Blog: https://ShikharJ.github.io
 
+Report: https://github.com/ShikharJ/GSoC-2017-Work-Report
+
 ### Szymon Mieszczak (Implementation of multiple types of coordinate systems for vectors): Sudhanshu Mishra, Jason Moore, Francesco Bonazzi
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mieszczak:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors
