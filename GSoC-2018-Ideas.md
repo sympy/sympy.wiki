@@ -340,37 +340,39 @@ Algebraic and differential equations
 
 **Idea**
 
-Implement a module to work with groups. You should take a look at the GAP
+Continue developing the group theory functionality of the combinatorics module. You should take a look at the GAP
 library, as this is the canonical group theory computation system right now.
-Some things to think about:
-
-- How do you represent a group?
-- How do you represent the elements of a group?
-- Can we support both finite and infinite groups?
-- Can we support defining groups by generators?
 
 Algorithms to think about implementing:
 
-- Computation of subgroups of various types (e.g., normal subgroups).
-- Computation of Galois groups for a given polynomial.
-
-Also take a look at the Permutation class already implemented in SymPy.
+- Computation of various subgroups of infinite finitely presented groups
+- Computation of Galois groups for a given polynomial
+- Deciding if two groups are isomorphic
+- Finding kernels of homomorphisms with infinite domains
+- Using an automaton for word reduction in rewriting systems
+- Polycyclic presentation of groups and related algorithms
+- Quotient groups
+- Automorphism groups
 
 **Status**
 
-Previous projects done on topic of (Computational)Group Theory include:
+Previous projects on the topic include:
 
 - [GSoC 2012 Aleksandar Makelov: Computational Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory)
-- [GSoC 2016 Gaurav Dhingra: Computational Group Theory](https://gxyd.github.io/gsoc2016/gsoc2016_project.html)
+- [GSoC 2016 Gaurav Dhingra: Computational Group Theory](https://gxyd.github.io/blogs/Gsoc2016-project/)
+- [GSoC 2017 Valeriia Gladkova: Computational Group Theory](https://valglad.github.io/2017/08/25/report/)
 
-Some work on Permutation Group is already done in combinatorics module,
-but still some more things can be done as have been explained in the
-[GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc). Some work is already done on discrete groups. Nonetheless there is still much
-that can be done both for discrete groups and for Lie groups.
+Quite a lot of work has been done on permutation groups, but still some things remain (some of those mentioned in [GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc) are still relevant, e.g. subgroup intersection). Some work is already done on discrete groups. Nonetheless there is still much that can be done both for discrete groups and for Lie groups.
+
+Some major algorithms for finitely presented groups include coset enumeration (there's been work on modified Todd-Coxeter but it wasn't finished: see [this PR](https://github.com/sympy/sympy/pull/11361)), low index subgroup search and Reidemeister-Schreier algorithm for subgroup presentation. Rewriting systems together with the Knuth-Bendix completion algorithm are available but could be made more efficient. 
+
+Additionally, the 2017 project implemented group homomorphisms.
+
+See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https://valglad.github.io/2017/08/25/report/) reports for suggestions on where the work could continue.
 
 **Difficulty**: Medium/Difficult
 
-**Resources**: *Handbook of Computational Group Theory* by *Derek F. Holt* and *Eamonn A. O'Brien*
+**Resources**: *Handbook of Computational Group Theory* by *Derek F. Holt*, *Bettina Eick* and *Eamonn A. O'Brien*
 
 **Prerequisite Knowledge**: Basic knowledge of Abstract Algebra
 
