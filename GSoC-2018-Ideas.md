@@ -360,7 +360,7 @@ Previous projects on the topic include:
 
 - [GSoC 2012 Aleksandar Makelov: Computational Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory)
 - [GSoC 2016 Gaurav Dhingra: Computational Group Theory](https://gxyd.github.io/blogs/Gsoc2016-project/)
-- [GSoC 2017 Valeriia Gladkova: Computational Group Theory](https://valglad.github.io/2017/08/25/report/)
+- [GSoC 2017 Valeriia Gladkova: Computational Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory)
 
 Quite a lot of work has been done on permutation groups, but still some things remain (some of those mentioned in [GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc) are still relevant, e.g. subgroup intersection). Some work is already done on discrete groups. Nonetheless there is still much that can be done both for discrete groups and for Lie groups.
 
@@ -368,7 +368,7 @@ Some major algorithms for finitely presented groups include coset enumeration (t
 
 Additionally, the 2017 project implemented group homomorphisms.
 
-See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https://valglad.github.io/2017/08/25/report/) reports for suggestions on where the work could continue.
+See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory) reports for suggestions on where the work could continue.
 
 **Difficulty**: Medium/Difficult
 
