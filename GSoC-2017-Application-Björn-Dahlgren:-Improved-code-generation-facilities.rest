@@ -442,7 +442,7 @@ context dependent, and may refer to higher precision, or better
 performance (often at the cost of significance loss).
 
 Sometimes performance and precision `optimizations
-<https://github.com/bjodah/gsoc2017-bjodah/blob/master/application/optimization.py>`_
+<https://github.com/bjodah/gsoc2017-bjodah/blob/master/application/optimizations.py>`_
 are not mutually exclusive, *e.g.*:
 
 .. code:: python
