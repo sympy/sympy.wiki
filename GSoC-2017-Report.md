@@ -70,3 +70,5 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-
 Weekly Meetings: https://gitter.im/sympy/GroupTheory
 
 Blog: https://valglad.github.io/
+
+Report: https://valglad.github.io/2017/08/25/report/
