@@ -71,4 +71,4 @@ Weekly Meetings: https://gitter.im/sympy/GroupTheory
 
 Blog: https://valglad.github.io/
 
-Report: https://valglad.github.io/2017/08/25/report/
+Report: https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory
