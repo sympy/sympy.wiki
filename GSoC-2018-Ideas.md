@@ -997,6 +997,8 @@ None
 
 **Idea**
 
+There are quite a few potential projects for codegen. 
+
 The code generation system in SymPy has been overhauled to use AST nodes
 from ``sympy.codegen.ast``, there are however lot of more nodes that can be added 
 for e.g. Fortran in ``sympy.codegen.fnodes``. It could also be useful if the code
@@ -1004,6 +1006,8 @@ printers could output parallel code using OpenMP directives (e.g. parallel for l
 for C and Fortran, including use of reduction). Most printers do not yet support the
 new AST nodes, it would be useful if those were extended so that they can express ASTs
 created e.g. by functions in ``sympy.codegen.algorithms``.
+
+Another idea for codegen is to add more support for directly working with matrices. For instance, matrix expressions (sympy.matrices.expressions objects) should print LAPACK calls. 
 
 **Status**
 
