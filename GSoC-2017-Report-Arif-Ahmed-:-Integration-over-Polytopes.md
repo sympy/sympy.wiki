@@ -1,4 +1,4 @@
-This wiki page is a summary of the work that I have done during the months of June to August, 2017 on the Integration module in SymPy that deals with Integration of Polynomials over Polytopes. Here is the [link](https://arif7blog.wordpress.com/) to my blog post series which describes the work that I during the GSoC program. Almost all the work I did was an implementation of the math/algorithms mentioned in [this paper](http://dilbert.engr.ucdavis.edu/~suku/quadrature/cls-integration.pdf).
+This wiki page is a summary of the work that I have done during the months of June to August, 2017 on the Integration module in SymPy that deals with Integration of Polynomials over Polytopes. Here is the [link](https://arif7blog.wordpress.com/) to my blog post series which describes the work that I did during the GSoC program. Almost all the work I did was an implementation of the math/algorithms mentioned in [this paper](http://dilbert.engr.ucdavis.edu/~suku/quadrature/cls-integration.pdf).
 
 ## About Me
 
@@ -12,17 +12,17 @@ I've implemented most of what I set out to do, and definitely plan to continue a
 
 ## Pull Requests
 
-### Major Implementations :
+#### Major Implementations
 1. [Integration of Polynomials over 2D Polygons](https://github.com/sympy/sympy/pull/12673) : This PR implemented the integration of polynomials with one or two generators over 2D Polygons. Also, this added a new notebook to the `/examples/notebooks/` folder detailing the use of the various functions written in the module. 
 
-2. [Integration of polynomials over 3-Polytopes](https://github.com/sympy/sympy/pull/13082) : This was the other major PR which involved extending the previous 2D algorithm to 3D. The concerned notebook was also updated to accommodate the extra methods that was required for implementing this functionality.
+2. [Integration of polynomials over 3-Polytopes](https://github.com/sympy/sympy/pull/13082) : This was the other major PR which involved extending the previous 2D algorithm to 3D. The accompanying notebook was also updated to accommodate the extra methods that was required for implementing this functionality.
 
-### Tests and improving functionality :
+#### Tests and improving functionality :
 1. [Change list casting to set casting for decompose()](https://github.com/sympy/sympy/pull/13043) : This was a minor PR to change the return type of `decompose()` method from `list` to `set`. This was necessary due to certain failing test on the master branch. [This](https://github.com/sympy/sympy/issues/13042) was the issue raised.
 
-2. [Add Mathematica test cases for 3D polytopes](https://github.com/sympy/sympy/pull/13187) : This PR focused on testing the 3D use-case of the mentioned algorithm with 3-polytopes from [PolyhedronData](http://reference.wolfram.com/language/ref/PolyhedronData.html) library of Mathematica. On observing the time taken by the algorithm to pass the tests I resolved to port this module into `symengine` after the GSoC period. Since `symengine` is written in `C++`, the time improvements would be definitely worth it.
+2. [Add Mathematica test cases for 3D polytopes](https://github.com/sympy/sympy/pull/13187) : This PR focused on testing the 3D use-case of the mentioned algorithm with 3-polytopes from [PolyhedronData](http://reference.wolfram.com/language/ref/PolyhedronData.html) library of Mathematica. On observing the time taken by the algorithm to pass the tests I resolved to port this module into `symengine` after the GSoC period. Since `symengine` is written in `C++`, the time improvement would be a major one.
 
-5. [Compute all monomials upto max_degree](https://github.com/sympy/sympy/pull/13190) : If a polynomial is not supplied as input but instead a `max_degree` is supplied then integration of all monomials with total power less than or equal to the `max_degree` over the polytope is returned as the result.
+5. [Compute all monomials upto max_degree](https://github.com/sympy/sympy/pull/13190) : If a polynomial is not supplied as input but instead a `max_degree` is supplied then integration of all monomials with total power less than or equal to the `max_degree` over the polytope is returned as the result.0
 
 6. [Support for implicit intersecting polygons](https://github.com/sympy/sympy/pull/12931) : In all probability this will not be merged before GSoC deadline(August 29, 2017). This PR addresses the issue of the support for intersecting polygons not existing in SymPy. However, at the time of writing this report this PR has two limitations :
   * The algorithm for computing intersections is not efficient. Needs to be replaced by the [Bentley-Ottmann Algorithm](https://en.wikipedia.org/wiki/Bentley%E2%80%93Ottmann_algorithm).
@@ -30,6 +30,6 @@ I've implemented most of what I set out to do, and definitely plan to continue a
 
 ## Shortcomings and Conclusion
 
-This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. The shortcomings as of now include the case where all monomials need to be computed in the 3D use-case(see [this](https://github.com/sympy/sympy/pull/13190)for the 2D case) and support for intersecting polygons.
+This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. The shortcomings as of now include the case where all monomials need to be computed in the 3D use-case(see [this](https://github.com/sympy/sympy/pull/13190)for the 2D case) and support for implicit intersecting polygons.
 
 If any other discrepancies or shortcomings are found in this module I will be more than happy to take it up and work on it. I am grateful to my mentors, [Ondrej Certik](https://github.com/certik) and [Prof. N. Sukumar](http://dilbert.engr.ucdavis.edu/~suku/) for reviewing my work and giving me valuable advice. Prof. Sukumar acted an unofficial mentor(that is, not associated with GSoC program) for this project.
