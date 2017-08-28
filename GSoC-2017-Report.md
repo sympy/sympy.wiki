@@ -31,6 +31,8 @@ Weekly Meetings: https://gitter.im/sympy/Rubi-GSoC17
 
 Blog: https://parsoyaarihant.github.io/blog/
 
+Report: https://parsoyaarihant.github.io/blog/gsoc/2017/08/28/GSoC17-Final-Report.html
+
 ### Björn Dahlgren (Improved code-generation facilities): Aaron Meurer, Jason Moore, Sartaj Singh
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities
