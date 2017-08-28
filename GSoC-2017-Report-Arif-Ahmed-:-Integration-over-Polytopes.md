@@ -12,7 +12,7 @@ I've implemented most of what I set out to do, and definitely plan to continue a
 
 ## Pull Requests
 
-### Major :
+### Major Implementations :
 1. [Integration of Polynomials over 2D Polygons](https://github.com/sympy/sympy/pull/12673) : This PR implemented the integration of polynomials with one or two generators over 2D Polygons. Also, this added a new notebook to the `/examples/notebooks/` folder detailing the use of the various functions written in the module. 
 
 2. [Integration of polynomials over 3-Polytopes](https://github.com/sympy/sympy/pull/13082) : This was the other major PR which involved extending the previous 2D algorithm to 3D. The concerned notebook was also updated to accommodate the extra methods that was required for implementing this functionality.
