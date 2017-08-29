@@ -6,7 +6,7 @@ My name is Valeriia Gladkova ([valglad](https://github.com/valglad/) on github) 
 
 ## Introduction
 
-My project focused mainly on implementing group homomorphisms and this included the implementation of rewriting systems for finitely presented groups and finite presentations of permutation groups. Additionally, I worked on finitely presented groups' `order()` method, improved simplification of subgroup presentations and implemented Sylow subgroups of permutation groups. See my [proposal](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory) for further information.
+My project focused mainly on implementing group homomorphisms and this included implementation of rewriting systems for finitely presented groups and finite presentations of permutation groups. Additionally, I worked on finitely presented groups' `order()` method, improved simplification of subgroup presentations and implemented Sylow subgroups of permutation groups. See my [proposal](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory) for further information.
 
 I'd say that I have done all that was planned plus some minor additional things here and there (discovering and fixing bugs, modifying existing functions and occasionally adding new ones beyond what was planned). However, there is certainly room for improvement, and I will mention where the work could continue as I go through the PRs.
 
