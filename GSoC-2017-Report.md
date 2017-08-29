@@ -45,7 +45,7 @@ Weekly Meetings: https://gitter.im/sympy/codegen-gsoc17
 
 Blog: https://bjodah.github.io/blog/
 
-Wiki-page (work document): https://github.com/sympy/sympy/wiki/codegen-gsoc17
+Report: https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities
 
 ### Gaurav Dhingra (Symbolic Integration): Aaron Meurer and Kalevi Suominen
 
