@@ -15,7 +15,7 @@ Blog: https://ranjithkumar007.github.io/
 
 Progress report : https://github.com/symengine/symengine/wiki/GSoC-2017-Solvers-Progress-report
 
-### Arif Ahmed (Implementing a SymPy module for Integration of Homogeneous functions over Polytopes): Ondřej Čertík
+### Arif Ahmed (Implementing a SymPy module for Integration of Polynomials over Polytopes): Ondřej Čertík
 
 Application: https://docs.google.com/document/d/1pIH-HXoAesl34_Qs41Mfmwxa8-2ExYvhVHh9bfS4ijQ/edit
 
