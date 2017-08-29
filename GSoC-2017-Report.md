@@ -23,6 +23,8 @@ Weekly Meetings: https://gitter.im/sympy/intpoly-gsoc17
 
 Blog: https://arif7blog.wordpress.com/
 
+Final Report : https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Arif-Ahmed-:-Integration-over-Polytopes
+
 ### Arihant Parsoya (Rubi Integrator): Ondřej Čertík and Francesco Bonazzi
 
 Application: https://github.com/parsoyaarihant/gsoc/wiki/GSoC-2017-Application-Arihant-Parsoya:-Rubi-Integrator
