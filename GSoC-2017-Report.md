@@ -73,6 +73,8 @@ Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mi
 
 Blog: https://szymag.github.io/
 
+Report: https://szymag.github.io/post/report/
+
 ### Valeriia Gladkova (Group Theory: Subgroups, Homomorphisms and Presentations): Kshitij Saraogi, Sudhanshu Mishra, and Kalevi Suominen
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory
