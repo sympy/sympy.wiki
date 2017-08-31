@@ -15,7 +15,7 @@ Weekly Meetings: https://gitter.im/ranjith-gsoc/Lobby
 
 Blog: https://ranjithkumar007.github.io/
 
-Progress report : https://github.com/symengine/symengine/wiki/GSoC-2017-Solvers-Progress-report
+Report : https://gist.github.com/ranjithkumar007/1511475bcc2079ef77844c693a179aca
 
 ### Arif Ahmed (Implementing a SymPy module for Integration of Polynomials over Polytopes): Ondřej Čertík
 
