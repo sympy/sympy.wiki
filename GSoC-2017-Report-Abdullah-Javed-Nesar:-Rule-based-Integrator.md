@@ -16,9 +16,9 @@ Finally it was decided that it would be feasible only for Python3.6 and versions
 
 ## Work Done
 
-Utility functions: We have managed to cover majority of the utility functions. Our job was to re-write functions from mathematica to Python.
-Added rules into SymPy using Python parser.
-Added tests cases. But unfortunately we could not include all the tests due to performance issue in Python. Tests was taking too long so we decided to include only a few of them.
+* Utility functions: We have managed to cover majority of the utility functions. Our job was to re-write functions from mathematica to Python.
+* Added rules into SymPy using Python parser.
+* Added tests cases. But unfortunately we could not include all the tests due to performance issue in Python. Tests was taking too long so we decided to include only a few of them.
 
 ## Future Work
 
