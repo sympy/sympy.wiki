@@ -6,7 +6,7 @@ Weekly Meetings: https://gitter.im/sympy/Rubi-GSoC17
 
 Blog: https://nesar2017.wordpress.com
 
-Report: https://gist.github.com/Abdullahjavednesar/5e5100296042a646b52c69b7ce79c6ea
+Report: https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator
 
 ### Adha Ranjith Kumar (Implementing Solvers for SymEngine): Srajan Garg, Sumith Kulal, Shivam Vats, Nishant Nikhil and Amit Kumar
 Application: https://docs.google.com/document/d/1yCicYJ0hfS8APcXIqoBOacx8n2HnjfSfR7q4OshLGYI/
