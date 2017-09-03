@@ -19,7 +19,8 @@ Finally it was decided that it would be feasible only for Python3.6 and versions
 Utility functions: We have managed to cover majority of the utility functions. Our job was to re-write functions from mathematica to Python.
 Added rules into SymPy using Python parser.
 Added tests cases. But unfortunately we could not include all the tests due to performance issue in Python. Tests was taking too long so we decided to include only a few of them.
-Future Work
+
+## Future Work
 
 * Although we have implemented all the rules, but we could not work much on the performance and so it takes too long for Python to compute results. Because of this issue we could not add all the test cases.
 * Working on left out Utility functions. Few of the utility functions were a bit tricky like Dist,  FixRhsIntRule etc are yet to be implemented.
