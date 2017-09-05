@@ -22,14 +22,16 @@ I've implemented most of what I set out to do, and definitely plan to continue a
 
 2. [Add Mathematica test cases for 3D polytopes](https://github.com/sympy/sympy/pull/13187) : This PR focused on testing the 3D use-case of the mentioned algorithm with 3-polytopes from [PolyhedronData](http://reference.wolfram.com/language/ref/PolyhedronData.html) library of Mathematica. On observing the time taken by the algorithm to pass the tests I resolved to port this module into `symengine` after the GSoC period. Since `symengine` is written in `C++`, the time improvement would be a major one.
 
-5. [Compute all monomials upto max_degree](https://github.com/sympy/sympy/pull/13190) : If a polynomial is not supplied as input but instead a `max_degree` is supplied then integration of all monomials with total power less than or equal to the `max_degree` over the polytope is returned as the result.0
+5. [Compute all monomials upto max_degree(2D case)](https://github.com/sympy/sympy/pull/13190) : If a polynomial is not supplied as input but instead a `max_degree` is supplied then integration of all monomials with total power less than or equal to the `max_degree` over the polytope is returned as the result.0
 
-6. [Support for implicit intersecting polygons](https://github.com/sympy/sympy/pull/12931) : In all probability this will not be merged before GSoC deadline(August 29, 2017). This PR addresses the issue of the support for intersecting polygons not existing in SymPy. However, at the time of writing this report this PR has two limitations :
+6. [Feature to compute integrals for list of polynomials up to max_degree(3D use case)](https://github.com/sympy/sympy/pull/13254) : If a polynomial is not supplied as input but instead a `max_degree` is supplied then integration of all monomials with total power less than or equal to the `max_degree` over the polytope is returned as the result. If a list of polynomials is supplied then those integrals are computed and dictionary of results is returned.
+
+7. [Support for implicit intersecting polygons](https://github.com/sympy/sympy/pull/12931) : In all probability this will not be merged before GSoC deadline(August 29, 2017). This PR addresses the issue of the support for intersecting polygons not existing in SymPy. However, at the time of writing this report this PR has two limitations :
   * The algorithm for computing intersections is not efficient. Needs to be replaced by the [Bentley-Ottmann Algorithm](https://en.wikipedia.org/wiki/Bentley%E2%80%93Ottmann_algorithm).
   * The algorithm doesn't work for polygons with more than two sides passing through the same intersection point.
 
 ## Shortcomings and Conclusion
 
-This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. The shortcomings as of now include the case where all monomials need to be computed in the 3D use-case(see [this](https://github.com/sympy/sympy/pull/13190)for the 2D case) and support for implicit intersecting polygons.
+This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. The only shortcoming is support for implicit intersecting polygons.
 
 If any other discrepancies or shortcomings are found in this module I will be more than happy to take it up and work on it. I am grateful to my mentors, [Ondrej Certik](https://github.com/certik) and [Prof. N. Sukumar](http://dilbert.engr.ucdavis.edu/~suku/) for reviewing my work and giving me valuable advice. Prof. Sukumar acted an unofficial mentor(that is, not associated with GSoC program) for this project.
