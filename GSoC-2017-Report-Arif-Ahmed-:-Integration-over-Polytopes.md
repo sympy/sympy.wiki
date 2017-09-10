@@ -26,7 +26,9 @@ I've implemented most of what I set out to do, and definitely plan to continue a
 
 6. [Feature to compute integrals for list of polynomials up to max_degree(3D use case)](https://github.com/sympy/sympy/pull/13254) : If a polynomial is not supplied as input but instead a `max_degree` is supplied then integration of all monomials with total power less than or equal to the `max_degree` over the polytope is returned as the result. If a list of polynomials is supplied then those integrals are computed and dictionary of results is returned.
 
-7. [Support for implicit intersecting polygons](https://github.com/sympy/sympy/pull/12931) : In all probability this will not be merged before GSoC deadline(August 29, 2017). This PR addresses the issue of the support for intersecting polygons not existing in SymPy. However, at the time of writing this report this PR has two limitations :
+7. [Updating the documentation for the new module](https://github.com/sympy/sympy/pull/13229) : This updates the SymPy docs site with the information on how to use this newly introduced module.
+
+8. [Support for implicit intersecting polygons](https://github.com/sympy/sympy/pull/12931) : In all probability this will not be merged before GSoC deadline(August 29, 2017). This PR addresses the issue of the support for intersecting polygons not existing in SymPy. However, at the time of writing this report this PR has two limitations :
   * The algorithm for computing intersections is not efficient. Needs to be replaced by the [Bentley-Ottmann Algorithm](https://en.wikipedia.org/wiki/Bentley%E2%80%93Ottmann_algorithm).
   * The algorithm doesn't work for polygons with more than two sides passing through the same intersection point.
 
