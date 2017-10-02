@@ -1,3 +1,5 @@
+SymPy 1.1 was released on July 6th, 2017.
+
 SymPy 1.1 supports Python 2.7, 3.3, 3.4, 3.5, 3.6, and PyPy. It can be downloaded [here](https://github.com/sympy/sympy/releases/tag/sympy-1.1).
 
 # Backwards compatibility breaks and deprecations
