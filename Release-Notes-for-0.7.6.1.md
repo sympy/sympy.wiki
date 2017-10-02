@@ -1,5 +1,7 @@
 These are the release notes for SymPy 0.7.6.1. You can download it from [here](https://github.com/sympy/sympy/releases/tag/sympy-0.7.6.1).
 
+SymPy 0.7.6.1 was released on September 4th, 2015.
+
 This version of SymPy has been tested on Python 2.6, 2.7, 3.2, 3.3, 3.4, and
 PyPy.
 
