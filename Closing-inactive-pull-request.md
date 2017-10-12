@@ -3,5 +3,5 @@ Those pull requests which have not been updated by the author after someone revi
 ```
 @user_name I am closing this pull request for now, since this PR has been inactive.
 Please feel free to push code addressing the requested changes, and then
-re-open this PR or open a new PR" (in case GitHub doesn't allow to reopen this PR).
+re-open this PR or open a new PR (in case GitHub doesn't allow to reopen this PR).
 ```
