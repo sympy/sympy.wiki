@@ -10,6 +10,9 @@ A pull request will be closed when:
 * The review process has uncovered larger design or technical issues that
   extend beyond the details of the specific pull request.
 
+After pinging the person if the person responded that he plans to work on it, then let's
+leave it open. Even longer than a month if needed.
+
 In general we will not close pull requests because of a lack of review.  If a
 pull request has sat for a month or more without review, we need to kick
 ourselves and get to reviewing it.
