@@ -57,3 +57,5 @@ our policies on closing pull request.
 I've opened <issue link> for this pull request so that we don't forget about
 it.
 ```
+
+You can add this as a template for comments at https://github.com/settings/replies
