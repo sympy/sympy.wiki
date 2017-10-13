@@ -5,8 +5,8 @@ master soon.
 
 A pull request will be closed when:
 
-* It has been reviewed, but has sat for a month or more waiting for the
-  submitter to commit more code to address the comments.
+* It has been reviewed, but has sat for a month (3 days for old PR) or more waiting
+  for the submitter to commit more code to address the comments.
 * The review process has uncovered larger design or technical issues that
   extend beyond the details of the specific pull request.
 
@@ -47,7 +47,7 @@ Example Message:
 ```text
 Hi,
 
-This PR has been inactive for 1 month now, so we are going to close it and open an
+This PR has been inactive for quite sometime, so we are going to close it and open an
 issue to reference it. We try to keep our pull request queue small and focused on
 active work.  We encourage you to reopen the pull request if and when you
 continue to work on this. Please contact us if you have any questions.
