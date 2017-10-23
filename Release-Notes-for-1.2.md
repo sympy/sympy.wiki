@@ -1,8 +1,8 @@
 These are the release notes for SymPy 1.2.
 
-SymPy 1.2 will be released on ?
+SymPy 1.2 has not been released yet. 
 
-This version of SymPy has been tested on Python 2.7, 3.2, 3.4, 3.5, 3.6 and
+This version of SymPy has been tested on Python 2.7, 3.4, 3.5, 3.6 and
 PyPy.
 
 Install SymPy with 
