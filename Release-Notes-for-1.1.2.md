@@ -22,15 +22,12 @@ section below.
 * Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1. 
 
 ## Backwards compatibility breaks and deprecations
-
 *
 
 ## New features
-
 *
 
 ## Minor changes
-
 *
 
 ## Authors
