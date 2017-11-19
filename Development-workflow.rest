@@ -350,7 +350,7 @@ SymPy development uses a few tools that are not included in a basic Python distr
 Set up virtual environments
 ---------------------------
 
-You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda has the advantage that all software installs are binary and that you can easily switch between python versions. Here is an example of using conda to create two development virtual environments, one for python 2.7 and one for python 3.4::
+You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda has the advantage that all software installs are binary and that you can easily switch between python versions. Here is an example of using conda to create two development virtual environments, one for python 2.7 and one for python 3.5::
 
   $ conda create -n sympy-dev-py27 python=2.7 mpmath
   $ conda create -n sympy-dev-py35 python=3.5 mpmath
@@ -368,7 +368,7 @@ Note that on Windows ``source`` is not required in the command. And run the SymP
 
   (sympy-dev-py27)$ bin/test 
 
-After the tests run, then try the tests in the Python 3.4 environment::
+After the tests run, then try the tests in the Python 3.5 environment::
 
   (sympy-dev-py27)$ source deactivate
   $ source activate sympy-dev-py35
