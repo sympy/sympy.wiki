@@ -27,7 +27,11 @@ section below.
 
 ## New features
 
-*
+* series:
+
+  * Bidirectional limits can now be computed by passing dir=+- argument to `limits.limit` function issue [#11694](https://github.com/sympy/sympy/issue/11694) by [Gaurav Dhingra](https://github.com/gxyd)
+
+* 
 
 ## Minor changes
 
