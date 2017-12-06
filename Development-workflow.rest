@@ -652,7 +652,8 @@ But a good title and description will help in the review process.
 
 The title should be brief but descriptive.
 
-* **don't** write "fixes #1234" there; such references are more useful in the description section.
+* Give your pull request a helpful title that summarises what your contribution does. In some cases `Fix <ISSUE TITLE>` is enough. Ex. **don't** write "fixes #1234" there; such references are more useful in the description section.
+
 * **do** include the prefix "[WIP]" if you aren't ready to have the pull request merged and remove the prefix when you *are* ready
 
 The description is a good place to:
