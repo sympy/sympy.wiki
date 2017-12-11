@@ -1,6 +1,6 @@
 ## Background
 
-Each commit has an Author field on which is listed the author's name
+Each commit in a repo has an Author field on which is listed the author's name
 and email address: "Author: name <email>". Sometime a single author
 has entries that are given under different email addresses or names.
 There are times when it would be nice to merge all duplicates together
@@ -9,7 +9,7 @@ authors is used. Two such commands are `git shortlog` which reports,
 for a given author, the commits made. Another is the formatted log
 command such as `git log --format='<%aE> %aN'` in which the 'aE' and
 'aN' (instead of 'ae' and 'an') stand for the author email and name
-*after being filtered through .mailmap*. Without a .mailmap file even
+*after being filtered through .mailmap*. Without a .mailmap file, even
 variations in case will indicate a unique author to git so `Foo
 <e@mail>` will be a different author than `foo <e@mail>`.
 
@@ -111,10 +111,13 @@ a way to show, without inserting a comment, the nickname of someone.
 
 The pattern `<address> name` does nothing.
 
-Long patterns are .mailmap entries that gives commit name AND address
+Long patterns are .mailmap entries that give the commit name AND address
 after the author name and/or address. They are needed to disambiguate
 email addresses that are the same (ignoring case) that are used by
-different authors.
+different authors. So if someone makes a commit with a dummy email
+address that is (or is likely to be) the same as someone else's, a long
+entry should be made in the .mailmap file. (For example, there are over a
+dozen authors in SymPy whose address is 'devnull@localhost'.)
 
     if multiple long patterns have the same commit name and address,
     only the last one in the .mailmap file will be used and each entry
