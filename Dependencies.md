@@ -1,4 +1,4 @@
-The SymPy CAS can be installed on virtually any computer with Python 2.7 or above. SymPy does require [mpmath](http://mpmath.org) python library to be installed first.
+The SymPy CAS can be installed on virtually any computer with Python 2.7 or above (see [supported versions](http://docs.sympy.org/latest/install.html#installation)). SymPy does require [mpmath](http://mpmath.org) python library to be installed first.
 
 However, there are several packages that are not required to use SymPy, but that will enhance SymPy if they are installed. These packages are:
 
@@ -8,7 +8,7 @@ However, there are several packages that are not required to use SymPy, but that
 •	**gmpy** (https://pypi.python.org/pypi/gmpy2). gmpy is a Python wrapper around the GNU Multiple Precision Arithmetic Library (GMP). If gmpy is installed, it may make certain operations in SymPy faster, because it will use gmpy as the ground type instead of the built-in Python ground types. If gmpy is not installed, it will fall back to the default Python ground types. You can override this behavior by setting the SYMPY_GROUND_TYPES environment variable, such as SYMPY_GROUND_TYPES=python isympy. [Note: this should be an option to isympy!]
 
 
-•	**Cython**. [What exactly is the situation with Cython?] Cython is a compiler which compiles Python-like code files to C code. Still, Cython is not a Python to C translator. That is, it doesn't take your full program and "turns it into C" -- rather, the result makes full use of the Python runtime environment. A way of looking at it may be that your code is still Python in that it runs within the Python runtime environment, but rather than compiling to interpreted Python bytecode one compiles to native machine code (but with the addition of extra syntax for easy embedding of faster C-like code). If cython is installed then some parts of sympy's code with be compiled to C and sympy will run faster.
+•	**Cython (http://cython.org/)**. [What exactly is the situation with Cython?] Cython is a compiler which compiles Python-like code files to C code. Still, Cython is not a Python to C translator. That is, it doesn't take your full program and "turns it into C" -- rather, the result makes full use of the Python runtime environment. A way of looking at it may be that your code is still Python in that it runs within the Python runtime environment, but rather than compiling to interpreted Python bytecode one compiles to native machine code (but with the addition of extra syntax for easy embedding of faster C-like code). If cython is installed then some parts of sympy's code with be compiled to C and sympy will run faster.
 
 The following are the modules of SymPy that use Cython:
 
@@ -17,7 +17,7 @@ The following are the modules of SymPy that use Cython:
 
 
 
-•	**Numpy.** [Ditto] NumPy is the fundamental package needed for scientific computing with Python. It contains among other things:
+•	**Numpy (http://www.numpy.org/)** [Ditto] NumPy is the fundamental package needed for scientific computing with Python. It contains among other things:
 
 * a powerful N-dimensional array object
 
