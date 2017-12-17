@@ -15,17 +15,21 @@ Peruse the documentation
 
 Beside the tutorial, there is a lot more information in the [documentation](http://docs.sympy.org/latest/index.html). It's probably a good idea to at least browse through the different topics to get an idea of what else is available. For example, the [architecture](http://docs.sympy.org/latest/guide.html#sympy-s-architecture) section gives an overview of how the SymPy code is organized and is useful for a contributor to know about.
 
-Setup your development environment
-==================================
-
-We use the [Git](http://git-scm.com) version control system to track the software [changes over time](https://github.com/sympy/sympy/commits/master) and to effectively manage [contributions from many different authors](https://github.com/sympy/sympy/network). We also utilize Github, a web interface to Git, extensively and use it for communication, issue tracking, merging patches (i.e. Pull Requests), etc.
-
-You will need to read through the [[Development Workflow]] page and follow the instructions to setup your development environment before making a contribution. It is easiest for us if you make use of Github's "Pull Request" system for sending in patches and code contributions.
-
-Join our mailing list
-=====================
+Join our mailing list and introduce yourself
+============================================
 
 The [SymPy email mailing list](https://groups.google.com/forum/#!forum/sympy) is one place where discussions about SymPy happen. You can ask questions about how to use SymPy, discuss feature requests, discuss software bugs, or share how you are using SymPy. Request to join the list on the Google Groups page. Please read http://shakthimaan.com/downloads/book/chapter1.pdf before posting to get familiar with mailing list etiquette.
+
+To introduce yourself please send us an informative first email so that we can get to know you. Here are some example pieces of information that would be useful for you to include in your introductory email:
+
+- level of familiarity with python (years of programming, previous projects)
+- mathematical education level (high school / ... / PhD?)
+- particular expertise (physics? biology? ...subtopics)
+- particular algorithmic interests
+- level of familiarity with symbolic math systems "computer algebra". Perhaps
+even course work in (say) algebra, or books read.
+- your familiarity with SymPy (e.g. how have you used SymPy)?
+- other possibly relevant information -- geographical location? native language?
 
 Join the Gitter chat room
 =========================
@@ -36,6 +40,13 @@ Peruse the Wiki
 ===============
 
 Another good source of information is the [SymPy Wiki](https://github.com/sympy/sympy/wiki). It's a good idea to browse through the topics there. And feel free to create or edit a page. For example, you can create a page to plan out code modifications you have in mind.
+
+Setup your development environment
+==================================
+
+We use the [Git](http://git-scm.com) version control system to track the software [changes over time](https://github.com/sympy/sympy/commits/master) and to effectively manage [contributions from many different authors](https://github.com/sympy/sympy/network). We also utilize Github, a web interface to Git, extensively and use it for communication, issue tracking, merging patches (i.e. Pull Requests), etc.
+
+You will need to read through the [[Development Workflow]] page and follow the instructions to setup your development environment before making a contribution. It is easiest for us if you make use of Github's "Pull Request" system for sending in patches and code contributions.
 
 Identify something to work on
 =============================
