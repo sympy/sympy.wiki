@@ -12,6 +12,7 @@ The following would close issue (or PR) #12345:
 The following do **NOT** close #12345
 
 * fixes- #12345 (intervening '-' makes it invalid)
+* fixes #1 and #12345 (closes #1 but not #12345 because "fixes" does not immediately precede the number)
 * fixes #1, #12345 (closes #1 but not #12345 because "fixes" does not immediately precede the number)
 * fixes 12345 (no # before the 12345)
 * This PR does not fixx #12345 ("fixx" is not a keyword, only "fix", "close" and "resolve" [and variants](https://help.github.com/articles/closing-issues-via-commit-messages))
