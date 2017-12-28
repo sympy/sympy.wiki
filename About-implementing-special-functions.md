@@ -204,6 +204,16 @@ Sum(fresnelc(z).taylor_term(n, z), (n,0,oo))
 
 * Extensions to allow a function to be tractable by the `Gruntz` algorithm
 
+# Printing
+
+* The str printer should print the function in a way that recreates it in Python. The pretty printers should print it using mathematical notation. The most important printers are the Unicode and ASCII pretty printers, and the LaTeX printer. Support in the other printers is nice too. See http://docs.sympy.org/dev/modules/printing.html. Note that printing for built in SymPy functions should go in the printer classes (sympy/printing), not on the objects themselves. *TODO: Add some docs on how to update the printers, especially the Unicode pretty printer.*
+
+* Code generators. If there is a nice way to implement the code generation for a given language, it can be added to the codegen printers. 
+
+# Tests
+
+* Everything above should be tested (obviously). Follow the examples of tests for other functions. Random numerical tests can be useful for testing mathematical equivalences (see existing tests for examples). 
+
 # TODO
 - f(x) is an instance of AppliedUndef
 - f is an instance of UndefinedFunction
