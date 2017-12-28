@@ -205,7 +205,7 @@ Sum(fresnelc(z).taylor_term(n, z), (n,0,oo))
 * Extensions to allow a function to be tractable by the `Gruntz` algorithm
 
 # TODO
-f(x) is an instance of AppliedUndef
-f is an instance of UndefinedFunction
-sin(x) is an instance of Function
-sin is an instance of FunctionClass
+- f(x) is an instance of AppliedUndef
+- f is an instance of UndefinedFunction
+- sin(x) is an instance of Function
+- sin is an instance of FunctionClass
