@@ -3,7 +3,7 @@
 # Intro
 
 On this page I'd like to describe the process of implementing new
-special functions. There should be a list of all point one usually has
+special functions. There should be a list of all points one usually has
 to take care of.
 
 Warning: This information is still work in progress. Some
@@ -41,16 +41,16 @@ TODO:
 # Basic properties
 
 The new function `erf(z)` takes only one (complex) argument. We
-tell sympy this with the following varibale assignment.
+tell SymPy this with the following variable assignment.
 
 ```
     nargs = 1
 ```
 
-This has to be done on the toplevel in the new class.
+This has to be done on the top level in the new class.
 (On the same level where you usually put new `def ...:` statements.)
 
-At this point we can go into a python shell and call the new function.
+At this point we can go into a Python shell and call the new function.
 
 ```
 >>> z = Symbol("z")
@@ -67,7 +67,7 @@ even if there is only one element in it.
 We can always retrieve the argument `z` by `self.args[0]`
 If the function would take two arguments `f(x,y)`
 then we would use `self.args[0]` and `self.args[1]`
-for getteing back `x` and `y`.
+for getting back `x` and `y`.
 
 TODO:
 
@@ -122,7 +122,7 @@ In our example of `erf` we know:
 
 this works well for finitely many special points `z \in C`.
 If we have a function with a more complicated structure
-the the code will become more involved. For example
+then the code will become more involved. For example
 the evaluation of `cos(k*2*pi)` with `k` an integer should
 always return `0`.
 
@@ -154,9 +154,26 @@ If you named your function after the mpmath counterpart, then evaluation should 
 
 # Differentiation
 
+Method `fdiff` implements the derivative of a function. For example, the derivative of sine is cosine:
+
+    def fdiff(self, argindex=1):
+        if argindex == 1:
+            return cos(self.args[0])
+        else:
+            raise ArgumentIndexError(self, argindex)
+
 ## Multiple arguments
 
+The parameter argindex is the (1-based) index of the argument in which the derivative is taken. So the derivative of a function with two variables would be implemented as
 
+    def fdiff(self, argindex):
+        x, y = self.args
+        if argindex == 1:
+            return # derivative in x
+        elif argindex == 2:
+            return # derivative in y
+        else:
+            raise ArgumentIndexError(self, argindex)  # wrong index
 
 # Series expansions
 
