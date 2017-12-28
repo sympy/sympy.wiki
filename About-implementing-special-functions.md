@@ -196,7 +196,7 @@ Sum(fresnelc(z).taylor_term(n, z), (n,0,oo))
 
 * See sphinx doc:
   [Extending the Hypergeometric Tables]
-  (http://docs.sympy.org/0.7.1/modules/simplify/hyperexpand.html#extending-the-hypergeometric-tables)
+  (http://docs.sympy.org/dev/modules/simplify/hyperexpand.html#extending-the-hypergeometric-tables)
 
 # Limit calculation
 
