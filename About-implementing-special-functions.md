@@ -195,8 +195,7 @@ Sum(fresnelc(z).taylor_term(n, z), (n,0,oo))
 * Extending the tables for the `meijerG` routines
 
 * See sphinx doc:
-  [Extending the Hypergeometric Tables]
-  (http://docs.sympy.org/dev/modules/simplify/hyperexpand.html#extending-the-hypergeometric-tables)
+  [Extending the Hypergeometric Tables](http://docs.sympy.org/dev/modules/simplify/hyperexpand.html#extending-the-hypergeometric-tables)
 
 # Limit calculation
 
