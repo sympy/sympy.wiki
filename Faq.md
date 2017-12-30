@@ -73,11 +73,10 @@ x + y
 The `var` function uses a hack to add the symbols to the current namespace, so you don't have to type each symbol name twice. In library code, it is better to create symbols explicitly:
 
 ```py
-x = Symbol('x')
-y = Symbol('y')
+x, y = symbols('x y')
 ```
 
-This makes the code much clearer.
+This makes the code much clearer. Other ways of creating symbols are discussed in the article [Creating Symbols](https://github.com/sympy/sympy/wiki/Idioms-and-Antipatterns#creating-symbols).
 
 ## How good is SymPy's performance?
 
@@ -252,8 +251,8 @@ Sometimes you might want a fraction in an unsimplified form (e.g. 2/4 instead of
 
 ```py
     >>> from sympy import Mul, Pow, Rational
-    >>> Mul(2, Rational(1,4), evaluate = False)
+    >>> Mul(2, Rational(1,4), evaluate=False)
     2/4
-    >>> Pow(x*y, 2, evaluate = False)
+    >>> Pow(x*y, 2, evaluate=False)
     (x*y)**2
 ```
