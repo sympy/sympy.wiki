@@ -1,17 +1,17 @@
-* Why does SymPy say that two equal expressions are unequal?
-* I did the same calculation twice and got different results. What's going on?
-* What is the best way to create symbols?
-* How good is SymPy's performance?
-* Where is SymPy going to? What are the nearest plans?
-* What about Sage?
-* How do I clear the cache?
-* How do I turn off caching?
-* Is there a method to get a list with all symbols in an expression?
-* How can I make my editor highlight trailing whitespace red?
-* How to connect to our Gitter channel?
-* Why doesn't changing one variable change another that depends it?
-* When I copy and paste an expression during interactive work, why do I get a different answer?
-* How can I get SymPy to not change what I enter?
+* [Why does SymPy say that two equal expressions are unequal?](#why-does-sympy-say-that-two-equal-expressions-are-unequal)
+* [I did the same calculation twice and got different results. What's going on?](#i-did-the-same-calculation-twice-and-got-different-results-whats-going-on)
+* [What is the best way to create symbols?](#what-is-the-best-way-to-create-symbols)
+* [How good is SymPy's performance?](#how-good-is-sympys-performance)
+* [Where is SymPy going to? What are the nearest plans?](#where-is-sympy-going-to-what-are-the-nearest-plans)
+* [What about Sage?](#what-about-sage)
+* [How do I clear the cache?](#how-do-i-clear-the-cache)
+* [How do I turn off caching?](#how-do-i-turn-off-caching)
+* [Is there a method to get a list with all symbols in an expression?](#is-there-a-method-to-get-a-list-with-all-symbols-in-an-expression)
+* [How can I make my editor highlight trailing whitespace red?](#how-can-i-make-my-editor-highlight-trailing-whitespace-red)
+* [How to connect to our Gitter channel?](#how-to-connect-to-our-gitter-channel)
+* [Why doesn't changing one variable change another that depends it?](#why-doesnt-changing-one-variable-change-another-that-depends-it)
+* [When I copy and paste an expression during interactive work, why do I get a different answer?](#when-i-copy-and-paste-an-expression-during-interactive-work-why-do-i-get-a-different-answer)
+* [How can I get SymPy to not change what I enter?](#how-can-i-get-sympy-to-not-change-what-i-enter)
 
 <!-- wikitest release,master -->
 
@@ -196,7 +196,13 @@ changes made afterwards. Consider the following:
     a + 1
 ```
 
-Changing quantity `a` does not change `b`; you are not working with a set of simultaneous equations. It might be helpful to remember that the string that gets printed when you print a variable refering to
+Changing quantity `a` does not change `b`; you are not working with a set of simultaneous equations. To evaluate `b` with a particular value of `a`, use `subs` method instead of assigning to `a`:  
+```
+    >>> b.subs(a, 4)
+    5
+```
+
+It might be helpful to remember that the string that gets printed when you print a variable referring to
 a SymPy object is the string that was give to it when it was created; that string does not have to
 be the same as the variable that you assign it to:
 
