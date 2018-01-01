@@ -31,7 +31,9 @@ section below.
 
   * Bidirectional limits can now be computed by passing dir=+- argument to `limits.limit` function. [#11694](https://github.com/sympy/sympy/issue/11694) by [Gaurav Dhingra](https://github.com/gxyd).
 
-* 
+* sets:
+  * Ordinals can now be represented in Cantor normal form, and arithmetics can be performed which includes addition, multiplication, and basic exponentiation. [#13682](https://github.com/sympy/sympy/pull/13682) by 
+[Ashish Kumar Gaurav](https://github.com/ashishkg0022)
 
 ## Minor changes
 
