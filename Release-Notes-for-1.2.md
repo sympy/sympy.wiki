@@ -37,6 +37,6 @@ section below.
 
 ## Minor changes
 
-* free_symbols and find_dynamicsymbols methods now available for vectors directly, if accompanied by a reference frame argument.[#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
+* `free_symbols` and `find_dynamicsymbols` methods now available for vectors directly, if accompanied by a reference frame argument. [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
 
 ## Authors
