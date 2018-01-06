@@ -32,8 +32,10 @@ I've implemented most of what I set out to do, and definitely plan to continue a
   * The algorithm for computing intersections is not efficient. Needs to be replaced by the [Bentley-Ottmann Algorithm](https://en.wikipedia.org/wiki/Bentley%E2%80%93Ottmann_algorithm).
   * The algorithm doesn't work for polygons with more than two sides passing through the same intersection point.
 
-## Shortcomings and Conclusion
+Eventually, [Christopher Smith](https://github.com/smichr) a long time member of SymPy resolved the issue of implicit intersections by making sure that the order of points in a line segment are kept intact. [This](https://github.com/sympy/sympy/pull/13846) is the pull request.
 
-This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. The only shortcoming is support for implicit intersecting polygons.
+## Conclusion
 
-If any other discrepancies or shortcomings are found in this module I will be more than happy to take it up and work on it. I am grateful to my mentors, [Ondrej Certik](https://github.com/certik) and [Prof. N. Sukumar](http://dilbert.engr.ucdavis.edu/~suku/) for reviewing my work and giving me valuable advice. Prof. Sukumar acted an unofficial mentor(that is, not associated with GSoC program) for this project.
+This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development.
+
+If any discrepancies or shortcomings are found in this module I will be more than happy to take it up and work on it. I am grateful to my mentors, [Ondrej Certik](https://github.com/certik) and [Prof. N. Sukumar](http://dilbert.engr.ucdavis.edu/~suku/) for reviewing my work and giving me valuable advice. Prof. Sukumar acted an unofficial mentor(that is, not associated with GSoC program) for this project.
