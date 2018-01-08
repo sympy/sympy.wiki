@@ -1,5 +1,5 @@
 This is based on the
-[Google Summer of Code 2016 application](GSoC-2016-Organization-Application)
+[Google Summer of Code 2017 application](GSoC-2017-Organization-Application)
 for SymPy to be an organization.
 
 NOTE: Do not use any markup in this document. We have to copy-paste the text
