@@ -1,7 +1,7 @@
-GSoC 2017 Application Template
+GSoC 2018 Application Template
 ==============================
 
-Be sure to read through the [[GSoC 2017 Student Instructions]] first!
+Be sure to read through the [[GSoC 2018 Student Instructions]] first!
 
 Writing your proposal
 ---------------------
@@ -13,8 +13,8 @@ If you want, you can start a wiki page to work on your proposal at
 https://github.com/sympy/sympy/wiki/.  If you add your proposal there, we will
 help you edit it and provide feedback (though understand that we will not help
 you write it).  You can add your application to our list of
-[[GSoC 2017 Current Applications]].  To maintain a consistent naming
-scheme, title your application: "GSoC 2017 Application <Your Name>: <Project
+[[GSoC 2018 Current Applications]].  To maintain a consistent naming
+scheme, title your application: "GSoC 2018 Application <Your Name>: <Project
 Name>".  Old applications can be found either through the links on the main
 page of the wiki or by browsing through [[_pages]].
 
@@ -35,7 +35,7 @@ You should include the following information in your proposal:
 Title
 -----
 
-Please use a succinct title that describes your proposal. **Do not include the words "GSoC", "2017", or your name in the proposal title.**
+Please use a succinct title that describes your proposal. **Do not include the words "GSoC", "2018", or your name in the proposal title.**
 
 You the person
 --------------
