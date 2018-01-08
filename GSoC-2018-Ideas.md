@@ -703,54 +703,6 @@ and various projects in Physics.
 
 **Prerequisite Knowledge**
 
-## Implementation of multiple types of coordinate systems for vectors
-
-**Idea**
-
-The idea is to have a proper class system for coordinate systems, with a class
-like `CoordinateSystem` abstracting the common architectural elements for all
-types of systems. This class would have subclasses like
-`CartesianCoordinateSystem`, `SphericalCoordinateSystem`, etc. that implement
-the relevant functionality. We would probably need to modify the `Vector` class
-structure too, to allow for different vector behaviours in different systems -
-for example, vectors in spherical systems add differently than vectors in
-rectangular coordinate systems.
-
-**Alternative idea**
-
-Implement a single coordinate system class that can act for any coordinate system.
-Its constructor should accept proper parameters to determine the differential
-behaviour of the coordinate system (i.e. whether its gradient, divergence, curl,
-and laplacian follow the expression for Cartesian, spherical, cylinder or other
-coordinate systems).
-
-Lamé parameters are a candidate for such parameters. See discussions in
-
-- https://github.com/sympy/sympy/pull/9937
-- https://github.com/sympy/sympy/pull/12020
-
-**Status**
-
-The `sympy.vector` package is a new generalized re-implementation of the
-`sympy.physics.vector` package and will hopefully subsume the later package
-once this matures. The original roadmap for [the vector
-package](https://github.com/sympy/sympy/tree/master/sympy/vector) dealt with
-the ideas expressed in the following projects. Any other ideas are welcome.
-
-`sympy.vector` currently deals only with Cartesian (rectangular) coordinate
-systems. The basic architecture for coordinate systems and vectors, as well as
-their interaction is ready.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
 ## Implementation of vector integration
 
 **Idea**
