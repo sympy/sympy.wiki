@@ -36,7 +36,7 @@ section below.
 [Ashish Kumar Gaurav](https://github.com/ashishkg0022)
 
 * interpolation
-  * A spline of given degree that interpolates given data points can be constructed with `interpolating_spline`. [13829](https://github.com/sympy/sympy/pull/13829) by [Jashan](https://github.com/jashan498).
+  * A spline of given degree that interpolates given data points can be constructed with `interpolating_spline`. [#13829](https://github.com/sympy/sympy/pull/13829) by [Jashan](https://github.com/jashan498).
 
 ## Minor changes
 
