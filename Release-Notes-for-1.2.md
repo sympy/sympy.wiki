@@ -35,6 +35,9 @@ section below.
   * Ordinals can now be represented in Cantor normal form, and arithmetics can be performed which includes addition, multiplication, and basic exponentiation. [#13682](https://github.com/sympy/sympy/pull/13682) by 
 [Ashish Kumar Gaurav](https://github.com/ashishkg0022)
 
+* interpolation
+  * A spline of given degree that interpolates given data points can be constructed with `interpolating_spline`. [13829](https://github.com/sympy/sympy/pull/13829) by [Jashan](https://github.com/jashan498).
+
 ## Minor changes
 
 * `free_symbols` and `find_dynamicsymbols` methods now available for vectors directly, if accompanied by a reference frame argument. [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
