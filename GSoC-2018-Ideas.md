@@ -1276,24 +1276,6 @@ Intermediate
 **Prerequisite Knowledge**
 -->
 
-## Implement common sub-expression elimination (CSE)
-
-**Idea**
-Ability to factor out common sub-expressions of a set of expressions is used for fast evaluation of expressions. SymPy-1.0 has a CSE implementation, but performance is an issue. Idea is to implement this in symengine and benchmark with existing software that implement symbolic CSE. CSE can also be integrated into LambdaVisitor and LLVMDoubleVisitor. For LLVMDoubleVisitor, this is done through LLVM for real numbers, but for complex numbers, LLVM is not able to recognize common-subexpressions.
-
-**Involved Software**
-
-C++, Git
-
-**Difficulty**
-
-Medium
-
-**Prerequisite Knowledge**
-
-
-
-
 ## Improve SymPy integration
 
 **Idea**
@@ -1315,7 +1297,6 @@ Medium
 **Prerequisite Knowledge**
 
 ## Implement solvers for SymEngine
-
 
 **Idea**
 
@@ -1368,30 +1349,6 @@ Beginner
 **Prerequisite Knowledge**
 
 The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/symengine/wiki/Beginner-Contributor-Guide---Ruby-Extensions) and the resources mentioned there contain everything the student needs to know to get started.
-
-## Improve Julia wrappers
-
-
-**Idea**
-
-Same as for Ruby wrappers. Respective Julia sub-organisations may also accept
-the student working in this project.
-
-**Status**
-
-The Julia wrappers, [SymEngine.jl](https://github.com/symengine/SymEngine.jl),
-currently support only the very basic SymEngine classes
-
-**Involved Software**
-
-Julia, C++, CMake, Git
-
-**Difficulty**
-
-Beginner
-
-**Prerequisite Knowledge**
-
 
 # Idea Prompts
 
