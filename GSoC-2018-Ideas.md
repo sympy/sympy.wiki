@@ -100,17 +100,6 @@ with. Finally, list your name with any
 projects below that you would be willing to mentor.
 
 * Aaron Meurer (asmeurer@gmail.com)
-* Ondřej Čertík (ondrej.certik@gmail.com)
-* [Sudhanshu Mishra](https://github.com/debugger22) (sudmishra01@gmail.com)
-* Shivam Vats (shivamvats.iitkgp@gmail.com)
-* Isuru Fernando (isuruf@gmail.com)
-* Amit Kumar (dtu.amit@gmail.com)
-* Kalevi Suominen (jksuom@gmail.com)
-* [Kshitij Saraogi](https://github.com/kshitij10496) (kshitijsaraogi@gmail.com)
-* [Sumith Kulal](https://github.com/sumith1896) (sumith1896@gmail.com)
-* [Srajan Garg](https://github.com/srajangarg) (srajan.garg@gmail.com)
-* Sartaj Singh (singhsartaj94@gmail.com)
-* [Nishant Nikhil](https://github.com/nishnik) (i.nishantnikhil@gmail.com)
 
 # Table of Contents
 
@@ -364,7 +353,7 @@ Previous projects on the topic include:
 
 Quite a lot of work has been done on permutation groups, but still some things remain (some of those mentioned in [GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc) are still relevant, e.g. subgroup intersection). Some work is already done on discrete groups. Nonetheless there is still much that can be done both for discrete groups and for Lie groups.
 
-Some major algorithms for finitely presented groups include coset enumeration (there's been work on modified Todd-Coxeter but it wasn't finished: see [this PR](https://github.com/sympy/sympy/pull/11361)), low index subgroup search and Reidemeister-Schreier algorithm for subgroup presentation. Rewriting systems together with the Knuth-Bendix completion algorithm are available but could be made more efficient. 
+Some major algorithms for finitely presented groups include coset enumeration (there's been work on modified Todd-Coxeter but it wasn't finished: see [this PR](https://github.com/sympy/sympy/pull/11361)), low index subgroup search and Reidemeister-Schreier algorithm for subgroup presentation. Rewriting systems together with the Knuth-Bendix completion algorithm are available but could be made more efficient.
 
 Additionally, the 2017 project implemented group homomorphisms.
 
@@ -997,17 +986,17 @@ None
 
 **Idea**
 
-There are quite a few potential projects for codegen. 
+There are quite a few potential projects for codegen.
 
 The code generation system in SymPy has been overhauled to use AST nodes
-from ``sympy.codegen.ast``, there are however lot of more nodes that can be added 
+from ``sympy.codegen.ast``, there are however lot of more nodes that can be added
 for e.g. Fortran in ``sympy.codegen.fnodes``. It could also be useful if the code
 printers could output parallel code using OpenMP directives (e.g. parallel for loops
 for C and Fortran, including use of reduction). Most printers do not yet support the
 new AST nodes, it would be useful if those were extended so that they can express ASTs
 created e.g. by functions in ``sympy.codegen.algorithms``.
 
-Another idea for codegen is to add more support for directly working with matrices. For instance, matrix expressions (sympy.matrices.expressions objects) should print LAPACK calls. 
+Another idea for codegen is to add more support for directly working with matrices. For instance, matrix expressions (sympy.matrices.expressions objects) should print LAPACK calls.
 
 **Status**
 
