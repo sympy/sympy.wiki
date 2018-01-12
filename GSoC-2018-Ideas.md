@@ -102,6 +102,7 @@ projects below that you would be willing to mentor.
 * Aaron Meurer (asmeurer@gmail.com)
 * Francesco Bonazzi (franz.bonazzi@gmail.com)
 * Amit Kumar (dtu.amit@gmail.com)
+* Kalevi Suominen (jksuom@gmail.com)
 
 # Table of Contents
 
