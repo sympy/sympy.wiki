@@ -34,7 +34,7 @@ even course work in (say) algebra, or books read.
 Join the Gitter chat room
 =========================
 
-We have a live chat room where we discuss things about SymPy at Gitter: https://gitter.im/sympy/sympy. Here you may find other SymPy developer's and you can ask questions in real time. 
+We have a live chat room where we discuss things about SymPy at Gitter: https://gitter.im/sympy/sympy. Here you may find other SymPy developers and you can ask questions in real time. 
 
 Peruse the Wiki
 ===============
