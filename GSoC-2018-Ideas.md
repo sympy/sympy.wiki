@@ -108,19 +108,23 @@ projects below that you would be willing to mentor.
 
 <!-- Generate the TOC below with (https://github.com/thlorenz/doctoc):
 
-doctoc --title " " GSoC-2016-Ideas.md
+doctoc --title " " GSoC-2018-Ideas.md
 
 -->
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
+ 
 
 - [High Priority](#high-priority)
   - [Assumptions](#assumptions)
-  - [Speed: Improve SymEngine - SymPy integration](#speed-improve-symengine---sympy-integration)
+  - [Speed: Improve SymEngine - SymPy Integration](#speed-improve-symengine---sympy-integration)
 - [Mathematics Projects](#mathematics-projects)
+  - [Integration](#integration)
   - [Solvers](#solvers)
+          - [GSoC 2014 Project: Harsh Gupta](#gsoc-2014-project-harsh-gupta)
+          - [GSoC 2015 Project: Amit Kumar](#gsoc-2015-project-amit-kumar)
+          - [GSoC 2016 Project: Kshitij Saraogi | GSoC 2016 Project: Shekhar Rajak](#gsoc-2016-project-kshitij-saraogi--gsoc-2016-project-shekhar-rajak)
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
   - [Ordinary Differential Equations](#ordinary-differential-equations)
@@ -131,7 +135,6 @@ doctoc --title " " GSoC-2016-Ideas.md
   - [Univariate polynomials over algebraic domains](#univariate-polynomials-over-algebraic-domains)
   - [Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation](#concrete-module-implement-karr-algorithm-a-decision-procedure-for-symbolic-summation)
   - [Linear Algebra: Tensor core](#linear-algebra-tensor-core)
-  - [Implementation of multiple types of coordinate systems for vectors](#implementation-of-multiple-types-of-coordinate-systems-for-vectors)
   - [Implementation of vector integration](#implementation-of-vector-integration)
   - [Singularity Functions](#singularity-functions)
 - [Physics Projects](#physics-projects)
@@ -144,11 +147,15 @@ doctoc --title " " GSoC-2016-Ideas.md
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
   - [Code Generation](#code-generation)
   - [Parsing](#parsing)
-  - [Benchmarks](#benchmarks)
+  - [Benchmarks and performance](#benchmarks-and-performance)
   - [Improve the plotting module](#improve-the-plotting-module)
 - [User Application Projects](#user-application-projects)
   - [SymPy Live and SymPy Gamma (on Google App Engine)](#sympy-live-and-sympy-gamma-on-google-app-engine)
 - [SymEngine Projects](#symengine-projects)
+  - [Polynomials and the rest of SymEngine](#polynomials-and-the-rest-of-symengine)
+  - [Improve SymPy integration](#improve-sympy-integration)
+  - [Implement solvers for SymEngine](#implement-solvers-for-symengine)
+  - [Improve Ruby wrappers](#improve-ruby-wrappers)
 - [Idea Prompts](#idea-prompts)
 - [Other Related Projects](#other-related-projects)
   - [Theano](#theano)
