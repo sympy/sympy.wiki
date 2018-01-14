@@ -427,7 +427,7 @@ source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py) for
 information on what methods are currently implemented. 
 
 There is limited support for solving systems of ODEs. Possible additions: linear systems with constant
-coefficients and nonconstant forcing term; general linear systems of more 2 equations; determination 
+coefficients and nonconstant forcing term; general linear systems of more than two equations; determination 
 and analysis of stability of equilibria of nonlinear autonomous systems. 
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
