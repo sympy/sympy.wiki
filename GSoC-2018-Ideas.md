@@ -422,12 +422,15 @@ with Aaron Meurer (asmeurer).
 Currently, SymPy only supports many basic types of differential equations, but
 there are plenty of methods that are not implemented. Maybe support for using
 Lie groups to help solve ODEs. See [the ODE
-docs](http://docs.sympy.org/0.7.1/modules/solvers/ode.html) and the [current
+docs](http://docs.sympy.org/dev/modules/solvers/ode.html) and the [current
 source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py) for
-information on what methods are currently implemented. Also, there is limited
-support for solving systems of ODEs. You also might want to look at [Manuel
-Bronstein's
-sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
+information on what methods are currently implemented. 
+
+There is limited support for solving systems of ODEs. Possible additions: linear systems with constant
+coefficients and nonconstant forcing term; general linear systems of more 2 equations; determination 
+and analysis of stability of equilibria of nonlinear autonomous systems. 
+
+You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
   * Separation ansatz:
       * "A simple method to find out when an ordinary differential equation is separable" by José ́Ángel Cid
@@ -514,6 +517,34 @@ Medium
 **Prerequisite Knowledge**
 
 Calculus
+
+## Probability 
+
+The [Probability/Statistics module](http://docs.sympy.org/dev/modules/stats)
+supports many univariate distributions and basic operations such as computing
+probabilities and expected values. Things to consider adding: 
+
+- Multivariate distributions
+- Compound distributions (e.g. make it possible to create a random variable in 
+which some parameter is another random variable). 
+- Random processes: Markov chains, random walks... 
+
+**References**
+
+1. "An Introduction to Probability Theorem and its Applications" by William Feller
+2. "Principles of Random Walk" by Frank Spitzer 
+
+**Involved Software**
+
+SymPy
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+Probability theory
 
 ## Cylindrical algebraic decomposition
 
@@ -637,9 +668,10 @@ Groebner bases). You can also go ahead and do all this in multivariate case.
 **Status**
 
 Currently SymPy features efficient univariate polynomial arithmetic, GCD and
-factorization over Galois fields and integers (rationals). This is, however,
+factorization over modular rings and integers (rationals). This is, however,
 insufficient in solving real life problems, and has limited use for symbolic
-integration and simplification algorithms.
+integration and simplification algorithms. For example, the support for finite
+fields GF(p^n) is missing. 
 
 **Involved Software**
 
