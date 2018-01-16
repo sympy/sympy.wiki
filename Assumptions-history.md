@@ -70,13 +70,13 @@ positive, given the facts in assumptions
 ```
 
 - refine(): One of the key aspect of assumptions is simplification. 
-The canonical example is sqrt(x**2). This simplifies to x if x is 
+The canonical example is `sqrt(x**2)`. This simplifies to x if x is 
 nonnegative, to abs(x) if x is real, and not at all otherwise. The 
 traditional way this was done is in the core, meaning the 
 simplification happens when the sqrt (i.e., Pow) object is created, by 
 checking the assumptions on x. This has two disadvantages: it slows 
 things down, since the checking happens every time any Pow object is 
-created, and it makes it difficult to create sqrt(x**2) unsimplified 
+created, and it makes it difficult to create `sqrt(x**2)` unsimplified 
 if x is positive (there are other disadvantages too, see 
 https://github.com/sympy/sympy/wiki/Automatic-Simplification). 
 
