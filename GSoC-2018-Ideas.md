@@ -129,6 +129,7 @@ doctoc --title " " GSoC-2018-Ideas.md
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
   - [Ordinary Differential Equations](#ordinary-differential-equations)
   - [Series expansions](#series-expansions)
+  - [Probability](#probability)
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
   - [Efficient Groebner bases and their applications](#efficient-groebner-bases-and-their-applications)
   - [Multivariate polynomials and factorization](#multivariate-polynomials-and-factorization)
