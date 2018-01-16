@@ -61,11 +61,13 @@ facts (like Implies(Q.positive, Q.real)). Second, each fact would have
 a handler object, which defines methods on how to determine its truth 
 for specific classes given some assumptions, like 
 
+```py
 class AskPositiveHandler(Handler): 
     @staticmethod 
     def Pow(expr, assumptions): 
         # Returns True, False, or None if expr, which is a Pow, is 
 positive, given the facts in assumptions 
+```
 
 - refine(): One of the key aspect of assumptions is simplification. 
 The canonical example is sqrt(x**2). This simplifies to x if x is 
@@ -194,11 +196,13 @@ The basic issue is this. Suppose we want to write a handler that says
 later message in this thread about this fact, but let's suppose for 
 now that we do want this fact). You might write something like 
 
+```py
 class AskZeroHandler: 
     @staticmethod 
     def Mul(expr, assumptions): 
         if any(ask(Q.zero(x), assumptions) for x in expr.args): 
             return True 
+```
 
 Seems fine so far. This is roughly what the current AskZeroHandler.Mul does. 
 
@@ -235,6 +239,7 @@ can think of is to do the very stupid thing and made just
 ask(Q.zero(x), Q.zero(x*y)) work (i.e., the second argument of ask() 
 has to be exactly Q.zero(Mul)). 
 
+```py
 class AskZeroHandler: 
     @staticmethod 
     def Symbol(expr, assumptions): 
@@ -242,6 +247,7 @@ class AskZeroHandler:
 isinstance(assumptions.args[0], Mul) and expr in 
 assumptions.args[0].args: 
             return True 
+```
 
 The current ask handler system does very roughly not much more than 
 this very stupid thing (in addition to what I did above, it handles 
