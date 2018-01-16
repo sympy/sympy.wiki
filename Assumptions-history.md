@@ -83,7 +83,7 @@ https://github.com/sympy/sympy/wiki/Automatic-Simplification).
 The idea behind refine() is that since assumptions are separate from 
 objects, the simplifications would need to be done in a function, 
 which takes the object and the assumptions. So it would work like 
-refine(sqrt(x**2), Q.positive(x)) -> x. 
+`refine(sqrt(x**2), Q.positive(x))` -> x. 
 
 refine also has a handler system similar to ask to handle writing all 
 these simplification routines. 
@@ -231,13 +231,13 @@ always True without first evaluating "stuff". Symbolic logic can know
 this, even if the truth value of "stuff" is unknown. 
 
 The handler system is broken in other ways too. Suppose we want to do 
-the reverse fact, "if x*y is zero, then x is zero or y is zero". How 
+the reverse fact, "if `x*y` is zero, then x is zero or y is zero". How 
 to even begin writing this is not clear. If we write 
-AskZeroHandler.Symbol, we would somehow need to check for Q.zero(Mul) 
+AskZeroHandler.Symbol, we would somehow need to check for `Q.zero(Mul)` 
 facts in the assumptions, where the Mul contains x. The best thing I 
 can think of is to do the very stupid thing and made just 
-ask(Q.zero(x), Q.zero(x*y)) work (i.e., the second argument of ask() 
-has to be exactly Q.zero(Mul)). 
+`ask(Q.zero(x), Q.zero(x*y))` work (i.e., the second argument of ask() 
+has to be exactly `Q.zero(Mul)`). 
 
 ```py
 class AskZeroHandler: 
@@ -252,7 +252,7 @@ assumptions.args[0].args:
 The current ask handler system does very roughly not much more than 
 this very stupid thing (in addition to what I did above, it handles 
 And). I don't want to get too sidetracked from the history, but the 
-system I proposed in 2508 handles this fact, and it handles it now 
+system I proposed in #2508 handles this fact, and it handles it now 
 matter how you pose it to ask, because all the logic is done 
 symbolically, and things are solved with the SAT solver. 
 
