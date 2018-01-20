@@ -41,6 +41,10 @@ section below.
 * probability
   * The characteristic function of a probability distribution can be computed with `characteristic_function`. [#13851](https://github.com/sympy/sympy/pull/13851) by [Ethan Ward](https://github.com/ethankward).
 
+* solveset
+  * Solveset now supports exponential equations with negative base.
+[#13923](https://github.com/sympy/sympy/pull/13923)
+
 ## Minor changes
 
 * `free_symbols` and `find_dynamicsymbols` methods now available for vectors directly, if accompanied by a reference frame argument. [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
