@@ -43,7 +43,7 @@ section below.
 
 * solveset
   * Solveset now supports exponential equations with negative base.
-[#13923](https://github.com/sympy/sympy/pull/13923)
+[#13923](https://github.com/sympy/sympy/pull/13923) by [Yathartha Joshi](https://github.com/Yathartha22)
 
 ## Minor changes
 
