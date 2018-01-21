@@ -65,39 +65,7 @@ Yes
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
 
-2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
-
-**For each year your organization has participated, provide the counts of
-successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
-
-2007: PSF, PSU, and Space Telescope Institute umbrellas. 5/5.
-
-2008: PSF umbrella. 1/1.
-
-2009: PSF and PSU umbrellas. 4/5.
-
-2010: PSF and PSU umbrellas. 5/5.
-
-2011: 9/9.
-
-2012: 6/6.
-
-2013: 7/7.
-
-2014: 10/10.
-
-2015: PSF, SciRuby. 7/7.
-
-2016: 8/8.
-
-(The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
-
-**If your org has applied for GSoC before but not been accepted, select the
-years:**
-*[Checkboxes]*
-
-2007, 2008, 2009, 2010, 2015
-
+2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017
 
 **If you are a new organization to GSoC, is there a Google employee or
 previously participating organization who will vouch for you? If so, please
@@ -112,25 +80,20 @@ organization. (optional)**
 2005
 
 
+**Where does your source code live? Please provide URLs that point to
+repositories, GitHub organizations, or a web page that describes how to get
+your source code.**
+
+http://github.com/sympy/sympy
+
 **Anything else we should know (optional)?**
 *[No more than 500 characters]*
 
 
-SymPy has participated in GSoC every year since 2007, but has only been
-accepted as an independent mentoring organization in 2011, 2012, 2013, 2014,
-and 2016. The other years, it participated under various umbrella
-organizations (PSF, PSU, the Space Telescope Science Institute, and SciRuby).
-
-# Links (This is not part of the application) - [[GSoC-2017-Ideas]] -- Ideas for Google Summer of Code projects
-- [[GSoC-2017-Application-Template]] -- The template for student applications
+# Links (This is not part of the application) - [[GSoC-2018-Ideas]] -- Ideas for Google Summer of Code projects
+- [[GSoC-2018-Application-Template]] -- The template for student applications
   for Google Summer of Code.
-- [[GSoC-2016-Current-Applications]] -- A list of active proposals.
-- [[GSoC-2016-Report]] -- Report for GSoC 2016
+- [[GSoC-2018-Current-Applications]] -- A list of active proposals.
+- [[GSoC-2017-Report]] -- Report for GSoC 2017
 - [[GSoC-Previous-Applications]] -- Some examples of successful Google Summer
   of Code applications from the past.
-
-<!-- Ignore this: it's so Emacs's Ispell will ignore these words -->
-<!--  LocalWords:  GSoC UTC CAS url popup certik IRC Googler Freenode PyDy
- -->
-<!--  LocalWords:  PyDy's
- -->
