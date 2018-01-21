@@ -14,13 +14,13 @@ To make sure that you never accidentally push something to SymPy, run
 $ git remote set-url origin git://github.com/sympy/sympy.git
 ```
 
-(replace `sympy.git` with the name of the repo for the other repos). This will set your origin url to `git://`, which is read only. Note that this may cause issues if you are on a firewall or proxy, so if you have issues pulling, you may need to set it back.
+(replace `sympy.git` with the name of the repo for the other repos). This will set your origin url to `git://`, which is read only. Note that this may cause issues if you are on a firewall or proxy, so if you have issues pulling, you may need to set it back. To be sure, SymPy has branch protection on GitHub, so that pushing to master is actually impossible, but this is a good practice anyway (it will avoid accidentally pushing other branches, for instance). 
 
 ## Checklist
 
 There are basically four things that you need to do before pushing anything in:
 
-1. Make sure all tests pass (if it is part of the main repo; for the webpage, make sure everything looks good and also that the pages are built).  Do this for the merged/rebased version to make sure that that didn't introduce any errors. For pull requests to SymPy, make sure Travis passes.
+1. Make sure all tests pass (if it is part of the main repo; for the webpage, make sure everything looks good and also that the pages are built).  Do this for the merged/rebased version to make sure that that didn't introduce any errors. For pull requests to SymPy, make sure Travis passes. Actually, GitHub is currently configured so that PRs without Travis passing cannot be merged (if a Travis build fails because of a Travis error, you should have the ability to restart it if you login to Travis).
 
 2. Make sure that all content has been reviewed (for example, make sure that the person didn't push in a new commit to the branch for review that you didn't notice).
 
@@ -29,8 +29,7 @@ There are basically four things that you need to do before pushing anything in:
 4. All new functionality should be tested, and all new
    methods/functions/classes should have some doctests showing how to use them
    (the `./bin/coverage_doctest.py` script will show you what methods have
-   doctests).  You can also use sympy-bot to test this (`sympy-bot review
-   <pull-number> --doc-coverage`). This will upload a review to the pull
+   doctests). This will upload a review to the pull
    request that will say if the documentation coverage has increased or
    decreased.
 
