@@ -999,29 +999,6 @@ execute::
 
 If there are any problems, notify the author in the pull request by commenting.
 
-Sympy-bot
----------
-A good option for both new and veteran code reviewers is the sympy-bot program,
-which automatically tests code in pull requests and posts the results in the
-appropriate pull requests. To run sympy-bot, download the
-`archive <https://github.com/sympy/sympy-bot/zipball/master>`_ and decompress it.
-Go into the folder and execute::
-
-    $ ./sympy-bot list
-
-This will list all open pull requests on GitHub. To review a pull request and
-run all tests, execute::
-
-    $ ./sympy-bot review <pullrequest_number>
-
-Alternatively, to review all open pull requests, execute::
-
-    $ ./sympy-bot review all
-
-The review command will post the results of all tested pull requests in the
-appropriate Github page. For more information on sympy-bot, visit the
-`readme <https://github.com/sympy/sympy-bot/blob/master/README.rst>`_.
-
 Requirements for inclusion
 --------------------------
 A pull request or patch must meet the following requirements during review
