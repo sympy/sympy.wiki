@@ -33,7 +33,7 @@ There are basically four things that you need to do before pushing anything in:
    request that will say if the documentation coverage has increased or
    decreased.
 
-# Push access removal due to inactivity
+### Push access removal due to inactivity
 
 Our policy is to remove push access from anyone who hasn't made any contributions in the past year. This is done for security purposes only. If you had push access before and it was revoked due to inactivity, we will be happy to reinstate it if you start contributing again (just email Aaron).
 
