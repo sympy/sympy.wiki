@@ -10,7 +10,7 @@ The AUTHORS file is generated automatically by the script
 
     ./bin/authors_update.py
 
-Note that the script requires Python 3.6.
+Note that the script requires Python 3.6 or newer.
 
 Just run that script, and check the result. Be sure to make sure no duplicate
 names were added (like different spellings of the same name). If that happens,
@@ -27,7 +27,7 @@ file is up-to-date, because if there are no duplicate name entries in git, one
 can just compare the AUTHORS file with the people in the git log.
 
 The script `./bin/mailmap_update.py` assists in this. Run it, (note, it
-requires [fabric](http://fabfile.org)). It will tell you what name/email
+requires Python 3.6 or newer). It will tell you what name/email
 combinations are in AUTHORS but not in git (i.e., need to be added to
 `.mailmap`, and what name/email combinations are in git but not AUTHORS (i.e.,
 people who were never added to AUTHORS, or just more names that need to be
