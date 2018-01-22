@@ -10,7 +10,7 @@ The AUTHORS file is generated automatically by the script
 
     ./bin/authors_update.py
 
-Note that the script requires `fabric`.
+Note that the script requires Python 3.6.
 
 Just run that script, and check the result. Be sure to make sure no duplicate
 names were added (like different spellings of the same name). If that happens,
