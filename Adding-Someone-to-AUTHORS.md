@@ -42,4 +42,4 @@ the former, add
 
     John Doe <jdoe@example.com> John D. <jdoe@example.com>
 
-to .mailmap. Now when you use something like `git log --use-mailmap`, it will show `John Doe <jdoe@example.com>` for any commit by John Doe.
+to .mailmap. Then when you use something like `git log --use-mailmap`, it will show `John Doe <jdoe@example.com>` for any commit by John Doe.
