@@ -574,8 +574,10 @@ probabilities and expected values. Things to consider adding:
 
 - Multivariate distributions
 - Compound distributions (e.g. make it possible to create a random variable in 
-which some parameter is another random variable). 
-- Random processes: Markov chains, random walks... 
+which some parameter is another random variable).
+- Ability to export expressions of random variables to external libraries (e.g. to PyStan),
+- Support assumptions of dependence between random variables.
+- Random processes: Markov chains, random walks...
 
 **References**
 
