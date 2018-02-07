@@ -35,8 +35,8 @@ the explicit definition? One answer is: it depends on what we want to do.
 (from: http://groups.google.com/group/sympy/browse_thread/thread/7c24047524326d33)
 
 If we go this route we would always construct a symbolic and general representation.
-For examples `legendre(5,x)` could easily be changed into a polynomial. But the
-route back to the form `legendre(5,x)` is very difficult in general. We loose
+For examples `legendre(5, x)` could easily be changed into a polynomial. But the
+route back to the form `legendre(5, x)` is very difficult in general. We lose
 some information about our object when we transform it to a polynomial. This could
 make further processing impossible.
 
@@ -44,7 +44,7 @@ Summarized this means that we should never touch (and change) objects
 without explicit demand (from the user or an algorithm processing the object).
 
 This special request could look like: `refine(ourObject, furtherInformation)`
-and ask the object to transform. On form currently present in sympy is `ourObject.rewrite("...")`.
+and ask the object to transform. One form currently present in sympy is `ourObject.rewrite("...")`.
 
 However this approach has a clear and obvious disadvantage. Many 'simple' changes (which
 most users probably want and which some algorithms might even need to work correctly) have
@@ -86,4 +86,4 @@ One reason to avoid automatic simplification is that people will start to write 
 
 A great example of this is the simplification that we still have not removed `2*(x + y) -> 2*x + 2*y` (https://code.google.com/p/sympy/issues/detail?id=1497).  Removing this in Mul.flatten is easy.  The problem is that there are a lot of test failures. Many of them are just due to a different output, but many are completely wrong results, because the algorithms assume that such things will distribute.
 
-This also happend back when we changed powers to not automatically combine.  It used to happen that `x**a*x**b` always automatically became `x**(a + b)`, even though this clearly breaks rule 4 above.  Removing it was easy, but then tests failed in nontrivial ways.  The easiest way to fix it was to add powsimp calls in the correct places in the code, but better would have been to fix the algorithms themselves to not assume this.  
+This also happened back when we changed powers to not automatically combine.  It used to happen that `x**a*x**b` always automatically became `x**(a + b)`, even though this clearly breaks rule 4 above.  Removing it was easy, but then tests failed in nontrivial ways.  The easiest way to fix it was to add powsimp calls in the correct places in the code, but better would have been to fix the algorithms themselves to not assume this.  
