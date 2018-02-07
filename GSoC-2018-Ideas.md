@@ -838,7 +838,13 @@ singularity functions with an assortment of examples in the documentation.
 
 **Status**
 
-There is no previous work on this topic.
+A 2016 GSoC project made the first implementations of this:
+
+https://github.com/sympy/sympy/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Asampadsaha5+
+
+The next steps are to make the Beam classes much more useful, demonstrate that
+it can solve many beam problems, add in arbitrary cross sections, plotting, and
+robustness.
 
 **Involved Software**
 
@@ -874,21 +880,65 @@ in this area. If you have questions about this, please contact Ondřej Čertík.
 
 **Prerequisite Knowledge**
 
+## Continuum Mechanics: Create a Rich 2D Beam Solving System
+
+**Idea**
+
+Singularity functions are a popular tool for solving beam bending stress and
+deflection problems in mechanical design. This is traditionally done by hand
+calculations and can be very tedious and error prone. This process could be
+improved greatly by a CAS implementation of the functions and some high level
+abstractions for constructing beam loading profiles.
+
+The deliverable would be a unit tested and documented sub-package for SymPy 2D
+beams that can solve many beam problems, add in arbitrary cross sections,
+plotting, be robust, and add any other relevant features.
+
+**Status**
+
+A 2016 GSoC project made the first implementations of this:
+
+https://github.com/sympy/sympy/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Asampadsaha5+
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Beginner
+
+**Prerequisite Knowledge**
+
+No specific prerequisite knowledge is necessary but it would help if the
+student had some knowledge of how singularity functions and beam stress/strain
+analysis methods.
+
 ## Classical Mechanics: Implement an O(N) Equation of Motions Method
 
 **Idea**
 
 Roy Featherstone, Abhi Jain, and others developed recursive methods of forming
-the right hand side of the ordinary differential equations for complex
-multibody systems that have an evaluation time of O(N) instead of O(N^3). This
-project would be dedicated to implementing a symbolic O(N) method to compliment
-the `LagrangesMethod` and `KanesMethod` classes. This would give a significant
+the right hand side of the differential equations for complex multibody systems
+that have an evaluation time of O(N) instead of O(N^3). This project would be
+dedicated to implementing a symbolic O(N) method to compliment the
+`LagrangesMethod` and `KanesMethod` classes. This would give a significant
 speed boost in numerical evaluation for systems with bodies greater than 20 or
 so.
 
 **Status**
 
-There is no previous work on this topic.
+Sampad Saha's work in 20
+
+Brandom Milam made significant headway in this project in 2016. See:
+
+- https://github.com/sympy/sympy/wiki/GSoC-2016-Application-James-Brandon-Milam:-Base-Class-and-Increased-Efficiency-for-Equation-of-Motion-Generators
+- https://github.com/sympy/sympy/pulls/jbm950
+
+Additionally, Sahil Shekewat worked on implemeting a joint based descriptor for
+systems that should be finished and utilized for this work.
+
+- https://github.com/sympy/sympy/pulls/sahilshekhawat
 
 **Involved Software**
 
@@ -916,8 +966,9 @@ motion can be improved in both speed of computation and the resulting
 simplification of the equations of motion. This project would involve cleaning
 up the code base, profiling to find the slow functions, and digging into the
 SymPy codebase for trigonometric simpification and other relevant function
-calls to speed up the EoM generation. These modification will help speed up
-both the entire SymPy codebase and the Mechanics package.
+calls to speed up the EoM generation. Utilizatin of SymEngine as a backend can
+also be explored. These modification will help speed up both the entire SymPy
+codebase and the Mechanics package.
 
 **Status**
 
@@ -980,7 +1031,8 @@ constants, exogenous inputs, mass matrix, right hand side, etc.
 
 **Status**
 
-There has been no work on this project yet.
+Initial work has been done here: https://github.com/sympy/sympy/pull/11431, but
+it needs to be integrated with the other classes and tied into PyDy.
 
 **Involved Software**
 
