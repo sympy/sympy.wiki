@@ -14,15 +14,15 @@ Advanced
 
 This tutorial will introduce code generation concepts using the SymPy library.
 SymPy is a pure Python library for symbolic mathematics. Code generation refers
-to the act of converting a SymPy symbolic expression into equivalent code in
-some language. This allows one to use SymPy to symbolically model a problem,
-and generate fast numerical code for specific platforms that executes that
-model. This is a powerful tool that is useful to scientists in many domains.
-Code generation allows users to speed up existing code, to deal only with the
-high level mathematics of a problem, avoids mathematical errors and typos,
-makes it possible to deal with expressions that would otherwise be too large to
-write by hand, and opens possibilities to perform automatic mathematical
-optimizations of expressions.
+to the act of converting a symbolic expression into equivalent, usually
+numeric, code in some language. This allows one to use SymPy to symbolically
+define a mathematical model of a problem, and generate fast numerical code for
+specific platforms that execute that model. This is a powerful tool that is
+useful to scientists in many domains. Code generation allows users to speed up
+existing code, to deal only with the high level mathematical descriptions of a
+problem, avoids mathematical errors and typos, makes it possible to deal with
+expressions that would otherwise be too large to write by hand, and opens
+possibilities to perform automatic mathematical optimizations of expressions.
 
 SymPy supports generating code for C, C++, Fortran, Matlab/Octave, Python,
 Cython, Julia, Javascript, LLVM, Rust, Haskell, Mathematica, Tensorflow, and
