@@ -8,7 +8,7 @@ Computational Science and Numerical Techniques
 
 # Student’s Python Knowledge Level
 
-Intermediate
+Advanced
 
 # Please provide a detailed abstract of your tutorial:
 
@@ -47,7 +47,7 @@ Attendees will be able to:
 
 ## Outline
 
-Intro to SymPy Expressions [30 minutes]
+Intro to SymPy Expressions [20 minutes]
 
 - Description: Writing common domain specific mathematical expressions with
   SymPy.
@@ -62,7 +62,7 @@ Code Printers [30 minutes]
 - Motivating Example: 2D interactive plot in a Jupyter notebook by javascript
   injection
 
-The Easy Way: High Level Generation (lambdify, ufuncify) [30 minutes]
+The Easy Way: High Level Generation (lambdify, ufuncify) [50 minutes]
 
 - Description: Generate loop fused NumPy ufuncs and compare to automatically
   generated NumPy code. Show how you can extend lambdify with custom Python
@@ -70,21 +70,18 @@ The Easy Way: High Level Generation (lambdify, ufuncify) [30 minutes]
 - Motivating Example: Generate a Jacobian function for a chemical kinetic
   problem.
 
-The Harder Way: Code generation and compilation [1 hour]
+The Harder Way: Code generation and compilation [50 minutes]
 
 - Description: Write a tight low level loop with an indexed type and a long
   expressions with knowing C.
 - Motivating Example: Evaluate the chemical kinetic Jacobian in a loop.
 
-Cythonizing Your Code (manually and autowrap) [30 minutes]
+Cythonizing Your Code (manually and autowrap) [50 minutes]
 
 - Description: Generate C code to evaluate the gradient and Jacobian of an
   ordinary differential equation and wrap it for use with SciPy’s odeint
   function.
 - Motivating Example: Chaotic triple pendulum example from classical mechanics.
-
-Extending SymPy’s classes [1 hour]
-
 - Description: Show how to use external C libraries and optimize your code with
   common sub-expression elimination.
 - Motivating Example: Speed up triple pendulum execution with CSE and GSL
@@ -117,6 +114,7 @@ lectures a year while teaching. Some examples are:
 - SciPy 2015 Tutorial: https://youtu.be/mdo2NYtA-xY
 - SciPy 2015 Talk: https://youtu.be/ZJiYs2HuQy8
 - SciPy 2016 Tutorial: https://youtu.be/r4piIKV4sDw
+- SciPy 2017 Tutorial: http://www.sympy.org/scipy-2017-codegen-tutorial
 
 ## Aaron Meurer
 
@@ -195,31 +193,10 @@ except:
 
 # All tutorials will be reviewed for completeness a week prior to the conference. Do you foresee any problems meeting that deadline?
 
-As with many academics, we’d like to be able to work up until the day of on our
-tutorial. This is a new tutorial and will take significant preparation time. We
-believe we have sufficient experience in preparation of teaching materials to
-guarantee everything will be in order by show time.
-
-Also, we were not quite sure how to categorize this talk in terms of the
-"Student's Python Knowledge Level". We have selected intermediate because we
-will not be using very advanced Python code, but due to the nature of the
-tutorial working with multiple languages, it may be considered advanced. Please
-advise us on the appropriate selection.
+We do not forsee any problems, especially since this tutorial has been given
+once in the past. We believe we have sufficient experience in preparation of
+teaching materials to guarantee everything will be in order by show time.
 
 # Will you be available to help with setup instructions to your pre-tutorial email list in the week prior to your tutorial?
 
 Yes.
-
-# Notes
-
-- Printing to different languages. Show each language.
-- How to create compilable code in C and Fortran
-- Lambdify, ufuncify, autowrap
-- Vector stuff, Indexed, MatrixExpressions
-- Boilerplate code to inject the code output into
-- Manual cython code generation
-- Lots of examples.
-- CSE
-- Extending the code generation.
-  - Custom languages/libraries.
-  - Custom operations.
