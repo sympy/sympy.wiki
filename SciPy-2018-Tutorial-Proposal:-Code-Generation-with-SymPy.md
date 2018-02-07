@@ -1,6 +1,6 @@
 # Title
 
-Automatic Code Generation with SymPy
+Code Generation with SymPy
 
 # Tutorial Topic
 
