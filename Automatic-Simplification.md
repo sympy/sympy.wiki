@@ -82,7 +82,7 @@ We do already have such a framework.  Look at the docstring of `simplify()`. Not
 
 ## The danger of automatic simplification
 
-One reason to avoid automatic simplification is that people will start to write algorithms that assume that that simplification will always take place, either intensionally or accidentally. In other words, the automatic simplification will become an *invariant* of the object.  This makes it very hard to someday remove the simplification, because those algorithms that used the invariant will become incorrect.   
+One reason to avoid automatic simplification is that people will start to write algorithms that assume that that simplification will always take place, either intentionally or accidentally. In other words, the automatic simplification will become an *invariant* of the object.  This makes it very hard to someday remove the simplification, because those algorithms that used the invariant will become incorrect.   
 
 A great example of this is the simplification that we still have not removed `2*(x + y) -> 2*x + 2*y` (https://code.google.com/p/sympy/issues/detail?id=1497).  Removing this in Mul.flatten is easy.  The problem is that there are a lot of test failures. Many of them are just due to a different output, but many are completely wrong results, because the algorithms assume that such things will distribute.
 
