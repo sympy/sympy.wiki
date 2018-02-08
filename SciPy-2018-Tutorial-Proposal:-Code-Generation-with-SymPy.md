@@ -128,6 +128,7 @@ Tutorials:
 - SciPy 2013: “SymPy tutorial” https://conference.scipy.org/scipy2013/tutorial_detail.php?id=101
 - SciPy 2014: “SymPy tutorial” https://conference.scipy.org/scipy2014/schedule/presentation/1661/
 - SciPy 2016: “SymPy tutorial” https://scipy2016.scipy.org/ehome/146062/332960/
+- SciPy 2017: Tutorial "SymPy Code Generation" http://www.sympy.org/scipy-2017-codegen-tutorial
 
 Talks:
 
