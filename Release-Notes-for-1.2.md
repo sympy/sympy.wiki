@@ -26,9 +26,10 @@ section below.
 *
 
 ## New features
+
 * Second moment of area of a two-dimensional polygon:
-  *Second moment and product moment of area of a two-dimensional polygon can now be computed. [#13939]
-(https://github.com/sympy/sympy/pull/13939) by [Keshri Kumar Rushyam](https://github.com/rushyam).
+  
+  *Second moment and product moment of area of a two-dimensional polygon can now be computed. [#13939](https://github.com/sympy/sympy/pull/13939) by [Keshri Kumar Rushyam](https://github.com/rushyam).
 
 * series:
 
