@@ -30,6 +30,10 @@ Theano, and can easily be extended to other languages. SymPy’s code generation
 is used by libraries such as PyDy, pyodesys, sympybotics, pycalphad, and many
 other programs.
 
+The full tutorial materials can be found at:
+
+http://www.sympy.org/scipy-2017-codegen-tutorial/
+
 ## Learning objectives
 
 Attendees will be able to:
