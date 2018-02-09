@@ -83,6 +83,10 @@ All those are described in `Workflow process`_, but before
 you read that, it would be useful to acquaint yourself with `Coding
 conventions in Sympy`_.
 
+Here is a screencast of a contributor making a pull request:
+
+https://asciinema.org/a/Vc1ysoo0Fbkiy1w5fDTS2LbEo
+
 If you have any questions you can ask them on the `mailing list`_.
 
 Coding conventions in Sympy
