@@ -31,19 +31,21 @@ that some new `FreeGroupElement` methods are available: one of them is the gener
 
 9. [Finite presentation of permutation groups.](https://github.com/sympy/sympy/pull/12986) This is something I keep working on. The general algorithm is implemented and merged, however, the efficiency could potentially be improved by using a different method based on the group's strong generating set. I have tried one implementation but it's not clear when exactly it is more efficient. Currently, I am trying to implement a different, hopefully more consistently efficient, algorithm.
 
+**Update** (11/02/2018): [Here](https://github.com/sympy/sympy/pull/13698) is a merged pull request that introduces the function `strong_presentation(G)` and uses Sims Verify algorithm - this is more efficient for strong presentations than `presentation(G)`.
+
 10. [Fixing a bug in `minimal_block`.](https://github.com/sympy/sympy/pull/13070) A small bug in `minimal_block` was discovered during the implementation of sylow subgroups.
 
 11. [Adding the other homomorphism cases.](https://github.com/sympy/sympy/pull/1307) This PR enabled homomorphisms with `FpGroup` as codomain (became possible after merging the rewriting PR) and `PermutationGroup` as domain (provided the keyword argument `check` was set to `False`).
 
-12. [Sylow subgroups PR.](https://github.com/sympy/sympy/pull/13104) This one also took a while. The main function is fairly long and it required implementation of two types of action homomorphisms and a method for finding all minimal block systems of a group. At the moment another related PR (#16) is being reviewed: it treats symmetric and alternating groups separately as the generators of their Sylow subgroups can be written down.
+12. [Sylow subgroups PR.](https://github.com/sympy/sympy/pull/13104) This one also took a while. The main function is fairly long and it required implementation of two types of action homomorphisms and a method for finding all minimal block systems of a group. A later [related PR](https://github.com/sympy/sympy/pull/13150) made sure symmetric and alternating groups were treated separately as the generators of their Sylow subgroups can be written down in a systematic way.
 
-13. [PermutationGroup methods for FpGroup.](https://github.com/sympy/sympy/pull/13119) This is something that gave me the idea for the project in the first place: many methods for permutation groups are already available while finitely presented groups have limited functionality. However, it's possible to use an isomorphism between a finite FpGroup and a relevant permutation group to perform computations in the latter and then go back to the former. This is precisely what this PR does for many permutation group methods. It is still being reviewed.
+13. [PermutationGroup methods for FpGroup.](https://github.com/sympy/sympy/pull/13119) This is something that gave me the idea for the project in the first place: many methods for permutation groups are already available while finitely presented groups have limited functionality. However, it's possible to use an isomorphism between a finite FpGroup and a relevant permutation group to perform computations in the latter and then go back to the former. This is precisely what this PR does for many permutation group methods.
 
 14. [Storing coset tables in `_finite_index_subgroup`.](https://github.com/sympy/sympy/pull/13138) Until the presentation PR, it wasn't possible to get hold of an incomplete coset table for which coset enumeration returned with an error (for example if the maximum number of entries was exceeded). After it was merged, I made use of this new feature in the search for a finite index subgroup (used by `FpGroup`'s `order()` method). This somewhat decreased the required time as coset tables didn't have to be recomputed.
 
-15. [Checking that a homomorphism from PermutationGroup is well defined.](https://github.com/sympy/sympy/pull/13151/) After the presentation PR was merged, it became possible to complete the homomorphism class by enabling the check for whether given generator images define a homomorphism when the domain is a permutation group. Not merged yet.
+15. [Checking that a homomorphism from PermutationGroup is well defined.](https://github.com/sympy/sympy/pull/13151/) After the presentation PR was merged, it became possible to complete the homomorphism class by enabling the check for whether given generator images define a homomorphism when the domain is a permutation group.
 
-16. [Sylow subgroups for Sym(n) and Alt(n).](https://github.com/sympy/sympy/pull/13150) A separate method for computing Sylow subgroups of alternating and symmetric groups, to be used as part of the main `sylow_subgroup` method. This hugely improves the performance in the case of alternating and symmetric groups. Still being reviewed.
+16. [Sylow subgroups for Sym(n) and Alt(n).](https://github.com/sympy/sympy/pull/13150) A separate method for computing Sylow subgroups of alternating and symmetric groups, to be used as part of the main `sylow_subgroup` method. This hugely improves the performance in the case of alternating and symmetric groups.
 
 ### Additionally
 
