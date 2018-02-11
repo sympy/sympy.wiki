@@ -35,7 +35,7 @@ that some new `FreeGroupElement` methods are available: one of them is the gener
 
 10. [Fixing a bug in `minimal_block`.](https://github.com/sympy/sympy/pull/13070) A small bug in `minimal_block` was discovered during the implementation of sylow subgroups.
 
-11. [Adding the other homomorphism cases.](https://github.com/sympy/sympy/pull/1307) This PR enabled homomorphisms with `FpGroup` as codomain (became possible after merging the rewriting PR) and `PermutationGroup` as domain (provided the keyword argument `check` was set to `False`).
+11. [Adding the other homomorphism cases.](https://github.com/sympy/sympy/pull/13077) This PR enabled homomorphisms with `FpGroup` as codomain (became possible after merging the rewriting PR) and `PermutationGroup` as domain (provided the keyword argument `check` was set to `False`).
 
 12. [Sylow subgroups PR.](https://github.com/sympy/sympy/pull/13104) This one also took a while. The main function is fairly long and it required implementation of two types of action homomorphisms and a method for finding all minimal block systems of a group. A later [related PR](https://github.com/sympy/sympy/pull/13150) made sure symmetric and alternating groups were treated separately as the generators of their Sylow subgroups can be written down in a systematic way.
 
