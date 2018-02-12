@@ -25,7 +25,7 @@ expressions that would otherwise be too large to write by hand, and opens
 possibilities to perform automatic mathematical optimizations of expressions.
 
 SymPy supports generating code for C, C++, Fortran, Matlab/Octave, Python,
-Cython, Julia, Javascript, LLVM, Rust, Haskell, Mathematica, Tensorflow, and
+Cython, Julia, JavaScript, LLVM, Rust, Haskell, Mathematica, TensorFlow, and
 Theano, and can easily be extended to other languages. SymPy’s code generation
 is used by libraries such as PyDy, pyodesys, sympybotics, pycalphad, and many
 other programs.
@@ -37,6 +37,7 @@ http://www.sympy.org/scipy-2017-codegen-tutorial/
 ## Learning objectives
 
 Attendees will be able to:
+
 - write SymPy expressions describing mathematical functions and identify the
   function arguments and outputs.
 - use the SymPy code printers to transform SymPy expressions representing
@@ -62,8 +63,8 @@ Intro to SymPy Expressions [20 minutes]
 Code Printers [30 minutes]
 
 - Description: Printing expressions in multiple languages (C, Fortran, Rust,
-  Julia, Octave, Javascript, etc)
-- Motivating Example: 2D interactive plot in a Jupyter notebook by javascript
+  Julia, Octave, JavaScript, etc)
+- Motivating Example: 2D interactive plot in a Jupyter notebook by JavaScript
   injection
 
 The Easy Way: High Level Generation (lambdify, ufuncify) [50 minutes]
@@ -83,7 +84,7 @@ The Harder Way: Code generation and compilation [50 minutes]
 Cythonizing Your Code (manually and autowrap) [50 minutes]
 
 - Description: Generate C code to evaluate the gradient and Jacobian of an
-  ordinary differential equation and wrap it for use with SciPy’s odeint
+  ordinary differential equation and wrap it for use with SciPy's odeint
   function.
 - Motivating Example: Chaotic triple pendulum example from classical mechanics.
 - Description: Show how to use external C libraries and optimize your code with
@@ -139,6 +140,17 @@ Talks:
 - SciPy 2014 “Conda: A cross platform package manager for any binary distribution”, https://www.youtube.com/watch?v=UaIvrDWrIWM
 - SciPy 2016 “SymPy Code Generation”, https://www.youtube.com/watch?v=nmI-cDAUjdE
 
+## Kenneth R. Lyons
+
+Kenny is a PhD candidate at UC Davis in the Mechanical and Aerospace
+Engineering Department, where he develops techniques for individuals with
+different kinds of mobility impairments to control devices like prosthetic
+limbs and computer communication interfaces. He has several years of teaching
+assistant experience for courses in engineering and has recently administered
+a JupyterHub deployment for an undergraduate mechanical vibrations course.
+
+- SciPy 2017 Tutorial: http://www.sympy.org/scipy-2017-codegen-tutorial
+
 ## Please provide detailed setup instructions for all necessary software.
 
 - Install Anaconda or Miniconda
@@ -146,7 +158,7 @@ Talks:
 
 # What skills are needed to successfully participate in your tutorial (select all required using CTRL or CMD for multiselect)
 
-Numpy basics, Numpy advanced, SciPy
+NumPy basics, NumPy advanced, SciPy
 
 # If other topics are a prerequisite, please explain further.
 
@@ -154,7 +166,7 @@ This tutorial assumes a basic knowledge of the SymPy library (note: if a basic
 SymPy tutorial is submitted and accepted, it should be a prerequisite of this
 tutorial). We will be working with a number of different languages. Familiarity
 with the basics of IPython, Jupyter, NumPy, SciPy is also required. Familiarity
-with Cython, C, and Javascript will be helpful, but not required.
+with Cython, C, and JavaScript will be helpful, but not required.
 
 # Please provide a short Python program that can be used to verify whether a participant’s environment is set up correctly.
 
@@ -198,7 +210,7 @@ except:
 
 # All tutorials will be reviewed for completeness a week prior to the conference. Do you foresee any problems meeting that deadline?
 
-We do not forsee any problems, especially since this tutorial has been given
+We do not foresee any problems, especially since this tutorial has been given
 once in the past. We believe we have sufficient experience in preparation of
 teaching materials to guarantee everything will be in order by show time.
 
