@@ -299,7 +299,7 @@ issues
 
 * `solveset` has a cleaner input and output interface: `solveset` returns a set
   object and a set object take care of all the types of the output. For cases
-  where is doesn't "know" all the solutions a `NotImplementedError` is raised.
+  where it doesn't "know" all the solutions a `NotImplementedError` is raised.
   For input only takes the equation and the variables for which the equations
   has to be solved.
 
