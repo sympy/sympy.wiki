@@ -151,6 +151,10 @@ a JupyterHub deployment for an undergraduate mechanical vibrations course.
 
 - SciPy 2017 Tutorial: http://www.sympy.org/scipy-2017-codegen-tutorial
 
+## Benjamin W. L. Margolis
+
+Ben is a Ph.D. student with the Department of Mechanical and Aerospace Engineering at UC Davis. He holds a fellowship with the National Science Foundation Graduate Research Fellowship Program. He earned his B.S. in Engineering Science from Harvey Mudd College in 2010 and M.S. in Applied Math from Santa Clara University in 2016. His research is focused on computational methods for stochastic and optimal control. Between earning his bachelor's and beginning graduate school, Benjamin worked in industrial automation, web development, and medical devices. Ben has tutored subjects from kindergraden to graduate level engineering mathematics, taught as a teaching assistant, and given dozens of technical and business presentations.
+
 ## Please provide detailed setup instructions for all necessary software.
 
 - Install Anaconda or Miniconda
