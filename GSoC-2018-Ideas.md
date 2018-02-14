@@ -141,7 +141,6 @@ doctoc --title " " GSoC-2018-Ideas.md
   - [Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation](#concrete-module-implement-karr-algorithm-a-decision-procedure-for-symbolic-summation)
   - [Linear Algebra: Tensor core](#linear-algebra-tensor-core)
   - [Implementation of vector integration](#implementation-of-vector-integration)
-  - [Singularity Functions](#singularity-functions)
 - [Physics Projects](#physics-projects)
   - [Symbolic quantum mechanics (`sympy.physics.quantum`)](#symbolic-quantum-mechanics-sympyphysicsquantum)
   - [Classical Mechanics: Implement an O(N) Equation of Motions Method](#classical-mechanics-implement-an-on-equation-of-motions-method)
@@ -818,48 +817,6 @@ Python, Git
 Intermediate
 
 **Prerequisite Knowledge**
-
-## Singularity Functions
-
-**Idea**
-
-The goal of this project will be to add a package to SymPy which implements
-mathematical singularity functions along with documentation and a variety of
-beam bending example problems.
-
-Singularity functions are a popular tool for solving beam bending stress and
-deflection problems in mechanical design. This is traditionally done by hand
-calculations and can be very tedious and error prone. This process could be
-improved greatly by a CAS implementation of the functions and some high level
-abstractions for constructing beam loading profiles.
-
-The deliverable would be a unit tested and documented sub-package for SymPy
-singularity functions with an assortment of examples in the documentation.
-
-**Status**
-
-A 2016 GSoC project made the first implementations of this:
-
-https://github.com/sympy/sympy/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Asampadsaha5+
-
-The next steps are to make the Beam classes much more useful, demonstrate that
-it can solve many beam problems, add in arbitrary cross sections, plotting, and
-robustness.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Beginner
-
-**Prerequisite Knowledge**
-
-No specific prerequisite knowledge is necessary but it would help if the
-student had some knowledge of how singularity functions are used to solve beam
-bending problems.
-
 
 # Physics Projects
 
