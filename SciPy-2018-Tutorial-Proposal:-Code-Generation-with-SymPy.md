@@ -161,13 +161,13 @@ Engineering Science from Harvey Mudd College in 2010 and M.S. in Applied Math
 from Santa Clara University in 2016. His research is focused on computational
 methods for stochastic and optimal control. Between earning his bachelor's and
 beginning graduate school, Benjamin worked in industrial automation, web
-development, and medical devices. Ben has tutored subjects from kindergraden to
+development, and medical devices. Ben has tutored subjects from kindergarten to
 graduate level engineering mathematics, taught as a teaching assistant, and
 given dozens of technical and business presentations.
 
 ## Please provide detailed setup instructions for all necessary software.
 
-Full installation instuctions can be found in the README for the tutorial
+Full installation instructions can be found in the README for the tutorial
 materials:
 
 https://github.com/sympy/scipy-2017-codegen-tutorial#software-installation
