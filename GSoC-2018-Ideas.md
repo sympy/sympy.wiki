@@ -1336,9 +1336,15 @@ Intermediate
 
 SymEngine can be used as the symbolic backend for all the functions in sympy.physics.mechanics instead of SymPy's core by setting a environment variable. This project is to expand it to more modules in SymPy and also implement missing features from SymPy core in SymEngine.
 
-Related issues:
-https://github.com/symengine/symengine/issues/1087
+A good proposal should briefly outline the changes that needs to be implemented in order to get good results. Some prior work was done on this by [@ShikharJ](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-SymEngine's-Python-Wrappers-and-SymPy-SymEngine-Integration) during GSoC 2017, and the tasks undertaken should build up on the prior work.
+
+Related Issues:
 https://github.com/symengine/symengine/issues/912
+https://github.com/symengine/symengine/issues/1324
+
+Related Pull Requests:
+https://github.com/symengine/symengine/pull/1332
+https://github.com/sympy/sympy/pulls/ShikharJ
 
 **Involved Software**
 
