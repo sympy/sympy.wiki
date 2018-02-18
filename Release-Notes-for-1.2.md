@@ -53,7 +53,7 @@ section below.
   * Computing the Smith Normal Form of a matrix over a ring is now implemented as the function `smith_normal_form` from `sympy.matrices.normalforms` ([#12705](https://github.com/sympy/sympy/pull/12705))
 
 * printing
-  * Latex printer now supports custom printing of logarithmic functions by newly added `_print_log` method of `LatexPrinter` class. ([#14180](https://github.com/sympy/sympy/pull/14180))
+  * Latex printer now supports custom printing of logarithmic functions by newly by accepting `ln_notation`  as a boolean (default=`False`) keyword argument. ([#14180](https://github.com/sympy/sympy/pull/14180))
 
 * groups
   * It is now possible to check if a finitely presented group is infinite with `_is_infinite` method (this may return `None` in a number of cases where the algorithm cannot establish whether a group is infinite). The `order` method now returns `S.Infinity` for some infinite groups. ([#12705](https://github.com/sympy/sympy/pull/12705))
