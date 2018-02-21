@@ -63,7 +63,7 @@ SymPy's code is organized into Python packages and modules. The core code is in 
 Project Ideas Page
 ------------------
 
-If you are looking for a somewhat larger project to implement, check out the [Project General Ideas](https://github.com/sympy/sympy/wiki/Project-General-Ideas) page. This page is a collection of projects that contributors have come up with but have not yet had the time or opportunity to implement themselves.
+If you are looking for a somewhat larger project to implement, check out the [Project General Ideas](https://github.com/sympy/sympy/wiki/Project-General-Ideas) page. This page is a collection of projects that contributors have come up with but have not yet had the time or opportunity to implement themselves. Another good place to look for ideas are the Google Summer of Code ideas pages: [[GSoC 2018 Ideas]], [[GSoC 2017 Ideas]], [[GSoC 2016 Ideas]], ...
 
 Documentation
 -------------
