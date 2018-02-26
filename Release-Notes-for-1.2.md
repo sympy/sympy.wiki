@@ -39,6 +39,7 @@ section below.
 * sets:
   * Ordinals can now be represented in Cantor normal form, and arithmetics can be performed which includes addition, multiplication, and basic exponentiation. [#13682](https://github.com/sympy/sympy/pull/13682) by 
 [Ashish Kumar Gaurav](https://github.com/ashishkg0022)
+  * SetExpr and arithmetic expressions of sets now supported (via multimethods).
 
 * interpolation
   * A spline of given degree that interpolates given data points can be constructed with `interpolating_spline`. [#13829](https://github.com/sympy/sympy/pull/13829) by [Jashan](https://github.com/jashan498).
@@ -52,6 +53,8 @@ section below.
 
 * matrices
   * Computing the Smith Normal Form of a matrix over a ring is now implemented as the function `smith_normal_form` from `sympy.matrices.normalforms` ([#12705](https://github.com/sympy/sympy/pull/12705))
+  * Derivatives for expressions of matrix symbols now experimentally supported.
+  * Matrices can be used as deriving variable.
 
 * printing
   * Latex printer now supports custom printing of logarithmic functions by newly by accepting `ln_notation`  as a boolean (default=`False`) keyword argument. ([#14180](https://github.com/sympy/sympy/pull/14180))
@@ -68,6 +71,8 @@ section below.
   * Convert between permutation and finite presentation of groups by using `presentation` and `strong_presentation` method of permutation groups ([#12986](https://github.com/sympy/sympy/pull/12986) and [#13698](https://github.com/sympy/sympy/pull/13698)) and `_to_perm_group()` for finitely presented groups ([#13119](https://github.com/sympy/sympy/pull/13119))
   * Compute Sylow subgroups of permutation groups with `sylow_subgroup` method. ([#13104](https://github.com/sympy/sympy/pull/13104))
   * A number of methods and attributes previously only available for permutation groups now can be used with finite finitely presented groups. These include `derived_series`, `lower_central_series`, `center`, `derived_subgroup`, `centralizer`, `normal_closure`, `is_abelian`, `is_nilpotent`, `is_solvable` and `elements`. ([#13119](https://github.com/sympy/sympy/pull/13119))
+
+* `multipledispatch` now cloned as SymPy submodule.
 
 ## Minor changes
 
