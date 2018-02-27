@@ -37,15 +37,7 @@ ComplexAnalysis should have the property that it should be able to convert one r
 If any mentor is interested in mentoring me as a student in GSoC 2018 then I would be keen to develop this idea of Complex Analysis further in detail.
 Feedbacks are positively welcomed.
 
-### Details
-Gagandeep Singh
-
-IIT Jodhpur, Karwad
-
-Rajasthan
-
-India
-
-Pin Code: 342037
+### Author
+Gagandeep Singh, IIT Jodhpur
 
 **Email-ID** : gdp.1807@gmail.com
