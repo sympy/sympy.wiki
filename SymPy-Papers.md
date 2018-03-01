@@ -1,4 +1,8 @@
-Here is an incomplete list of papers and presentations that mention SymPy.  If you know of one that is not here, please add it.  See also [Google Scholar](http://scholar.google.com/scholar?q=sympy&hl=en&btnG=Search&as_sdt=1%2C32&as_sdtp=on).  There is a relevant [issue](http://code.google.com/p/sympy/issues/detail?id=2800) in the issue tracker.  There are some TODOs for this page there.
+We track papers that cite or mention SymPy in this Zotero group: https://www.zotero.org/groups/525293/sympy. If you would like access to the group, please email the group owner and request to be added as a member.
+
+Below is an incomplete list of papers and presentations that mention SymPy which was created before moving them to Zotero. 
+
+See also [Google Scholar](http://scholar.google.com/scholar?q=sympy&hl=en&btnG=Search&as_sdt=1%2C32&as_sdtp=on).
 
 **Papers using SymPy:**
 - 2016, [PyR@TE 2: A Python tool for computing RGEs at two-loop](http://arxiv.org/pdf/1608.07274.pdf) - Florian Lyonnet, Ingo Schienbein
