@@ -484,9 +484,9 @@ You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.f
       * "A simple method to find out when an ordinary differential equation is separable" by José ́Ángel Cid
 
   * "Solving Differential Equations in Terms of Bessel Functions" by Ruben Debeerst.
-      * Webpage: http://www.mathematik.uni-kassel.de/~debeerst/master/
-      * Master Thesis: http://www.mathematik.uni-kassel.de/~debeerst/master/master.pdf
-      * Corresponding ISSAC 08 paper: http://www.mathematik.uni-kassel.de/~debeerst/master/paper_issac2008.pdf
+      * Webpage: http://rubendebeerst.de/master/
+      * Master Thesis: http://rubendebeerst.de/master/master.pdf
+      * Corresponding ISSAC 08 paper: http://rubendebeerst.de/master/paper_issac2008.pdf
 
   * Lie groups and symmetry related:
       * An implementation of these methods was done for first order ODEs during gsoc13. But we can do the same tricks for second order ODEs too.
