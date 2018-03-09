@@ -109,7 +109,7 @@ As you can see in the tables below, there are some differences between the avail
 +---------------+----------+------------+-----------------------------------+---------------------------------------------------------------------------+
 |               | Formula  | Arbitrary  |             Calculus              |                                  Solvers                                  |
 |  System       |          |            +-------------+---------------------+-----------+--------------+-----------------------+------------------------+
-|               | editor   | precision  | Integration |Integral transforms | Equations | Inequalities | Diophantine equations | Differential equations |
+|               | editor   | precision  | Integration |Integral transforms  | Equations | Inequalities | Diophantine equations | Differential equations |
 +---------------+----------+------------+-------------+---------------------+-----------+--------------+-----------------------+------------------------+
 |  SymPy        |    No    |    Yes     |    Yes      |        Yes          |   Yes     |     Yes      |          No           |           Yes          |
 +---------------+----------+------------+-------------+---------------------+-----------+--------------+-----------------------+------------------------+
