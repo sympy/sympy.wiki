@@ -104,7 +104,6 @@ projects below that you would be willing to mentor.
 * Amit Kumar - dtu.amit@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
 * Henrik Barthels - barthels@aices.rwth-aachen.de - MatchPy only
-* Leonid Kovalev - leonidvkovalev@gmail.com: ODE, Probability, Series
 * Ondřej Čertík - ondrej@certik.us
 * Jason Moore - moorepants@gmail.com: Physics, Engineering, Codegen
 * Sudhanshu Mishra - sudmishra01@gmail.com
