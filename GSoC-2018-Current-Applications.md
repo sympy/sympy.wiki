@@ -19,7 +19,7 @@
 
 **Email**: nkhlpappu@gmail.com
 
-**Github** **Username**: NikhilPappu
+**Github** **Username**: [NikhilPappu](https://github.com/NikhilPappu)
 
 **Application**: [Autolev Parser (using ANTLR v4)](https://docs.google.com/document/d/1d26SzVfH0nW62D6zaB1bl5ZMV8MQKj36CCckuQct6aY/edit?usp=sharing)
 
