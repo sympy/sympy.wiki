@@ -2,6 +2,10 @@
 
 The way `solve` handles equations is quite heuristic. It tries all possible form for the equation and then when it gets the desired form it returns the result. This becomes inefficient as lot of time is wasted during the function call.
 
+First _solve tries to solve using `solve_linear`, then tries to solve by converting to polynomial and if still not get the result, tries to look for radicals and remove it, and then tries `_tsolve` as the last option.
+
+`_tsolve` tries to get the result by inverting (_invert) and tries to find a pattern of the equation, if unsuccessful, checks if it is bivariate (`_solve_lambert`), if still not found tries posifying the result as the last option.
+
 ### Disadvantages in solve and _tsolve
 
  - It gets into a lot of function calls, thereby increasing computing.
@@ -29,18 +33,23 @@ The way `solve` handles equations is quite heuristic. It tries all possible form
 
 ### More modular transcendental equation solver for solveset
 
- - Exponential equations
+ - **Exponential equations**
 
    Exponential equation are not handled due to the fact that ther is no proper simplification to a more general 
    form. One heuristic way can be modifying the `_invert_real` and `_invet_complex` for genral types of 
    exponential equations `a*f(x) + b*g(x)` where f(x) and g(x) are power functions.
    This has been implemented in [#13045](https://github.com/sympy/sympy/pull/13045)
 
+ - **Logarithmic Equations**
 
- - Logarithmic Equations
+   These equations can be solved by using `logcombine`, it will simplify log equations by using logarithmic 
+   properties to an extent where it can be solved by inverting. Implemented in [#13045](https://github.com/sympy/sympy/pull/13045)
+ 
+ - **Equations solvable by LambertW function**
 
+ - **Trignometric Equations**
 
- - Equations solvable by LambertW function.
+    - Incorporating `solve_decomposition` for solving polynomial type trignometric equations.
 
- - Trignometric Equations
+    - Improving the set infrastructure (possibly union of imagesets)
    
