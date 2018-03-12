@@ -1,5 +1,18 @@
 # Complex Analysis in SymPy
 
+# Amr Maghraby
+## Personal Info
+
+**Name**: Amr Maghraby
+
+**College**: Arab Academy for Science, Maritime and Technology
+**Email**: amr.alkeleay@gmail.com
+
+**Github** **Username**: [AmrMaghraby](https://github.com/AmrMaghraby)
+
+**Application**: [GSoC 2018 Application ]
+(https://docs.google.com/document/d/182Rgcxba5miEk4lpQEbxgqYZNPuH5U-zvDVxqPesi4o/edit)
+
 ## Personal Info
 
 **Name**: Gagandeep Singh
