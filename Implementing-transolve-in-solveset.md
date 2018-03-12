@@ -5,8 +5,26 @@ The way `solve` handles equations is quite heuristic. It tries all possible form
 ### Disadvantages in solve and _tsolve
 
  - It gets into a lot of function calls, thereby increasing computing.
+    
+   ```
+   >>> f = 5**(x-3) - 3**(2*x + 1)
+   >>> solve(f, x)
+   [-log(375)/(-log(5) + 2*log(3))]
+   --- 0.5069870948791504 seconds ---
+   
+   >>> solveset(f, x, S.Reals)
+   {-log(375)/(-log(5) + 2*log(3))}            
+   --- 0.1461641788482666 seconds ---    # in accordance with what is implemented in #13045
+
+   ```
+
  
  - Also _tsolve does not return complex solutions.
+
+   ```
+   >>> solveset(f, x)
+   ImageSet(Lambda(_n, (2*_n*I*pi + log(375))/(-2*log(3) + log(5))), S.Integers)
+   ```
 
 
 ### More modular transcendental equation solver for solveset
