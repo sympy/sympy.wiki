@@ -107,6 +107,7 @@ projects below that you would be willing to mentor.
 * Ondřej Čertík - ondrej@certik.us
 * Jason Moore - moorepants@gmail.com: Physics, Engineering, Codegen
 * Sudhanshu Mishra - sudmishra01@gmail.com
+* Valeriia Gladkova - valeriia.gladkova@gmail.com - Group Theory and anything else algebraic
 
 # Table of Contents
 
