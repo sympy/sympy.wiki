@@ -12,7 +12,7 @@
 **Application**: [Transforms, Convolution & Linear Recurrence Evaluation](https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Application-Sidhant-Nagpal:-Transforms,-Convolution-&-Linear-Recurrence-Evaluation)
 
 
-# Amr Maghraby
+# Improve Ruby Wrappers
 ## Personal Info
 
 **Name**: Amr Maghraby
