@@ -1,5 +1,3 @@
-# Complex Analysis in SymPy
-
 # Amr Maghraby
 ## Personal Info
 
@@ -12,6 +10,8 @@
 **Github** **Username**: [AmrMaghraby](https://github.com/AmrMaghraby)
 
 **Application**: [GSoC 2018 Application ](https://docs.google.com/document/d/182Rgcxba5miEk4lpQEbxgqYZNPuH5U-zvDVxqPesi4o/edit)
+
+# Complex Analysis in SymPy
 
 ## Personal Info
 
