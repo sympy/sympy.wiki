@@ -1,3 +1,17 @@
+# Transforms, Convolution & Linear Recurrence Evaluation
+## Personal Info
+
+**Name**: Sidhant Nagpal
+
+**College**: [Netaji Subhas Institute of Technology, India](http://www.nsit.ac.in/)
+
+**Email**: sidhantnagpal97@gmail.com
+
+**Github** **Username**: [sidhantnagpal](https://github.com/sidhantnagpal)
+
+**Application**: [Transforms, Convolution & Linear Recurrence Evaluation](https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Application-Sidhant-Nagpal:-Transforms,-Convolution-&-Linear-Recurrence-Evaluation)
+
+
 # Amr Maghraby
 ## Personal Info
 
