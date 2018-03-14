@@ -44,8 +44,31 @@ First _solve tries to solve using `solve_linear`, then tries to solve by convert
 
    These equations can be solved by using `logcombine`, it will simplify log equations by using logarithmic 
    properties to an extent where it can be solved by inverting. Implemented in [#13045](https://github.com/sympy/sympy/pull/13045)
+
  
  - **Equations solvable by LambertW function**
+
+   #### How _tsolve solves?
+  
+   It uses `_solve_lambert` to solve lambert equations. Eqs solvable by LambertW follows `f(x, a..f) = a*log(b*X + c) + d*X - f = 0` general form,  `_solve_lambert` describes few forms for f(x, a..f). eqs are identified as these forms and  are converted to the general form (f(x, a..f)) so that it can be easily solved by `_lambert`.
+
+   Limitations:
+
+    - Solutions are only in real domain.
+
+      ```
+      >>> f = x**3 - 3**x
+      >>> solve(f, x)
+      # only real solutions
+      [-3*LambertW(-log(3)/3)/log(3), -3*LambertW(-log(3)/3, -1)/log(3)]
+
+      f has two solutions in complex domain as well
+      
+        - [-3*LambertW(1/6*(1-I*sqrt(3))log(3))/log(3)]
+
+        - [-3*LambertW(1/6*(1+I*sqrt(3))log(3))/log(3)]
+      
+      ```
 
  - **Trignometric Equations**
 
