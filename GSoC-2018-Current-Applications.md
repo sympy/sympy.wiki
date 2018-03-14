@@ -1,3 +1,16 @@
+# Improving 2D Beams and Implementing 3D beams
+## Personal Info
+
+**Name** : Subhash Saurabh
+
+**College** : Indian Institute of Technology, Guwahati
+
+**Email** : subhashsaurabh419@gmail.com
+
+**Github** **Username** : [Subhash-Saurabh](https://github.com/Subhash-Saurabh)
+
+**Application** : [Improving 2D Beams and Implementing 3D beams](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Subhash-Saurabh:-Improving-2D-Beams-and-Implementing-3D-beams)
+
 # Transforms, Convolution & Linear Recurrence Evaluation
 ## Personal Info
 
