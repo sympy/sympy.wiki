@@ -693,7 +693,7 @@ I will spend some time understanding the mathematical concepts involved in the i
 
 * The majority of focus will be on implementing conditional probability and product spaces for discrete random variables. This will allow for a comparatively trouble-free implementation of joint distributions.
 
-**Week 2, 3 and 4th(May 22nd - June 13th): Joint Distributions **
+**Week 2, 3 and 4th(May 22nd - June 13th): Joint Distributions**
 
 * I’ll start working on joint distributions, for which the discrete and continuous cases will have to be taken care of separately.
 
@@ -719,7 +719,7 @@ I have taken a period of 3 weeks for this particular task, because I feel that t
 
 * With joint probability and compound distributions wrapped up, it would be relatively straightforward to implement measures of dependency in random variables. This would also be facilitated by the already existing methods for calculating correlation and covariance.
 
-**Week 8 and 9(July 6th - July 20th): Random Processes **
+**Week 8 and 9(July 6th - July 20th): Random Processes**
 
 * Implementing dependency measures would be the last stage for the completion of the part of the project related to symbolic probability in SymPy. I would now move on the implementing random processes.
 
