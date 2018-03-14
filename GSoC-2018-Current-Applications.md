@@ -64,5 +64,15 @@
 **Application**: [Autolev Parser (using ANTLR v4)](https://docs.google.com/document/d/1d26SzVfH0nW62D6zaB1bl5ZMV8MQKj36CCckuQct6aY/edit?usp=sharing)
 
 
+# Improving Probability and Random processes
+## Personal Info
 
+**Name**: Akash Vaish
 
+**College**: [Birla Institute of Technology & Science, Pilani - Goa](http://www.bits-pilani.ac.in/Goa/)
+
+**Email**: akash.9712@gmail.com
+
+**Github** **Username**: [akash9712](https://github.com/akash9712)
+
+**Application**: [Improving Probability and Random processes](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Akash-Vaish:-Improving-Probability-and-Random-processes)
