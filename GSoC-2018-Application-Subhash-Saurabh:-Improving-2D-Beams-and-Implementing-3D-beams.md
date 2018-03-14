@@ -1,4 +1,4 @@
-# Continuum Mechanics 2D Beam solving system 
+# Continuum Mechanics Improving 2D Beams and Implementing 3D beams
 ## About Me
 ### Basic Information
 **Name** : Subhash Saurabh
