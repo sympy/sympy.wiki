@@ -158,7 +158,7 @@ I plan to start the project by completing the implementation of discrete random 
 
 I started this part of the project in [#14218](https://github.com/sympy/sympy/pull/14218), but could not move forward with it, due to exams, and working for the proposal. Completion of this PR is the first thing I would like to do as a part of this summer project.
 
-**STAGE 2 **
+**STAGE 2**
 
 **Joint Distributions**
 
