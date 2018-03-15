@@ -55,7 +55,7 @@
 
 Hello, I am Arighna Chakrabarty, a second year undergraduate student studying at IIT Guwahati, India. I am currently majoring in Electronics and Communication Engineering, with a minor in Computer Science and Engineering. I had been introduced to the world of programming five years ago, when I started out with Java. 
 
-But I commenced coding in **Python** roughly two years ago, by the book "Delve Deep into Python", which turned out to be my favourite language. The lucid syntax of Python, and its usage in many related fields, was waht drew me closer to Python. I have implemented many Machine Learning and Deep Learning projects in Python, the most notable being the project : [Convolutional Neural Networks for Automobile Recognition](https://github.com/ArighnaIITG/CNN_Car_Recognizer). I have recently stood 2nd among 60 competing teams in India's largest AI hackathon in IIT Bombay, for implementing an [AI based Email Spam Detection Filter](https://github.com/ArighnaIITG/i_Hack) using **Tensorflow** library in Python.
+But I commenced coding in **Python** roughly two years ago, by the book "Delve Deep into Python", which turned out to be my favourite language. The lucid syntax of Python, and its usage in many related fields, was what drew me closer to Python. I have implemented many Machine Learning and Deep Learning projects in Python, the most notable being the project : [Convolutional Neural Networks for Automobile Recognition](https://github.com/ArighnaIITG/CNN_Car_Recognizer). I have recently stood 2nd among 60 competing teams in India's largest AI hackathon in IIT Bombay, for implementing an [AI based Email Spam Detection Filter](https://github.com/ArighnaIITG/i_Hack) using **Tensorflow** library in Python.
 
 I am also fairly competent in Data Structures and Algorithms in `C` and `C++`. I have also worked as a Web Developer in the Students' Committee in my institute for about an year, using front-end technologies like HTML, CSS, JavaScript and Bootstrap, and some back-end technologies. I have been using `Git` and `GitHub` for about 10 months now. All my other projects are there in my GitHub handle. I am also currently trying my hands at Cython through the book “Cython: A Guide for Python Programmers” by Kurt W. Smith.
 
@@ -93,7 +93,7 @@ Here are the list of my **merged/closed/un-merged** [Pull Requests](https://gith
 * **(Merged)** - `Modified the docstring of collect_const()` [#13725](https://github.com/sympy/sympy/pull/13725)
 * **(Closed)** - `Tests for making AntiSymmetric Tensor canonical` [#13741](https://github.com/sympy/sympy/pull/13741)
 * **(Merged)** - `Computation of negative powers of a quaternion` [#13745](https://github.com/sympy/sympy/pull/13745)
-* **(Closed)** - `Lambdify modified to handle functions and their simultaeneously` [#13777](https://github.com/sympy/sympy/pull/13777)
+* **(Closed)** - `Lambdify modified to handle functions and their simultaneously` [#13777](https://github.com/sympy/sympy/pull/13777)
 * **(Unmerged)** - `Evaluating powers of TensorProduct` [#13784](https://github.com/sympy/sympy/pull/13784)
 * **(Merged)** - `Used fuzzy_bool instead of Ternary Sort` [#13796](https://github.com/sympy/sympy/pull/13796)
 * **(Merged)** - `Implementation of symbolic functions in solveset` [#13838](https://github.com/sympy/sympy/pull/13838)
@@ -143,7 +143,7 @@ for `composition, inversion, convolution`, etc.
 ```js
 a) Implementing the Laurent and Puiseux counterpart of Formal Series, by constructing a ring deriving generator and domain from options and input expressions. This is basically bringing FormalSeries under the radar of rs_series.
 
-b) New functions will be added to "polys/ring_series.py", keeping in mind the points written in the introduction of the same file.
+b) New functions will be added to "polys/ring_series.py", keeping in mind the points written in the introduction of the same file. Focus will also be on improvement of the existing functions in 'ring_series`.
 ```
 
 4) [Improving limit algorithms](http://delivery.acm.org/10.1145/1000000/990362/p74-kauers.pdf?ip=14.139.196.3&id=990362&acc=ACTIVE%20SERVICE&key=045416EF4DDA69D9%2EECC975DEF4AB795D%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1520719924_efc9d929b86c0a9ea16feb377622ed86) -- Presently, SymPy has implemented `limits of series` along the lines of `Gruntz` Algorithm of `most rapidly varying subexpression`, in `series/gruntz.py`. There are various `slow` and `XFAIL` tests concerned with this, which requires the algorithm to be improved. Also, other series-related limit failures will be debugged, and fixed.
@@ -244,9 +244,6 @@ def aseries(self, x, n=6, bound=0):
           logw = log(1/r)
      
      # The above will actually form a base for the hierarchical representation, which will follow later.
-
-
-
 
 ```
 The above pseudo-code will be easy to implement given that the core structure has already been worked upon. 
