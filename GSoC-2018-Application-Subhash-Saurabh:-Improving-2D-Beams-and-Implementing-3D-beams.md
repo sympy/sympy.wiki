@@ -52,7 +52,7 @@ Here is the list of my pull request.
 * [Fixed Documentation of gamma function](https://github.com/sympy/sympy/pull/13748)
 * [Fix missing parentheses in LaTex and pprint output](https://github.com/sympy/sympy/pull/13673)
 
-### Unmerged
+### Open
 * [Added support of continuum_mechanics with units](https://github.com/sympy/sympy/pull/14409)
 * [Added ascii printing for symbols](https://github.com/sympy/sympy/pull/13964)
 * [Fix Problem with substitution and paranthesis handling](https://github.com/sympy/sympy/pull/13734) (**Sympy's Turn**)
