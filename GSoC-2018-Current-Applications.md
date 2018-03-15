@@ -1,3 +1,16 @@
+# Improving Series Expansions
+## Personal Info
+
+**Name** : Arighna Chakrabarty
+
+**College** : Indian Institute of Technology, Guwahati
+
+**Email** : arighna.chakrabarty100@gmail.com
+
+**Github Username** : [ArighnaIITG]((https://github.com/ArighnaIITG)
+
+**Application** : [Improving Series Expansions]
+
 # Improving 2D Beams and Implementing 3D beams
 ## Personal Info
 
