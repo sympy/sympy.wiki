@@ -7,7 +7,7 @@
 
 **Email** : arighna.chakrabarty100@gmail.com
 
-**Github Username** : [ArighnaIITG]((https://github.com/ArighnaIITG)
+**Github Username** : [ArighnaIITG](https://github.com/ArighnaIITG)
 
 **Application** : [Improving Series Expansions]
 
