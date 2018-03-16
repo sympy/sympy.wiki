@@ -9,7 +9,7 @@
 
 **Github Username** : [ArighnaIITG](https://github.com/ArighnaIITG)
 
-**Application** : [Improving Series Expansions](https://github.com/sympy/sympy/wiki/GSoC-2018-Arighna-Chakrabarty-:-Improving-Series-Expansions)
+**Application** : [Improving Series Expansions](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Arighna-Chakrabarty-:-Improving-Series-Expansions)
 
 # Improving 2D Beams and Implementing 3D beams
 ## Personal Info
