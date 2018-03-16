@@ -242,6 +242,3 @@ that choice.
 
 If you have some interesting material, that you don't want to (or cannot) make
 BSD licensed, please put there a notice, that it has some other license.
-
-Is it a bug?
-============
