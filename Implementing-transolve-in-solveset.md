@@ -70,6 +70,39 @@ First _solve tries to solve using `solve_linear`, then tries to solve by convert
       
       ```
 
+     Solving lambert in transolve:
+
+     ```python
+     def _lambert(f, symbol, domain, **flags):
+         if flags.pop('bivariate', True):
+             try:
+                 # convert it into polynomial for _solve_lambert
+                 poly.as_poly()
+                 g = _filtered_gens(poly, symbol)
+                 result = _solve_lambert(f, symbol, g)
+                 return FiniteSet(result)
+             except NotImplementedError:
+                 # check if it is bivarate
+                 if (g == 2):
+                    try:
+                        gpu = bivariate_type(f, *g)
+                        if gpu is None:
+                            raise NotImplementedError
+                        g, p, u = gpu
+                        flags['bivariate'] = False
+
+                        # need to make transolve more powerful for getting such type of solutions
+                        inv = transolve(g - u, symbol, domain, **flags)
+                     
+                        if inv:
+                            solution = _solveset(p, u, domain, _check=True)
+                            # replace the `u` variable in solution with inv values.
+                            return FiniteSet([i.subs(u, s) for i in inv for s in solution])
+                    except NotImplementedError:
+                        raise NotImplementedError
+          raise NotImplementedError
+     ```
+
  - **Trignometric Equations**
 
     - Incorporating `solve_decomposition` for solving polynomial type trignometric equations.
