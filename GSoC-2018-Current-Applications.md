@@ -89,3 +89,16 @@
 **Github** **Username**: [akash9712](https://github.com/akash9712)
 
 **Application**: [Improving Probability and Random processes](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Akash-Vaish:-Improving-Probability-and-Random-processes)
+
+# Create a Rich 2D-Beam-Solving-System
+## Personal Info
+
+**Name**: Keshri Kumar Rushaym
+
+**College**: [Indian Institute of Technology, Kharagpur](http://www.iitkgp.ac.in/)
+
+**Email**: rushyamsonu@gmail.com
+
+**Github** **Username**: [rushyam](https://github.com/rushyam)
+
+**Application**: [Create a Rich 2D-Beam-Solving-System](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Rushyam:-Continuum-Mechanics:-Create-a-Rich-2D-Beam-Solving-System)
