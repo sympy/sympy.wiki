@@ -286,14 +286,14 @@ moment of inertia is the second moment of mass with respect to distance from an 
 
 ![moment of inertia](https://github.com/rushyam/opencv/blob/master/Screenshot%20from%202018-03-18%2014-26-00.png)
 
-Moment of inertia of inertia about any axis can be found using parallel axis theorem. 1st moment of inertia about centroid will be found using integration and the using parallel axis theorem we can find the moment of inertia about any axis.
+Moment of inertia of inertia about any axis can be found using parallel axis theorem. 1st moment of inertia about centroid will be found using integration and then using parallel axis theorem we can find the moment of inertia about any axis.
 
 ![parallel axis theorem](https://github.com/rushyam/opencv/blob/master/Screenshot%20from%202018-03-18%2014-35-10.png)
 
 ```
 >>> p = Point3D(0, 0, 0)
 >>> s.moment_of_inertia(d, p)
--8*pi*a**5*rho/15 + 8*pi*b**5*rho/15
+(-8*pi*a**5*rho/15 + 8*pi*b**5*rho/15, -8*pi*a**5*rho/15 + 8*pi*b**5*rho/15, -8*pi*a**5*rho/15 + 8*pi*b**5*rho/15)
 ```
  
 # Timeline (Tentative)   
@@ -374,7 +374,7 @@ This week would be a compensation for everything that might delay the completion
 ### Post GSoC :   
      
 - I will be fixing bugs and reviewing pull requests in Sympy and would look after the work done by me.        
-- I will implement classes like sphere, cone, cuboid in geometry package it will have methods like center of mass, volume, the moment of inertia, etc.
+- I will implement classes like cone, cuboid in geometry package it will have methods like center of mass, volume, the moment of inertia, etc.
 
 # Reference
 
