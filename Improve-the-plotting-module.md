@@ -124,13 +124,15 @@ suppression of axes.
 `plot(expr,(var,a,b),axes=False)`
 
 **Mesh:-** Mesh will be an option that will allow us to highlight specific points in the plot.(images taken from book)
+
 `mesh=all`	This will highlight all points sampled.
+
 `mesh=n` 	This will use n equally spaced points.
 
 ![mesh_all](https://github.com/Malkhan52/Python_Plotting/blob/master/mesh_all.png)
 
 
-**FillingStyle:-** This will allow us to control colour and opacity of the filling. This will help to visualize inequalities expressions.(images taken from the book).
+**FillingStyle:-** This will allow us to control colour and opacity of the filling. This will help to visualize inequalities expressions.(images are taken from the book).
 
 ![filling_axes](https://github.com/Malkhan52/Python_Plotting/blob/master/fillingStyle_Axis.png)![filling_05](https://github.com/Malkhan52/Python_Plotting/blob/master/fillingStyle_05.png)
 
@@ -148,8 +150,10 @@ For custom user can give the number of the grid in given range.
 For 2D to compare two plots we can have them in one frame, but for the 3D plot, this will create the problem. So to overcome this problem it would be better to give an option to enable subframe.
 In Mathematica they have framed as a separate option other than subframe, so for them to enable subframe must have to enable frame.
 But here we will add the only subframe, so only need to enable subframe in arguments list.
-Implementation of an intelligent routine that automatically determines the regions of interest for plotting
-Usually, users draw the graph nature of curve at following regions:-
+
+## Implementation of an intelligent routine that automatically determines the regions of interest for plotting
+
+Usually, users draw the graph to check nature of curve at following regions:-
 
 * Near origin.
 
@@ -179,8 +183,11 @@ I will also maintain a blog so that my mentors can regulate my work, and also mo
 ## Pre-GSoC
 
 I already went through some portion of SymPy's code for plotting.I would like to Inspect remaining (pyglet module) part of it.
+
 Since I caught an issue [#14506](https://github.com/sympy/sympy/issues/14506) with `plot_parametric()` So, will solve it. Because for all the project period we will use this function to add or modify arguments.
+
 Discuss the choice and implementation of the data structures, algorithms, features for GUI with mentors.
+
 At least try to solve the problem with the old pyglet module, so that during GSoC will able to introduce new features in it.
 ## Week 1 & 2
 
