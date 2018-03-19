@@ -12,7 +12,7 @@
 
 **GitHub /Gitter**: Malkhan52
 
-**Blog**: malkhan52.github.io
+**Blog**: [malkhan52.github.io](http://malkhan52.github.io)
 
 **Timezone**: IST (UTC +5:30)
 
