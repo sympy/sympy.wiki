@@ -108,4 +108,30 @@ First _solve tries to solve using `solve_linear`, then tries to solve by convert
     - Incorporating `solve_decomposition` for solving polynomial type trignometric equations.
 
     - Improving the set infrastructure (possibly union of imagesets)
+
+    There are lots of trignometric equations that needs to be taken care of, refer: [#12340] 
+    (https://github.com/sympy/sympy/issues/12340)
+
+    Nested type equations can be solved using `solve_decomposition`
+
+    eg: `cos((sin(x)+1))-1` [issue#10217](https://github.com/sympy/sympy/issues/10217).
+         equations that remain unsolvable by `_solve_trig` should be pass into `solve_decomposition` (as a last resort). Even equations `f = sin(3*x)` needs simplification
+
+    ```
+    >>> f = sin(3*x)
+    >>> solveset(f, x, S.Reals)
+    Union(ImageSet(Lambda(_n, 2*_n*pi), S.Integers), ImageSet(Lambda(_n, 2*_n*pi + pi), S.Integers), 
+    ImageSet(Lambda(_n, 2*_n*pi + 4*pi/3), S.Integers), ImageSet(Lambda(_n, 2*_n*pi + 2*pi/3), S.Integers), 
+    ImageSet(Lambda(_n, 2*_n*pi + 5*pi/3), S.Integers), ImageSet(Lambda(_n, 2*_n*pi + pi/3), S.Integers))
+    >>> solve_decomposition(f, x, S.Reals)
+    ⎧2⋅n⋅π        ⎫   ⎧2⋅n⋅π   π        ⎫
+    ⎨───── | n ∊ ℤ⎬ ∪ ⎨───── + ─ | n ∊ ℤ⎬
+    ⎩  3          ⎭   ⎩  3     3        ⎭
+
+    ```
+
+    Equations of type `sin(2*x) + sin(4*x) + sin(6*x)` needs to improve their result, this will probably achieved by the unification of imagesets.
+
+One way to solve most of the trigonometric equations is to implement different helpers where each helper has its own heuristics and it tries to find out the best solution.
+We can probably use `fu` module for some equations to get simplified result and solve it.
    
