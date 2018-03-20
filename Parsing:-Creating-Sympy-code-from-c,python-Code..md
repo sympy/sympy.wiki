@@ -10,6 +10,8 @@
 
 **Email**: [seeni0424@gmail.com](seeni0424@gmail.com)
 
+**Blog**: [Seeni Blog](https://medium.com/@seeni0424)
+
 **GitHub /Gitter**: Seenivasanseeni
 
 
@@ -89,7 +91,9 @@ Note: This shedule can be changed based on the mentor's guidance. So I am willin
 
 #References
 
-https://www.tutorialspoint.com/compiler_design/compiler_design_code_generation.htm
+[Theory](https://www.tutorialspoint.com/compiler_design/compiler_design_code_generation.htm)
+
+[Practical] (https://doc.zeroc.com/display/Ice37/Code+Generation+in+Python)
 
 
  
