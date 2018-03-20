@@ -2,7 +2,7 @@
 ## Basic Information
 
 
-**Name**: Seenivasan
+**Name**: Seenivasan M
 
 **University**: Coimbatore Institute of Technology
 
@@ -17,7 +17,7 @@
 
 ## Background
 I am a Third year undergraduate student pursuing Computer Science and Engineering at Coimbatore Institute of Technology,Coimbatore,India.
-I have been programming for about 3 years now. I started with C and C++. I've used python right after my First Year. . I learnt Python last year mainly to use tensorflow,numpy,sklearn.
+I have been programming for about 3 years now. I started with C and C++. I've used python right after my First Year. . I have experience in using tensorflow,numpy,sklearn.
 
 ## Programming
 
@@ -53,7 +53,7 @@ The Idea (https://github.com/sympy/sympy/wiki/GSoC-2018-Ideas#parsing) is to gen
 
 #Week 1 & 2
 
-These weeks will be focused to learn current implementation of code generation module.
+These weeks will be focused to learn current implementation of code generation module. Study about Theoretical knowledge,if required.
 
 #Week 3 & 4
 
@@ -78,4 +78,18 @@ Testing of the sympy-C Code generator and Final Submission
 Note: This shedule can be changed based on the mentor's guidance. So I am willing to change them if mentor wants it.
 
 ##Contributions
+
+**Title**: AIMA-python 
+
+**Details**: I have been contributing to AIMA-python code during the  month JAN 2018
+
+**Title**: mycroft-core 
+
+**Details**: This project's main focus is Bring AI to the open source. I have been contributing for the project during the month JAN 2018. I am working on a submodule to remove robot-voice in myroft and replace it with the Human Like Voice.
+
+#References
+
+https://www.tutorialspoint.com/compiler_design/compiler_design_code_generation.htm
+
+
  
