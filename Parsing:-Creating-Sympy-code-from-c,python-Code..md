@@ -49,37 +49,48 @@ My educational background is sufficient for the project. I have taken the follow
 
 ## Project Details
 
-#Parsing 
+
+
+# Parsing 
+
 
 The Idea (https://github.com/sympy/sympy/wiki/GSoC-2018-Ideas#parsing) is to generate sympy expressions from C Code and python Code.
 
-#Week 1 & 2
+### Week 1 & 2
+
 
 These weeks will be focused to learn current implementation of code generation module. Study about Theoretical knowledge,if required.
 
-#Week 3 & 4
+### Week 3 & 4
+
 
 These weeks will be focused on the possible architectural design of the module. The decision will be taken to select a model upon discussion with the mentor.
 
-#week 5-7
+### week 5-7
+
 
 These weeks will be focused on creating sympy expressions from python files
 
-#Week 8
+### Week 8
+
 
 Testing of the current System and Logging the Results
 
-#week 9-11
+### Week 9-11
+
 
 These Weeks will be focused on creating sympy expressions from C files
 
-#Week 12
+### Week 12
+
 
 Testing of the sympy-C Code generator and Final Submission
 
 Note: This shedule can be changed based on the mentor's guidance. So I am willing to change them if mentor wants it.
 
-##Contributions
+## Contributions
+
+
 
 **Title**: AIMA-python 
 
@@ -89,11 +100,13 @@ Note: This shedule can be changed based on the mentor's guidance. So I am willin
 
 **Details**: This project's main focus is Bring AI to the open source. I have been contributing for the project during the month JAN 2018. I am working on a submodule to remove robot-voice in myroft and replace it with the Human Like Voice.
 
-#References
+## References
+
+
 
 [Theory](https://www.tutorialspoint.com/compiler_design/compiler_design_code_generation.htm)
 
-[Practical] (https://doc.zeroc.com/display/Ice37/Code+Generation+in+Python)
+[Practical](https://doc.zeroc.com/display/Ice37/Code+Generation+in+Python)
 
 
  
