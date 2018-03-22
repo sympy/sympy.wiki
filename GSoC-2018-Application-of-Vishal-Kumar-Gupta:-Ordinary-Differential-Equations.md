@@ -36,16 +36,31 @@ I have been a contributor to Sympy since December 2017. Following are my contrib
 
 **Patches**
 
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
-* **(Merged)** - `ValueError thrown when trying to find out Inverse of zero and infinite quaternion` [#13700](https://github.com/sympy/sympy/pull/13700)
+* **(Merged)** - `imported filldedent in line.py` (https://github.com/sympy/sympy/pull/13709)
+* **(Merged)** - `Fix make Line3D.equation like Line2D.equation` (https://github.com/sympy/sympy/pull/13726)
+* **(Merged)** - `Heurisch` (https://github.com/sympy/sympy/pull/13758)
+* **(Merged)** - `fix Matrix*list`(https://github.com/sympy/sympy/pull/13776)
+* **(Merged)** - `addition of floor term for discontinuous integral` (https://github.com/sympy/sympy/pull/13808)
+* **(Merged)** - `Attribute inv() added in matexpr.py` (https://github.com/sympy/sympy/pull/13836)
+* **(Merged)** - `Derivative doit() fixed` (https://github.com/sympy/sympy/pull/13845)
+* **(Merged)** - `b power zoo equals NaN regardless of b` (https://github.com/sympy/sympy/pull/13921)
+* **(Merged)** - `return zeta(2*n) and zeta(-n) as expression` (https://github.com/sympy/sympy/pull/14178)
+* **(Merged)** - `harmonic when n == 0 is 0` (https://github.com/sympy/sympy/pull/14186)
+* **(Merged)** - `Minor changes in combinatorics` (https://github.com/sympy/sympy/pull/14201)
+* **(Merged)** - `sign of number ignored` (https://github.com/sympy/sympy/pull/14296)
+* **(Merged)** - `real part of M returned if values are real` (https://github.com/sympy/sympy/pull/14331)
+* **(Merged)** - `Fixed minor typos in ode module` (https://github.com/sympy/sympy/pull/14534)
+* **(Open)** - `Rubi integrator docs` (https://github.com/sympy/sympy/pull/13694)
+* **(Open)** - `dot product fixed` (https://github.com/sympy/sympy/pull/13768)
+* **(Open)** - `natural order of terms` (https://github.com/sympy/sympy/pull/13973)
+* **(Open)** - `latex print with parenthesis` (https://github.com/sympy/sympy/pull/14091)
+* **(Open)** - `assert_error_message function added` (https://github.com/sympy/sympy/pull/14161)
+* **(Open)** - `values() only defined for type dict` (https://github.com/sympy/sympy/pull/14350)
+* **(Open)** - `Fixes dsolve for system of equations` (https://github.com/sympy/sympy/pull/14445)
+* **(Closed)** - `Putzer's Algorithm implemented` (https://github.com/sympy/sympy/pull/14338)
+* **(Closed)** - `Update doc strings in matrices.py ` (https://github.com/sympy/sympy/pull/13459)
+* **(Closed)** - `Changes in RUBI documents` (https://github.com/sympy/sympy/pull/13689)
+* **(Closed)** - `collect_const() changed argument` (https://github.com/sympy/sympy/pull/13702)
 
 
 # Project Idea
@@ -322,13 +337,20 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 * Write improved tests, documentation and fix bugs that may arise
 
+
+**Future Work** - The hint lie-groups would be well structured and easily extendable if anyone wants to add any support. In future I would like to work more in ode solvers module and will help in improving it. 
+
+**Notes** -
+I would be able to devote 40 - 50 hours per week during the project, since I have no other work devoted for the summer. My next semester would begin on July 17, but for the first month I would still be able to devote around 40 hours, since there will be no tests/exams going at that time.
+
+
 ## References
 
-1. "A simple method to find out when an ordinary differential equation is separable" by José ́Ángel Cid
+1. ["Second Order Linear Nonhomogeneous Differential Equations Method of Undetermined Coefficients" by Zachary S Tseng`](http://www.math.psu.edu/tseng/class/Math251/Notes-2nd%20order%20ODE%20pt2.pdf)
 
-2. "Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota
+2. "Computer Algebra Solving of First Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota.
 
-3. "Computer Algebra Solving of First Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota.
+3. "Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota
 
 4. P.J. Olver,Applications of Lie Groups to Differential Equations, Springer-Verlag
 
@@ -336,30 +358,6 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 6. Lie Groups and Differential Equations,Gilmore_LG
 
-7. Maple Programming help.
+7. GSoC 2013 Application Manoj Kumar: Improved ODE Solver
 
-8. GSoC 2013 Application Manoj Kumar: Improved ODE Solver
-
-
-
-
-**Future Work** - The hint lie-groups would be structured in such a way that if anyone wants to add support for second order differential equations and partial differential equations it can be done quite easily.
-
-**Notes** - 
-One important thing regarding this project that was discussed on the mailing list was the limitations of the existing PDE solver in sympy which would have to be extended to solve the intermediate PDE's in the lie group solver. In order to save time, during my GSoC Project if I do get selected, I have worked on extending the capabilities of the PDE solver which can be seen here [#1970](https://github.com/sympy/sympy/pull/1970) so that necessary PDE solvers, can be added as hints easily during my GSoC project, instead of building the infrastructure then. 
-
-Also, my timeline is realistic, If I do get stuck somewhere, my first priority would be finish work on the lie group solver and then would be to work on the series methods.
-
-I would be able to devote 40 - 50 hours during the project, since I have no other big project devoted for the summer. My senior year would begin on August 1, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
-
-# References
-
-1. Symmetries and Differential Equations - George W.Bluman and Sukeyuki Kumei
-
-2. Solving Differential Equations by Symmetry Groups - John Starrett
-
-3. Computer Algebra Solving of first order ODE's using Symmetry Methods - E.S Cheb-Terrab, L.G.S Duarte, L.A.C.P da Mota
-
-4. Differential Equations with Applications and Hiistorical Notes - George E. Simmons
-
-5. [http://en.wikipedia.org/wiki/Lie_group](http://en.wikipedia.org/wiki/Lie_group)
+8. [http://en.wikipedia.org/wiki/Lie_group](http://en.wikipedia.org/wiki/Lie_group)
