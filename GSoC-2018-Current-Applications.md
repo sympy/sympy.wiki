@@ -102,3 +102,16 @@
 **Github** **Username**: [rushyam](https://github.com/rushyam)
 
 **Application**: [Create a Rich 2D-Beam-Solving-System](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Rushyam:-Continuum-Mechanics:-Create-a-Rich-2D-Beam-Solving-System)
+
+# Implementing support for 2nd Order ODE and Hidden Separable Equations 
+## Personal Info
+
+**Name** : Rahil Hastu
+
+**College** : [PESIT South Campus, Bangalore](http://pesitsouth.pes.edu/)
+
+**Email** : rahilhastu@gmail.com
+
+**Github** : [rahilhastu](https://github.com/rahilhastu)
+
+**Application** : [Implementing support for 2nd Order ODE and Hidden Separable Equations](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Rahil-Hastu-:-Ordinary-Differential-Equation) 
