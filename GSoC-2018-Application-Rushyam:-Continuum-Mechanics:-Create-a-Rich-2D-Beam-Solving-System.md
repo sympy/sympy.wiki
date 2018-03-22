@@ -56,7 +56,15 @@ I was introduced to Sympy by Shivam Vats in December 2017 and have been contribu
 
 # Project
 
-Singularity functions are a popular tool for solving beam bending stress and deflection problems in mechanical design. In GSoC 2016 Singularity function was added to sympy and was used for solving fundamental 2D Beam problems.
+Singularity functions are a popular tool for solving beam bending stress and deflection problems in mechanical design. In GSoC 2016 Singularity function was added to sympy and was used for solving fundamental 2D Beam problems.It is unable to solve for statically indeterminate problems(the static equilibrium equations are insufficient for determining the internal forces and reactions on that structure).It solves for the Beams whose moment of area and elastic modulus is constant and does not have any cross-section related property(neutral axis, normal stress, normal strain, etc).
+
+**Motivation**
+
+In  beam bending problems in mechanics(statically determinate or indeterminate) the use of manual calculations is advocated which is very error prone. Sometimes people use small simple functions and many assumptions to promote manual calculations with ease but by this way the problems becomes an over-simplified models which cannot adequately portray physical systems.
+
+The best way to tackle this issue would be by implementing a full fledged computer algebra system supporting all the mathematical functionality on Singularity Functions. In this way, productivity would get significantly increased for solving problems that are more realistic and challenging, by giving more focus to the physical concepts rathen than delegating with the horrendous mathematics involved.
+
+**Implementation details and Theory**
 
 I have proposed a solution in PR [#14467](https://github.com/sympy/sympy/pull/14467) for solving statically indeterminate beam problems.
 
