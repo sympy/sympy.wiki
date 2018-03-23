@@ -263,11 +263,53 @@ On integrating it the solution we find is:
 
 As discussed in the theory, a pair of infinitesimals is used to reduce the order of a 2nd order ODE by introducing the canonical variables.But the use of this method is overshadowed in case of dynamical symmetries by the methods discussed previously.
 
+
+## non-homogeneous (non constant forcing term) linear systems with constant coefficients
+
+The Method of Undetermined Coefficients uses the basic idea that many of the most commonly encountered functions have derivatives that vary little from their parent functions: exponential, polynomials, sine and cosine. Following 6 rules will be base of what will be implemented.
+
+**The 6 Rules of the Method of Undetermined Coefficients**:
+
+1. If an exponential function appears in g(t), the starting choice for Y(t) is an exponential function of the same exponent.
+
+2. If a polynomial appears in g(t), the starting choice for Y(t) is a generic polynomial of the same degree.
+
+3. If either cosine or sine appears in g(t), the starting choice for Y(t) needs to contain both cosine and sine of the same frequency.
+
+4. If g(t) is a sum of several functions, g(t) = g1(t) + g2(t) + … + gn(t), separate it into n parts and solve them individually.
+
+5. If g(t) is a product of basic functions, the starting choice for Y(t) is chosen based on:
+
+i. Y(t) is a product of the corresponding choices of all the parts of g(t).
+
+ii. There are as many coefficients as the number of distinct terms in Y(t).
+
+iii. Each distinct term must have its own coefficient, not shared with any other term.
+
+6. Before finalizing the choice of Y(t), compare it against y_c(t). If there is
+any shared term between the two, the present choice of Y(t) needs to be
+multiplied by t. Repeat until there is no shared term. 
+
+
+Example:
+
+`y'' - 8y' + 12y = t^2*e^2t* - 7tsin(2t) + 4`
+
+First 3 rules will not be applied. Superposition(Sum of several terms) of results will be handled separately. Then final solution is summation of all the particular solution of each separate equations.
+
+`y_c = C1 e^2t + C2 e^6t`
+
+Particular solution
+`Y = (At^3 + Bt^2 + Ct)e^6t + (Dt + E) cos(2t) + (Ft + G)sin(2t) + H`
+
 ## Prototype
 ```
 >>> from sympy import *
 >>> x = symbols('x')
 >>> f = symbols('f ', cls=Function)
+# Non homogeneous differential equation solution
+>>> dsolve(Derivative(f(x),x,x)+25*f(x)-4t**3*sin(5*t)+2*exp(3*t)*cos(5*t))
+Output : f(x) = (A*t**4 + B*t**3 + C*t**2 + D*t)*cos(5*t) + (E*t**4 + F*t**3 + G*t**2 + H*t)*sin(5*t)
 
 >>>dsolve(x**4*Derivative(f(x),x,x)+(x*Derivative(f(x),x)-f(x))**3, hint='lie_group')
 Output : f(x) = (-atan(1/sqrt(-1+x**2*C1))+C2)*x
@@ -281,6 +323,7 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 ```
 
+
 # Timeline
 
 **Community bonding period(April 23 - May 14)**
@@ -293,54 +336,73 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 * If possible, I would also start coding in this phase only, so that I get a head-start.
 
-**Week 1 - Week 2 (June 17 - July 15)** -
+**Week 1 - Week 3 (May 14 - June 4)** -
  
-**Goal**: Implement Methods of Undetermined Coefficients till 4th rule of thumb(superposition of functions). 
+**Goal**: Implement Methods of Undetermined Coefficients for non constant forcing term ODEs. 
 
-* Code the first four heuristics which have been mentioned in the Implementation Section. 
+* Code all the algorithms to find particular solution of differential equation according to rules.
 
-* Each algorithm would correspond to a pull request
+* Whole implementation will correspond to one pull request.
 
-**Week 5 - Week 7 (July 16 - August 5)**
+**Week 4 (June 4 - June 11)**
 
-**Goal**: Finish coding a non-classifiable first order differential equation engine 
+**Goal**: Start implementing Lie group method to solve 2nd order ODEs
 
-* Code the remaining two algorithms.
+* Coding Maple's 1st algorithm 
 
-* Each algorithm would correspond to a pull request
-
-* Construct the canonical coordinate system using the infinitesimals 
+* This algorithm would correspond to a pull request.
   
-**Midterm Evaluation**
+**First Evaluation**
 
-* Convert the solution in terms of `x` and `y` from canonical coordinates.
+**Week 5 - Week 8 (June 11 - July 2)**
+
+**Goal**: Completing code of all the algorithms for finding infinitesimals
+
+* Coding Maple's rest algorithm for finding infinitesimals
+
+* Completing function `infinitesimal_order2`(return list pairs of infinitesimals)
+
+* Each algorithm would correspond to a pull request.
 
 * Fix bugs if any
 
-**Week 8 - Week 9 (August 5 - August 19)** - 
+**Week 9 - Week 11 (July 2 -  July 30)** - 
 
-**Goals** - Start coding the series engine
+**Goals** - Implementing integration techniques 
 
-* Implement conditions to classify the singularity of `P(x)` and `Q(x)`
+**Second Evaluation**
 
-* Implement methods to find power series solutions where `P(x)` and `Q(x)` are regular
+* Coding all three integration techniques
 
-**Week 10 - Week 12 (August 19 - September 9)** - 
+* Finish coding of hint `lie_group`
 
-**Goals** - Finish coding a series solver engine for homogeneous second order differential equations
+* Each technique would correspond to a pull request.
 
-* Implement methods to find power series solutions where `P(x)` and `Q(x)` are regular singular, that have been discussed in the Implementation section.
+**Week 12 (July 30 - August 6)** - 
 
-**Week 13 (September 9 - September 16)**
+**Goals** - Finish coding of Lie group method
+
+* Writing tests
+
+* Documenting the code
+
+* Fixing bugs if any
+
+**Week 13 (August 6 - August 13)**
 
 **Goals** - Final Evaluation
 
 * Write improved tests, documentation and fix bugs that may arise
 
 
-**Future Work** - The hint lie-groups would be well structured and easily extendable if anyone wants to add any support. In future I would like to work more in ode solvers module and will help in improving it. 
+## Future Work
 
-**Notes** -
+
+The hint `lie-group` would be well structured and easily extendable if anyone wants to add any support. In future I would like to work more in ode solvers module and will help in improving it. 
+
+## Notes
+
+I will start working on Method of undetermined coefficients before 'community bonding' period, so that I will get more time for Lie group method.
 I would be able to devote 40 - 50 hours per week during the project, since I have no other work devoted for the summer. My next semester would begin on July 17, but for the first month I would still be able to devote around 40 hours, since there will be no tests/exams going at that time.
 
 
