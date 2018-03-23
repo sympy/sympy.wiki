@@ -67,15 +67,15 @@ I have been a contributor to Sympy since December 2017. Following are my contrib
 
 ## Abstract
 
-The current ODE solver in sympy was the work started by Aaron Meurer as his GSoC Project in 2009 followed by Manoj kumar added Lie groups method for first-order ODE and series solution of second order homogeneous differential equations as his GSoC Project 2013. The ODE solver support many basic types of differential equations, but has a good number of features that can be added. My project proposal would be the implementation of following two features.
+The current ODE solver in SymPy was the work started by Aaron Meurer as his GSoC Project in 2009 followed by Manoj Kumar, who added Lie groups method for first-order ODE and series solution of second order homogeneous differential equations as his GSoC Project 2013. The ODE solver supports many basic types of differential equations but has a good number of features that can be added. My project proposes to implement the following two features.
 
-* **Solving second order ODE using Lie Groups and Symmetry methods**
+* **Solving Second Order ODE using Lie Groups and Symmetry Methods**
 
-Just like in 2013 the Lie group is used to solve non-classifiable first order ODEs. It can also be used to solve second order ODEs too. The ode module solves many linear second order differential equations of various classification. By the end of my project, the ode solver would be able to solve non-classifiable second order differential equations using Lie group and Symmetry method.
+Similar to Manoj Kumar's 2013 project, the Lie Group is used to solve non-classifiable first order ODEs. It can also be used to solve second order ODEs too. The ODE module solves many linear second order differential equations of various classification. By the end of my project, the ODE solver would be able to solve non-classifiable second order differential equations using Lie group and Symmetry method.
 
-* **Solving linear systems with constant coefficients and non-constant forcing term**
+* **Solving Linear Systems with Constant Coefficients and Non-constant Forcing Term**
 
-The current Sympy ode module doesn't support solving non-constant forcing term ODEs. By the end of my project, the ode solver would be able to solve linear systems with constant coefficient and non constant forcing term.
+The current Sympy ODE module doesn't support solving non-constant forcing term ODEs. However, by the end of my project, the ODE solver would be able to solve linear systems with a constant coefficient and non-constant forcing term.
 
 
 ## Theory 
