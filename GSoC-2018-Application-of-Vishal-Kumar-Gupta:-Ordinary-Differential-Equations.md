@@ -99,7 +99,7 @@ The algorithm to determine the solution using Lie Groups is as follows:
 
 where <img src="https://latex.codecogs.com/gif.latex?\xi&space;(y,x,y1),\eta&space;(y,x,y1)" title="\xi (y,x,y1),\eta (y,x,y1)" />  are infinitesimals and <img src="https://latex.codecogs.com/gif.latex?y1&space;=\frac{dy}{dx}" title="y1 =\frac{dy}{dx}" /> .
 
-Integrating these infinitesimals can be one carried out by one of the following three methods :
+Integrating these infinitesimals can be carried out by one of the following three methods :
 * Determining the differential invariants of order 0 and 1 of the symmetry group
 * Determining first integral <img src="https://latex.codecogs.com/gif.latex?\psi&space;(x,y,y1)=\psi&space;_{0}" title="\psi (x,y,y1)=\psi _{0}" /> (from the knowledge of <img src="https://latex.codecogs.com/gif.latex?\xi&space;,\eta" title="\xi ,\eta" /> )
 * Determining the canonical coordinates {r,s(r)} of the associated Lie group. 
@@ -111,21 +111,21 @@ Let there be an n-order differential equation involving the single dependent var
 
 Where <img src="https://latex.codecogs.com/gif.latex?u_{n}\equiv&space;\frac{d^{n}u}{dx^{n}}" title="u_{n}\equiv \frac{d^{n}u}{dx^{n}}" />
 
-We can get a solution to this differential equation if we have one-parameter symmetry group so that it can help in reducing the order of the equation by 1. So if we have a 2nd order differential equation then its order, on finding the symmetry group is reduced to one, of which we have a way to find a solution. We choose coordinates <img src="https://latex.codecogs.com/gif.latex?y&space;=&space;\eta&space;(x,u)&space;,w&space;=&space;\zeta&space;(x,u)" title="y = \eta (x,u) ,w = \zeta (x,u)" /> such that the group transforms into a group of translations with infinitesimals generator ∂/∂w.We express the derivatives of u with respect to x in terms of y, w and the derivatives of w with respect to y,
+A solution to this differential equation can be obtained if we have one-parameter symmetry group so that it can reduce the order of the equation by 1. So if we have a 2nd order differential equation then its order, on finding the symmetry group is reduced to one, of which we have a way to find a solution. Coordinates <img src="https://latex.codecogs.com/gif.latex?y&space;=&space;\eta&space;(x,u)&space;,w&space;=&space;\zeta&space;(x,u)" title="y = \eta (x,u) ,w = \zeta (x,u)" /> are chosen such that the group transforms into a group of translations with infinitesimals generator ∂/∂w.We express the derivatives of u with respect to x in terms of y, w and the derivatives of w with respect to y,
 
 <img src="https://latex.codecogs.com/gif.latex?\frac{d^{k}u}{dx^{k}}=\delta&space;_{k}(y,w,\frac{dw}{dy},....,\frac{d^{k}w}{dy^{k}})" title="\frac{d^{k}u}{dx^{k}}=\delta _{k}(y,w,\frac{dw}{dy},....,\frac{d^{k}w}{dy^{k}})" />
 
-For some certain function <img src="https://latex.codecogs.com/gif.latex?\delta&space;_{k}" title="\delta _{k}" /> . Substituting these expressions into our Eq to get an equivalent equation:
+For some given function <img src="https://latex.codecogs.com/gif.latex?\delta&space;_{k}" title="\delta _{k}" /> . Substituting these expressions into our Eq, the following equivalent equation is obtained:
 
 <img src="https://latex.codecogs.com/gif.latex?\widehat{\Delta}(y,w^{n})&space;=\widehat{\Delta}&space;(y,w,w_{y},...,w_{n})" title="\widehat{\Delta}(y,w^{n}) =\widehat{\Delta} (y,w,w_{y},...,w_{n})" />               `-(3)
 
-in terms of new coordinates, y and w and the infinitesimal has trivial prolongation `v = ∂/∂w`
+in terms of new coordinates, y and w, the infinitesimal has trivial prolongation `v = ∂/∂w`
 
 The infinitesimal criterion of invariance implies
 
 <img src="https://latex.codecogs.com/gif.latex?v(\overline{\Delta&space;})=\frac{\partial&space;\overline{\Delta&space;}}{\partial&space;w}" title="v(\overline{\Delta })=\frac{\partial \overline{\Delta }}{\partial w}" />
 
-This means that there is an equivalent equation
+Hence, that there is an equivalent equation
 
 <img src="https://latex.codecogs.com/gif.latex?\widehat{\Delta&space;}(y,\frac{dw}{dy},.....,\frac{d^{n}w}{dy^{n}})=0" title="\widehat{\Delta }(y,\frac{dw}{dy},.....,\frac{d^{n}w}{dy^{n}})=0" />
 
@@ -133,19 +133,19 @@ Which is independent of w,i.e, <img src="https://latex.codecogs.com/gif.latex?\o
 
 <img src="https://latex.codecogs.com/gif.latex?\widehat{\Delta&space;}(y,z,...d^{n-1}z/dy^{n-1})=&space;\widehat{\Delta&space;}(y,z^{n-1})=0" title="\widehat{\Delta }(y,z,...d^{n-1}z/dy^{n-1})= \widehat{\Delta }(y,z^{n-1})=0" />                                  -(4)                              
 
-The solutions of (4) provide a general solution to our original equation.If `z = h(y)` is a solution of (4) ,then <img src="https://latex.codecogs.com/gif.latex?w&space;=\int&space;h(y)&plus;c" title="w =\int h(y)+c" />  is a solution of (3). Therefore on replacing **w** and **y** by their expressions in terms of **x** and **u** ,implicitly defines a solution of the original equation.
+A solution to our original equation is provided by th solutions of (4). If `z = h(y)` is a solution of (4) ,then <img src="https://latex.codecogs.com/gif.latex?w&space;=\int&space;h(y)&plus;c" title="w =\int h(y)+c" />  is a solution of (3). Therefore on replacing **w** and **y** by their expressions in terms of **x** and **u** ,implicitly defines a solution of the original equation.
 
-**non-homogeneous (non constant forcing term) linear systems with constant coefficients**
+**Non-Homogeneous (Non-Constant Forcing term) Linear Systems with Constant Coefficients**
 
-`y'' + p(t) y′ + q(t) y = g(t), g(t) ≠ 0` is an non-homogeneous linear systems with constant coefficients. Its solution `y = y_c + Y` is a summation of complimentary and particular solutions. `y_c` is the homogeneous solution of that equation and `Y` is the particular solution.
+`y'' + p(t) y′ + q(t) y = g(t), g(t) ≠ 0` is a non-homogeneous linear systems with constant coefficients. Its solution `y = y_c + Y` is a summation of complimentary and particular solutions. `y_c` is the homogeneous solution of that equation and `Y` is the particular solution.
 `y_c = C1*e^(r1*t) + C2*e^(r2*t)`
-Particular solution can be found by "Methods of Undetermined Coefficients". Based on function `g(t)` it assumes `Y` to be general function with undetermined coefficients. Then after putting it in differential equation the coefficients will determined.
+Particular solution can be found by "Methods of Undetermined Coefficients". Based on function `g(t)` it assumes `Y` to be general function with undetermined coefficients. Then after putting it in differential equation the coefficients can be determined.
 
 ## Implementation
 
-* ## Lie group methods for 2nd order ODEs
+* ## Lie Group Methods for Second Order ODEs
 
-As mentioned in the theory the first and most difficult step would be solving the PDE ,Eq(2). To find the infinitesimals which would be tougher than solving the differential equation itself. Interestingly, Maple has a set of six robust algorithms, which consists of heuristics or guessing solutions for `η` and `ξ` , so what I would be trying to write is essentially a clone of that in sympy(the same has been accomplished for 1st order differential equations in GSoC’13 by Manoj Kumar). The six algorithms as described by Maple are
+As mentioned in the theory the first and most difficult step would be solving the PDE, Eq(2). To find the infinitesimals which would be tougher than solving the differential equation itself. Interestingly, Maple has a set of six robust algorithms, which consists of heuristics or guessing solutions for `η` and `ξ` , so what I would be trying to write is essentially a clone of that in SymPy (the same has been accomplished for 1st order differential equations in GSoC’13 by Manoj Kumar). The six algorithms as described by Maple are
 
 * The first set of the algorithm is going to formulate a linear PDE system for the infinitesimals , <img src="https://latex.codecogs.com/gif.latex?[\xi&space;,\eta&space;]" title="[\xi ,\eta ]" /> ,then triangularize the system using differential algebra techniques. This will return the complete set of point symmetries.Ex: For a 2nd order differential equation like
 
@@ -157,7 +157,7 @@ The infinitesimal generated will be
 
 * The 2nd set of algorithms, deals with one of <img src="https://latex.codecogs.com/gif.latex?\xi" title="\xi" /> and <img src="https://latex.codecogs.com/gif.latex?\eta" title="\eta" /> , to be zero and the other to be a function of x or y or y1. This will reduce the PDE in **Eq.(2)** to a simpler ODE. 
   
- Ex : Consider a 2nd order nonlinear ODE
+ Ex: Consider a 2nd order nonlinear ODE
 
 <img src="https://latex.codecogs.com/gif.latex?(a^{2}-x^{2})(a^{2}-y^{2})\frac{d^{2}y}{dx^{2}}&plus;(a^{2}-x^{2})y(\frac{dy}{dx})^{2}-x(a^{2}-y^{2})\frac{dy}{dx}=0" title="(a^{2}-x^{2})(a^{2}-y^{2})\frac{d^{2}y}{dx^{2}}+(a^{2}-x^{2})y(\frac{dy}{dx})^{2}-x(a^{2}-y^{2})\frac{dy}{dx}=0" />
 
@@ -189,11 +189,11 @@ The algorithm which I will be following will be:
 
 * Then, I’ll construct the invariant of order 2: dv/du
 
-* The variables need to be changed in terms of u , v, dv/du which will help in obtaining the expected reduction of order
+* The variables need to be changed in terms of u, v, dv/du which will help in obtaining the expected reduction of order
 
 * solve this 1st order ODE, and reintroduce the original variables (x,y,y1), obtaining another 1st order ODE, which can be integrated straightforwardly since it has the same symmetry of the original 2nd order ODE.
 
-All the occurences of y1 needs to be changed in the infinitesimal in last step when the symmetry is of dynamic type.
+All the occurrences of y1 need to be changed in the infinitesimal in the last step when the symmetry is of dynamic type.
             
 ### Example
         
@@ -264,11 +264,11 @@ On integrating it the solution we find is:
 As discussed in the theory, a pair of infinitesimals is used to reduce the order of a 2nd order ODE by introducing the canonical variables.But the use of this method is overshadowed in case of dynamical symmetries by the methods discussed previously.
 
 
-## non-homogeneous (non constant forcing term) linear systems with constant coefficients
+## Non-Homogeneous (Non-Constant Forcing Term) Linear Systems with Constant Coefficients
 
-My main aim will be to fixing [issue](https://github.com/sympy/sympy/issues/9244) or improving solvers ode module for non-homogeneous ODEs. A new routine `ode_nth_linear_undetermined_coefficients` will be made to solve ODEs having non-constant forcing term.
+My main focus will be on fixing [issue](https://github.com/sympy/sympy/issues/9244) or improving solvers ODE module for non-homogeneous ODEs. A new routine `ode_nth_linear_undetermined_coefficients` will be made to solve ODEs having non-constant forcing term.
 
-The Method of Undetermined Coefficients uses the basic idea that many of the most commonly encountered functions have derivatives that vary little from their parent functions: exponential, polynomials, sine and cosine. Following 6 rules will be base of what will be implemented.
+The Method of Undetermined Coefficients uses the basic idea, that many of the most commonly encountered functions have derivatives that vary little from their parent functions: exponential, polynomials, sine and cosine. Following 6 rules will be the basis of what will be implemented.
 
 **The 6 Rules of the Method of Undetermined Coefficients**:
 
@@ -297,7 +297,7 @@ Example:
 
 `y'' - 8y' + 12y = t^2*e^2t* - 7tsin(2t) + 4`
 
-First 3 rules will not be applied. Superposition(Sum of several terms) of results will be handled separately. Then final solution is summation of all the particular solution of each separate equations.
+the first 3 rules will not be applied. Superposition (Sum of several terms) of results will be handled separately. The final solution is thus the summation of all the particular solution of each separate equations.
 
 `y_c = C1 e^2t + C2 e^6t`
 
@@ -328,23 +328,23 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 # Timeline
 
-**Community bonding period(April 23 - May 14)**
+**Community bonding period (April 23 - May 14)**
 
 **Goal** : Community bonding
   
-* The principal focus in this period would be studying in detail ,the implementation of the Lie group method to solve 2nd order ODE and ask guidance from my mentor, because I feel that would be the most challenging part of my project.
+* The principal focus in this period would be to study in detail, the implementation of the Lie group method to solve 2nd order ODE and seek guidance from my mentor, because I feel that would be the most challenging part of the project.
  
-* I would also focus on, the implementation of "Methods of Undetermined Coefficients" to find particular solution of differential equations.
+* I would also focus on, the implementation of "Methods of Undetermined Coefficients" to find the particular solution of differential equations.
 
-* I would also start coding in this phase only, so that I get a head-start.
+* I would also start coding during this period itself so that I get a head-start.
 
 **Week 1 - Week 3 (May 14 - June 4)** -
  
-**Goal**: Implement Methods of Undetermined Coefficients for non constant forcing term ODEs. 
+**Goal**: Implement Methods of Undetermined Coefficients for non-constant forcing term ODEs. 
 
-* Code all the algorithms to find particular solution of differential equation according to rules.
+* Code all the algorithms to find particular solution of differential equation according to the stated rules.
 
-* Whole implementation will correspond to one pull request.
+* The whole implementation will correspond to one pull request.
 
 **Week 4 (June 4 - June 11)**
 
@@ -360,7 +360,7 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 **Goal**: Completing code of all the algorithms for finding infinitesimals
 
-* Coding Maple's rest algorithm for finding infinitesimals
+* code Maple's remaining algorithm for finding infinitesimals
 
 * Completing function `infinitesimal_order2`(return list pairs of infinitesimals)
 
@@ -399,16 +399,16 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 ## Future Work
 
-Routine `ode_nth_linear_undetermined_coefficients` would be easily extendable and more functions can be added for determining particular solution.(Like; if `1/x` appears in forcing term then solution should use `log`)
+Routine `ode_nth_linear_undetermined_coefficients` could be easily extended to add more functions determining particular solution. (Like; if `1/x` appears in forcing term then the solution should use `log`)
 
-A new routine `ode_nth_linear_variation_of_parameter` could be implemented the same way `ode_nth_linear_undetermined_coefficients` will be made.
+A new routine `ode_nth_linear_variation_of_parameter` could be implemented the same way the routine `ode_nth_linear_undetermined_coefficients` is implemented.
 
-The hint `lie-group` would be well structured and easily extendable if anyone wants to add any support. In future I would like to work more in ode solvers module and will help in improving it. 
+The hint `lie-group` would be well structured and easily extendable if anyone wants to add any support. In future, I would like to work more in ODE solvers module and will help in improving it. 
 
 ## Notes
 
-I will start working on Method of undetermined coefficients before 'community bonding' period, so that I will get more time for Lie group method.
-I would be able to devote 40 - 50 hours per week during the project, since I have no other work devoted for the summer. My next semester would begin on July 17, but for the first month I would still be able to devote around 40 hours, since there will be no tests/exams going at that time.
+I will start working on Method of undetermined coefficients before 'community bonding' period so that I will get more time for Lie group method.
+I would be able to devote 40 - 50 hours per week during the project since I have no other work kept aside for the summer. My next semester would begin on July 17, but for the first month, I would still be able to devote around 40 hours, since there will be no tests/exams going on at that time.
 
 
 ## References
