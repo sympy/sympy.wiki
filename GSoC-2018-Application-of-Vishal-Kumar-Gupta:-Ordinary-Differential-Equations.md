@@ -266,6 +266,8 @@ As discussed in the theory, a pair of infinitesimals is used to reduce the order
 
 ## non-homogeneous (non constant forcing term) linear systems with constant coefficients
 
+My main aim will be to fixing [issue](https://github.com/sympy/sympy/issues/9244) or improving solvers ode module for non-homogeneous ODEs. A new routine `ode_nth_linear_undetermined_coefficients` will be made to solve ODEs having non-constant forcing term.
+
 The Method of Undetermined Coefficients uses the basic idea that many of the most commonly encountered functions have derivatives that vary little from their parent functions: exponential, polynomials, sine and cosine. Following 6 rules will be base of what will be implemented.
 
 **The 6 Rules of the Method of Undetermined Coefficients**:
@@ -334,7 +336,7 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
  
 * I would also focus on, the implementation of "Methods of Undetermined Coefficients" to find particular solution of differential equations.
 
-* If possible, I would also start coding in this phase only, so that I get a head-start.
+* I would also start coding in this phase only, so that I get a head-start.
 
 **Week 1 - Week 3 (May 14 - June 4)** -
  
@@ -397,6 +399,9 @@ Output : {[x,y], [-x,x], [x**2,x*y]}
 
 ## Future Work
 
+Routine `ode_nth_linear_undetermined_coefficients` would be easily extendable and more functions can be added for determining particular solution.(Like; if `1/x` appears in forcing term then solution should use `log`)
+
+A new routine `ode_nth_linear_variation_of_parameter` could be implemented the same way `ode_nth_linear_undetermined_coefficients` will be made.
 
 The hint `lie-group` would be well structured and easily extendable if anyone wants to add any support. In future I would like to work more in ode solvers module and will help in improving it. 
 
