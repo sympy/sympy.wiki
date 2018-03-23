@@ -128,3 +128,16 @@
 **Github** : [rahilhastu](https://github.com/rahilhastu)
 
 **Application** : [Implementing support for 2nd Order ODE and Hidden Separable Equations](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Rahil-Hastu-:-Ordinary-Differential-Equation) 
+
+# Implementation of Vector Integration
+## Personal Info
+
+**Name:** Adwait Baokar
+
+**College:** Medicaps University, Indore
+
+**Email:** adwaitbaokar18@gmail.com
+
+**GitHub Username:** [abaokar-07](https://github.com/abaokar-07)
+
+**Application:** [Implementation of Vector Integration](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Adwait-Baokar:-Implementation-of-Vector-Integration)
