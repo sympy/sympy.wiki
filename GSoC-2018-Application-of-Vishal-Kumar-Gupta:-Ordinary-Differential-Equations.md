@@ -80,26 +80,26 @@ The current Sympy ODE module doesn't support solving non-constant forcing term O
 
 ## Theory 
 
-**Lie group methods for second order ODEs**
+**Lie Group Methods for Second Order ODEs**
 
-Lie group method for solving ODEs is that knowledge of a group of transformations(set of algorithms to determine infinitesimals) which makes a given ODE invariant which help in reducing the problem of finding solution. 
+Lie group method for solving ODEs is that knowledge of a group of transformations (set of algorithms to determine infinitesimals) which makes a given ODE invariant and helps in reducing the problem of finding the solution. 
 
-Considering general second order ODE.
+Considering General Second Order ODE.
 
 <img src="https://latex.codecogs.com/gif.latex?\frac{d^{2}y}{dx^{2}}=\phi&space;(x,y,\frac{dy}{dx})" title="\frac{d^{2}y}{dx^{2}}=\phi (x,y,\frac{dy}{dx})" />                                           `
 (1)
 
-The basic result in this case is that if we know a one-parameter symmetry group of this equation,then we can reduce the order of the equation by one.
+The basic result, in this case, is that if we know a one-parameter symmetry group of this equation, then we can reduce the order of the equation by one.
 
-The algorithm for finding the solution using Lie Groups is as follows:        
-* Finding pair of infinitesimals of a one-parameter Symmetry Group which leaves Eq.(1) invariant. This is done by solving the PDE 
+The algorithm to determine the solution using Lie Groups is as follows:        
+* A pair of infinitesimals of a one-parameter Symmetry Group leaving Eq.(1) invariant is determined. This is carried out  by solving the PDE 
 
 <img src="https://preview.ibb.co/gTtTsx/pde.jpg" alt="pde">
 (2)
 
 where <img src="https://latex.codecogs.com/gif.latex?\xi&space;(y,x,y1),\eta&space;(y,x,y1)" title="\xi (y,x,y1),\eta (y,x,y1)" />  are infinitesimals and <img src="https://latex.codecogs.com/gif.latex?y1&space;=\frac{dy}{dx}" title="y1 =\frac{dy}{dx}" /> .
 
-Integrating these infinitesimals by any of the following three methods :
+Integrating these infinitesimals can be one carried out by one of the following three methods :
 * Determining the differential invariants of order 0 and 1 of the symmetry group
 * Determining first integral <img src="https://latex.codecogs.com/gif.latex?\psi&space;(x,y,y1)=\psi&space;_{0}" title="\psi (x,y,y1)=\psi _{0}" /> (from the knowledge of <img src="https://latex.codecogs.com/gif.latex?\xi&space;,\eta" title="\xi ,\eta" /> )
 * Determining the canonical coordinates {r,s(r)} of the associated Lie group. 
