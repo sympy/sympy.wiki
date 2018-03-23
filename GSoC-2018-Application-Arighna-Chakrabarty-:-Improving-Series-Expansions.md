@@ -1,3 +1,5 @@
+The same proposal is uploaded [here in Google Docs](https://docs.google.com/document/d/1SImlbrM082Wkwk__DfmA6asteh--XypkV-B0TsxOOSU/edit#).
+
 # **Table Of Contents**
 * [About Me](#about-me)
   * [Name And Contact Info](#name-and-contact-info)
@@ -117,7 +119,8 @@ Here are the list of my **merged/closed/un-merged** [Pull Requests](https://gith
 * **(Merged)** - `Modified the TR3 function in simplify.fu` [#14420](https://github.com/sympy/sympy/pull/14420)
 * **(Merged)** - `Fixed triple integral` [#14460](https://github.com/sympy/sympy/pull/14460)
 * **(Merged)** - `Modified invert_real() to use only free symbols, not has` [#14462](https://github.com/sympy/sympy/pull/14462)
-* **(Unmerged)** - `Added new subs property in ConditionSet` [#14501](https://github.com/sympy/sympy/pull/14501)
+* **(Closed)** - `Added new subs property in ConditionSet` [#14501](https://github.com/sympy/sympy/pull/14501)
+* **(Unmerged)** - `Binomial Documentation fixed` [#14537](https://github.com/sympy/sympy/pull/14537)
 
 
 # The Project
