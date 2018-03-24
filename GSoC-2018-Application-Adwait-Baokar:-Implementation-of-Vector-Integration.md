@@ -26,13 +26,13 @@ Last semester, I had to give a presentation on any programming language and I ch
 
 ## Coding Platform
 
-I currently code in windows 10, with spyder as my primarily used IDE. I also use Atom for changes related to issues and sometimes I also use Python IDLE. Since Ubuntu and Linux are used majorly, I can switch to it if the mentor suggests. Otherwise, I am also very comfortable with windows 10. I've started using git software only 3 months ago but I am quite comfortable with it now.
+I currently code in windows 10, with spyder as my primarily used IDE. I also use Atom for changes related to issues and sometimes I also use Python IDLE. Since Ubuntu and Linux are used majorly, I can switch to it if the mentor suggests. I've started using git software only 3 months ago but I am quite comfortable with it now.
 
 # Contributions to Sympy
 
 ## Communication with SymPy
 
-My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that can be complex even up to a great extent. It saves us from the gruesome mathematics behind problems. The most fascinating feature about SymPy to me is that it can solve tedious integrals and derivatives by just writing few lines of code.
+My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that can be complex even up to a great extent saving the users from the gruesome mathematics behind problems. As I was working around with SymPy, trying to get myself familiar with the library, I tried some problems of integration at first. SymPy solved almost all integrals which I intended to calculate, same was the case with derivatives. I like this feature and from here onward, I started digging more deep into SymPy. 
 ```
 >>> expr = 20/(x**2*(2/x-1)*(2-1/x)*(2+1/x))
 >>> integrate(expr, (x, 3, 4))
@@ -47,7 +47,7 @@ My first encounter with SymPy happened while I was searching for the organizatio
          2
 an(x)*sec (x)
 ```
-Earlier, I used to solve the issues of SymPy just to kill my time. But as time passed on, I made it as my hobby and I enjoy doing it. Now I spend almost all my time to solve issues which are posted on the issue tracker of SymPy and I wish to continue it after GSoC too.
+Earlier, I used to solve the issues of SymPy just to kill my time. As I kept using this library to get habitual with the code base, it became my hobby to solve issues. Now I spend most of my time to solve issues which are posted on the issue tracker of SymPy and I wish to continue it after GSoC too.
 
 ## Patch Requirement
 
@@ -74,7 +74,7 @@ I would like to work on the implementation of the vector integration which is li
 >>> str(Integral(v, k).doit())
 'k**2/2*N.i + (-log(cos(k)))*N.j + (-k**3/3)*N.k'
 ```
-The motto of this proposal is to extend the present functionality of vector integration further, to vector integration over lines, surfaces and volumes. In year 2013, Prasoon Shukla worked on the topic vector calculus. In his [PR](https://github.com/sympy/sympy/pull/2208), we can clearly see that some work on integral calculus has been done, but not been completed. I would propose to start the work from basic and also implement some of the theorems in the vector integration.
+The motto of this proposal is to extend the present functionality of vector integration, to vector integration over lines, surfaces and volumes. In year 2013, Prasoon Shukla worked on the topic vector calculus. In his [PR](https://github.com/sympy/sympy/pull/2208), we can clearly see that some work on integral calculus has been done, but not completed. I would propose to start the work from basic and also implement some of the theorems in the vector integration.
 
 ## Motivation
 
