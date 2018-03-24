@@ -134,7 +134,7 @@
 
 **Name:** Adwait Baokar
 
-**College:** Medicaps University, Indore
+**College:** Medicaps Institute of Technology and Management
 
 **Email:** adwaitbaokar18@gmail.com
 
