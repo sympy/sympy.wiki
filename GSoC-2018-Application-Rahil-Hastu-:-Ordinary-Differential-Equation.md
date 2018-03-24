@@ -362,24 +362,25 @@ Output : NotImplementedError: solve: Cannot solve -x**2*exp(f(x)) + Derivative(f
             
 **Week 1 - Week 4 (May 14 - June 11)[Midterm Evaluation]**
 
-**Goal** : Implement the Separable Differential Equation
+**Goal** : Implement the Separable Differential Equation and 2 algorithms for Lie Groups 
 
 * I plan to implement the Algorithm required to determine the separability of a differential equation.
 * Implementation will correspond to a pull request.
+* After I’m done with separable differential equation, I’ll move on to implement the first 2  algorithm’s for Lie Groups 2nd order ODE.
+* The algorithm will correspond to a pull request.
 
             
 **Week 5 - Week 8 (June 15 - July 11)[Midterm Evaluation]**
             
 **Goal** : Implement the algorithms for Lie Groups 2nd Order ODE
 
-* Finish coding the 1st four algorithms, if possible all six of them will be implemented
+* Finish coding the rest of the algorithms, if possible all the remaining of them will be implemented
 * Each algorithm will correspond to a pull request.
 * Fix bugs if any.
-
         
 **Week 9 - Week 11 (July 16 - Aug 2)**
       
-**Goa** : Implement Integration techniques
+**Goal** : Implement Integration techniques
 
 
 * If all the algorithms have been implemented, I’ll move towards the implementation of the integration techniques as mentioned in the Implementation Section, else one more week may be needed to complete the implementation of the algorithms for finding infinitesimals.
