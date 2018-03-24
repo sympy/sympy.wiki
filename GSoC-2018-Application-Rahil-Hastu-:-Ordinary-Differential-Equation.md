@@ -379,7 +379,7 @@ Output : NotImplementedError: solve: Cannot solve -x**2*exp(f(x)) + Derivative(f
 * Fix bugs if any.
         
 **Week 9 - Week 11 (July 13 - Aug 2)**
-      Goal
+
 **Goal** : Implement Integration techniques
 
 
