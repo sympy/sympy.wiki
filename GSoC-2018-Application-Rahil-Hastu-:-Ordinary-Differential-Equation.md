@@ -370,7 +370,7 @@ Output : NotImplementedError: solve: Cannot solve -x**2*exp(f(x)) + Derivative(f
 * The algorithm will correspond to a pull request.
 
             
-**Week 5 - Week 8 (June 15 - July 11)[Midterm Evaluation]**
+**Week 5 - Week 8 (June 13 - July 11)[Midterm Evaluation]**
             
 **Goal** : Implement the algorithms for Lie Groups 2nd Order ODE
 
@@ -378,8 +378,8 @@ Output : NotImplementedError: solve: Cannot solve -x**2*exp(f(x)) + Derivative(f
 * Each algorithm will correspond to a pull request.
 * Fix bugs if any.
         
-**Week 9 - Week 11 (July 16 - Aug 2)**
-      
+**Week 9 - Week 11 (July 13 - Aug 2)**
+      Goal
 **Goal** : Implement Integration techniques
 
 
