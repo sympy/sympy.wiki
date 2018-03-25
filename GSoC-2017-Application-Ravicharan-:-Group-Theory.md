@@ -40,7 +40,7 @@ Additionally,  I have a good knowledge of Group Theory and Abstract Algebra. So,
 
 Here is a list of few projects that I’ve worked on in the past one year. A few other minor projects can be found in my Github repositories. 
 
-**Ad.ai:** _(Github Link - [Ad.ai](https://github.com/RavicharanN/Hack-In-The-North)) _
+**Ad.ai:** _(Github Link - [Ad.ai](https://github.com/RavicharanN/Hack-In-The-North))_
 
 asaf
 
