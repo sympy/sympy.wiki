@@ -141,3 +141,16 @@
 **GitHub Username:** [abaokar-07](https://github.com/abaokar-07)
 
 **Application:** [Implementation of Vector Integration](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Adwait-Baokar:-Implementation-of-Vector-Integration)
+
+# Improving Rule Based Integrator
+## Personal Info
+
+**Name** : Mayank Singh
+
+**College** : Jaypee Institute of Information Technology Sector 62, Noida, India 
+
+**Email** : mayank.singh081997@gmail.com
+
+**Github Username** : [code-monk08](https://github.com/code-monk08)
+
+**Application** : [Improving Rule Based Integrator](https://github.com/sympy/sympy/wiki/Improving-Rule-Based-Integrator)
