@@ -1,13 +1,11 @@
-#About Me 
+# About Me 
 ## Personal Info 
 
 **Name:** Ravicharan
 
 **University:** Indian Institute of Information Technology, Allahabad.
 
-**Email (personal):** [ravicharan.vsp@gmail.com](mailto:ravicharan.vsp@gmail.com)
-
-**Email (university):** [iwm2016004@iiita.ac.in](mailto:iwm2016004@iiita.ac.in)
+**Email:** [ravicharan.vsp@gmail.com](mailto:ravicharan.vsp@gmail.com)
 
 **Github Handle**: [RavicharanN](https://github.com/RavicharanN)
 
