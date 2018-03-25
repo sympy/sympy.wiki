@@ -65,14 +65,14 @@ I would be submitting more patches once the proposal is submitted as I would be 
 This project application mainly aims at improvising the Group Theory part of the combinatorics module. It is majorly divided into 3 phases : 
 
 * ****Phase1:**** 
-1. Aims in implementing an automaton for word reduction 
-2. Implementation of algorithms to compute and check the isomorphism between 2 groups. 
+&nbsp:&nbsp;&nbsp;1. Aims in implementing an automaton for word reduction 
+&nbsp:&nbsp;&nbsp;2. Implementation of algorithms to compute and check the isomorphism between 2 groups. 
 
 * *Phase2:* 
-1. Implementation of the modified Todd-Coxeter algorithm for subgroup presentation.
-2. Polycyclic presentation of finitely presented groups.
-3, Implementation of the power-conjugate presentation and the corresponding algorithms. 
+&nbsp:&nbsp;&nbsp;1. Implementation of the modified Todd-Coxeter algorithm for subgroup presentation.
+&nbsp:&nbsp;&nbsp;2. Polycyclic presentation of finitely presented groups.
+&nbsp:&nbsp;&nbsp;3. Implementation of the power-conjugate presentation and the corresponding algorithms. 
 
 * **Phase3:** 
-1. Rewriting systems for power-conjugate presentation
-2. Computing the quotient of groups 
+&nbsp:&nbsp;&nbsp;1. Rewriting systems for power-conjugate presentation
+&nbsp:&nbsp;&nbsp;2. Computing the quotient of groups 
