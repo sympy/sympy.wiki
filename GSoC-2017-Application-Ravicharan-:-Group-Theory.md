@@ -41,10 +41,10 @@ Additionally,  I have a good knowledge of Group Theory and Abstract Algebra. So,
 Here is a list of few projects that I’ve worked on in the past one year. A few other minor projects can be found in my Github repositories. 
 
 * **Ad.ai:** _(Github Link - [Ad.ai](https://github.com/RavicharanN/Hack-In-The-North))_
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An NPL integrated messenger bot which helps doctors predict the depression levels of a patient based on the conversation it has with the patient. Also, the bot collects the data from the user and predicts if the depression can is a recurrence or a non-recurrence depression using an existing dataset that was available online. Implemented as a part of a hackathon 
+&nbsp;&nbsp; An NPL integrated messenger bot which helps doctors predict the depression levels of a patient based on the conversation it has with the patient. Also, the bot collects the data from the user and predicts if the depression can is a recurrence or a non-recurrence depression using an existing dataset that was available online. Implemented as a part of a hackathon 
 
 * **StalkHub:** _(Github Link - [Stalkhub](https://github.com/GitHubCommunity-IIITAllahabad/ProfilePortal-Beta))_ 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A consolidated portal that keeps track of the information about the performance in programming platforms(like Codechef, Codeforces, SPOJ...etc) of all the members of an organization or a school. Major work on this has been done in the last summer.
+&nbsp;&nbsp; A consolidated portal that keeps track of the information about the performance in programming platforms(like Codechef, Codeforces, SPOJ...etc) of all the members of an organization or a school. Major work on this has been done in the last summer.
 
 * **Sensitive Data Trim:** _(Github Link - [SenstiveDataTrim](https://github.com/RavicharanN/Sensitive_DataLookup_and_Trim))_ 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An application that uses Luhn Algorithm and other generalized representations to detect the sensitive data like credit card numbers and account numbers and trims them off. This was made as a competition held on the Topcoder platform 
+&nbsp;&nbsp; An application that uses Luhn Algorithm and other generalized representations to detect the sensitive data like credit card numbers and account numbers and trims them off. This was made as a competition held on the Topcoder platform 
