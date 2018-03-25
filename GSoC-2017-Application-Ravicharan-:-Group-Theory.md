@@ -48,3 +48,12 @@ Here is a list of few projects that I’ve worked on in the past one year. A few
 
 * **Sensitive Data Trim:** _(Github Link - [SenstiveDataTrim](https://github.com/RavicharanN/Sensitive_DataLookup_and_Trim))_ 
 &nbsp;&nbsp; An application that uses Luhn Algorithm and other generalized representations to detect the sensitive data like credit card numbers and account numbers and trims them off. This was made as a competition held on the Topcoder platform 
+
+# Patch Requirement
+
+* [#14250](https://github.com/sympy/sympy/pull/14250) - Merged
+* [#13986](https://github.com/sympy/sympy/pull/13986) - Merged 
+* [#14369](https://github.com/sympy/sympy/pull/14369) - Open 
+* [#13963](https://github.com/sympy/sympy/pull/13963) - Duplicated
+
+I would be submitting more patches once the proposal is submitted as I would be free during first week of April.
