@@ -36,4 +36,11 @@ I work on MacOS (Sierra currently) with Visual Studio Code as my primary code ed
 
 Additionally,  I have a good knowledge of Group Theory and Abstract Algebra. So, there would be no problem in understanding the new parts of group theory if necessary. 
 
+### Previous Projects 
+
+Here is a list of few projects that I’ve worked on in the past one year. A few other minor projects can be found in my Github repositories. 
+
+1. Ad.ai: (Github Link - [Ad.ai](https://github.com/RavicharanN/Hack-In-The-North)) 
+
+asaf
 
