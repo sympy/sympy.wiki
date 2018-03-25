@@ -57,3 +57,22 @@ Here is a list of few projects that I’ve worked on in the past one year. A few
 * [#13963](https://github.com/sympy/sympy/pull/13963) - **Duplicated** - Docstring Fix. First PR
 
 I would be submitting more patches once the proposal is submitted as I would be free during the first week of April.
+
+# The project
+
+## Absract 
+
+This project application mainly aims in improvising the Group Theory part of the combinatorics module. It is majorly divided into 3 phases : 
+
+* Phase1: 
+1. Aims in implementing an automaton for word reduction 
+2. Implementation of algorithms to compute and check the isomorphism between 2 groups. 
+
+*Phase2:
+1. Implemenation of the modified Todd-Coxeter algorithm for subgroup presentation.
+2. Polycyclic presentation of finitely presented groups.
+3, Implementation of the power-conjugate presentation and the corresponding algorithms. 
+
+*Phase3: 
+1. Rewriting systems for power-conjugate presentation
+2. Computing the quotient of groups 
