@@ -19,3 +19,18 @@ I started off with practicing competitive style programming and then moved on to
 I’m familiar with multiple programming languages, but primarily, my proficiency is inclined towards Python and C++. 
 
 I work on MacOS (Sierra currently) with Visual Studio Code as my primary code editor. I was introduced to VS Code a few months ago and started using it ever since then because of its wide range of available plugins and customization flexibility.
+
+## Technical Background
+
+### Courses opted at university 
+
+* Theory of computation
+* Discrete Mathematics and Graph Theory
+* Mathematics - 1: _Univariate and multivariate calculus, Sequence and series, Calculus on Vector Fields_ 
+* Statistics and Probability
+* Data Structures and Algorithms 
+* Object Oriented Methodologies 
+* Advanced Linear Algebra 
+* Convex Optimisation _(Ongoing - Current semester)_
+* Design and Analysis of Algorithms _(Ongoing - Current Semester)_ 
+
