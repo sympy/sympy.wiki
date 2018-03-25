@@ -2,7 +2,7 @@
 ## General Details
 **Name:** Adwait Baokar <br>
 
-**University:** Medicaps University, Indore, India <br>
+**University:** Medicaps Institute of Technology and Management, Indore, India <br>
 
 **Program:** Bachelor of Engineering in Information Technology <br>
 
