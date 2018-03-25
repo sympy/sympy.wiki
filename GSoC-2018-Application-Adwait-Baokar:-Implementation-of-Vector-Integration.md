@@ -36,7 +36,7 @@ I currently code in windows 10, with spyder as my primarily used IDE. I also use
 ## Communication with SymPy
 
 My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that are highly complex in nature and at the same time relieves the users from delving into the complicated mathematics behind it. While familiarizing myself with the library, I observed that SymPy solved all the integration problems with ease. Also I observed same was the case with derivatives as well. I like this feature of SymPy a lot and from here onward, I started digging more deep into SymPy. 
-```py
+```
 >>> expr = 20/(x**2*(2/x-1)*(2-1/x)*(2+1/x))
 >>> integrate(expr, (x, 3, 4))
   8*log(2)   5*log(5/2)   2*log(7/2)
@@ -198,7 +198,7 @@ Here also, the actual formula is:
 When we simplify this formula, we get first formula for vector integral
 
 A separate class needs to be created which will be a container for all types of surface integrals. And a theorem in form of a method needs to be defined (divergence theorem), which will convert the given surface integral to volume integral. Following instance of output API can be considered:
-```py
+```
 >>> scalar_func = x + y + z
 >>> p = parametric_equation(2, (2*u + v, u - 2*v, u + 3*v), (u, 0, 1), (v, 0, 2))
 >>> surface_integrate(scalar_func, p)
@@ -381,6 +381,7 @@ I would like to fix this as it is a part of vector module and this project is ba
 # Timeline
 ## Community Bonding Period (23rd April - 14th May)
 * The goal of community bonding period will be to get acquainted with SymPy, my mentors and other students of the program. I will read more in detail on this topic and rectify any left out loopholes. I will discuss the proposed project with my mentors and will act further according to the advices
+* I will create a blog and start writing short summaries of conversations happening with the mentors and progress of the project every week
 * I will also try to get more knowledge on the coding conventions of SymPy, so that it will be easy for me to code my project.
 
 ## Week 1 and Week 2 (14th May - 27th May)
