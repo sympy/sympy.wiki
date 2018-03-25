@@ -14,15 +14,18 @@
 
 ## Personal Information
 
-I am Adwait Baokar, currently pursuing Bachelor of Engineering in Information Technology from Medicaps University, Indore, India. I used to like maths when I was in high school. As science got split in physics, chemistry and maths, I started to develop more liking towards maths. To me, the most intriguing stream of maths is calculus. We have alternate approaches to every problem most of the time and each one has its own pros and cons. So we have multiple options to approach any problem.
+I am Adwait Baokar, currently pursuing Bachelor of Engineering in Information Technology from Medicaps University, Indore, India. While I progressed through higher classes, I realized that I am more inclined towards maths than the other subjects present. This was because I used to practice a lot of problems on almost every topic to improve myself. In my perception, the most intriguing and interesting matter that mathematics has given us is calculus. Every problem possesses different approaches to solve it and we can choose according to our use.
 
 # Programming Background
 
 ## Experience
 
-When I entered in my second year, Python had became one of the hot favorite language for everyone. In almost every field, Python was introduced. It is the most used language for data science, machine learning and also artificial intelligence(R being the second priority after Python for a large number of users). So I decided to get myself acquainted with it and I took a course for the same on Udemy. Its easy syntax and less complex code always stimulates me to use this language over and over again. I know how to use libraries such as PyGame, tkinter, cx_freeze, etc. I have also made a small game where we have to dodge the obstacles by our car.<br>
+I commenced my programming phase about 2 years ago with C and C++, which are the two most basic languages one should study. I am very well known with the concepts of object oriented programming, thanks to C++. Python is one of the most powerful scripting language whose use is increasing day by day in many fields. I took a course for the same on Udemy. I have made a small scale game using PyGame, where we have to dodge obstacles by a car. 
 
-Last semester, I had to give a presentation on any programming language and I chose to give on Python as I was quite accustomed with the usage of Python. I made a small version of personal assistant that we use today in our computers and mobile phones. In this, I used multiple libraries such as speech_recognition(for speech to text), bs4(BeautifulSoup for web scraping), webbrowser(for handling actions of web browser), etc. I am also familiar with some of the web development languages such as HTML, CSS and VBScript which I learnt in high school under the subject web technology. Also, I am proficient with a couple of basic languages such as C and C++.<br>
+I am among the best coders of Python in my university, so my professor asked me to give a presentation on Python. For this, I created a basic personal assistant, just by using libraries of Python. such as speech_recognition(for speech to text), bs4(BeautifulSoup for web scraping), webbrowser(for handling actions of web browser), etc. As web development is also useful and might come handy, I have also learnt HTML, CSS and VBScript and I am quite familiar with these languages too.<br> Here are the links to both the scripts: 
+
+* [Game](https://drive.google.com/open?id=1P-ii508giprjyHI9YQq1D-ldKR3DXcnm)
+* [Personal Assistant](https://drive.google.com/open?id=1JAOekr4kJBbpoXb__yoEtC_MVXRbWmm3)
 
 ## Coding Platform
 
@@ -68,13 +71,23 @@ I have been contributing to SymPy from February this year, here are some of the 
 
 ## Outline
 I would like to work on the implementation of the vector integration which is listed on the [ideas page](https://github.com/sympy/sympy/wiki/GSoC-2018-Ideas#implementation-of-vector-integration). Vector Integration has a wide variety of applications in the field of physics, mathematics and engineering also. Current sympy.vector package supports basic integration of vectors, just like we integrate expressions, for example:
-```
+```py
 >>> N = CoordSys3D('N')
 >>> v = x*N.i + tan(x)*N.j - x**2*N.k
 >>> str(Integral(v, k).doit())
 'k**2/2*N.i + (-log(cos(k)))*N.j + (-k**3/3)*N.k'
 ```
-The motto of this proposal is to extend the present functionality of vector integration, to vector integration over lines, surfaces and volumes. In year 2013, Prasoon Shukla worked on the topic vector calculus. In his [PR](https://github.com/sympy/sympy/pull/2208), we can clearly see that some work on integral calculus has been done, but not completed. I would propose to start the work from basic and also implement some of the theorems in the vector integration.
+The motto of this proposal is to extend the present functionality of vector integration, to vector integration over lines, surfaces and volumes. In year 2013, Prasoon Shukla worked on the topic vector calculus. In his [PR](https://github.com/sympy/sympy/pull/2208), we can clearly see that some work on integral calculus has been done, but not completed. I would propose to start the work from basic(or adapt from the PR) and also implement some of the theorems in the vector integration.
+We can think to get the output as follows:
+```py
+>>> A = CoordSys3D('A')
+>>> p = parametric_equation(1, (t**2, 2*t, t), (t, 0, 2)) #More details in next section
+>>> vect = (R.y**2-R.z**2)*R.i + 2*R.y*R.z*R.j - R.x**2*R.k
+>>> line_integrate(vect, p)
+3.96666666666667
+```
+
+This is just an example on how we can calculate line integrals. Similarly, we will extend this for surface and volume integrals. We can have a vector of 2-D as well as of 3-D. We will be needing to generalize the algorithm to work for both cases.
 
 ## Motivation
 
@@ -114,7 +127,7 @@ is_harmonic(self):
         return False
 ```
 
-I will start by implementing parametric equations in 3-D (it is the most general form). We can also implement it for 2-D. We have to add a method to define a parametric equation in one and two variables for 3-D. For example, we can have a class for it which will contain both the types of equations.
+I will start by implementing parametric equations in 3-D (it is the most general form). We can also implement it for 2-D. We have to add a method to define a parametric equation in one and two variables for 3-D. For example, we can have a class for it which will contain both the types of equations. These parametric equations will represent a parametric region defined by the x,y and z components of the equation.
 ```py
 >>> p = parametric_equation(1, (t**2, t, sin(t)), (t, 0, 1))
 >>> p
@@ -139,30 +152,27 @@ Similarly, for a vector field F(r), line integral over a curve C is given as:
 ![line integral2](https://wikimedia.org/api/rest_v1/media/math/render/svg/60dfca576518d80a3559c78a9fbf6bfc2b7eecb3)
 
 I would like to migrate the line integral function that is present in the integrals module, to the vector module because in my opinion, it belongs to the vector module. Moreover, everything will be added in the vector module so this function should also be added to `vector.py`
-Line integral for a scalar field can be calculated as follows:
+The output can be:
 ```py
-# The user will input the scalar function
-scalar_func = f(x, y, z)
-# We have the parametric_equation for the curve, so we can
-# extract the x, y and z component from the equation by "args"
-# let them be x1, y1 and z1 in terms of parameter(say t)
-func = f(x1, y1, z1) #in terms of t
-dR = sqrt(diff(x1, t)**2 + diff(y1, t)**2 + diff(z1, t)**2)
-answer = integrate(func*dR, (t, lower_limit, upper_limit))
-```
+>>> scalar = x**2*z
+>>> e = parametric_equation(1, (cos(t), 2*t, sin(y)), (t, 0, pi))
+>>> line_integrate(scalar, e)
+    ___
+2*\/ 5
+-------
+   3
 
-Line integral of a vector field can be calculated as follows:
-```py
-# The user will input the vector field
-vector_field = u(x, y, z)*i + v(x, y, z)*j + w(x, y, z)*k
-# We have the parametric_equation for the curve
-# so we can extract the x, y and z component from the equation by "args"
-# let them be x1, y1 and z1 in terms of parameter(say t)
-dR = diff(x1, t)*i + diff(y1, t)*j + diff(z1, t)*k
-asnwer = vector_field.dot(dR)
-```
+>>> S = CoordSys3D('S')
+>>> vect = (S.x + S.x*S.y**2)*S.i + 2*(S.x**2*S.y - S.y**2*sin(S.y)*S.j)
+>>> line_integrate(vect).greens_theorem((x, 0, 1), (y, 1, 2), evaluate=False)
+surface_integrate(diff(2*(S.x**2*S.y - S.y**2*sin(S.y), S.x)) - diff((S.x + S.x*S.y**2), S.y))
 
-Now, we will have the 2 methods for this class, namely green's theorem and stokes theorem which will convert the given line integral to surface integral.
+>>> vect = 1/2*S.y**2*S.i + S.z*S.j + S.x*S.k
+>>> line_integrate(vect).stokes_theorem((x, 1, 3), (y, -1, 1), evaluate=False)
+surface_integrate(curl(vect)) # If vector is 2-D, green's theorem will be called
+
+# If evaluate is set to True, it will give the answer of surface integral with proper values
+```
 
 ### Surface Integrals
 In mathematics, a surface integral is a generalization of multiple integrals to integration over surfaces. It can be thought of as the double integral analog of the line integral. Given a surface, one may integrate over its scalar fields (that is, functions which return scalars as values), and vector fields (that is, functions which return vectors as values). Surface integrals have applications in physics, particularly with the theories of classical electromagnetism.
@@ -170,54 +180,41 @@ For a scalar function f over a surface parameterized by u and v, the surface int
 
 ![surface integral1](http://mathworld.wolfram.com/images/equations/SurfaceIntegral/Inline9.gif)
 
-where T_u and T_v are tangent vectors and '(T_u)x(T_v)' is the cross product.
+where T_u and T_v are tangent vectors and '(T_u)x(T_v)' is the cross product. The cross product of T_u and T_v is known as the surface element. Basically, the image shown above is the reduced form of the following formula:
+
+![surfint](https://wikimedia.org/api/rest_v1/media/math/render/svg/3acd63c9708b742c0b35910659a80d110060a0cd)
+
+When we simplify this formula, we get the first one.
 
 Similarly, For a vector function over a surface which is parameterized using u and v, the surface integral is given by: 
 
 ![surface integral2](http://mathworld.wolfram.com/images/equations/SurfaceIntegral/NumberedEquation2.gif)
 
-A separate class needs to be created which will be a container for all types of surface integrals. And a theorem in form of a method needs to be defined (divergence theorem), which will convert the given surface integral to volume integral. Surface integral for scalar field can be calculated as follows: 
-```py
-# The user will input scalar function, let it be scalar_func
-scalar_func = f(x, y, z)
-# We need to find a function in terms of u and v. We have the parametric equation
-# so we will find the x, y and z component(let these be x1, y1 and z1) respectively
-func = f(x1, y1, z1)
-# Since have the parametric equation in 2 parameters(say u and v), by effectively using args
-# we can separate the x, y and z components of equation.
-# Again, by using args, we will find 2 vectors, i.e, vector_u and vector_v
-# which will be having their x, y and z components(in terms of u and v respectively)
-# corresponding to the x, y and z components of parametric equations respectively.
-# For example, if we have the parametric equation 
-# as (2, ((2*u + v), (u - 2*v) , (u + 3*v)), (u, 0, 1), (v, 0, 1)), then
-vector_u = 2*i + j + k
-vector_v = i - 2*j + 3*k
-vec = vector_u.cross(vector_v)
-mag = vec.magnitude()
-answer = integrate(func*mag, (u, lower_u, upper_u), (v, lower_v, upper_v))
-```
+Here also, the actual formula is:
 
-Now to calculate surface integral for vector field, a pseudo code is given as follows:
-```py
-# The user will input vector field, let it be vector_field
-vector_field = u(x, y, z)*i + v(x, y, z)*j + w(x, y, z)*k
-# We need to find a vector in terms of u and v. We have the parametric equation
-# so we will find the x, y and z component(let these be x1, y1 and z1) respectively
-vec = u(x1, y1, z1)*i + v(x1, y1, z1)*j + w(x1, y1, z1)*k
-# As have the parametric equation in 2 parameters(say u and v), by effectively using args
-# we can separate the x, y and z components of equation.
-# Again, by using args, we will find 2 vectors, i.e, vector_u and vector_v
-# which will be having their x, y and z components(in terms of u and v respectively)
-# corresponding to the x, y and z components of parametric equations respectively.
-# For example, if we have the parametric equation 
-# as (2, ((u + 2*v), (u + v) , (7*u - 3*v)), (u, 0, 1), (v, 0, 1)), then
-vector_u = i + j + 7*k
-vector_v = 2*i + j - 3*k
-vec1 = vector_u.cross(vector_v)
-answer = integrate(vectoe_field.dot(vec1), (u, lower_u, upper_u), (v, lower_v, upper_v))
-```
+![surfint](https://wikimedia.org/api/rest_v1/media/math/render/svg/28ec1cdacc27aec5013ddf3fcf09fa50f7442367)
 
-For surface integrals, we will have the one method, namely divergence theorem which will convert the given surface integral to volume integral.
+When we simplify this formula, we get first formula for vector integral
+
+A separate class needs to be created which will be a container for all types of surface integrals. And a theorem in form of a method needs to be defined (divergence theorem), which will convert the given surface integral to volume integral. Following instance of output API can be considered:
+```py
+>>> scalar_func = x + y + z
+>>> p = parametric_equation(2, (2*u + v, u - 2*v, u + 3*v), (u, 0, 1), (v, 0, 2))
+>>> surface_integrate(scalar_func, p)
+     ___
+40*\/ 3
+
+>>> A = CoordSys3D('A')
+>>> vect = A.z*A.i + A.x*A.j + (A.y + A.z)*A.j
+>>> p = parametric_equation(2, (u*v, u - v, 2*u + v), (u, 0, 1), (v, 0, 1))
+surface_integrate(vect, p)
+
+>>> vect = A.x**2*A.i + A.x*A.y*A.j + A.x**3*A.y**3*A.k
+>>> surface_integrate(vect).divergence_theorem((x, 0, 1), (y, 0, 1), (z, 0, 1), evaluate=False)
+volume_integrate(divergence(vect)) # If vector is 2-D, green's theorem will be called
+
+# If evaluate is set to true, it will give the answer of the volume_integrate with proper limits.
+```
 
 ### Volume Integral
 In mathematics particularly in multivariable calculus, a volume integral refers to an integral over a 3-dimensional domain, that is, it is a special case of multiple integrals. Volume integrals are especially important in physics for many applications, for example, to calculate flux densities. The volume integral can be calculated as follows:
@@ -225,24 +222,50 @@ In mathematics particularly in multivariable calculus, a volume integral refers 
 ![volume integral](https://wikimedia.org/api/rest_v1/media/math/render/svg/216fa862de767818d4e5ace2438013c7c4d00c87)
 
 Here, if f(x, y, z) is a scalar function, then it will be volume integral of a scalar field. And if instead of f(x, y, z), we have u(x, y, z).i + v(x, y, z).j + w(x, y, z).k, then it will be volume integral of a vector field. Here also, we will be required to create a separate class which will hold all the common methods.
-Also, there is compulsion or we can say, there is no need of parametric equation as volume integral is just a modified form of triple integral.
+**Note:** One obvious difference though is that the element of volume is a scalar.
+Also, there is compulsion or we can say, there is no need of parametric equation as volume integral is just a modified form of triple integral. This will be on an easier side implement as no special logic is required to find volume integral.
+We can think of the following API for the output
 
-Pseudo Code to find volume integral of scalar field over a volume with given limits:
 ```py
-# We will have the user to input a scalar function
-scalar_func = f(x, y, z)
-answer = integrate(f(x, y, z), (x, lower_x, upper_x), (y, lower_y, upper_y), (z, lower_z, upper_z))
+>>> scalar_func = 2*x*y + 4*x*z
+>>> integrate(scalar_func, (x, 0, 1), (y, 0, 1), (z, 0, 1))
+1.50000000000000
 ```
 
-Pseudo Code to find volume integral of a vector field over a volume with given limits:
+For the case of vector fields, we can treat each component separately. Therefore, we can think of two ways to calculate the volume integral with given limits:
+* Case-1
+
 ```py
 # We will have vector field as an input
 vec_field = u(x, y, z)*i + v(x, y, z)*j + w(x, y, z)*k
 answer = integrate(vec_field, (x, lower_x, upper_x), (y, lower_y, upper_y), (z, lower_z, upper_z))
-# In this case, the answer will be a vector
 ```
-Here, we have to define the u(x, y, z), v(x, y, z) and w(x, y, z) as we do conventionally instead of `CoordSys3D.x`, `CoordSys3D.y` and `CoordSys3D.z`. Because it is a special case of triple integral, so only defining a `CoordSys3D` will be enough. We dont have to apply any operations related to vectors, we just have to carry out basic triple integral.
 
+*Case-2
+
+```py
+# We will have vector field as an input
+vec_field = u(x, y, z)*i + v(x, y, z)*j + w(x, y, z)*k
+answer = integrate(u(x, y, z), (x, lower_x, upper_x), (y, lower_y, upper_y), (z, lower_z, upper_z))
+       + integrate(v(x, y, z), (x, lower_x, upper_x), (y, lower_y, upper_y), (z, lower_z, upper_z))
+       + integrate(w(x, y, z), (x, lower_x, upper_x), (y, lower_y, upper_y), (z, lower_z, upper_z))
+```
+
+Both cases will output same answer. In second case, we have treated each component of out vector field separately. I would like to discuss it with my mentor as to which way we should proceed considering various dimensions which can affect the output.
+
+An example output API for volume integral can be:
+
+```py
+>>> scalar_func = 2*x*y + 4*x*z
+>>> volume_integrate(scalar_func, (x, 0, 1), (y, 0, 1), (z, 0, 1))
+1.50000000000000
+>>> R = CoordSys3D('R')
+>>> vect = R.x*R.i + R.y**2*R.j + R.z*R.k
+>>> volume_integrate(vect, (x, 0, 1), (y, 0, 1), (z, 0, 1))
+2.66666666666667*R.j
+```
+
+### Additional Information 
 There is one thing I would like to fix. Although it is not related to integrals, but since I am working with the module vector, I want to fix this in the duration of the project. 
 Someone on the chat rooms posted this error, here goes:
 ```py
