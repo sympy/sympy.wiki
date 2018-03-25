@@ -34,3 +34,6 @@ I work on MacOS (Sierra currently) with Visual Studio Code as my primary code ed
 * Convex Optimisation _(Ongoing - Current semester)_
 * Design and Analysis of Algorithms _(Ongoing - Current Semester)_ 
 
+Additionally,  I have a good knowledge of Group Theory and Abstract Algebra. So, there would be no problem in understanding the new parts of group theory if necessary. 
+
+
