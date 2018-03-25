@@ -51,9 +51,9 @@ Here is a list of few projects that I’ve worked on in the past one year. A few
 
 # Patch Requirement
 
-* [#14250](https://github.com/sympy/sympy/pull/14250) - Merged
-* [#13986](https://github.com/sympy/sympy/pull/13986) - Merged 
-* [#14369](https://github.com/sympy/sympy/pull/14369) - Open 
-* [#13963](https://github.com/sympy/sympy/pull/13963) - Duplicated
+* [#14250](https://github.com/sympy/sympy/pull/14250) - Merged - Add sampling for Gamma inverse Disribution
+* [#13986](https://github.com/sympy/sympy/pull/13986) - Merged - Add functionality for imfinity norm of matrices
+* [#14369](https://github.com/sympy/sympy/pull/14369) - Open - Add support for Quantity(name, dim, scale_factor, abbrev)
+* [#13963](https://github.com/sympy/sympy/pull/13963) - Duplicated - Docstring Fix. First PR
 
-I would be submitting more patches once the proposal is submitted as I would be free during first week of April.
+I would be submitting more patches once the proposal is submitted as I would be free during the first week of April.
