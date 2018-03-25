@@ -42,5 +42,5 @@ Here is a list of few projects that I’ve worked on in the past one year. A few
 
 **Ad.ai:** _(Github Link - [Ad.ai](https://github.com/RavicharanN/Hack-In-The-North))_
 
-asaf
+&nbsp An NPL integrated messenger bot which helps doctors predict the depression levels of a patient based on the conversation it has with the patient. Also, the bot collects the data from the user and predicts if the depression can is a recurrence or a non-recurrence depression using an existing dataset that was available online. Implemented as a part of a hackathon 
 
