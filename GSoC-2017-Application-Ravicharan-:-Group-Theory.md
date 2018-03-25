@@ -68,7 +68,7 @@ This project application mainly aims at improvising the Group Theory part of the
 1. Aims in implementing an automaton for word reduction 
 2. Implementation of algorithms to compute and check the isomorphism between 2 groups. 
 
-*** *Phase2:* Implementation of the modified Todd-Coxeter algorithm for subgroup presentation.
+* *Phase2:* Implementation of the modified Todd-Coxeter algorithm for subgroup presentation.
 2. Polycyclic presentation of finitely presented groups.
 3, Implementation of the power-conjugate presentation and the corresponding algorithms. 
 
