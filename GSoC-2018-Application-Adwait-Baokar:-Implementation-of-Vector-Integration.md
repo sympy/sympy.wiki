@@ -14,29 +14,29 @@
 
 ## Personal Information
 
-I am Adwait Baokar, currently pursuing Bachelor of Engineering in Information Technology from Medicaps University, Indore, India. While I progressed through higher classes, I realized that I am more inclined towards maths than the other subjects present. This was because I used to practice a lot of problems on almost every topic to improve myself. In my perception, the most intriguing and interesting matter that mathematics has given us is calculus. Every problem possesses different approaches to solve it and we can choose according to our use.
+I am Adwait Baokar, currently pursuing Bachelor of Engineering in Information Technology from Medicaps University, Indore, India. While I progressed through higher classes, I realized that I am more inclined towards maths than the other subjects present. I used to practice a lot of problems on almost every topic to improve myself. In my perception, the most intriguing and interesting matter that mathematics has given us is calculus. Most problems could by solved using different approaches and every approach has a beauty of its own.
 
 # Programming Background
 
 ## Experience
 
-I commenced my programming phase about 2 years ago with C and C++, which are the two most basic languages one should study. I am very well known with the concepts of object oriented programming, thanks to C++. Python is one of the most powerful scripting language whose use is increasing day by day in many fields. I took a course for the same on Udemy. I have made a small scale game using PyGame, where we have to dodge obstacles by a car. 
+I commenced my programming phase about 2 years ago with C and C++, which are the two most basic languages. I very well know the concepts of object oriented programming, thanks to C++. Python is one of the most powerful scripting language whose use is increasing day by day in many fields. I took a course for the same on Udemy. I have made a small scale game using PyGame, where we have to dodge obstacles by a car. 
 
-I am among the best coders of Python in my university, so my professor asked me to give a presentation on Python. For this, I created a basic personal assistant, just by using libraries of Python. such as speech_recognition(for speech to text), bs4(BeautifulSoup for web scraping), webbrowser(for handling actions of web browser), etc. As web development is also useful and might come handy, I have also learnt HTML, CSS and VBScript and I am quite familiar with these languages too.<br> Here are the links to both the scripts: 
+Due to my coding capabilities my professor asked me to give a presentation on Python in a seminar in my institute. For this, I created a basic personal assistant using libraries such as speech_recognition(for speech to text), bs4(BeautifulSoup for web scraping), webbrowser(for handling actions of web browser), etc. While exploring the world of programming, I also realized that web development and might come handy in some of my projects, hence, I have also learnt HTML, CSS and VBScript.<br> Here are the links to both the scripts: 
 
 * [Game](https://drive.google.com/open?id=1P-ii508giprjyHI9YQq1D-ldKR3DXcnm)
 * [Personal Assistant](https://drive.google.com/open?id=1JAOekr4kJBbpoXb__yoEtC_MVXRbWmm3)
 
 ## Coding Platform
 
-I currently code in windows 10, with spyder as my primarily used IDE. I also use Atom for changes related to issues and sometimes I also use Python IDLE. Since Ubuntu and Linux are used majorly, I can switch to it if the mentor suggests. I've started using git software only 3 months ago but I am quite comfortable with it now.
+I currently code in windows 10, with spyder as my primarily used IDE. I also use Atom for changes related to issues and sometimes I also use Python IDLE. Also, I have a fair amount of working experience with Ubuntu and Linux and as these platforms are majorly used, I can switch to them with ease if required. I've started using git software only 3 months ago but I am quite comfortable with it now.
 
 # Contributions to Sympy
 
 ## Communication with SymPy
 
-My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that can be complex even up to a great extent saving the users from the gruesome mathematics behind problems. As I was working around with SymPy, trying to get myself familiar with the library, I tried some problems of integration at first. SymPy solved almost all integrals which I intended to calculate, same was the case with derivatives. I like this feature and from here onward, I started digging more deep into SymPy. 
-```
+My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that are highly complex in nature and at the same time relieves the users from delving into the complicated mathematics behind it. While familiarizing myself with the library, I observed that SymPy solved all the integration problems with ease. Also I observed same was the case with derivatives as well. I like this feature of SymPy a lot and from here onward, I started digging more deep into SymPy. 
+```py
 >>> expr = 20/(x**2*(2/x-1)*(2-1/x)*(2+1/x))
 >>> integrate(expr, (x, 3, 4))
   8*log(2)   5*log(5/2)   2*log(7/2)
@@ -50,7 +50,7 @@ My first encounter with SymPy happened while I was searching for the organizatio
          2
 an(x)*sec (x)
 ```
-Earlier, I used to solve the issues of SymPy just to kill my time. As I kept using this library to get habitual with the code base, it became my hobby to solve issues. Now I spend most of my time to solve issues which are posted on the issue tracker of SymPy and I wish to continue it after GSoC too.
+Earlier, I used to solve the issues of SymPy just to kill my time and as I kept using this library to get habitual with the code base, it became my hobby to solve SymPy issues. Now I spend most of my time to solve issues which are posted on the issue tracker of SymPy and I wish to continue it after GSoC as well.
 
 ## Patch Requirement
 
@@ -153,7 +153,7 @@ Similarly, for a vector field F(r), line integral over a curve C is given as:
 
 I would like to migrate the line integral function that is present in the integrals module, to the vector module because in my opinion, it belongs to the vector module. Moreover, everything will be added in the vector module so this function should also be added to `vector.py`
 The output can be:
-```py
+```
 >>> scalar = x**2*z
 >>> e = parametric_equation(1, (cos(t), 2*t, sin(y)), (t, 0, pi))
 >>> line_integrate(scalar, e)
@@ -171,8 +171,9 @@ surface_integrate(diff(2*(S.x**2*S.y - S.y**2*sin(S.y), S.x)) - diff((S.x + S.x*
 >>> line_integrate(vect).stokes_theorem((x, 1, 3), (y, -1, 1), evaluate=False)
 surface_integrate(curl(vect)) # If vector is 2-D, green's theorem will be called
 
-# If evaluate is set to True, it will give the answer of surface integral with proper values
+# If evaluate is set to True, it will give the answer of surface integral with proper limit values
 ```
+**Note**: I have some ideas about the output structure of stokes and green's theorem and would like to discuss with the mentors before finalizing one
 
 ### Surface Integrals
 In mathematics, a surface integral is a generalization of multiple integrals to integration over surfaces. It can be thought of as the double integral analog of the line integral. Given a surface, one may integrate over its scalar fields (that is, functions which return scalars as values), and vector fields (that is, functions which return vectors as values). Surface integrals have applications in physics, particularly with the theories of classical electromagnetism.
@@ -215,6 +216,7 @@ volume_integrate(divergence(vect)) # If vector is 2-D, green's theorem will be c
 
 # If evaluate is set to true, it will give the answer of the volume_integrate with proper limits.
 ```
+**Note:** I have some ideas about the output structure of divergence theorem and would like to discuss with the mentors before finalizing one.
 
 ### Volume Integral
 In mathematics particularly in multivariable calculus, a volume integral refers to an integral over a 3-dimensional domain, that is, it is a special case of multiple integrals. Volume integrals are especially important in physics for many applications, for example, to calculate flux densities. The volume integral can be calculated as follows:
@@ -390,7 +392,7 @@ My semester exams are from 10th May - 28th May. So this period will be for some 
 ## Week 3 and Week 4 (28th May - 10th June)
 * This week will start with implementation of base class `VectorIntegral`
 * Write tests for `vector Integral`
-* Start with the implementation of base class `LineIntegral`. Also, add the logic to find line integral for scalar fields.
+* Start with the implementation of base class `LineIntegral`. Also, start working with line integral for scalar fields.
 
 ## Evaluation Period (11th June - 15th June)
 
@@ -401,8 +403,8 @@ My semester exams are from 10th May - 28th May. So this period will be for some 
 
 ## Week 7 and Week 8 (25th June - 8th July)
 * Base class for `SurfaceIntegral`
-* Logic to find `SurfaceIntegral` for scalar fields
-* Logic to find `Surface Integral` for vector fields and start by adding method `divergence theorem`
+* Implement `SurfaceIntegral` for scalar fields
+* Start with the functioning of `Surface Integral` for vector fields and start by adding method `divergence theorem`
 
 ## Evaluation Period (9th July - 13th July)
 
@@ -416,7 +418,7 @@ My semester exams are from 10th May - 28th May. So this period will be for some 
 * Start with the documentation and addition of examples.
 * Reviewing and cleaning up of code.
 
-**Note:** I have my semester exams from 10th May to 28th May. So work in that period would be lessened. I have mentioned the work that will be done in that duration. Otherwise I have no other engagements except GSoC, so all my time will be devoted towards completion of my project. I will be able to provide 45 hours in a week and 40 hours on an average. If in case of urgency, I am forced to take any leave, I will inform the mentor about the leave and will compensate the incomplete work.
+**Note:** I have my semester exams from 10th May to 28th May. So work in that period would be lessened. I have mentioned the tasks to be completed within this duration in the above section. Otherwise I have no other engagements except GSoC, so I will devote most of my time towards completion of my project. I will be able to provide 45 hours in a week and 40 hours on an average. If I am forced to take any leave in case of urgency, I will inform the mentor about the leave and will compensate the incomplete work.
 After the completion of project, I will fix the leftover bugs(if any). I have enjoyed working with SymPy in these past 3 months, so I plan to continue working with SymPy, fixing issues, reviewing PR's and helping out new comers who wish to contribute to the community.
 
 # References
@@ -428,5 +430,5 @@ After the completion of project, I will fix the leftover bugs(if any). I have en
 * [Surface Integral](https://en.wikipedia.org/wiki/Surface_integral)
 * [Volume Integral](https://en.wikipedia.org/wiki/Volume_integral)
 * CALCULUS, Third Edition by Monty J. Strauss, Gerald L. Bradley and Karl J. Smith
-* [Vector Analysis](https://ia600201.us.archive.org/34/items/117714283/117714283.pdf)
 * [Prasoon Shukla's PR](https://github.com/sympy/sympy/pull/2208)
+* [Vectors](http://www.robots.ox.ac.uk/~sjrob/Teaching/Vectors/slides4.pdf)
