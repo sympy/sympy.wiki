@@ -9,3 +9,13 @@
 | **Github gandle**  | [RavicharanN](https://github.com/RavicharanN)  |
 | **Blog** | [https://ravicharann.github.io/blog](https://ravicharann.github.io/blog) |
 | **Time zone**  |  IST (UTC +5:30) |
+
+## Personal Background 
+
+I am a sophomore at Indian Institute of Information Technology, Allahabad pursuing ‘Information Technology’. I was introduced to programming in the freshman year of my college and my clean interest in math from the childhood helped me get acquainted with programming easily. I’ve been programming for 2 years now.
+
+I started off with practicing competitive style programming and then moved on towards developing mini projects of my own which helped me get hands on multiple programming languages other than C and C++.
+
+I’m familiar with multiple programming languages, but primarily, my proficiency is inclined towards Python and C++. 
+
+I work on MacOS (Sierra currently) with Visual Studio Code as my primary code editor. I was introduced to VS Code a few months ago and started using it ever since then because of its wide range of available plugins and customization flexibility.
