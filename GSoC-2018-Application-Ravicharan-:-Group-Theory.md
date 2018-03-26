@@ -186,3 +186,12 @@ GAP implements a method called `EpimorphismNilpotentQuotient( FpGrp, n )` which 
 
 As mentioned previously, a buffer period is given just as a contingency if we decide not to implement the `IdGroup` method and the  `SmallGroups` class. This period will be a half a week before the Phase-1 evaluation. I noticed that the group theory part of the combinatorics module lacks proper documentation in specific areas. This can be improved during this period. Also, the corresponding docstrings with the implementation examples can be provided for all the classes and methods included. 
 
+## Proposed Timeline 
+
+Here is the tentative timeline that goes in line with the plan of my implementation. 
+
+### Community Bonding Period: April 23rd - May 14th
+
+**Goal:** Interact with the community. Look into the raw implementation of a few methods that GAP implements.
+
+* I will be having the end semester examinations between April 27th and May 8th. However, I can guarantee that I can stay active on the Gitter channel and interact with my mentor. 
