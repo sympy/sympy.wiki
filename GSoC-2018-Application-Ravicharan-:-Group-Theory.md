@@ -248,17 +248,28 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * Implement an `is_polycyclic` method to check if the given group is polycyclic. 
 * Implement other elementary methods like `RelativeOrder`, `isPrimeOrder`...etc
 * Test the code using GAP. Update the blog.
-* Submit the project for phase 2 evaluation.
+
 
 ### Week 8: July 3rd - July 11th 
 
-**Goal:** Rewriting systems using power conjugate presentation. 
+**Goal:** Implement power conjugate presentation. 
 
 * Implement other elementary methods of Pc-Groups as in the GAP library. 
 * Implement methods for computing the power conjugate presentations. 
 * Implement the collection algorithm to solve the word problem. 
 * Test the code using GAP. Update the blog. 
+* Submit the project for phase 2 evaluation.
 
 ### Phase 3
 
+
 ***
+
+### Week 9: July 12th - July 19th
+
+**Goal:** Rewriting system for polycyclic groups 
+
+* Use pc-presentations for rewriting system.
+* Implement a method `is_confluent` to check if the given presentation is consistent.
+* Test the code using GAP. Update the blog. 
+
