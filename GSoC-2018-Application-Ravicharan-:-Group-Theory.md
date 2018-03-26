@@ -126,5 +126,9 @@ An attempt has been made to implement this method in the 2016’s GSoC project b
 ### Polycyclic presentation of finitely generated groups:
 
 Implement a _Polycyclic group_ - `PcGroup` class. A few methods of the pc-groups require similar implementation as that of the FpGroups, so,  _PcGroup_ can be implemented as a child of the `FpGroup` such that it will inherit the methods required. 
+
 Additionally, algorithms for a few methods like computing the polycyclic generating sequence of a polycyclic group require the given group to be an _FpGroup_. So it would be better to implement the `PcGroup` such that it inherits the properties of the `FpGroup` class
 
+Implement a method `compute_pcgs`  to compute the polycyclic generating sequence of a given group. The method returns a sequence of symbols which serve as the generating sequence for the polycyclic group. An additional method `is_polycyclic` will be implemented to check if the Group passed into the `compute_pcgs` method is a polycyclic group. The `compute_pcgs` method will throw an error if the group that is sent as an argument into the method is not polycyclic. 
+
+The `compute_pcgs` method requires an implementation of the polycyclic quotient method, mentioned in [this](http://www.icm.tu-bs.de/~beick/publ/ipcq.ps) paper,  to compute the quotients, as per the definition of the polycyclic sequences. Additionally a method `IsPcgs` can be implemented to check if the given series generate a polycyclic group.
