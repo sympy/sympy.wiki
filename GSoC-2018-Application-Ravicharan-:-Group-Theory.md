@@ -197,6 +197,11 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * I will be having the end semester examinations between April 27th and May 8th. However, I can guarantee that I can stay active on the Gitter channel and interact with my mentor. 
 * Setup a blog to post the work done during GSoC period from time to time. 
 
+### Phase-1 
+
+***
+
+
 ### Week 1: May 14th - May 20th 
 
 **Goal:** Implement the automaton for word reduction. 
@@ -213,5 +218,14 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * Integrate this method into the Sympy engine. 
 * Finish up the work, test the code and update the blog. 
 
-### Week 3: May29th - 
+### Week 3 & 4: May 29th - June 11th
 
+**Goal:** Complete the whole of Isomorphism between two groups section 
+
+* Implement the random isomorphism test. 
+* Try integrating the `SmallGroups` catalog of GAP into Sympy.Implement the contingency work mentioned in the Buffer Period section. 
+* Test the code using GAP. Update the blog.
+* Submit the current status of the project for phase-1 evaluation.
+
+
+ 
