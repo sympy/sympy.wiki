@@ -154,3 +154,16 @@
 **Github Username** : [code-monk08](https://github.com/code-monk08)
 
 **Application** : [Improving Rule Based Integrator](https://github.com/sympy/sympy/wiki/Improving-Rule-Based-Integrator)
+
+# Improving Ordinary Differential Equations solver
+## Personal Info
+
+**Name** : Vishal Kumar Gupta
+
+**College** : Indian Institute of Technology (IIT) Kharagpur, India
+
+**Email** : vishalg2235@gmail.com
+
+**Github Username** : [vishalg2235](https://github.com/vishalg2235)
+
+**Application** : [Improving Ordinary Differential Equations solver](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-of-Vishal-Kumar-Gupta-:-Improving-Ordinary-Differential-Equations-solver)
