@@ -227,5 +227,11 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * Test the code using GAP. Update the blog.
 * Submit the current status of the project for phase-1 evaluation.
 
+### Phase 2 
+
+***
 
  
+### Week 5: June 12th - June 19th
+
+**Goal:**
