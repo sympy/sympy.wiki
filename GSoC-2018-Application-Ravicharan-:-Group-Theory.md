@@ -265,7 +265,7 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 
 ***
 
-### Week 9: July 12th - July 19th
+### Week 9: July 12th - July 18th
 
 **Goal:** Rewriting system for polycyclic groups 
 
@@ -273,3 +273,42 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * Implement a method `is_confluent` to check if the given presentation is consistent.
 * Test the code using GAP. Update the blog. 
 
+### Week 10 & 11: July 19th - July 31st
+
+**Goal:** Implementation of Quotient groups 
+
+* Implement the quotient methods using the corresponding algorithms.
+* Implement the `MaximalAbelianQuotient(free_group)` method for the computation of the abelian quotient.
+* Implement the epimorphism group method `Epimorphism(fpGrp, p-group, class=None)`. 
+* Finish up implementing the other quotient methods using the algorithms mentioned. 
+* Test the code. Update the blog.
+
+### Final Week 
+
+* Complete the unfinished work, if any.
+* Tidy up the code quality and documentation of the code implemented during the GSoC period. 
+* Submit the code for final evaluation. 
+
+A PR will be sent every week with the corresponding implementation of that week's plan along with the unit tests.
+
+## Commitment to the project 
+
+I would be having my end semester examination during the community bonding period. I will have the time to interact with the community and my mentor. 
+
+My summer break will start by the time the community bonding period ends and I can devote my complete to the project during my holidays. I can work for 7-8 hours during the weekdays and 3-4 hours during the weekends. As a whole, I can spend 40-50 hours in a week.
+
+## Post GSoc 
+
+* Continue contributing to the community. 
+* Try improving the other sub-modules of the library. 
+* Review a few patches from time to time. 
+
+## References 
+
+* [1] Derek F.Holt, Bettina Fick, Eamonn A.O'Brian. Handbook of Computational Group Theory. 
+* [2] [GAP reference manual](https://www.gap-system.org/Doc/manuals.html)
+* [3] [Groupprops subwiki for rewriting systems](https://groupprops.subwiki.org/wiki/Rewriting_system_for_a_group)
+* [4] [Paper on Polycyclic Quotient Algorithm](https://www.biu.ac.il/os_site/documentation/gap4r1/ref/CHAP040.htm)
+* [5] [Valeriia Gladkova's GSoC'17 report](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory)
+* [6] [Valeriia Gladkova's GSoC'17 proposal](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Valeriia-Gladkova:-Group-Theory)
+* [7] [Gaurav Dhingra's proposal](https://github.com/sympy/sympy/wiki/GSoC-2016-Application-Gaurav-Dhingra:-Group-Theory)
