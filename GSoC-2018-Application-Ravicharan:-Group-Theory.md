@@ -293,7 +293,7 @@ A PR will be sent every week with the corresponding implementation of that week'
 
 ## Commitment to the project 
 
-I would be having my end semester examination during the community bonding period. I will have the time to interact with the community and my mentor. 
+I would be having my end semester examination during the community bonding period. However, I will have the time to interact with the community and my mentor. 
 
 My summer break will start by the time the community bonding period ends and I can devote my complete to the project during my holidays. I can work for 7-8 hours during the weekdays and 3-4 hours during the weekends. As a whole, I can spend 40-50 hours in a week.
 
