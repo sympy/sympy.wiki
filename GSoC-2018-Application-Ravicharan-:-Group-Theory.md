@@ -160,3 +160,8 @@ By Theorem 8.8 in the Handbook, every polycyclic sequence can represent a unique
 
 Implement a method `pc-presentation`, power conjugate presentation,  that takes in a polycyclic group and a set of exponents as values and returns a  4-tuple which contains the polycyclic presentation, polycyclic sequence, relative orders and the setOfExponents. 
 Implement the collection algorithm. This algorithm provides an efficient way to solve the word problem. The central idea is to eliminate all the minimal uncollected subwords by applying the polycyclic relations, the final word that we get once the algorithm terminates will be collected word. A detailed implementation has been mentioned in the section 8.1.3 of the Handbook.
+
+### Rewriting systems for polycyclic groups: 
+
+Rewriting systems has already been implemented but it was not specific to the polycyclic groups. A method `is_consistent` shall be implemented to check if the given power-conjugate presentation is consistent. Checking the consistency of a power-conjugate presentation is a special case of confluence testing in the Knuth-Bendix completion process. The implementation is mentioned in detail in section 12.4 of the handbook.
+
