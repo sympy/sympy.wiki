@@ -239,11 +239,26 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * Implement the modified Todd-Coxeter algorithm for subgroup representation.   
 * Test the code using GAP, Update the blog.
 
-### Week 6 and 7: June 20 - July 3rd 
+### Week 6 and 7: June 20 - July 4th 
 
 **Goal:** Polycyclic presentation of finite group and related algorithms 
 
 * Implement a `PcGroup` class as a child of the `FpGroup` class.
 * Implement methods to compute the polycyclic generating sequence for a given group. 
 * Implement an `is_polycyclic` method to check if the given group is polycyclic. 
-* 
+* Implement other elementary methods like `RelativeOrder`, `isPrimeOrder`...etc
+* Test the code using GAP. Update the blog.
+* Submit the project for phase 2 evaluation.
+
+### Week 8: July 3rd - July 11th 
+
+**Goal:** Rewriting systems using power conjugate presentation. 
+
+* Implement other elementary methods of Pc-Groups as in the GAP library. 
+* Implement methods for computing the power conjugate presentations. 
+* Implement the collection algorithm to solve the word problem. 
+* Test the code using GAP. Update the blog. 
+
+### Phase 3
+
+***
