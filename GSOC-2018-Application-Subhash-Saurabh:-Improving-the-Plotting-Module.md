@@ -118,7 +118,7 @@ My end-sem exams will get over on 5th May and my college will reopen on 24 July.
 #### Week 1 & 2 (14 May - 27 May)
 * In these first two week I will add mayavi as a backend for plotting module.
 * All the existing 3dplots will be plotted by mayavi. 
-#### Week 3 & 4 (21 May - 10 June)
+#### Week 3 & 4 (28 May - 10 June)
 * In these two week I will add bokeh as a backend for plotting module.
 * All the existing 2dplots will be plotted by bokeh.
 #### Week 5 (11 June - 17 June)
@@ -127,7 +127,7 @@ My end-sem exams will get over on 5th May and my college will reopen on 24 July.
 #### Week 6 & 7 (18 June - 1 July)
 * In these two weeks 2D and 3D density plots and vector plots will be added.  
 #### Week 8 (2 June - 8 July)
-* In this week 3D contour plots and shapes from geometry class will be added . 
+* In this week 3D Points plots and shapes from geometry class will be added . 
 #### Week 9 & 10 (9 July - 22 July)
 * In these two weeks animations will be added using mayavi and matplotlib.
 #### Week 11 (23 July - 29 July)
