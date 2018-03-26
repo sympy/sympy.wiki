@@ -417,16 +417,14 @@ I would be able to devote 40 - 50 hours per week during the project since I have
 
 1. ["Second Order Linear Nonhomogeneous Differential Equations Method of Undetermined Coefficients" by Zachary S Tseng`](http://www.math.psu.edu/tseng/class/Math251/Notes-2nd%20order%20ODE%20pt2.pdf)
 
-2. "Computer Algebra Solving of First Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota.
+2. ["Computer Algebra Solving of First Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota](https://drive.google.com/open?id=1-b2o_hIq3qJ40RwsM0_oLu69OL8iWOOW)
 
-3. "Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota
+3. ["Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota](https://drive.google.com/open?id=10JNcUuI4MA0iu22tapPXj6F-ehvxxhXC)
 
-4. P.J. Olver,Applications of Lie Groups to Differential Equations, Springer-Verlag
+5. [Hans-Stephani-Malcolm-MacCallum-Differential-Equations_-Their-Solution-Using-Symmetries-Cambridge-University-Press-1990](https://drive.google.com/open?id=1xlQfsBUySIH57jZabeHhD0dNKN4KffoG)
 
-5. G.W. Bluman and S. Kumei,Symmetries and Differential Equations, Applied Mathematical Sciences 81, Springer-Verlag, (1989)
+6. [Lie Groups and Differential Equations,Gilmore_LG](http://www.physics.drexel.edu/~bob/LieGroups/LG_16.pdf)
 
-6. Lie Groups and Differential Equations,Gilmore_LG
-
-7. GSoC 2013 Application Manoj Kumar: Improved ODE Solver
+7. [GSoC 2013 Application Manoj Kumar: Improved ODE Solver](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar%3A-Improved-ODE-Solver)
 
 8. [http://en.wikipedia.org/wiki/Lie_group](http://en.wikipedia.org/wiki/Lie_group)
