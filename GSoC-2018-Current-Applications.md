@@ -1,3 +1,18 @@
+# Adding benchmarks and improving performance
+## Personal Info
+
+**Name:** Rishav Chakraborty
+
+**University:** University Institute of Engineering and Technology, Panjab University.
+
+**Email:** reshav01@gmail.com, annonymousxyz@outlook.com
+
+**Github Handle:** [lilithxxx](https://github.com/lilithxxx)
+
+**Application:** [Adding benchmarks and improving performance
+](https://docs.google.com/document/d/1mBccyyjxtFo0S3rwFmaExg_RmOm3lQD0o1Z1gmhvQDo/edit#)
+
+
 # Group Theory 
 ## Personal Info
 
