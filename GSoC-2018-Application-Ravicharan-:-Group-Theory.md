@@ -234,4 +234,16 @@ Here is the tentative timeline that goes in line with the plan of my implementat
  
 ### Week 5: June 12th - June 19th
 
-**Goal:**
+**Goal:** Implementation of modified Todd-Coxeter algorithm 
+
+* Implement the modified Todd-Coxeter algorithm for subgroup representation.   
+* Test the code using GAP, Update the blog.
+
+### Week 6 and 7: June 20 - July 3rd 
+
+**Goal:** Polycyclic presentation of finite group and related algorithms 
+
+* Implement a `PcGroup` class as a child of the `FpGroup` class.
+* Implement methods to compute the polycyclic generating sequence for a given group. 
+* Implement an `is_polycyclic` method to check if the given group is polycyclic. 
+* 
