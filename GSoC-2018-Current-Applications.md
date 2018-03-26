@@ -5,7 +5,7 @@
 
 **University:** Indian Institute of Information Technology, Allahabad. 
 
-**Email:** ravicharan.vsp@gmail.com(mailto:ravicharan.vsp@gmail.com)
+**Email:** [ravicharan.vsp@gmail.com](mailto:ravicharan.vsp@gmail.com)
 
 **Github Handle:** [RavicharanN](https://github.com/RavicharanN)
 
