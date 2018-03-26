@@ -195,3 +195,21 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 **Goal:** Interact with the community. Look into the raw implementation of a few methods that GAP implements.
 
 * I will be having the end semester examinations between April 27th and May 8th. However, I can guarantee that I can stay active on the Gitter channel and interact with my mentor. 
+* Setup a blog to post the work done during GSoC period from time to time. 
+
+### Week 1: May 14th - May 20th 
+
+**Goal:** Implement the automaton for word reduction. 
+
+* As mentioned, an automaton for word reduction can be implemented during this period. 
+* There are ways other mentioned to improve the Knuth-Benedix completion process algorithm. This can be looked into if there is sufficient time after the implementation of the automaton. 
+* Test the code using GAP and update the blog.
+
+### Week 2: May 21st - May 28th 
+
+**Goal:** Implement an `IsomorphismGroups` method for the computation of Isomorphism between two groups. 
+
+* Look into GAP implementation of the `IsomorphismGroups` method. 
+* Integrate this method into the Sympy engine. 
+* Finish up the work, test the code and update the blog. 
+
