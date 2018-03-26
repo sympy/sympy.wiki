@@ -125,6 +125,6 @@ An attempt has been made to implement this method in the 2016’s GSoC project b
 
 ### Polycyclic presentation of finitely generated groups:
 
-Implement a ‘Polycyclic group’ - `PcGroup` class. A few methods of the pc-groups require similar implementation as that of the `FpGroups`, so,  PcGroup can be implemented as a child of the `FpGroup` such that it will inherit the methods required. 
-Additionally, algorithms for a few methods like computing the polycyclic generating sequence of a polycyclic group require the given group to be an FpGroup. So it would be better to implement the `PcGroup` such that it inherits the properties of the `FpGroup` class
+Implement a _Polycyclic group_ - `PcGroup` class. A few methods of the pc-groups require similar implementation as that of the FpGroups, so,  _PcGroup_ can be implemented as a child of the `FpGroup` such that it will inherit the methods required. 
+Additionally, algorithms for a few methods like computing the polycyclic generating sequence of a polycyclic group require the given group to be an _FpGroup_. So it would be better to implement the `PcGroup` such that it inherits the properties of the `FpGroup` class
 
