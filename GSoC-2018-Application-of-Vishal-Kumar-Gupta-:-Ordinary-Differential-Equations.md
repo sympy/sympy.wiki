@@ -62,6 +62,12 @@ I have been a contributor to Sympy since December 2017. Following are my contrib
 * **(Closed)** - `Changes in RUBI documents` (https://github.com/sympy/sympy/pull/13689)
 * **(Closed)** - `collect_const() changed argument` (https://github.com/sympy/sympy/pull/13702)
 
+**Issues Opened**
+
+I have opened 5 issues in SymPy GitHub issues, out of them 2 are deprecation removal issue.
+
+* **(Issue)** - `equation(k=...) is deprecated` (https://github.com/sympy/sympy/issues/13742)
+* **(Issue)** - `Deprecation of old code of dot() in class MatrixBase` (https://github.com/sympy/sympy/issues/13815)
 
 # Project Idea
 
@@ -102,7 +108,7 @@ Integrating these infinitesimals can be carried out by one of the following thre
 * Determining first integral <img src="https://latex.codecogs.com/gif.latex?\psi&space;(x,y,y1)=\psi&space;_{0}" title="\psi (x,y,y1)=\psi _{0}" />  (from <img src="https://latex.codecogs.com/gif.latex?\xi&space;,\eta" title="\xi ,\eta" /> )
 * Determining the canonical coordinates {r,s(r)} of the associated Lie group. 
             
-# Example:
+#### Example:
 Let there be an n-order differential equation involving the single dependent variable y (for the project n will be 2):
 
 <img src="https://image.ibb.co/iq8tEn/eqn.jpg" alt="eqn" border="0">
@@ -136,7 +142,7 @@ Particular solution can be found by "Methods of Undetermined Coefficients". Base
 
 * ## Lie Group Methods for Second Order ODEs
 
-As mentioned in the theory the first and most difficult step would be solving the PDE, (2). To find the infinitesimals which would be tougher than solving the differential equation itself. Interestingly, Maple has a set of six robust algorithms, which consists of heuristics / guessing solutions for `η` and `ξ` , so I will implement these algorithms in code. The six algorithms as described by Maple are:
+The first and most difficult step would be solving the PDE, (2). To find the infinitesimals which would be tougher than solving the differential equation itself. But, Maple has a set of six robust algorithms, which consists of heuristics / guessing solutions for `η` and `ξ` , so I will implement these algorithms in code. The six algorithms as described by Maple are:
 
 
 * The 1st set of algorithms, deals with one of <img src="https://latex.codecogs.com/gif.latex?\xi" title="\xi" /> and <img src="https://latex.codecogs.com/gif.latex?\eta" title="\eta" /> , to be zero and the other to be a function of x or y or y1. This will reduce the PDE in **(2)** to a simpler ODE. 
@@ -161,7 +167,7 @@ Let us look into an example provide in [2] i.e. <img src="https://latex.codecogs
 * The fifth algorithm uses a polynomial of degree two constructed from a basis of functions and algebraic
 objects, together with their derivatives.
 
-Example:
+#### Example:
 
 Consider following 2nd order ODE.
 <img src="https://image.ibb.co/jx5X77/ode.jpg" alt="ode" border="0">
@@ -177,7 +183,7 @@ The problem of finding a solution to the 2nd order ODE once the infinitesimals a
 
 Once a pair of infinitesimals for a given 2nd order ODE is found, it is possible to integrate the ODE if one succeeds in using these infinitesimals to find the differential invariants of order 0 and 1 and in solving an intermediate 1st order ODE.What I will be trying to achieve is, first I need to transform the symmetry to evolutionary form, which will result in keeping x as invariant(order = 0).
 
-The algorithm which I will be following will be:
+The algorithm:
 
 * Put the symmetry in the evolutionary form( <img src="https://latex.codecogs.com/gif.latex?\xi=0,\eta=\phi&space;(x,y,y1)" title="\xi=0,\eta=\phi (x,y,y1)" /> )
 
@@ -191,7 +197,7 @@ The algorithm which I will be following will be:
 
 All the occurrences of y1 need to be changed in the infinitesimal in the last step when the symmetry is of dynamic type.
             
-### Example
+#### Example
         
 Consider the 2nd order equation
 <img src="https://latex.codecogs.com/gif.latex?x^{2}y_{xx}&plus;xy_{xx}^{2}=yy_{x}" title="x^{2}y_{xx}+xy_{xx}^{2}=yy_{x}" />
@@ -241,7 +247,7 @@ Because of the evolutionary form c0=x, X( <img src="https://latex.codecogs.com/g
 * Change the variables back to the original variables <img src="https://latex.codecogs.com/gif.latex?\phi(x,y,y1)" title="\phi(x,y,y1)" /> .This is a 1st order ODE which can be integrated easily.
 
 
-### Example
+#### Example
 Let the ODE be:
 
 <img src="https://latex.codecogs.com/gif.latex?x^{4}\frac{d^{2}y}{dx^{2}}&plus;(x\frac{dy}{dx}-y)^{3}=0" title="x^{4}\frac{d^{2}y}{dx^{2}}+(x\frac{dy}{dx}-y)^{3}=0" />
@@ -257,7 +263,7 @@ On integrating it the solution we find is:
             
 * ## Using Canonical coordinates
 
-As discussed in the theory, a pair of infinitesimals is used to reduce the order of a 2nd order ODE by introducing the canonical variables.But the use of this method is overshadowed in case of dynamical symmetries by the methods discussed previously.
+A pair of infinitesimals is used to reduce the order of a 2nd order ODE by introducing the canonical variables. But the use of this method is overshadowed in case of dynamical symmetries by the methods discussed previously.
 
 
 ## Non-Homogeneous (Non-Constant Forcing Term) Linear Systems with Constant Coefficients
