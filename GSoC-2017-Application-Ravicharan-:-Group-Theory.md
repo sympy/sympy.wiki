@@ -76,3 +76,20 @@ This project application mainly aims at improvising the Group Theory part of the
 * *Phase3:* <br>
 &nbsp;&nbsp;&nbsp;1. Rewriting systems for power-conjugate presentation <br>
 &nbsp;&nbsp;&nbsp;2. Computing the quotient of groups 
+
+## Implementation 
+
+### Implementation of an automaton in word reduction
+
+The current implementation of the word reduction in rewriting systems is implemented by reducing words based on the set of rules (S). As suggested by ‘valglad’ in GSOC 2017’s report, an automaton can be used for the word reduction method. In the previous implementation of the Knuth-Bendix process, most of the time is taken up in reducing the words to equivalent irreducible forms using the set of rules. Using the automaton for the word reduction method helps in completing the task of word reduction in a much more efficient way. 
+
+The implementation can be done in the following way: Let, S be the set of rules, which will be returned by the rewriting system method. A rule (x, y) in S says that an element x that can be reduced to y. Let, M be the finite state automata. The non-final states in M are essentially the left-hand side of the rules, because, the left-hand side of the rules can further be reduced. 
+
+
+Consider the example, w = abc with the set of rules S and an automaton M. Let b be the first occurrence of a left-hand rule in w from the given set of rules S. Thus this can be reduced into another form based on the corresponding rule. As mentioned in the handbook, when the word w is fed into the automaton M, and when we read the symbol b, we find a dead state for the prefix ‘ab‘ of w. Then we locate a rule (b, x) that belongs to S such that b can be reduced to another symbol ’x’. 
+
+
+This process is put in loop until we get a ‘w’ that can’t be reduced further. Thus, the reduced word is obtained. 
+
+
+
