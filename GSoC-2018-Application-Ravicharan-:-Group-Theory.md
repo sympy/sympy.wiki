@@ -165,3 +165,20 @@ Implement the collection algorithm. This algorithm provides an efficient way to 
 
 Rewriting systems has already been implemented but it was not specific to the polycyclic groups. A method `is_consistent` shall be implemented to check if the given power-conjugate presentation is consistent. Checking the consistency of a power-conjugate presentation is a special case of confluence testing in the Knuth-Bendix completion process. The implementation is mentioned in detail in section 12.4 of the handbook.
 
+### Computing the Quotients of groups
+
+Implementation of the Quotient algorithms to compute the quotient groups of the finitely presented groups.  All the quotient methods can be implemented as methods in the `Fp-Group` class. 
+ 
+A `MaximalAbelianQuotient(free_group)` method will be implemented to compute the maximal abelian quotient of a given free_group. Gap provides an implementation of this method as shown below: 
+
+```
+gap> f:=FreeGroup(2);;fp:=f/[f.1^6,f.2^6,(f.1*f.2)^12];
+<fp group on the generators [ f1, f2 ]>
+gap> hom:=MaximalAbelianQuotient(fp);
+[ f1, f2 ] -> [ f1, f3 ]
+```
+
+An epimorphism group method will be implemented which computes an epimorphism from an Fp-Group ‘F’ to a p-group ‘P’ with a class ‘C’ which will be a quotient for the Fp-group. This method can be implemented as `Epimorphism(fpGrp, p-group, class=None)`. Here, the default class will be None and when no class is passed into the function, the computed epimorphism will be the largest finite p-group quotient. A detailed implementation of this algorithm is given in Section 9.1.1 of the Handbook. 
+
+GAP implements a method called `EpimorphismNilpotentQuotient( FpGrp, n )` which returns an epimorphism on the class n finite nilpotent quotient of the finitely presented group Fpgrp. If n is omitted, the largest finite nilpotent quotient is returned.
+
