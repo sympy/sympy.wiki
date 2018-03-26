@@ -1,3 +1,16 @@
+# Group Theory 
+## Personal Info
+
+**Name:** Ravicharan
+
+**University:** Indian Institute of Information Technology, Allahabad. 
+
+**Email:** ravicharan.vsp@gmail.com(mailto:ravicharan.vsp@gmail.com)
+
+**Github Handle:** [RavicharanN](https://github.com/RavicharanN)
+
+**Application:** [Group Theory Application](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Ravicharan:-Group-Theory)
+
 # Continuum Mechanics: Create a Rich 2D Beam Solving System
 ## Personal Info
 
