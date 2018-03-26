@@ -213,3 +213,5 @@ Here is the tentative timeline that goes in line with the plan of my implementat
 * Integrate this method into the Sympy engine. 
 * Finish up the work, test the code and update the blog. 
 
+### Week 3: May29th - 
+
