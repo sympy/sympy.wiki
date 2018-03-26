@@ -180,3 +180,16 @@
 **Github Username** : [ashishkg0022](https://github.com/ashishkg0022)
 
 **Application** : [Completing RUBI Integrator](https://docs.google.com/document/d/1o0oeSoGqNdnfrfdJXw-uX2rl0-dCgkM1PW-v2yn4r08/edit?usp=sharing)
+
+# Completing Solvers: Solveset
+## Personal Info
+
+**Name**: Yathartha Joshi
+
+**College**: B.T.K.I.T, Dwarahat
+
+**Email**: yathartha32@gmail.com
+
+**Github username**: [Yathartha22](https://github.com/Yathartha22)
+
+**Application**: [Completing Solvers: Solveset](https://docs.google.com/document/d/1kcZCdQuY3XxgHPuSA8vvwc6O8AbVZ-nYskMuXIia9hA/edit#)
