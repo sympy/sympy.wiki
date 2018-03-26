@@ -79,7 +79,7 @@ This project application mainly aims at improvising the Group Theory part of the
 
 ## Implementation 
 
-### Implementation of an automaton in word reduction
+### Implementation of an automaton for word reduction
 
 The current implementation of the word reduction in rewriting systems is implemented by reducing words based on the set of rules (S). As suggested by [valglad](https:github.com/valglad) in GSOC 2017’s report, an automaton can be used for the word reduction method. In the previous implementation of the _Knuth-Bendix process_, most of the time is taken up in reducing the words to equivalent irreducible forms using the set of rules. Using the automaton for the word reduction method helps in completing the task of word reduction in a much more efficient way. 
 
@@ -117,3 +117,7 @@ GAP implements an efficient way to verify the isomorphism between two small grou
 
 But, the implementation of `IdGroups` requires a `SmallGroup` class to be implemented as well. Currently, GAP's way of doing this is that it fetches and returns the kth group of a particular order from the predefined catalog they have. But, implementation of a custom database for the Sympy engine only for the `SmallGroup` class could really take up a large part of the timeline. Since we already have another alternative for checking the isomorphism, I have added a buffer period in the timeline, in which I can try to implement the `IdGroup` method if we could somehow make use of the GAP catalog of the `SmallGroup` class else I could implement a few other things like I said in the 'BufferPeriod' section.    
 
+### Implementation of the modified Todd-Coxeter algorithm:
+	 Let G be the given group and H be the subgroup of the given group. Now the modified Todd-Coxeter algorithm is used to compute the presentation of the given generating set rather than the Schreier set. An algorithm has been provided for the modified Todd-Coxeter algorithm in Section 5.3.2 of the Handbook.
+
+An attempt has been made to implement this method in the 2016’s GSoC project but was left out after then. Since, this is a pretty straight-forward algorithm, the implementation of the algo can be done right from scratch rather than modifying the previous patch.
