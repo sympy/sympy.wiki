@@ -83,13 +83,37 @@ This project application mainly aims at improvising the Group Theory part of the
 
 The current implementation of the word reduction in rewriting systems is implemented by reducing words based on the set of rules (S). As suggested by [valglad](https:github.com/valglad) in GSOC 2017’s report, an automaton can be used for the word reduction method. In the previous implementation of the _Knuth-Bendix process_, most of the time is taken up in reducing the words to equivalent irreducible forms using the set of rules. Using the automaton for the word reduction method helps in completing the task of word reduction in a much more efficient way. 
 
-The implementation can be done in the following way: Let, S be the set of rules, which will be returned by the rewriting system method. A rule (x, y) in S says that an element x that can be reduced to y. Let, M be the finite state automata. The non-final states in M are essentially the left-hand side of the rules, because, the left-hand side of the rules can further be reduced. 
+The implementation can be done in the following way: Let, S be the set of rules, which will be returned by the rewriting system method. A rule (x, y) in S says that an element 'x' that can be reduced to 'y'. Let, M be the finite state automata. The non-final states in M are essentially the left-hand side of the rules, because, the left-hand side of the rules can further be reduced. 
 
 
 Consider the example, `w = abc` with the set of rules S and an automaton M. Let b be the first occurrence of a left-hand rule in w from the given set of rules S. Thus this can be reduced into another form based on the corresponding rule. As mentioned in the handbook, when the word w is fed into the automaton M, and when we read the symbol b, we find a dead state for the prefix `ab` of w. Then we locate a rule `(b, x)` that belongs to S such that `b` can be reduced to another symbol `x`. 
 
 
-This process is put in loop until we get a ‘w’ that can’t be reduced further. Thus, the reduced word is obtained. 
+This process is put in a loop until we get a ‘w’ that can’t be reduced further. Thus, the reduced word is obtained. 
 
+### Isomorphism between two groups
 
+This could be split into 2 parts, the first one is to check whether the given two groups are isomorphic to each other. GAP implements a method called `IsomorphismGroups` which computes the isomorphism between two groups. Instead of just checking if the isomorphism exists between two groups, we can integrate the IsomorphismGroups method into Sympy. 
+
+A  `random_isomorphism_test` method is mentioned in the handbook to check if the given groups are isomorphic. However, for better efficiency, we can directly check if the isomorphism exists between the groups for certain special cases. For example, isomorphism could directly be decided if one of the given two groups are cyclic and the other one has an order that is prime.
+ 
+
+The implementation of the IsomorphismGroups method can be similar to that of the algorithm used by the GAP engine. `PageSource(IsomorphismGroups)` in the GAP console shows the implementation of the `IsomorphismGroups` method used by GAP.  A similar algorithm can be integrated into the Sympy engine for this method. 
+
+```
+gap> G:=DihedralGroup(8);
+<pc group of size 8 with 3 generators>
+gap> H:=Group( (1,5)(2,3)(4,8)(6,7), (1,2)(3,8)(4,6)(5,7) );
+Group([ (1,5)(2,3)(4,8)(6,7), (1,2)(3,8)(4,6)(5,7) ])
+gap> IsomorphismGroups(H,G);
+[ (1,5)(2,3)(4,8)(6,7), (1,2)(3,8)(4,6)(5,7) ] -> [ f1*f3, f1*f2 ]
+gap> T:=Group([ (1,7,4,3)(2,8,6,5), (1,4)(2,6)(3,7)(5,8) ]);
+Group([ (1,7,4,3)(2,8,6,5), (1,4)(2,6)(3,7)(5,8) ])
+gap> IsomorphismGroups(T,G);
+fail
+```
+
+GAP implements an efficient way to verify the isomorphism between two small groups. Similar to that of GAP, an `IdGroups` method can be implemented in Sympy which computes the isomorphism for smaller groups. The implementation can be done by first checking the size of the group and then verifying the isomorphism using a suitable algorithm between the two (Random Isomorphism test & IdGroups) depending upon the size of the group. 
+
+But, the implementation of `IdGroups` requires a `SmallGroup` class to be implemented as well. Currently, GAP's way of doing this is that it fetches and returns the kth group of a particular order from the predefined catalog they have. But, implementation of a custom database for the Sympy engine only for the `SmallGroup` class could really take up a large part of the timeline. Since we already have another alternative for checking the isomorphism, I have added a buffer period in the timeline, in which I can try to implement the `IdGroup` method if we could somehow make use of the GAP catalog of the `SmallGroup` class else I could implement a few other things like I said in the 'BufferPeriod' section.    
 
