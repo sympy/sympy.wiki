@@ -182,3 +182,7 @@ An epimorphism group method will be implemented which computes an epimorphism fr
 
 GAP implements a method called `EpimorphismNilpotentQuotient( FpGrp, n )` which returns an epimorphism on the class n finite nilpotent quotient of the finitely presented group Fpgrp. If n is omitted, the largest finite nilpotent quotient is returned.
 
+### Buffer Period 
+
+As mentioned previously, a buffer period is given just as a contingency if we decide not to implement the `IdGroup` method and the  `SmallGroups` class. This period will be a half a week before the Phase-1 evaluation. I noticed that the group theory part of the combinatorics module lacks proper documentation in specific areas. This can be improved during this period. Also, the corresponding docstrings with the implementation examples can be provided for all the classes and methods included. 
+
