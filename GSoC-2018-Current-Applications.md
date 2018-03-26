@@ -167,3 +167,16 @@
 **Github Username** : [vishalg2235](https://github.com/vishalg2235)
 
 **Application** : [Improving Ordinary Differential Equations solver](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-of-Vishal-Kumar-Gupta-:-Improving-Ordinary-Differential-Equations-solver)
+
+# Completing RUBI Integrator
+## Personal Info
+
+**Name** : Ashish Kumar Gaurav
+
+**College** : Indian Institute of Technology, Kharagpur, India
+
+**Email** : ashishkg0022@gmail.com
+
+**Github Username** : [ashishkg0022](https://github.com/ashishkg0022)
+
+**Application** : [Completing RUBI Integrator](https://docs.google.com/document/d/1o0oeSoGqNdnfrfdJXw-uX2rl0-dCgkM1PW-v2yn4r08/edit?usp=sharing)
