@@ -122,3 +122,9 @@ But, the implementation of `IdGroups` requires a `SmallGroup` class to be implem
 Let G be the given group and H be the subgroup of the given group. Now the modified Todd-Coxeter algorithm is used to compute the presentation of the given generating set rather than the Schreier set. An algorithm has been provided for the modified Todd-Coxeter algorithm in Section 5.3.2 of the Handbook.
 
 An attempt has been made to implement this method in the 2016’s GSoC project but was left out after then. Since this is a pretty straightforward algorithm, the implementation of the algorithm can be done right from scratch rather than modifying the previous patch.
+
+### Polycyclic presentation of finitely generated groups:
+
+Implement a ‘Polycyclic group’ - `PcGroup` class. A few methods of the pc-groups require similar implementation as that of the `FpGroups`, so,  PcGroup can be implemented as a child of the `FpGroup` such that it will inherit the methods required. 
+Additionally, algorithms for a few methods like computing the polycyclic generating sequence of a polycyclic group require the given group to be an FpGroup. So it would be better to implement the `PcGroup` such that it inherits the properties of the `FpGroup` class
+
