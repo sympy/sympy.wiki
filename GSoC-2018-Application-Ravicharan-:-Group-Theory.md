@@ -132,3 +132,31 @@ Additionally, algorithms for a few methods like computing the polycyclic generat
 Implement a method `compute_pcgs`  to compute the polycyclic generating sequence of a given group. The method returns a sequence of symbols which serve as the generating sequence for the polycyclic group. An additional method `is_polycyclic` will be implemented to check if the Group passed into the `compute_pcgs` method is a polycyclic group. The `compute_pcgs` method will throw an error if the group that is sent as an argument into the method is not polycyclic. 
 
 The `compute_pcgs` method requires an implementation of the polycyclic quotient method, mentioned in [this](http://www.icm.tu-bs.de/~beick/publ/ipcq.ps) paper,  to compute the quotients, as per the definition of the polycyclic sequences. Additionally a method `IsPcgs` can be implemented to check if the given series generate a polycyclic group.
+
+```
+>>G = FpGroup((1,2,3,4),(1,2));   
+>>p = Pcgs(G);
+[ (3,4), (2,4,3), (1,4)(2,3), (1,2)(3,4) ]
+>>IsPcgs( p );
+true
+>> p[1];
+(3,4)
+```
+A few elementary methods can be implemented once we have the polycyclic generating sequence of the group G. A few of the methods that can be implemented are, `RelativeOrder`, `IsFiniteOrderPcgs`, `IsPrimeOrderPcgs`. 
+
+Relative Order can be computed by the straight implementation of the definition as mentioned in the handbook, however, the implementation can be referred from GAP source as well. The `IsFiniteOrderPcgs` method can be computed by checking if all the elements in the relative order of the given Polycyclic group are finite. And similarly, if all the elements in the relative order list are prime it is a Prime ordered Pcgs.
+
+```
+>> G = Group( (1,2,3,4),(1,2) );
+>> p = Pcgs(G);
+>> RelativeOrders(p);
+[ 2, 3, 2, 2 ]
+>> IsFiniteOrdersPcgs(p);
+True
+>> IsPrimeOrders(p);
+True 
+```
+By Theorem 8.8 in the Handbook, every polycyclic sequence can represent a unique polycyclic group. Thus a method will also be implemented to produce the polycyclic series when a sequence is given. This has already been implemented in GAP it can be replicated in the Sympy engine. 
+
+Implement a method `pc-presentation`, power conjugate presentation,  that takes in a polycyclic group and a set of exponents as values and returns a  4-tuple which contains the polycyclic presentation, polycyclic sequence, relative orders and the setOfExponents. 
+Implement the collection algorithm. This algorithm provides an efficient way to solve the word problem. The central idea is to eliminate all the minimal uncollected subwords by applying the polycyclic relations, the final word that we get once the algorithm terminates will be collected word. A detailed implementation has been mentioned in the section 8.1.3 of the Handbook.
