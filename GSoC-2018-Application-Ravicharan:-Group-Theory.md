@@ -81,7 +81,7 @@ This project application mainly aims at improvising the Group Theory part of the
 
 ### Implementation of an automaton for word reduction
 
-The current implementation of the word reduction in rewriting systems is implemented by reducing words based on the set of rules (S). As suggested by [valglad](https:github.com/valglad) in GSOC 2017’s report, an automaton can be used for the word reduction method. In the previous implementation of the _Knuth-Bendix process_, most of the time is taken up in reducing the words to equivalent irreducible forms using the set of rules. Using the automaton for the word reduction method helps in completing the task of word reduction in a much more efficient way. 
+The current implementation of the word reduction in rewriting systems is implemented by reducing words based on the set of rules (S). As suggested by [valglad](https://github.com/valglad) in GSOC 2017’s report, an automaton can be used for the word reduction method. In the previous implementation of the _Knuth-Bendix process_, most of the time is taken up in reducing the words to equivalent irreducible forms using the set of rules. Using the automaton for the word reduction method helps in completing the task of word reduction in a much more efficient way. 
 
 The implementation can be done in the following way: Let, S be the set of rules, which will be returned by the rewriting system method. A rule (x, y) in S says that an element 'x' that can be reduced to 'y'. Let, M be the finite state automata. The non-final states in M are essentially the left-hand side of the rules, because, the left-hand side of the rules can further be reduced. 
 
