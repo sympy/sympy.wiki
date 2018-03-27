@@ -26,18 +26,18 @@
 
 **Application:** [Group Theory Application](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Ravicharan:-Group-Theory)
 
-# Continuum Mechanics: Create a Rich 2D Beam Solving System
+# Continuum Mechanics: Create a Rich Beam Solving System
 ## Personal Info
 
 **Name** : Jashanpreet Singh
 
-**College** : Thapar Institute of Engineering and Technology, India
+**College**: Thapar Institute of Engineering and Technology, India
 
 **Email** : jashansingh.4398@gmail.com
 
 **Github Username** : [jashan498](https://github.com/jashan498)
 
-**Application** : [Continuum Mechanics: Create a Rich 2D Beam Solving System](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh:-Create-a-Rich-2D-Beam-Solving-System)
+**Application** : [Continuum Mechanics: Create a Rich Beam Solving System](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh%3A-Create-a-Rich-Beam-Solving-System)
 
 # Improving Series Expansions
 ## Personal Info
