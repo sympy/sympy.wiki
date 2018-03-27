@@ -18,13 +18,14 @@ I am a second-year undergraduate student pursuing a Bachelors degree _(B.E.)_ in
 ## Programming Details
 * I work on Ubuntu 16.04 LTS machine with Atom as my primary text editor because of its user-friendliness. 
 
-* I have been programming for about 3 years and using C/C++ from then. I am also proficient in Python having 2 over 2 years of experience. I mostly have used python to do my personal projects. My [GitHub](https://github.com/jashan498) contains all the projects I've taken up till now.
+* I have been programming for about 3 years and using C/C++ from then. I am also proficient in Python having 2 over 2 years of experience. 
+* I mostly have used python to do my personal projects. My [GitHub](https://github.com/jashan498) contains all the projects I've taken up till now.
 
 * I am familiar with Mercurial and Git as version control and use pdb for debugging.
 
 ## Contributions to SymPy
 
-I got introduced to SymPy in Dec 2017 and started contributing since then. Here is the list of all of my contributions in chronological order: 
+I got introduced to SymPy in Dec 2017 and started contributing since then. Here is the list of all of my [contributions](https://github.com/pulls?q=is%3Apr+author%3Ajashan498+archived%3Afalse+is%3Aclosed) along with their description in chronological order: 
 
 
 * **(Merged)** PR [#13829](https://github.com/sympy/sympy/pull/13829) : Implementation of `interpolating_spline` for symbolic interpolation of B-splines. The function returns a spline of degree `d` for given `X` and `Y` values.
@@ -82,30 +83,33 @@ Fixed #11095
 
 * **(Merged)** PR [#14535](https://github.com/sympy/sympy/pull/14535) : `_solve_trig` was modified to return a better solution(if exists) instead of `ConditionSet`. Also, `_solve_trig2` was made capable of handling a corner case.
 
+* **(Open)** PR [#14551](https://github.com/sympy/sympy/pull/14551) : `_solve_trig` was modified to return a better solution(if exists) instead of `ConditionSet`. Also, `_solve_trig2` was made capable of handling a corner case.
+
 # The Project
 
 ## Overview and motivation
 
-In GSoc 2016 `continuum_mechanics` module was implemented using `SingularityFunction`. Although this module faces some issues while solving beam problems, the simplicity and cleanness in the logic implemented in it increases my likeliness towards it. My primary motivation for this project is my liking towards the field of mechanics in general. A blog was maintained last time when this project was introduced and honestly it helped me alot to know ins and outs of this module in less time. I would love to create a blog continuing from there, so that it can be easier for others to expand this module.
+In GSoc 2016 `continuum_mechanics` module was implemented using `SingularityFunction`. I was first introduced to this module a few months back, when I used this for solving some beam problems in my tutorial sheets as I am having a course of Solids and Structures(UES010) at my university this semester. The simplicity and cleanness in the logic implemented in this module increases my likeliness towards it. 
+My proposal aims at making the current `continuum_mechanics` module more robust and increasing its capabilities to solve different type of beam systems. As I have just completed this section from my course, I am familiar with required theory and also have gone through a variety of beam problems. 
+My primary motivation for this project is my liking towards the field of mechanics in general. A blog was maintained last time when this project was introduced and honestly it helped me alot to know ins and outs of this module in less time. I would love to create a blog continuing from there, so that it can be easier for others to expand this module.
 
 ## Implementation plan
 
-I would like to work in a systematic way, focussing different aspects of project one at a time. So, I have planned to divide my work into four stages. Each stage serves a general purpose
+I would like to work in a systematic way by focussing different aspects of project one at a time. So, I have planned to divide my work into four stages. Each stage serves a general purpose
 
 * **stage 1** : This would mainly focus on improving beam solving capabilitiesthe  of the module. Also, some necessary and missing functions would be implemented.
 
-* **stage 2** : This would aim at the implementation of new type of beam problems which earlier were unsolvable.
+* **stage 2** : This would aim at the implementation of new type of beam problems which earlier were unsolvable(Along with implementation of Support class which would make the system more neat and robust).
 
 * **stage 3** : Implementation of `3Dbeam` class.
 
 * **stage 4** : Plotting.
 
-Beginning of each stage would be marked by creation of a Pull Request with some sub-tasks in it. After completion of each stage we will have code that can be merged with the codebase,  after the tests pass, and used right away.
+Beginning of each stage would be marked by creation of a Pull Request with some sub-tasks in it. After completion of each stage we will have code that can be merged with the codebase, after the tests pass, and used right away.
 
 ## Stage 1
-## Solving statically indeterminate beams
-Current `Beam` class only uses static equilibrium equations to solve the unknown reactions.
-So, [Statically indeterminate](https://en.wikipedia.org/wiki/Statically_indeterminate) beam problems in beam class cant solve for reaction forces.
+## 1.1 Solving statically indeterminate beams
+A strucure in which the laws of statics are not sufficient to determine all the unknown forces or moments is said to be [Statically indeterminate](https://en.wikipedia.org/wiki/Statically_indeterminate). Current Beam class only uses static equilibrium equations to solve the unknown reactions. So, Statically indeterminate beam problems in beam class cant solve for reaction forces.
 ```
                           12 KN
   \\\\|                    ||
@@ -145,14 +149,28 @@ Clearly `V` and `V2` are still present in the `load`. But `SingularityFunction` 
 
 **Another example is any system having more than two supports(or one fixed support)**. Therefore inability to solve statically indeterminate beams also prevents us using more than two supports in any beam system.
 
-But as explained in this [course vedio](https://www.coursera.org/learn/materials-structures/lecture/0MFpw/module-13-solve-a-statically-indeterminate-beam-structure-problem-using), we can compute `slope` and `deflection` in terms of unkown with the help of `boundary_conditions` given by the user, thus obtaining an equal number of equations to solve the statically indeterminate system.
+But SingularityFunction can be used to solve this problem. As explained in this [course vedio](https://www.coursera.org/learn/materials-structures/lecture/0MFpw/module-13-solve-a-statically-indeterminate-beam-structure-problem-using), such structures are analyzed by writing the appropriate equations of static equilibrium and additional equations pertaining to the deformation and constraints known as compatibility condition. 
+
+So, we can use `boundary_conditions` to compute `slope` and `deflection` in term of reactions, thus obtaining required number of compatibility condition.
+
+So the pseudo code should look like
+
+```
+Compute static indeterminacy of the beam
+If  static indeterminacy not equals zero
+	If  static indeterminacy ==  boundary_conditions
+		Compute  slope or deflection(or both) using them
+		Solve the system of equations and find reactions
+else 
+	return unevaluated reactions
+```
 
 
-## Solving Non-Prismatic Beam
+## 1.2 Solving Non-Prismatic Beam
 
-In case of a non-prismatic beam, the flexural rigidity _EI_ is variable and till now we were considering that second moment and elastic modulus of the beam as constants through the whole length of beam. 
+In case of a non-prismatic beam, the flexural rigidity _EI_ is variable and till now we were considering second moment is constant throughout the length of beam and Material of the beam is homogenous and isotropic (Constant E). 
 
-But beam examples with variable cross-section(or elastic modulus) are not very uncommon. Like consider this example
+Beam examples with variable cross-section(or elastic modulus) are not very uncommon. Like consider this example
 
 ![variable moment](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/variable_momemt.png)
 
@@ -182,7 +200,7 @@ which is correct as _I_ and _E_ are constant and thus can betaken outside of int
 <a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{150}&space;\nu&space;=&space;\int&space;\theta&space;dx" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;\nu&space;=&space;\int&space;\theta&space;dx" title="\nu = \int \theta dx" /></a>
 </p>
 
-## Point Of Contraflexure 
+## 1.3 Point Of Contraflexure 
 
 Point of Contraflexure is the point where Bending moment diagram changes its sign from +ve to -ve or vice-versa (or where value of bending moment is zero). In other words we can say, it gives details of location where the beam transits form Sagging to Hogging phase of bending and Vice-Versa.
 ```
@@ -190,7 +208,7 @@ Point of Contraflexure is the point where Bending moment diagram changes its sig
 ```
 
 
-## Maximum Deflection
+## 1.4 Maximum Deflection
 
 Position and value of maximum deflection in a beam can be of interest. For simply supported beams, the maximum deflection occurs where the slope is zero. Thus the position of maximum deflection is found out by equating the slope equation zero.
 
@@ -212,7 +230,7 @@ while for Cantilever Beam, this occurs at the free support end. In case of singl
         - `pure_bending()`   : returns point of zero shear force.
 
 
-## Function to remove load
+## 1.5 Function to remove load
 I myself have faced this problem many times. While solving beam problems if you miss-type a load value or just simply want to remove a load, you will have to instantiate whole `Beam` from scratch again. There is no **abstract** way to remove a load once applied and moreover it's as simple as:
 ```
 def remove_load(self, value, start, order, end=None):
@@ -238,7 +256,7 @@ def remove_load(self, value, start, order, end=None):
 
 
 ## Stage 2
-## Connected Beams
+## 2.1 Connected Beams
 
 ### Theory
 Singularity functions can be elegantly used to overcome discontinuities in the various
@@ -317,7 +335,19 @@ let **x2**(later would be substituted by **x - 7** when combining both sub-beams
 
 ![beam2_hinge](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/beam2.png)
 
-Thus any equation for the entire system would be sum of corresponding equations of both the sub-beams.
+Thus any equation for the entire system would be sum of corresponding equations of both the sub-beams. Hence, delfection for above beam system woul look like
+
+```
+⎧             3                        4                3                 4         
+⎪ - 4.16⋅x  +  83.93⋅x  + 1.25⋅<x - 2>  -  11.67⋅<x - 5>  -  1.25⋅<x - 5>          
+⎪ ─────────────────────────────────────────────────────────────────────────   for x <7
+⎪                                   E⋅I                                          
+⎨                                                                             
+⎪                                   3               2                           
+⎪         50.45⋅x  -  0.4165⋅(x - 7)  + 3.65⋅(x - 7)  -  426.05                  
+⎪  ───────────────────────────────────────────────────────────────────────   for x <10
+⎩                                   E⋅I                                          
+```
 
 ##### b. Axially fixed beams
 
@@ -356,7 +386,7 @@ In  [] : b.join(b2, fixed, angle=False)
 ```
 
 
-## Solving non-horizontal beams
+## 2.2 Solving non-horizontal beams
 Current `Beam` class has `Length`, `Young's Modulus`, `Moment of Inertia`, `load`, `bc_slope` and `bc_deflection` as attributes. We initialize a beam like `Beam(length, E, I)` where `E` and `I` are `Young's Modulus` and `Moment of Inertia` respectively and `length` is a `Symbol`(or a number).
 
 The above API works fine but it also crushes any **possibility to solve a system having non-horizontal beams** or any **system having loads which are not perpendicular to beam**.
@@ -382,20 +412,20 @@ If any of `length` or `load` is a vector then take the component of load perpend
 So after finding the projection of load perpendicular to the beam, we can simply use all the functions of our class by using its magnitude.
 
 
-Suppose we have to solve a problem in which beam of length `l` is supported at an angle of 30º with the horizontal and a point load is applied at the end of the beam along negative `y-axis`. The output API of this system would look like:
+Suppose we have to solve a problem in which beam of length `l` is supported at an angle of `theta` with the horizontal and a point load is applied at the end of the beam along negative `y-axis`. The output API of this system would look like:
 ```
 In  [] : from sympy.vector import CoordSys3D
 
 In  [] : N = CoordSys3D('N')
 
-In  [] : length = l*cos(pi/6)*N.i + l*cos(pi/6)*N.j
+In  [] : length = l*cos(theta)*N.i + l*cos(theta)*N.j
 
 In  [] : b = Beam(length, E, I)
 
 In  [] : b.apply_load(3, l*cos(pi/6), -1)   # As default direction is set 
                                             # along y-axis
 ```
-## Support Class
+## 2.3 Support Class
 
 A beam has to be supported by [support structures](http://web.mit.edu/4.441/1_lectures/1_lecture13/1_lecture13.html) at least at two points in order to remain static. Each support structure applies reaction forces on the object in particular directions.
 
@@ -479,9 +509,12 @@ Each `Support` instance can be applied to `Beam` using `apply_support` method. S
 
 * This would make instantiating of a beam system easier as for every support in the system, previously we had to apply nearly two reaction forces and at least one Boundary condition. Missing any of this information returned incomplete solution and thus increasing chances of error. 
 
-* This thus also ensures equal number of boundary conditions for every reaction introduced, hence ensuring we can solve for reactions everytime by the method explained [here](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018/_edit#unable-to-solve-statically-indeterminate-beams).
+* Old way to solve beam systems can also be used for non-conventional support structures.
 
-* We can now throw an error if there are less than two support structures in our beam system rather than giving a wrong/incomplete answer ([unsupported-beam](https://en.wikipedia.org/w/index.php?title=Euler%E2%80%93Bernoulli_beam_theory&action=edit&section=7) is solved differently). 
+
+* This thus also ensures equal number of boundary conditions would be added, due to support structure, for every reaction introduced. Hence, ensuring we can solve for reactions everytime if our system becomes statically indeterminate [here](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018/_edit#unable-to-solve-statically-indeterminate-beams).
+
+
 
 
 ## Stage 3
@@ -532,7 +565,9 @@ where
 
 * θ<sub>z</sub> is roatation vector components in y and z directions respectively
 
-**NOTE** : As we can see, these system of equation contain alot of variables and is messy to solve for. So, We would take a special case of Timoshenko beam, known as Bernoulli-Euler beam, which is alot more simpler and cleaner to solve (also aligns with rest of our module in terms of assuming high value of _G_)
+**NOTE** : As we can see, these system of equation contain alot of variables and is messy to solve for.**Thatswhy Generic Timoshenko beam would only be implemented if rest of four Stages are completed well before the deadline.** 
+
+So, We would take a special case of Timoshenko beam, known as Bernoulli-Euler beam, which is alot more simpler and cleaner to solve (also aligns with rest of our module in terms of assuming high value of _G_)
 
 So when <a href="http://www.codecogs.com/eqnedit.php?latex=G&space;A&space;\to&space;\infty" target="_blank"><img src="http://latex.codecogs.com/gif.latex?G&space;A&space;\to&space;\infty" title="G A \to \infty" /></a> that is the cross-sections remains orthogonal to beam axis during deformation(**Bernoulli-Euler beam**), we get a special case which uncouples completely into following differential equations for determination of w<sub>x</sub>, w<sub>y</sub> and w<sub>z</sub> : 
 
@@ -591,13 +626,15 @@ In  [] : b.apply_load(load, 3, -1)
 
 visualization is an important important aspect when it comes to beam delfection problems. SymPy has a [Plotting Module](http://docs.sympy.org/latest/modules/plotting.html#module-sympy.plotting.plot) which can be used as our backend. 
 
+As SymPy plotting module supports dynamic positioning of co-ordinates, getting value of any qauntity by just hoverig cursor over it is an added advantage.
+
 So we would have following methods in this module
 ```
      `plot_load` : plots load applied on the beam(returns error if system cant be solved)
 
-     `plot_shear_force` : plots shear stress inside the beam due to applied load
+     `plot_shear` : plots Shear Force Diagram (SFD)
 
-     `plot_moment` : plots internal bending moment due to applied load
+     `plot_moment` : plots Bending Moment Diagram (BMD)
 
      `plot_slope` : plots slope of elastic curve of deflected beam
 
@@ -610,6 +647,8 @@ So we would have following methods in this module
 The output API would look like
 ```
 In  [] : b.plot_deflection()
+Out []:
+<sympy.plotting.plot.Plot object at 0x7f58462c88d0>
 ```
 
 Following is the rough idea how the plots would look like(`plot_internals` and `plot_all`)
@@ -645,12 +684,12 @@ The following timeline aligns with what has been mentioned in Implementation pla
 **Goal :** Community Bonding and few improvements
 
 * The goal is to get to know my mentor and other organisation members.
-* I would like to discuss more about the project with mentors and get a clear idea of workflow during the project.
-* My main focus would be to solve more and more beam problems to see for any possible bug.
+* Also, due to familiarity with SymPy for about 4 months, I would commence to code in community Bondig Period itself, if all prior discussions with the mentors are completed.
+* But still, my main focus would be to solve more and more beam problems to look for any possible bug.
 
 ### Week 1 and 2 (May 14th - May 28th)
 
-**Goal :** Complete and merge PR created for [Stage 1](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018#stage-1)
+**Goal :** Complete and merge PR created for [Stage 1](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh%3A-Create-a-Rich-2D-Beam-Solving-System/_edit#stage-1)
 
 * algorithm helping to solve statically indeterminate beams would be implemented inside `solve_for_reaction_loads` function.
 
@@ -664,7 +703,7 @@ The following timeline aligns with what has been mentioned in Implementation pla
 
 ### Week 3 and 4 (May 29th - June 11th)
 
-**Goal :** Implementation to solve multiple beam system and non-horizontal beams([Stage 2](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018#stage-2))
+**Goal :** Implementation to solve multiple beam system and non-horizontal beams([Stage 2](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh%3A-Create-a-Rich-2D-Beam-Solving-System/_edit#stage-2))
 
 * `join` method to connect two beams would be introduced. There would be three type of connections, namely `hinge`, `fixed` and `fixed at right angle`.
 
@@ -674,13 +713,13 @@ The following timeline aligns with what has been mentioned in Implementation pla
 
 ### Week 5 and 6 (June 12th - June 26th)
 
-**Goal :** implementation of `Support` class and merging PR created for stage 2. documentation/tutorials for implemented functionalities.
+**Goal :** implementation of `Support` class and merging PR created for stage 2. Addition of documentation/tutorials for implemented functionalities.
 
 * `Support` class will be implemented along with slight changes in the way `Beam` class handles reaction forces.
 
-* It will be ensured that second PR is ready to get merged.
+* It will be ensured that **Stage 2** PR is ready to get merged.
 
-* I would like to add documents for each and every functionalities.
+* I I will add documents for each and every functionalities implemented till now.
 
 ## PHASE-1 EVALUATION
 
@@ -688,7 +727,7 @@ As per above schedule, i will have completed  algorithms to solve statically ind
 
 ### Week 7 and 8 (June 27th - July 10th)
 
-**Goal :** implementation of `3dbeam` class ([Stage 3](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018#stage-3))
+**Goal :** implementation of `3dbeam` class ([Stage 3](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh%3A-Create-a-Rich-2D-Beam-Solving-System/_edit#stage-3))
 
 * the class would have `shear_modulus` as a new attribute which decides which set of equations would be used to solve the system.
 
@@ -703,16 +742,16 @@ As per above schedule, i will have completed  algorithms to solve statically ind
 
 **Goal :** completing the PR created in previous week along with addition of documentation/tutorials for `3dbeam` class
 
-* Stage 3 PR will be completed.
+* Any leftover work of **Stage 3** PR will be completed.
 
-* addition of documents added functionalities.
+* Addition of documents added functionalities of 3dbeam class.
 
 
 ### Week 10 and 11 (July 18th - July 31th)
 
-**Goal :** implementation of Plotting for continuum_mechanics ([Stage 4](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018#stage-4))
+**Goal :** implementation of Plotting for continuum_mechanics ([Stage 4](https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh%3A-Create-a-Rich-2D-Beam-Solving-System/_edit#stage-4))
 
-* Implementation of `plot_load`, plot_shear_force`, `plot_moment` methods will be done.
+* Implementation of `plot_load`, plot_shear`, `plot_moment` methods will be done.
 
 * `plot_slope` and `plot_deflection` will also be implemented.
 
@@ -720,7 +759,7 @@ As per above schedule, i will have completed  algorithms to solve statically ind
 
 * Required changes would be dont to make plots more visually appealing, readable and useful.
 
-### Final Week
+### Week 12 and 13 (August 1st – August 14th)
 
 **Goal:** Buffer Period and Wrap Up
 
@@ -731,14 +770,18 @@ As per above schedule, i will have completed  algorithms to solve statically ind
 * I would submit a report showing all the work done by me this summer and what more can be done.
 
 ## Any Plans/Commitment (During GSoC):-
-* I would be having by End Semester Examination in mid of May, so it can overlap with my first coding week. But this won't affect my work as I would prepare code for that week beforehand. After that I would be able to devote 40 - 50 hours a week during the project, since I have no other big commitments other than GSoC. 
+* I would be having my End Semester Examination in mid of May (would end by 21st), so it can overlap with my first coding week. But this won't affect my work as I would prepare code for that week beforehand. After that I would be able to devote 40 - 50 hours a week during the project, since I have no other big commitments other than GSoC.
 
-* My college would re-open by end of July, so summer break covers nearly whole coding period, allowing me to focus on my project to the fullest.
+* My next semester would start by late end of July, so summer break covers nearly whole coding period, allowing me to focus on my project to the fullest.
+
+* If I miss a particular alloted slot in some week, I will make sure to inform my mentor in advance, and would also surely make up for the time, by devoting extra time the following weeks.
 
 
 ## Post GSoc
 
-I will continue to contribute in SymPy by fixing bugs and reviewing pull requests and would look after the work done by me.
+* I will continue to contribute in SymPy by fixing bugs and reviewing pull requests and would love to engage myself more in the world of SymPy and open-source.
+
+* I would implement more topics in  continuum_mechanics module after the summers, so that it can be used for all beam related topics in a general Solid-Structures course.
 
 
 ## References :
