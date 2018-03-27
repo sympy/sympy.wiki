@@ -20,7 +20,7 @@ I am Adwait Baokar, currently pursuing Bachelor of Engineering in Information Te
 
 ## Experience
 
-I commenced my programming phase about 2 years ago with C and C++, which are the two most basic languages. I very well know the concepts of object oriented programming, thanks to C++. Python is one of the most powerful scripting language whose use is increasing day by day in many fields. I took a course for the same on Udemy. I have made a small scale game using PyGame, where we have to dodge obstacles by a car. 
+I commenced my programming phase some years ago with C and C++, which are the two most basic languages. I very well know the concepts of object oriented programming, thanks to C++. Python is one of the most powerful scripting language whose use is increasing day by day in many fields. I took a course for the same on Udemy. I have made a small scale game using PyGame, where we have to dodge obstacles by a car. 
 
 Due to my coding capabilities my professor asked me to give a presentation on Python in a seminar in my institute. For this, I created a basic personal assistant using libraries such as speech_recognition(for speech to text), bs4(BeautifulSoup for web scraping), webbrowser(for handling actions of web browser), etc. While exploring the world of programming, I also realized that web development and might come handy in some of my projects, hence, I have also learnt HTML, CSS and VBScript.<br> Here are the links to both the scripts: 
 
@@ -29,13 +29,13 @@ Due to my coding capabilities my professor asked me to give a presentation on Py
 
 ## Coding Platform
 
-I currently code in windows 10, with spyder as my primarily used IDE. I also use Atom for changes related to issues and sometimes I also use Python IDLE. Also, I have a fair amount of working experience with Ubuntu and Linux and as these platforms are majorly used, I can switch to them with ease if required. I've started using git software only 3 months ago but I am quite comfortable with it now.
+I currently code in windows 10, with spyder as my primarily used IDE. I also use Atom for changes related to resolution of issues and sometimes I use Python IDLE too. I have a fair amount of experience with Ubuntu and Linux. Since these platforms are widely used, I can switch to them with ease if required. I am also comfortable using git software.
 
 # Contributions to Sympy
 
 ## Communication with SymPy
 
-My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that are highly complex in nature and at the same time relieves the users from delving into the complicated mathematics behind it. While familiarizing myself with the library, I observed that SymPy solved all the integration problems with ease. Also I observed same was the case with derivatives as well. I like this feature of SymPy a lot and from here onward, I started digging more deep into SymPy. 
+My first encounter with SymPy happened while I was searching for the organizations selected for GSoC in the past few years. SymPy can solve problems that are highly complex in nature and at the same time relieves the users from delving into the complicated mathematics behind it. While familiarizing myself with the library, I observed that SymPy solved almost all the integration problems with ease. Also I observed same was the case with derivatives as well. I like this feature of SymPy a lot and from here onwards, I started digging more deep into SymPy. Also, I tried my hands on some calculus problems as shown below :
 ```
 >>> expr = 20/(x**2*(2/x-1)*(2-1/x)*(2+1/x))
 >>> integrate(expr, (x, 3, 4))
@@ -74,8 +74,8 @@ I would like to work on the implementation of the vector integration which is li
 ```py
 >>> N = CoordSys3D('N')
 >>> v = x*N.i + tan(x)*N.j - x**2*N.k
->>> str(Integral(v, k).doit())
-'k**2/2*N.i + (-log(cos(k)))*N.j + (-k**3/3)*N.k'
+>>> str(Integral(v, x).doit())
+'x**2/2*N.i + (-log(cos(x)))*N.j + (-x**3/3)*N.k'
 ```
 The motto of this proposal is to extend the present functionality of vector integration, to vector integration over lines, surfaces and volumes. In year 2013, Prasoon Shukla worked on the topic vector calculus. In his [PR](https://github.com/sympy/sympy/pull/2208), we can clearly see that some work on integral calculus has been done, but not completed. I would propose to start the work from basic(or adapt from the PR) and also implement some of the theorems in the vector integration.
 We can think to get the output as follows:
@@ -108,10 +108,11 @@ As I mentioned above, vector integration is widely used in the fields of physics
 1. Green's theorem - line integral around a closed curve and surface integral bounded by curve
 2. Stokes theorem - integral of curl of vector field over some surface and line integral of vector field
 3. Divergence theorem - integral over a closed surface to volume integral
+4. Fundamental theorem of line integrals(gradient theorem) - It can prove essential to find line integrals
 
-As we all know, that the base of all above matter is integrals. The mathematics involved behind these integrals can be difficult to handle with. The physical nature of these subjects is also somewhat left behind and we get totally mathematical about it. <br>
+As we all know, that the base of the topic mentioned above matter is integrals. The mathematics involved behind these can be difficult to handle with. <br>
 
-CAS can come handy in such case of complication. SymPy has a well built and tested module of integrals which can perform double and triple integrals also, which can be helpful in achieving the objectives of this project. We don't have to worry about the length and complexity of calculations as algorithms written will do their work. Therefore, in my perception, this project should be supported by CAS.
+CAS can come handy in such case of complication. SymPy has a well built and tested module of integrals which can perform double and triple integrals and thus can prove helpful in achieving the objectives of this project. This project should be supported by CAS, as the algorithms written should be able to reduce the complexity of the calculations.
 
 ## Brief Overview
 In the current sympy.vector package, there is a minute thing that is missing, and that is a check for if a scalar function is harmonic or not. Any real function (say u(x, y)) with continuous second partial derivatives, which is present in a system of coordinates and satisfies Laplace's equation : <br><br>
@@ -126,17 +127,27 @@ is_harmonic(self):
     else:
         return False
 ```
+**Note:** Now the actual implementation of vector integration will start.
 
-I will start by implementing parametric equations in 3-D (it is the most general form). We can also implement it for 2-D. We have to add a method to define a parametric equation in one and two variables for 3-D. For example, we can have a class for it which will contain both the types of equations. These parametric equations will represent a parametric region defined by the x,y and z components of the equation.
+I will start by implementing parametric equations in 3-D (it is the most general form). We can also implement it for 2-D. For example, we can have a base class for it which will contain both the types of equations and hold methods common to all of the parametric equations. These parametric equations will represent a parametric region defined by the x,y and z components of the equation. An output API can be considered as follows :
 ```py
 >>> p = parametric_equation(1, (t**2, t, sin(t)), (t, 0, 1))
 >>> p
 (t**2, t, sin(t), (t, 0, 1))
 # It will generate a parametric equation in one variable with x=t**2, y=t and z=sin(t) from t=0 to t=1
 ```
+We can think of some methods to add for this base class such as: 
+* `number_of_parameters` :  It will display the number of variables with which our parametric region is defined.
+* `variable_1` : It will return first variable of parametric equation in case of two variables. While in case of equation in one variable, it will only return one variable, when this method will be called.
+* `variable_2` : It will return second variable of parametric equation in case of two variables. In case of equation in one variable, we can generate error when this method will be called.
+* `x_component` : It will show the x component of parametric equation
+* `y_component` : It will show the y component of parametric equation
+* `z_component` : It will show the z component of parametric equation
+* `limits_of_region` : It will return the upper and lower limits of the variables (one in case of line integrals and two in case of surface integrals)
 
 We will be needing a base class for all the 3 types of vector integral which will be a holder for all methods common to the vector integrals. This class can be called as `VectorIntegral`. We can think of methods like:
 * `eval:` Return the answer of the integral. Return `self` if cannot evaluate it.
+* `gradient_theorem:` Apply the fundamental theorem of calculus to integrals. Error is generated if called upon surface and volume integrals.
 * `greens_theorem:` Apply green's theorem to integrals. Generate error if called on surface and volume integrals. Only for 2-D
 * `divergence_theorem:` Apply divergence theorem to integrals. Generate error if called on surface and line integrals. Call `greens_theorem` if vector is of 2-D
 * `stokes_theorem:` Apply stokes theorem to integrals. Generate error if called on surface and volume integrals. Call `greens_theorem` if vector is of 2-D
@@ -162,6 +173,7 @@ The output can be:
 -------
    3
 
+# An example of line integration of vector field is displayed above in the ‘Outline’ section
 >>> S = CoordSys3D('S')
 >>> vect = (S.x + S.x*S.y**2)*S.i + 2*(S.x**2*S.y - S.y**2*sin(S.y)*S.j)
 >>> line_integrate(vect).greens_theorem((x, 0, 1), (y, 1, 2), evaluate=False)
@@ -174,6 +186,13 @@ surface_integrate(curl(vect)) # If vector is 2-D, green's theorem will be called
 # If evaluate is set to True, it will give the answer of surface integral with proper limit values
 ```
 **Note**: I have some ideas about the output structure of stokes and green's theorem and would like to discuss with the mentors before finalizing one
+
+As for `gradient_theorem`, there can be 2 cases : 
+* Case-1 : We are given a scalar function f(x, y, z) over the path described by parametric equation in one variable such that F(x, y, z) = ∇(f(x, y, z)). In this case, line integral of F(x, y, z) is equal to `f(P) - f(Q)` where P and Q are the points corresponding to the lower limit and upper limit of the parametric equation.
+* Case-2 : We are given a vector field `u(x, y, z).i + v(x, y, z).j + w(x, y, z).k` from point P to point Q such that F(x, y, z) = ∇(f(x, y, z)). We have to calculate integral of all the three functions of vector with respect to their base scalars associated. If they are equal, then we will follow the procedure mentioned in case-1. Otherwise error will be generated.
+
+These are the 2 ways in which we can apply fundamental theorem of calculus. This is a potential idea which is to be discussed with mentor before implementing.
+
 
 ### Surface Integrals
 In mathematics, a surface integral is a generalization of multiple integrals to integration over surfaces. It can be thought of as the double integral analog of the line integral. Given a surface, one may integrate over its scalar fields (that is, functions which return scalars as values), and vector fields (that is, functions which return vectors as values). Surface integrals have applications in physics, particularly with the theories of classical electromagnetism.
@@ -268,8 +287,7 @@ An example output API for volume integral can be:
 ```
 
 ### Additional Information 
-There is one thing I would like to fix. Although it is not related to integrals, but since I am working with the module vector, I want to fix this in the duration of the project. 
-Someone on the chat rooms posted this error, here goes:
+There is one thing I would like to fix. Although it is not related to integrals, but since I am working with the module vector, I want to fix this in the duration of the project. This error occurs when we try to multiply a vector with a matrix and vice versa. For example:
 ```py
 In [4]: a = Vector([1, 2, 3])
 
@@ -376,13 +394,13 @@ E:\Git clone\sympy\sympy\core\decorators.py in binary_op_wrapper(self, other)
 
 RecursionError: maximum recursion depth exceeded while calling a Python object
 ```
-I would like to fix this as it is a part of vector module and this project is based on vectors. 
+Although it is out of the core subject of the project, I would like to fix this as it is a part of vector module and this project is based on vectors. 
 
 # Timeline
 ## Community Bonding Period (23rd April - 14th May)
-* The goal of community bonding period will be to get acquainted with SymPy, my mentors and other students of the program. I will read more in detail on this topic and rectify any left out loopholes. I will discuss the proposed project with my mentors and will act further according to the advices
+* The goal of community bonding period will be to get acquainted with SymPy, my mentors and other students of the program. I will read more in detail on this topic and rectify any left out loopholes. I will discuss the proposed project with my mentors and will act further according to their advices
 * I will create a blog and start writing short summaries of conversations happening with the mentors and progress of the project every week
-* I will also try to get more knowledge on the coding conventions of SymPy, so that it will be easy for me to code my project.
+* I will also try to get more knowledge on the coding conventions of SymPy, so that it will be easy for me to complete the project.
 
 ## Week 1 and Week 2 (14th May - 27th May)
 My semester exams are from 10th May - 28th May. So this period will be for some easier things to implement so that there will be no loss on either side.
@@ -400,7 +418,7 @@ My semester exams are from 10th May - 28th May. So this period will be for some 
 ## Week 5 and Week 6 (11th June - 24th June)
 * Implement line integral for vector fields.
 * Add methods `greens_theorem` and `stokes theorem` 
-* I will start writing tests for the whole of class `LineIntegral`
+* Implementation of `gradient_theorem` and writing tests for the whole of class `LineIntegral`
 
 ## Week 7 and Week 8 (25th June - 8th July)
 * Base class for `SurfaceIntegral`
@@ -419,8 +437,12 @@ My semester exams are from 10th May - 28th May. So this period will be for some 
 * Start with the documentation and addition of examples.
 * Reviewing and cleaning up of code.
 
-**Note:** I have my semester exams from 10th May to 28th May. So work in that period would be lessened. I have mentioned the tasks to be completed within this duration in the above section. Otherwise I have no other engagements except GSoC, so I will devote most of my time towards completion of my project. I will be able to provide 45 hours in a week and 40 hours on an average. If I am forced to take any leave in case of urgency, I will inform the mentor about the leave and will compensate the incomplete work.
-After the completion of project, I will fix the leftover bugs(if any). I have enjoyed working with SymPy in these past 3 months, so I plan to continue working with SymPy, fixing issues, reviewing PR's and helping out new comers who wish to contribute to the community.
+## Week 13 (6th August - 14th August)
+* I will resolve all the PR issues and submit a final report.
+
+
+**Note:** I have my semester exams from 10th May to 28th May, so I might not be able to do this full time. I have mentioned the tasks to be completed within this duration in the above section, otherwise I have no other engagements except GSoC. I will devote most of my time towards completion of my project in which I will be able to devote 45 hours in a week and 40 hours on an average. If I am forced to take any leave in case of urgency, I will inform the mentor about the leave and will compensate the time lost accordingly.
+I will fix the leftover bugs(if any), after the completion of project as well. I have thoroughly enjoyed working with SymPy in these past 3 months, so in future, I plan to continue working with SymPy, fixing issues, reviewing PR's and helping out new comers who wish to contribute to the community.
 
 # References
 * [Vector Calculus](https://en.wikipedia.org/wiki/Vector_calculus)
