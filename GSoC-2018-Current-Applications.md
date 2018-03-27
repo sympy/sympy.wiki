@@ -1,3 +1,17 @@
+# Parsing
+## Personal Info
+
+**Name:** Samyak Jain
+
+**University:** VIT Vellore
+
+**Email:** samtan106@gmail.com
+
+**Github Handle:** [samyak-jain](https://github.com/samyak-jain)
+
+**Application:** [Parsing](https://docs.google.com/document/d/1ftdKWvoJB3DqgrtNGZKTDyU4cuA5N6hBwPnIsnMeMN8/edit?usp=sharing)
+
+
 # Adding benchmarks and improving performance
 ## Personal Info
 
