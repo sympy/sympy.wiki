@@ -106,18 +106,6 @@
 
 **Application**: [GSoC 2018 Application ](https://docs.google.com/document/d/182Rgcxba5miEk4lpQEbxgqYZNPuH5U-zvDVxqPesi4o/edit)
 
-# Complex Analysis in SymPy
-
-## Personal Info
-
-**Name**: Gagandeep Singh
-
-**College**: Indian Institute of Technology, Jodhpur
-
-**Email**: gdp.1807@gmail.com
-
-**Github** **Username**: czgdp1807, gdp1807
-
 # Autolev Parser
 ## Personal Info
 
