@@ -108,6 +108,7 @@ projects below that you would be willing to mentor.
 * Jason Moore - moorepants@gmail.com: Physics, Engineering, Codegen
 * Sudhanshu Mishra - sudmishra01@gmail.com
 * Valeriia Gladkova - valeriia.gladkova@gmail.com - Group Theory and anything else algebraic
+* Abdullah Javed Nesar - abduljaved1994@gmail.com - Rubi
 
 # Table of Contents
 
