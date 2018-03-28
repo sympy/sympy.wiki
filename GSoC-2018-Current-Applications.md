@@ -223,3 +223,16 @@
 **Github username**: [Yathartha22](https://github.com/Yathartha22)
 
 **Application**: [Completing Solvers: Solveset](https://docs.google.com/document/d/1kcZCdQuY3XxgHPuSA8vvwc6O8AbVZ-nYskMuXIia9hA/edit#)
+
+# Improving the Plotting Module
+## Personal Info
+
+**Name** : Subhash Saurabh
+
+**College** : Indian Institute of Technology, Guwahati
+
+**Email** : subhashsaurabh419@gmail.com
+
+**Github** **Username** : [Subhash-Saurabh](https://github.com/Subhash-Saurabh)
+
+**Application** : [Improving the Plotting Module](https://github.com/sympy/sympy/wiki/GSOC-2018-Application-Subhash-Saurabh:-Improving-the-Plotting-Module)
