@@ -1,6 +1,6 @@
 = Introduction =
 
-Geometric algebra is a real Clifford algebra over a real vector space of signature <math>(p,q)</math> presented in a form that is most suitable for physical applications.  The main references for geometric algebra are '''Clifford Algebra to Geometric Calculus''' by Hestenes and Sobczyk and '''Geometric Algebra for Physicists''' by Doran and Lasenby.  The Hestenes's book is extremely dense so that the best introduction is the book by Doran and Lasenby.  The main websites for geometric algebra are Hestenes[http://www.mrao.cam.ac.uk/~clifford/] and the Cambridge [http://modelingnts.la.asu.edu/] websites.  On the Cambridge website is the introductory paper "Imaginary Numbers are Not Real" which is a quick introduction to the subject.
+Geometric algebra is a real Clifford algebra over a real vector space of signature <math>(p,q)</math> presented in a form that is most suitable for physical applications.  The main references for geometric algebra are '''Clifford Algebra to Geometric Calculus''' by Hestenes and Sobczyk, and '''Geometric Algebra for Physicists''' by Doran and Lasenby.  Hestenes' book is extremely dense, so the book by Doran and Lasenby is better as introductory material.  The main websites for geometric algebra are Hestenes' at http://geocalc.clas.asu.edu/, and the Cambridge group's at  http://geometry.mrao.cam.ac.uk/. On the Cambridge website is the introductory paper "Imaginary Numbers are Not Real", which is a quick introduction to the subject.
 
 == Axioms ==
 
