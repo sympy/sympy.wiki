@@ -236,3 +236,17 @@
 **Github** **Username** : [Subhash-Saurabh](https://github.com/Subhash-Saurabh)
 
 **Application** : [Improving the Plotting Module](https://github.com/sympy/sympy/wiki/GSOC-2018-Application-Subhash-Saurabh:-Improving-the-Plotting-Module)
+
+
+# Extending Diophantine Equations Module
+## Personal Info
+
+**Name** : Panagiotis Chantzaras
+
+**College** : University of Glasgow
+
+**Email** : pchantza@gmail.com
+
+**Github** **Username** : slacker404
+
+**Application** : [Extending Diophantine Equations Module](https://drive.google.com/file/d/1G6uFZDwE_nYzb_KyYFc8oTZfh0GCBidH/view?usp=sharing)
