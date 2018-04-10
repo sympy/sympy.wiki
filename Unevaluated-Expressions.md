@@ -1,6 +1,8 @@
 # Unevaluated Expressions
 
-These are some thoughts on unevaluated expressions in SymPy.
+These are some thoughts on unevaluated expressions in SymPy. See also my
+thoughts at https://github.com/sympy/sympy/issues/14560 and
+https://github.com/sympy/sympy/issues/13999.
 
 - Aaron
 
