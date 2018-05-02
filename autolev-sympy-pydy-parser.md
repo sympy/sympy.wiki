@@ -32,6 +32,10 @@ MotionGenesis which he uses in his Stanford classes. If you can get a copy, it
 could be useful, but I think it is geared primarily towards undergraduate
 dynamics and does not have much if anything from Kane's method.
 
+Here is an tutorial from Autolev 4.1:
+
+http://www2.mae.ufl.edu/~fregly/PDFs/autolev_tutorial.pdf
+
 # Example Autolev Scripts
 
 ## Simple Examples
