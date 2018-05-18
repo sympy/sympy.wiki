@@ -447,6 +447,8 @@ To ensure everything stays in shape, let’s see if all tests pass::
     $ ./bin/test
     $ ./bin/doctest
 
+If you are on Windows, you may need to run the commands like ``python bin/test`` instead. 
+
 Each command will show a *DO NOT COMMIT* message if any of the tests it runs does not pass.
 
 bin/test and bin/doctest do fast tests (those that take seconds). You'll want to run them whenever your code is supposed to work and not break anything.
