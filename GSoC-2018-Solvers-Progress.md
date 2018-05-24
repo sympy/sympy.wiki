@@ -10,8 +10,8 @@
 
 | Week # | Goals | Blog Post | Status/PR Links (if any) |
 | ---------- | --------------- | ----- | ---------- |
-| Community Bonding | nlinsolve | [nlinsolve and non symbol solver](http://shekharrajak.github.io/Community-Bonding-Period/) | [PR #11111](https://github.com/sympy/sympy/pull/11111)[PR #11128](https://github.com/sympy/sympy/pull/11128)
-| 1 | nlinsolve continue | [nlinsolve features](http://shekharrajak.github.io/Coding-Period-Week-1/) | -
+| Community Bonding | transolve | [The plan](https://yathartha22.github.io//gsoc-week-1) | [14736](https://github.com/sympy/sympy/pull/14736)
+
 
 
 
@@ -23,13 +23,17 @@
 * Attendees: Yathartha Joshi, Amit Kumar
 
 #### Minutes of Meeting:
-- Fill in
+- 1 hr.
 
 #### Goals
-- Fill in
+- Discussion on the timings of weekly meetings.
+- Plan for implementing transolve.
+    - Documenting the how transolve works, how it is better than `_tsolve`.
+    - Importing tests from solve.
+    - Objectives to be taken care while designing: extensibility, proof of correctness, readablity, seperation of concern etc.
 
 #### Pull Requests to review (if any): 
-- Fill in
+- [14736](https://github.com/sympy/sympy/pull/14736)
 
 ### Meeting #02
 * Date: TBA
