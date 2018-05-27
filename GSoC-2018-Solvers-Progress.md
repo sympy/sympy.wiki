@@ -10,7 +10,10 @@
 
 | Week # | Goals | Blog Post | Status/PR Links (if any) |
 | ---------- | --------------- | ----- | ---------- |
-| Community Bonding | transolve | [The plan](https://yathartha22.github.io//gsoc-week-1) | [14736](https://github.com/sympy/sympy/pull/14736)
+| Community Bonding | transolve | [The plan](https://yathartha22.github.io//gsoc-week-1) | --
+|1| design and document transolve|[Week 1](https://yathartha22.github.io//gsoc-week-1) | [14736](https://github.com/sympy/sympy/pull/14736)
+|2| Implementing transolve| |[14736](https://github.com/sympy/sympy/pull/14736)
+
 
 
 
@@ -23,28 +26,71 @@
 * Attendees: Yathartha Joshi, Amit Kumar
 
 #### Minutes of Meeting:
-- 1 hr.
+- Plans for community bonding period
+
+  Since most of the time of community bonding period, I will be having my examinations and practicals upto 18 
+  May 2018, so I will be contributing full time after that.
+
+- Frequency of meetings
+
+  Another thing that was discussed was the frequency of meetings. So Amit and I agreed upon having meetings on 
+  weekly basis, probably Saturday/Sunday. Also, Amit suggested on having a gitter channel for discussions on 
+  Solvers project and giving updates on the progress.
+
+- Plan for implementing transolve.
+
+  How transolve will be implemented and what will be its flow was discussed. Amit suggested on having a thorough 
+  understanding of `_tsolve` and its workflow. What makes it is so powerful, its pros and cons and everything 
+  should be noted down and taken care while implementing in `transolve`. Also all its tests needs to be imported 
+  to `solveset` to make it atleast as powerful as `solve`
+
 
 #### Goals
-- Discussion on the timings of weekly meetings.
-- Plan for implementing transolve.
-    - Documenting the how transolve works, how it is better than `_tsolve`.
-    - Importing tests from solve.
-    - Objectives to be taken care while designing: extensibility, proof of correctness, readablity, seperation of concern etc.
+
+ - Documenting how transolve works, how it is better than `_tsolve`.
+ - Design of the api of transolve. 
+ - Objectives to be taken care while designing: extensibility, proof of correctness, readablity, seperation of concern etc.
 
 #### Pull Requests to review (if any): 
 - [14736](https://github.com/sympy/sympy/pull/14736)
 
 ### Meeting #02
+* Date: Sunday,  27th May 2018
+* Time: 10:30 A.M - 11:30 A.M (IST)
+* Attendees: Yathartha Joshi, Amit Kumar, Harsh Gupta
+
+#### Minutes of Meeting:
+- I have started working on the design of the API of `transolve`. Amit have stressed on making `transolve` extensible and modular to which I suggested an idea of making transolve solve equation in two steps: first, identifying the type of the equation and second, solving the equation. Both these will have heuristics implemented in helper functions making it completly modular.
+
+- Another aspect should be making transolve extensible. The design of the transolve should be such that it should be an easy task to add a new class of equations.
+
+- Proof of correctness
+
+  Every helper implemented with some heuristics should have a proof of correctness. Amit and Harsh sugggested 
+  that every helper solver should contain documentation of how it solves the equation with examples explaining 
+  it.
+
+- Proper documentation
+
+  Amit also suggested to write a descriptive documentation for transolve. Following points should be covered 
+  while documenting:
+    - Why and how `transolve` is better than `_tsolve`.
+    - How `transolve` solves equations.
+    - Way to add new class of equations.
+    - Examples.
+    - Should be readable.
+
+  For this Amit and Harsh suggested to have a read of the [ode](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py) module.
+
+#### Goals
+- Importing all tests from solve.
+- Writing proper and descriptive documentation.
+- Proper design of API and proof of correctness of helpers.
+
+#### Pull Requests to review (if any): 
+- [14736](https://github.com/sympy/sympy/pull/14736)
+
+### Meeting #03
 * Date: TBA
 * Time: TBA
 * Attendees: Yathartha Joshi, Amit Kumar
-
-#### Minutes of Meeting:
-- TODO
-
-#### Goals
-- TODO
-
-#### Pull Requests to review (if any): 
-- TODO
