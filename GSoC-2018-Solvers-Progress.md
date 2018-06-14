@@ -11,9 +11,10 @@
 | Week # | Goals | Blog Post | Status/PR Links (if any) |
 | ---------- | --------------- | ----- | ---------- |
 | Community Bonding | transolve | [The plan](https://yathartha22.github.io//gsoc-week-1) | --
-|1| design and document transolve|[Week 1](https://yathartha22.github.io//gsoc-week-1) | [14736](https://github.com/sympy/sympy/pull/14736)
-|2| Implementing transolve| |[14736](https://github.com/sympy/sympy/pull/14736)
-
+|1| design and document transolve|[Week 1](https://yathartha22.github.io//gsoc-week-1) | [# 14736](https://github.com/sympy/sympy/pull/14736)
+|2| Implementing transolve| [Week 2](https://yathartha22.github.io//gsoc-week-2) |[# 14736](https://github.com/sympy/sympy/pull/14736)
+|3| Continuing with transolve| [Week 3](https://yathartha22.github.io//gsoc-week-3)|[# 14736](https://github.com/sympy/sympy/pull/14736)
+|4| Finishing transolve and starting logsolver| [Week 4](https://yathartha22.github.io//gsoc-week-4)|[# 14736](https://github.com/sympy/sympy/pull/14736), [# 14792](https://github.com/sympy/sympy/pull/14792)
 
 
 
@@ -91,6 +92,35 @@
 - [14736](https://github.com/sympy/sympy/pull/14736)
 
 ### Meeting #03
-* Date: TBA
-* Time: TBA
+* Date: Friday, 8th June 2018
+* Time: 10:30 AM - 11:30 AM (IST)
 * Attendees: Yathartha Joshi, Amit Kumar
+
+#### Minutes of Meeting:
+
+- Amit pointed out few changes that need to be made in the documentation: adding proof of correctness, typos,
+making it more descriptive and accurate. Also building the documentation for sphinx
+
+- We agreed upon for making exponential solver only work for real domain as of now.
+
+- Importance of the `flag` variable was discussed, we concluded that it should not be used as of now, as there is no case that would be solved by its inclusion, including it would rather make things complicated.
+
+- Also, Amit suggested on getting the coverage report of the `solveset` that would help in determining the extent to which tests are taken care.
+
+- Initial plan for logsolver was discussed. A separate PR would be created in this regard.
+
+- Also work should be started on lambert equations.
+
+- Amit also suggested on reading the book [Clean Code](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf) which will help in writing clean and efficient code.
+
+#### Goals
+
+- Bulding the documentation for Sphinx
+- Generating coverage report.
+- Implementing log solver
+- reading book
+- finishing PR #14736
+
+#### Pull Requests to review (if any):
+
+[#14736](https://github.com/sympy/sympy/pull/14736/), [#14792](https://github.com/sympy/sympy/pull/14792)
