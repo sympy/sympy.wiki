@@ -48,9 +48,10 @@ section below.
   * Derivatives by a variable a symbolic number of times, like `diff(f(x), (x,
     n))` to represent `d^nf/dx^n`, where `n` can be symbolic.
   * various improvements to `Piecewise` and `piecewise_fold`.
-    [#12924](https://github.com/sympy/sympy/pull/12924), [#12924](https://github.com/sympy/sympy/pull/12924)
-  * Make Pow.subs to not use fractional powers for noncommutative objects
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#12951](https://github.com/sympy/sympy/pull/12951),
+    [#12920](https://github.com/sympy/sympy/pull/12920)
+  * Make Pow.subs not use fractional powers for noncommutative objects
+    [#13018](https://github.com/sympy/sympy/pull/13018)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -60,7 +61,9 @@ section below.
     now be computed. [#14190](https://github.com/sympy/sympy/pull/14190) by
     [Keshri Kumar Rushyam](https://github.com/rushyam).
   * pairwise intersections.
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#12963](https://github.com/sympy/sympy/pull/12963)
+  * Added `closing_angle` which represents the angle of one linear entity
+    relative to another. [#13002](https://github.com/sympy/sympy/pull/13002)
 
 * groups
   * It is now possible to check if a finitely presented group is infinite with
@@ -107,7 +110,7 @@ section below.
 
 * holonomic
   * Generalize Holonomic to work on symbolic powers
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#12989](https://github.com/sympy/sympy/pull/12989)
 
 * interpolation
   * A spline of given degree that interpolates given data points can be
@@ -128,7 +131,7 @@ section below.
     newly by accepting `ln_notation` as a boolean (default=`False`) keyword
     argument. ([#14180](https://github.com/sympy/sympy/pull/14180))
   * Add `mathml` and `cxxcode` to `from sympy import *`.
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#12937](https://github.com/sympy/sympy/pull/12937)
 
 * probability
   * The characteristic function of a probability distribution can be computed
@@ -144,49 +147,58 @@ section below.
 
 * sets:
   * Ordinals can now be represented in Cantor normal form, and arithmetics can
-be performed which includes addition, multiplication, and basic
-exponentiation. [#13682](https://github.com/sympy/sympy/pull/13682) by [Ashish
-Kumar Gaurav](https://github.com/ashishkg0022)
+    be performed which includes addition, multiplication, and basic
+    exponentiation. [#13682](https://github.com/sympy/sympy/pull/13682) by
+    [Ashish Kumar Gaurav](https://github.com/ashishkg0022)
   * SetExpr and arithmetic expressions of sets now supported (via
     multimethods).
 
-* solveers
+* solvers
   * Enable initial condition solving in `dsolve`
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#11264](https://github.com/sympy/sympy/pull/11264)
 
 * solveset
   * Solveset now supports exponential equations with negative base.
 [#13923](https://github.com/sympy/sympy/pull/13923) by [Yathartha
 Joshi](https://github.com/Yathartha22)
 
+* tensor
+  * do not require assumptions to be set on Idx bounds.
+    [#12888](https://github.com/sympy/sympy/pull/12888)
+
 * units
   * add SI base units to sympy.physics.units.systems
-    [#12872](https://github.com/sympy/sympy/pull/12872)
+    [#12897](https://github.com/sympy/sympy/pull/12897)
   * Implemented get_dimensional_expr for Derivative
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#13003](https://github.com/sympy/sympy/pull/13003)
+  * Implemented Quantity.get_dimensional_expr() for functions
+    [#13011](https://github.com/sympy/sympy/pull/13011)
 
 * vector
   * inverse transformation equations into vector module
     [#12872](https://github.com/sympy/sympy/pull/12872)
   * transformation equations for rotation matrix
-    [#12924](https://github.com/sympy/sympy/pull/12924)
+    [#12960](https://github.com/sympy/sympy/pull/12960)
+  * Add method for inverse rotation matrix
+    [#13034](https://github.com/sympy/sympy/pull/13034)
 
 ## Minor changes
 
 * `free_symbols` and `find_dynamicsymbols` methods now available for vectors directly, if accompanied by a reference frame argument. [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
 
-* simplify `Relational.canonical` [#12872](https://github.com/sympy/sympy/pull/12872)
+* simplify `Relational.canonical`
+  [#12906](https://github.com/sympy/sympy/pull/12906)
 
 * fix `(z**r).is_algebraic` where `z` is algebraic and `r` is rational
   [#12924](https://github.com/sympy/sympy/pull/12924)[<8;52;35m
 
 * Remove `register` keyword from C++17 standard in `cxxcode`
-  [#12924](https://github.com/sympy/sympy/pull/12924)
+  [#12964](https://github.com/sympy/sympy/pull/12964)
 
 * Allow `autowrap`'s tempdir to be a relative path
-  [#12924](https://github.com/sympy/sympy/pull/12924)
+  [#12944](https://github.com/sympy/sympy/pull/12944)
 
 * Fix symbols with superscripts raised to a power in the LaTeX printer
-  [#12924](https://github.com/sympy/sympy/pull/12924)
+  [#12894](https://github.com/sympy/sympy/pull/12894)
 
 ## Authors
