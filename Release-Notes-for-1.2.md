@@ -65,6 +65,10 @@ code.
 
 ## New features
 
+* algebras
+  * add new algebras submodule
+  * add Quaternion class [#13285](https://github.com/sympy/sympy/pull/13285)
+
 * calculus
   * periodicity: added support for modulo operation
     [#13226](https://github.com/sympy/sympy/pull/13226)
@@ -72,6 +76,8 @@ code.
     [#13335](https://github.com/sympy/sympy/pull/13335)
   * Finite Set domains for `function_range`
     [#13479](https://github.com/sympy/sympy/pull/13479)
+  * Fix `function_range` for periodic functions
+    [#13512](https://github.com/sympy/sympy/pull/13512)
 
 * combinatorics
   * Support added for computing binomial(n, k) where k can be noninteger and n
@@ -87,7 +93,8 @@ code.
     [#13074](https://github.com/sympy/sympy/pull/13074),
     [#13282](https://github.com/sympy/sympy/pull/13282),
     [#13309](https://github.com/sympy/sympy/pull/13309),
-    [#13204](https://github.com/sympy/sympy/pull/13204)
+    [#13204](https://github.com/sympy/sympy/pull/13204),
+    [#12587](https://github.com/sympy/sympy/pull/12587)
   * Make Pow.subs not use fractional powers for noncommutative objects
     [#13018](https://github.com/sympy/sympy/pull/13018)
   * nullary undefined functions (like `f = Function('f'); f()`) are now
@@ -106,12 +113,39 @@ code.
     [#12945](https://github.com/sympy/sympy/pull/12945)
   * Allow Floats to be created from NumPy floats
     [#13426](https://github.com/sympy/sympy/pull/13426)
+  * Fix some incorrect comparisons between numbers
+    [#13429](https://github.com/sympy/sympy/pull/13429)
+  * removed x**1.0 == x hack from the core (they are now unequal, remember
+    that `==` in SymPy means symbolic, not mathematical equality)
+    [#13518](https://github.com/sympy/sympy/pull/13518)
+  * Subs substitution now supports derivative by indexed objects in various
+    cases [#13452](https://github.com/sympy/sympy/pull/13452)
+  * Add more simplifications for Mod
+    [#13581](https://github.com/sympy/sympy/pull/13581)
+  * make `f(1).is_number` give False, where `f = Function('f')`
+    [#13619](https://github.com/sympy/sympy/pull/13619)
+  * allow differentiating with respect to tuples, returning an Array type
+    [#13655](https://github.com/sympy/sympy/pull/13655)
+  * correct sympify for numpy arrays of size 1
+    [#13926](https://github.com/sympy/sympy/pull/13926)
 
 * codegen
   * add a code printer for GLSL (`glsl_code`)
     [#12713](https://github.com/sympy/sympy/pull/12713)
   * add support for tensorflow 1.0+
     [#13413](https://github.com/sympy/sympy/pull/13413)
+  * added printer flag so that printer can be passed to codegen()
+    [#13587](https://github.com/sympy/sympy/pull/13587)
+  * Add support for fmod in ccode
+    [#13692](https://github.com/sympy/sympy/pull/13692)
+  * add more functions to rcode
+    [#13840](https://github.com/sympy/sympy/pull/13840)
+  * add more functions to jscode
+    [#13832](https://github.com/sympy/sympy/pull/13832)
+
+* crypto
+  * Add Goldwasser Micali Encryption
+    [#13666](https://github.com/sympy/sympy/pull/13666)
 
 * functions
   * Improve trigonometric function evaluation and logarithmic rewrite
@@ -122,6 +156,16 @@ code.
     [#11870](https://github.com/sympy/sympy/pull/11870)
   * use gmpy to compute `binomial` if it is installed
     [#13394](https://github.com/sympy/sympy/pull/13394)
+  * fix for B-Splines of higher than 1 degree with repeated knots
+    [#12214](https://github.com/sympy/sympy/pull/12214)
+  * allow Min and Max to be rewritten in terms of Abs
+    [#13614](https://github.com/sympy/sympy/pull/13614)
+  * add some assumptions for Catalan numbers
+    [#13628](https://github.com/sympy/sympy/pull/13628)
+  * Added an interpolating_spline function for symbolic interpolation of
+    splines [#13829](https://github.com/sympy/sympy/pull/13829)
+  * Implement more special values of polylogarithm, without exp_polar for s=1
+    [#13852](https://github.com/sympy/sympy/pull/13852)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -138,6 +182,8 @@ code.
     [#13318](https://github.com/sympy/sympy/pull/13318)
   * Implemented a length property for the Curve class.
     [#13328](https://github.com/sympy/sympy/pull/13328)
+  * make arbitrary_point of Plane run through all points
+    [#13807](https://github.com/sympy/sympy/pull/13807)
 
 * groups
   * It is now possible to check if a finitely presented group is infinite with
@@ -186,6 +232,12 @@ code.
   * Generalize Holonomic to work on symbolic powers
     [#12989](https://github.com/sympy/sympy/pull/12989)
 
+* integrals
+  * Rewrite Abs and sign as Piecewise for
+    integration[#13930](https://github.com/sympy/sympy/pull/13930)
+  * Integrate Max and Min by rewriting them as Piecewise
+    [#13919](https://github.com/sympy/sympy/pull/13919)
+
 * interpolation
   * A spline of given degree that interpolates given data points can be
     constructed with `interpolating_spline`.
@@ -201,10 +253,19 @@ code.
   * Matrices can be used as deriving variable.
   * Matrix norm for order 1 has been added
     [#12616](https://github.com/sympy/sympy/pull/12616)
+  * add MatrixExpr.from_index_summation, which parses expression of matrices
+    with explicitly summed indices into a matrix expression without indices,
+    if possible [#13542](https://github.com/sympy/sympy/pull/13542)
 
 * physics.optics
   * Added transverse_magnification
     [#10625](https://github.com/sympy/sympy/pull/10625)
+  * Implemented Brewster's Angle in Optics Module
+    [#13756](https://github.com/sympy/sympy/pull/13756)
+
+* physics.wigner
+  * Make wigner_9j work for certain half-integer argument combinations
+    [#13602](https://github.com/sympy/sympy/pull/13602)
 
 * polys
   * `degree` now requires a generator to be specified for multivariate
@@ -220,6 +281,8 @@ code.
     number field. [#13304](https://github.com/sympy/sympy/pull/13304)
   * add `srepr` printer for `DMP`
     [#13367](https://github.com/sympy/sympy/pull/13367)
+  * added Finite ring extensions to the `agca` submodule
+    [#13378](https://github.com/sympy/sympy/pull/13378)
 
 * printing
   * Latex printer now supports custom printing of logarithmic functions by
@@ -231,6 +294,8 @@ code.
     SymPy recreatable way. [#13141](https://github.com/sympy/sympy/pull/13141)
   * change the set pretty printer to print with {}
     [#12087](https://github.com/sympy/sympy/pull/12087)
+  * fix LaTeX dagger printing
+    [#13672](https://github.com/sympy/sympy/pull/13672)
 
 * probability
   * The characteristic function of a probability distribution can be computed
@@ -251,10 +316,16 @@ code.
     [Ashish Kumar Gaurav](https://github.com/ashishkg0022)
   * SetExpr and arithmetic expressions of sets now supported (via
     multimethods).
+  * Singleton sets (Reals, Complexes, etc.) can now be accessed without `S`
+    [#11383](https://github.com/sympy/sympy/pull/11383),
+    [#12524](https://github.com/sympy/sympy/pull/12524),
+    [#13572](https://github.com/sympy/sympy/pull/13572),
+    [#13572](https://github.com/sympy/sympy/pull/13572)
 
 * simplify
   * improve simplification of Min and Max
-    [#13054](https://github.com/sympy/sympy/pull/13054)
+    [#13054](https://github.com/sympy/sympy/pull/13054),
+    [#13599](https://github.com/sympy/sympy/pull/13599)
   * New function `gammasimp` separated from `combsimp`. `combsimp` does not
     apply gamma function simplifications that may make an integer argument
     non-integer. Also various improvements to both.
@@ -267,6 +338,8 @@ code.
     [#13259](https://github.com/sympy/sympy/pull/13259)
   * improve the efficiency of `cse`
     [#13221](https://github.com/sympy/sympy/pull/13221)
+  * Allow cse of unevaluated expressions
+    [#13271](https://github.com/sympy/sympy/pull/13271)
 
 * solvers
   * Enable initial condition solving in `dsolve`
@@ -275,17 +348,24 @@ code.
     imaginary coefficients [#13296](https://github.com/sympy/sympy/pull/13296)
   * the solvers now work with non-Symbols such as Indexed
     [#13415](https://github.com/sympy/sympy/pull/13415)
+  * add failing_assumptions function
+    [#12147](https://github.com/sympy/sympy/pull/12147)
 
 * solveset
   * Solveset now supports exponential equations with negative base.
     [#13923](https://github.com/sympy/sympy/pull/13923) by [Yathartha
     Joshi](https://github.com/Yathartha22)
+  * Fix `solve_univariate_inequality` for finite set domains
+    [#13458](https://github.com/sympy/sympy/pull/13458)
 
 * stats
   * Added pre-computed cumulative distribution functions to some Random
-    Symbols [#13284](https://github.com/sympy/sympy/pull/13284)
+    Symbols [#13284](https://github.com/sympy/sympy/pull/13284),
+    [#13804](https://github.com/sympy/sympy/pull/13804)
   * add trapezoidal distribution
     [#13419](https://github.com/sympy/sympy/pull/13419)
+  * add characteristic functions for probability distributions
+    [#13851](https://github.com/sympy/sympy/pull/13851)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
@@ -307,9 +387,15 @@ code.
     [#13440](https://github.com/sympy/sympy/pull/13440)
   * Add Planck charge and derived Planck units
     [#13438](https://github.com/sympy/sympy/pull/13438)
+  * Add katal, gray to derived units
+    [#13658](https://github.com/sympy/sympy/pull/13658)
+
 ## Minor changes
 
-* `free_symbols` and `find_dynamicsymbols` methods now available for vectors directly, if accompanied by a reference frame argument. [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
+* `free_symbols` and `find_dynamicsymbols` methods now available for vectors
+  directly, if accompanied by a reference frame argument.
+  [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni
+  Jain](https://github.com/tosalonijain)
 
 * simplify `Relational.canonical`
   [#12906](https://github.com/sympy/sympy/pull/12906)
@@ -358,5 +444,24 @@ code.
 
 * improve evaluation performance of `binomial`
   [#13484](https://github.com/sympy/sympy/pull/13484)
+
+* Add support for more than two operands in numpy logical and/or
+  representations in lambdify
+  [#12608](https://github.com/sympy/sympy/pull/12608)
+
+* The Mathematica parsing function has been rewritten
+  [#13533](https://github.com/sympy/sympy/pull/13533)
+
+* The Mathematica parsing function now has an `additional_translations` flag
+  [#13544](https://github.com/sympy/sympy/pull/13544)
+
+* Fix is_real for trigonometric and hyperbolic functions
+  [#13678](https://github.com/sympy/sympy/pull/13678)
+
+* @/__matmul__ now only performs matrix multiplication
+  [#13773](https://github.com/sympy/sympy/pull/13773)
+
+* Fold expressions with Piecewise before trying to integrate them
+  [#13866](https://github.com/sympy/sympy/pull/13866)
 
 ## Authors
