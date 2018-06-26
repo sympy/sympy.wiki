@@ -2,7 +2,7 @@ Every major version of Python that SymPy supports adds a maintenance burden on d
 
 Our policy is to drop support major Python versions once they reach their [end of life (EOL)](https://devguide.python.org/#status-of-python-branches). We may also support sooner, depending on how the release schedule is timed (for instance, if a SymPy release is made one month before a EOL date for a major Python version, support for that version may be dropped in that release).  The EOL date is when the core Python team stops releasing even security updates for a given Python version, so when that point is reached, we consider that version of Python to be defunct. 
 
-In particular, the official end of life for Python 2.7 is January 1, 2020. The last release of SymPy that is made in 2019 will be the last version to support Python 2.7. We do not a set release schedule, so we do not yet know the exact date of such a release. Please see http://python3statement.org/ and https://www.asmeurer.com/blog/posts/moving-away-from-python-2/ on why it is important to drop Python 2 support. 
+In particular, the official end of life for Python 2.7 is January 1, 2020. The last release of SymPy that is made in 2019 will be the last version to support Python 2.7. We do not have a set release schedule, so we do not yet know the exact date of such a release. Please see http://python3statement.org/ and https://www.asmeurer.com/blog/posts/moving-away-from-python-2/ on why it is important to drop Python 2 support. 
 
 For alternate implementations of Python that we support (currently only PyPy), we support the latest version only. 
 
