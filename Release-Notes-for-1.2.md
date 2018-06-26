@@ -2,8 +2,10 @@ These are the release notes for SymPy 1.2.
 
 SymPy 1.2 has not been released yet.
 
-This version of SymPy has been tested on Python 2.7, 3.4, 3.5, 3.6 and
-PyPy. See our [Python version support policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for more information on when we plan to drop support for older Python versions.
+This version of SymPy has been tested on Python 2.7, 3.4, 3.5, 3.6, 3.7 and
+PyPy. See our [Python version support
+policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
+more information on when we plan to drop support for older Python versions.
 
 Install SymPy with
 
@@ -20,6 +22,30 @@ breaking backwards compatibility. See also the "backwards compatibility breaks a
 section below.
 
 * Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1.
+
+* The vector module has been improved to support orthogonal curvilinear
+  coordinate systems ([Szymon Mieszczak's GSoC
+  project](https://github.com/sympy/sympy/wiki/Szymon-Mieszczak,-GSoC-2017-Report,-Implementation-of-multiple-types-of-coordinate-systems-for-vectors))
+
+* New module sympy.integrals.intpoly for integrating uni/bivariate polynomials
+  over 2-polytopes. ([Arif Ahmed's GSoC
+  project](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Arif-Ahmed-:-Integration-over-Polytopes))
+
+* Improvements to the code generation module. ([Björn Dahlgren's GSoC
+  project](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities))
+
+* Improvements to the group theory module. See below for more information.
+  ([Valeriia Gladkova's GSoC
+  project](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory))
+
+Other GSoC projects, [Abdullah Javed
+Nesar](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator),
+[Arif
+Ahmed](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Arif-Ahmed-:-Integration-over-Polytopes),
+and [Gaurav Dhingra](https://github.com/gxyd/GSoC-2017-Report) are work in
+progress improvements to the `integrate` module (particularly, the new `rubi`
+submodule and the `risch` submodule), which are not yet visible to user-facing
+code.
 
 ## Backwards compatibility breaks and deprecations
 
@@ -39,6 +65,14 @@ section below.
 
 ## New features
 
+* calculus
+  * periodicity: added support for modulo operation
+    [#13226](https://github.com/sympy/sympy/pull/13226)
+  * fixed continuous_domain to remove singularities.
+    [#13335](https://github.com/sympy/sympy/pull/13335)
+  * Finite Set domains for `function_range`
+    [#13479](https://github.com/sympy/sympy/pull/13479)
+
 * combinatorics
   * Support added for computing binomial(n, k) where k can be noninteger and n
     can be any number. [#14019](https://github.com/sympy/sympy/pull/14019) by
@@ -49,9 +83,45 @@ section below.
     n))` to represent `d^nf/dx^n`, where `n` can be symbolic.
   * various improvements to `Piecewise` and `piecewise_fold`.
     [#12951](https://github.com/sympy/sympy/pull/12951),
-    [#12920](https://github.com/sympy/sympy/pull/12920)
+    [#12920](https://github.com/sympy/sympy/pull/12920),
+    [#13074](https://github.com/sympy/sympy/pull/13074),
+    [#13282](https://github.com/sympy/sympy/pull/13282),
+    [#13309](https://github.com/sympy/sympy/pull/13309),
+    [#13204](https://github.com/sympy/sympy/pull/13204)
   * Make Pow.subs not use fractional powers for noncommutative objects
     [#13018](https://github.com/sympy/sympy/pull/13018)
+  * nullary undefined functions (like `f = Function('f'); f()`) are now
+    allowed [#12977](https://github.com/sympy/sympy/pull/12977)
+  * add a global option and context manager to disable automatic distribution
+    (`2*(x + y)` -> `2*x + 2*y`)
+    [#12440](https://github.com/sympy/sympy/pull/12440)
+  * make Mul.flatten aware of MatrixExpr
+    [#13279](https://github.com/sympy/sympy/pull/13279)
+  * Fix `__rfloordiv__` not being reversed
+    [#13368](https://github.com/sympy/sympy/pull/13368)
+  * `Expr` now supports 3-argument `pow`
+    [#13364](https://github.com/sympy/sympy/pull/13364)
+  * Allow undefined functions to be defined with assumptions (like
+    `Function('f', real=True)`).
+    [#12945](https://github.com/sympy/sympy/pull/12945)
+  * Allow Floats to be created from NumPy floats
+    [#13426](https://github.com/sympy/sympy/pull/13426)
+
+* codegen
+  * add a code printer for GLSL (`glsl_code`)
+    [#12713](https://github.com/sympy/sympy/pull/12713)
+  * add support for tensorflow 1.0+
+    [#13413](https://github.com/sympy/sympy/pull/13413)
+
+* functions
+  * Improve trigonometric function evaluation and logarithmic rewrite
+    [#13109](https://github.com/sympy/sympy/pull/13109)
+  * `euler` can now compute Euler polynomials
+    [#13228](https://github.com/sympy/sympy/pull/13228)
+  * add some rewrite methods for `sinc`
+    [#11870](https://github.com/sympy/sympy/pull/11870)
+  * use gmpy to compute `binomial` if it is installed
+    [#13394](https://github.com/sympy/sympy/pull/13394)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -64,6 +134,10 @@ section below.
     [#12963](https://github.com/sympy/sympy/pull/12963)
   * Added `closing_angle` which represents the angle of one linear entity
     relative to another. [#13002](https://github.com/sympy/sympy/pull/13002)
+  * Added method to compute the exradius of a triangle
+    [#13318](https://github.com/sympy/sympy/pull/13318)
+  * Implemented a length property for the Curve class.
+    [#13328](https://github.com/sympy/sympy/pull/13328)
 
 * groups
   * It is now possible to check if a finitely presented group is infinite with
@@ -125,6 +199,27 @@ section below.
   * Derivatives for expressions of matrix symbols now experimentally
     supported.
   * Matrices can be used as deriving variable.
+  * Matrix norm for order 1 has been added
+    [#12616](https://github.com/sympy/sympy/pull/12616)
+
+* physics.optics
+  * Added transverse_magnification
+    [#10625](https://github.com/sympy/sympy/pull/10625)
+
+* polys
+  * `degree` now requires a generator to be specified for multivariate
+    polynomials (use `total_degree` for the total degree).
+    [#13173](https://github.com/sympy/sympy/pull/13173)
+  * `total_degree` function added
+    [#13277](https://github.com/sympy/sympy/pull/13277)
+  * Allow `itermonomials` to respect non-commutative variables
+    [#13327](https://github.com/sympy/sympy/pull/13327)
+  * Improve srepr of polynomial rings and fraction fields
+    [#13345](https://github.com/sympy/sympy/pull/13345)
+  * add `Poly.norm`, which computes the conjugates of a polynomial over a
+    number field. [#13304](https://github.com/sympy/sympy/pull/13304)
+  * add `srepr` printer for `DMP`
+    [#13367](https://github.com/sympy/sympy/pull/13367)
 
 * printing
   * Latex printer now supports custom printing of logarithmic functions by
@@ -132,6 +227,10 @@ section below.
     argument. ([#14180](https://github.com/sympy/sympy/pull/14180))
   * Add `mathml` and `cxxcode` to `from sympy import *`.
     [#12937](https://github.com/sympy/sympy/pull/12937)
+  * Add `sympy_integers` option to the str printer to print Rationals in a
+    SymPy recreatable way. [#13141](https://github.com/sympy/sympy/pull/13141)
+  * change the set pretty printer to print with {}
+    [#12087](https://github.com/sympy/sympy/pull/12087)
 
 * probability
   * The characteristic function of a probability distribution can be computed
@@ -153,18 +252,46 @@ section below.
   * SetExpr and arithmetic expressions of sets now supported (via
     multimethods).
 
+* simplify
+  * improve simplification of Min and Max
+    [#13054](https://github.com/sympy/sympy/pull/13054)
+  * New function `gammasimp` separated from `combsimp`. `combsimp` does not
+    apply gamma function simplifications that may make an integer argument
+    non-integer. Also various improvements to both.
+    [#13210](https://github.com/sympy/sympy/pull/13210)
+  * remove unused fu flag from `simplify`.
+    [#13264](https://github.com/sympy/sympy/pull/13264)
+  * add `rational` flag to `simplify`.
+    [#13264](https://github.com/sympy/sympy/pull/13264)
+  * improved simplification of hyperbolic functions
+    [#13259](https://github.com/sympy/sympy/pull/13259)
+  * improve the efficiency of `cse`
+    [#13221](https://github.com/sympy/sympy/pull/13221)
+
 * solvers
   * Enable initial condition solving in `dsolve`
     [#11264](https://github.com/sympy/sympy/pull/11264)
+  * Added support for solving inequalities involving rational functions with
+    imaginary coefficients [#13296](https://github.com/sympy/sympy/pull/13296)
+  * the solvers now work with non-Symbols such as Indexed
+    [#13415](https://github.com/sympy/sympy/pull/13415)
 
 * solveset
   * Solveset now supports exponential equations with negative base.
-[#13923](https://github.com/sympy/sympy/pull/13923) by [Yathartha
-Joshi](https://github.com/Yathartha22)
+    [#13923](https://github.com/sympy/sympy/pull/13923) by [Yathartha
+    Joshi](https://github.com/Yathartha22)
+
+* stats
+  * Added pre-computed cumulative distribution functions to some Random
+    Symbols [#13284](https://github.com/sympy/sympy/pull/13284)
+  * add trapezoidal distribution
+    [#13419](https://github.com/sympy/sympy/pull/13419)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
     [#12888](https://github.com/sympy/sympy/pull/12888)
+  * improve `Indexed.free_symbols`
+    [#13360](https://github.com/sympy/sympy/pull/13360)
 
 * units
   * add SI base units to sympy.physics.units.systems
@@ -173,15 +300,13 @@ Joshi](https://github.com/Yathartha22)
     [#13003](https://github.com/sympy/sympy/pull/13003)
   * Implemented Quantity.get_dimensional_expr() for functions
     [#13011](https://github.com/sympy/sympy/pull/13011)
-
-* vector
-  * inverse transformation equations into vector module
-    [#12872](https://github.com/sympy/sympy/pull/12872)
-  * transformation equations for rotation matrix
-    [#12960](https://github.com/sympy/sympy/pull/12960)
-  * Add method for inverse rotation matrix
-    [#13034](https://github.com/sympy/sympy/pull/13034)
-
+  * the relation between base dimensions and derived dimensions are now part
+    of DimensionSystem, so that they are no longer absolute.
+    [#13287](https://github.com/sympy/sympy/pull/13287)
+  * Add Stefan Boltzmann constant
+    [#13440](https://github.com/sympy/sympy/pull/13440)
+  * Add Planck charge and derived Planck units
+    [#13438](https://github.com/sympy/sympy/pull/13438)
 ## Minor changes
 
 * `free_symbols` and `find_dynamicsymbols` methods now available for vectors directly, if accompanied by a reference frame argument. [#13549](https://github.com/sympy/sympy/pull/13549) by [Saloni Jain](https://github.com/tosalonijain)
@@ -200,5 +325,38 @@ Joshi](https://github.com/Yathartha22)
 
 * Fix symbols with superscripts raised to a power in the LaTeX printer
   [#12894](https://github.com/sympy/sympy/pull/12894)
+
+* Fix conversion of undefined functions (like `Function('f')`) to Sage.
+  [#12826](https://github.com/sympy/sympy/pull/12826)
+
+* Fix wrong result integrating derivatives of multiple variables
+  [#12971](https://github.com/sympy/sympy/pull/12971)
+
+* Rich comparison methods now return `NotImplemented` when comparing against
+  unknown types [#13091](https://github.com/sympy/sympy/pull/13091)
+
+* Add/Fix logarithmic rewrites of inverse hyperbolic functions
+  [#13099](https://github.com/sympy/sympy/pull/13099)
+
+* Fix Mul.expand(deep=False)
+  [#13281](https://github.com/sympy/sympy/pull/13281)
+
+* Make DiracDelta(-x) == DiracDelta(x)
+  [#13308](https://github.com/sympy/sympy/pull/13308)
+
+* `linsolve` now raises error for non-linear equations
+  [#13325](https://github.com/sympy/sympy/pull/13325)
+
+* vlatex: added brackets in multiplication
+  [#12299](https://github.com/sympy/sympy/pull/12299)
+
+* Add "The Zen of SymPy" (`import sympy.this`)
+
+* Install isympy using setuptools, making it avaiable on Windows. isympy can
+  also now be run as `python -m isympy`
+  [#13193](https://github.com/sympy/sympy/pull/13193)
+
+* improve evaluation performance of `binomial`
+  [#13484](https://github.com/sympy/sympy/pull/13484)
 
 ## Authors
