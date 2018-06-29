@@ -143,6 +143,8 @@ code.
     [#13895](https://github.com/sympy/sympy/pull/13895)
   * Fix the negative rational powers of negative integers and rationals
     [#14024](https://github.com/sympy/sympy/pull/14024)
+  * improve the performance of modular exponentiation for very large powers
+    [#14249](https://github.com/sympy/sympy/pull/14249)
 
 * codegen
   * add a code printer for GLSL (`glsl_code`)
@@ -165,6 +167,11 @@ code.
     [#13978](https://github.com/sympy/sympy/pull/13978)
   * add re, im, arg functions to octave codegen
     [#14013](https://github.com/sympy/sympy/pull/14013)
+  * Fix printing of Fortran code with variables that are the same when
+    compared case insensitively
+    [#14003](https://github.com/sympy/sympy/pull/14003)
+  * Add support for sympy.sign in .printing.pycode
+    [#14010](https://github.com/sympy/sympy/pull/14010)
 
 * crypto
   * Add Goldwasser Micali Encryption
@@ -195,6 +202,12 @@ code.
     [#14045](https://github.com/sympy/sympy/pull/14045)
   * More general unpolarification for polylog argument
     [#14076](https://github.com/sympy/sympy/pull/14076)
+  * fix `floor` sometimes giving the wrong answer
+    [#14167](https://github.com/sympy/sympy/pull/14167)
+  * return zeta(2*n) and zeta(-n) as expressions
+    [#14178](https://github.com/sympy/sympy/pull/14178)
+  * automatic log expansion of numbers removed
+    [#14134](https://github.com/sympy/sympy/pull/14134)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -300,6 +313,11 @@ code.
     [#13986](https://github.com/sympy/sympy/pull/13986)
   * add numeric check for pivot being zero in Bareiss determinant method
     [#13877](https://github.com/sympy/sympy/pull/13877)
+  * Implement Kronecker product of Matrices
+    [#14264](https://github.com/sympy/sympy/pull/14264)
+
+* physics.mechanics
+  * add gravity function [#14171](https://github.com/sympy/sympy/pull/14171)
 
 * physics.optics
   * Added transverse_magnification
@@ -354,6 +372,10 @@ code.
     [#13672](https://github.com/sympy/sympy/pull/13672)
   * use a better symbol for Equivalent in the pretty printers
     [#14105](https://github.com/sympy/sympy/pull/14105)
+  * fix pretty printing of DiracDelta
+    [#14104](https://github.com/sympy/sympy/pull/14104)
+  * change LaTeX printing of O() from `\mathcal{O}` to `\big{O}`
+    [#14166](https://github.com/sympy/sympy/pull/14166)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -369,12 +391,15 @@ code.
     exponentiation. [#13682](https://github.com/sympy/sympy/pull/13682) by
     [Ashish Kumar Gaurav](https://github.com/ashishkg0022)
   * SetExpr and arithmetic expressions of sets now supported (via
-    multimethods).
+    multimethods). [#14106](https://github.com/sympy/sympy/pull/14106)
   * Singleton sets (Reals, Complexes, etc.) can now be accessed without `S`
     [#11383](https://github.com/sympy/sympy/pull/11383),
     [#12524](https://github.com/sympy/sympy/pull/12524),
     [#13572](https://github.com/sympy/sympy/pull/13572),
     [#13572](https://github.com/sympy/sympy/pull/13572)
+  * Add set expressions [#2721](https://github.com/sympy/sympy/pull/2721)
+  * ImageSet now supports multiple sets
+    [#14145](https://github.com/sympy/sympy/pull/14145)
 
 * simplify
   * improve simplification of Min and Max
@@ -430,6 +455,8 @@ code.
     [#13851](https://github.com/sympy/sympy/pull/13851) and
     [#13958](https://github.com/sympy/sympy/pull/13958) by [Ethan
     Ward](https://github.com/ethankward).
+  * Probability of continuous random variables lying in a finite set is now
+    zero [#14254](https://github.com/sympy/sympy/pull/14254)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
@@ -535,5 +562,12 @@ code.
 
 * Avoid recursive calls for upper and lower gamma
   [#14021](https://github.com/sympy/sympy/pull/14021)
+
+* Remove the sympy_tokenize module in favor of the standard library tokenize.
+  Fixes sympification of Python 3-only idioms, like `sympify('α')`.
+  [#14085](https://github.com/sympy/sympy/pull/14085)
+
+* Check for logarithmic singularities in `_eval_interval`
+  [#14097](https://github.com/sympy/sympy/pull/14097)
 
 ## Authors
