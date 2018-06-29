@@ -208,6 +208,8 @@ code.
     [#14178](https://github.com/sympy/sympy/pull/14178)
   * automatic log expansion of numbers removed
     [#14134](https://github.com/sympy/sympy/pull/14134)
+  * improve absolute value of complex numbers raised to the power of complex
+    numbers [#14278](https://github.com/sympy/sympy/pull/14278)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
