@@ -93,6 +93,8 @@ code.
 * concrete
   * Improve summation of geometric series
     [#13991](https://github.com/sympy/sympy/pull/13991)
+  * add the ratio test to Sum.is_convergent
+    [#14158](https://github.com/sympy/sympy/pull/14158)
 
 * core
   * Derivatives by a variable a symbolic number of times, like `diff(f(x), (x,
@@ -145,6 +147,8 @@ code.
     [#14024](https://github.com/sympy/sympy/pull/14024)
   * improve the performance of modular exponentiation for very large powers
     [#14249](https://github.com/sympy/sympy/pull/14249)
+  * improve mod_inverse for negative numbers
+    [#14333](https://github.com/sympy/sympy/pull/14333)
 
 * codegen
   * add a code printer for GLSL (`glsl_code`)
@@ -172,6 +176,8 @@ code.
     [#14003](https://github.com/sympy/sympy/pull/14003)
   * Add support for sympy.sign in .printing.pycode
     [#14010](https://github.com/sympy/sympy/pull/14010)
+  * support zoo and -oo in lambdify
+    [#14306](https://github.com/sympy/sympy/pull/14306)
 
 * crypto
   * Add Goldwasser Micali Encryption
@@ -210,6 +216,10 @@ code.
     [#14134](https://github.com/sympy/sympy/pull/14134)
   * improve absolute value of complex numbers raised to the power of complex
     numbers [#14278](https://github.com/sympy/sympy/pull/14278)
+  * improve evaluation of inverse trig functions
+    [#14321](https://github.com/sympy/sympy/pull/14321)
+  * allow exp to be rewritten as sqrt
+    [#14358](https://github.com/sympy/sympy/pull/14358)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -292,6 +302,8 @@ code.
   * fix wrong result integration of rational functions in some cases when
     variables have assumptions
     [#14082](https://github.com/sympy/sympy/pull/14082)
+  * simplify some convergence conditions for integrals
+    [#14092](https://github.com/sympy/sympy/pull/14092)
 
 * interpolation
   * A spline of given degree that interpolates given data points can be
@@ -317,6 +329,8 @@ code.
     [#13877](https://github.com/sympy/sympy/pull/13877)
   * Implement Kronecker product of Matrices
     [#14264](https://github.com/sympy/sympy/pull/14264)
+  * give a simpler representation of exp(M) when M is real
+    [#14331](https://github.com/sympy/sympy/pull/14331)
 
 * physics.mechanics
   * add gravity function [#14171](https://github.com/sympy/sympy/pull/14171)
@@ -378,6 +392,8 @@ code.
     [#14104](https://github.com/sympy/sympy/pull/14104)
   * change LaTeX printing of O() from `\mathcal{O}` to `\big{O}`
     [#14166](https://github.com/sympy/sympy/pull/14166)
+  * print Poly terms in the correct order in the latex printer
+    [#14317](https://github.com/sympy/sympy/pull/14317)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -399,7 +415,8 @@ code.
     [#12524](https://github.com/sympy/sympy/pull/12524),
     [#13572](https://github.com/sympy/sympy/pull/13572),
     [#13572](https://github.com/sympy/sympy/pull/13572)
-  * Add set expressions [#2721](https://github.com/sympy/sympy/pull/2721)
+  * Add set expressions [#2721](https://github.com/sympy/sympy/pull/2721),
+    [#14301](https://github.com/sympy/sympy/pull/14301)
   * ImageSet now supports multiple sets
     [#14145](https://github.com/sympy/sympy/pull/14145)
 
@@ -444,6 +461,8 @@ code.
     [#13458](https://github.com/sympy/sympy/pull/13458)
   * solve more trig equations
     [#13941](https://github.com/sympy/sympy/pull/13941)
+  * improve solveset with piecewise expressions
+    [#14253](https://github.com/sympy/sympy/pull/14253)
 
 * stats
   * Added pre-computed cumulative distribution functions to some Random
@@ -459,6 +478,8 @@ code.
     Ward](https://github.com/ethankward).
   * Probability of continuous random variables lying in a finite set is now
     zero [#14254](https://github.com/sympy/sympy/pull/14254)
+  * add sampling for GammaInverse distribution
+    [#14250](https://github.com/sympy/sympy/pull/14250)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
