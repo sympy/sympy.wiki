@@ -331,6 +331,8 @@ code.
     [#14264](https://github.com/sympy/sympy/pull/14264)
   * give a simpler representation of exp(M) when M is real
     [#14331](https://github.com/sympy/sympy/pull/14331)
+  * avoid loss of precision in jordan_form
+    [13982](https://github.com/sympy/sympy/pull/13982)
 
 * physics.mechanics
   * add gravity function [#14171](https://github.com/sympy/sympy/pull/14171)
