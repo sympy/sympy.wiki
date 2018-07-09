@@ -95,6 +95,8 @@ code.
     [#13991](https://github.com/sympy/sympy/pull/13991)
   * add the ratio test to Sum.is_convergent
     [#14158](https://github.com/sympy/sympy/pull/14158)
+  * add the limit comparison test for is_convergent
+    [14401](https://github.com/sympy/sympy/pull/14401)
 
 * core
   * Derivatives by a variable a symbolic number of times, like `diff(f(x), (x,
@@ -149,6 +151,14 @@ code.
     [#14249](https://github.com/sympy/sympy/pull/14249)
   * improve mod_inverse for negative numbers
     [#14333](https://github.com/sympy/sympy/pull/14333)
+  * prevent infinite recursion in as_real_imag
+    [14404](https://github.com/sympy/sympy/pull/14404)
+  * remove automatic distribution of infinite factors
+    [14383](https://github.com/sympy/sympy/pull/14383)
+  * fix floor and ceiling of infinite quantities
+    [14328](https://github.com/sympy/sympy/pull/14328)
+  * fix evaluation of negative terms with sympify(evaluate=False)
+    [11095](https://github.com/sympy/sympy/issues/11095)
 
 * codegen
   * add a code printer for GLSL (`glsl_code`)
@@ -220,6 +230,8 @@ code.
     [#14321](https://github.com/sympy/sympy/pull/14321)
   * allow exp to be rewritten as sqrt
     [#14358](https://github.com/sympy/sympy/pull/14358)
+  * evaluate transcendental functions at complex infinity
+    [14406](https://github.com/sympy/sympy/pull/14406)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -238,6 +250,8 @@ code.
     [#13328](https://github.com/sympy/sympy/pull/13328)
   * make arbitrary_point of Plane run through all points
     [#13807](https://github.com/sympy/sympy/pull/13807)
+  * Remove integral from ellipse circumference calculation
+    [14435](https://github.com/sympy/sympy/pull/14435)
 
 * groups
   * It is now possible to check if a finitely presented group is infinite with
@@ -304,6 +318,12 @@ code.
     [#14082](https://github.com/sympy/sympy/pull/14082)
   * simplify some convergence conditions for integrals
     [#14092](https://github.com/sympy/sympy/pull/14092)
+  * add a manualintegrate rule for expanding trig functions
+    [14408](https://github.com/sympy/sympy/pull/14408)
+  * improve manualintegrate for substitutions `u=(a*x+b)**(1/n)`
+    [14480](https://github.com/sympy/sympy/pull/14480)
+  * better handling of manual, meijerg, risch flags in integrate
+    [14475](https://github.com/sympy/sympy/pull/14475)
 
 * interpolation
   * A spline of given degree that interpolates given data points can be
@@ -396,6 +416,16 @@ code.
     [#14166](https://github.com/sympy/sympy/pull/14166)
   * print Poly terms in the correct order in the latex printer
     [#14317](https://github.com/sympy/sympy/pull/14317)
+  * fix latex printing of SeqFormula
+    [13971](https://github.com/sympy/sympy/pull/13971)
+  * add abbreviated printing for units
+    [13962](https://github.com/sympy/sympy/pull/13962)
+  * allow user defined mul_symbol in latex()
+    [13798](https://github.com/sympy/sympy/pull/13798)
+  * add a presentation MathML printer
+    [13794](https://github.com/sympy/sympy/pull/13794)
+  * fix an issue with some missing parentheses from pprint and latex
+    [13673](https://github.com/sympy/sympy/pull/13673)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -442,6 +472,8 @@ code.
     [#13271](https://github.com/sympy/sympy/pull/13271)
   * fix logcombine for logs of numbers
     [#14070](https://github.com/sympy/sympy/pull/14070)
+  * disable simplification of inverses in simplify() unless the new `inverse`
+    flag is set [14422](https://github.com/sympy/sympy/pull/14422)
 
 * solvers
   * Enable initial condition solving in `dsolve`
@@ -465,6 +497,8 @@ code.
     [#13941](https://github.com/sympy/sympy/pull/13941)
   * improve solveset with piecewise expressions
     [#14253](https://github.com/sympy/sympy/pull/14253)
+  * Improved solveset for negative base exponential equations
+    [13844](https://github.com/sympy/sympy/pull/13844)
 
 * stats
   * Added pre-computed cumulative distribution functions to some Random
@@ -482,6 +516,8 @@ code.
     zero [#14254](https://github.com/sympy/sympy/pull/14254)
   * add sampling for GammaInverse distribution
     [#14250](https://github.com/sympy/sympy/pull/14250)
+  * Allow Geometric RVs where `p` is a symbol
+    [14472](https://github.com/sympy/sympy/pull/14472)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
@@ -507,6 +543,7 @@ code.
     [#13658](https://github.com/sympy/sympy/pull/13658)
   * Added derived unit of Radioactivity
     [#13839](https://github.com/sympy/sympy/pull/13839)
+  * fix subs for Quantities [13855](https://github.com/sympy/sympy/pull/13855)
 
 ## Minor changes
 
