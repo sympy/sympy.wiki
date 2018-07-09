@@ -596,3 +596,182 @@ code.
   [#14097](https://github.com/sympy/sympy/pull/14097)
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 170 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 124 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- Saurabh Agarwal*
+- Arif Ahmed
+- Jonathan Allan*
+- anca-mc*
+- Adwait Baokar*
+- Nilabja Bhattacharya*
+- Johan Blåbäck
+- Nicholas Bollweg*
+- Francesco Bonazzi
+- Matthew Brett
+- Marcin Briański
+- Bulat*
+- Ondřej Čertík
+- Arighna Chakrabarty*
+- Rishav Chakraborty*
+- Ravi charan*
+- Lev Chelyadinov*
+- Poom Chiarawongse*
+- James Cotton*
+- cym1*
+- czgdp1807*
+- Björn Dahlgren
+- David Daly*
+- der-blaue-elefant*
+- Gaurav Dhingra
+- dps7ud*
+- Rob Drynkin*
+- Seth Ebner*
+- Peter Enenkel*
+- Fredrik Eriksson*
+- Boris Ettinger*
+- eward*
+- Isuru Fernando
+- Segev Finer*
+- Caley Finn*
+- Micah Fitch*
+- Lucas Gallindo*
+- Bradley Gannon*
+- Mauro Garavello
+- Varun Garg
+- Ashish Kumar Gaurav*
+- Jithin D. George*
+- Sourav Ghosh*
+- Valeriia Gladkova
+- Jeremey Gluck*
+- Nikoleta Glynatsi*
+- Keno Goertz*
+- Nityananda Gohain*
+- Filip Gokstorp*
+- Sayan Goswami*
+- Jonathan A. Gross*
+- Theodore Han
+- Rupesh Harode*
+- James Harrop*
+- Rahil Hastu*
+- helo9*
+- Himanshu*
+- Hugo*
+- David Menéndez Hurtado*
+- Ayodeji Ige*
+- Itay4*
+- Harsh Jain
+- Samyak Jain
+- Saloni Jain*
+- Rohit Jain*
+- Shikhar Jaiswal
+- Mark Jeromin*
+- JMSS-Unknown*
+- Yathartha Joshi
+- Ishan Joshi*
+- Salil Vishnu Kapur*
+- Atharva Khare*
+- Abhigyan Khaund*
+- Sergey B Kirpichev
+- Leonid Kovalev
+- Amit Kumar
+- Jiri Kuncar
+- Akash Kundu*
+- Himanshu Ladia*
+- Rémy Léone*
+- Alex Lubbock*
+- Jared Lumpe*
+- luz.paz*
+- Colin B. Macdonald
+- Shubham Maheshwari*
+- Akshat Maheshwari*
+- Shikhar Makhija
+- Amit Manchanda*
+- Marco Mancini*
+- Cezary Marczak*
+- Yuki Matsuda*
+- Bhautik Mavani
+- Maxence Mayrand*
+- B McG*
+- Cavendish McKay*
+- Ehren Metcalfe*
+- Aaron Meurer
+- Peleg Michaeli
+- Szymon Mieszczak
+- Aaron Miller*
+- Joaquim Monserrat*
+- Jason Moore
+- Sidhant Nagpal*
+- Abdullah Javed Nesar
+- Javed Nissar*
+- Richard Otis
+- Austin Palmer*
+- Nikhil Pappu*
+- Fermi Paradox
+- Rhea Parekh*
+- Arihant Parsoya
+- Roberto Díaz Pérez*
+- Cristian Di Pietrantonio*
+- Waldir Pimenta*
+- Robert Pollak*
+- Alexander Pozdneev*
+- P. Sai Prasanth*
+- Rastislav Rabatin*
+- Zach Raines*
+- Shekhar Prasad Rajak
+- Juha Remes
+- Matthew Rocklin
+- Phil Ruffwind
+- rushyam*
+- Saketh*
+- Carl Sandrock*
+- Kshitij Saraogi
+- Nirmal Sarswat*
+- Subhash Saurabh*
+- Dmitry Savransky*
+- Nico Schlömer
+- Stan Schymanski*
+- sfoo*
+- Ayush Shridhar*
+- shruti
+- Sartaj Singh
+- Rajeev Singh*
+- Mayank Singh*
+- Arshdeep Singh*
+- Jashanpreet Singh*
+- Malkhan Singh*
+- Gleb Siroki*
+- Chris Smith
+- Ralf Stephan
+- Kalevi Suominen
+- Ian Swire*
+- symbolique*
+- Mihail Tarigradschi*
+- James Taylor*
+- Pavel Tkachenko*
+- Cédric Travelletti*
+- Tschijnmo TSCHAU
+- Wes Turner*
+- Unknown*
+- Akash Vaish*
+- vedantc98*
+- Pauli Virtanen
+- Vishal*
+- Stewart Wadsworth*
+- Ken Wakita*
+- Ethan Ward*
+- Matthew Wardrop*
+- Daniel Wennberg*
+- Lucas Wiman*
+- Kiyohito Yamazaki*
+- Yang Yang*
+- Ka Yi
+- ylemkimon*
+- zhouzq-thu*
+- Rob Zinkov*
