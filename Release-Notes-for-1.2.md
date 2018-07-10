@@ -89,6 +89,10 @@ code.
   * Support added for computing binomial(n, k) where k can be noninteger and n
     can be any number. [#14019](https://github.com/sympy/sympy/pull/14019) by
     [Yathartha Joshi](https://github.com/Yathartha22)
+  * correct gray_to_bin and bin_to_gray
+    [14468](https://github.com/sympy/sympy/pull/14468)
+  * improve the comparison test for convergence
+    [14509](https://github.com/sympy/sympy/pull/14509)
 
 * concrete
   * Improve summation of geometric series
@@ -395,6 +399,8 @@ code.
     [#13198](https://github.com/sympy/sympy/pull/13198)
   * Changed ModularInteger to use fast exponentiation
     [#14093](https://github.com/sympy/sympy/pull/14093)
+  * fix minpoly(I) over domains that contain I
+    [14382](https://github.com/sympy/sympy/pull/14382)
 
 * printing
   * Latex printer now supports custom printing of logarithmic functions by
@@ -518,6 +524,7 @@ code.
     [#14250](https://github.com/sympy/sympy/pull/14250)
   * Allow Geometric RVs where `p` is a symbol
     [14472](https://github.com/sympy/sympy/pull/14472)
+  * various improvements to sampling methods
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
