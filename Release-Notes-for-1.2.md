@@ -86,9 +86,6 @@ code.
     [#13512](https://github.com/sympy/sympy/pull/13512)
 
 * combinatorics
-  * Support added for computing binomial(n, k) where k can be noninteger and n
-    can be any number. [#14019](https://github.com/sympy/sympy/pull/14019) by
-    [Yathartha Joshi](https://github.com/Yathartha22)
   * correct gray_to_bin and bin_to_gray
     [14468](https://github.com/sympy/sympy/pull/14468)
   * improve the comparison test for convergence
@@ -101,6 +98,8 @@ code.
     [#14158](https://github.com/sympy/sympy/pull/14158)
   * add the limit comparison test for is_convergent
     [14401](https://github.com/sympy/sympy/pull/14401)
+  * add bounded times summation convergence test
+    [14464](https://github.com/sympy/sympy/pull/14464)
 
 * core
   * Derivatives by a variable a symbolic number of times, like `diff(f(x), (x,
@@ -163,8 +162,22 @@ code.
     [14328](https://github.com/sympy/sympy/pull/14328)
   * fix evaluation of negative terms with sympify(evaluate=False)
     [11095](https://github.com/sympy/sympy/issues/11095)
+  * SymPy numeric expressions now work with `math.trunc`
+    [14451](https://github.com/sympy/sympy/pull/14451)
+  * fix `Mod(x**2, x)` giving 0 (it is not 0 if `x` is fractional)
+    [13177](https://github.com/sympy/sympy/pull/13177)
+  * fix evalf with subs giving incorrect results with `floor`
+    [13361](https://github.com/sympy/sympy/pull/13361)
 
 * codegen
+  * Improvements to the code generation module. ([Björn Dahlgren's GSoC
+  project](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Bj%C3%B6rn-Dahlgren:-Improved-code-generation-facilities)), including:
+    * many additions to the sympy.codegen.ast module
+    * new sympy.codegen rewriting module with codegen related expression
+      optimizations
+    * new sympy.codegen.algorithms module with code generatable algorithms using
+      codegen.ast
+    * new sympy.codegen.approximations module with code generatable approximations
   * add a code printer for GLSL (`glsl_code`)
     [#12713](https://github.com/sympy/sympy/pull/12713)
   * add support for tensorflow 1.0+
@@ -236,6 +249,13 @@ code.
     [#14358](https://github.com/sympy/sympy/pull/14358)
   * evaluate transcendental functions at complex infinity
     [14406](https://github.com/sympy/sympy/pull/14406)
+  * improve automatic evaluation of reciprocal trig functions
+    [14544](https://github.com/sympy/sympy/pull/14544)
+  * Support added for computing binomial(n, k) where k can be noninteger and n
+    can be any number. [#14019](https://github.com/sympy/sympy/pull/14019) by
+    [Yathartha Joshi](https://github.com/Yathartha22)
+  * Fix binomial(n, k) for negative integer k
+    [14575](https://github.com/sympy/sympy/pull/14575)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -328,6 +348,10 @@ code.
     [14480](https://github.com/sympy/sympy/pull/14480)
   * better handling of manual, meijerg, risch flags in integrate
     [14475](https://github.com/sympy/sympy/pull/14475)
+  * add `floor` to certain discontinuous integrals
+    [13808](https://github.com/sympy/sympy/pull/13808)
+  * add integration of orthogonal polynomials of general degree
+    [14521](https://github.com/sympy/sympy/pull/14521)
 
 * interpolation
   * A spline of given degree that interpolates given data points can be
@@ -357,6 +381,8 @@ code.
     [#14331](https://github.com/sympy/sympy/pull/14331)
   * avoid loss of precision in jordan_form
     [13982](https://github.com/sympy/sympy/pull/13982)
+  * made Mod elementwise for matrices
+    [14498](https://github.com/sympy/sympy/pull/14498)
 
 * physics.mechanics
   * add gravity function [#14171](https://github.com/sympy/sympy/pull/14171)
@@ -401,6 +427,8 @@ code.
     [#14093](https://github.com/sympy/sympy/pull/14093)
   * fix minpoly(I) over domains that contain I
     [14382](https://github.com/sympy/sympy/pull/14382)
+  * fix the quartic root solver for certain quartic polynomials with complex
+    coefficients [14522](https://github.com/sympy/sympy/pull/14522)
 
 * printing
   * Latex printer now supports custom printing of logarithmic functions by
@@ -432,6 +460,10 @@ code.
     [13794](https://github.com/sympy/sympy/pull/13794)
   * fix an issue with some missing parentheses from pprint and latex
     [13673](https://github.com/sympy/sympy/pull/13673)
+  * fix some instances where the str printer would not reuse the same printer
+    class [14531](https://github.com/sympy/sympy/pull/14531)
+  * improve printing of expressions like `Pow(Mul(a,a,evaluate=False), -1,
+    evaluate=False)` [14207](https://github.com/sympy/sympy/pull/14207)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -505,6 +537,8 @@ code.
     [#14253](https://github.com/sympy/sympy/pull/14253)
   * Improved solveset for negative base exponential equations
     [13844](https://github.com/sympy/sympy/pull/13844)
+  * allow solving equations with Abs in solveset
+    [14449](https://github.com/sympy/sympy/pull/14449)
 
 * stats
   * Added pre-computed cumulative distribution functions to some Random
