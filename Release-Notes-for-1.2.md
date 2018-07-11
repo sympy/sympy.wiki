@@ -256,6 +256,8 @@ code.
     [Yathartha Joshi](https://github.com/Yathartha22)
   * Fix binomial(n, k) for negative integer k
     [14575](https://github.com/sympy/sympy/pull/14575)
+  * implemented partition numbers (`partition()`)
+    [14617](https://github.com/sympy/sympy/pull/14617)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -352,12 +354,18 @@ code.
     [13808](https://github.com/sympy/sympy/pull/13808)
   * add integration of orthogonal polynomials of general degree
     [14521](https://github.com/sympy/sympy/pull/14521)
+  * allow integrals with inequalities, such as Integral(x,
+    x>2) [14586](https://github.com/sympy/sympy/pull/14586)
 
 * interpolation
   * A spline of given degree that interpolates given data points can be
     constructed with `interpolating_spline`.
     [#13829](https://github.com/sympy/sympy/pull/13829) by
     [Jashan](https://github.com/jashan498).
+
+* liealgebras
+  * fix instantiate of CartanType with a string like CartanType('A34')
+  [14568](https://github.com/sympy/sympy/pull/14568)
 
 * matrices
   * Computing the Smith Normal Form of a matrix over a ring is now implemented
@@ -429,6 +437,12 @@ code.
     [14382](https://github.com/sympy/sympy/pull/14382)
   * fix the quartic root solver for certain quartic polynomials with complex
     coefficients [14522](https://github.com/sympy/sympy/pull/14522)
+  * implement Dixons and Macaulay multivariate resultants
+    [14370](https://github.com/sympy/sympy/pull/14370)
+  * support gcd and lcm for compatible irrational numbers
+    [14365](https://github.com/sympy/sympy/pull/14365)
+  * optimized Lagrange Interpolation
+    [14603](https://github.com/sympy/sympy/pull/14603)
 
 * printing
   * Latex printer now supports custom printing of logarithmic functions by
@@ -464,6 +478,8 @@ code.
     class [14531](https://github.com/sympy/sympy/pull/14531)
   * improve printing of expressions like `Pow(Mul(a,a,evaluate=False), -1,
     evaluate=False)` [14207](https://github.com/sympy/sympy/pull/14207)
+  * add conjugate to Mathematica printing
+    [14109](https://github.com/sympy/sympy/pull/14109)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -489,6 +505,8 @@ code.
     [#14301](https://github.com/sympy/sympy/pull/14301)
   * ImageSet now supports multiple sets
     [#14145](https://github.com/sympy/sympy/pull/14145)
+  * be more careful in ConditionSet.subs
+    [14564](https://github.com/sympy/sympy/pull/14564)
 
 * simplify
   * improve simplification of Min and Max
@@ -559,6 +577,12 @@ code.
   * Allow Geometric RVs where `p` is a symbol
     [14472](https://github.com/sympy/sympy/pull/14472)
   * various improvements to sampling methods
+  * fix wrong results with Or conditions
+    [14578](https://github.com/sympy/sympy/pull/14578)
+  * implemented probability for discrete random variables
+    [14119](https://github.com/sympy/sympy/pull/14119)
+  * rename `restricted_domain` to `where` for discrete random variables
+    [14604](https://github.com/sympy/sympy/pull/14604)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
