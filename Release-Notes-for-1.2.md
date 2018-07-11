@@ -74,6 +74,7 @@ code.
   necessary if the input involves an operation that would raise an exception
   on scalar input, such `lambdify(x, 1/x)(0)`, but these cases are relatively
   rare, and wrapping can always be done by the user if necessary.
+  [#14823](https://github.com/sympy/sympy/pull/14823)
 
 ## Major Changes
 
