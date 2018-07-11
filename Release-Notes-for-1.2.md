@@ -69,6 +69,12 @@ code.
 * The `k` argument for `line3D.equation()` is deprecated (see
   [#13742](https://github.com/sympy/sympy/issues/13742)).
 
+* `lambdify` no longer automatically wraps arguments with `np.array`, which
+  improves the performance of calls to lambdified functions. Array wrapping is
+  necessary if the input involves an operation that would raise an exception
+  on scalar input, such `lambdify(x, 1/x)(0)`, but these cases are relatively
+  rare, and wrapping can always be done by the user if necessary.
+
 ## Major Changes
 
 * algebras
