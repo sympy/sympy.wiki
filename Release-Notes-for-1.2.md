@@ -107,10 +107,14 @@ code.
     [#14401](https://github.com/sympy/sympy/pull/14401)
   * add bounded times summation convergence test
     [#14464](https://github.com/sympy/sympy/pull/14464)
+  * add factoring to compute certain sums with negative exponents
+    [#14641](https://github.com/sympy/sympy/pull/14641)
 
 * core
   * Derivatives by a variable a symbolic number of times, like `diff(f(x), (x,
     n))` to represent `d^nf/dx^n`, where `n` can be symbolic.
+    [#13751](https://github.com/sympy/sympy/pull/13751)
+    [#13892](https://github.com/sympy/sympy/pull/13892)
   * various improvements to `Piecewise` and `piecewise_fold`.
     [#12951](https://github.com/sympy/sympy/pull/12951),
     [#12920](https://github.com/sympy/sympy/pull/12920),
@@ -119,7 +123,8 @@ code.
     [#13309](https://github.com/sympy/sympy/pull/13309),
     [#13204](https://github.com/sympy/sympy/pull/13204),
     [#12587](https://github.com/sympy/sympy/pull/12587),
-    [#14071](https://github.com/sympy/sympy/pull/14071)
+    [#14071](https://github.com/sympy/sympy/pull/14071),
+    [#14682](https://github.com/sympy/sympy/pull/14682)
   * Make Pow.subs not use fractional powers for noncommutative objects
     [#13018](https://github.com/sympy/sympy/pull/13018)
   * nullary undefined functions (like `f = Function('f'); f()`) are now
@@ -215,6 +220,8 @@ code.
     [#14010](https://github.com/sympy/sympy/pull/14010)
   * support zoo and -oo in lambdify
     [#14306](https://github.com/sympy/sympy/pull/14306)
+  * lambdify: Improved speed of generated code when unpacking arguments
+    [#14691](https://github.com/sympy/sympy/pull/14691)
 
 * crypto
   * Add Goldwasser Micali Encryption
@@ -268,6 +275,12 @@ code.
     [#14575](https://github.com/sympy/sympy/pull/14575)
   * implemented partition numbers (`partition()`)
     [#14617](https://github.com/sympy/sympy/pull/14617)
+  * automatically reduce nested floor and ceiling expressions
+    [#14631](https://github.com/sympy/sympy/pull/14631)
+  * improve performance Mod of factorial and binomial expressions
+    [#14636](https://github.com/sympy/sympy/pull/14636)
+  * improve floor and ceiling rewriting and equality testing
+    [#14647](https://github.com/sympy/sympy/pull/14647)
 
 * geometry:
   * Second moment and product moment of area of a two-dimensional polygon can
@@ -401,6 +414,12 @@ code.
     [#13982](https://github.com/sympy/sympy/pull/13982)
   * made Mod elementwise for matrices
     [#14498](https://github.com/sympy/sympy/pull/14498)
+  * implement Cholesky and LDL decompositions for Hermitian matrices
+    [#14474](https://github.com/sympy/sympy/pull/14474)
+
+* ntheory
+  * Added totient and mobius range methods to Sieve
+    [#14628](https://github.com/sympy/sympy/pull/14628)
 
 * physics.mechanics
   * add gravity function [#14171](https://github.com/sympy/sympy/pull/14171)
@@ -414,6 +433,10 @@ code.
 * physics.quantum
   * Adding support for simplifying powers of tensorproducts
     [#13974](https://github.com/sympy/sympy/pull/13974)
+
+* physics.vector
+  * fix error pretty printing physics vectors
+    [#14717](https://github.com/sympy/sympy/pull/14717)
 
 * physics.wigner
   * Make wigner_9j work for certain half-integer argument combinations
@@ -490,6 +513,9 @@ code.
     evaluate=False)` [#14207](https://github.com/sympy/sympy/pull/14207)
   * add conjugate to Mathematica printing
     [#14109](https://github.com/sympy/sympy/pull/14109)
+  * the printers no longer dispatch undefined functions like `Function`
+    subclasses (makes `Function('gamma')` print as `γ` instead of `Γ`)
+    [#13822](https://github.com/sympy/sympy/pull/13822)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -552,6 +578,8 @@ code.
     [#12147](https://github.com/sympy/sympy/pull/12147)
   * Improve the solver for linear 1st order ODE systems of size 2
     [#13812](https://github.com/sympy/sympy/pull/13812)
+  * fix classify_ode(dict=True) for Eq
+    [#14663](https://github.com/sympy/sympy/pull/14663)
 
 * solveset
   * Solveset now supports exponential equations with negative base.
@@ -593,6 +621,8 @@ code.
     [#14119](https://github.com/sympy/sympy/pull/14119)
   * rename `restricted_domain` to `where` for discrete random variables
     [#14604](https://github.com/sympy/sympy/pull/14604)
+  * implement several missing classes in discrete random variables
+    [#14218](https://github.com/sympy/sympy/pull/14218)
 
 * tensor
   * do not require assumptions to be set on Idx bounds.
@@ -619,6 +649,11 @@ code.
   * Added derived unit of Radioactivity
     [#13839](https://github.com/sympy/sympy/pull/13839)
   * fix subs for Quantities [#13855](https://github.com/sympy/sympy/pull/13855)
+  * add simplification of quantities
+    [#14286](https://github.com/sympy/sympy/pull/14286)
+
+* vector
+  * fix vector + 0 [#14711](https://github.com/sympy/sympy/pull/14711)
 
 ## Minor changes
 
@@ -668,7 +703,7 @@ code.
 
 * Add "The Zen of SymPy" (`import sympy.this`)
 
-* Install isympy using setuptools, making it avaiable on Windows. isympy can
+* Install isympy using setuptools, making it available on Windows. isympy can
   also now be run as `python -m isympy`
   [#13193](https://github.com/sympy/sympy/pull/13193)
 
