@@ -136,7 +136,7 @@ code.
     [#13279](https://github.com/sympy/sympy/pull/13279)
   * Fix `__rfloordiv__` not being reversed
     [#13368](https://github.com/sympy/sympy/pull/13368)
-  * `Expr` now supports 3-argument `pow`
+  * `Expr` now supports the 3-argument version of the builtin `pow`
     [#13364](https://github.com/sympy/sympy/pull/13364)
   * Allow undefined functions to be defined with assumptions (like
     `Function('f', real=True)`).
@@ -183,6 +183,8 @@ code.
   * prevent substitutions in Derivative in cases where it changes the
     mathematical meaning of the expression
     [#13803](https://github.com/sympy/sympy/pull/13803)
+  * allow complex powers to be rewritten as exp
+    [#14712](https://github.com/sympy/sympy/pull/14712)
 
 * codegen
   * Improvements to the code generation module. ([Björn Dahlgren's GSoC
@@ -222,10 +224,29 @@ code.
     [#14306](https://github.com/sympy/sympy/pull/14306)
   * lambdify: Improved speed of generated code when unpacking arguments
     [#14691](https://github.com/sympy/sympy/pull/14691)
+  * lambdify now generates actual Python functions rather than lambdas
+    [#14713](https://github.com/sympy/sympy/pull/14713)
+  * the `dummify` argument to `lambdify` now by default only converts the
+    arguments to Dummy when necessary
+    [#14713](https://github.com/sympy/sympy/pull/14713)
+  * Add lambdified function source to the linecache. This makes
+    `inspect.getsource`, IPython's `??`, IPython tracebacks, and most
+    debuggers show the source code for lambdified functions
+    [#14739](https://github.com/sympy/sympy/pull/14739)
 
 * crypto
   * Add Goldwasser Micali Encryption
     [#13666](https://github.com/sympy/sympy/pull/13666)
+
+* discrete
+  * new submodule `sympy.discrete` for operating on discrete sequences with
+    the following functions:
+    * `fft`, `ifft` (fast discrete Fourier transforms), `nnt`, `innt` (number theoretic
+      transform) [#14725](https://github.com/sympy/sympy/pull/14725)
+    * `convolution` (convolutions on discrete sequences)
+      [#14745](https://github.com/sympy/sympy/pull/14745)
+    * `fwht` and `ifwht` (fast Walsh-Hadamard transform)
+      [#14765](https://github.com/sympy/sympy/pull/14765)
 
 * functions
   * Improve trigonometric function evaluation and logarithmic rewrite
@@ -421,6 +442,16 @@ code.
   * Added totient and mobius range methods to Sieve
     [#14628](https://github.com/sympy/sympy/pull/14628)
 
+* physics.continuum_mechanics
+  * Added applied_loads and remove_load methods
+    [#14751](https://github.com/sympy/sympy/pull/14751)
+  * added method to find point of contraflexure
+    [#14753](https://github.com/sympy/sympy/pull/14753)
+  * Added support for composite beams
+    [#14773](https://github.com/sympy/sympy/pull/14773)
+  * added `apply_support` and `max_deflection` methods
+    [#14786](https://github.com/sympy/sympy/pull/14786)
+
 * physics.mechanics
   * add gravity function [#14171](https://github.com/sympy/sympy/pull/14171)
 
@@ -516,6 +547,8 @@ code.
   * the printers no longer dispatch undefined functions like `Function`
     subclasses (makes `Function('gamma')` print as `γ` instead of `Γ`)
     [#13822](https://github.com/sympy/sympy/pull/13822)
+  * Make LaTeX printer print full trig names for acsc and asec
+    [#14774](https://github.com/sympy/sympy/pull/14774)
 
 * series:
   * Bidirectional limits can now be computed by passing dir=+- argument to
@@ -566,6 +599,8 @@ code.
     [#14070](https://github.com/sympy/sympy/pull/14070)
   * disable simplification of inverses in simplify() unless the new `inverse`
     flag is set [#14422](https://github.com/sympy/sympy/pull/14422)
+  * `simplify()` now simplifies non-commutative expressions
+    [#14520](https://github.com/sympy/sympy/pull/14520)
 
 * solvers
   * Enable initial condition solving in `dsolve`
@@ -580,6 +615,8 @@ code.
     [#13812](https://github.com/sympy/sympy/pull/13812)
   * fix classify_ode(dict=True) for Eq
     [#14663](https://github.com/sympy/sympy/pull/14663)
+  * improve handling of infinite solutions in `solve`
+    [#14749](https://github.com/sympy/sympy/pull/14749)
 
 * solveset
   * Solveset now supports exponential equations with negative base.
