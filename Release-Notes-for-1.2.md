@@ -241,10 +241,10 @@ code.
 * discrete
   * new submodule `sympy.discrete` for operating on discrete sequences with
     the following functions:
-    * `fft`, `ifft` (fast discrete Fourier transforms), `nnt`, `innt` (number theoretic
+    * `fft`, `ifft` (fast discrete Fourier transforms), `ntt`, `intt` (number theoretic
       transform) [#14725](https://github.com/sympy/sympy/pull/14725)
     * `convolution` (convolutions on discrete sequences)
-      [#14745](https://github.com/sympy/sympy/pull/14745)
+      [#14745](https://github.com/sympy/sympy/pull/14745), [#14783](https://github.com/sympy/sympy/pull/14783)
     * `fwht` and `ifwht` (fast Walsh-Hadamard transform)
       [#14765](https://github.com/sympy/sympy/pull/14765)
     * Added the ability to evaluate linear recurrences without obtaining
