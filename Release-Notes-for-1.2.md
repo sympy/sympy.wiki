@@ -247,6 +247,9 @@ code.
       [#14745](https://github.com/sympy/sympy/pull/14745)
     * `fwht` and `ifwht` (fast Walsh-Hadamard transform)
       [#14765](https://github.com/sympy/sympy/pull/14765)
+    * Added the ability to evaluate linear recurrences without obtaining
+      closed form expressions
+      [#14816](https://github.com/sympy/sympy/pull/14816)
 
 * functions
   * Improve trigonometric function evaluation and logarithmic rewrite
@@ -569,7 +572,7 @@ code.
     [#11383](https://github.com/sympy/sympy/pull/11383),
     [#12524](https://github.com/sympy/sympy/pull/12524),
     [#13572](https://github.com/sympy/sympy/pull/13572),
-    [#13572](https://github.com/sympy/sympy/pull/13572)
+    [#14844](https://github.com/sympy/sympy/pull/14844)
   * Add set expressions [#2721](https://github.com/sympy/sympy/pull/2721),
     [#14301](https://github.com/sympy/sympy/pull/14301)
   * ImageSet now supports multiple sets
