@@ -33,7 +33,7 @@ There are many changes in 1.2 (see below). Some of the highlights are
   coordinate systems ([Szymon Mieszczak's GSoC
   project](https://github.com/sympy/sympy/wiki/Szymon-Mieszczak,-GSoC-2017-Report,-Implementation-of-multiple-types-of-coordinate-systems-for-vectors))
 
-* New module sympy.integrals.intpoly for integrating uni/bivariate polynomials
+* New module `sympy.integrals.intpoly` for integrating uni/bivariate polynomials
   over 2-polytopes. ([Arif Ahmed's GSoC
   project](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Arif-Ahmed-:-Integration-over-Polytopes))
 
@@ -43,6 +43,9 @@ There are many changes in 1.2 (see below). Some of the highlights are
 * Improvements to the group theory module. See below for more information.
   ([Valeriia Gladkova's GSoC
   project](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory))
+
+* New module `sympy.discrete` for operating on discrete sequences. ([Sidhant Nagpal's GSoC
+  project](https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Application-Sidhant-Nagpal:-Transforms,-Convolution-&-Linear-Recurrence-Evaluation))
 
 Other GSoC projects, [Abdullah Javed
 Nesar](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator),
@@ -297,6 +300,8 @@ code.
     [Yathartha Joshi](https://github.com/Yathartha22)
   * Fix binomial(n, k) for negative integer k
     [#14575](https://github.com/sympy/sympy/pull/14575)
+  * Optimize binomial evaluation for integers
+    [#14576](https://github.com/sympy/sympy/pull/14576)
   * implemented partition numbers (`partition()`)
     [#14617](https://github.com/sympy/sympy/pull/14617)
   * automatically reduce nested floor and ceiling expressions
@@ -781,6 +786,13 @@ code.
 
 * Check for logarithmic singularities in `_eval_interval`
   [#14097](https://github.com/sympy/sympy/pull/14097)
+
+* Simple optimization to speed up LCM
+  [#14314](https://github.com/sympy/sympy/pull/14314)
+
+* Use extended Euclidean algorithm instead of totient calculation
+  for modular matrix inverse
+  [#14347](https://github.com/sympy/sympy/pull/14347)
 
 ## Authors
 
