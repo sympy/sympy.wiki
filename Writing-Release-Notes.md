@@ -71,7 +71,18 @@ reruns automatically and edits its existing comment, to avoid spamming the PR
 with comments. However, GitHub does not automatically refresh this comment on
 the page. You will need to reload your browser to see the latest status.
 
-## What Makes a Good Release Notes Entry?
+Once the pull request is merged, the bot will automatically add the entry to
+the release notes. If the bot fails for some reason, they will need to be
+added manually. The bot should write a comment indicating that it failed, but
+it is worth double checking the notes to see if it worked, since the bot is
+still new and likely has bugs.
+
+The bot should only take a few seconds to run any operation, so if you do not
+see an update from it, there is likely a bug. Please open an
+[issue](https://github.com/sympy/sympy-bot/issues) and we will analyze the
+Heroku logs to see what is going on.
+
+### What Makes a Good Release Notes Entry?
 
 The most important thing to remember when writing a release notes entry is
 that it is intended for end users of SymPy, not its developers. The [1.2
@@ -82,8 +93,9 @@ guidelines should be followed:
 
 1. **Changes that are very minor, such as typo fixes or fixes that do not
    affect end users of SymPy do not need release notes entries.** In this
-   case, just add `NO ENTRY` to the pull request description. Examples of
-   things that do not need release notes entries:
+   case, just add `NO ENTRY` to the pull request description under `<!-- BEGIN
+   RELEASE NOTES -->` to appease the bot. Examples of things that do not need
+   release notes entries include
 
    - Typo fixes
    - Changes to documentation (unless they are major)
@@ -95,19 +107,20 @@ guidelines should be followed:
      release notes entries)
 
 2. **Release notes entries should be very short.** Typically they should be no
-   more than a sentence. Every release notes entry automatically links back to
-   the pull request, so you can add more in depth details to the pull request
-   description for people who want to read more. To get an idea of how short a
-   typical entry should be, consider making your pull request title the same
-   as or similar to your release notes entry.
+   more than a single sentence. Every release notes entry automatically links
+   back to the pull request, so you can add more in depth details to the pull
+   request description for people who want to read more. To get an idea of how
+   short a typical entry should be, consider making your pull request title
+   the same as or similar to your release notes entry.
 
    SymPy releases tend to contain hundreds of merged pull requests, so keeping
    the entries short makes the release notes file manageable.
 
-   Even so, **release notes entries should still be complete sentences.**
+   Even so, **release notes entries should be complete sentences.**
 
-3. **Do not include the pull request number or author names.** The SymPy Bot
-   will add theses to the entry automatically.
+3. **Do not include the pull request number or author names.** The [SymPy
+   Bot](https://github.com/sympy/sympy-bot) will add theses to the entry
+   automatically.
 
 4. **Write release notes in a way that can be understood by end-users of
    SymPy.** Do not reference implementation details that end-users would not
@@ -130,7 +143,7 @@ guidelines should be followed:
    ```
 
    If a change fixes a bug, sometimes the best release notes entry is just
-   *"fixed a bug in the* X *function"* or similar.
+   *"fixed a bug in the* X *function"*, or something similar.
 
 5. **Do not reference issue numbers in the release notes entry.** These should
    be included in the pull request description, but not the release notes
