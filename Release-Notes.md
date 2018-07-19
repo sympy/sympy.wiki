@@ -1,3 +1,5 @@
+[[Release Notes for 1.2|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.2.1]]
+
 [[Release Notes for 1.2|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.2]]
 
 [[Release Notes for 1.1.1|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.1.1]]
