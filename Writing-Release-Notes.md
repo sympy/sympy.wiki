@@ -1,6 +1,6 @@
 # Writing Release Notes
 
-[[Release Notes|https://github.com/sympy/sympy/wiki/Release-Notes]] are very
+[Release Notes](https://github.com/sympy/sympy/wiki/Release-Notes) are very
 important. They let users know for each release what major changes were in
 that release. They also alert users to potential backwards incompatibilities.
 
@@ -157,8 +157,8 @@ project whose changes are included in a release should be highlighted.
 
 Any backwards incompatible changes or deprecated code should be documented
 under this section. This also includes deprecated code that has been removed
-in this release. See the [[Deprecating
-policy|https://github.com/sympy/sympy/wiki/Deprecating-Policy]] for more
+in this release. See the [Deprecating
+policy](https://github.com/sympy/sympy/wiki/Deprecating-Policy) for more
 information on how to deprecate things. This section, like the previous one,
 needs to be edited manually (the bot will not do it for you).
 
