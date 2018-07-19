@@ -117,14 +117,14 @@ guidelines should be followed:
 
    **BAD**
 
-   ```
+   ```markdown
    * core
      * Make `AppliedUndef.is_number = False`
    ```
 
    **GOOD**
 
-   ```
+   ```markdown
    * core
      * make `f(1).is_number` give False, where `f = Function('f')`
    ```
