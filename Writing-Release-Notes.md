@@ -130,7 +130,7 @@ guidelines should be followed:
    ```
 
    If a change fixes a bug, sometimes the best release notes entry is just
-   "fixed a bug with *X*" or similar.
+   *"fixed a bug in the* X *function"* or similar.
 
 5. **Do not reference issue numbers in the release notes entry.** These should
    be included in the pull request description, but not the release notes
