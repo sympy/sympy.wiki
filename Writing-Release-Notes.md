@@ -14,7 +14,7 @@ release notes entry in its description. The pull request template (the text
 that appears in the description automatically when the PR is created) has a
 block
 
-```
+```markdown
 <!-- BEGIN RELEASE NOTES -->
 
 <!-- END RELEASE NOTES -->
@@ -23,7 +23,7 @@ block
 You should write release notes entry between these two lines. An example
 release notes entry would look like
 
-```
+```markdown
 <!-- BEGIN RELEASE NOTES -->
 * solvers
   * added a new solver for logarithmic equations
@@ -35,7 +35,7 @@ release notes entry would look like
 
 If there is no release notes entry, write `NO ENTRY`, like
 
-```
+```markdown
 <!-- BEGIN RELEASE NOTES -->
 NO ENTRY
 <!-- END RELEASE NOTES -->
