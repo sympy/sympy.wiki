@@ -20,8 +20,20 @@ block
 <!-- END RELEASE NOTES -->
 ```
 
-You should write release notes entry between these two lines. If there is no
-release notes entry, write `NO ENTRY`, like
+You should write release notes entry between these two lines. An example
+release notes entry would look like
+
+```
+<!-- BEGIN RELEASE NOTES -->
+* solvers
+  * added a new solver for logarithmic equations
+
+* functions
+  * fixed a bug with log of integers
+<!-- END RELEASE NOTES -->
+```
+
+If there is no release notes entry, write `NO ENTRY`, like
 
 ```
 <!-- BEGIN RELEASE NOTES -->
@@ -40,18 +52,6 @@ submodules](https://github.com/sympy/sympy-bot/blob/master/sympy_bot/submodules.
 is in the sympy-bot repo, and it should be updated if a new submodule is
 added. Note that the `physics` module is split into submodules, like
 `physics.quantum`, `physics.mechanics`, and so on.
-
-An example release notes entry would look like
-
-```
-<!-- BEGIN RELEASE NOTES -->
-* solvers
-  * added a new solver for logarithmic equations
-
-* functions
-  * fixed a bug with log of integers
-<!-- END RELEASE NOTES -->
-```
 
 You can add multiple entries per pull request, although most pull requests
 should only require one entry.
