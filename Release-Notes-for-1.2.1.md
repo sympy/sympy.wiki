@@ -23,4 +23,7 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 
 ## Major Changes
 
+* other
+  * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](../pull/14942) by [@asmeurer](https://github.com/asmeurer))
+
 ## Authors
