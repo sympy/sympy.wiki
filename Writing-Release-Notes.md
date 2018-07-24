@@ -4,7 +4,7 @@
 important. They let users know for each release what major changes were in
 that release. They also alert users to potential backwards incompatibilities.
 
-The [[SymPy release notes](https://github.com/sympy/sympy/wiki/Release-Notes)
+The [SymPy release notes](https://github.com/sympy/sympy/wiki/Release-Notes)
 have two components, the automated parts of the release notes, and the
 manually written parts.
 
