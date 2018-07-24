@@ -23,6 +23,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 
 ## Major Changes
 
+* functions
+  * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](../pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
+
 * other
   * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](../pull/14942) by [@asmeurer](https://github.com/asmeurer))
 
