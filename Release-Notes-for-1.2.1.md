@@ -32,6 +32,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * interactive
   - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](../pull/14618) by [@asmeurer](https://github.com/asmeurer))
 
+* matrices
+  * fixed `np.array(Matrix(...), dtype=float)` ([#14944](../pull/14944) by [@ethankward](https://github.com/ethankward))
+
 * utilities
   * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](../pull/14976) by [@asmeurer](https://github.com/asmeurer))
 
