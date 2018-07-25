@@ -32,6 +32,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * interactive
   - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](../pull/14618) by [@asmeurer](https://github.com/asmeurer))
 
+* utilities
+  * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](../pull/14976) by [@asmeurer](https://github.com/asmeurer))
+
 * other
   * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](../pull/14942) by [@asmeurer](https://github.com/asmeurer))
 
