@@ -29,6 +29,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * integrals
   * Fix missing factor of `2*pi*I` in inverse Laplace and Mellin transforms. ([#14963](../pull/14963) by [@cbm755](https://github.com/cbm755))
 
+* interactive
+  - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](../pull/14618) by [@asmeurer](https://github.com/asmeurer))
+
 * other
   * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](../pull/14942) by [@asmeurer](https://github.com/asmeurer))
 
