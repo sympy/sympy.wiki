@@ -35,6 +35,20 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * matrices
   * fixed `np.array(Matrix(...), dtype=float)` ([#14944](../pull/14944) by [@ethankward](https://github.com/ethankward))
 
+* parsing
+  * Added a submodule autolev which can be used to parse Autolev code to SymPy code. ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+
+* physics.mechanics
+  * Added a center of mass function in functions.py which returns the position vector of the center of
+      mass of a system of bodies.
+    * Added a corner case check in kane.py (Passes dummy symbols to q_ind and kd_eqs if not passed in 
+       to prevent errors which shouldn't occur).
+
+    ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+
+* physics.vector
+  * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+
 * utilities
   * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](../pull/14976) by [@asmeurer](https://github.com/asmeurer))
 
