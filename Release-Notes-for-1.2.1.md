@@ -24,6 +24,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 ## Major Changes
 
 * functions
+  - implemented `is_zero` for `im` and `re` ([#14979](../pull/14979) by [@asmeurer](https://github.com/asmeurer))
+
   * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](../pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
 
 * integrals
