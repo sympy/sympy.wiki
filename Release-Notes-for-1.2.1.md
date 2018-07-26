@@ -43,9 +43,10 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * physics.mechanics
   * Added a center of mass function in functions.py which returns the position vector of the center of
       mass of a system of bodies.
-    * Added a corner case check in kane.py (Passes dummy symbols to q_ind and kd_eqs if not passed in 
-       to prevent errors which shouldn't occur).
+    ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
+  * Added a corner case check in kane.py (Passes dummy symbols to q_ind and kd_eqs if not passed in 
+       to prevent errors which shouldn't occur).
     ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * physics.vector
