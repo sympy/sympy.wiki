@@ -23,6 +23,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 
 ## Major Changes
 
+* discrete
+  * rename the submodules `discrete.convolution` and `discrete.recurrence` to `discrete.convolutions` and `discrete.recurrences`, respectively. ([#14969](../pull/14969) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
 * functions
   - implemented `is_zero` for `im` and `re` ([#14979](../pull/14979) by [@asmeurer](https://github.com/asmeurer))
 
