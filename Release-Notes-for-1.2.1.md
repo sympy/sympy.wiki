@@ -24,43 +24,51 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 ## Major Changes
 
 * discrete
-  * rename the submodules `discrete.convolution` and `discrete.recurrence` to `discrete.convolutions` and `discrete.recurrences`, respectively. ([#14969](../pull/14969) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+  * added `mobius_transform` and `inverse_mobius_transform` methods to `discrete.transforms` ([#14853](https://github.com/sympy/sympy/pull/14853) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  * added `convolution_subset` method and `subset` keyword in `convolution` method ([#14878](https://github.com/sympy/sympy/pull/14878) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  * added `covering_product` method in convolution submodule ([#14928](https://github.com/sympy/sympy/pull/14928) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  * added `intersecting_product` method in convolution submodule ([#14954](https://github.com/sympy/sympy/pull/14954) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  * rename the submodules `discrete.convolution` and `discrete.recurrence` to `discrete.convolutions` and `discrete.recurrences`, respectively. ([#14969](https://github.com/sympy/sympy/pull/14969) by [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * functions
-  - implemented `is_zero` for `im` and `re` ([#14979](../pull/14979) by [@asmeurer](https://github.com/asmeurer))
+  - implemented `is_zero` for `im` and `re` ([#14979](https://github.com/sympy/sympy/pull/14979) by [@asmeurer](https://github.com/asmeurer))
 
-  * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](../pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
+  * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](https://github.com/sympy/sympy/pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
 
 * integrals
-  * Fix missing factor of `2*pi*I` in inverse Laplace and Mellin transforms. ([#14963](../pull/14963) by [@cbm755](https://github.com/cbm755))
+  * Fix missing factor of `2*pi*I` in inverse Laplace and Mellin transforms. ([#14963](https://github.com/sympy/sympy/pull/14963) by [@cbm755](https://github.com/cbm755))
 
 * interactive
-  - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](../pull/14618) by [@asmeurer](https://github.com/asmeurer))
+  - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](https://github.com/sympy/sympy/pull/14618) by [@asmeurer](https://github.com/asmeurer))
 
 * matrices
-  * fixed `np.array(Matrix(...), dtype=float)` ([#14944](../pull/14944) by [@ethankward](https://github.com/ethankward))
+  * fixed `np.array(Matrix(...), dtype=float)` ([#14944](https://github.com/sympy/sympy/pull/14944) by [@ethankward](https://github.com/ethankward))
 
 * parsing
-  * Added a submodule autolev which can be used to parse Autolev code to SymPy code. ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+  * Added a submodule autolev which can be used to parse Autolev code to SymPy code. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * physics.mechanics
   * Added a center of mass function in functions.py which returns the position vector of the center of
       mass of a system of bodies.
 
-    ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+    ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
   * Added a corner case check in kane.py (Passes dummy symbols to q_ind and kd_eqs if not passed in 
        to prevent errors which shouldn't occur).
 
-    ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+    ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * physics.vector
-  * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](../pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
+  * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * utilities
-  * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](../pull/14976) by [@asmeurer](https://github.com/asmeurer))
+  * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](https://github.com/sympy/sympy/pull/14976) by [@asmeurer](https://github.com/asmeurer))
 
 * other
-  * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](../pull/14942) by [@asmeurer](https://github.com/asmeurer))
+  * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](https://github.com/sympy/sympy/pull/14942) by [@asmeurer](https://github.com/asmeurer))
 
 ## Authors
