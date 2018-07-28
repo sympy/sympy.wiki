@@ -40,6 +40,12 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](https://github.com/sympy/sympy/pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
 
 * integrals
+  * Made rubi stable. ([#14756](../pull/14756) by [@ashishkg0022](https://github.com/ashishkg0022))
+
+  * Added missing utility functions ([#14756](../pull/14756) by [@ashishkg0022](https://github.com/ashishkg0022))
+
+  * Added large test set ([#14756](../pull/14756) by [@ashishkg0022](https://github.com/ashishkg0022))
+
   * Fix missing factor of `2*pi*I` in inverse Laplace and Mellin transforms. ([#14963](https://github.com/sympy/sympy/pull/14963) by [@cbm755](https://github.com/cbm755))
 
 * interactive
