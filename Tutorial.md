@@ -4,7 +4,7 @@
 
 <!-- wikitest release,master -->
 
-This tutorial gives an overview and introduction to SymPy. Read this to have an idea what SymPy can do for you (and how) and if you want to know more, read the [[API|http://sympy.googlecode.com/svn/api/sympy.html]] documentation (that is generated from the sources) or the [[sources|http://sympy.googlecode.com/svn/trunk/]] directly.
+This tutorial gives an overview and introduction to SymPy. Read this to have an idea what SymPy can do for you (and how) and if you want to know more, read the [[API|http://docs.sympy.org/latest/index.html]] documentation (that is generated from the sources) or the [[sources|http://sympy.googlecode.com/svn/trunk/]] directly.
 
 ## Installation
 
