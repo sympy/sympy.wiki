@@ -26,6 +26,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * combinatorics
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
+* core
+  * fixed a bug about commutativity of Mul with AccumBounds ([#14990](https://github.com/sympy/sympy/pull/14990) by [@maurogaravello](https://github.com/maurogaravello))
+
 * discrete
   * added `mobius_transform` and `inverse_mobius_transform` methods to `discrete.transforms` ([#14853](https://github.com/sympy/sympy/pull/14853) by [@sidhantnagpal](https://github.com/sidhantnagpal))
 
