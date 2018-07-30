@@ -77,6 +77,13 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * physics.vector
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
+* stats
+  * Add `JointRV` to allow user to create Joint random variables ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
+
+  * Add `MarginalDistribution`, `CompoundDistribution` ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
+
+  * Ability to handle compound distributions ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
+
 * utilities
   * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](https://github.com/sympy/sympy/pull/14976) by [@asmeurer](https://github.com/asmeurer))
 
