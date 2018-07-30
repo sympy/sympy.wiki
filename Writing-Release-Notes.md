@@ -160,6 +160,11 @@ guidelines should be followed:
    to be read after the change is already merged into master and part of the
    release.
 
+8. **Phrase the release notes for the wiki.** Omit phrases first person like
+   "I have fixed", or references to the pull request like "this pull request
+   fixes". The release notes will appear on the release notes page on the
+   wiki, so they should be written from that point of view.
+
 ## Highlights
 
 At the top of the release notes are highlights for the release. These are
