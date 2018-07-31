@@ -46,6 +46,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](https://github.com/sympy/sympy/pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
 
 * integrals
+  * fixed a issue related to a wrong result in integrate ([#14991](https://github.com/sympy/sympy/pull/14991) by [@maurogaravello](https://github.com/maurogaravello))
+
   * Made rubi stable. ([#14756](../pull/14756) by [@ashishkg0022](https://github.com/ashishkg0022))
 
   * Added missing utility functions ([#14756](../pull/14756) by [@ashishkg0022](https://github.com/ashishkg0022))
