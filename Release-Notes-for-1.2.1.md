@@ -79,6 +79,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * physics.vector
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
+* simplify
+  * fixed a bug in `cse` which triggered for certain expressions when `ignore` was also given. ([#15003](https://github.com/sympy/sympy/pull/15003) by [@bjodah](https://github.com/bjodah))
+
 * stats
   * Add `JointRV` to allow user to create Joint random variables ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
 
