@@ -65,6 +65,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * parsing
   * Added a submodule autolev which can be used to parse Autolev code to SymPy code. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
+* physics.continuum_mechanics
+  * added more Beam examples. ([#14453](https://github.com/sympy/sympy/pull/14453) by [@jashan498](https://github.com/jashan498))
+
 * physics.mechanics
   * Added a center of mass function in functions.py which returns the position vector of the center of
       mass of a system of bodies.
