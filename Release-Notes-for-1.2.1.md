@@ -76,6 +76,15 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 
     ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
+* physics.units
+  * checking for consistency of terms is no longer done at instantiation ([#14923](https://github.com/sympy/sympy/pull/14923) by [@smichr](https://github.com/smichr))
+
+  * `check_dimensions` was added to units/util.py to check expressions for dimensional consistency ([#14923](https://github.com/sympy/sympy/pull/14923) by [@smichr](https://github.com/smichr))
+
+  * `__radd__` and `__rmul__` are defined for Dimensions ([#14923](https://github.com/sympy/sympy/pull/14923) by [@smichr](https://github.com/smichr))
+
+  * `quantity_simplify` now reduces all Quantities in an Expr with the same Dimension to the same internally canonical Quantity ([#14923](https://github.com/sympy/sympy/pull/14923) by [@smichr](https://github.com/smichr))
+
 * physics.vector
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
