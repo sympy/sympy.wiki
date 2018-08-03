@@ -102,6 +102,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Ability to handle compound distributions ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
 
 * utilities
+  * fixed a bug with lambdify on curly bracket symbols ([#15011](https://github.com/sympy/sympy/pull/15011) by [@bPhysicist](https://github.com/bPhysicist))
+
   * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](https://github.com/sympy/sympy/pull/14976) by [@asmeurer](https://github.com/asmeurer))
 
 * other
