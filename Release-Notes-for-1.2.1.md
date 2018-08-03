@@ -46,6 +46,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](https://github.com/sympy/sympy/pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
 
 * integrals
+  * fix pretty printing of integral transforms `noconds=False` ([#14695](https://github.com/sympy/sympy/pull/14695) by [@asmeurer](https://github.com/asmeurer))
+
   * inverse Laplace transform of exp is shifted Dirac delta ([#14965](https://github.com/sympy/sympy/pull/14965) by [@cbm755](https://github.com/cbm755))
 
   * fixed a issue related to a wrong result in integrate ([#14991](https://github.com/sympy/sympy/pull/14991) by [@maurogaravello](https://github.com/maurogaravello))
