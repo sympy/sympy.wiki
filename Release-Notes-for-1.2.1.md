@@ -27,6 +27,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
 * core
+  * fixed a bug in the simplification of inverses, such as `simplify(log(exp(x)), inverse=True)`. ([#15033](https://github.com/sympy/sympy/pull/15033) by [@normalhuman](https://github.com/normalhuman))
+
   * fixed a wrong result with certain multivariable derivatives like `f(x, y).diff(y, y, x, y, x)` ([#15008](https://github.com/sympy/sympy/pull/15008) by [@asmeurer](https://github.com/asmeurer))
 
   * fixed a bug about commutativity of Mul with AccumBounds ([#14990](https://github.com/sympy/sympy/pull/14990) by [@maurogaravello](https://github.com/maurogaravello))
