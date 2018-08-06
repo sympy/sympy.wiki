@@ -104,6 +104,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * physics.vector
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
+* printing
+  * Improved the `latex()` function docstring format. ([#15040](https://github.com/sympy/sympy/pull/15040) by [@moorepants](https://github.com/moorepants))
+
 * simplify
   * fixed a bug in `cse` which triggered for certain expressions when `ignore` was also given. ([#15003](https://github.com/sympy/sympy/pull/15003) by [@bjodah](https://github.com/bjodah))
 
