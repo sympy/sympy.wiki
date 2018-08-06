@@ -23,6 +23,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 
 ## Major Changes
 
+* codegen
+  * made Octave printing of the two-argument zeta function unsupported, as it differs from SymPy's definition ([#14962](https://github.com/sympy/sympy/pull/14962) by [@ethankward](https://github.com/ethankward))
+
 * combinatorics
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
