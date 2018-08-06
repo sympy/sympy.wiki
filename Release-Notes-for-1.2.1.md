@@ -53,6 +53,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](https://github.com/sympy/sympy/pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
 
 * integrals
+  * added method `principal_value` to class `Integral` to calculate Cauchy's principal value along with tests. ([#15036](https://github.com/sympy/sympy/pull/15036) by [@avishrivastava11](https://github.com/avishrivastava11))
+
   * fix pretty printing of integral transforms `noconds=False` ([#14695](https://github.com/sympy/sympy/pull/14695) by [@asmeurer](https://github.com/asmeurer))
 
   * inverse Laplace transform of exp is shifted Dirac delta ([#14965](https://github.com/sympy/sympy/pull/14965) by [@cbm755](https://github.com/cbm755))
