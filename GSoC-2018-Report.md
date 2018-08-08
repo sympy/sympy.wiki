@@ -48,7 +48,7 @@ Blog:
 
 Report:
 
-### Sidhant Nagpal (Transforms, Convolution & Linear Recurrence Evaluation): Aaron Meurer, Kalevi Suomine
+### Sidhant Nagpal (Transforms, Convolution & Linear Recurrence Evaluation): Aaron Meurer, Kalevi Suominen
 
 Application:
 
