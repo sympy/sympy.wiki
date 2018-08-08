@@ -123,6 +123,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Changed the `len` of rank-0 arrays to 1. ([#15017](https://github.com/sympy/sympy/pull/15017) by [@dimasad](https://github.com/dimasad))
 
 * utilities
+  * lambdify uses scipy automatically if available ([#14992](https://github.com/sympy/sympy/pull/14992) by [@ramvenkat98](https://github.com/ramvenkat98))
+
   * fixed a bug with lambdify on curly bracket symbols ([#15011](https://github.com/sympy/sympy/pull/15011) by [@bPhysicist](https://github.com/bPhysicist))
 
   * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](https://github.com/sympy/sympy/pull/14976) by [@asmeurer](https://github.com/asmeurer))
