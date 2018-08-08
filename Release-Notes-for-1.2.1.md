@@ -120,6 +120,10 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Ability to handle compound distributions ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
 
 * tensor
+  * Added naming for IndexedBase and Indexed types ([#15004](https://github.com/sympy/sympy/pull/15004) by [@ArifAhmed1995](https://github.com/ArifAhmed1995))
+
+  * Avoid passing kw_args to Expr during IndexedBase object creation ([#15004](https://github.com/sympy/sympy/pull/15004) by [@ArifAhmed1995](https://github.com/ArifAhmed1995))
+
   * Changed the `len` of rank-0 arrays to 1. ([#15017](https://github.com/sympy/sympy/pull/15017) by [@dimasad](https://github.com/dimasad))
 
 * utilities
