@@ -50,13 +50,13 @@ Report:
 
 ### Sidhant Nagpal (Transforms, Convolution & Linear Recurrence Evaluation): Aaron Meurer, Kalevi Suominen
 
-Application:
+Application: https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Application-Sidhant-Nagpal:-Transforms,-Convolution-&-Linear-Recurrence-Evaluation
 
-Weekly Meetings:
+Weekly Meetings: https://gitter.im/sympy/discrete
 
-Blog:
+Blog: https://sidhantnagpal.github.io/blog
 
-Report:
+Report: https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Report-Sidhant-Nagpal:-Discrete-Transforms,-Convolutions-&-Recurrences-for-SymPy
 
 ### Yathartha Anirudh Joshi (Solvers): Completing Solveset: Amit Kumar
 
