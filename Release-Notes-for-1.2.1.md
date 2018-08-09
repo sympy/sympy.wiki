@@ -73,6 +73,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](https://github.com/sympy/sympy/pull/14618) by [@asmeurer](https://github.com/asmeurer))
 
 * matrices
+  * Accelerated eigenvalue calculation for triangular matrices ([#15030](https://github.com/sympy/sympy/pull/15030) by [@ethankward](https://github.com/ethankward))
+
   * fixed `np.array(Matrix(...), dtype=float)` ([#14944](https://github.com/sympy/sympy/pull/14944) by [@ethankward](https://github.com/ethankward))
 
 * parsing
