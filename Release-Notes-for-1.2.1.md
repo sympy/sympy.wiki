@@ -117,6 +117,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 * simplify
   * fixed a bug in `cse` which triggered for certain expressions when `ignore` was also given. ([#15003](https://github.com/sympy/sympy/pull/15003) by [@bjodah](https://github.com/bjodah))
 
+* solvers
+  * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@Yathartha22](https://github.com/Yathartha22))
+
 * stats
   * Add `JointRV` to allow user to create Joint random variables ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
 
