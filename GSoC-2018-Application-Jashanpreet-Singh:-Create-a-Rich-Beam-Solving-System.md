@@ -172,7 +172,7 @@ In case of a non-prismatic beam, the flexural rigidity _EI_ is variable and till
 
 Beam examples with variable cross-section(or elastic modulus) are not very uncommon. Like consider this example
 
-![variable moment](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/variable_momemt.png)
+![variable moment](https://github.com/jashan498/GSoC_proposal/blob/master/variable_momemt.png)
 
 Currently we compute **slope** as 
 
@@ -290,13 +290,13 @@ After going through some books I found following three type of connections were 
   </tr>
   <tr>
     <td class="tg-yw4l" align="center">Fixed Connection(along the axis)</td>
-    <td class="tg-yw4l" align="center"><img src = https://github.com/Flyinghawk1/GSoC_proposal/blob/master/Composite_beam.png width="270" height="180"></td>
+    <td class="tg-yw4l" align="center"><img src = https://github.com/jashan498/GSoC_proposal/blob/master/Composite_beam.png width="270" height="180"></td>
     <td class="tg-yw4l" align="center">3</td>
     <td class="tg-yw4l" align="center">**No need**</td>
   </tr>
   <tr>
     <td class="tg-yw4l" align="center">Fixed Connection(at 90 degrees)</td>
-    <td class="tg-yw4l" align="center"><img src = https://github.com/Flyinghawk1/GSoC_proposal/blob/master/DEFLECTION_JOIN.png width="180" height="180"></td>
+    <td class="tg-yw4l" align="center"><img src = https://github.com/jashan498/GSoC_proposal/blob/master/DEFLECTION_JOIN.png width="180" height="180"></td>
     <td class="tg-yw4l" align="center">3</td>
     <td class="tg-yw4l" align="center">dΘ = 0</td>
   </tr>
@@ -310,30 +310,30 @@ Now each type of composite beam system is solved differently
 
 ##### a. beams connected with a hinge
 <p align="center">
-<img src=https://github.com/Flyinghawk1/GSoC_proposal/blob/master/hinge.png>
+<img src=https://github.com/jashan498/GSoC_proposal/blob/master/hinge.png>
 </p>
 
 After finding reactions on the composite system as a whole, all we have to do is to split the system at a hinge. As **moment** due to hinge is **0**, only one reaction force perpendicular to each sub-beam which would be [equal and opposite](https://en.wikibooks.org/wiki/Statics/Method_of_Joints). So the above system gets decomposed/solved as shown in the figure.
 
 <p align="center">
-<img src=https://github.com/Flyinghawk1/GSoC_proposal/blob/master/hing2.png>
+<img src=https://github.com/jashan498/GSoC_proposal/blob/master/hing2.png>
 </p>
 
 So for the first sub-beam **bending_moment**, **slope** and **deflection** equations are as follow
 
-![beam1_hinge](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/beam1_hinge.png)
+![beam1_hinge](https://github.com/jashan498/GSoC_proposal/blob/master/beam1_hinge.png)
 
 **Deflection at hinge**(for boundary_condition of next sub-beam):
 
 
-![deflection at hinge](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/HINGE_DEFLECTION_BCOND.png)
+![deflection at hinge](https://github.com/jashan498/GSoC_proposal/blob/master/HINGE_DEFLECTION_BCOND.png)
 
 let **x2**(later would be substituted by **x - 7** when combining both sub-beams) represent length of scond sub-beam.
 
 
 **Second beam**
 
-![beam2_hinge](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/beam2.png)
+![beam2_hinge](https://github.com/jashan498/GSoC_proposal/blob/master/beam2.png)
 
 Thus any equation for the entire system would be sum of corresponding equations of both the sub-beams. Hence, delfection for above beam system woul look like
 
@@ -512,7 +512,7 @@ Each `Support` instance can be applied to `Beam` using `apply_support` method. S
 * Old way to solve beam systems can also be used for non-conventional support structures.
 
 
-* This thus also ensures equal number of boundary conditions would be added, due to support structure, for every reaction introduced. Hence, ensuring we can solve for reactions everytime if our system becomes statically indeterminate [here](https://github.com/Flyinghawk1/GSoC_proposal/wiki/GSoC-2018/_edit#unable-to-solve-statically-indeterminate-beams).
+* This thus also ensures equal number of boundary conditions would be added, due to support structure, for every reaction introduced. Hence, ensuring we can solve for reactions everytime if our system becomes statically indeterminate [here](https://github.com/jashan498/GSoC_proposal/wiki/GSoC-2018/_edit#unable-to-solve-statically-indeterminate-beams).
 
 
 
@@ -526,7 +526,7 @@ A separate class for solving beam system in three dimensions would be implemente
 But in a [Quasistatic Timoshenko beam](https://en.wikipedia.org/w/index.php?title=Timoshenko_beam_theory&action=edit&section=1) we have a finite _G_ (shear modulus) value, hence shear deformations are not negligible and cant be ignored. Let `u` be continuous displacement field and `w` and `θ` be position and rotation vectors of a beam respectively. Therefore,
 
 
-<img src="https://github.com/Flyinghawk1/GSoC_proposal/blob/master/equation_3d.png" width="420" height="150">
+<img src="https://github.com/jashan498/GSoC_proposal/blob/master/equation_3d.png" width="420" height="150">
 
 
 After manipulations on above equation ([reference](http://homes.civil.aau.dk/jc/FemteSemester/Beams3D.pdf)), for a general **Timoshenko beam** (beams in which cross-section remains plane during deformation), the axial deformation is governed by the equation
@@ -655,14 +655,14 @@ Following is the rough idea how the plots would look like(`plot_internals` and `
 
 
 
-![plot_internals](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/internals_stress.png)
+![plot_internals](https://github.com/jashan498/GSoC_proposal/blob/master/internals_stress.png)
 
 where **red** plot represents variation of shear force
 
 and **blue** plot represents variation of bending_moment
 
 
- ![plot_all](https://github.com/Flyinghawk1/GSoC_proposal/blob/master/all_things.png)
+ ![plot_all](https://github.com/jashan498/GSoC_proposal/blob/master/all_things.png)
 
 where **green** represents variation of shear force
 
@@ -799,8 +799,3 @@ As per above schedule, i will have completed  algorithms to solve statically ind
 * [Deflections due to Bending ](https://ocw.mit.edu/courses/civil-and-environmental-engineering/1-050-solid-mechanics-fall-2004/readings/emech10_04.pdf)
 
 * [Elastic Beams in Three Dimensions](http://homes.civil.aau.dk/jc/FemteSemester/Beams3D.pdf)
-
-
-
-
-
