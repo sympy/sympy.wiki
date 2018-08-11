@@ -20,13 +20,13 @@ Report:
 
 ### Jashanpreet Singh (Create a Rich Beam Solving System): Arihant Parsoya, Jason Moore
 
-Application:
+Application: https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Jashanpreet-Singh:-Create-a-Rich-Beam-Solving-System
 
-Weekly Meetings:
+Weekly Meetings: https://gitter.im/sympy/RichBeamSolvingSystem
 
-Blog:
+Blog: https://singhjashan.wordpress.com
 
-Report:
+Report: https://github.com/jashan498/GSoC/wiki/GSoC-2018-Report-Jashanpreet-Singh:-Create-a-Rich-Beam-Solving-System
 
 ### Nikhil Pappu (Autolev Parser (using ANTLR v4)): Ondřej Čertík, Jason Moore
 
