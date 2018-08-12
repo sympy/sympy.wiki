@@ -84,4 +84,4 @@ The work that needs to be done includes the computation polycyclic presentation 
 
 ### Conclusion
 
-This was summer was really fun and I've learned a lot while contributing to the project. I'd like to thank my mentors [Valeriia](https://github.com/valglad), [Kalevi](https://github.com/jksuon) and [Aaron](https://github.com/asmeurer) for being really helpful throughout the project.I would mostly stick around after the GSoC period as well and contribute to the project. Overall, I've had a really great experrience working with Sympy this summer.
+This was summer was really fun and had been a great learning experience. I'd like to thank my mentors [Valeriia](https://github.com/valglad), [Kalevi](https://github.com/jksuon) and [Aaron](https://github.com/asmeurer) for being really helpful throughout the project. I would mostly stick around after the GSoC period as well and continue contributing to Sympy, hopefully, I would explore the other modules as well. Overall, I've had a really great experience working with Sympy this summer.
