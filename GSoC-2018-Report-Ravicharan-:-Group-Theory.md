@@ -14,9 +14,14 @@ This project mainly aimed at improving the Group Theory part of the combinatoric
 
 * *Phase2:* <br>
 &nbsp;&nbsp;&nbsp;1. Implementation of the modified Todd-Coxeter algorithm for subgroup presentation.<br>
-&nbsp;&nbsp;&nbsp;2. Polycyclic presentation of finitely presented groups.<br>
-&nbsp;&nbsp;&nbsp;3. Implementation of the power-conjugate presentation and the corresponding algorithms. 
+&nbsp;&nbsp;&nbsp;2. Polycyclic presentation and corressponding methods.**(Work in progress)**
 
 * *Phase3:* <br>
-&nbsp;&nbsp;&nbsp;1. Rewriting systems for power-conjugate presentation <br>
-&nbsp;&nbsp;&nbsp;2. Computing the quotient of groups 
+&nbsp;&nbsp;&nbsp;1. Computing the quotient of groups
+&nbsp;&nbsp;&nbsp;2.Computing map from subgroup(Defined on a new `FreeGroup`) to the parent group.
+
+## Pull requests 
+
+### Merged
+
+
