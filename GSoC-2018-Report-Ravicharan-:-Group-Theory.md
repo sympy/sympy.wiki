@@ -77,11 +77,11 @@ The work that needs to be done includes the computation polycyclic presentation 
 * Blog post link: [Polycyclic groups - Part1](https://ravicharann.github.io/blog//polycylic-groups-part1/), [Polycycylic groups - Part2](https://ravicharann.github.io/blog//misc/)
 * PR link: [#14879](https://github.com/sympy/sympy/pull/14879)
 
-### Future Work
+## Future Work
 
 * The work that needs to be done majorly includes testing of the polycyclic methods and the computation of the polycyclic presentation.
 
 
-### Conclusion
+## Conclusion
 
 This was summer was really fun and had been a great learning experience. I'd like to thank my mentors [Valeriia](https://github.com/valglad), [Kalevi](https://github.com/jksuon) and [Aaron](https://github.com/asmeurer) for being really helpful throughout the project. I would mostly stick around after the GSoC period as well and continue contributing to Sympy, hopefully, I would explore the other modules as well. Overall, I've had a really great experience working with Sympy this summer.
