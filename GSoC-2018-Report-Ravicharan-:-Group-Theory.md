@@ -17,11 +17,16 @@ This project mainly aimed at improving the Group Theory part of the combinatoric
 &nbsp;&nbsp;&nbsp;2. Polycyclic presentation and corressponding methods.**(Work in progress)**
 
 * *Phase3:* <br>
-&nbsp;&nbsp;&nbsp;1. Computing the quotient of groups
+&nbsp;&nbsp;&nbsp;1. Computing the quotient of groups<br>
 &nbsp;&nbsp;&nbsp;2.Computing map from subgroup(Defined on a new `FreeGroup`) to the parent group.
 
 ## Pull requests 
 
 ### Merged
+* **Implementation of an automaton for word reduction:** For word reduction in rewriting system, the Knuth Benedix process consumed a lot of time in converting the sub-words to the equivalent irreducible forms. A much better way was to make use of an automaton for the word reduction. The idea suggested in this [paper](https://www.sciencedirect.com/science/article/pii/S0747717108800934) was taken as reference for the implementation. This PR took around a month to get merged as it went through many changes in the implementation. <br>
+**Blog post link:** [Word Reduction](https://ravicharann.github.io/blog//Word-Reduction/)<br>
+**PR link:** [#14735](https://github.com/sympy/sympy/pull/14735)
+
+
 
 
