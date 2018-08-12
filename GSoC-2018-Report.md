@@ -40,11 +40,11 @@ Report: https://github.com/sympy/sympy/wiki/GSoC-2018:-Autolev-Parser-(using-ANT
 
 ### Ravicharan Nudurupati (Group Theory): Aaron Meurer, Valeriia Gladkova, Kalevi Suominen
 
-Application:
+Application: https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Ravicharan:-Group-Theory
 
-Weekly Meetings:
+Weekly Meetings: https://gitter.im/sympy/GroupTheory
 
-Blog:
+Blog: https://ravicharann.github.io/blog
 
 Report:
 
