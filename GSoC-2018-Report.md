@@ -60,10 +60,10 @@ Report: https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Report-Sidhant-Nagp
 
 ### Yathartha Anirudh Joshi (Solvers): Completing Solveset: Amit Kumar
 
-Application:
+Application: https://github.com/Yathartha22/GSoC/blob/804b55487de6d4cb0562ad72825b915cf22b1811/GSoC_18_proposal.pdf
 
-Weekly Meetings:
+Weekly Meetings: https://github.com/sympy/sympy/wiki/GSoC-2018-Solvers-Progress
 
-Blog:
+Blog: https://yathartha22.github.io/
 
-Report:
+Report: https://gist.github.com/Yathartha22/416990ceacca18b20cf1a64687e34125
