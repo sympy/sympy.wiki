@@ -46,7 +46,7 @@ Weekly Meetings: https://gitter.im/sympy/GroupTheory
 
 Blog: https://ravicharann.github.io/blog
 
-Report: https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Ravicharan-:-Group-Theory
+Report: https://github.com/sympy/sympy/wiki/GSoC-2018-Report-Ravicharan-:-Group-Theory
 
 ### Sidhant Nagpal (Transforms, Convolution & Linear Recurrence Evaluation): Aaron Meurer, Kalevi Suominen
 
