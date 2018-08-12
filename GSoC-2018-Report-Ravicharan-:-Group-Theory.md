@@ -23,11 +23,11 @@ This project mainly aimed at improving the Group Theory part of the combinatoric
 ## Pull requests 
 
 ### Merged
-#### *Implementation of an automaton for word reduction:* 
+#### Implementation of an automaton for word reduction:
 
 For word reduction in rewriting system, the Knuth Benedix process consumed a lot of time in converting the sub-words to the equivalent irreducible forms. A much better way was to make use of an automaton for the word reduction. The idea suggested in this [paper](https://www.sciencedirect.com/science/article/pii/S0747717108800934) was taken as reference for the implementation. This PR took around a month to get merged as it went through many changes in the implementation. <br>
-* *Blog post link:* [Word Reduction](https://ravicharann.github.io/blog//Word-Reduction/)<br>
-* *PR link:* [#14735](https://github.com/sympy/sympy/pull/14735)
+* Blog post link: [Word Reduction](https://ravicharann.github.io/blog//Word-Reduction/)<br>
+* PR link: [#14735](https://github.com/sympy/sympy/pull/14735)
 
 
 
