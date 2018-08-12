@@ -1,12 +1,12 @@
 ### Akash Vaish (Improving Probability and Random Processes): Francesco Bonazzi, Kalevi Suominen
 
-Application:
+Application: https://github.com/sympy/sympy/wiki/GSoC-2018-Application-Akash-Vaish:-Improving-Probability-and-Random-processes
 
-Weekly Meetings:
+Weekly Meetings: https://gitter.im/sympy/stats-gsoc18
 
-Blog:
+Blog: https://akash9712.github.io
 
-Report:
+Report: https://github.com/akash9712/GSoC-Report/wiki/GSoC-2018:-Improving-Probability-and-Random-processes:-Report
 
 ### Ashish Kumar Gaurav (Completing RUBI Integrator): Abdullah Javed Nesar, Arihant Parsoya, Francesco Bonazzi
 
