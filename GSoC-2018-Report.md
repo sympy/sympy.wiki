@@ -30,13 +30,13 @@ Report: https://github.com/jashan498/GSoC/wiki/GSoC-2018-Report-Jashanpreet-Sing
 
 ### Nikhil Pappu (Autolev Parser (using ANTLR v4)): Ondřej Čertík, Jason Moore
 
-Application:
+Application: https://docs.google.com/document/d/1d26SzVfH0nW62D6zaB1bl5ZMV8MQKj36CCckuQct6aY/edit?usp=sharing
 
 Weekly Meetings:
 
-Blog:
+Blog: https://nkhlpappu.wordpress.com/
 
-Report:
+Report: https://github.com/sympy/sympy/wiki/GSoC-2018:-Autolev-Parser-(using-ANTLRv4):-Final-Report
 
 ### Ravicharan Nudurupati (Group Theory): Aaron Meurer, Valeriia Gladkova, Kalevi Suominen
 
