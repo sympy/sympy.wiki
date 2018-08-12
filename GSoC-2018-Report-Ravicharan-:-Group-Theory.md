@@ -29,6 +29,12 @@ For word reduction in rewriting system, the Knuth Benedix process consumed a lot
 * Blog post link: [Word Reduction](https://ravicharann.github.io/blog//Word-Reduction/)<br>
 * PR link: [#14735](https://github.com/sympy/sympy/pull/14735)
 
+#### Computation of isomorphism between 2 given groups.
+
+Implement methods to compute the isomorphism between 2 groups. The current implementation is specific to finite groups and a few special cases of infinite groups where isomorphism could be decided easily. The basic idea was to map a set the set of generators to a subset in one group and check if the mapping can be extended to a bijective homomorphism.
+
+* Blog post link: [Isomorphism computation](https://ravicharann.github.io/blog//Isomorphism/)
+* PR link: [14861](https://github.com/sympy/sympy/pull/14861)
 
 
 
