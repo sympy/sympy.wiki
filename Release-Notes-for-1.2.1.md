@@ -48,6 +48,10 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * rename the submodules `discrete.convolution` and `discrete.recurrence` to `discrete.convolutions` and `discrete.recurrences`, respectively. ([#14969](https://github.com/sympy/sympy/pull/14969) by [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * functions
+  * Piecewise with no arguments not allowed anymore ([#15010](https://github.com/sympy/sympy/pull/15010) by [@ramvenkat98](https://github.com/ramvenkat98))
+
+  * Piecewise evaluated with no matching conditions gives nan ([#15010](https://github.com/sympy/sympy/pull/15010) by [@ramvenkat98](https://github.com/ramvenkat98))
+
   - implemented `is_zero` for `im` and `re` ([#14979](https://github.com/sympy/sympy/pull/14979) by [@asmeurer](https://github.com/asmeurer))
 
   * fixed a bug with evalf for RisingFactorial and FallingFactorial ([#14955](https://github.com/sympy/sympy/pull/14955) by [@ramvenkat98](https://github.com/ramvenkat98))
