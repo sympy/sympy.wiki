@@ -6,7 +6,7 @@ I am a 3rd-year student at Indian Institute of Information Technology, Allahabad
 
 ## Project abstract
 
-This project application mainly aimed at improving the Group Theory part of the combinatorics module. It was majorly divided into 3 phases : 
+This project mainly aimed at improving the Group Theory part of the combinatorics module. It was majorly divided into 3 phases : 
 
 * *Phase1:* <br>
 &nbsp;&nbsp;&nbsp;1. Implementing an automaton for word reduction <br>
