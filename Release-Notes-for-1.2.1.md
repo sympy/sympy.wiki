@@ -125,6 +125,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@Yathartha22](https://github.com/Yathartha22))
 
 * stats
+  * Allow calculation of expectation of indexed joint random symbols ([#15079](https://github.com/sympy/sympy/pull/15079) by [@akash9712](https://github.com/akash9712))
+
   * Add `JointRV` to allow user to create Joint random variables ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
 
   * Add `MarginalDistribution`, `CompoundDistribution` ([#14989](https://github.com/sympy/sympy/pull/14989) by [@akash9712](https://github.com/akash9712))
