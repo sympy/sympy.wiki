@@ -10,13 +10,13 @@ Report:
 
 ### Ashish Kumar Gaurav (Completing RUBI Integrator): Abdullah Javed Nesar, Arihant Parsoya, Francesco Bonazzi
 
-Application:
+Application: https://docs.google.com/document/d/1o0oeSoGqNdnfrfdJXw-uX2rl0-dCgkM1PW-v2yn4r08/edit?usp=sharing
 
-Weekly Meetings:
+Weekly Meetings: https://gitter.im/sympy/Rubi-GSoC17
 
-Blog:
+Blog: http://ashishkg0022.blogspot.com/
 
-Report:
+Report: https://github.com/ashishkg0022/Gsoc-proposal-Rubi/wiki/GSoC-2018-Rubi-Final-Report
 
 ### Jashanpreet Singh (Create a Rich Beam Solving System): Arihant Parsoya, Jason Moore
 
