@@ -18,7 +18,8 @@ This project mainly aimed at improving the Group Theory part of the combinatoric
 
 * *Phase3:* <br>
 &nbsp;&nbsp;&nbsp;1. Computing the quotient of groups<br>
-&nbsp;&nbsp;&nbsp;2.Computing map from subgroup(Defined on a new `FreeGroup`) to the parent group.
+&nbsp;&nbsp;&nbsp;2.Computing map from subgroup(Defined on a new `FreeGroup`) to the parent group.<br>
+&nbsp;&nbsp;&nbsp;3.Compute the coset representative of a given coset.
 
 ## Pull requests 
 
@@ -29,12 +30,58 @@ For word reduction in rewriting system, the Knuth Benedix process consumed a lot
 * Blog post link: [Word Reduction](https://ravicharann.github.io/blog//Word-Reduction/)<br>
 * PR link: [#14735](https://github.com/sympy/sympy/pull/14735)
 
-#### Computation of isomorphism between 2 given groups.
+#### Computation of isomorphism between 2 given groups
 
-Implement methods to compute the isomorphism between 2 groups. The current implementation is specific to finite groups and a few special cases of infinite groups where isomorphism could be decided easily. The basic idea was to map a set the set of generators to a subset in one group and check if the mapping can be extended to a bijective homomorphism.
+Implemented methods to compute the isomorphism between 2 groups. The current implementation is specific to finite groups and a few special cases of infinite groups where isomorphism could be decided easily. The basic idea was to map a set the set of generators to a subset in one group and check if the mapping can be extended to a bijective homomorphism.
 
 * Blog post link: [Isomorphism computation](https://ravicharann.github.io/blog//Isomorphism/)
-* PR link: [14861](https://github.com/sympy/sympy/pull/14861)
+* PR link: [#14861](https://github.com/sympy/sympy/pull/14861)
+
+#### Modified Todd-Coxeter methods
+
+Implemented methods for modified coset enumeration. This is used to carry out the coset enumeration using a modified coset table, also called the modified Todd-Coxeter procedure. References for the implementation of the modified methods were taken from 'The Handbook of Computational Group Theory'. 
+
+* Blog post link: [Modfied coset enumeration](https://ravicharann.github.io/blog//modif-todd-coxeter/)
+* PR link: [#14830](https://github.com/sympy/sympy/pull/14830)
+
+#### Compute map from subgroup to parent group
+
+Implemented methods to compute an injective map from subgroup(defined on a new `FreeGroup`) to the parent group. Initially, this wasn't mentioned in the proposal but we realized that it was essential for the computation of the quotient groups where generators and the relators of the subgroup should be defined on the same `FreeGroup` as that of the parent group. 
+
+A simple backtracking algorithm for the computation of the coset-representative for a given coset table was also included as a part of this PR.
+
+* Blog post link: [Injective homomorphism from subgroup to parent group](https://ravicharann.github.io/blog//misc/) **This post contains the work of Quotient methods as well along with it**
+* PR link: [#14968](https://github.com/sympy/sympy/pull/14968)
+
+### Unmerged 
+
+#### Quotient methods
+
+A method to compute the subgroup quotients was implemented. The presentation of the quotient G/H is given by adding the generators of G to the relators of H.
+
+Another method to compute the largest abelian quotient was included as a part of this PR. The maximal abelian quotient is simply the quotient of the group with its commutator subgroup.
+
+Additionally, the isomorphism method was modified to compute all(or just check) the epimorphisms/the monomorphisms as specified by the user. This was also included as a part of this PR.
+
+* Blog post link: [Subgroup quotient methods](https://ravicharann.github.io/blog//misc/)
+* PR link: [#14981](https://github.com/sympy/sympy/pull/14981)
+
+**This PR is almost ready and will be merged soon.**
+
+#### Polycyclic groups and presentations
+
+The work done so far on this PR include the computation of the polycyclic series of a given `FpGroup`, solving word problem for Polycyclic groups using the collection algorithm. Elementary methods of the `PcGroup`(polycyclic group) class such as computation of the polycyclic generating sequence, computation of relative orders...etc.
+
+The work that needs to be done includes the computation polycyclic presentation of a given polycyclic group and the existing methods in this PR should be tested as well.
+
+* Blog post link: [Polycyclic groups - Part1](https://ravicharann.github.io/blog//polycylic-groups-part1/), [Polycycylic groups - Part2](https://ravicharann.github.io/blog//misc/)
+* PR link: [#14879](https://github.com/sympy/sympy/pull/14879)
+
+### Future Work
+
+* The work that needs to be done majorly includes testing of the polycyclic methods and the computation of the polycyclic presentation.
 
 
+### Conclusion
 
+This was summer was really fun and I've learned a lot while contributing to the project. I'd like to thank my mentors [Valeriia](https://github.com/valglad), [Kalevi](https://github.com/jksuon) and [Aaron](https://github.com/asmeurer) for being really helpful throughout the project.I would mostly stick around after the GSoC period as well and contribute to the project. Overall, I've had a really great experrience working with Sympy this summer.
