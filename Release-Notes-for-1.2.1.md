@@ -148,6 +148,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Correctly wrap rationals in `lambdify(modules='mpmath')`. This prevents `nsolve` from losing precision when the expression has rationals. ([#14976](https://github.com/sympy/sympy/pull/14976) by [@asmeurer](https://github.com/asmeurer))
 
 * other
+  - Added the issues and future improvements sections to autolev_parser.rst in the mechanics part of the documentation. ([#15067](https://github.com/sympy/sympy/pull/15067) by [@NikhilPappu](https://github.com/NikhilPappu))
+
   - Added documentation for the Autolev Parser under Mechanics. Added the Introduction and Usage sections. ([#15046](https://github.com/sympy/sympy/pull/15046) by [@NikhilPappu](https://github.com/NikhilPappu))
 
   * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](https://github.com/sympy/sympy/pull/14942) by [@asmeurer](https://github.com/asmeurer))
