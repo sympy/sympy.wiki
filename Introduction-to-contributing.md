@@ -91,4 +91,4 @@ We have three websites: [sympy.org](http://sympy.org/en/index.html), [live.sympy
 Review pull requests
 --------------------
 
-Every repository has a "Pull Request" section where people send the code they'd like to contribute to SymPy. For example, https://github.com/sympy/sympy/pulls. You can view the code submission and check whether it does what it is intended to do. Every pull request has to be reviewed and approved by a reviewer before we merge it into the main code base.
+Every repository has a "Pull Request" section where people send the code they'd like to contribute to SymPy. For example, https://github.com/sympy/sympy/pulls. You can view the code submission and check whether it does what it is intended to do. Every pull request has to be reviewed and approved by a reviewer before we merge it into the main code base. The slidedeck ["Mindful Communications in Code Reviews"](http://amyciavolino.com/assets/MindfulCommunicationInCodeReviews.pdf) is helpful to read before reviewing for SymPy. 
