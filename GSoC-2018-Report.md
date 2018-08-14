@@ -56,7 +56,7 @@ Weekly Meetings: https://gitter.im/sympy/discrete
 
 Blog: https://sidhantnagpal.github.io/blog
 
-Report: https://github.com/sidhantnagpal/gsoc/wiki/GSoC-2018-Report-Sidhant-Nagpal:-Discrete-Transforms,-Convolutions-&-Recurrences-for-SymPy
+Report: https://github.com/sympy/sympy/wiki/GSoC-2018-Report-Sidhant-Nagpal:-Discrete-Transforms,-Convolutions-&-Recurrences
 
 ### Yathartha Anirudh Joshi (Solvers): Completing Solveset: Amit Kumar
 
