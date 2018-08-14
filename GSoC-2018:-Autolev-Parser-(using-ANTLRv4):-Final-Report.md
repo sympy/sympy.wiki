@@ -49,5 +49,5 @@ I would like to thank my mentors Ondřej Čertík and Jason Moore for believing 
 
 **Weekly Blog link:** https://nkhlpappu.wordpress.com/
 
-**GitLab repo** (Contains parsed Autolev codes which can be used as additional tests. Also contains the output tests.)**:**
+**GitLab repo** (Contains parsed Autolev codes which can be used as additional tests. Also contains the output comparison results.)**:**
 https://gitlab.com/sympy/autolev-test-examples
