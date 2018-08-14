@@ -63,10 +63,11 @@ Another method to compute the largest abelian quotient was included as a part of
 
 Additionally, the isomorphism method was modified to compute all(or just check) the epimorphisms/the monomorphisms as specified by the user. This was also included as a part of this PR.
 
+**(This PR is almost ready and will be merged soon.)**
+
 * Blog post link: [Subgroup quotient methods](https://ravicharann.github.io/blog//misc/)
 * PR link: [#14981](https://github.com/sympy/sympy/pull/14981)
 
-**This PR is almost ready and will be merged soon.**
 
 #### Polycyclic groups and presentations
 
