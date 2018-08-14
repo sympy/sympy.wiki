@@ -85,6 +85,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Added a submodule autolev which can be used to parse Autolev code to SymPy code. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * physics.continuum_mechanics
+  * added methods to plot shear force, bending moment, slope and deflection. ([#14967](https://github.com/sympy/sympy/pull/14967) by [@jashan498](https://github.com/jashan498))
+
   * slope and deflection methods now return integral constants along with expression if insufficient boundary conditions to solve those constants are passed. ([#14446](https://github.com/sympy/sympy/pull/14446) by [@jashan498](https://github.com/jashan498))
 
   * added more Beam examples. ([#14453](https://github.com/sympy/sympy/pull/14453) by [@jashan498](https://github.com/jashan498))
