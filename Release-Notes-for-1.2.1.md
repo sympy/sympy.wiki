@@ -48,6 +48,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * rename the submodules `discrete.convolution` and `discrete.recurrence` to `discrete.convolutions` and `discrete.recurrences`, respectively. ([#14969](https://github.com/sympy/sympy/pull/14969) by [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * functions
+  * UndefinedFunctions which coincidentally match known functions no longer evaluate numerically ([#15095](https://github.com/sympy/sympy/pull/15095) by [@cbm755](https://github.com/cbm755))
+
   * Piecewise with no arguments not allowed anymore ([#15010](https://github.com/sympy/sympy/pull/15010) by [@ramvenkat98](https://github.com/ramvenkat98))
 
   * Piecewise evaluated with no matching conditions gives nan ([#15010](https://github.com/sympy/sympy/pull/15010) by [@ramvenkat98](https://github.com/ramvenkat98))
