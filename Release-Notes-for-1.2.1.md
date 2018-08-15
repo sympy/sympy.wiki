@@ -118,6 +118,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added `min_degree` and `max_degree` arguments to `itermonomials` ([#15020](https://github.com/sympy/sympy/pull/15020) by [@czgdp1807](https://github.com/czgdp1807))
 
 * printing
+  * replaced **kwargs with explicit variable name ([#15080](https://github.com/sympy/sympy/pull/15080) by [@yatna](https://github.com/yatna))
+
   * Improved the `latex()` function docstring format. ([#15040](https://github.com/sympy/sympy/pull/15040) by [@moorepants](https://github.com/moorepants))
 
 * simplify
