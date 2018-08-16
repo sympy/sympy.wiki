@@ -16,6 +16,8 @@ My project focused mainly on improving the `continuum_mechanics` module and this
 * [#14826](https://github.com/sympy/sympy/pull/14826): Support for statically indeterminate beams was added. This Pull request also included `max_shear_force`and `max_bmoment` methods to find maximum `shear_force` and `bending_moment` in the beam.
 * [#14856](https://github.com/sympy/sympy/pull/14856): This pull requests added a few test cases to show `units` work with `Beam` class after PR [#14865](https://github.com/sympy/sympy/pull/14865) got merged.
 * [#14883](https://github.com/sympy/sympy/pull/14883): `Beam_3d`(name changed to `Beam3D`) class was added. It included `apply_load`, `apply_moment_load`, `shear_force`, `axial_force`, `bending_moment`, `torsional_moment`, `solve_slope_deflection`, `slope` and `deflection` methods.
+* [#14967](https://github.com/sympy/sympy/pull/14967): Plotting methods were added to the `Beam` class. `plot_shear_force`, `plot_bending_moment`, `plot_slope`, `plot_deflection` and `plot_loading_results` methods were added.
+
 
 
 ### Documentation and Misc.
@@ -24,10 +26,9 @@ My project focused mainly on improving the `continuum_mechanics` module and this
 * [#14984](https://github.com/sympy/sympy/pull/14984): This Pull Request fixed a bug in `unset_show` method. Earlier it didn't worked for plots using `TextBackend`. `unset_show` was then added to `runtests.doctest`, so that plots didn't show up during doctests.
 
 ### Open Pull Requests
-* [#14967](https://github.com/sympy/sympy/pull/14967): Plotting methods were added to the `Beam` class. `plot_shear_force`, `plot_bending_moment`, `plot_slope`, `plot_deflection` and `plot_loading_results` methods were added.
 * [#15029](https://github.com/sympy/sympy/pull/15029): This Pull Request allowed the module to solve non-prismatic beams (that is beams in which `I` or `E` value changes with length).
 * [#15068](https://github.com/sympy/sympy/pull/15068): This Pull request was mainly focussed on implementing `solve_for_reaction_loads` methods to solve reaction forces applied to `Beam3D` instances. More test cases were added too.
-* [#15052](https://github.com/sympy/sympy/pull/15052): More beam problems were added in `beam_problems.rst` file. Corresponding ascii dagrams were also included.
+* [#15052](https://github.com/sympy/sympy/pull/15052): More beam problems were added in `beam_problems.rst` file. Corresponding ascii dagrams were also included. Also return type of slope and deflection method was changed from Piecewise to Add, like other type of beams.
 
 
 ## Future Work
