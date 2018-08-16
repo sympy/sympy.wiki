@@ -71,4 +71,4 @@ We have not decided on a formal policy for this yet. For now, it should be consi
 
 # Release note entry
 
-The deprecation should be added to the relevant section of the release notes for the upcoming release.
+The deprecation should be added to the "Backwards compatibility breaks and deprecations" section of the release notes for the upcoming release. This needs to be done manually, in addition to the change from the bot. See https://github.com/sympy/sympy/wiki/Writing-Release-Notes#backwards-compatibility-breaks-and-deprecations
