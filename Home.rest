@@ -30,7 +30,7 @@ What is SymPy?
 SymPy is a computer algebra system (CAS) written in the
 [[Python|http://python.org]] programming language. SymPy is easy to use and
 install (see the [[download instructions|Download Installation]] and
-[[tutorial]] for more information), and works everywhere where Python 2.5 or
+[[tutorial]] for more information), and works everywhere where Python 2.7 or
 newer is installed (Linux, Windows, Mac OS X, ...). SymPy's features include:
 
 * Arbitrary precision integers, rationals and floats, as well as symbolic
