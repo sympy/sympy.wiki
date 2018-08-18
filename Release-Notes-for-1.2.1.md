@@ -159,6 +159,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Changed the `len` of rank-0 arrays to 1. ([#15017](https://github.com/sympy/sympy/pull/15017) by [@dimasad](https://github.com/dimasad))
 
 * utilities
+  * deprecated source function ([#15064](https://github.com/sympy/sympy/pull/15064) by [@yatna](https://github.com/yatna))
+
   * lambdify uses scipy automatically if available ([#14992](https://github.com/sympy/sympy/pull/14992) by [@ramvenkat98](https://github.com/ramvenkat98))
 
   * fixed a bug with lambdify on curly bracket symbols ([#15011](https://github.com/sympy/sympy/pull/15011) by [@bPhysicist](https://github.com/bPhysicist))
