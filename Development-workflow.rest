@@ -667,6 +667,9 @@ The description (also called the OP or Opening Paragraph) is a good place to:
 * show what you have done, perhaps comparing output from master with the output after your changes
 * refer to the issue that was addressed like "#1234"; that format will automatically create a link to the corresponding issue or pull request, e.g. "This is similar to the problem in issue #1234...". This format also works in the discussion section of the pull request.
 * use phrases like "closes #1234" or "fixed #1234" (or similar that `follow the auto-close syntax <https://help.github.com/articles/closing-issues-via-commit-messages>`_ and are also `discussed here <https://github.com/blog/1506-closing-issues-via-pull-requests>`_) then those other issues or pull requests will be closed when your pull request is merged. Note: this syntax does not work in the discussion of the pull request. A `quick guide <https://github.com/sympy/sympy/wiki/Issue-PR-Autoclosing-syntax>`_ to valid and invalid syntax is available.
+* the pull request needs a release notes entry. See https://github.com/sympy/sympy/wiki/Writing-Release-Notes on how to write release notes in the pull request description. The SymPy Bot will check that your PR has release notes automatically. 
+
+It is best to just fill out the pull request template (the text that is there when you open a pull request). If you fill out all the sections in the template, you will have a good pull request description.
 
 See also `github's own guidelines for pull requests <https://github.com/blog/1943-how-to-write-the-perfect-pull-request>`_
 
