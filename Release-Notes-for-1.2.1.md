@@ -108,6 +108,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added more Beam examples. ([#14453](https://github.com/sympy/sympy/pull/14453) by [@jashan498](https://github.com/jashan498))
 
 * physics.mechanics
+  - Added a test for the center_of_mass() function in test_functions.py. ([#15013](https://github.com/sympy/sympy/pull/15013) by [@NikhilPappu](https://github.com/NikhilPappu))
+
   * Added a center of mass function in functions.py which returns the position vector of the center of
       mass of a system of bodies.
 
@@ -128,6 +130,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * `quantity_simplify` now reduces all Quantities in an Expr with the same Dimension to the same internally canonical Quantity ([#14923](https://github.com/sympy/sympy/pull/14923) by [@smichr](https://github.com/smichr))
 
 * physics.vector
+  - Added a test for _w_diff_dcm in test_frame.py. ([#15013](https://github.com/sympy/sympy/pull/15013) by [@NikhilPappu](https://github.com/NikhilPappu))
+
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * polys
