@@ -30,6 +30,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
 * core
+  * fix bug in sympify.kernS ([#15143](https://github.com/sympy/sympy/pull/15143) by [@smichr](https://github.com/smichr))
+
   * Symbol `f` no longer automatically becomes a Function in `f(x)`. ([#9064](https://github.com/sympy/sympy/pull/9064) by [@cbm755](https://github.com/cbm755))
 
   * fixed a bug in the simplification of inverses, such as `simplify(log(exp(x)), inverse=True)`. ([#15033](https://github.com/sympy/sympy/pull/15033) by [@normalhuman](https://github.com/normalhuman))
