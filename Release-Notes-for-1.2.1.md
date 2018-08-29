@@ -144,6 +144,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added `min_degree` and `max_degree` arguments to `itermonomials` ([#15020](https://github.com/sympy/sympy/pull/15020) by [@czgdp1807](https://github.com/czgdp1807))
 
 * printing
+  * CodePrinter now generates code for unkown `Function` instances unless the new printer option `allow_unknown_functions` is set to `False`. ([#15085](https://github.com/sympy/sympy/pull/15085) by [@bjodah](https://github.com/bjodah))
+
   * fix latex printing of Indexed results #15059 ([#15151](https://github.com/sympy/sympy/pull/15151) by [@ayushmankoul](https://github.com/ayushmankoul))
 
   * Fixed a bug when latex printing unevaluated pow with 1 as the base ([#15060](https://github.com/sympy/sympy/pull/15060) by [@ethankward](https://github.com/ethankward))
