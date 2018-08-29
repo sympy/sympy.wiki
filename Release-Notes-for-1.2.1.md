@@ -144,6 +144,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added `min_degree` and `max_degree` arguments to `itermonomials` ([#15020](https://github.com/sympy/sympy/pull/15020) by [@czgdp1807](https://github.com/czgdp1807))
 
 * printing
+  * Add `StrPrinter`, `print_ccode`, `print_fcode`, `print_glsl`, `print_jscode`, `print_latex`, `print_mathml`, `print_rcode`, and `pycode` to `from sympy import *`. ([#15162](https://github.com/sympy/sympy/pull/15162) by [@asmeurer](https://github.com/asmeurer))
+
   * CodePrinter now generates code for unkown `Function` instances unless the new printer option `allow_unknown_functions` is set to `False`. ([#15085](https://github.com/sympy/sympy/pull/15085) by [@bjodah](https://github.com/bjodah))
 
   * fix latex printing of Indexed results #15059 ([#15151](https://github.com/sympy/sympy/pull/15151) by [@ayushmankoul](https://github.com/ayushmankoul))
