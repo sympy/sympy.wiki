@@ -83,6 +83,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](https://github.com/sympy/sympy/pull/14618) by [@asmeurer](https://github.com/asmeurer))
 
 * matrices
+  * Fixed `simplify` flag not working in `eigenvals()` ([#15125](https://github.com/sympy/sympy/pull/15125) by [@sylee957](https://github.com/sylee957))
+
   * derivative of trace of matrix now returns the correct result. ([#15128](https://github.com/sympy/sympy/pull/15128) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added missing square matrix check in eigenvals() ([#15119](https://github.com/sympy/sympy/pull/15119) by [@sylee957](https://github.com/sylee957))
