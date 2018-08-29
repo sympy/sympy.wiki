@@ -27,6 +27,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * made Octave printing of the two-argument zeta function unsupported, as it differs from SymPy's definition ([#14962](https://github.com/sympy/sympy/pull/14962) by [@ethankward](https://github.com/ethankward))
 
 * combinatorics
+  * `CosetTable.coset_table_max_limit` is no longer overwritten when `max_cosets` keyword is used ([#15167](https://github.com/sympy/sympy/pull/15167) by [@valglad](https://github.com/valglad))
+
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
 * core
