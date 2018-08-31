@@ -102,6 +102,13 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * fixed `np.array(Matrix(...), dtype=float)` ([#14944](https://github.com/sympy/sympy/pull/14944) by [@ethankward](https://github.com/ethankward))
 
 * parsing
+  - Made changes to _listener_autolev_antlr in parsing.autolev. Revamped the processVariables function
+    quite a bit. Changed the mass function and the pydy output code a bit followed
+    by some minor changes. Made some minor changes to other files in parsing.autolev. ([#15006](https://github.com/sympy/sympy/pull/15006) by [@NikhilPappu](https://github.com/NikhilPappu))
+
+  - Also changed some code in tests/test_autolev.py (Added commented test code for the GitLab repo
+    tests and changed zip to zip_longest which is more correct. ([#15006](https://github.com/sympy/sympy/pull/15006) by [@NikhilPappu](https://github.com/NikhilPappu))
+
   * Added a submodule autolev which can be used to parse Autolev code to SymPy code. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * physics.continuum_mechanics
@@ -118,6 +125,9 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added more Beam examples. ([#14453](https://github.com/sympy/sympy/pull/14453) by [@jashan498](https://github.com/jashan498))
 
 * physics.mechanics
+  - Added a .subs(kindiffdict()) in the forcing full method of kane.py. This is required for the pydy
+    numerical code to work in some cases. This doesn't break any tests. ([#15006](https://github.com/sympy/sympy/pull/15006) by [@NikhilPappu](https://github.com/NikhilPappu))
+
   - Added a test for the center_of_mass() function in test_functions.py. ([#15013](https://github.com/sympy/sympy/pull/15013) by [@NikhilPappu](https://github.com/NikhilPappu))
 
   * Added a center of mass function in functions.py which returns the position vector of the center of
