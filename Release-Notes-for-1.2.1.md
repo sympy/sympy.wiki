@@ -32,6 +32,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
 * core
+  * Fix an issue with undefined functions defined with a custom `eval` (like `Function('f', eval=...)`). ([#15174](https://github.com/sympy/sympy/pull/15174) by [@asmeurer](https://github.com/asmeurer))
+
   * fix bug in sympify.kernS ([#15143](https://github.com/sympy/sympy/pull/15143) by [@smichr](https://github.com/smichr))
 
   * Symbol `f` no longer automatically becomes a Function in `f(x)`. ([#9064](https://github.com/sympy/sympy/pull/9064) by [@cbm755](https://github.com/cbm755))
