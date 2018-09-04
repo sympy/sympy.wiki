@@ -87,6 +87,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   - `init_printing()` no longer LaTeX prints builtin container types that have custom printers (like `sys.flags`). ([#14618](https://github.com/sympy/sympy/pull/14618) by [@asmeurer](https://github.com/asmeurer))
 
 * matrices
+  - Added a new tutorial section regarding `iszerofunc`. ([#15181](https://github.com/sympy/sympy/pull/15181) by [@sylee957](https://github.com/sylee957))
+
   * added implementation of `IndexError` for non int-indices in`row_insert()` and `col_insert()` ([#15155](https://github.com/sympy/sympy/pull/15155) by [@avishrivastava11](https://github.com/avishrivastava11))
 
   - Added `iszerofunc` parameter for `nullspace()` and `eigenvects()` ([#15169](https://github.com/sympy/sympy/pull/15169) by [@sylee957](https://github.com/sylee957))
