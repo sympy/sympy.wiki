@@ -24,6 +24,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 ## Major Changes
 
 * codegen
+  * Octave/Matlab printing supports more functions and has better test coverage. ([#14821](https://github.com/sympy/sympy/pull/14821) by [@cbm755](https://github.com/cbm755))
+
   * made Octave printing of the two-argument zeta function unsupported, as it differs from SymPy's definition ([#14962](https://github.com/sympy/sympy/pull/14962) by [@ethankward](https://github.com/ethankward))
 
 * combinatorics
