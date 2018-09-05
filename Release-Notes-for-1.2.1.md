@@ -163,6 +163,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * polys
+  * added clear_cache to CRoofOf ([#15175](https://github.com/sympy/sympy/pull/15175) by [@jksuom](https://github.com/jksuom))
+
   * added `min_degree` and `max_degree` arguments to `itermonomials` ([#15020](https://github.com/sympy/sympy/pull/15020) by [@czgdp1807](https://github.com/czgdp1807))
 
 * printing
