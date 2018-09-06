@@ -34,6 +34,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * It is now possible to get the injection of the group returned by subgroup into the parent `FpGroup` ([#14968](https://github.com/sympy/sympy/pull/14968) by [@RavicharanN](https://github.com/RavicharanN))
 
 * core
+  * Singleton classes with the same name that are defined twice now properly re-register on the `S` object. ([#15163](https://github.com/sympy/sympy/pull/15163) by [@asmeurer](https://github.com/asmeurer))
+
   * Fix an issue with undefined functions defined with a custom `eval` (like `Function('f', eval=...)`). ([#15174](https://github.com/sympy/sympy/pull/15174) by [@asmeurer](https://github.com/asmeurer))
 
   * fix bug in sympify.kernS ([#15143](https://github.com/sympy/sympy/pull/15143) by [@smichr](https://github.com/smichr))
@@ -168,6 +170,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * added `min_degree` and `max_degree` arguments to `itermonomials` ([#15020](https://github.com/sympy/sympy/pull/15020) by [@czgdp1807](https://github.com/czgdp1807))
 
 * printing
+  * Keyword arguments to the `dotprint` function no longer affect consecutive calls. ([#15163](https://github.com/sympy/sympy/pull/15163) by [@asmeurer](https://github.com/asmeurer))
+
   * Add `StrPrinter`, `print_ccode`, `print_fcode`, `print_glsl`, `print_jscode`, `print_latex`, `print_mathml`, `print_rcode`, and `pycode` to `from sympy import *`. ([#15162](https://github.com/sympy/sympy/pull/15162) by [@asmeurer](https://github.com/asmeurer))
 
   * CodePrinter now generates code for unkown `Function` instances unless the new printer option `allow_unknown_functions` is set to `False`. ([#15085](https://github.com/sympy/sympy/pull/15085) by [@bjodah](https://github.com/bjodah))
