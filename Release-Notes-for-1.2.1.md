@@ -112,6 +112,8 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
   * fixed `np.array(Matrix(...), dtype=float)` ([#14944](https://github.com/sympy/sympy/pull/14944) by [@ethankward](https://github.com/ethankward))
 
 * parsing
+  * Added an example output verification test for the autolev parser. ([#15165](https://github.com/sympy/sympy/pull/15165) by [@moorepants](https://github.com/moorepants))
+
   - Made changes to _listener_autolev_antlr in parsing.autolev. Revamped the processVariables function
     quite a bit. Changed the mass function and the pydy output code a bit followed
     by some minor changes. Made some minor changes to other files in parsing.autolev. ([#15006](https://github.com/sympy/sympy/pull/15006) by [@NikhilPappu](https://github.com/NikhilPappu))
