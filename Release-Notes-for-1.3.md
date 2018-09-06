@@ -1,6 +1,6 @@
-These are the release notes for SymPy 1.2.1.
+These are the release notes for SymPy 1.3.
 
-SymPy 1.2.1 has not been released yet.
+SymPy 1.3 has not been released yet.
 
 This version of SymPy has been tested on Python 2.7, 3.4, 3.5, 3.6, 3.7 and
 PyPy. See our [Python version support
@@ -17,7 +17,7 @@ or if you use Anaconda
 
 ## Highlights
 
-There are many changes in 1.2.1 (see below). Some of the highlights are
+There are many changes in 1.3 (see below). Some of the highlights are
 
 ## Backwards compatibility breaks and deprecations
 
@@ -147,7 +147,7 @@ There are many changes in 1.2.1 (see below). Some of the highlights are
 
     ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
-  * Added a corner case check in kane.py (Passes dummy symbols to q_ind and kd_eqs if not passed in 
+  * Added a corner case check in kane.py (Passes dummy symbols to q_ind and kd_eqs if not passed in
        to prevent errors which shouldn't occur).
 
     ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
