@@ -192,6 +192,7 @@ There are many changes in 1.3 (see below). Some of the highlights are
   * fixed a bug in `cse` which triggered for certain expressions when `ignore` was also given. ([#15003](https://github.com/sympy/sympy/pull/15003) by [@bjodah](https://github.com/bjodah))
 
 * solvers
+  * added transcendental equation solver and exponential solver for `solveset` ([#14736](https://github.com/sympy/sympy/pull/14736) by [@Yathartha22](https://github.com/Yathartha22))
   * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@Yathartha22](https://github.com/Yathartha22))
 
 * stats
