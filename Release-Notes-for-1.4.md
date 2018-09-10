@@ -19,7 +19,14 @@ or if you use Anaconda
 
 There are many changes in 1.4 (see below). Some of the highlights are
 
+**Please feel free to manually add any major changes for this release here, in
+addition to the automatic change listed below.**
+
 ## Backwards compatibility breaks and deprecations
+
+**Please manually add any backwards compatibility breaks or
+[deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
+in addition to the automatic listing below.**
 
 ## Major Changes
 
