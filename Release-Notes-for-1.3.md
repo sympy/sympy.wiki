@@ -15,11 +15,25 @@ or if you use Anaconda
 
     conda install sympy
 
-## Highlights
-
-There are many changes in 1.3 (see below). Some of the highlights are
+Starting with this release, the release notes are written by pull request
+authors in the pull request description and automatically compiled using a
+[bot](https://github.com/sympy/sympy-bot).
 
 ## Backwards compatibility breaks and deprecations
+
+- Symbols no longer automatically convert to functions when called, e.g., if
+  `f = Symbol('f')`, `f(t)` is now a `TypeError`. To create a function, use
+  `f = Function('f')` or `f = symbols('f', cls=Function)`.
+
+- `.integrate()` has been renamed to `.compute_expectation()` in `sympy.stats` in order to
+  avoid confusion with the integrals module.
+
+- `classof()` and `a2idx()` in `sympy.matrices.matrices` have been deprecated in favor of
+  the same functions in `sympy.matrices.common`
+  ([#15109](https://github.com/sympy/sympy/issues/15109)).
+
+- The `source()` function has been deprecated. Use `inspect.getsource` or `??`
+  in IPython instead. ([#14905](https://github.com/sympy/sympy/issues/14905)).
 
 ## Major Changes
 
