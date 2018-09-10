@@ -23,4 +23,7 @@ There are many changes in 1.4 (see below). Some of the highlights are
 
 ## Major Changes
 
+* series
+  * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
+
 ## Authors
