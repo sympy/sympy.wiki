@@ -38,6 +38,8 @@ authors in the pull request description and automatically compiled using a
 ## Major Changes
 
 * codegen
+  * `CodePrinter` and subclasses can generate code for unknown Functions if the new option `allow_unknown_functions=True` is passed. (#15085 by @bjodah, #15215 by @cbm755)
+
   * Octave/Matlab printing supports more functions and has better test coverage. ([#14821](https://github.com/sympy/sympy/pull/14821) by [@cbm755](https://github.com/cbm755))
 
   * made Octave printing of the two-argument zeta function unsupported, as it differs from SymPy's definition ([#14962](https://github.com/sympy/sympy/pull/14962) by [@ethankward](https://github.com/ethankward))
@@ -189,8 +191,6 @@ authors in the pull request description and automatically compiled using a
   * Keyword arguments to the `dotprint` function no longer affect consecutive calls. ([#15163](https://github.com/sympy/sympy/pull/15163) by [@asmeurer](https://github.com/asmeurer))
 
   * Add `StrPrinter`, `print_ccode`, `print_fcode`, `print_glsl`, `print_jscode`, `print_latex`, `print_mathml`, `print_rcode`, and `pycode` to `from sympy import *`. ([#15162](https://github.com/sympy/sympy/pull/15162) by [@asmeurer](https://github.com/asmeurer))
-
-  * CodePrinter now generates code for unkown `Function` instances unless the new printer option `allow_unknown_functions` is set to `False`. ([#15085](https://github.com/sympy/sympy/pull/15085) by [@bjodah](https://github.com/bjodah))
 
   * fix latex printing of Indexed results #15059 ([#15151](https://github.com/sympy/sympy/pull/15151) by [@ayushmankoul](https://github.com/ayushmankoul))
 
