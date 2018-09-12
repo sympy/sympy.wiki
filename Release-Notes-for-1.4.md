@@ -44,4 +44,11 @@ in addition to the automatic listing below.**
 * series
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
+* solvers
+  * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
+
+  * nonlinear terms encountered by `linear_eq_to_matrix` will raise an error; repeated symbols and non-symbols will also raise an error ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
+
+  * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
+
 ## Authors
