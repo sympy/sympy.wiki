@@ -28,6 +28,9 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+* logic
+  * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
+
 * matrices
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
