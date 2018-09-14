@@ -254,3 +254,53 @@ authors in the pull request description and automatically compiled using a
   * the release notes are now automatically collected from pull request descriptions using a [bot](https://github.com/sympy/sympy-bot). ([#14942](https://github.com/sympy/sympy/pull/14942) by [@asmeurer](https://github.com/asmeurer))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 41 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 10 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- Arif Ahmed
+- Bilal Ahmed*
+- Francesco Bonazzi
+- Raoul Bourquin
+- Ondřej Čertík
+- Ravi charan
+- czgdp1807*
+- Björn Dahlgren
+- Dimas Abreu Archanjo Dutra*
+- eward
+- Isuru Fernando
+- Mauro Garavello
+- Ashish Kumar Gaurav
+- Valeriia Gladkova
+- Thomas Hisch
+- Miro Hrončok*
+- Yathartha Joshi
+- Sudarshan Kamath*
+- Sergey B Kirpichev
+- Ayushman Koul*
+- Leonid Kovalev
+- Amit Kumar
+- S.Y. Lee*
+- Jared Lumpe
+- Colin B. Macdonald
+- Aaron Meurer
+- Jason Moore
+- Sidhant Nagpal
+- Abdullah Javed Nesar
+- Nikhil Pappu
+- Arihant Parsoya
+- ramvenkat98*
+- Avi Shrivastava*
+- Gagandeep Singh
+- Jashanpreet Singh
+- Chris Smith
+- Kalevi Suominen
+- Wes Turner
+- Akash Vaish
+- Yatna Verma*
+- Ethan Ward
