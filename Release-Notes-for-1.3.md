@@ -1,6 +1,6 @@
 These are the release notes for SymPy 1.3.
 
-SymPy 1.3 has not been released yet.
+SymPy 1.3 was released on September 14, 2018.
 
 This version of SymPy has been tested on Python 2.7, 3.4, 3.5, 3.6, 3.7 and
 PyPy. See our [Python version support
