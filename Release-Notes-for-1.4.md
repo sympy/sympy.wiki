@@ -28,6 +28,15 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+* core
+  * Application will recurse into args to do subs ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+
+  * Subs.has gives structural (not mathematical) answer ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+
+  * Subs(Subs) will denest ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+
+  * Subs hash includes null subs information ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+
 * logic
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
