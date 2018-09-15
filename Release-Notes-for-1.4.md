@@ -43,6 +43,9 @@ in addition to the automatic listing below.**
 * matrices
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
+* physics.units
+  * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
+
 * printing
   * Old behavior of `theanocode.theano_function` when passed a single-element list as the `outputs` parameter has been deprecated. Use `squeeze=False` to enable the new behavior (the created function will return a single-element list also). To get a function that returns a single value not wrapped in a list, pass a single expression not wrapped in a list to `outputs` (e.g. `theano_function([x, y], x + y)` instead of `theano_function([x, y], [x + y])`). See [#14986](https://github.com/sympy/sympy/issues/14986).
 
