@@ -47,6 +47,8 @@ in addition to the automatic listing below.**
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
 * printing
+  * Added Mod to the supported Fortran functions. ([#15231](https://github.com/sympy/sympy/pull/15231) by [@moorepants](https://github.com/moorepants))
+
   * unicode printers for tensorial expressions ([#15249](https://github.com/sympy/sympy/pull/15249) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Old behavior of `theanocode.theano_function` when passed a single-element list as the `outputs` parameter has been deprecated. Use `squeeze=False` to enable the new behavior (the created function will return a single-element list also). To get a function that returns a single value not wrapped in a list, pass a single expression not wrapped in a list to `outputs` (e.g. `theano_function([x, y], x + y)` instead of `theano_function([x, y], [x + y])`). See [#14986](https://github.com/sympy/sympy/issues/14986).
