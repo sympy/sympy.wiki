@@ -47,6 +47,8 @@ in addition to the automatic listing below.**
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
 * printing
+  * added LaTeX printers for tensors. ([#15251](https://github.com/sympy/sympy/pull/15251) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added Mod to the supported Fortran functions. ([#15231](https://github.com/sympy/sympy/pull/15231) by [@moorepants](https://github.com/moorepants))
 
   * unicode printers for tensorial expressions ([#15249](https://github.com/sympy/sympy/pull/15249) by [@Upabjojr](https://github.com/Upabjojr))
@@ -73,6 +75,8 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
 * tensor
+  * added LaTeX printers for tensors. ([#15251](https://github.com/sympy/sympy/pull/15251) by [@Upabjojr](https://github.com/Upabjojr))
+
   * unicode printers for tensorial expressions ([#15249](https://github.com/sympy/sympy/pull/15249) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
