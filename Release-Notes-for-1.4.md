@@ -61,6 +61,8 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
+  * added a heuristic method for solving indefinite forms in limits ([#14939](https://github.com/sympy/sympy/pull/14939) by [@maurogaravello](https://github.com/maurogaravello))
+
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
 * solvers
