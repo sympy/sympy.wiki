@@ -66,4 +66,7 @@ in addition to the automatic listing below.**
 
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
+* tensor
+  * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
+
 ## Authors
