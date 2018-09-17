@@ -48,6 +48,9 @@ in addition to the automatic listing below.**
 * physics.units
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
+* polys
+  * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
+
 * printing
   * added LaTeX printers for tensors. ([#15251](https://github.com/sympy/sympy/pull/15251) by [@Upabjojr](https://github.com/Upabjojr))
 
