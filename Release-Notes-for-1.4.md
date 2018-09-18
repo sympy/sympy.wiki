@@ -36,7 +36,7 @@ in addition to the automatic listing below.**
 ## Changes
 
 * core
-  *`_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
+  * `_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
 
   * `sympify` keyword arguments now work properly when sympify NumPy types ([#15099](https://github.com/sympy/sympy/pull/15099) by [@asmeurer](https://github.com/asmeurer))
 
