@@ -82,6 +82,8 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
 * tensor
+  * allow symbols to be used like indices ([#15262](https://github.com/sympy/sympy/pull/15262) by [@Upabjojr](https://github.com/Upabjojr))
+
   * fix problems with indices of tensor polynomials. ([#15252](https://github.com/sympy/sympy/pull/15252) by [@Upabjojr](https://github.com/Upabjojr))
 
   * minor fix to the LaTeX and pretty printers ([#15253](https://github.com/sympy/sympy/pull/15253) by [@Upabjojr](https://github.com/Upabjojr))
