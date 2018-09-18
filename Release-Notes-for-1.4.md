@@ -54,6 +54,9 @@ in addition to the automatic listing below.**
 * matrices
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
+* ntheory
+  * remove unused multinomial0 ([#15245](https://github.com/sympy/sympy/pull/15245) by [@smichr](https://github.com/smichr))
+
 * physics.units
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
