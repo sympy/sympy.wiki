@@ -34,9 +34,9 @@ release notes entry would look like
 <!-- END RELEASE NOTES -->
 ```
 
-Each header should be a [submodule name](https://github.com/sympy/sympy-bot/blob/master/sympy_bot/submodules.txt) and below it a Markdown list of changes for that submodule. 
+Each header should be a [submodule name](https://github.com/sympy/sympy-bot/blob/master/sympy_bot/submodules.txt) and below it a Markdown list of changes for that submodule.
 
-If there is no release notes entry, write `NO ENTRY`. See the text [below](#what-makes-a-good-release-notes-entry) for when a pull request should have no release notes entry. 
+If there is no release notes entry, write `NO ENTRY`. See the text [below](#what-makes-a-good-release-notes-entry) for when a pull request should have no release notes entry.
 
 ```markdown
 <!-- BEGIN RELEASE NOTES -->
@@ -182,6 +182,16 @@ in this release. See the [Deprecating
 policy](https://github.com/sympy/sympy/wiki/Deprecating-Policy) for more
 information on how to deprecate things. This section, like the previous one,
 needs to be edited manually (the bot will not do it for you).
+
+## Changes
+
+This is where the bot adds release notes entries from pull requests. Feel free
+to edit these entries, but keep the formatting intact, or it may confuse the
+bot, particularly the formatting of submodule headers.
+
+The `## Changes` header is very important. It is how the bot finds the
+beginning of the release notes. If it is missing, the bot will fail and the
+release notes entry will have to be added manually.
 
 ## Authors
 
