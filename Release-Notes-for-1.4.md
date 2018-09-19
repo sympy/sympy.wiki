@@ -35,6 +35,9 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* concrete
+  * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
+
 * core
   * `_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
 
