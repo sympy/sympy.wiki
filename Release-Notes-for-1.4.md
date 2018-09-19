@@ -105,4 +105,7 @@ in addition to the automatic listing below.**
 
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
+* utilities
+  * ordinal will convert an int to its ordinal representation, e.g. 12 -> 12th ([#15247](https://github.com/sympy/sympy/pull/15247) by [@smichr](https://github.com/smichr))
+
 ## Authors
