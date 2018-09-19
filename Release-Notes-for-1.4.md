@@ -60,6 +60,9 @@ in addition to the automatic listing below.**
 * physics.units
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
+* plotting
+  - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
+
 * polys
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
