@@ -39,6 +39,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * `factor(F(x)*F(y) - F(y)*F(x)) != 0` now for `F = Function('F', commutative=False)` ([#15232](https://github.com/sympy/sympy/pull/15232) by [@raineszm](https://github.com/raineszm))
+
   * `_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
 
   * `sympify` keyword arguments now work properly when sympify NumPy types ([#15099](https://github.com/sympy/sympy/pull/15099) by [@asmeurer](https://github.com/asmeurer))
