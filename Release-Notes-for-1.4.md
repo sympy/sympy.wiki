@@ -75,6 +75,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Subs with singleton args prints without wrapping variable/point as tuple ([#15244](https://github.com/sympy/sympy/pull/15244) by [@smichr](https://github.com/smichr))
+
   * added LaTeX printers for tensors. ([#15251](https://github.com/sympy/sympy/pull/15251) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added Mod to the supported Fortran functions. ([#15231](https://github.com/sympy/sympy/pull/15231) by [@moorepants](https://github.com/moorepants))
