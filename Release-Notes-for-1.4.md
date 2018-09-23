@@ -54,6 +54,8 @@ in addition to the automatic listing below.**
   * Subs hash includes null subs information ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
 
 * geometry
+  * implementation for conversion to `line` object and `circle` object in `Line.py` and `Circle.py` respectively ([#15273](https://github.com/sympy/sympy/pull/15273) by [@avishrivastava11](https://github.com/avishrivastava11))
+
   * Modified Ellipse to return Segment when either hradius or vradius is zero ([#15269](https://github.com/sympy/sympy/pull/15269) by [@Bavish2201](https://github.com/Bavish2201))
 
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
