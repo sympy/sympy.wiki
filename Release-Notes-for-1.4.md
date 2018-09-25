@@ -35,6 +35,9 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* assumptions
+  * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
 * concrete
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
@@ -64,6 +67,12 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * `MatrixExpr` operations via `*, **, +` or `.doit()` produce more simplified expressions ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
+  * `Inverse.args` are a 2-tuple `(matrix, -1)` to be consistent with `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
+  * Keep inverses in matrix expressions unexpanded with keyword `inv_expand`; for example, `Inverse(A*B).doit() == B**-1*A**-1` but `Inverse(A*B).doit(inv_expand=False) == (A*B)**-1` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
@@ -82,6 +91,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * add theano printing for MatPow ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
   * Subs with singleton args prints without wrapping variable/point as tuple ([#15244](https://github.com/sympy/sympy/pull/15244) by [@smichr](https://github.com/smichr))
 
   * added LaTeX printers for tensors. ([#15251](https://github.com/sympy/sympy/pull/15251) by [@Upabjojr](https://github.com/Upabjojr))
@@ -98,6 +109,9 @@ in addition to the automatic listing below.**
   * added a heuristic method for solving indefinite forms in limits ([#14939](https://github.com/sympy/sympy/pull/14939) by [@maurogaravello](https://github.com/maurogaravello))
 
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
+
+* simplify
+  * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
   * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
