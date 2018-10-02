@@ -123,6 +123,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  *  improved _invert method to help solver to solve 2-D linear system ([#15315](https://github.com/sympy/sympy/pull/15315) by [@ayushmankoul](https://github.com/ayushmankoul))
+
   * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
   * nonlinear terms encountered by `linear_eq_to_matrix` will raise an error; repeated symbols and non-symbols will also raise an error ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
