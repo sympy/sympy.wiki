@@ -42,6 +42,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * fixed bug that occurred when integrating certain functions over an interval ([#15295](https://github.com/sympy/sympy/pull/15295) by [@apalmer1377](https://github.com/apalmer1377))
+
   * Derivative._sort_variable_count is more canonical and preserves the order of derivatives and symbols when necessary ([#15241](https://github.com/sympy/sympy/pull/15241) by [@smichr](https://github.com/smichr))
 
   * `factor(F(x)*F(y) - F(y)*F(x)) != 0` now for `F = Function('F', commutative=False)` ([#15232](https://github.com/sympy/sympy/pull/15232) by [@raineszm](https://github.com/raineszm))
