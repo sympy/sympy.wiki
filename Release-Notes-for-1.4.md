@@ -73,6 +73,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Added missing docs from matrices.py ([#15272](https://github.com/sympy/sympy/pull/15272) by [@sylee957](https://github.com/sylee957))
+
   * `MatrixExpr` operations via `*, **, +` or `.doit()` produce more simplified expressions ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
   * `Inverse.args` are a 2-tuple `(matrix, -1)` to be consistent with `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
