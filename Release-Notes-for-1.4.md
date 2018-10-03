@@ -42,6 +42,10 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * kwargs are now passed to all rewrite methods ([#15317](https://github.com/sympy/sympy/pull/15317) by [@smichr](https://github.com/smichr))
+
+  * `Eq._eval_rewrite_Add` has been defined ([#15317](https://github.com/sympy/sympy/pull/15317) by [@smichr](https://github.com/smichr))
+
   * fixed bug that occurred when integrating certain functions over an interval ([#15295](https://github.com/sympy/sympy/pull/15295) by [@apalmer1377](https://github.com/apalmer1377))
 
   * Derivative._sort_variable_count is more canonical and preserves the order of derivatives and symbols when necessary ([#15241](https://github.com/sympy/sympy/pull/15241) by [@smichr](https://github.com/smichr))
@@ -127,6 +131,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * `linear_coeffs` returns list of coeffs by default instead of dict ([#15317](https://github.com/sympy/sympy/pull/15317) by [@smichr](https://github.com/smichr))
+
   *  improved _invert method to help solver to solve 2-D linear system ([#15315](https://github.com/sympy/sympy/pull/15315) by [@ayushmankoul](https://github.com/ayushmankoul))
 
   * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
