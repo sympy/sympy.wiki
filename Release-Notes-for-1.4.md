@@ -150,6 +150,8 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
 * tensor
+  * Added support for slice assignments to N-dimensional arrays. ([#15333](https://github.com/sympy/sympy/pull/15333) by [@Upabjojr](https://github.com/Upabjojr))
+
   * remove deprecated TIDS class ([#15284](https://github.com/sympy/sympy/pull/15284) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Deprecate .data property in favor of the new .replace_with_arrays method. ([#15278](https://github.com/sympy/sympy/pull/15278) by [@Upabjojr](https://github.com/Upabjojr))
