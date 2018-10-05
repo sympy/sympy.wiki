@@ -38,6 +38,9 @@ in addition to the automatic listing below.**
 * assumptions
   * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
+* codegen
+  * Fix wrong result in create_expand_pow_optimization() ([#15338](https://github.com/sympy/sympy/pull/15338) by [@zachetienne](https://github.com/zachetienne))
+
 * concrete
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
