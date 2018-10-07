@@ -35,6 +35,9 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* algebras
+  * fix sign mistake in Quaternion.to_rotation_matrix method ([#15349](https://github.com/sympy/sympy/pull/15349) by [@2torus](https://github.com/2torus))
+
 * assumptions
   * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
