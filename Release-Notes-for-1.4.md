@@ -45,6 +45,8 @@ in addition to the automatic listing below.**
   * Fix wrong result in create_expand_pow_optimization() ([#15338](https://github.com/sympy/sympy/pull/15338) by [@zachetienne](https://github.com/zachetienne))
 
 * concrete
+  * Sum returned by `gosper_sum` is checked for singularities caused due to denominator and correct sum at that point is returned as a Piecewise. ([#14132](https://github.com/sympy/sympy/pull/14132) by [@jashan498](https://github.com/jashan498))
+
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
