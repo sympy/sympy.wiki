@@ -114,6 +114,8 @@ in addition to the automatic listing below.**
   * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
 
 * plotting
+  * changed extend example and added new plots ([#15357](https://github.com/sympy/sympy/pull/15357) by [@iamprayush](https://github.com/iamprayush))
+
   * added an example output to the sphinx documentation ([#15347](https://github.com/sympy/sympy/pull/15347) by [@iamprayush](https://github.com/iamprayush))
 
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
