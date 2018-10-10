@@ -114,6 +114,8 @@ in addition to the automatic listing below.**
   * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
 
 * plotting
+  * Added outputs to all plotting examples in the sphinx docs. ([#15366](https://github.com/sympy/sympy/pull/15366) by [@iamprayush](https://github.com/iamprayush))
+
   * changed extend example and added new plots ([#15357](https://github.com/sympy/sympy/pull/15357) by [@iamprayush](https://github.com/iamprayush))
 
   * added an example output to the sphinx documentation ([#15347](https://github.com/sympy/sympy/pull/15347) by [@iamprayush](https://github.com/iamprayush))
