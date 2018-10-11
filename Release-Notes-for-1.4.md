@@ -50,6 +50,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * the new part of subs args are now sympified as in 1.0 ([#15371](https://github.com/sympy/sympy/pull/15371) by [@smichr](https://github.com/smichr))
+
   * added proper passing of H0 in public `rewrite` method ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
 
   * added parameter in all public `_eval_rewrite_as_Piecewise` methods ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
