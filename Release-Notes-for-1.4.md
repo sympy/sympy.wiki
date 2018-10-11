@@ -161,6 +161,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * Add an 'nth_algebraic' solver for ODEs that can be solved by algebra and integration ([#15255](https://github.com/sympy/sympy/pull/15255) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * improved checkodesol handling of expressions with unexpanded derivatives ([#15290](https://github.com/sympy/sympy/pull/15290) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed a bug where `dsolve` would return no solutions to a linear system of n first order ODEs ([#15326](https://github.com/sympy/sympy/pull/15326) by [@sirnicolaf](https://github.com/sirnicolaf))
