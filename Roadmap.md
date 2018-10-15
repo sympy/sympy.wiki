@@ -1,6 +1,6 @@
-Draft of our roadmap.
+# This page is here for historical purposes only. For the current roadmap, see https://www.sympy.org/en/roadmap.html.
 
-**NOTE:** This page is currently quite outdated. 
+Draft of our roadmap.
 
 The items in each block represent what we should work on in each version and what needs to be finished in order to bump the version.
 

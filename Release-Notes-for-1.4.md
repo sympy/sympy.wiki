@@ -35,8 +35,44 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* algebras
+  * fix sign mistake in Quaternion.to_rotation_matrix method ([#15349](https://github.com/sympy/sympy/pull/15349) by [@2torus](https://github.com/2torus))
+
+* assumptions
+  * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
+* codegen
+  * Fix wrong result in create_expand_pow_optimization() ([#15338](https://github.com/sympy/sympy/pull/15338) by [@zachetienne](https://github.com/zachetienne))
+
+* concrete
+  * `bound_symbols` returns the bound symbols of the expr ([#15300](https://github.com/sympy/sympy/pull/15300) by [@smichr](https://github.com/smichr))
+
+  * Sum returned by `gosper_sum` is checked for singularities caused due to denominator and correct sum at that point is returned as a Piecewise. ([#14132](https://github.com/sympy/sympy/pull/14132) by [@jashan498](https://github.com/jashan498))
+
+  * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
+
 * core
-  *`_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
+  * `dummy_eq` now compares expressions with canonical dummy variables ([#15300](https://github.com/sympy/sympy/pull/15300) by [@smichr](https://github.com/smichr))
+
+  * `canonical_variables` now returns non-clashing Symbols with simple names ([#15300](https://github.com/sympy/sympy/pull/15300) by [@smichr](https://github.com/smichr))
+
+  * the new part of subs args are now sympified as in 1.0 ([#15371](https://github.com/sympy/sympy/pull/15371) by [@smichr](https://github.com/smichr))
+
+  * added proper passing of H0 in public `rewrite` method ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
+
+  * added parameter in all public `_eval_rewrite_as_Piecewise` methods ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
+
+  * kwargs are now passed to all rewrite methods ([#15317](https://github.com/sympy/sympy/pull/15317) by [@smichr](https://github.com/smichr))
+
+  * `Eq._eval_rewrite_Add` has been defined ([#15317](https://github.com/sympy/sympy/pull/15317) by [@smichr](https://github.com/smichr))
+
+  * fixed bug that occurred when integrating certain functions over an interval ([#15295](https://github.com/sympy/sympy/pull/15295) by [@apalmer1377](https://github.com/apalmer1377))
+
+  * Derivative._sort_variable_count is more canonical and preserves the order of derivatives and symbols when necessary ([#15241](https://github.com/sympy/sympy/pull/15241) by [@smichr](https://github.com/smichr))
+
+  * `factor(F(x)*F(y) - F(y)*F(x)) != 0` now for `F = Function('F', commutative=False)` ([#15232](https://github.com/sympy/sympy/pull/15232) by [@raineszm](https://github.com/raineszm))
+
+  * `_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
 
   * `sympify` keyword arguments now work properly when sympify NumPy types ([#15099](https://github.com/sympy/sympy/pull/15099) by [@asmeurer](https://github.com/asmeurer))
 
@@ -48,19 +84,64 @@ in addition to the automatic listing below.**
 
   * Subs hash includes null subs information ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
 
+* geometry
+  * Implemented private method for finding equation of Ellipse using `_slope` as parameter ([#15286](https://github.com/sympy/sympy/pull/15286) by [@avishrivastava11](https://github.com/avishrivastava11))
+
+  * implementation for conversion to `line` object and `circle` object in `Line.py` and `Circle.py` respectively ([#15273](https://github.com/sympy/sympy/pull/15273) by [@avishrivastava11](https://github.com/avishrivastava11))
+
+  * Modified Ellipse to return Segment when either hradius or vradius is zero ([#15269](https://github.com/sympy/sympy/pull/15269) by [@Bavish2201](https://github.com/Bavish2201))
+
+  *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
+
 * logic
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Added missing docs from matrices.py ([#15272](https://github.com/sympy/sympy/pull/15272) by [@sylee957](https://github.com/sylee957))
+
+  * `MatrixExpr` operations via `*, **, +` or `.doit()` produce more simplified expressions ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
+  * `Inverse.args` are a 2-tuple `(matrix, -1)` to be consistent with `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
+  * Keep inverses in matrix expressions unexpanded with keyword `inv_expand`; for example, `Inverse(A*B).doit() == B**-1*A**-1` but `Inverse(A*B).doit(inv_expand=False) == (A*B)**-1` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
+
+* ntheory
+  * remove unused multinomial0 ([#15245](https://github.com/sympy/sympy/pull/15245) by [@smichr](https://github.com/smichr))
+
+* physics.continuum_mechanics
+  * Added text and plots to the beam sphinx docs. ([#15310](https://github.com/sympy/sympy/pull/15310) by [@moorepants](https://github.com/moorepants))
+
+  * Fixed wrong result with high order loads with end points. ([#15304](https://github.com/sympy/sympy/pull/15304) by [@moorepants](https://github.com/moorepants))
 
 * physics.units
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
+* physics.unitsystems
+  * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
+
+* plotting
+  * Added outputs to all plotting examples in the sphinx docs. ([#15366](https://github.com/sympy/sympy/pull/15366) by [@iamprayush](https://github.com/iamprayush))
+
+  * changed extend example and added new plots ([#15357](https://github.com/sympy/sympy/pull/15357) by [@iamprayush](https://github.com/iamprayush))
+
+  * added an example output to the sphinx documentation ([#15347](https://github.com/sympy/sympy/pull/15347) by [@iamprayush](https://github.com/iamprayush))
+
+  - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
+
 * polys
+  * RootOf no longer accepts an expression with a non-Symbol generator ([#15320](https://github.com/sympy/sympy/pull/15320) by [@smichr](https://github.com/smichr))
+
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Improved performance of function printing in the code printers. ([#15379](https://github.com/sympy/sympy/pull/15379) by [@moorepants](https://github.com/moorepants))
+
+  * add theano printing for MatPow ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
+  * Subs with singleton args prints without wrapping variable/point as tuple ([#15244](https://github.com/sympy/sympy/pull/15244) by [@smichr](https://github.com/smichr))
+
   * added LaTeX printers for tensors. ([#15251](https://github.com/sympy/sympy/pull/15251) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added Mod to the supported Fortran functions. ([#15231](https://github.com/sympy/sympy/pull/15231) by [@moorepants](https://github.com/moorepants))
@@ -76,7 +157,22 @@ in addition to the automatic listing below.**
 
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
+* simplify
+  * change order of TR10i and TRmorrie in trigsimp ([#15346](https://github.com/sympy/sympy/pull/15346) by [@FrackeR011](https://github.com/FrackeR011))
+
+  * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
+
 * solvers
+  * Add an 'nth_algebraic' solver for ODEs that can be solved by algebra and integration ([#15255](https://github.com/sympy/sympy/pull/15255) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * improved checkodesol handling of expressions with unexpanded derivatives ([#15290](https://github.com/sympy/sympy/pull/15290) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Fixed a bug where `dsolve` would return no solutions to a linear system of n first order ODEs ([#15326](https://github.com/sympy/sympy/pull/15326) by [@sirnicolaf](https://github.com/sirnicolaf))
+
+  * `linear_coeffs` returns list of coeffs by default instead of dict ([#15317](https://github.com/sympy/sympy/pull/15317) by [@smichr](https://github.com/smichr))
+
+  *  improved _invert method to help solver to solve 2-D linear system ([#15315](https://github.com/sympy/sympy/pull/15315) by [@ayushmankoul](https://github.com/ayushmankoul))
+
   * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
   * nonlinear terms encountered by `linear_eq_to_matrix` will raise an error; repeated symbols and non-symbols will also raise an error ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
@@ -84,6 +180,18 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
 * tensor
+  * Added class TensorElement to represent components of tensor expressions. ([#15316](https://github.com/sympy/sympy/pull/15316) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * add support for partial derivatives of tensors. ([#15258](https://github.com/sympy/sympy/pull/15258) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added support for slice assignments to N-dimensional arrays. ([#15333](https://github.com/sympy/sympy/pull/15333) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * remove deprecated TIDS class ([#15284](https://github.com/sympy/sympy/pull/15284) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Deprecate .data property in favor of the new .replace_with_arrays method. ([#15278](https://github.com/sympy/sympy/pull/15278) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added support for replacement of tensor expressions with arrays. ([#15271](https://github.com/sympy/sympy/pull/15271) by [@Upabjojr](https://github.com/Upabjojr))
+
   * allow symbols to be used like indices ([#15262](https://github.com/sympy/sympy/pull/15262) by [@Upabjojr](https://github.com/Upabjojr))
 
   * fix problems with indices of tensor polynomials. ([#15252](https://github.com/sympy/sympy/pull/15252) by [@Upabjojr](https://github.com/Upabjojr))
@@ -95,5 +203,12 @@ in addition to the automatic listing below.**
   * unicode printers for tensorial expressions ([#15249](https://github.com/sympy/sympy/pull/15249) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
+
+* utilities
+  * lambdify and lambdastr now work with Derivative ([#15382](https://github.com/sympy/sympy/pull/15382) by [@smichr](https://github.com/smichr))
+
+  * lambdastr will detect if dummify should be true; override by setting dummify=False ([#15382](https://github.com/sympy/sympy/pull/15382) by [@smichr](https://github.com/smichr))
+
+  * ordinal will convert an int to its ordinal representation, e.g. 12 -> 12th ([#15247](https://github.com/sympy/sympy/pull/15247) by [@smichr](https://github.com/smichr))
 
 ## Authors
