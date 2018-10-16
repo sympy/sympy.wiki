@@ -134,6 +134,11 @@ in addition to the automatic listing below.**
 
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
+* interactive
+  * The latex_mode flag of init_printing() now works in the notebook ([#15367](https://github.com/sympy/sympy/pull/15367) by [@asmeurer](https://github.com/asmeurer))
+
+  * The default latex_mode in the notebook is now `'equation*'` (previously it was `'plain'`). This makes some expressions, such as definite integrals, render slightly larger. ([#15367](https://github.com/sympy/sympy/pull/15367) by [@asmeurer](https://github.com/asmeurer))
+
 * logic
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
