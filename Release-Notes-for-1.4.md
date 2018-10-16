@@ -52,41 +52,41 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
-  * Derivative has faster quick exit for 0 ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Derivative` has faster quick exit for 0 ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * subs involving changing UndefinedFunction to Function in Derivative wrt variables will now create a Subs instance ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * subs involving changing `UndefinedFunction` to `Function` in `Derivative` wrt variables will now create a `Subs` instance ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
   * error message for differentiation wrt bad variable no longer raised if the count is 0 and no longer refers to the count ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
   * error message for differentiation wrt variable that has a negative count ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * Derivative has `canonical` property which returns Derivative with `variable_count` canonically sorted ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Derivative` has `canonical` property which returns `Derivative` with `variable_count` canonically sorted ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * Derivative.variables is not a reliable way to see which are the variables of differentiation: it gives an expanded list of those variables, e.g `f(x,y).diff(x,2,y).variables -> (x,x,y)` or raises an error if some order of   differentiation is symbolic, e.g. `f(x).diff(x,y).variables -> TypeError` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Derivative.variables` is not a reliable way to see which are the variables of differentiation: it gives an expanded list of those variables, e.g `f(x,y).diff(x,2,y).variables -> (x,x,y)` or raises an error if some order of   differentiation is symbolic, e.g. `f(x).diff(x,y).variables -> TypeError` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * Derivative has `_wrt_variables` which lists, in order, the variables of differentiation, even if the count is symbolic. ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Derivative` has `_wrt_variables` which lists, in order, the variables of differentiation, even if the count is symbolic. ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * defined function and non-elementary Derivatives (like `Derivative(f(g(x)), x)`) give False for _diff_wrt ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * defined function and non-elementary derivatives (like `Derivative(f(g(x)), x)`) give False for `_diff_wrt` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * subs involving Subs now give a result that should be the same whether doit is applied before or after the subs, e.g. `Subs(x*y, x, x + 1).subs(x, y).doit() == Subs(x*y, x, x + 1).doit().subs(x, y)` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * subs involving `Subs` now give a result that should be the same whether doit is applied before or after the subs, e.g. `Subs(x*y, x, x + 1).subs(x, y).doit() == Subs(x*y, x, x + 1).doit().subs(x, y)` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
   * a change of symbols is now possible with Subs so `Subs(x, x, 1).subs(x, y) -> Subs(y, y, 1)` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * `Function.fdiff` returns Subs less often, e.g. `f(g(x)).diff(x)` no longer creates a Subs instance ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Function.fdiff` returns `Subs` less often, e.g. `f(g(x)).diff(x)` no longer creates a `Subs` instance ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * Expr has a default attribute `is_scalar=True` which makes Expr().diff(Expr()) == 1 ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Expr` has a default attribute `is_scalar=True` which makes `Expr().diff(Expr()) == 1` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
   * bug involving derivatives of non-commutative expressions is fixed ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * Mul now implements the nth derivative in terms of multinomials ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Mul` now implements the nth derivative in terms of multinomials ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * piecewise_fold is canonical wrt ordering of final Piecewise arguments ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `piecewise_fold` is canonical wrt ordering of final `Piecewise` arguments ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * Piecewise uses information from Eq or And conditions to simplify the corresponding expression, e.g. (f(x), Eq(x, 0)) -> (f(0), Eq(x, 0)) ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `Piecewise` uses information from `Eq` or `And` conditions to simplify the corresponding expression, e.g. `(f(x), Eq(x, 0)) -> (f(0), Eq(x, 0))` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * BooleanFunction has `simplify` method ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `BooleanFunction` has `simplify` method ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
-  * And will simplify args of type `Eq` when simple opportunities are presented, e.g. And(Eq(x, 0), Eq(x, y)) -> And(Eq(x, 0), Eq(y, 0)) ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
+  * `And` will simplify args of type `Eq` and `Ne` when simple opportunities are presented, e.g. `And(Eq(x, 0), Eq(x, y)) -> And(Eq(x, 0), Eq(y, 0))` ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
   * `dummy_eq` now compares expressions with canonical dummy variables ([#15300](https://github.com/sympy/sympy/pull/15300) by [@smichr](https://github.com/smichr))
 
@@ -94,7 +94,7 @@ in addition to the automatic listing below.**
 
   * the new part of subs args are now sympified as in 1.0 ([#15371](https://github.com/sympy/sympy/pull/15371) by [@smichr](https://github.com/smichr))
 
-  * added proper passing of H0 in public `rewrite` method ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
+  * added proper passing of `H0` in public `rewrite` method ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
 
   * added parameter in all public `_eval_rewrite_as_Piecewise` methods ([#15314](https://github.com/sympy/sympy/pull/15314) by [@aionkgp](https://github.com/aionkgp))
 
@@ -104,21 +104,23 @@ in addition to the automatic listing below.**
 
   * fixed bug that occurred when integrating certain functions over an interval ([#15295](https://github.com/sympy/sympy/pull/15295) by [@apalmer1377](https://github.com/apalmer1377))
 
-  * Derivative._sort_variable_count is more canonical and preserves the order of derivatives and symbols when necessary ([#15241](https://github.com/sympy/sympy/pull/15241) by [@smichr](https://github.com/smichr))
+  * `Derivative._sort_variable_count` is more canonical and preserves the order of derivatives and symbols when necessary ([#15241](https://github.com/sympy/sympy/pull/15241) by [@smichr](https://github.com/smichr))
 
   * `factor(F(x)*F(y) - F(y)*F(x)) != 0` now for `F = Function('F', commutative=False)` ([#15232](https://github.com/sympy/sympy/pull/15232) by [@raineszm](https://github.com/raineszm))
 
   * `_atomic` can recurse into arguments ([#15242](https://github.com/sympy/sympy/pull/15242) by [@smichr](https://github.com/smichr))
 
-  * `sympify` keyword arguments now work properly when sympify NumPy types ([#15099](https://github.com/sympy/sympy/pull/15099) by [@asmeurer](https://github.com/asmeurer))
+  * `sympify` keyword arguments now work properly when sympifying `NumPy` types ([#15099](https://github.com/sympy/sympy/pull/15099) by [@asmeurer](https://github.com/asmeurer))
 
-  * Application will recurse into args to do subs ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+  * `Application` will recurse into args to do subs ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
 
-  * Subs.has gives structural (not mathematical) answer ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+  * `Subs.has` gives structural (not mathematical) answer ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
 
-  * Subs(Subs) will denest ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+  * `Subs(Subs(...))` will denest ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
 
-  * Subs hash includes null subs information ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+  * `Subs` hash includes null subs information ([#15222](https://github.com/sympy/sympy/pull/15222) by [@smichr](https://github.com/smichr))
+
+  * `FunctionClass` no longer raises an error when trying to do xreplace ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * diffgeom
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
