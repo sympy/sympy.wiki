@@ -182,6 +182,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * added Mathematica code printers for Max and Min ([#15345](https://github.com/sympy/sympy/pull/15345) by [@ajdunlap](https://github.com/ajdunlap))
+
   * Fixed `NumPyPrinter._print_im` ([#15401](https://github.com/sympy/sympy/pull/15401) by [@ViacheslavP](https://github.com/ViacheslavP))
 
   * Improved performance of function printing in the code printers. ([#15379](https://github.com/sympy/sympy/pull/15379) by [@moorepants](https://github.com/moorepants))
