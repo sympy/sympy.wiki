@@ -230,6 +230,8 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
 * tensor
+  * Support for rewriting tensorial expressions into summation of indexed expressions. ([#15388](https://github.com/sympy/sympy/pull/15388) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Symmetry parameter in tensorhead construction is now optional. ([#15389](https://github.com/sympy/sympy/pull/15389) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added class TensorElement to represent components of tensor expressions. ([#15316](https://github.com/sympy/sympy/pull/15316) by [@Upabjojr](https://github.com/Upabjojr))
