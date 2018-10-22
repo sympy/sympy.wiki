@@ -125,6 +125,13 @@ in addition to the automatic listing below.**
 * diffgeom
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
+* functions
+  * added class `carmichael` in `sympy/functions/combinatorial/numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+
+  * added tests - `test_carmichael` in `sympy/functions/combinatorial/tests/test_comb_numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+
+  * added class `carmichael` in `sympy/functions/combinatorial/__init1__.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+
 * geometry
   * Implemented private method for finding equation of Ellipse using `_slope` as parameter ([#15286](https://github.com/sympy/sympy/pull/15286) by [@avishrivastava11](https://github.com/avishrivastava11))
 
@@ -156,6 +163,8 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * added method `is_euler_pseudoprime` in `sympy/ntheory/primetest.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+
   * remove unused multinomial0 ([#15245](https://github.com/sympy/sympy/pull/15245) by [@smichr](https://github.com/smichr))
 
 * physics.continuum_mechanics
