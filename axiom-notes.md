@@ -215,5 +215,22 @@ internal functions do, mathematically.
   but it crashed Fricas. (I'm not sure if this is a correct correspondence
   either, as `c` must be a list in `multi_SPDE`)
 
+  The arguments `a`, etc. are expected to be of type UP. Those are univariate polynomials of an anonymous
+  variable (like PurePoly in SymPy). They should probably be created by something like `univariate(a, t)`.
+  (`t` stands here for the 'kernel' `exp(x)`.) The derivative should be of type `UP -> UP`. There is an
+  example in `intef.spad` (an `expintegrate` call in `expint`):
+
+               (x1 : UP) : UP+->differentiate(x1,
+                 (x2 : F) : F+->differentiate(x2, x),
+                 monomial(differentiate(eta, x), 1))
+
+  Here `eta` is the argument of `t = exp(x)`, so `differentiate(eta, x)` is equal to 1, and
+  `monomial(differentiate(eta, x), 1)` is the derivative of `exp(x)` (i.e. `exp(x)`) as a polynomial.
+  `(x2 : F) : F+->differentiate(x2, x)` says that the coefficients of the polynomial are differentiated
+  with respect to `x`. (The outer differentiate is a three-argument function of polynomials.)
+
+  (I have not found an explanation for the repeated appearance of `UP` and `F`. Maybe the latter is the
+  expected result type.)
+
 - Is it possible to implement the rest of the Risch algorithm in SymPy by
   copying the code from Fricas?
