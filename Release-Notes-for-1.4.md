@@ -150,6 +150,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Reverts backwards incompatible change introduced in SymPy 1.2 and 1.3 for matrix differentiation and moves Matrix by Matrix differentiation to expected to fail. ([#15390](https://github.com/sympy/sympy/pull/15390) by [@moorepants](https://github.com/moorepants))
+
   * fixed tools like expand( ) on matrix expressions. ([#15373](https://github.com/sympy/sympy/pull/15373) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added missing docs from matrices.py ([#15272](https://github.com/sympy/sympy/pull/15272) by [@sylee957](https://github.com/sylee957))
