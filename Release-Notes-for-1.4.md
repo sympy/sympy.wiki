@@ -28,11 +28,6 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
-
-* printing
-
-  * Old behavior of `theanocode.theano_function` when passed a single-element list as the `outputs` parameter has been deprecated. Use `squeeze=False` to enable the new behavior (the created function will return a single-element list also). To get a function that returns a single value not wrapped in a list, pass a single expression not wrapped in a list to `outputs` (e.g. `theano_function([x, y], x + y)` instead of `theano_function([x, y], [x + y])`). See [#14986](https://github.com/sympy/sympy/issues/14986).
-
 ## Changes
 
 * algebras
@@ -216,8 +211,6 @@ in addition to the automatic listing below.**
   * Added Mod to the supported Fortran functions. ([#15231](https://github.com/sympy/sympy/pull/15231) by [@moorepants](https://github.com/moorepants))
 
   * unicode printers for tensorial expressions ([#15249](https://github.com/sympy/sympy/pull/15249) by [@Upabjojr](https://github.com/Upabjojr))
-
-  * Added `squeeze=False` option to `theanocode.theano_function` to give more consistent sequence-in-sequence-out behavior, keep old behavior as default for now but deprecate it. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
