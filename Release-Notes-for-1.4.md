@@ -192,6 +192,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Fix latex printing of ProductSet when exponent has more than one digit ([#15456](https://github.com/sympy/sympy/pull/15456) by [@jlumpe](https://github.com/jlumpe))
+
   * added a method to correctly LaTeX print the trace of a MatrixSymbol ([#15308](https://github.com/sympy/sympy/pull/15308) by [@ethankward](https://github.com/ethankward))
 
   * fixed a bug in LaTeX.py where subexpressions of an unimplemented basic expression were not printed correctly ([#15308](https://github.com/sympy/sympy/pull/15308) by [@ethankward](https://github.com/ethankward))
