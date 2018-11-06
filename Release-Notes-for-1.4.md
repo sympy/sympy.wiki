@@ -224,6 +224,8 @@ in addition to the automatic listing below.**
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
 * simplify
+  * Raise exception when collecting a noncommutative symbol ([#15447](https://github.com/sympy/sympy/pull/15447) by [@JMSS-Unknown](https://github.com/JMSS-Unknown))
+
   * fixed a bug in the hyperexpand function ([#15459](https://github.com/sympy/sympy/pull/15459) by [@normalhuman](https://github.com/normalhuman))
 
   * change order of TR10i and TRmorrie in trigsimp ([#15346](https://github.com/sympy/sympy/pull/15346) by [@FrackeR011](https://github.com/FrackeR011))
