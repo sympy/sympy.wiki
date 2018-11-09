@@ -49,6 +49,10 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * replaced ` _gcdcache` with `lru_cache` in `numbers.py` ([#15453](https://github.com/sympy/sympy/pull/15453) by [@FrackeR011](https://github.com/FrackeR011))
+
+  * increased size of `lru_cache` from 100 to 1024 ([#15453](https://github.com/sympy/sympy/pull/15453) by [@FrackeR011](https://github.com/FrackeR011))
+
   * `Derivative` has faster quick exit for 0 ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
   * subs involving changing `UndefinedFunction` to `Function` in `Derivative` wrt variables will now create a `Subs` instance ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
