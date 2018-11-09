@@ -291,4 +291,7 @@ in addition to the automatic listing below.**
 
   * ordinal will convert an int to its ordinal representation, e.g. 12 -> 12th ([#15247](https://github.com/sympy/sympy/pull/15247) by [@smichr](https://github.com/smichr))
 
+* other
+  * The script tm_sympy is now executed by the Python interpreter in $PATH ([#15465](https://github.com/sympy/sympy/pull/15465) by [@mardukbp](https://github.com/mardukbp))
+
 ## Authors
