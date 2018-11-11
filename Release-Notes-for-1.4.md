@@ -151,6 +151,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Cholesky and LDL decompositions are now available in their non-Hermitian form: representing a symmetric matrix by the product of a lower triangular matrix and its transpose. ([#15473](https://github.com/sympy/sympy/pull/15473) by [@normalhuman](https://github.com/normalhuman))
+
   * improve speed of `.solve()` in `matrices.py` ([#15341](https://github.com/sympy/sympy/pull/15341) by [@FrackeR011](https://github.com/FrackeR011))
 
   * Reverts backwards incompatible change introduced in SymPy 1.2 and 1.3 for matrix differentiation and moves Matrix by Matrix differentiation to expected to fail. ([#15390](https://github.com/sympy/sympy/pull/15390) by [@moorepants](https://github.com/moorepants))
