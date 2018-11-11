@@ -200,6 +200,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * additions to the tensorflow printers. ([#15462](https://github.com/sympy/sympy/pull/15462) by [@Upabjojr](https://github.com/Upabjojr))
+
   * added more NumPy printers for objects in sympy.codegen.array_utils ([#15452](https://github.com/sympy/sympy/pull/15452) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fix latex printing of ProductSet when exponent has more than one digit ([#15456](https://github.com/sympy/sympy/pull/15456) by [@jlumpe](https://github.com/jlumpe))
