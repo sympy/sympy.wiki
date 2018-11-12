@@ -37,6 +37,8 @@ in addition to the automatic listing below.**
   * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * codegen
+  * fixing bug in permutation of dimensions. ([#15480](https://github.com/sympy/sympy/pull/15480) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added classes to support generation of array operations in printers. ([#15427](https://github.com/sympy/sympy/pull/15427) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fix wrong result in create_expand_pow_optimization() ([#15338](https://github.com/sympy/sympy/pull/15338) by [@zachetienne](https://github.com/zachetienne))
