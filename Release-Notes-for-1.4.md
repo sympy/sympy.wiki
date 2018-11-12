@@ -153,6 +153,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * dot function can also calculate hermitian inner product. ([#15393](https://github.com/sympy/sympy/pull/15393) by [@amsuhane](https://github.com/amsuhane))
+
   * Cholesky and LDL decompositions are now available in their non-Hermitian form: representing a symmetric matrix by the product of a lower triangular matrix and its transpose. ([#15473](https://github.com/sympy/sympy/pull/15473) by [@normalhuman](https://github.com/normalhuman))
 
   * improve speed of `.solve()` in `matrices.py` ([#15341](https://github.com/sympy/sympy/pull/15341) by [@FrackeR011](https://github.com/FrackeR011))
