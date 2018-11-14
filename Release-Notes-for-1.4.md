@@ -255,6 +255,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * fix solving linear ODEs with constant irrational coefficients ([#15408](https://github.com/sympy/sympy/pull/15408) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * dsolve now rescales ODEs so that the Euler solver can be used in more cases ([#15434](https://github.com/sympy/sympy/pull/15434) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Add an 'nth_algebraic' solver for ODEs that can be solved by algebra and integration ([#15255](https://github.com/sympy/sympy/pull/15255) by [@oscarbenjamin](https://github.com/oscarbenjamin))
