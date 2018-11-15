@@ -155,6 +155,10 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * matrix expressions involving transpose and powers are now automatically reduced ([#15404](https://github.com/sympy/sympy/pull/15404) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  * `Transponse(A*B)**5` now requires invocation of `.doit()` method to carry out reductions ([#15404](https://github.com/sympy/sympy/pull/15404) by [@sidhantnagpal](https://github.com/sidhantnagpal))
+
   * Added support for overdetermined systems to LUsolve ([#15485](https://github.com/sympy/sympy/pull/15485) by [@normalhuman](https://github.com/normalhuman))
 
   * dot function can also calculate hermitian inner product. ([#15393](https://github.com/sympy/sympy/pull/15393) by [@amsuhane](https://github.com/amsuhane))
