@@ -317,6 +317,8 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * made SympyDeprecationWarning picklable so tests can be run in subprocesses ([#15506](https://github.com/sympy/sympy/pull/15506) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed regression with autowrap helpers kwarg. ([#15391](https://github.com/sympy/sympy/pull/15391) by [@moorepants](https://github.com/moorepants))
 
   * lambdify and lambdastr now work with Derivative ([#15382](https://github.com/sympy/sympy/pull/15382) by [@smichr](https://github.com/smichr))
