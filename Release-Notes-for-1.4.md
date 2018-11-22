@@ -192,6 +192,9 @@ in addition to the automatic listing below.**
 
   * remove unused multinomial0 ([#15245](https://github.com/sympy/sympy/pull/15245) by [@smichr](https://github.com/smichr))
 
+* parsing
+  - Fix some issues in parse_expr/sympify caused by changes to the standard library tokenize module ([#15523](https://github.com/sympy/sympy/pull/15523) by [@asmeurer](https://github.com/asmeurer))
+
 * physics.continuum_mechanics
   * Added text and plots to the beam sphinx docs. ([#15310](https://github.com/sympy/sympy/pull/15310) by [@moorepants](https://github.com/moorepants))
 
