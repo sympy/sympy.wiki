@@ -252,6 +252,8 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
+  * Implemented order at negative infinity: `O(expression, (x, -oo))`. ([#15540](https://github.com/sympy/sympy/pull/15540) by [@normalhuman](https://github.com/normalhuman))
+
   * Fixed a bug in the computation of Taylor series of expressions with a fractional power of the variable. ([#15521](https://github.com/sympy/sympy/pull/15521) by [@normalhuman](https://github.com/normalhuman))
 
   * The orders of magnitude `O(x**n, (x, oo))` are now correctly compared to each other with `Order.contains`. ([#15476](https://github.com/sympy/sympy/pull/15476) by [@normalhuman](https://github.com/normalhuman))
