@@ -279,6 +279,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * nsolve accepts a SymPy Matrix as the initial guess. ([#15529](https://github.com/sympy/sympy/pull/15529) by [@normalhuman](https://github.com/normalhuman))
+
   * dsolve now raises NotImplementedError instead of IndexError for a particular type of invalid ODE. ([#15430](https://github.com/sympy/sympy/pull/15430) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * fix solving linear ODEs with constant irrational coefficients ([#15408](https://github.com/sympy/sympy/pull/15408) by [@oscarbenjamin](https://github.com/oscarbenjamin))
