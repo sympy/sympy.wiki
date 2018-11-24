@@ -55,6 +55,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * Fixed a bug in the substitution of powers of a real variable. ([#15535](https://github.com/sympy/sympy/pull/15535) by [@normalhuman](https://github.com/normalhuman))
+
   * Fixed a bug in evaluation of sums with floating-point zeros. ([#15514](https://github.com/sympy/sympy/pull/15514) by [@normalhuman](https://github.com/normalhuman))
 
   * replaced ` _gcdcache` with `lru_cache` in `numbers.py` ([#15453](https://github.com/sympy/sympy/pull/15453) by [@FrackeR011](https://github.com/FrackeR011))
