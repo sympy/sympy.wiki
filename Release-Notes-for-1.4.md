@@ -36,6 +36,9 @@ in addition to the automatic listing below.**
 * assumptions
   * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
+* calculus
+  * Fixed a bug in the iteration over the set of critical points ([#15537](https://github.com/sympy/sympy/pull/15537) by [@normalhuman](https://github.com/normalhuman))
+
 * codegen
   * Allow permutation of dimensions to be sunk into the expression tree. ([#15490](https://github.com/sympy/sympy/pull/15490) by [@Upabjojr](https://github.com/Upabjojr))
 
