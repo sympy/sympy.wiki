@@ -157,6 +157,9 @@ in addition to the automatic listing below.**
 
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
+* integrals
+  * Fixed a bug in the handling of convergence conditions in some integral transforms. ([#15541](https://github.com/sympy/sympy/pull/15541) by [@normalhuman](https://github.com/normalhuman))
+
 * interactive
   * SymPy objects now render as LaTeX automatically in the Jupyter notebook. `init_printing()` is still required to make Python builtin numeric types (such as `int` and `float`) render as LaTeX, Python container types (such as `list` and `dict`) containing SymPy objects render as LaTeX, to change the printer settings, or to get LaTeX printing in the qtconsole. ([#15368](https://github.com/sympy/sympy/pull/15368) by [@asmeurer](https://github.com/asmeurer))
 
