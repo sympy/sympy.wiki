@@ -158,6 +158,8 @@ in addition to the automatic listing below.**
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
 * integrals
+  * Applying `integrate` to an `Equality` object integrates both sides. ([#15530](https://github.com/sympy/sympy/pull/15530) by [@normalhuman](https://github.com/normalhuman))
+
   * Fixed a bug in the handling of convergence conditions in some integral transforms. ([#15541](https://github.com/sympy/sympy/pull/15541) by [@normalhuman](https://github.com/normalhuman))
 
 * interactive
