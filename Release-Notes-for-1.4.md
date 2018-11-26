@@ -286,6 +286,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * `get_numbered_constants` in `dsolve` now considers functions, in case you have a function named, for example, `C1(t)`. ([#15504](https://github.com/sympy/sympy/pull/15504) by [@avishrivastava11](https://github.com/avishrivastava11))
+
   * nsolve accepts a SymPy Matrix as the initial guess. ([#15529](https://github.com/sympy/sympy/pull/15529) by [@normalhuman](https://github.com/normalhuman))
 
   * dsolve now raises NotImplementedError instead of IndexError for a particular type of invalid ODE. ([#15430](https://github.com/sympy/sympy/pull/15430) by [@oscarbenjamin](https://github.com/oscarbenjamin))
