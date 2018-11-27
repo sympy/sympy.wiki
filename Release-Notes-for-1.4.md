@@ -264,6 +264,8 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
+  * The limits of Fresnel integrals at infinity are now correct. ([#15549](https://github.com/sympy/sympy/pull/15549) by [@normalhuman](https://github.com/normalhuman))
+
   * Implemented order at negative infinity: `O(expression, (x, -oo))`. ([#15540](https://github.com/sympy/sympy/pull/15540) by [@normalhuman](https://github.com/normalhuman))
 
   * Fixed a bug in the computation of Taylor series of expressions with a fractional power of the variable. ([#15521](https://github.com/sympy/sympy/pull/15521) by [@normalhuman](https://github.com/normalhuman))
