@@ -173,6 +173,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Extend pinv() with the implementation for rank deficient matrices. ([#15475](https://github.com/sympy/sympy/pull/15475) by [@klaasvanaarsen](https://github.com/klaasvanaarsen))
+
   * matrix expressions involving transpose and powers are now automatically reduced ([#15404](https://github.com/sympy/sympy/pull/15404) by [@sidhantnagpal](https://github.com/sidhantnagpal))
 
   * `Transponse(A*B)**5` now requires invocation of `.doit()` method to carry out reductions ([#15404](https://github.com/sympy/sympy/pull/15404) by [@sidhantnagpal](https://github.com/sidhantnagpal))
