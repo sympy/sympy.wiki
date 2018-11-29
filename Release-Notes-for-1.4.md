@@ -202,6 +202,8 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * primepi can take symbolic and real arguments ([#15555](https://github.com/sympy/sympy/pull/15555) by [@ethankward](https://github.com/ethankward))
+
   * added method `is_euler_pseudoprime` in `sympy/ntheory/primetest.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
 
   * remove unused multinomial0 ([#15245](https://github.com/sympy/sympy/pull/15245) by [@smichr](https://github.com/smichr))
