@@ -58,6 +58,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * `Number.__divmod__` now works like the builtin divmod for negative numbers ([#15567](https://github.com/sympy/sympy/pull/15567) by [@FrackeR011](https://github.com/FrackeR011))
+
   * Fixed a bug in the creation of higher order derivatives that cannot be evaluated. ([#15519](https://github.com/sympy/sympy/pull/15519) by [@normalhuman](https://github.com/normalhuman))
 
   * Fixed a bug in the substitution of powers of a real variable. ([#15535](https://github.com/sympy/sympy/pull/15535) by [@normalhuman](https://github.com/normalhuman))
