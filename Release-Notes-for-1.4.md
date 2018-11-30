@@ -58,6 +58,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * `divmod` now works on SymPy expressions ([#15562](https://github.com/sympy/sympy/pull/15562) by [@asmeurer](https://github.com/asmeurer))
+
   * `Number.__divmod__` now works like the builtin divmod for negative numbers ([#15567](https://github.com/sympy/sympy/pull/15567) by [@FrackeR011](https://github.com/FrackeR011))
 
   * Fixed a bug in the creation of higher order derivatives that cannot be evaluated. ([#15519](https://github.com/sympy/sympy/pull/15519) by [@normalhuman](https://github.com/normalhuman))
@@ -175,6 +177,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * `KroneckerProduct._entry` now works with matrices with symbolic shapes ([#15562](https://github.com/sympy/sympy/pull/15562) by [@asmeurer](https://github.com/asmeurer))
+
   * Extend pinv() with the implementation for rank deficient matrices. ([#15475](https://github.com/sympy/sympy/pull/15475) by [@klaasvanaarsen](https://github.com/klaasvanaarsen))
 
   * matrix expressions involving transpose and powers are now automatically reduced ([#15404](https://github.com/sympy/sympy/pull/15404) by [@sidhantnagpal](https://github.com/sidhantnagpal))
