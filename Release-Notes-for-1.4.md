@@ -58,6 +58,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * substitution of powers of symbols is applied to those symbols as well ([#15565](https://github.com/sympy/sympy/pull/15565) by [@normalhuman](https://github.com/normalhuman))
+
   * `divmod` now works on SymPy expressions ([#15562](https://github.com/sympy/sympy/pull/15562) by [@asmeurer](https://github.com/asmeurer))
 
   * `Number.__divmod__` now works like the builtin divmod for negative numbers ([#15567](https://github.com/sympy/sympy/pull/15567) by [@FrackeR011](https://github.com/FrackeR011))
@@ -162,6 +164,8 @@ in addition to the automatic listing below.**
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
 * integrals
+  * manual integration algorithm is prevented from making infinite circular substitutions ([#15565](https://github.com/sympy/sympy/pull/15565) by [@normalhuman](https://github.com/normalhuman))
+
   * Applying `integrate` to an `Equality` object integrates both sides. ([#15530](https://github.com/sympy/sympy/pull/15530) by [@normalhuman](https://github.com/normalhuman))
 
   * Fixed a bug in the handling of convergence conditions in some integral transforms. ([#15541](https://github.com/sympy/sympy/pull/15541) by [@normalhuman](https://github.com/normalhuman))
