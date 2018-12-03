@@ -364,6 +364,8 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * Make tests compatible with pytest ([#15577](https://github.com/sympy/sympy/pull/15577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added new utilities for handling warnings in tests. These have been used for a general clean up of warning handling code in the tests. ([#15503](https://github.com/sympy/sympy/pull/15503) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fix unintentional int division across the test suite ([#15515](https://github.com/sympy/sympy/pull/15515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
