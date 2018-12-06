@@ -249,6 +249,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * MatrixSymbol powers and inverses are printed as the corresponding NumPy methods ([#15586](https://github.com/sympy/sympy/pull/15586) by [@normalhuman](https://github.com/normalhuman))
+
   * Fix omission of necessary parentheses with MatMul ([#15446](https://github.com/sympy/sympy/pull/15446) by [@JMSS-Unknown](https://github.com/JMSS-Unknown))
 
   * additions to the tensorflow printers. ([#15462](https://github.com/sympy/sympy/pull/15462) by [@Upabjojr](https://github.com/Upabjojr))
