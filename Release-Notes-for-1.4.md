@@ -166,6 +166,8 @@ in addition to the automatic listing below.**
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
 * integrals
+  * prevented creation of infinite chains of integration by parts ([#15576](https://github.com/sympy/sympy/pull/15576) by [@normalhuman](https://github.com/normalhuman))
+
   * manual integration algorithm is prevented from making infinite circular substitutions ([#15565](https://github.com/sympy/sympy/pull/15565) by [@normalhuman](https://github.com/normalhuman))
 
   * Applying `integrate` to an `Equality` object integrates both sides. ([#15530](https://github.com/sympy/sympy/pull/15530) by [@normalhuman](https://github.com/normalhuman))
