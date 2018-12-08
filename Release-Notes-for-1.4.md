@@ -166,6 +166,8 @@ in addition to the automatic listing below.**
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
 * integrals
+  * adjusted the logic of Abs->Piecewise rewrite for definite integrals ([#15602](https://github.com/sympy/sympy/pull/15602) by [@normalhuman](https://github.com/normalhuman))
+
   * expanded the options for power substitution `u = x**k` in manual integration ([#15600](https://github.com/sympy/sympy/pull/15600) by [@normalhuman](https://github.com/normalhuman))
 
   * prevented creation of infinite chains of integration by parts ([#15576](https://github.com/sympy/sympy/pull/15576) by [@normalhuman](https://github.com/normalhuman))
