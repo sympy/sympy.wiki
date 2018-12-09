@@ -344,6 +344,9 @@ in addition to the automatic listing below.**
 
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
+* stats
+  * code of sympy.stats.Probability has been simplified ([#15610](https://github.com/sympy/sympy/pull/15610) by [@czgdp1807](https://github.com/czgdp1807))
+
 * tensor
   * Added "name" property for Idx objects. ([#15524](https://github.com/sympy/sympy/pull/15524) by [@normalhuman](https://github.com/normalhuman))
 
