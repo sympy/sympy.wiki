@@ -257,6 +257,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * fixed MatrixElement printers for the cases with special indices. ([#15609](https://github.com/sympy/sympy/pull/15609) by [@Upabjojr](https://github.com/Upabjojr))
+
   - MatMuls with KroneckerProducts now parenthesize correctly ([#15592](https://github.com/sympy/sympy/pull/15592) by [@rationa-kunal](https://github.com/rationa-kunal))
 
   * MatrixSymbol powers and inverses are printed as the corresponding NumPy methods ([#15586](https://github.com/sympy/sympy/pull/15586) by [@normalhuman](https://github.com/normalhuman))
