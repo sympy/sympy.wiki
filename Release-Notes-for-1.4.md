@@ -40,6 +40,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the iteration over the set of critical points ([#15537](https://github.com/sympy/sympy/pull/15537) by [@normalhuman](https://github.com/normalhuman))
 
 * codegen
+  * Improvements in parsing of indexed expressions into codegen array utilities. ([#15611](https://github.com/sympy/sympy/pull/15611) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Allow permutation of dimensions to be sunk into the expression tree. ([#15490](https://github.com/sympy/sympy/pull/15490) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Parser in array utils now supports multiple Kronecker deltas. ([#15489](https://github.com/sympy/sympy/pull/15489) by [@Upabjojr](https://github.com/Upabjojr))
