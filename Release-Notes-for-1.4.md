@@ -304,6 +304,8 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
+  * Improved the computation of limits of oscillating sequences ([#15646](https://github.com/sympy/sympy/pull/15646) by [@normalhuman](https://github.com/normalhuman))
+
   * Limit computation no longer falls back on sequential limits. Previously undocumented parameter `sequence` of `Limit.doit()` is removed. Use `limit_seq` for limits of sequences. ([#15569](https://github.com/sympy/sympy/pull/15569) by [@normalhuman](https://github.com/normalhuman))
 
   * The limits of Fresnel integrals at infinity are now correct. ([#15549](https://github.com/sympy/sympy/pull/15549) by [@normalhuman](https://github.com/normalhuman))
