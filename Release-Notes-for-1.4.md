@@ -193,6 +193,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Added elementwise application of functions to matrix expressions. ([#15627](https://github.com/sympy/sympy/pull/15627) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Derivatives of matrix expressions do not rely on indexed expressions anymore. The algorithm now calculates the result implicitly. ([#15615](https://github.com/sympy/sympy/pull/15615) by [@Upabjojr](https://github.com/Upabjojr))
 
   * `KroneckerProduct._entry` now works with matrices with symbolic shapes ([#15562](https://github.com/sympy/sympy/pull/15562) by [@asmeurer](https://github.com/asmeurer))
