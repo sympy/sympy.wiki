@@ -267,6 +267,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Added support for orthogonal polynomials to SciPy code printer ([#15656](https://github.com/sympy/sympy/pull/15656) by [@normalhuman](https://github.com/normalhuman))
+
   * correctly matches Bessel functions to SciPy analogues in SciPy code printer ([#15613](https://github.com/sympy/sympy/pull/15613) by [@normalhuman](https://github.com/normalhuman))
 
   * fixed MatrixElement printers for the cases with special indices. ([#15609](https://github.com/sympy/sympy/pull/15609) by [@Upabjojr](https://github.com/Upabjojr))
