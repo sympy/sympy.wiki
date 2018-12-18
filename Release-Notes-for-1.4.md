@@ -325,6 +325,8 @@ in addition to the automatic listing below.**
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
 * simplify
+  * When a,b are noncommutative, simplify(exp(a)*exp(b)) no longer returns exp(a+b). ([#15558](https://github.com/sympy/sympy/pull/15558) by [@MaltNCigars](https://github.com/MaltNCigars))
+
   * collect method modified to give correct results for expressions belonging to Add class ([#15472](https://github.com/sympy/sympy/pull/15472) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Raise exception when collecting a noncommutative symbol ([#15447](https://github.com/sympy/sympy/pull/15447) by [@JMSS-Unknown](https://github.com/JMSS-Unknown))
