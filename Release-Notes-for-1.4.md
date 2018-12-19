@@ -262,6 +262,8 @@ in addition to the automatic listing below.**
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  * The flag `deep=True` of `factor` results in a more thorough factorization than previously. ([#15670](https://github.com/sympy/sympy/pull/15670) by [@normalhuman](https://github.com/normalhuman))
+
   * `degree(expr, x)` raises PolynomialError if `expr` is not a polynomial in `x`. ([#15596](https://github.com/sympy/sympy/pull/15596) by [@normalhuman](https://github.com/normalhuman))
 
   * RootOf no longer accepts an expression with a non-Symbol generator ([#15320](https://github.com/sympy/sympy/pull/15320) by [@smichr](https://github.com/smichr))
