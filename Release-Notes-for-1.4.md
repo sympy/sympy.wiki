@@ -152,6 +152,8 @@ in addition to the automatic listing below.**
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Exponential function with a logarithmic factor in its argument can be rewritten as a power. ([#15661](https://github.com/sympy/sympy/pull/15661) by [@normalhuman](https://github.com/normalhuman))
+
   * added class `carmichael` in `sympy/functions/combinatorial/numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
 
   * added tests - `test_carmichael` in `sympy/functions/combinatorial/tests/test_comb_numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
