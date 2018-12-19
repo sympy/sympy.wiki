@@ -340,6 +340,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * Return the correct RootOf form of solution for constant coefficient ODEs with unsolvable characteristic polynomials. ([#15645](https://github.com/sympy/sympy/pull/15645) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `get_numbered_constants` in `dsolve` now considers functions, in case you have a function named, for example, `C1(t)`. ([#15504](https://github.com/sympy/sympy/pull/15504) by [@avishrivastava11](https://github.com/avishrivastava11))
 
   * nsolve accepts a SymPy Matrix as the initial guess. ([#15529](https://github.com/sympy/sympy/pull/15529) by [@normalhuman](https://github.com/normalhuman))
