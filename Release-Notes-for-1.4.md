@@ -62,6 +62,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * sqrt(I) is left unchanged instead of being rewritten to (-1)**(1/4) ([#15668](https://github.com/sympy/sympy/pull/15668) by [@AnimeshSinha1309](https://github.com/AnimeshSinha1309))
+
   * substitution of powers of symbols is applied to those symbols as well ([#15565](https://github.com/sympy/sympy/pull/15565) by [@normalhuman](https://github.com/normalhuman))
 
   * `divmod` now works on SymPy expressions ([#15562](https://github.com/sympy/sympy/pull/15562) by [@asmeurer](https://github.com/asmeurer))
