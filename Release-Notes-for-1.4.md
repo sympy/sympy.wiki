@@ -172,6 +172,8 @@ in addition to the automatic listing below.**
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
 
 * integrals
+  * Added a flag `heurisch` to `integrate`. It can be used to disable the parallel/heuristic Risch algorithm, or to use this algorithm exclusively. ([#15672](https://github.com/sympy/sympy/pull/15672) by [@normalhuman](https://github.com/normalhuman))
+
   * Improved the logic of substitutions involving logarithms ([#15641](https://github.com/sympy/sympy/pull/15641) by [@normalhuman](https://github.com/normalhuman))
 
   * Added standard non-elementary antiderivatives to manualintegrate. ([#15619](https://github.com/sympy/sympy/pull/15619) by [@normalhuman](https://github.com/normalhuman))
