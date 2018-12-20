@@ -248,6 +248,8 @@ in addition to the automatic listing below.**
   - Fix some issues in parse_expr/sympify caused by changes to the standard library tokenize module ([#15523](https://github.com/sympy/sympy/pull/15523) by [@asmeurer](https://github.com/asmeurer))
 
 * physics.continuum_mechanics
+  * Fixed wrong result with for plural fixed supports. ([#15674](https://github.com/sympy/sympy/pull/15674) by [@tehen-ni-ishi](https://github.com/tehen-ni-ishi))
+
   * Added text and plots to the beam sphinx docs. ([#15310](https://github.com/sympy/sympy/pull/15310) by [@moorepants](https://github.com/moorepants))
 
   * Fixed wrong result with high order loads with end points. ([#15304](https://github.com/sympy/sympy/pull/15304) by [@moorepants](https://github.com/moorepants))
