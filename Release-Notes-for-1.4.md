@@ -281,6 +281,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * use `\documentclass{standalone}` by default when using LaTeX to render expressions ([#15679](https://github.com/sympy/sympy/pull/15679) by [@mgeier](https://github.com/mgeier))
+
   * Changed printing using str() and repr() of S.Integers, S.Reals, S.Naturals and S.Naturals0 to the names of the sets themselves ([#15635](https://github.com/sympy/sympy/pull/15635) by [@AnimeshSinha1309](https://github.com/AnimeshSinha1309))
 
   * Added support for orthogonal polynomials to SciPy code printer ([#15656](https://github.com/sympy/sympy/pull/15656) by [@normalhuman](https://github.com/normalhuman))
