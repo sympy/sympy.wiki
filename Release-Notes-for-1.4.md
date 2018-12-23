@@ -255,6 +255,8 @@ in addition to the automatic listing below.**
   * Fixed wrong result with high order loads with end points. ([#15304](https://github.com/sympy/sympy/pull/15304) by [@moorepants](https://github.com/moorepants))
 
 * physics.units
+  - corrected scale factor Kilogram to 1 as per SI unit. ([#15685](https://github.com/sympy/sympy/pull/15685) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   * derived units and dimensions are included in si.py ([#14927](https://github.com/sympy/sympy/pull/14927) by [@schymans](https://github.com/schymans))
 
 * physics.unitsystems
