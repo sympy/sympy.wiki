@@ -163,6 +163,8 @@ in addition to the automatic listing below.**
   * added class `carmichael` in `sympy/functions/combinatorial/__init1__.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
 
 * geometry
+  * in idiff added support for the case when y is a Function ([#15678](https://github.com/sympy/sympy/pull/15678) by [@verastrass](https://github.com/verastrass))
+
   * `distance` when called from object of Point type can return distance from line . ([#15542](https://github.com/sympy/sympy/pull/15542) by [@FrackeR011](https://github.com/FrackeR011))
 
   * Implemented private method for finding equation of Ellipse using `_slope` as parameter ([#15286](https://github.com/sympy/sympy/pull/15286) by [@avishrivastava11](https://github.com/avishrivastava11))
