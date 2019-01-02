@@ -278,6 +278,8 @@ in addition to the automatic listing below.**
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  * subresultants_qq_zz:  completed references and updated quo_z. ([#15721](https://github.com/sympy/sympy/pull/15721) by [@jksuom](https://github.com/jksuom))
+
   * Additions and extensions to subresultants_qq_zz. ([#15699](https://github.com/sympy/sympy/pull/15699) by [@jksuom](https://github.com/jksuom))
 
   * The flag `deep=True` of `factor` results in a more thorough factorization than previously. ([#15670](https://github.com/sympy/sympy/pull/15670) by [@normalhuman](https://github.com/normalhuman))
