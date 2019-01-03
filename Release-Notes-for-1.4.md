@@ -154,6 +154,8 @@ in addition to the automatic listing below.**
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * functions
+  - change function for "True" and "False" ([#15703](https://github.com/sympy/sympy/pull/15703) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   - change function for reducing expression ([#15709](https://github.com/sympy/sympy/pull/15709) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * Exponential function with a logarithmic factor in its argument can be rewritten as a power. ([#15661](https://github.com/sympy/sympy/pull/15661) by [@normalhuman](https://github.com/normalhuman))
