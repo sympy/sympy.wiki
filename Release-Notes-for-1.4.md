@@ -297,6 +297,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - catch ValueError from unevaluated integrals ([#15719](https://github.com/sympy/sympy/pull/15719) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   - pretty printer ([#15686](https://github.com/sympy/sympy/pull/15686) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * use `\documentclass{standalone}` by default when using LaTeX to render expressions ([#15679](https://github.com/sympy/sympy/pull/15679) by [@mgeier](https://github.com/mgeier))
