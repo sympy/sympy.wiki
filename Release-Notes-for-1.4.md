@@ -211,6 +211,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - Added options for `solve_least_squares` to select more methods. ([#15727](https://github.com/sympy/sympy/pull/15727) by [@sylee957](https://github.com/sylee957))
+
   * fixing derivative of trace of matrices for some special cases. ([#15695](https://github.com/sympy/sympy/pull/15695) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added elementwise application of functions to matrix expressions. ([#15627](https://github.com/sympy/sympy/pull/15627) by [@Upabjojr](https://github.com/Upabjojr))
