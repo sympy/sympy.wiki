@@ -211,6 +211,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Fix unused return value of 'cancel' in bareiss leading to a hang with certain determinants. ([#15752](https://github.com/sympy/sympy/pull/15752) by [@ehren](https://github.com/ehren))
+
   - Fixed wrong results on performing `.normalized` on zero vectors ([#15739](https://github.com/sympy/sympy/pull/15739) by [@sylee957](https://github.com/sylee957))
 
   - Added options for `solve_least_squares` to select more methods. ([#15727](https://github.com/sympy/sympy/pull/15727) by [@sylee957](https://github.com/sylee957))
