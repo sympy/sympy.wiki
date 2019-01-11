@@ -201,6 +201,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the handling of convergence conditions in some integral transforms. ([#15541](https://github.com/sympy/sympy/pull/15541) by [@normalhuman](https://github.com/normalhuman))
 
 * interactive
+  * By default, LaTeX output in the Jupyter notebook is framed with `$\displaystyle ...$`. This prevents it from being centered in PDF output from nbconvert (see https://github.com/jupyter/notebook/issues/4060). ([#15625](https://github.com/sympy/sympy/pull/15625) by [@mgeier](https://github.com/mgeier))
+
   * SymPy objects now render as LaTeX automatically in the Jupyter notebook. `init_printing()` is still required to make Python builtin numeric types (such as `int` and `float`) render as LaTeX, Python container types (such as `list` and `dict`) containing SymPy objects render as LaTeX, to change the printer settings, or to get LaTeX printing in the qtconsole. ([#15368](https://github.com/sympy/sympy/pull/15368) by [@asmeurer](https://github.com/asmeurer))
 
   * The latex_mode flag of init_printing() now works in the notebook ([#15367](https://github.com/sympy/sympy/pull/15367) by [@asmeurer](https://github.com/asmeurer))
