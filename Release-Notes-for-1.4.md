@@ -286,6 +286,8 @@ in addition to the automatic listing below.**
   * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
 
 * plotting
+  * Added explicit optional arguments to plot_implicit and improved/corrected the documentation ([#15756](https://github.com/sympy/sympy/pull/15756) by [@oscargus](https://github.com/oscargus))
+
   * fixed a issue of logarithmic plot ([#15607](https://github.com/sympy/sympy/pull/15607) by [@jmig5776](https://github.com/jmig5776))
 
   * Added outputs to all plotting examples in the sphinx docs. ([#15366](https://github.com/sympy/sympy/pull/15366) by [@iamprayush](https://github.com/iamprayush))
