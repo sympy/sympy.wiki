@@ -456,6 +456,8 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * Make doctests runnable under pytest with doctestplus ([#15768](https://github.com/sympy/sympy/pull/15768) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Make Sympy's tests runnable under pytest. ([#15720](https://github.com/sympy/sympy/pull/15720) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - Added context manager `TmpFileManager` and decorator function `cleanup_tmp_files` in a new module `tmpfiles.py`. ([#15354](https://github.com/sympy/sympy/pull/15354) by [@sylee957](https://github.com/sylee957))
