@@ -100,15 +100,6 @@ with. Finally, list your name with any
 projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
-* Francesco Bonazzi - franz.bonazzi@gmail.com
-* Amit Kumar - dtu.amit@gmail.com
-* Kalevi Suominen - jksuom@gmail.com
-* Henrik Barthels - barthels@aices.rwth-aachen.de - MatchPy only
-* Ondřej Čertík - ondrej@certik.us
-* Jason Moore - moorepants@gmail.com: Physics, Engineering, Codegen
-* Sudhanshu Mishra - sudmishra01@gmail.com
-* Valeriia Gladkova - valeriia.gladkova@gmail.com - Group Theory and anything else algebraic
-* Abdullah Javed Nesar - abduljaved1994@gmail.com - Rubi
 
 # Table of Contents
 
