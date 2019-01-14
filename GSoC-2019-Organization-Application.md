@@ -1,5 +1,5 @@
 This is based on the
-[Google Summer of Code 2017 application](GSoC-2017-Organization-Application)
+[Google Summer of Code 2018 application](GSoC-2018-Organization-Application)
 for SymPy to be an organization.
 
 NOTE: Do not use any markup in this document. We have to copy-paste the text
@@ -33,7 +33,7 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 6 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2018-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+We currently have 6 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2019-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
 
 
@@ -127,10 +127,10 @@ http://github.com/sympy/sympy
 *[No more than 500 characters]*
 
 
-# Links (This is not part of the application) - [[GSoC-2018-Ideas]] -- Ideas for Google Summer of Code projects
-- [[GSoC-2018-Application-Template]] -- The template for student applications
+# Links (This is not part of the application) - [[GSoC-2019-Ideas]] -- Ideas for Google Summer of Code projects
+- [[GSoC-2019-Application-Template]] -- The template for student applications
   for Google Summer of Code.
-- [[GSoC-2018-Current-Applications]] -- A list of active proposals.
-- [[GSoC-2017-Report]] -- Report for GSoC 2017
+- [[GSoC-2019-Current-Applications]] -- A list of active proposals.
+- [[GSoC-2018-Report]] -- Report for GSoC 2018
 - [[GSoC-Previous-Applications]] -- Some examples of successful Google Summer
   of Code applications from the past.

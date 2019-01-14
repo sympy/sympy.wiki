@@ -1,8 +1,8 @@
 # Introduction
 
 This is the list of ideas for students wishing to apply for Google Summer of
-Code 2018. For more information on how to apply, see the [GSoC 2018 Student
-Instructions](GSoC-2018-Student-Instructions). This list is here for inspiration and to give students an idea
+Code 2019. For more information on how to apply, see the [GSoC 2019 Student
+Instructions](GSoC-2019-Student-Instructions). This list is here for inspiration and to give students an idea
 of what directions may be good for SymPy.
 
 If you want to pursue an idea listed here, you should contact us on our
@@ -114,13 +114,13 @@ projects below that you would be willing to mentor.
 
 <!-- Generate the TOC below with (https://github.com/thlorenz/doctoc):
 
-doctoc --title " " GSoC-2018-Ideas.md
+doctoc --title " " GSoC-2019-Ideas.md
 
 -->
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
- 
+
 
 - [High Priority](#high-priority)
   - [Assumptions](#assumptions)
@@ -214,7 +214,7 @@ SymPy can be slow. SymEngine provides a very fast implementation of core symboli
 
 See here for more details:
 
-https://github.com/sympy/sympy/wiki/GSoC-2018-Ideas#improve-sympy-integration
+https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#improve-sympy-integration
 
 # Mathematics Projects
 
@@ -222,7 +222,7 @@ https://github.com/sympy/sympy/wiki/GSoC-2018-Ideas#improve-sympy-integration
 
 **Idea**
 
-Finish the implementation of the Rubi integrator. 
+Finish the implementation of the Rubi integrator.
 The issue related to the GSoC 2017 is https://github.com/sympy/sympy/issues/12233
 
 **Status**
@@ -474,11 +474,11 @@ there are plenty of methods that are not implemented. Maybe support for using
 Lie groups to help solve ODEs. See [the ODE
 docs](http://docs.sympy.org/dev/modules/solvers/ode.html) and the [current
 source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py) for
-information on what methods are currently implemented. 
+information on what methods are currently implemented.
 
 There is limited support for solving systems of ODEs. Possible additions: linear systems with constant
-coefficients and nonconstant forcing term; general linear systems of more than two equations; determination 
-and analysis of stability of equilibria of nonlinear autonomous systems. 
+coefficients and nonconstant forcing term; general linear systems of more than two equations; determination
+and analysis of stability of equilibria of nonlinear autonomous systems.
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
@@ -568,14 +568,14 @@ Medium
 
 Calculus
 
-## Probability 
+## Probability
 
 The [Probability/Statistics module](http://docs.sympy.org/dev/modules/stats)
 supports many univariate distributions and basic operations such as computing
-probabilities and expected values. Things to consider adding: 
+probabilities and expected values. Things to consider adding:
 
 - Multivariate distributions
-- Compound distributions (e.g. make it possible to create a random variable in 
+- Compound distributions (e.g. make it possible to create a random variable in
 which some parameter is another random variable).
 - Ability to export expressions of random variables to external libraries (e.g. to PyStan),
 - Support assumptions of dependence between random variables.
@@ -584,7 +584,7 @@ which some parameter is another random variable).
 **References**
 
 1. "An Introduction to Probability Theorem and its Applications" by William Feller
-2. "Principles of Random Walk" by Frank Spitzer 
+2. "Principles of Random Walk" by Frank Spitzer
 
 **Involved Software**
 
@@ -723,7 +723,7 @@ Currently SymPy features efficient univariate polynomial arithmetic, GCD and
 factorization over modular rings and integers (rationals). This is, however,
 insufficient in solving real life problems, and has limited use for symbolic
 integration and simplification algorithms. For example, the support for finite
-fields GF(p^n) is missing. 
+fields GF(p^n) is missing.
 
 **Involved Software**
 
