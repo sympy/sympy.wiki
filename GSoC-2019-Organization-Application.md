@@ -127,7 +127,8 @@ http://github.com/sympy/sympy
 *[No more than 500 characters]*
 
 
-# Links (This is not part of the application) - [[GSoC-2019-Ideas]] -- Ideas for Google Summer of Code projects
+# Links (This is not part of the application)
+- [[GSoC-2019-Ideas]] -- Ideas for Google Summer of Code projects
 - [[GSoC-2019-Application-Template]] -- The template for student applications
   for Google Summer of Code.
 - [[GSoC-2019-Current-Applications]] -- A list of active proposals.
