@@ -100,6 +100,7 @@ with. Finally, list your name with any
 projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
+* Sartaj Singh - singhsartaj94@gmail.com
 
 # Table of Contents
 
