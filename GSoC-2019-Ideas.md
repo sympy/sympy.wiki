@@ -102,6 +102,7 @@ projects below that you would be willing to mentor.
 * Aaron Meurer - asmeurer@gmail.com
 * Sartaj Singh - singhsartaj94@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
+* Francesco Bonazzi - franz.bonazzi@gmail.com
 
 # Table of Contents
 
