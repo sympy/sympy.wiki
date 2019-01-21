@@ -103,6 +103,7 @@ projects below that you would be willing to mentor.
 * Sartaj Singh - singhsartaj94@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
+* Yathartha Joshi - yathartha32@gmail.com
 
 # Table of Contents
 
@@ -125,6 +126,7 @@ doctoc --title " " GSoC-2019-Ideas.md
           - [GSoC 2014 Project: Harsh Gupta](#gsoc-2014-project-harsh-gupta)
           - [GSoC 2015 Project: Amit Kumar](#gsoc-2015-project-amit-kumar)
           - [GSoC 2016 Project: Kshitij Saraogi | GSoC 2016 Project: Shekhar Rajak](#gsoc-2016-project-kshitij-saraogi--gsoc-2016-project-shekhar-rajak)
+          - [GSoC 2018 Project: Yathartha Joshi](#gsoc-2018-project-yathartha-joshi)
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
   - [Ordinary Differential Equations](#ordinary-differential-equations)
@@ -321,16 +323,22 @@ submodule named `solveset` was written.
 ###### [GSoC 2015 Project: Amit Kumar](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-AMiT-Kumar--Solvers-:-Extending-Solveset)
 In the summer of 2015 Amit Kumar worked on this project to improve solveset, implement complex sets as a part of his GSoC project.
 
-###### [GSoC 2016 Project: Kshitij Saraogi](https://docs.google.com/document/d/1GljN3hj_qDzMvTAUW2X7idcsoDPhJ0uAqmMrqykSGGg/edit?usp=sharing) | [GSoC 2016 Project: Shekhar Rajak](https://github.com/sympy/sympy/wiki/GSoC-2016-Shekhar-Prasad-Rajak-Application:-Solvers:-Completing-Solveset)
+###### [GSoC 2016 Project: Kshitij SaraogiKshitij Saraogi](https://docs.google.com/document/d/1GljN3hj_qDzMvTAUW2X7idcsoDPhJ0uAqmMrqykSGGg/edit?usp=sharing) | [GSoC 2016 Project: Shekhar Rajak](https://github.com/sympy/sympy/wiki/GSoC-2016-Shekhar-Prasad-Rajak-Application:-Solvers:-Completing-Solveset)
 In the summer of 2016, two projects were selected to participate in Google Summer of Code to work on the Solvers.
 New solver helper functions such as `solve_decomposition` and `nonlinsolve` were implemented to facilitate the porting from `solve` to `solveset`. Also, the inequality solver `solve_univariate_inequality` was refactored and added to `solveset`. Several methods related to functional analysis, such as `periodicty`, `continuous_domain` and `function_range` were implemented.
 
+###### [GSoC 2018 Project: Yathartha Joshi](https://docs.google.com/document/d/1kcZCdQuY3XxgHPuSA8vvwc6O8AbVZ-nYskMuXIia9hA/edit#)
+In the summer of 2018, Yathartha worked on the project to implement transcendental equation solver for `solveset`. `transolve` alongwith its helper solvers was implemented as a result of it.
+
 **TODOs**
 
-* **Transcendental Equation solver** :
-`solve` uses `_tsolve` and `bivariate.py` to handle transcendental equation.
-`_tsolve` does a very good job in solving a large space of transcendental equations.
-The problem lies in the fact that it's codebase is very messy and not extensible. Also, adding a `Set` output interface to `_tsolve` is quite complicated. Hence, it's very important to write a more modular and extensible transcendental equation solver. We encourage you to leverage the power of `bivariate` module to implement the new `transolve`.
+* Extending `transolve`:
+As part of the work done in the summer of 2018, `transolve` is fully designed and is now able to handle logarithmic and exponential equations for `solveset`. To make `solveset` fully fledged and replace `solve` completely we expect it to handle equations like: 
+     * Lambert type equations (PR [#14972](https://github.com/sympy/sympy/pull/14972))
+     * Handling modular equations ([#13178](https://github.com/sympy/sympy/issues/13178))
+     * Solving transcendental equations in complex domain.
+
+     There may be other types of equations that `transolve` can be made to handle. It's still under development!! Feel free to propose any of your ideas.
 
 * Integrating helper solvers with `solveset`:
 Currently, `solveset` only solves a single equation for a single variable. In the future, we expect it to be capable of solving a system of equations and for more than one variable.
@@ -359,7 +367,9 @@ know why we did what we did. Here are some links:
 * [Amit's blog for GSoC](http://iamit.in/blog/)
 * [Solveset Documentation](https://github.com/sympy/sympy/blob/master/doc/src/modules/solvers/solveset.rst)
 * [GSoC 2016 Solvers Progress and blog links](https://github.com/sympy/sympy/wiki/GSoC-2016-Solvers-Progress)
-
+* [Yathartha's blog for GSoC](https://yathartha22.github.io)
+* [transolve pull request](https://github.com/sympy/sympy/pull/14736)
+* [GSoC 2018 Solvers Progress](https://github.com/sympy/sympy/wiki/GSoC-2018-Solvers-Progress)
 
 **Involved Software**
 
