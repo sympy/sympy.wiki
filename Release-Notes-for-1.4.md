@@ -290,6 +290,10 @@ in addition to the automatic listing below.**
   * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
 
 * plotting
+  * Now if backend ```use_python_math``` is ```True``` then ```complex_wrap_evalf``` will be ```False```.
+
+    ([#15786](https://github.com/sympy/sympy/pull/15786) by [@jmig5776](https://github.com/jmig5776))
+
   * Added explicit optional arguments to plot_implicit and improved/corrected the documentation ([#15756](https://github.com/sympy/sympy/pull/15756) by [@oscargus](https://github.com/oscargus))
 
   * fixed a issue of logarithmic plot ([#15607](https://github.com/sympy/sympy/pull/15607) by [@jmig5776](https://github.com/jmig5776))
