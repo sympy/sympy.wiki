@@ -13,7 +13,7 @@ Each answer can be no more than 1000 characters long.
 **Why does your org want to participate in Google Summer of Code?**
 *[No more than 1000 characters]*
 
-SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 70 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, many of the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
+SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 70 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
 
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
 
