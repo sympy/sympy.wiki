@@ -217,6 +217,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - `rankcheck` in `LUdecomposition_Simple` correctly raises `ValueError` when the last row is found rank deficient. ([#15794](https://github.com/sympy/sympy/pull/15794) by [@sylee957](https://github.com/sylee957))
+
   - Modified `QRdecomposition` to handle rank-deficient matrices and matrices with more columns than rows. ([#15722](https://github.com/sympy/sympy/pull/15722) by [@sylee957](https://github.com/sylee957))
 
   * Fix unused return value of 'cancel' in bareiss leading to a hang with certain determinants. ([#15752](https://github.com/sympy/sympy/pull/15752) by [@ehren](https://github.com/ehren))
