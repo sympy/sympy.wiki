@@ -324,6 +324,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - `mathematica_code` can print dense and sparse matrices ([#15792](https://github.com/sympy/sympy/pull/15792) by [@sylee957](https://github.com/sylee957))
+
   - catch ValueError from unevaluated integrals ([#15719](https://github.com/sympy/sympy/pull/15719) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   - pretty printer ([#15686](https://github.com/sympy/sympy/pull/15686) by [@RituRajSingh878](https://github.com/RituRajSingh878))
