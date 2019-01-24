@@ -333,7 +333,7 @@ In the summer of 2018, Yathartha worked on the project to implement transcendent
 **TODOs**
 
 * Extending `transolve`:
-As part of the work done in the summer of 2018, `transolve` is fully designed and is now able to handle logarithmic and exponential equations for `solveset`. To make `solveset` fully fledged and replace `solve` completely we expect it to handle equations like: 
+As part of the work done in the summer of 2018, `transolve` is fully designed and is now able to handle logarithmic and exponential equations for `solveset`. To make `solveset` fully fledged and replace `solve` completely we expect it to handle equations like:
      * Lambert type equations (PR [#14972](https://github.com/sympy/sympy/pull/14972))
      * Handling modular equations ([#13178](https://github.com/sympy/sympy/issues/13178))
      * Solving transcendental equations in complex domain.
@@ -1011,35 +1011,6 @@ This project requires basic understanding of dynamical systems and at least
 understanding of one method of generating the equations of motion for a
 multi-body system.
 
-## Classical Mechanics: Autolev Parser
-
-**Idea**
-
-`sympy.physics.mechanics` is able to solve similar problems that the now
-defunct proprietary program, Autolev, can solve. To help people transition from
-Autolev code to SymPy, it would be nice to have an Autolev parser that could
-generate SymPy code. The results would be checked evaluating the code in the
-two languages and ensuring that the numerical results are the same.
-
-It may be worth looking into using existing parser technology, for example
-[ANTLR](http://www.antlr.org/) may be a good option.
-
-**Status**
-
-There has been no work on this project yet.
-
-**Involved Software**
-
-Python, Git, Autolev, other
-
-**Difficulty**
-
-Beginner
-
-**Prerequisite Knowledge**
-
-None
-
 # Computer Science, Graphics, and Infrastructure Projects
 
 ## Code Generation
@@ -1083,14 +1054,20 @@ SymPy expressions.
 It would be very interesting to go the other way. Can we parse Python, C, and
 Fortran code and produce SymPy expressions? This would allow SymPy to easily
 read in, alter, and write out computational code. This project would enable
-many other projects in the future. As a first step take a look at the current
-[code generation and autowrap
-functionality](http://docs.sympy.org/0.7.1/modules/utilities/). Ideally this
-project would create a general framework for parsers and then use this system
-to implement parsers for a few of the languages listed above.  See the other
-parsing ideas on this page, as well as [[Parsing]].
+many other projects in the future. Ideally this project would create a general
+framework for parsers and then use this system to implement parsers for a few
+of the languages listed above. See the other parsing ideas on this page, as
+well as [[Parsing]].
 
 **Status**
+
+SymPy currently has a parsing module that supports parsing LaTeX and
+[autolev](GSoC-2018:-Autolev-Parser-(using-ANTLRv4):-Final-Report) which use
+ANTLR, as well as a Python parser with special extensions to support things
+like implicit multiplication (`2a` -> `2*a`) and implicit function application
+(`sin x` -> `sin(x)`), which uses the Python `tokenize` module.  These
+existing parsers could be improved, or new parsers could be added for other
+languages.
 
 **Involved Software**
 
@@ -1132,6 +1109,11 @@ Some prior art:
 - PyPy benchmarks page
 - See https://www.youtube.com/watch?v=d65dCD3VH9Q for some ideas/warnings
   about setting up benchmarking.
+- See [this
+  discussion](https://groups.google.com/d/msgid/symengine/CADDwiVAaPYO7EXcd3Y5rhydgHPLbKO7HT%2BT%3DSOjAo6suSN3%3DLA%40mail.gmail.com)
+  on the SymEngine mailing list. It probably makes sense for this project to
+  support both SymPy and SymEngine benchmarks, although C++ experience is not
+  a requirement for this project.
 
 ## Improve the plotting module
 
@@ -1184,15 +1166,17 @@ HTML, Javascript, CSS, Python
 
 **Idea**:
 
-WolframAlpha recently released a big update. You can now pay them and get a
-bunch of features. They also do things like save your search history.
+SymPy has two online interactive web applications.
 
-Right now, our competition to WolframAlpha is SymPy Live
-(http://live.sympy.org/), but this works a little differently. SymPy Live is an
-exact duplicate of the console version of SymPy, running on the App Engine, but
-WolframAlpha tries to be smart about what the user wants. A while back, Ondřej
-whipped up a thing called SymPy Gamma (http://sympygamma.com/), which is a
-little closer to WolframAlpha.
+One is SymPy Live (http://live.sympy.org/). This is an interactive console
+version of SymPy. It is also integrated into our docs, so that users can click
+on documentation examples and run them in the shell.
+
+The second is SymPy Gamma (http://sympygamma.com/). SymPy Gamma is a SymPy
+version of WolframAlpha. You can enter any mathematical expression and it will
+compute many things about it (the derivative, a solve, a plot, etc.). It also
+has some limited support for entering things in a non-Python syntax (e.g.,
+`2x` instead of `2*x`, see the [parsing idea](#parsing) above).
 
 The GSoC project would be to improve one or both of these projects. SymPy Gamma
 could be improved a lot, by making it more intelligent about what output it
@@ -1203,6 +1187,17 @@ SymPy Live could use a lot of the same features. Furthermore, SymPy Live has bug
 with pickling, which could be fixed or eliminated by converting Live to use dill
 instead of pickle and/or by improving the pickling support in SymPy itself.
 
+Both of these projects are currently running on the App Engine. It may be
+appropiate to move these to a more modern platform. One issue with the App
+Engine is that it puts a 60 second time limit on any execution. This means
+there are some hacks required to make the live shell work. The App Engine also
+restricts which packages you can install. Finally, there is a lot of work
+needed to migrate the App Engine to Python 3 (SymPy will [drop Python 3
+support](python-version-support-policy) in 2020).
+
+Another improvement that could be made is to make SymPy Live more generic, so
+that other projects can use it in their documentation as well.
+
 Many of these things should be implemented in SymPy and simply called from the
 web applications, for example, improved parsing for SymPy Gamma.
 Look at Mathics (http://www.mathics.org/) for inspiration.
@@ -1211,7 +1206,7 @@ Look at Mathics (http://www.mathics.org/) for inspiration.
 
 **Involved Software**
 
-HTML, Javascript, CSS, Python
+HTML, Javascript, CSS, Python, Backend software
 
 **Difficulty**
 
@@ -1515,19 +1510,10 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
     it is somewhat vague.
 * Control theory. systems for Maple and Mathematica might provide insight
   here. http://www.mcs.anl.gov/~wozniak/papers/wozniak_mmath.pdf might be useful.
-* Diophantine Equations: SymPy does have substantial support for solving these, never the less
-  there is more work possible to improve the solver.
+* Diophantine Equations: SymPy does have substantial support for solving
+  these, nevertheless there is more work possible to improve the solver.
 
 # Other Related Projects
-
-## Theano
-
-There are 2 ideas in the [Theano GSoC ideas
-list](https://github.com/nouiz/Theano/wiki/Gsoc2015) that are of interest to
-SymPy user's. 1) Lower Theano overhead (significant for scalars) and 2)
-generate dynamic libraries. They are interesting to SymPy user's via the SymPy
--> Theano bridge that allow to compile a SymPy graph for faster execution. If
-you are interested in them, contact them.
 
 ## PyDy
 
