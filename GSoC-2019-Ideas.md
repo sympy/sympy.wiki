@@ -105,6 +105,7 @@ projects below that you would be willing to mentor.
 * Francesco Bonazzi - franz.bonazzi@gmail.com
 * Yathartha Joshi - yathartha32@gmail.com
 * Isuru Fernando - isuruf@gmail.com
+* Shekhar (@Shekharrajak) - shekharrajak.1994@gmail.com
 
 # Table of Contents
 
@@ -212,6 +213,8 @@ SymPy can be slow. SymEngine provides a very fast implementation of core symboli
 See here for more details:
 
 https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#improve-sympy-integration
+
+Potential mentor - Co-mentor: Shekhar (@Shekharrajak) 
 
 # Mathematics Projects
 
@@ -389,6 +392,9 @@ work.
 **Prerequisite Knowledge**
 
 Algebraic and differential equations
+
+Potential mentor - Co-mentor: Shekhar (@Shekharrajak) 
+
 
 ## Group theory
 
