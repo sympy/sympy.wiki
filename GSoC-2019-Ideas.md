@@ -106,6 +106,7 @@ projects below that you would be willing to mentor.
 * Yathartha Joshi - yathartha32@gmail.com
 * Isuru Fernando - isuruf@gmail.com
 * Shekhar (@Shekharrajak) - shekharrajak.1994@gmail.com
+* Sidhant Nagpal - sidhantnagpal97@gmail.com
 
 # Table of Contents
 
