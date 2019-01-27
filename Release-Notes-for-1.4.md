@@ -328,6 +328,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - test for NumPy matrix multiply ([#15687](https://github.com/sympy/sympy/pull/15687) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   - Code printers will properly behave for sparse matrices, if not supported ([#15791](https://github.com/sympy/sympy/pull/15791) by [@sylee957](https://github.com/sylee957))
 
   * LaTeX printing now consistently does not use a space after `\left` and `\right` ([#15779](https://github.com/sympy/sympy/pull/15779) by [@oscargus](https://github.com/oscargus))
