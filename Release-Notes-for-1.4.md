@@ -313,6 +313,10 @@ in addition to the automatic listing below.**
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  * Division and remainder of ANPs now works. ([#15863](https://github.com/sympy/sympy/pull/15863) by [@oscargus](https://github.com/oscargus))
+
+  * quo_z now returns correctly in case of multinomials. ([#15863](https://github.com/sympy/sympy/pull/15863) by [@oscargus](https://github.com/oscargus))
+
   * fixed a bug with a call to `spoly` in `groebnertools.py` ([#15834](https://github.com/sympy/sympy/pull/15834) by [@damianosSemmle](https://github.com/damianosSemmle))
 
   - preserve exponent of -1 in _minpoly_compose ([#15762](https://github.com/sympy/sympy/pull/15762) by [@jksuom](https://github.com/jksuom))
