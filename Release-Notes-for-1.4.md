@@ -62,6 +62,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * UndefinedFunction class modified to give correct results to f.name for functions of type Functions('f') ([#15460](https://github.com/sympy/sympy/pull/15460) by [@czgdp1807](https://github.com/czgdp1807))
+
   - `replace` no longer accepts string inputs. This fixes some performance issues that occurred when calling `replace` with non-SymPy inputs such as Python functions. ([#15769](https://github.com/sympy/sympy/pull/15769) by [@asmeurer](https://github.com/asmeurer))
 
   - fixed a bug in mod ([#15599](https://github.com/sympy/sympy/pull/15599) by [@rationa-kunal](https://github.com/rationa-kunal))
