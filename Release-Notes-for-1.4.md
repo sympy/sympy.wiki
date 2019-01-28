@@ -219,6 +219,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - Added more methods `LU`, `QR`, `PINV`, `LDL`, `CH` for `Matrix.solve` ([#15866](https://github.com/sympy/sympy/pull/15866) by [@sylee957](https://github.com/sylee957))
+
   - `rankcheck` in `LUdecomposition_Simple` correctly raises `ValueError` when the last row is found rank deficient. ([#15794](https://github.com/sympy/sympy/pull/15794) by [@sylee957](https://github.com/sylee957))
 
   - Modified `QRdecomposition` to handle rank-deficient matrices and matrices with more columns than rows. ([#15722](https://github.com/sympy/sympy/pull/15722) by [@sylee957](https://github.com/sylee957))
