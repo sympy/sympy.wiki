@@ -181,6 +181,13 @@ To do this:
   for us to review your code, but is also what we expect from a student working
   on a GSoC project.
 
+* Reviewers will request changes on your pull request. You should address
+  these changes. The Travis CI will also automatically run the test suite
+  whenever you push changes up. If there are any test failures, you should fix
+  them before requesting a review. A pull request cannot be merged unless all
+  the tests pass. You can run the tests yourself on your own computer (see the
+  [[Development workflow]]).
+
 * **In your application, please provide a brief summary of your contributions to
   SymPy so far, including unmerged work. At least one link to a merged pull
   request proving that you satisfied the patch requirement.**
