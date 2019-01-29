@@ -26,7 +26,8 @@ You should include the following information in your proposal:
 Title
 -----
 
-Please use a succinct title that describes your proposal. **Do not include the words "GSoC", "2019", or your name in the proposal title.**
+Please use a succinct title that describes your proposal. **Do not include the
+words "GSoC", "2019", or your name in the proposal title on Google's website.**
 
 You the person
 --------------
@@ -111,7 +112,9 @@ Answer the following questions in your proposal:
   include any significant text or code from another source in your
   application, it must be accompanied with a proper citation.  All papers or
   references that you use or plan to use must also be cited.  Put all this in
-  a "References" section at the bottom of your application.
+  a "References" section at the bottom of your application. Copying text
+  without citation is plagiarism and will result in your application being
+  rejected.
 
 You do not need to format your application as a question/answer format
 for the above questions, but we expect to see all of the above questions
