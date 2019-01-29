@@ -21,10 +21,6 @@ page of the wiki or by browsing through [[_pages]].
 Note that your final application must be submitted at
 https://summerofcode.withgoogle.com.
 
-You may be able to get equivalent formatting in the GSoC portal from the wiki by
-copying the webpage contents or messing with the HTML source, but you
-shouldn't worry about it too much.
-
 You should include the following information in your proposal:
 
 Title
