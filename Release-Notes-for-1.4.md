@@ -416,6 +416,8 @@ in addition to the automatic listing below.**
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
 * simplify
+  * fixed docstring of `logcombine` function of simplify ([#15861](https://github.com/sympy/sympy/pull/15861) by [@jmig5776](https://github.com/jmig5776))
+
   - change simplify function for Ne. ([#15851](https://github.com/sympy/sympy/pull/15851) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * When a,b are noncommutative, simplify(exp(a)*exp(b)) no longer returns exp(a+b). ([#15558](https://github.com/sympy/sympy/pull/15558) by [@MaltNCigars](https://github.com/MaltNCigars))
