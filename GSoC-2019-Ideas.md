@@ -107,6 +107,7 @@ projects below that you would be willing to mentor.
 * Isuru Fernando - isuruf@gmail.com
 * Shekhar (@Shekharrajak) - shekharrajak.1994@gmail.com
 * Sidhant Nagpal - sidhantnagpal97@gmail.com
+* Ondřej Čertík - ondrej@certik.us
 
 # Table of Contents
 
