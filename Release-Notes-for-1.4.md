@@ -346,6 +346,12 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * MathML printer now has a working fallback for Basic ([#15814](https://github.com/sympy/sympy/pull/15814) by [@oscargus](https://github.com/oscargus))
+
+  * Fortran printer for FunctionPrototype does not give a syntax error anymore (although an exception as multiline prining is not yet supported) ([#15814](https://github.com/sympy/sympy/pull/15814) by [@oscargus](https://github.com/oscargus))
+
+  * Fixed PyCode printer for sequences ([#15814](https://github.com/sympy/sympy/pull/15814) by [@oscargus](https://github.com/oscargus))
+
   * changes made in latex.py and pretty.py.  Root_notation in both latex.py and pretty.py has boolean datatype. If set as False, exponents of the form 1/n are printed in fractonal form.It is set as True by default printing the exponents in root form. ([#15842](https://github.com/sympy/sympy/pull/15842) by [@shiksha11](https://github.com/shiksha11))
 
   - test for NumPy matrix multiply ([#15687](https://github.com/sympy/sympy/pull/15687) by [@RituRajSingh878](https://github.com/RituRajSingh878))
