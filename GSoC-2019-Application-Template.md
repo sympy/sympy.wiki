@@ -192,10 +192,11 @@ To do this:
   SymPy so far, including unmerged work. At least one link to a merged pull
   request proving that you satisfied the patch requirement.**
 
-* Note that because we may be slow to review the pull requests, you do not
-  have to have your request merged by the application deadline (though you
-  should try to do it if you can!).  But you do need to at least have one
-  submitted by then.  We will give priority to reviewing requests that are
-  needed to satisfy patch requirements.  It is up to you to respond to our
-  feedback in a timely enough manner so that your patch gets merged before the
-  acceptance deadline.
+* Please be patient with the reviewers. Due to GSoC, there are a lot of pull
+  requests to review, and we may be slow to review the pull requests. Because
+  of this, you do not have to have your request merged by the application
+  deadline (though you should try to do it if you can!). But you do need to at
+  least have one submitted by then. We will give priority to reviewing
+  requests that are needed to satisfy patch requirements. It is up to you to
+  respond to our feedback in a timely enough manner so that your patch gets
+  merged before the acceptance deadline.
