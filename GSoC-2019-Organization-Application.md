@@ -33,7 +33,7 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 8 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2019-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+We currently have 9 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2019-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
 
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
 
@@ -60,7 +60,7 @@ Typically students are active enough during the summer that they are entrusted w
 
 Even so, we understand that the students are only being paid for the summer, and typically go back to school after the program is over, so we understand if some students don’t stay involved after the summer is over. We will not make it a requirement for students to stay involved, but we will indicate to students that we would prefer if they did.
 
-This year, 6 out of the 8 people who are signed up as mentors are former students.
+This year, 6 out of the 9 people who are signed up as mentors are former students.
 
 **Has your org been accepted as a mentoring org in Google Summer of Code
 before?**
