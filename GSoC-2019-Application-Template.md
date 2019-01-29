@@ -14,8 +14,8 @@ https://github.com/sympy/sympy/wiki/.  If you add your proposal there, we will
 help you edit it and provide feedback (though understand that we will not help
 you write it).  You can add your application to our list of
 [[GSoC 2019 Current Applications]].  To maintain a consistent naming
-scheme, title your application: "GSoC 2019 Application <Your Name>: <Project
-Name>".  Old applications can be found either through the links on the main
+scheme, title your application on the wiki: `GSoC 2019 Application <Your Name>: <Project
+Name>`.  Old applications can be found either through the links on the main
 page of the wiki or by browsing through [[_pages]].
 
 Note that your final application must be submitted at
