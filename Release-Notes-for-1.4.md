@@ -304,6 +304,9 @@ in addition to the automatic listing below.**
 * physics.unitsystems
   * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
 
+* physics.vector
+  * printing of arbitrary order vector derivatives is fixed ([#15849](https://github.com/sympy/sympy/pull/15849) by [@oscargus](https://github.com/oscargus))
+
 * plotting
   * Now if backend ```use_python_math``` is ```True``` then ```complex_wrap_evalf``` will be ```False```.
 
