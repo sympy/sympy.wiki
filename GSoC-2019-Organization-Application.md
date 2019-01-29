@@ -34,15 +34,16 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 *[No more than 1000 characters]*
 
 We currently have 8 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2019-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
 
 
 **How will you help your students stay on schedule to complete their projects?**
 *[No more than 1000 characters]*
 
-Our primary goal here will be to notice when a student is falling behind as soon as possible, so that we can fix the problem. If we wait until the midterm or the final evaluation and nothing has been done, then we will have no choice but to fail the student. So we want to catch it right away, so we can work with the student. The public weekly meetings and blog posts will allow the student’s mentors and the org admins to notice if a student is falling behind right away. In many cases, the timeline in the student’s proposal may be found to be unrealistic and need to be modified.
+Our primary goal here will be to notice when a student is falling behind as soon as possible, so that we can fix the problem. If we wait until the mid- or final evaluations and nothing has been done, then we will have no choice but to fail the student. So we want to catch it right away, so we can work with the student. The public weekly meetings and blog posts will allow the student’s mentors and the org admins to notice if a student is falling behind right away. In many cases, the timeline in the student’s proposal may be found to be unrealistic and need to be modified, for instance, due to unforeseen technical challenges.
 
-Ultimately, if their primary mentor is not able to help the student, then the SymPy admins (Aaron Meurer and Ondřej Čertík) will step in. We usually give a student a reasonable, mutually agreed, set of goals to achieve in a week or two, and if the student starts making sufficient progress (with our help) then we will pass the student. Otherwise we fail the student.
+Ultimately, if their mentor is not able to help the student, then the SymPy admins (Aaron Meurer and Ondřej Čertík) will step in. We usually give a student a reasonable, mutually agreed, set of goals to achieve in a week or two, and if the student starts making sufficient progress (with our help) then we will pass the student. Otherwise we fail the student.
 
 
 **How will you get your students involved in your community during GSoC?**
@@ -50,7 +51,7 @@ Ultimately, if their primary mentor is not able to help the student, then the Sy
 
 We will require that all student-mentor interactions happen on a public channel, such as the mailing list, our GitHub issue tracker/pull requests, or our public Gitter chatroom. In the past, we have found a high correlation between students interacting with their mentors privately and nearly failing GSoC, and also for not participating in the community after the summer ends. By participating publicly, other members of the community get a chance to chime in on student discussions. In many cases, other students will answer questions. This also teaches them the habits of open communication, which are vital for open source participation.
 
-Their weekly blog posts enable the wide community to get involved with the students. We also encourage students to review other pull requests, which is a great way to get involved in our community.
+Students will be required to blog at least once a week on their progress. These blogs are aggregated on https://planet.sympy.org. This enables the wider community to get involved with the students. We also encourage students to review other pull requests, which is a great way to get involved in our community.
 
 **How will you keep students involved with your community after GSoC?**
 *[No more than 1000 characters]*
@@ -58,6 +59,8 @@ Their weekly blog posts enable the wide community to get involved with the stude
 Typically students are active enough during the summer that they are entrusted with push access the SymPy repository by the end of the summer. Because of SymPy’s code review rules, this doesn’t mean that they are able to push their own code, but rather that they are able to push other people’s code, after review. This empowers them and encourages them to stick around. We also encourage students to review pull requests, and generally interact with the community during the summer, which makes them more likely to stay involved longer.
 
 Even so, we understand that the students are only being paid for the summer, and typically go back to school after the program is over, so we understand if some students don’t stay involved after the summer is over. We will not make it a requirement for students to stay involved, but we will indicate to students that we would prefer if they did.
+
+This year, 6 out of the 8 people who are signed up as mentors are former students.
 
 **Has your org been accepted as a mentoring org in Google Summer of Code
 before?**
@@ -69,7 +72,7 @@ Yes
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
 
-2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017
+2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018
 
 
 **For each year your organization has participated, provide the counts of
@@ -91,11 +94,13 @@ successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
 
 2014: 10/10.
 
-2015: PSF, SciRuby. 7/7.
+2015: PSF and SciRuby unbrellas. 7/7.
 
 2016: 8/8.
 
 2017: 8/9.
+
+2018: 7/7
 
 (The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
 
