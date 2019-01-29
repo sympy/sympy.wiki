@@ -123,8 +123,13 @@ answered in your application somewhere.
 Patch requirement
 -----------------
 
-In addition to the written proposal, we require every GSoC applicant to write a
-patch and get it pushed into our current master.
+In addition to the written proposal, we require every GSoC applicant to write
+a patch and get it pushed into the main SymPy repo. Note: even if your project
+will primarily deal with another repo such as SymEngine or SymPy Live, you
+must have at least one patch in the [main SymPy
+repo](https://github.com/sympy/sympy). Patches to those other repos are
+encouraged in addition to the one to SymPy, if your project will deal with
+them.
 
 Please note that we take your patches to SymPy into strong consideration when
 reviewing your proposal. This is your best opportunity to prove to us that you
@@ -133,31 +138,42 @@ are capable of doing what is in your proposal.
 To do this:
 
 * Set up your platform to develop with SymPy (install git, clone
-  https://github.com/sympy/sympy.git, execute tests). The page on our
+  https://github.com/sympy/sympy.git, execute tests). Our
   [[Development workflow]] will walk you through setting up git and lays out
-  our preferred way of development.
+  our preferred way of development. Please do not make your patches through
+  the GitHub web editor. You will need to learn how to develop your code
+  locally and use git for your project if it is accepted, so it is best to
+  learn now. We will happily help you with git on
+  [Gitter](https://gitter.im/sympy/sympy). We expect most students will be new
+  to git, so this is not an issue.
 
 * Create an account at GitHub and fork SymPy (https://github.com/sympy/sympy).
 
 * Find something in SymPy that doesn't work or needs improvement and send us a
   git patch fixing it. If you need inspiration, feel free to fix any issue
-  from our `easy to fix issues list
-  <http://code.google.com/p/sympy/issues/list?q=label:EasyToFix>`_. Aside from
-  the issues, search for ``FIXME`` or ``TODO`` in the code. You can grep from
-  the command line with ``git grep "TODO"`` . You could also search for
-  NotImplementedErrors and XFAILs).  You could also play with SymPy and find
-  something that needs fixing or that could be implemented, and do it.
+  from our [easy to fix issues
+  list](https://github.com/sympy/sympy/issues?q=is%3Aissue+is%3Aopen+label%3A%22Easy+to+Fix%22).
+  Note that you may often have better luck looking for older issues, that
+  aren't on the first page of the search results. Aside from the issues,
+  search for `FIXME` or `TODO` in the code. You can grep from the command line
+  with `git grep "TODO"` . You could also search for `NotImplementedError`s
+  and `XFAIL`s (an `XFAIL` test is a test that is currently failing. See if
+  you can fix the code to make it not fail. Search the code for `@XFAIL`.).
+  You could also play with SymPy and find something that needs fixing or that
+  could be implemented, and do it.
 
-* Your patch must be code-related, not documentation. If your project will use
-  a language other than Python (e.g., JavaScript), you should submit patches
-  that use that language as well, so that we know that you know you are
-  proficient in that language. **However, for the patch requirement to be
-  fulfilled, you must have at least one patch in SymPy itself.**
+* Your patch must be code-related, not documentation (documentation fixes are
+  welcome, but you must have at least one code related patch for the patch
+  requirement). If your project will use a language other than Python (e.g.,
+  JavaScript), you should submit patches that use that language as well, so
+  that we know that you know you are proficient in that language. **However,
+  for the patch requirement to be fulfilled, you must have at least one patch
+  in SymPy itself.**
 
 * Report success on the SymPy list
 
 * Publish your patch for peer review by creating a pull request on GitHub.
-  You must submit a patch that is successfully reviewed and pushed in to be
+  You must submit a patch that is successfully reviewed and merged in to be
   accepted. We do not consider applications without patches. This shows us that
   you know Python and that you are able to interact with the community.
   Furthermore, your patch must go through a GitHub pull request (as opposed to
