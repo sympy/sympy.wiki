@@ -584,15 +584,17 @@ Calculus
 ## Probability
 
 The [Probability/Statistics module](http://docs.sympy.org/dev/modules/stats)
-supports many univariate distributions and basic operations such as computing
-probabilities and expected values. Things to consider adding:
+supports many univariate and some multivariate distributions and basic operations such as computing
+probabilities and expected values. Support for multivariate distribution was added in GSoC 2018.
+There are other possible ideas:
 
-- Multivariate distributions
-- Compound distributions (e.g. make it possible to create a random variable in
-which some parameter is another random variable).
-- Ability to export expressions of random variables to external libraries (e.g. to PyStan),
+- More robust multivariate distributions.
+- Random matrices.
+- More examples and testing for conjugate distributions (probably related to compound distributions introduced in GSoC 2018).
+- Ability to export expressions of random variables to external libraries (e.g. to PyMC3, PyStan),
 - Support assumptions of dependence between random variables.
-- Random processes: Markov chains, random walks...
+- Stochastic processes: Markov chains, random walks. These can be viewed as joint distributions of infinite dimension.
+- Support integration and equation solving for common probability tasks (e.g. deriving the CDF, the quantile function often leads to equations or integrals that SymPy is unable to solve, even if the solutions exist).
 
 **References**
 
