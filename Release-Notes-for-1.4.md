@@ -350,6 +350,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * add __init__ to MathMLPresentationPrinter ([#15906](https://github.com/sympy/sympy/pull/15906) by [@Bavish2201](https://github.com/Bavish2201))
+
   * MathML printer now has a working fallback for Basic ([#15814](https://github.com/sympy/sympy/pull/15814) by [@oscargus](https://github.com/oscargus))
 
   * Fortran printer for FunctionPrototype does not give a syntax error anymore (although an exception as multiline prining is not yet supported) ([#15814](https://github.com/sympy/sympy/pull/15814) by [@oscargus](https://github.com/oscargus))
