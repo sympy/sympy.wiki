@@ -304,6 +304,8 @@ in addition to the automatic listing below.**
   * Fixed wrong result with high order loads with end points. ([#15304](https://github.com/sympy/sympy/pull/15304) by [@moorepants](https://github.com/moorepants))
 
 * physics.paulialgebra
+  * added the option to change the symbol representing the Pauli matrices ([#15761](https://github.com/sympy/sympy/pull/15761) by [@mikelRM](https://github.com/mikelRM))
+
   * made pauli matrices hermitian ([#15755](https://github.com/sympy/sympy/pull/15755) by [@mikelRM](https://github.com/mikelRM))
 
 * physics.units
