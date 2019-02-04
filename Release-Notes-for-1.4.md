@@ -47,6 +47,9 @@ in addition to the automatic listing below.**
 
   * Fixed a bug in the iteration over the set of critical points ([#15537](https://github.com/sympy/sympy/pull/15537) by [@normalhuman](https://github.com/normalhuman))
 
+* categories
+  * fixed minor bug ([#15820](https://github.com/sympy/sympy/pull/15820) by [@oscargus](https://github.com/oscargus))
+
 * codegen
   * Improvements in parsing of indexed expressions into codegen array utilities. ([#15611](https://github.com/sympy/sympy/pull/15611) by [@Upabjojr](https://github.com/Upabjojr))
 
@@ -201,6 +204,9 @@ in addition to the automatic listing below.**
   * Modified Ellipse to return Segment when either hradius or vradius is zero ([#15269](https://github.com/sympy/sympy/pull/15269) by [@Bavish2201](https://github.com/Bavish2201))
 
   *  changed the Circle class to return Point, specifically center, when radius is zero ([#15264](https://github.com/sympy/sympy/pull/15264) by [@czgdp1807](https://github.com/czgdp1807))
+
+* holonomic
+  * fixed minor bug ([#15820](https://github.com/sympy/sympy/pull/15820) by [@oscargus](https://github.com/oscargus))
 
 * integrals
   - Added functionality to pass both Polygon type object and a list to point_sort in intpoly.py ([#15846](https://github.com/sympy/sympy/pull/15846) by [@sharma-kunal](https://github.com/sharma-kunal))
