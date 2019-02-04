@@ -39,6 +39,8 @@ in addition to the automatic listing below.**
   * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * calculus
+  * Added is_convex ([#15776](https://github.com/sympy/sympy/pull/15776) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Improve docstring for `function_range`, `not_empty_in`, `_periodicity`, and `periodicity` in `util.py` ([#15658](https://github.com/sympy/sympy/pull/15658) by [@GaurangTandon](https://github.com/GaurangTandon))
 
   * Improve docstring for `continuous_domain` in `util.py` ([#15620](https://github.com/sympy/sympy/pull/15620) by [@GaurangTandon](https://github.com/GaurangTandon))
