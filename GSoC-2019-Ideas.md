@@ -108,6 +108,7 @@ projects below that you would be willing to mentor.
 * Shekhar (@Shekharrajak) - shekharrajak.1994@gmail.com
 * Sidhant Nagpal - sidhantnagpal97@gmail.com
 * Ondřej Čertík - ondrej@certik.us
+* Jashanpreet Singh - jashansingh.4398@gmail.com
 
 # Table of Contents
 
