@@ -791,20 +791,27 @@ Advanced
 
 **Idea**
 
-Build a Tensor core that can serve as a base to connect these projects and
-others. This core should be able to seamlessly support a broad range of
-applications ranging from very abstract (vector spaces, geometry, multi-linear
-operators) to very numerical (explicit matrices, NumPy integration, code
-generation). This project should include both a general Tensor Expression class
-and a general refactoring of the existing code-base. See
-[[Linear-Algebra-Vision]]. This project requires experience both in abstract
-linear algebra and in good code organization.
+Linear algebra implementation in SymPy is carried out through indexed objects. There are two branches: indexed symbols (which do not contain components data), and array-like objects (containing component data).
+
+Array-like objects ideas:
+- Better algorithms for sparse arrays in `sympy.tensor.array`. In many cases arrays are cast to dense arrays and then computed. It would be advisable to bypass this conversion and operate straight on sparse arrays.
+- more array operators, e.g. implement NumPy-like operations.
+- lazy operators on arrays.
+- code generation for arrays and array operators (e.g. C++, Fortran, NumPy, TensorFlow).
+
+Ideas relating to indexed symbols:
+- Integration over indexed symbols and arrays - how can you implement integrals over indexed symbols? what about integrals over arbitrary numbers of indexed symbols?
+- Equation solving with indexed symbols.
+
+Extra:
+- Implement some well known tensor math - i.e. (relativity, electromagnetism, fluids).
+- Unify the various SymPy modules using custom matrices and array implementations.
 
 **Status**
 
 SymPy has a number of disconnected projects related to Tensor/Linear algebra.
 These include Matrices, Sparse Matrices, Matrix Expressions, Indexed (for code
-generation), Geometric Algebra, Differential Geometry, Tensor Canonicalization,
+generation), N-dimensional arrays, Differential Geometry, Tensor Canonicalization,
 and various projects in Physics.
 
 **Involved Software**
