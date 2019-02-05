@@ -178,6 +178,8 @@ in addition to the automatic listing below.**
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Improved simplification of Piecewise ([#15898](https://github.com/sympy/sympy/pull/15898) by [@oscargus](https://github.com/oscargus))
+
   * Min / Max return Infinity / NegativeInfinity when no args are given. ([#15809](https://github.com/sympy/sympy/pull/15809) by [@jmig5776](https://github.com/jmig5776))
 
   - change function for "True" and "False" ([#15703](https://github.com/sympy/sympy/pull/15703) by [@RituRajSingh878](https://github.com/RituRajSingh878))
