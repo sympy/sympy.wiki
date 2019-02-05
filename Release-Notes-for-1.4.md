@@ -293,6 +293,8 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  - trailing function improved for n < 2**300 ([#15909](https://github.com/sympy/sympy/pull/15909) by [@adhoc-king](https://github.com/adhoc-king))
+
   - Improvement of small_trailing array precomputation ([#15908](https://github.com/sympy/sympy/pull/15908) by [@adhoc-king](https://github.com/adhoc-king))
 
   * primepi can take symbolic and real arguments ([#15555](https://github.com/sympy/sympy/pull/15555) by [@ethankward](https://github.com/ethankward))
