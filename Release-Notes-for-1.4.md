@@ -372,6 +372,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - change numpy matmul function. This fixes things like `lambdify(A, 2*A)` where `A` is a `MatrixSymbol`. ([#15835](https://github.com/sympy/sympy/pull/15835) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   * Corrected Unicode symbols for three and four dots above in pretty printer (dddot and ddddot modifiers) ([#15892](https://github.com/sympy/sympy/pull/15892) by [@oscargus](https://github.com/oscargus))
 
   * Modifier is now put on the middle character in case of multi-character symbol names ([#15892](https://github.com/sympy/sympy/pull/15892) by [@oscargus](https://github.com/oscargus))
