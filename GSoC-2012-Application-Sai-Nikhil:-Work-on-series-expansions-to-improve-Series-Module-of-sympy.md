@@ -89,7 +89,7 @@ I've gone through the issue tracker and submitted pull requests for three issues
 
 # References
 
-1. [1] http://www.tsndiffopera.in/
+1. [1] http://www.saint1729.me/
 2. [2] http://hackyourworld.org/iitkgp_tsndiffopera/
 3. [3] https://github.com/sympy/sympy/pull/1126
 4. [4] https://github.com/sympy/sympy/pull/1208
