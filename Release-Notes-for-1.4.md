@@ -31,6 +31,8 @@ in addition to the automatic listing below.**
 ## Changes
 
 * algebras
+  * Added documentation page <!-- END RELEASE NOTES  --> ([#15917](https://github.com/sympy/sympy/pull/15917) by [@Geektrovert](https://github.com/Geektrovert))
+
   * Improve docstring for `from_axis_angle`, `from_rotation_matrix`, `add`, `mult`, and `pow` in `quaternion.py` ([#15750](https://github.com/sympy/sympy/pull/15750) by [@GaurangTandon](https://github.com/GaurangTandon))
 
   * fix sign mistake in Quaternion.to_rotation_matrix method ([#15349](https://github.com/sympy/sympy/pull/15349) by [@2torus](https://github.com/2torus))
