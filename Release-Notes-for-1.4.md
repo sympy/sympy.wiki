@@ -250,6 +250,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  *  improve docstring of matrices.py ([#15950](https://github.com/sympy/sympy/pull/15950) by [@divyanshu132](https://github.com/divyanshu132))
+
   * degenerate explicit matrices no longer raise an exception when raised to a symbolic power ([#15712](https://github.com/sympy/sympy/pull/15712) by [@jmig5776](https://github.com/jmig5776))
 
   - Added more methods `LU`, `QR`, `PINV`, `LDL`, `CH` for `Matrix.solve` ([#15866](https://github.com/sympy/sympy/pull/15866) by [@sylee957](https://github.com/sylee957))
