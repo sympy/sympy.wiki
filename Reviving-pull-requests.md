@@ -10,8 +10,11 @@ where `origin` may be different depending on how you set up your local repositor
 
 So, to revive a pull request, perform the commands listed under
 "Step 1: From your project repository, check out a new branch and test the changes." Typically this will be something like
-`git checkout -b new_branch_name master`
-`git pull https://github.com/username/sympy.git branch_name`
+
+```
+git checkout -b new_branch_name master
+git pull https://github.com/username/sympy.git branch_name
+```
 
 Now, normally it makes sense to merge with the current master, especially if the pull request states that there  are conflicts. Make sure that you have updated to the latest master first, see above. Merging is done by
 `git merge master`
