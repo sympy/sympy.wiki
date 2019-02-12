@@ -180,6 +180,8 @@ in addition to the automatic listing below.**
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Min and Max.rewrite(Piecewise) no longer require the arguments to have the real assumption set. ([#15932](https://github.com/sympy/sympy/pull/15932) by [@oscargus](https://github.com/oscargus))
+
   - use logcombine to combine "logs  with irrational coefficients" ([#15954](https://github.com/sympy/sympy/pull/15954) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * fixed simplification of an evaluated tangent ([#15961](https://github.com/sympy/sympy/pull/15961) by [@jmig5776](https://github.com/jmig5776))
