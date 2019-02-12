@@ -529,6 +529,8 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
 
 * stats
+  * fixed bugs in finite discrete random variable types ([#15958](https://github.com/sympy/sympy/pull/15958) by [@supreet11agrawal](https://github.com/supreet11agrawal))
+
   * reason for not importing stats with `from sympy import *` has been included ([#15683](https://github.com/sympy/sympy/pull/15683) by [@czgdp1807](https://github.com/czgdp1807))
 
   * code of sympy.stats.Probability has been simplified ([#15610](https://github.com/sympy/sympy/pull/15610) by [@czgdp1807](https://github.com/czgdp1807))
