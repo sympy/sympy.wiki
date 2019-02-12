@@ -383,6 +383,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * better (smaller) spacing when generating LaTeX for lists, tuples, and dicts. ([#15970](https://github.com/sympy/sympy/pull/15970) by [@oscargus](https://github.com/oscargus))
+
   * Representation of the imaginary unit, `I` in sympy, can be redefined in the LaTeX-printer through the optional argument `imaginary_unit`. Default is `"i"`. ([#15936](https://github.com/sympy/sympy/pull/15936) by [@oscargus](https://github.com/oscargus))
 
   * Added the flag root_notation to the MathML printerchanges made in mathml.py.  If set to False, exponents of the form 1/n are printed in fractional form. It is set as True (default), the exponents are printed in root form. ([#15901](https://github.com/sympy/sympy/pull/15901) by [@shiksha11](https://github.com/shiksha11))
