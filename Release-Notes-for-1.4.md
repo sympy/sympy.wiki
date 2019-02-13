@@ -596,6 +596,8 @@ in addition to the automatic listing below.**
   * ordinal will convert an int to its ordinal representation, e.g. 12 -> 12th ([#15247](https://github.com/sympy/sympy/pull/15247) by [@smichr](https://github.com/smichr))
 
 * other
+  * Use the cdnjs.cloudflare.com CDN for Mathjax in the online documentation ([#15955](https://github.com/sympy/sympy/pull/15955) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Set the monospace font to DejaVu Sans Mono (if it is installed) in the docs ([#15742](https://github.com/sympy/sympy/pull/15742) by [@jmig5776](https://github.com/jmig5776))
 
   - Fixed Some Grammatical Mistakes in README.rst ([#15697](https://github.com/sympy/sympy/pull/15697) by [@iamrajiv](https://github.com/iamrajiv))
