@@ -387,6 +387,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - Added the mat_delim flag in presentation printer of mathml. ([#15991](https://github.com/sympy/sympy/pull/15991) by [@shubhamabhang77](https://github.com/shubhamabhang77))
+
   * New Latex, pretty, and MathML printer option `mat_symbol_style` which when set to 'bold' leads to `MatrixSymbol` printed as bold ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus))
 
   * `MatrixSymbol` and `RandomSymbol` now prints better for MathML ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus))
