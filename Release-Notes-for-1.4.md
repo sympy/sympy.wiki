@@ -385,6 +385,10 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * New Latex, pretty, and MathML printer option `mat_symbol_style` which when set to 'bold' leads to `MatrixSymbol` printed as bold ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus))
+
+  * `MatrixSymbol` and `RandomSymbol` now prints better for MathML ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus))
+
   * better (smaller) spacing when generating LaTeX for lists, tuples, and dicts. ([#15970](https://github.com/sympy/sympy/pull/15970) by [@oscargus](https://github.com/oscargus))
 
   * Representation of the imaginary unit, `I` in sympy, can be redefined in the LaTeX-printer through the optional argument `imaginary_unit`. Default is `"i"`. ([#15936](https://github.com/sympy/sympy/pull/15936) by [@oscargus](https://github.com/oscargus))
