@@ -387,6 +387,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * LaTeX printer can now print sequences with symbolic bounds ([#15980](https://github.com/sympy/sympy/pull/15980) by [@oscargus](https://github.com/oscargus))
+
   * Corrected and improved MathML presentation printing of multiple derivatives. ([#16003](https://github.com/sympy/sympy/pull/16003) by [@oscargus](https://github.com/oscargus))
 
   - Added the mat_delim flag in presentation printer of mathml. ([#15991](https://github.com/sympy/sympy/pull/15991) by [@shubhamabhang77](https://github.com/shubhamabhang77))
