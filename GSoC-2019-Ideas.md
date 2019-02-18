@@ -224,43 +224,47 @@ Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
 # Mathematics Projects
 
-## Integration
+## Rule-based Integration (RUBI)
+
+RUBI stands for Rule-Based Integration and is a collection of rules written using Wolfram Mathematica's pattern matcher to compute symbolic integrals.
 
 **Idea**
 
-Finish the implementation of the Rubi integrator.
+Two previous GSoC have introduced experimental RUBI functionality into SymPy.
+
+The code is not up to date with the latest RUBI version.
+
+The current rules work in Python 3.6, but require a lot of time to load. This could be solved by generating the decision tree with MatchPy's code generator. There are currently unmerged drafts for the code generator of a decision tree for the RUBI set (legacy of GSoC 2018). The code generation is important as it would allow to import the code in a reasonable amount of time.
+
+As an extension, the code generator could be adapted to generate C++ code for SymEngine (this requires translating the utility functions into C++).
+
 The issue related to the GSoC 2017 is https://github.com/sympy/sympy/issues/12233
 
 **Status**
 
-The current code is located in `sympy/integrals/rubi`, it only support Python version 3.6,
+The current code is located in `sympy/integrals/rubi`, it only support Python version 3.6 and newer,
 it requires the external dependency [MatchPy](https://github.com/HPAC/matchpy).
-Unfortunately there is still a lot of work to do, as the rules may raise exceptions or
-give wrong results. Furthermore, we need to support versions of Python other than 3.6.
 
 Reports from the GSoC 2017:
 1. https://parsoyaarihant.github.io/blog/gsoc/2017/08/28/GSoC17-Final-Report.html
 2. https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator
 
+Reports from the GSoC 2018:
+1. https://github.com/sympy/sympy/wiki/GSoC-2018-Report-Ashish-Kumar-Gaurav:-Completion-of-rubi
+
+At the moment, MatchPy generates Python 3 code which has several dependencies on MatchPy itself. There is an experimental C++ code generator and some portions of MatchPy have been [translated into C++](https://github.com/symengine/symengine/pull/1497).
+
 **Prerequisite knowledge**
 
-Some familiarity with Wolfram Mathematica can be helpful.
+* Some familiarity with Wolfram Mathematica can be helpful.
+* Knowledge of theoretical computer science, especially graphs and combinatorics is beneficial.
+* Knowledge of pattern matching as provided by MatchPy or Mathematica is beneficial.
 
-## C++ code generation for Rule-Base integration (SymPy and SymEngine)
-
-**Idea**
-
-Two previous GSoC have introduced experimental RUBI functionality into SymPy. RUBI stands for Rule-Based Integration and is a collection of rules written using Wolfram Mathematica's pattern matcher to compute symbolic integrals. There are currently unmerged drafts for the code generator of a decision tree for the RUBI set (legacy of GSoC 2018). The code generation is important as it would allow to import the code in a reasonable amount of time.
-
-Program proposal:
+**Program proposal**
 
 * RUBI keeps evolving, we need to update the utility functions of RUBI to the latest version of RUBI and update the rules.
 * Make sure that MatchPy is able to generate the Python code for a decision tree out of the RUBI rules. The generated code will require Python version 3.6 or newer, so it should not be merged into SymPy until autumn of 2020 (SymPy still supports Python 2.7).
 * Translate the utility functions into C++ with the support of SymEngine, and try the experimental `matchpycpp` module in order to generate the decision tree in C++.
-
-**Status**
-
-At the moment, MatchPy generates Python 3 code which has several dependencies on MatchPy itself. There is an experimental C++ code generator and some portions of MatchPy have been translated into C++.
 
 **Involved Software**
 
@@ -269,11 +273,6 @@ Python, C++
 **Difficulty**
 
 Easy (code generation) to Advanced (C++ implementation, fixing MatchPy).
-
-**Prerequisite Knowledge**
-
-* Knowledge of theoretical computer science, especially graphs and combinatorics.
-* Knowledge of pattern matching as provided by MatchPy or Mathematica is beneficial.
 
 ## Solvers
 
