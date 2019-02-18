@@ -178,6 +178,9 @@ in addition to the automatic listing below.**
 
   * `FunctionClass` no longer raises an error when trying to do xreplace ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
+* crypto
+  * Added Blum Goldwasser cryptosystem ([#15825](https://github.com/sympy/sympy/pull/15825) by [@czgdp1807](https://github.com/czgdp1807))
+
 * diffgeom
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
