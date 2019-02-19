@@ -371,6 +371,8 @@ in addition to the automatic listing below.**
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  * Remove get_monomials_set of MacaulayResultant ([#16025](https://github.com/sympy/sympy/pull/16025) by [@jksuom](https://github.com/jksuom))
+
   - multivariate_resultants improved. ([#16013](https://github.com/sympy/sympy/pull/16013) by [@jksuom](https://github.com/jksuom))
 
   * Division and remainder of ANPs now works. ([#15863](https://github.com/sympy/sympy/pull/15863) by [@oscargus](https://github.com/oscargus))
