@@ -396,6 +396,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - Added to ln_notation and mul_symbol flag to mathml presentation printer. ([#16017](https://github.com/sympy/sympy/pull/16017) by [@shubhamabhang77](https://github.com/shubhamabhang77))
+
   * MathML presentation printer now generates correct sub- and superscripts. ([#15976](https://github.com/sympy/sympy/pull/15976) by [@oscargus](https://github.com/oscargus))
 
   * LaTeX-printing of `ConditionSet`with `FiniteSet` now works. ([#15978](https://github.com/sympy/sympy/pull/15978) by [@oscargus](https://github.com/oscargus))
