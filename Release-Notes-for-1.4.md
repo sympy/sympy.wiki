@@ -226,6 +226,8 @@ in addition to the automatic listing below.**
   * fixed minor bug ([#15820](https://github.com/sympy/sympy/pull/15820) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * Fix AssertionError in heurisch.py ([#16021](https://github.com/sympy/sympy/pull/16021) by [@FrackeR011](https://github.com/FrackeR011))
+
   - Added functionality to pass both Polygon type object and a list to point_sort in intpoly.py ([#15846](https://github.com/sympy/sympy/pull/15846) by [@sharma-kunal](https://github.com/sharma-kunal))
 
   * Added a flag `heurisch` to `integrate`. It can be used to disable the parallel/heuristic Risch algorithm, or to use this algorithm exclusively. ([#15672](https://github.com/sympy/sympy/pull/15672) by [@normalhuman](https://github.com/normalhuman))
