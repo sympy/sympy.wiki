@@ -533,6 +533,8 @@ in addition to the automatic listing below.**
 * solvers
   * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+  * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * fix nth_algebraic solver so it doesn't clobber integration constants from the source ODE. ([#16008](https://github.com/sympy/sympy/pull/16008) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * checkodesol is more robust when checking solutions involving Integrals ([#15957](https://github.com/sympy/sympy/pull/15957) by [@jmig5776](https://github.com/jmig5776))
