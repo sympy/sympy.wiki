@@ -398,6 +398,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Added support for printing domains in the MathML presentation printer ([#16037](https://github.com/sympy/sympy/pull/16037) by [@oscargus](https://github.com/oscargus))
+
   * changed the print order of additions of form `k - expr` (used to print as `-expr + k`) ([#15985](https://github.com/sympy/sympy/pull/15985) by [@nickovs](https://github.com/nickovs))
 
   * changed the print order of additions of form `k - expr` (used to print as `-expr + k`) ([#15985](https://github.com/sympy/sympy/pull/15985) by [@nickovs](https://github.com/nickovs))
