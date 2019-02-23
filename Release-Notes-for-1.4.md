@@ -261,6 +261,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132))
+
   * `MatAdd()` and `MatMul()` now return generic zero and identity matrices with no specified shape. ([#15994](https://github.com/sympy/sympy/pull/15994) by [@asmeurer](https://github.com/asmeurer))
 
   *  improve docstring of matrices.py ([#15950](https://github.com/sympy/sympy/pull/15950) by [@divyanshu132](https://github.com/divyanshu132))
