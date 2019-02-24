@@ -208,6 +208,8 @@ in addition to the automatic listing below.**
   * added class `carmichael` in `sympy/functions/combinatorial/__init1__.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
 
 * geometry
+  - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv))
+
   * hash function of Polygon modified ([#15754](https://github.com/sympy/sympy/pull/15754) by [@FrackeR011](https://github.com/FrackeR011))
 
   * in idiff added support for the case when y is a Function ([#15678](https://github.com/sympy/sympy/pull/15678) by [@verastrass](https://github.com/verastrass))
