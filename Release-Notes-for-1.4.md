@@ -80,6 +80,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  *  replace np.asscalar in sympify ([#16064](https://github.com/sympy/sympy/pull/16064) by [@divyanshu132](https://github.com/divyanshu132))
+
   * Relationals now have a property negated, which returns the opposite to the relation, similar to ~. ([#15924](https://github.com/sympy/sympy/pull/15924) by [@oscargus](https://github.com/oscargus))
 
   - Fix `is_zero` becoming `False` on some expressions with `Add`. ([#15875](https://github.com/sympy/sympy/pull/15875) by [@sylee957](https://github.com/sylee957))
