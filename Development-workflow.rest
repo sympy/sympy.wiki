@@ -304,7 +304,7 @@ As you are going to use `GitHub`_  you should have a GitHub account. If you have
 Set up SSH keys
 ~~~~~~~~~~~~~~~
 
-To establish a secure connection between your computer and GitHub see detailed instructions in [11]_.
+To establish a secure connection between your computer and GitHub see detailed instructions in [11]_ or here: https://help.github.com/en/articles/adding-a-new-ssh-key-to-your-github-account .
 
 If you have any problems with SSH access to GitHub, read the troubleshooting instructions at [12]_, or ask us in mail-list.
 
