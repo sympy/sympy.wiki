@@ -210,6 +210,8 @@ in addition to the automatic listing below.**
 * geometry
   - radius of Circle is made Rational unless evaluate=False ([#15816](https://github.com/sympy/sympy/pull/15816) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
+  - radius of Circle is made Rational unless evaluate=False ([#15816](https://github.com/sympy/sympy/pull/15816) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv))
 
   - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv))
