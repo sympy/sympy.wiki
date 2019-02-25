@@ -275,6 +275,8 @@ in addition to the automatic listing below.**
 * matrices
   * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
 
+  * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
+
   *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132))
 
   *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132))
