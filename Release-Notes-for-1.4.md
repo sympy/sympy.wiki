@@ -273,6 +273,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - `LUsolve()` will raise `NotImplementedError` for rank-deficient square matrices ([#16077](https://github.com/sympy/sympy/pull/16077) by [@sylee957](https://github.com/sylee957))
+
   * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
 
   * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
