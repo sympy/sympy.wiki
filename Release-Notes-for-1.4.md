@@ -422,6 +422,12 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * MathML presentation printing for logic functions (`And`, `Or`, etc) ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
+
+  * MathML presentation printing for set functions (`Union`, `Intersection`, etc.) and `FiniteSet` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
+
+  * MathML presentation printing for `polylog` and `lerchphi` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
+
   * remove one useless assignment ([#16072](https://github.com/sympy/sympy/pull/16072) by [@fchapoton](https://github.com/fchapoton))
 
   * Presentation MathML printing for `factorial`, `binomial`, and `conjugate` ([#16069](https://github.com/sympy/sympy/pull/16069) by [@oscargus](https://github.com/oscargus))
