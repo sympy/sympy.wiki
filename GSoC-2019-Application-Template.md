@@ -172,8 +172,6 @@ To do this:
 
 * The patch does not need to be related to your project to satisfy the requirement. You may wish to try to fix a bug in the code you would be working on, in order to start familiarizing yourself with it, but this is not part of the patch requirement.
 
-* Report success on the SymPy list
-
 * Publish your patch for peer review by creating a pull request on GitHub.
   You must submit a patch that is successfully reviewed and merged in to be
   accepted. We do not consider applications without patches. This shows us that
@@ -191,7 +189,7 @@ To do this:
   [[Development workflow]]).
 
 * **In your application, please provide a brief summary of your contributions to
-  SymPy so far, including unmerged work. At least one link to a merged pull
+  SymPy so far, including unmerged work. This should include at least one link to a merged pull
   request proving that you satisfied the patch requirement.**
 
 * Please be patient with the reviewers. Due to GSoC, there are a lot of pull
