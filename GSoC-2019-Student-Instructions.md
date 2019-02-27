@@ -22,7 +22,7 @@ These are the steps to follow for applying to GSoC with SymPy:
    - other possibly relevant information -- geographical location? native language?
 2. Go through our [[Introduction to Contributing]] page to see how to get started developing SymPy.
 3. Review our [[ideas page|GSoC 2019 Ideas]] to see if you find a project that is interesting to you.
-4. You will need to create an account on GitHub and submit at least one patch to SymPy along with your application.
+4. You will need to create an account on GitHub and submit at least one patch to SymPy along with your application. See the [instructions](GSoC-2019-Application-Template#patch-requirement) on the application template.
 5. Develop your application. We suggest putting your application on the SymPy wiki for reviewing. This lets people who aren't in Google's website review your application, and it also is much easier to read things in the wiki than in Google's website. However, please remember that you **MUST SUBMIT YOUR APPLICATION IN GOOGLE'S WEBSITE**. It is not possible to accept you if you do not do this.
 6. Please make sure your application follows the [[template|GSoC 2019 Application Template]].
 7. **The application deadline is 18:00 UTC on April 9**. Google will not accept late applications for any reason, so get them in there. There have been issues in the past with submissions right up at the
