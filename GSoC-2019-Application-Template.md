@@ -189,8 +189,7 @@ To do this:
   [[Development workflow]]).
 
 * **In your application, please provide a brief summary of your contributions to
-  SymPy so far, including unmerged work. This should include at least one link to a merged pull
-  request proving that you satisfied the patch requirement.**
+  SymPy so far, including unmerged work. This should be a list of pull request indicating if they are merged, closed, or still open.** If you made significant contributions outside of one of your pull requests (e.g., reviewing some else's pull request), you may list that as well. 
 
 * Please be patient with the reviewers. Due to GSoC, there are a lot of pull
   requests to review, and we may be slow to review the pull requests. Because
