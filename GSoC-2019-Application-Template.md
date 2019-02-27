@@ -170,6 +170,8 @@ To do this:
   for the patch requirement to be fulfilled, you must have at least one patch
   in SymPy itself.**
 
+* The patch does not need to be related to your project to satisfy the requirement. You may wish to try to fix a bug in the code you would be working on, in order to start familiarizing yourself with it, but this is not part of the patch requirement.
+
 * Report success on the SymPy list
 
 * Publish your patch for peer review by creating a pull request on GitHub.
