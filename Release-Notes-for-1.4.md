@@ -82,6 +82,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * Improvised Unicode text handling by subs ([#16093](https://github.com/sympy/sympy/pull/16093) by [@supreet11agrawal](https://github.com/supreet11agrawal))
+
   * compatibility - as_int now rejects (by default) non-literal integer input. This means many number theory functions now raise TypeError on integral float inputs like `7.0`. ([#16081](https://github.com/sympy/sympy/pull/16081) by [@smichr](https://github.com/smichr))
 
   * The `Relational` property `canonical` now gives the same result in more cases which is helpful in some other methods. ([#16004](https://github.com/sympy/sympy/pull/16004) by [@oscargus](https://github.com/oscargus))
