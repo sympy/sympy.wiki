@@ -430,6 +430,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Added MathML presentation printer for `re`, `im`, `Abs`, `Determinant`, `Interval`, and `Tuple` ([#16065](https://github.com/sympy/sympy/pull/16065) by [@oscargus](https://github.com/oscargus))
+
   * MathML presentation printing for logic functions (`And`, `Or`, etc) ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
 
   * MathML presentation printing for set functions (`Union`, `Intersection`, etc.) and `FiniteSet` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
