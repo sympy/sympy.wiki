@@ -304,7 +304,7 @@ As you are going to use `GitHub`_  you should have a GitHub account. If you have
 Set up SSH keys
 ~~~~~~~~~~~~~~~
 
-To establish a secure connection between your computer and GitHub see detailed instructions in [11]_ or here: https://help.github.com/en/articles/adding-a-new-ssh-key-to-your-github-account .
+To establish a secure connection between your computer and GitHub see detailed instructions in [11]_ or at https://help.github.com/en/articles/adding-a-new-ssh-key-to-your-github-account.
 
 If you have any problems with SSH access to GitHub, read the troubleshooting instructions at [12]_, or ask us in mail-list.
 
@@ -1064,23 +1064,23 @@ References
 This page is based upon present SymPy_ pages [2-6], GitHub help [8-9], [11-12] and inspired
 by Sage guide [10]:
 
-.. [1] http://lkml.org/lkml/2000/8/25/132
-.. [2] http://docs.sympy.org/dev/sympy-patches-tutorial.html#quick-start
-.. [3] http://sympy.org/development.html
+.. [1] https://lkml.org/lkml/2000/8/25/132
+.. [2] https://docs.sympy.org/latest/guide.html?highlight=patches%20tutorial
+.. [3] https://www.sympy.org/en/development.html
 .. [4] https://github.com/sympy/sympy/wiki
 .. [5] https://github.com/sympy/sympy/wiki/Pushing-patches
 .. [6] https://github.com/sympy/sympy/wiki/Getting-the-bleeding-edge
 .. [7] https://github.com/sympy/sympy/wiki/Git-hg-rosetta-stone
-.. [8] http://help.github.com/pull-requests/
-.. [9] http://help.github.com/fork-a-repo/
-.. [10] http://sagemath.org/doc/developer/
-.. [11] http://help.github.com/linux-set-up-git/
-.. [12] http://help.github.com/troubleshooting-ssh/
+.. [8] https://help.github.com/en/articles/about-pull-requests
+.. [9] https://help.github.com/en/articles/fork-a-repo
+.. [10] http://doc.sagemath.org/html/en/developer/index.html
+.. [11] https://help.github.com/en/articles/set-up-git
+.. [12] https://help.github.com/en/articles/troubleshooting-ssh
 
 
 
 
-.. _SymPy:          http://sympy.org/
+.. _SymPy:          https://sympy.org/
 .. _issues:         https://github.com/sympy/sympy/issues
 .. _`mailing list`:    sympy@googlegroups.com
 .. _sympy@googlegroups.com:             http://groups.google.com/group/sympy
