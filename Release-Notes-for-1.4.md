@@ -344,6 +344,8 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  - added ischeck functions for both perfect number and mersenne prime using list of mersenne prime exponents. ([#16101](https://github.com/sympy/sympy/pull/16101) by [@jhanwar](https://github.com/jhanwar))
+
   *  fix _discrete_log_pollard_rho method for wrong results ([#16009](https://github.com/sympy/sympy/pull/16009) by [@divyanshu132](https://github.com/divyanshu132))
 
   - trailing function improved for n < 2**300 ([#15909](https://github.com/sympy/sympy/pull/15909) by [@adhoc-king](https://github.com/adhoc-king))
