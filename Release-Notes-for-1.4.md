@@ -38,6 +38,8 @@ in addition to the automatic listing below.**
   * fix sign mistake in Quaternion.to_rotation_matrix method ([#15349](https://github.com/sympy/sympy/pull/15349) by [@2torus](https://github.com/2torus))
 
 * assumptions
+  * AskPrimeHandler will return None if the input is equal to an Integer but contains Float values that make it imprecise ([#16081](https://github.com/sympy/sympy/pull/16081) by [@smichr](https://github.com/smichr))
+
   * improved matrix assumptions so `ask` can make deductions about instances of `MatPow` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * calculus
@@ -80,6 +82,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * compatibility - as_int now rejects (by default) non-literal integer input. This means many number theory functions now raise TypeError on integral float inputs like `7.0`. ([#16081](https://github.com/sympy/sympy/pull/16081) by [@smichr](https://github.com/smichr))
+
   * The `Relational` property `canonical` now gives the same result in more cases which is helpful in some other methods. ([#16004](https://github.com/sympy/sympy/pull/16004) by [@oscargus](https://github.com/oscargus))
 
   *  replace np.asscalar in sympify ([#16064](https://github.com/sympy/sympy/pull/16064) by [@divyanshu132](https://github.com/divyanshu132))
