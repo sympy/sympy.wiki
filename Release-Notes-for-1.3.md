@@ -56,7 +56,7 @@ authors in the pull request description and automatically compiled using a
 
   * fix bug in sympify.kernS ([#15143](https://github.com/sympy/sympy/pull/15143) by [@smichr](https://github.com/smichr))
 
-  * Symbol `f` no longer automatically becomes a Function in `f(x)`. ([#9064](https://github.com/sympy/sympy/pull/9064) by [@cbm755](https://github.com/cbm755) and [@skirpichev](https://github.com/skirpichev)
+  * Symbol `f` no longer automatically becomes a Function in `f(x)`. ([#9064](https://github.com/sympy/sympy/pull/9064) by [@cbm755](https://github.com/cbm755) and [@skirpichev](https://github.com/skirpichev))
 
   * fixed a bug in the simplification of inverses, such as `simplify(log(exp(x)), inverse=True)`. ([#15033](https://github.com/sympy/sympy/pull/15033) by [@normalhuman](https://github.com/normalhuman))
 
@@ -89,7 +89,7 @@ authors in the pull request description and automatically compiled using a
 * integrals
   * added method `principal_value` to class `Integral` to calculate Cauchy's principal value along with tests. ([#15036](https://github.com/sympy/sympy/pull/15036) by [@avishrivastava11](https://github.com/avishrivastava11))
 
-  * fix pretty printing of integral transforms `noconds=False` ([#14695](https://github.com/sympy/sympy/pull/14695) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr)
+  * fix pretty printing of integral transforms `noconds=False` ([#14695](https://github.com/sympy/sympy/pull/14695) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
 
   * inverse Laplace transform of exp is shifted Dirac delta ([#14965](https://github.com/sympy/sympy/pull/14965) by [@cbm755](https://github.com/cbm755))
 
@@ -128,7 +128,7 @@ authors in the pull request description and automatically compiled using a
   * fixed `np.array(Matrix(...), dtype=float)` ([#14944](https://github.com/sympy/sympy/pull/14944) by [@ethankward](https://github.com/ethankward))
 
 * parsing
-  * Added an example output verification test for the autolev parser. ([#15165](https://github.com/sympy/sympy/pull/15165) by [@moorepants](https://github.com/moorepants) and [@NikhilPappu](https://github.com/NikhilPappu)
+  * Added an example output verification test for the autolev parser. ([#15165](https://github.com/sympy/sympy/pull/15165) by [@moorepants](https://github.com/moorepants) and [@NikhilPappu](https://github.com/NikhilPappu))
 
   - Made changes to _listener_autolev_antlr in parsing.autolev. Revamped the processVariables function
     quite a bit. Changed the mass function and the pydy output code a bit followed
@@ -183,7 +183,7 @@ authors in the pull request description and automatically compiled using a
   * Changed _w_diff_dcm in frame.py to get the correct results. ([#14758](https://github.com/sympy/sympy/pull/14758) by [@NikhilPappu](https://github.com/NikhilPappu))
 
 * polys
-  * added clear_cache to CRoofOf ([#15175](https://github.com/sympy/sympy/pull/15175) by [@jksuom](https://github.com/jksuom) and [@smichr](https://github.com/smichr)
+  * added clear_cache to CRoofOf ([#15175](https://github.com/sympy/sympy/pull/15175) by [@jksuom](https://github.com/jksuom) and [@smichr](https://github.com/smichr))
 
   * added `min_degree` and `max_degree` arguments to `itermonomials` ([#15020](https://github.com/sympy/sympy/pull/15020) by [@czgdp1807](https://github.com/czgdp1807))
 
@@ -206,8 +206,8 @@ authors in the pull request description and automatically compiled using a
   * fixed a bug in `cse` which triggered for certain expressions when `ignore` was also given. ([#15003](https://github.com/sympy/sympy/pull/15003) by [@bjodah](https://github.com/bjodah))
 
 * solvers
-  * added transcendental equation solver and exponential solver for `solveset` ([#14736](https://github.com/sympy/sympy/pull/14736) by [@smichr](https://github.com/smichr) and [@Yathartha22](https://github.com/Yathartha22)
-  * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@smichr](https://github.com/smichr) and [@Yathartha22](https://github.com/Yathartha22)
+  * added transcendental equation solver and exponential solver for `solveset` ([#14736](https://github.com/sympy/sympy/pull/14736) by [@smichr](https://github.com/smichr) and [@Yathartha22](https://github.com/Yathartha22))
+  * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@smichr](https://github.com/smichr) and [@Yathartha22](https://github.com/Yathartha22))
 
 * stats
   * renamed .integrate( ) to .compute_expectation( ) in sympy.stats in order to avoid confusion with the integrals module. ([#15176](https://github.com/sympy/sympy/pull/15176) by [@Upabjojr](https://github.com/Upabjojr))
