@@ -336,6 +336,8 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  - actor_: added funtions `abundance`, `is_abundant` and `is_deficient` ([#16109](https://github.com/sympy/sympy/pull/16109) by [@jhanwar](https://github.com/jhanwar) and [@smichr](https://github.com/smichr))
+
   - added ischeck functions for both perfect number and mersenne prime using list of mersenne prime exponents. ([#16101](https://github.com/sympy/sympy/pull/16101) by [@jhanwar](https://github.com/jhanwar))
 
   *  fix _discrete_log_pollard_rho method for wrong results ([#16009](https://github.com/sympy/sympy/pull/16009) by [@divyanshu132](https://github.com/divyanshu132))
