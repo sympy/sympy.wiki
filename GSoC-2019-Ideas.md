@@ -617,6 +617,8 @@ Medium
 
 Probability theory
 
+**Potential mentor** - Co-mentor: Shekhar (@Shekharrajak) 
+
 ## Cylindrical algebraic decomposition
 
 **Idea**
@@ -648,6 +650,7 @@ Probability theory
 **Difficulty**
 
 **Prerequisite Knowledge**
+
 
 ## Efficient Groebner bases and their applications
 
