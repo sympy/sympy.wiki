@@ -10,10 +10,9 @@ manually written parts.
 
 ## Release Notes from Pull Request Descriptions
 
-Starting with SymPy 1.2.1, every pull request to SymPy must include the
-release notes entry in its description. The pull request template (the text
-that appears in the description automatically when the PR is created) has a
-block
+Starting with SymPy 1.3, every pull request to SymPy must include the release
+notes entry in its description. The pull request template (the text that
+appears in the description automatically when the PR is created) has a block
 
 ```markdown
 <!-- BEGIN RELEASE NOTES -->
