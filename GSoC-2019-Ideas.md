@@ -617,6 +617,8 @@ Medium
 
 Probability theory
 
+**Potential mentor** - Co-mentor: Shekhar (@Shekharrajak) 
+
 ## Cylindrical algebraic decomposition
 
 **Idea**
@@ -648,6 +650,7 @@ Probability theory
 **Difficulty**
 
 **Prerequisite Knowledge**
+
 
 ## Efficient Groebner bases and their applications
 
@@ -1214,7 +1217,7 @@ appropiate to move these to a more modern platform. One issue with the App
 Engine is that it puts a 60 second time limit on any execution. This means
 there are some hacks required to make the live shell work. The App Engine also
 restricts which packages you can install. Finally, there is a lot of work
-needed to migrate the App Engine to Python 3 (SymPy will [drop Python 3
+needed to migrate the App Engine to Python 3 (SymPy will [drop Python 2
 support](python-version-support-policy) in 2020).
 
 Another improvement that could be made is to make SymPy Live more generic, so

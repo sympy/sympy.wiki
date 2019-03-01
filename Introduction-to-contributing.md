@@ -1,9 +1,9 @@
-SymPy is created and maintained by a large group of contributors and we'd love you to be one too! Getting started in a well-oiled large and complex machine like SymPy can be daunting for new contributors. This page exists to give tips for new contributors to get started.
+SymPy is created and maintained by a large group of contributors and we'd love you to be one of them too! Getting started in a well-oiled large and complex machine like SymPy can be daunting for new contributors. This page exists to give tips for new contributors to get started.
 
 Get familiar using the software
 ================================
 
-We suggest going through the [SymPy Tutorial](http://docs.sympy.org/latest/tutorial/) to get acquainted with using the software before you begin contributing. This will help you familiarize yourself with the uses for SymPy.
+We suggest going through the [SymPy Tutorial](http://docs.sympy.org/latest/tutorial/) to get acquainted with using the software before you begin contributing. This will help you to familiarize yourself with the uses of SymPy.
 
 The tutorial is also available on video:
 
