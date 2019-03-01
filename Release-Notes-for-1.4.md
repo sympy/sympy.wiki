@@ -31,7 +31,7 @@ in addition to the automatic listing below.**
 ## Changes
 
 * algebras
-  * Added documentation page <!-- END RELEASE NOTES  --> ([#15917](https://github.com/sympy/sympy/pull/15917) by [@Geektrovert](https://github.com/Geektrovert))
+  * Added documentation page <!-- END RELEASE NOTES  --> ([#15917](https://github.com/sympy/sympy/pull/15917) by [@Geektrovert](https://github.com/Geektrovert) and [@whitesource-bolt-for-github[bot]](https://github.com/whitesource-bolt-for-github[bot])
 
   * Improve docstring for `from_axis_angle`, `from_rotation_matrix`, `add`, `mult`, and `pow` in `quaternion.py` ([#15750](https://github.com/sympy/sympy/pull/15750) by [@GaurangTandon](https://github.com/GaurangTandon))
 
@@ -92,13 +92,13 @@ in addition to the automatic listing below.**
 
   * Relationals now have a property negated, which returns the opposite to the relation, similar to ~. ([#15924](https://github.com/sympy/sympy/pull/15924) by [@oscargus](https://github.com/oscargus))
 
-  - Fix `is_zero` becoming `False` on some expressions with `Add`. ([#15875](https://github.com/sympy/sympy/pull/15875) by [@sylee957](https://github.com/sylee957))
+  - Fix `is_zero` becoming `False` on some expressions with `Add`. ([#15875](https://github.com/sympy/sympy/pull/15875) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957)
 
   * UndefinedFunction class modified to give correct results to f.name for functions of type `Function('f')` ([#15460](https://github.com/sympy/sympy/pull/15460) by [@czgdp1807](https://github.com/czgdp1807))
 
   - `replace` no longer accepts string inputs. This fixes some performance issues that occurred when calling `replace` with non-SymPy inputs such as Python functions. ([#15769](https://github.com/sympy/sympy/pull/15769) by [@asmeurer](https://github.com/asmeurer))
 
-  - fixed a bug in mod ([#15599](https://github.com/sympy/sympy/pull/15599) by [@rationa-kunal](https://github.com/rationa-kunal))
+  - fixed a bug in mod ([#15599](https://github.com/sympy/sympy/pull/15599) by [@rationa-kunal](https://github.com/rationa-kunal) and [@smichr](https://github.com/smichr)
 
   * sqrt(I) is left unchanged instead of being rewritten to (-1)**(1/4) ([#15668](https://github.com/sympy/sympy/pull/15668) by [@AnimeshSinha1309](https://github.com/AnimeshSinha1309))
 
@@ -211,26 +211,26 @@ in addition to the automatic listing below.**
 
   * Exponential function with a logarithmic factor in its argument can be rewritten as a power. ([#15661](https://github.com/sympy/sympy/pull/15661) by [@normalhuman](https://github.com/normalhuman))
 
-  * added class `carmichael` in `sympy/functions/combinatorial/numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+  * added class `carmichael` in `sympy/functions/combinatorial/numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11) and [@rohitx007](https://github.com/rohitx007)
 
-  * added tests - `test_carmichael` in `sympy/functions/combinatorial/tests/test_comb_numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+  * added tests - `test_carmichael` in `sympy/functions/combinatorial/tests/test_comb_numbers.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11) and [@rohitx007](https://github.com/rohitx007)
 
-  * added class `carmichael` in `sympy/functions/combinatorial/__init1__.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+  * added class `carmichael` in `sympy/functions/combinatorial/__init1__.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11) and [@rohitx007](https://github.com/rohitx007)
 
 * geometry
   - radius of Circle is made Rational unless evaluate=False ([#15816](https://github.com/sympy/sympy/pull/15816) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
-  - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv))
+  - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv) and [@smichr](https://github.com/smichr)
 
   * hash function of Polygon modified ([#15754](https://github.com/sympy/sympy/pull/15754) by [@FrackeR011](https://github.com/FrackeR011))
 
-  * in idiff added support for the case when y is a Function ([#15678](https://github.com/sympy/sympy/pull/15678) by [@verastrass](https://github.com/verastrass))
+  * in idiff added support for the case when y is a Function ([#15678](https://github.com/sympy/sympy/pull/15678) by [@smichr](https://github.com/smichr) and [@verastrass](https://github.com/verastrass)
 
-  * `distance` when called from object of Point type can return distance from line . ([#15542](https://github.com/sympy/sympy/pull/15542) by [@FrackeR011](https://github.com/FrackeR011))
+  * `distance` when called from object of Point type can return distance from line . ([#15542](https://github.com/sympy/sympy/pull/15542) by [@FrackeR011](https://github.com/FrackeR011) and [@smichr](https://github.com/smichr)
 
-  * Implemented private method for finding equation of Ellipse using `_slope` as parameter ([#15286](https://github.com/sympy/sympy/pull/15286) by [@avishrivastava11](https://github.com/avishrivastava11))
+  * Implemented private method for finding equation of Ellipse using `_slope` as parameter ([#15286](https://github.com/sympy/sympy/pull/15286) by [@avishrivastava11](https://github.com/avishrivastava11) and [@smichr](https://github.com/smichr)
 
-  * implementation for conversion to `line` object and `circle` object in `Line.py` and `Circle.py` respectively ([#15273](https://github.com/sympy/sympy/pull/15273) by [@avishrivastava11](https://github.com/avishrivastava11))
+  * implementation for conversion to `line` object and `circle` object in `Line.py` and `Circle.py` respectively ([#15273](https://github.com/sympy/sympy/pull/15273) by [@avishrivastava11](https://github.com/avishrivastava11) and [@smichr](https://github.com/smichr)
 
   * Modified Ellipse to return Segment when either hradius or vradius is zero ([#15269](https://github.com/sympy/sympy/pull/15269) by [@Bavish2201](https://github.com/Bavish2201))
 
@@ -242,7 +242,7 @@ in addition to the automatic listing below.**
 * integrals
   * Fix AssertionError in heurisch.py ([#16021](https://github.com/sympy/sympy/pull/16021) by [@FrackeR011](https://github.com/FrackeR011))
 
-  - Added functionality to pass both Polygon type object and a list to point_sort in intpoly.py ([#15846](https://github.com/sympy/sympy/pull/15846) by [@sharma-kunal](https://github.com/sharma-kunal))
+  - Added functionality to pass both Polygon type object and a list to point_sort in intpoly.py ([#15846](https://github.com/sympy/sympy/pull/15846) by [@sharma-kunal](https://github.com/sharma-kunal) and [@smichr](https://github.com/smichr)
 
   * Added a flag `heurisch` to `integrate`. It can be used to disable the parallel/heuristic Risch algorithm, or to use this algorithm exclusively. ([#15672](https://github.com/sympy/sympy/pull/15672) by [@normalhuman](https://github.com/normalhuman))
 
@@ -258,7 +258,7 @@ in addition to the automatic listing below.**
 
   * manual integration algorithm is prevented from making infinite circular substitutions ([#15565](https://github.com/sympy/sympy/pull/15565) by [@normalhuman](https://github.com/normalhuman))
 
-  * Applying `integrate` to an `Equality` object integrates both sides. ([#15530](https://github.com/sympy/sympy/pull/15530) by [@normalhuman](https://github.com/normalhuman))
+  * Applying `integrate` to an `Equality` object integrates both sides. ([#15530](https://github.com/sympy/sympy/pull/15530) by [@normalhuman](https://github.com/normalhuman) and [@smichr](https://github.com/smichr)
 
   * Fixed a bug in the handling of convergence conditions in some integral transforms. ([#15541](https://github.com/sympy/sympy/pull/15541) by [@normalhuman](https://github.com/normalhuman))
 
@@ -279,7 +279,7 @@ in addition to the automatic listing below.**
 
   * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
 
-  *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132))
+  *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132) and [@smichr](https://github.com/smichr)
 
   * `MatAdd()` and `MatMul()` now return generic zero and identity matrices with no specified shape. ([#15994](https://github.com/sympy/sympy/pull/15994) by [@asmeurer](https://github.com/asmeurer))
 
@@ -297,7 +297,7 @@ in addition to the automatic listing below.**
 
   - Fixed wrong results on performing `.normalized` on zero vectors ([#15739](https://github.com/sympy/sympy/pull/15739) by [@sylee957](https://github.com/sylee957))
 
-  - Added options for `solve_least_squares` to select more methods. ([#15727](https://github.com/sympy/sympy/pull/15727) by [@sylee957](https://github.com/sylee957))
+  - Added options for `solve_least_squares` to select more methods. ([#15727](https://github.com/sympy/sympy/pull/15727) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957)
 
   * fixing derivative of trace of matrices for some special cases. ([#15695](https://github.com/sympy/sympy/pull/15695) by [@Upabjojr](https://github.com/Upabjojr))
 
@@ -321,7 +321,7 @@ in addition to the automatic listing below.**
 
   * improve speed of `.solve()` in `matrices.py` ([#15341](https://github.com/sympy/sympy/pull/15341) by [@FrackeR011](https://github.com/FrackeR011))
 
-  * Reverts backwards incompatible change introduced in SymPy 1.2 and 1.3 for matrix differentiation and moves Matrix by Matrix differentiation to expected to fail. ([#15390](https://github.com/sympy/sympy/pull/15390) by [@moorepants](https://github.com/moorepants))
+  * Reverts backwards incompatible change introduced in SymPy 1.2 and 1.3 for matrix differentiation and moves Matrix by Matrix differentiation to expected to fail. ([#15390](https://github.com/sympy/sympy/pull/15390) by [@Upabjojr](https://github.com/Upabjojr) and [@moorepants](https://github.com/moorepants)
 
   * fixed tools like expand( ) on matrix expressions. ([#15373](https://github.com/sympy/sympy/pull/15373) by [@Upabjojr](https://github.com/Upabjojr))
 
@@ -336,17 +336,17 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
-  - added ischeck functions for both perfect number and mersenne prime using list of mersenne prime exponents. ([#16101](https://github.com/sympy/sympy/pull/16101) by [@jhanwar](https://github.com/jhanwar))
+  - added ischeck functions for both perfect number and mersenne prime using list of mersenne prime exponents. ([#16101](https://github.com/sympy/sympy/pull/16101) by [@jhanwar](https://github.com/jhanwar) and [@smichr](https://github.com/smichr)
 
   *  fix _discrete_log_pollard_rho method for wrong results ([#16009](https://github.com/sympy/sympy/pull/16009) by [@divyanshu132](https://github.com/divyanshu132))
 
-  - trailing function improved for n < 2**300 ([#15909](https://github.com/sympy/sympy/pull/15909) by [@adhoc-king](https://github.com/adhoc-king))
+  - trailing function improved for n < 2**300 ([#15909](https://github.com/sympy/sympy/pull/15909) by [@adhoc-king](https://github.com/adhoc-king) and [@smichr](https://github.com/smichr)
 
   - Improvement of small_trailing array precomputation ([#15908](https://github.com/sympy/sympy/pull/15908) by [@adhoc-king](https://github.com/adhoc-king))
 
   * primepi can take symbolic and real arguments ([#15555](https://github.com/sympy/sympy/pull/15555) by [@ethankward](https://github.com/ethankward))
 
-  * added method `is_euler_pseudoprime` in `sympy/ntheory/primetest.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11))
+  * added method `is_euler_pseudoprime` in `sympy/ntheory/primetest.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11) and [@rohitx007](https://github.com/rohitx007)
 
   * remove unused multinomial0 ([#15245](https://github.com/sympy/sympy/pull/15245) by [@smichr](https://github.com/smichr))
 
@@ -399,7 +399,7 @@ in addition to the automatic listing below.**
 * polys
   * Remove get_monomials_set of MacaulayResultant ([#16025](https://github.com/sympy/sympy/pull/16025) by [@jksuom](https://github.com/jksuom))
 
-  - multivariate_resultants improved. ([#16013](https://github.com/sympy/sympy/pull/16013) by [@jksuom](https://github.com/jksuom))
+  - multivariate_resultants improved. ([#16013](https://github.com/sympy/sympy/pull/16013) by [@akritas](https://github.com/akritas) and [@jksuom](https://github.com/jksuom)
 
   * Division and remainder of ANPs now works. ([#15863](https://github.com/sympy/sympy/pull/15863) by [@oscargus](https://github.com/oscargus))
 
@@ -411,7 +411,7 @@ in addition to the automatic listing below.**
 
   * subresultants_qq_zz:  completed references and updated quo_z. ([#15721](https://github.com/sympy/sympy/pull/15721) by [@jksuom](https://github.com/jksuom))
 
-  * Additions and extensions to subresultants_qq_zz. ([#15699](https://github.com/sympy/sympy/pull/15699) by [@jksuom](https://github.com/jksuom))
+  * Additions and extensions to subresultants_qq_zz. ([#15699](https://github.com/sympy/sympy/pull/15699) by [@akritas](https://github.com/akritas) and [@jksuom](https://github.com/jksuom)
 
   * The flag `deep=True` of `factor` results in a more thorough factorization than previously. ([#15670](https://github.com/sympy/sympy/pull/15670) by [@normalhuman](https://github.com/normalhuman))
 
@@ -422,13 +422,13 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
-  * Added MathML presentation printer for `re`, `im`, `Abs`, `Determinant`, `Interval`, and `Tuple` ([#16065](https://github.com/sympy/sympy/pull/16065) by [@oscargus](https://github.com/oscargus))
+  * Added MathML presentation printer for `re`, `im`, `Abs`, `Determinant`, `Interval`, and `Tuple` ([#16065](https://github.com/sympy/sympy/pull/16065) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)
 
-  * MathML presentation printing for logic functions (`And`, `Or`, etc) ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
+  * MathML presentation printing for logic functions (`And`, `Or`, etc) ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)
 
-  * MathML presentation printing for set functions (`Union`, `Intersection`, etc.) and `FiniteSet` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
+  * MathML presentation printing for set functions (`Union`, `Intersection`, etc.) and `FiniteSet` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)
 
-  * MathML presentation printing for `polylog` and `lerchphi` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus))
+  * MathML presentation printing for `polylog` and `lerchphi` ([#16047](https://github.com/sympy/sympy/pull/16047) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)
 
   * remove one useless assignment ([#16072](https://github.com/sympy/sympy/pull/16072) by [@fchapoton](https://github.com/fchapoton))
 
@@ -450,15 +450,15 @@ in addition to the automatic listing below.**
 
   - Added the mat_delim flag in presentation printer of mathml. ([#15991](https://github.com/sympy/sympy/pull/15991) by [@shubhamabhang77](https://github.com/shubhamabhang77))
 
-  * New Latex, pretty, and MathML printer option `mat_symbol_style` which when set to 'bold' leads to `MatrixSymbol` printed as bold ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus))
+  * New Latex, pretty, and MathML printer option `mat_symbol_style` which when set to 'bold' leads to `MatrixSymbol` printed as bold ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)
 
-  * `MatrixSymbol` and `RandomSymbol` now prints better for MathML ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus))
+  * `MatrixSymbol` and `RandomSymbol` now prints better for MathML ([#15891](https://github.com/sympy/sympy/pull/15891) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)
 
-  * better (smaller) spacing when generating LaTeX for lists, tuples, and dicts. ([#15970](https://github.com/sympy/sympy/pull/15970) by [@oscargus](https://github.com/oscargus))
+  * better (smaller) spacing when generating LaTeX for lists, tuples, and dicts. ([#15970](https://github.com/sympy/sympy/pull/15970) by [@asmeurer](https://github.com/asmeurer) and [@oscargus](https://github.com/oscargus)
 
   * Representation of the imaginary unit, `I` in sympy, can be redefined in the LaTeX-printer through the optional argument `imaginary_unit`. Default is `"i"`. ([#15936](https://github.com/sympy/sympy/pull/15936) by [@oscargus](https://github.com/oscargus))
 
-  * Added the flag root_notation to the MathML printerchanges made in mathml.py.  If set to False, exponents of the form 1/n are printed in fractional form. It is set as True (default), the exponents are printed in root form. ([#15901](https://github.com/sympy/sympy/pull/15901) by [@shiksha11](https://github.com/shiksha11))
+  * Added the flag root_notation to the MathML printerchanges made in mathml.py.  If set to False, exponents of the form 1/n are printed in fractional form. It is set as True (default), the exponents are printed in root form. ([#15901](https://github.com/sympy/sympy/pull/15901) by [@oscargus](https://github.com/oscargus) and [@shiksha11](https://github.com/shiksha11)
 
   - change numpy matmul function. This fixes things like `lambdify(A, 2*A)` where `A` is a `MatrixSymbol`. ([#15835](https://github.com/sympy/sympy/pull/15835) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
@@ -474,7 +474,7 @@ in addition to the automatic listing below.**
 
   * Fixed PyCode printer for sequences ([#15814](https://github.com/sympy/sympy/pull/15814) by [@oscargus](https://github.com/oscargus))
 
-  * changes made in latex.py and pretty.py.  Root_notation in both latex.py and pretty.py has boolean datatype. If set as False, exponents of the form 1/n are printed in fractonal form.It is set as True by default printing the exponents in root form. ([#15842](https://github.com/sympy/sympy/pull/15842) by [@shiksha11](https://github.com/shiksha11))
+  * changes made in latex.py and pretty.py.  Root_notation in both latex.py and pretty.py has boolean datatype. If set as False, exponents of the form 1/n are printed in fractonal form.It is set as True by default printing the exponents in root form. ([#15842](https://github.com/sympy/sympy/pull/15842) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@shiksha11](https://github.com/shiksha11)
 
   - test for NumPy matrix multiply ([#15687](https://github.com/sympy/sympy/pull/15687) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
@@ -504,7 +504,7 @@ in addition to the automatic listing below.**
 
   * MatrixSymbol powers and inverses are printed as the corresponding NumPy methods ([#15586](https://github.com/sympy/sympy/pull/15586) by [@normalhuman](https://github.com/normalhuman))
 
-  * Fix omission of necessary parentheses with MatMul ([#15446](https://github.com/sympy/sympy/pull/15446) by [@JMSS-Unknown](https://github.com/JMSS-Unknown))
+  * Fix omission of necessary parentheses with MatMul ([#15446](https://github.com/sympy/sympy/pull/15446) by [@JMSS-Unknown](https://github.com/JMSS-Unknown) and [@Upabjojr](https://github.com/Upabjojr)
 
   * additions to the tensorflow printers. ([#15462](https://github.com/sympy/sympy/pull/15462) by [@Upabjojr](https://github.com/Upabjojr))
 
@@ -518,7 +518,7 @@ in addition to the automatic listing below.**
 
   * added Mathematica code printers for Max and Min ([#15345](https://github.com/sympy/sympy/pull/15345) by [@ajdunlap](https://github.com/ajdunlap))
 
-  * Fixed `NumPyPrinter._print_im` ([#15401](https://github.com/sympy/sympy/pull/15401) by [@ViacheslavP](https://github.com/ViacheslavP))
+  * Fixed `NumPyPrinter._print_im` ([#15401](https://github.com/sympy/sympy/pull/15401) by [@ViacheslavP](https://github.com/ViacheslavP) and [@bjodah](https://github.com/bjodah)
 
   * Improved performance of function printing in the code printers. ([#15379](https://github.com/sympy/sympy/pull/15379) by [@moorepants](https://github.com/moorepants))
 
@@ -535,7 +535,7 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
-  * added a check for finite fourier series in `fourier_series` ([#15979](https://github.com/sympy/sympy/pull/15979) by [@ShubhamKJha](https://github.com/ShubhamKJha))
+  * added a check for finite fourier series in `fourier_series` ([#15979](https://github.com/sympy/sympy/pull/15979) by [@ShubhamKJha](https://github.com/ShubhamKJha) and [@asmeurer](https://github.com/asmeurer)
 
   * Improved the computation of limits of oscillating sequences ([#15646](https://github.com/sympy/sympy/pull/15646) by [@normalhuman](https://github.com/normalhuman))
 
@@ -560,7 +560,7 @@ in addition to the automatic listing below.**
 
   * When a,b are noncommutative, simplify(exp(a)*exp(b)) no longer returns exp(a+b). ([#15558](https://github.com/sympy/sympy/pull/15558) by [@MaltNCigars](https://github.com/MaltNCigars))
 
-  * collect method modified to give correct results for expressions belonging to Add class ([#15472](https://github.com/sympy/sympy/pull/15472) by [@czgdp1807](https://github.com/czgdp1807))
+  * collect method modified to give correct results for expressions belonging to Add class ([#15472](https://github.com/sympy/sympy/pull/15472) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr)
 
   * Raise exception when collecting a noncommutative symbol ([#15447](https://github.com/sympy/sympy/pull/15447) by [@JMSS-Unknown](https://github.com/JMSS-Unknown))
 
@@ -573,13 +573,13 @@ in addition to the automatic listing below.**
 * solvers
   * replaced var[0] with v1[0] in diophantine.py ([#16117](https://github.com/sympy/sympy/pull/16117) by [@FrackeR011](https://github.com/FrackeR011))
 
-  * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+  * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@XtremeGood](https://github.com/XtremeGood), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@smichr](https://github.com/smichr)
 
   * fix nth_algebraic solver so it doesn't clobber integration constants from the source ODE. ([#16008](https://github.com/sympy/sympy/pull/16008) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
-  * checkodesol is more robust when checking solutions involving Integrals ([#15957](https://github.com/sympy/sympy/pull/15957) by [@jmig5776](https://github.com/jmig5776))
+  * checkodesol is more robust when checking solutions involving Integrals ([#15957](https://github.com/sympy/sympy/pull/15957) by [@jmig5776](https://github.com/jmig5776), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@smichr](https://github.com/smichr)
 
-  * Added support for solving some special types of exponential equations ([#15735](https://github.com/sympy/sympy/pull/15735) by [@jmig5776](https://github.com/jmig5776))
+  * Added support for solving some special types of exponential equations ([#15735](https://github.com/sympy/sympy/pull/15735) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr)
 
   - Raise NonImplementedError when solveset fails with polynomials over inexact domain. ([#15895](https://github.com/sympy/sympy/pull/15895) by [@sharma-kunal](https://github.com/sharma-kunal))
 
@@ -605,11 +605,11 @@ in addition to the automatic listing below.**
 
   *  improved _invert method to help solver to solve 2-D linear system ([#15315](https://github.com/sympy/sympy/pull/15315) by [@ayushmankoul](https://github.com/ayushmankoul))
 
-  * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
+  * `linear_coeffs` added to solveset ([#15212](https://github.com/sympy/sympy/pull/15212) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr)
 
-  * nonlinear terms encountered by `linear_eq_to_matrix` will raise an error; repeated symbols and non-symbols will also raise an error ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
+  * nonlinear terms encountered by `linear_eq_to_matrix` will raise an error; repeated symbols and non-symbols will also raise an error ([#15212](https://github.com/sympy/sympy/pull/15212) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr)
 
-  * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@smichr](https://github.com/smichr))
+  * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr)
 
 * stats
   * fixed bugs in finite discrete random variable types ([#15958](https://github.com/sympy/sympy/pull/15958) by [@supreet11agrawal](https://github.com/supreet11agrawal))
@@ -662,7 +662,7 @@ in addition to the automatic listing below.**
 
   * Make tests compatible with pytest ([#15577](https://github.com/sympy/sympy/pull/15577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
-  * Added new utilities for handling warnings in tests. These have been used for a general clean up of warning handling code in the tests. ([#15503](https://github.com/sympy/sympy/pull/15503) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+  * Added new utilities for handling warnings in tests. These have been used for a general clean up of warning handling code in the tests. ([#15503](https://github.com/sympy/sympy/pull/15503) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr)
 
   * Fix unintentional int division across the test suite ([#15515](https://github.com/sympy/sympy/pull/15515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
@@ -670,9 +670,9 @@ in addition to the automatic listing below.**
 
   * Fixed regression with autowrap helpers kwarg. ([#15391](https://github.com/sympy/sympy/pull/15391) by [@moorepants](https://github.com/moorepants))
 
-  * lambdify and lambdastr now work with Derivative ([#15382](https://github.com/sympy/sympy/pull/15382) by [@smichr](https://github.com/smichr))
+  * lambdify and lambdastr now work with Derivative ([#15382](https://github.com/sympy/sympy/pull/15382) by [@SirJohnFranklin](https://github.com/SirJohnFranklin) and [@smichr](https://github.com/smichr)
 
-  * lambdastr will detect if dummify should be true; override by setting dummify=False ([#15382](https://github.com/sympy/sympy/pull/15382) by [@smichr](https://github.com/smichr))
+  * lambdastr will detect if dummify should be true; override by setting dummify=False ([#15382](https://github.com/sympy/sympy/pull/15382) by [@SirJohnFranklin](https://github.com/SirJohnFranklin) and [@smichr](https://github.com/smichr)
 
   * ordinal will convert an int to its ordinal representation, e.g. 12 -> 12th ([#15247](https://github.com/sympy/sympy/pull/15247) by [@smichr](https://github.com/smichr))
 
