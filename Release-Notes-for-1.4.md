@@ -220,10 +220,6 @@ in addition to the automatic listing below.**
 * geometry
   - radius of Circle is made Rational unless evaluate=False ([#15816](https://github.com/sympy/sympy/pull/15816) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
-  - radius of Circle is made Rational unless evaluate=False ([#15816](https://github.com/sympy/sympy/pull/15816) by [@RituRajSingh878](https://github.com/RituRajSingh878))
-
-  - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv))
-
   - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv))
 
   * hash function of Polygon modified ([#15754](https://github.com/sympy/sympy/pull/15754) by [@FrackeR011](https://github.com/FrackeR011))
@@ -282,10 +278,6 @@ in addition to the automatic listing below.**
   - `LUsolve()` will raise `NotImplementedError` for rank-deficient square matrices ([#16077](https://github.com/sympy/sympy/pull/16077) by [@sylee957](https://github.com/sylee957))
 
   * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
-
-  * gauss_jordan_solve() accepts B with multiple columns ([#16063](https://github.com/sympy/sympy/pull/16063) by [@dandiez](https://github.com/dandiez))
-
-  *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132))
 
   *  _eval_Eq added for MatExpr ([#16052](https://github.com/sympy/sympy/pull/16052) by [@divyanshu132](https://github.com/divyanshu132))
 
@@ -446,8 +438,6 @@ in addition to the automatic listing below.**
 
   * changed the print order of additions of form `k - expr` (used to print as `-expr + k`) ([#15985](https://github.com/sympy/sympy/pull/15985) by [@nickovs](https://github.com/nickovs))
 
-  * changed the print order of additions of form `k - expr` (used to print as `-expr + k`) ([#15985](https://github.com/sympy/sympy/pull/15985) by [@nickovs](https://github.com/nickovs))
-
   - Added to ln_notation and mul_symbol flag to mathml presentation printer. ([#16017](https://github.com/sympy/sympy/pull/16017) by [@shubhamabhang77](https://github.com/shubhamabhang77))
 
   * MathML presentation printer now generates correct sub- and superscripts. ([#15976](https://github.com/sympy/sympy/pull/15976) by [@oscargus](https://github.com/oscargus))
@@ -583,8 +573,6 @@ in addition to the automatic listing below.**
 * solvers
   * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
-  * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin))
-
   * fix nth_algebraic solver so it doesn't clobber integration constants from the source ODE. ([#16008](https://github.com/sympy/sympy/pull/16008) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * checkodesol is more robust when checking solutions involving Integrals ([#15957](https://github.com/sympy/sympy/pull/15957) by [@jmig5776](https://github.com/jmig5776))
@@ -662,8 +650,6 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
-  * added high-level documentation to the docstring of `lambdify` to help clarify what it does and how it works. ([#13485](https://github.com/sympy/sympy/pull/13485) by [@asmeurer](https://github.com/asmeurer))
-
   * added high-level documentation to the docstring of `lambdify` to help clarify what it does and how it works. ([#13485](https://github.com/sympy/sympy/pull/13485) by [@asmeurer](https://github.com/asmeurer))
 
   * Make doctests runnable under pytest with doctestplus ([#15768](https://github.com/sympy/sympy/pull/15768) by [@oscarbenjamin](https://github.com/oscarbenjamin))
