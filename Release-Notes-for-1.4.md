@@ -321,7 +321,7 @@ in addition to the automatic listing below.**
 
   * improve speed of `.solve()` in `matrices.py` ([#15341](https://github.com/sympy/sympy/pull/15341) by [@FrackeR011](https://github.com/FrackeR011))
 
-  * Reverts backwards incompatible change introduced in SymPy 1.2 and 1.3 for matrix differentiation and moves Matrix by Matrix differentiation to expected to fail. ([#15390](https://github.com/sympy/sympy/pull/15390) by [@Upabjojr](https://github.com/Upabjojr) and [@moorepants](https://github.com/moorepants)
+  * Reverts backwards incompatible change introduced in SymPy 1.2 and 1.3 for matrix differentiation and moves Matrix by Matrix differentiation to expected to fail. ([#15390](https://github.com/sympy/sympy/pull/15390) by [@moorepants](https://github.com/moorepants) and [@Upabjojr](https://github.com/Upabjojr)
 
   * fixed tools like expand( ) on matrix expressions. ([#15373](https://github.com/sympy/sympy/pull/15373) by [@Upabjojr](https://github.com/Upabjojr))
 
@@ -518,7 +518,7 @@ in addition to the automatic listing below.**
 
   * added Mathematica code printers for Max and Min ([#15345](https://github.com/sympy/sympy/pull/15345) by [@ajdunlap](https://github.com/ajdunlap))
 
-  * Fixed `NumPyPrinter._print_im` ([#15401](https://github.com/sympy/sympy/pull/15401) by [@ViacheslavP](https://github.com/ViacheslavP) and [@bjodah](https://github.com/bjodah)
+  * Fixed `NumPyPrinter._print_im` ([#15401](https://github.com/sympy/sympy/pull/15401) by [@bjodah](https://github.com/bjodah) and [@ViacheslavP](https://github.com/ViacheslavP)
 
   * Improved performance of function printing in the code printers. ([#15379](https://github.com/sympy/sympy/pull/15379) by [@moorepants](https://github.com/moorepants))
 
@@ -535,7 +535,7 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
-  * added a check for finite fourier series in `fourier_series` ([#15979](https://github.com/sympy/sympy/pull/15979) by [@ShubhamKJha](https://github.com/ShubhamKJha) and [@asmeurer](https://github.com/asmeurer)
+  * added a check for finite fourier series in `fourier_series` ([#15979](https://github.com/sympy/sympy/pull/15979) by [@asmeurer](https://github.com/asmeurer) and [@ShubhamKJha](https://github.com/ShubhamKJha)
 
   * Improved the computation of limits of oscillating sequences ([#15646](https://github.com/sympy/sympy/pull/15646) by [@normalhuman](https://github.com/normalhuman))
 
@@ -573,7 +573,7 @@ in addition to the automatic listing below.**
 * solvers
   * replaced var[0] with v1[0] in diophantine.py ([#16117](https://github.com/sympy/sympy/pull/16117) by [@FrackeR011](https://github.com/FrackeR011))
 
-  * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@XtremeGood](https://github.com/XtremeGood), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@smichr](https://github.com/smichr)
+  * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@XtremeGood](https://github.com/XtremeGood)
 
   * fix nth_algebraic solver so it doesn't clobber integration constants from the source ODE. ([#16008](https://github.com/sympy/sympy/pull/16008) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 

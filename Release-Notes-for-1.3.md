@@ -128,7 +128,7 @@ authors in the pull request description and automatically compiled using a
   * fixed `np.array(Matrix(...), dtype=float)` ([#14944](https://github.com/sympy/sympy/pull/14944) by [@ethankward](https://github.com/ethankward))
 
 * parsing
-  * Added an example output verification test for the autolev parser. ([#15165](https://github.com/sympy/sympy/pull/15165) by [@NikhilPappu](https://github.com/NikhilPappu) and [@moorepants](https://github.com/moorepants)
+  * Added an example output verification test for the autolev parser. ([#15165](https://github.com/sympy/sympy/pull/15165) by [@moorepants](https://github.com/moorepants) and [@NikhilPappu](https://github.com/NikhilPappu)
 
   - Made changes to _listener_autolev_antlr in parsing.autolev. Revamped the processVariables function
     quite a bit. Changed the mass function and the pydy output code a bit followed
@@ -206,8 +206,8 @@ authors in the pull request description and automatically compiled using a
   * fixed a bug in `cse` which triggered for certain expressions when `ignore` was also given. ([#15003](https://github.com/sympy/sympy/pull/15003) by [@bjodah](https://github.com/bjodah))
 
 * solvers
-  * added transcendental equation solver and exponential solver for `solveset` ([#14736](https://github.com/sympy/sympy/pull/14736) by [@Yathartha22](https://github.com/Yathartha22) and [@smichr](https://github.com/smichr)
-  * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@Yathartha22](https://github.com/Yathartha22) and [@smichr](https://github.com/smichr)
+  * added transcendental equation solver and exponential solver for `solveset` ([#14736](https://github.com/sympy/sympy/pull/14736) by [@smichr](https://github.com/smichr) and [@Yathartha22](https://github.com/Yathartha22)
+  * added a new solver for logarithmic equations as part of `_transolve` in `solvers.solveset` ([#14792](https://github.com/sympy/sympy/pull/14792) by [@smichr](https://github.com/smichr) and [@Yathartha22](https://github.com/Yathartha22)
 
 * stats
   * renamed .integrate( ) to .compute_expectation( ) in sympy.stats in order to avoid confusion with the integrals module. ([#15176](https://github.com/sympy/sympy/pull/15176) by [@Upabjojr](https://github.com/Upabjojr))
