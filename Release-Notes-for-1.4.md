@@ -579,6 +579,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * dsolve, constantsimp and odesimp no longer renumber inregration constants found in the original ODE. ([#16012](https://github.com/sympy/sympy/pull/16012) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@saurabhkgp21](https://github.com/saurabhkgp21), and [@smichr](https://github.com/smichr))
+
   * replaced var[0] with v1[0] in diophantine.py ([#16117](https://github.com/sympy/sympy/pull/16117) by [@FrackeR011](https://github.com/FrackeR011))
 
   * New reducible hint in dsolve to solve ODEs that only depend on derivatives of the dependent variable by substitution. ([#15992](https://github.com/sympy/sympy/pull/15992) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@XtremeGood](https://github.com/XtremeGood))
