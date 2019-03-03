@@ -278,6 +278,10 @@ in addition to the automatic listing below.**
   * The default latex_mode in the notebook is now `'equation*'` (previously it was `'plain'`). This makes some expressions, such as definite integrals, render slightly larger. ([#15367](https://github.com/sympy/sympy/pull/15367) by [@asmeurer](https://github.com/asmeurer))
 
 * logic
+  * `SOPform` and `POSform` can now use integers and dicts to indicate terms. ([#16133](https://github.com/sympy/sympy/pull/16133) by [@oscargus](https://github.com/oscargus))
+
+  * Boolean simplification algorithm fixed to reduce the number of terms. ([#16133](https://github.com/sympy/sympy/pull/16133) by [@oscargus](https://github.com/oscargus))
+
   * Improved simplification of Boolean functions with relations in them ([#15912](https://github.com/sympy/sympy/pull/15912) by [@oscargus](https://github.com/oscargus))
 
   * `simplify_logic` now has a limit of 8 variables, which can be overridden by setting `force=True`. ([#16134](https://github.com/sympy/sympy/pull/16134) by [@oscargus](https://github.com/oscargus))
