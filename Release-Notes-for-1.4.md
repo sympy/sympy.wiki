@@ -224,6 +224,8 @@ in addition to the automatic listing below.**
   * added class `carmichael` in `sympy/functions/combinatorial/__init1__.py` ([#15321](https://github.com/sympy/sympy/pull/15321) by [@avishrivastava11](https://github.com/avishrivastava11) and [@rohitx007](https://github.com/rohitx007))
 
 * geometry
+  * forbid creation of circles with imaginary radius ([#16158](https://github.com/sympy/sympy/pull/16158) by [@FrackeR011](https://github.com/FrackeR011))
+
   - radius of Circle is made Rational unless evaluate=False ([#15816](https://github.com/sympy/sympy/pull/15816) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
 
   - Added Auxiliary Circle Feature For Ellipse ([#16028](https://github.com/sympy/sympy/pull/16028) by [@iamrajiv](https://github.com/iamrajiv) and [@smichr](https://github.com/smichr))
