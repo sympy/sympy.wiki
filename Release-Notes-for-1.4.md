@@ -382,6 +382,11 @@ in addition to the automatic listing below.**
 
   * Fixed wrong result with high order loads with end points. ([#15304](https://github.com/sympy/sympy/pull/15304) by [@moorepants](https://github.com/moorepants))
 
+* physics.optics
+  * Added two new functions to `physics.optics.utils`:
+  1) `critical_angle() `calculates the onset of total internal reflection, "TIR" when possible (n2 < n1)
+  2) `fresnel_coefficients()` calculates real reflection and transmission coefficients when out of TIR and complex ones when the ray is TIR'ed ([#16057](https://github.com/sympy/sympy/pull/16057) by [@Trave11er](https://github.com/Trave11er))
+
 * physics.paulialgebra
   * added the option to change the symbol representing the Pauli matrices ([#15761](https://github.com/sympy/sympy/pull/15761) by [@mikelRM](https://github.com/mikelRM))
 
