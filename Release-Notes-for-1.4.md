@@ -278,6 +278,8 @@ in addition to the automatic listing below.**
   * The default latex_mode in the notebook is now `'equation*'` (previously it was `'plain'`). This makes some expressions, such as definite integrals, render slightly larger. ([#15367](https://github.com/sympy/sympy/pull/15367) by [@asmeurer](https://github.com/asmeurer))
 
 * logic
+  * Improved simplification of Boolean functions with relations in them ([#15912](https://github.com/sympy/sympy/pull/15912) by [@oscargus](https://github.com/oscargus))
+
   * `simplify_logic` now has a limit of 8 variables, which can be overridden by setting `force=True`. ([#16134](https://github.com/sympy/sympy/pull/16134) by [@oscargus](https://github.com/oscargus))
 
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
