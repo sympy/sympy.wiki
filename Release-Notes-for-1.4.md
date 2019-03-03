@@ -348,6 +348,8 @@ in addition to the automatic listing below.**
   - Added `iszerofunc` parameter for `_eval_det_bareiss()` ([#15207](https://github.com/sympy/sympy/pull/15207) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  - Added Functions for Amicable Number ([#16142](https://github.com/sympy/sympy/pull/16142) by [@iamrajiv](https://github.com/iamrajiv) and [@smichr](https://github.com/smichr))
+
   - actor_: added funtions `abundance`, `is_abundant` and `is_deficient` ([#16109](https://github.com/sympy/sympy/pull/16109) by [@jhanwar](https://github.com/jhanwar) and [@smichr](https://github.com/smichr))
 
   - added ischeck functions for both perfect number and mersenne prime using list of mersenne prime exponents. ([#16101](https://github.com/sympy/sympy/pull/16101) by [@jhanwar](https://github.com/jhanwar) and [@smichr](https://github.com/smichr))
