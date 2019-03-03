@@ -378,6 +378,8 @@ in addition to the automatic listing below.**
   * made pauli matrices hermitian ([#15755](https://github.com/sympy/sympy/pull/15755) by [@mikelRM](https://github.com/mikelRM))
 
 * physics.quantum
+  * `qapply` now works for `c_part*TensorProduct` ([#15878](https://github.com/sympy/sympy/pull/15878) by [@ellisonbg](https://github.com/ellisonbg) and [@oscargus](https://github.com/oscargus))
+
   * IntQubit now has a keyword argument "nqubit" in its constructor to avoid ambiguity ([#15933](https://github.com/sympy/sympy/pull/15933) by [@ssmi1975](https://github.com/ssmi1975))
 
 * physics.units
