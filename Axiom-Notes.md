@@ -1,6 +1,3 @@
-Axiom notes
-===========
-
 The question is if we ("we" meaning maybe a GSoC student) can implement the
 rest of the Risch algorithm by translating it from Axiom, where Bronstein
 implemented the full thing. Here are my (Aaron's) notes on playing with Axiom
