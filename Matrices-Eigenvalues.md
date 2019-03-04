@@ -1,5 +1,3 @@
-# Matrices eigenvalues
-
 <!-- wikitest release,master (pretty_print) -->
 
 ```py
