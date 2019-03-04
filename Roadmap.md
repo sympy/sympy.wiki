@@ -4,14 +4,14 @@ Draft of our roadmap.
 
 The items in each block represent what we should work on in each version and what needs to be finished in order to bump the version.
 
-## sympy 0.6.0 ##
+## SymPy 0.6.0 ##
 
 * good numpy and mpmath integration
 * good Sage integration + tests (so that things like issues [881](http://code.google.com/p/sympy/issues/detail?id=881), [882](http://code.google.com/p/sympy/issues/detail?id=882), or [924](http://code.google.com/p/sympy/issues/detail?id=942) never occur again)
 * All useful SymPy modules and all important features should be documented at http://docs.sympy.org/, so that anyone who tries to find if SymPy can do something, can easily find it in docs.
 * assumptions
 
-## sympy 0.7.0 ##
+## SymPy 0.7.0 ##
 
 The next release after 0.6.7 should be a 0.7 release.
 
@@ -19,7 +19,7 @@ The next release after 0.6.7 should be a 0.7 release.
 * Merge in the 2010 Google Summer of Code projects (Risch integration, SAT solving, quantum mechanics, code generation)
 * After 0.7.0, we will drop Python 2.4 support.
 
-## sympy 0.8.0 ##
+## SymPy 0.8.0 ##
 
 * complete new assumptions (finally replacing the old assumptions).
 * Python 3 support.
@@ -29,7 +29,7 @@ The next release after 0.6.7 should be a 0.7 release.
 * all important things working, general polishing of things
 * full test coverage (using tools like [http://darcs.idyll.org/~t/projects/figleaf/doc/ figleaf])
 
-## sympy 0.9.0 ##
+## SymPy 0.9.0 ##
 
 * All important common features of a symbolic mathematics library implemented. Priority should be to make SymPy a complete CAS. 
 * Begin to implement a more complete type system that includes coercion/casting, sets+elements, etc.
