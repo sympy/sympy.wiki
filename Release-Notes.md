@@ -30,7 +30,9 @@ Here are release notes for SymPy releases.
 
 [[Release Notes for 0.7.1|https://github.com/sympy/sympy/wiki/Release-Notes-for-0.7.1]]
 
-[[Release Notes for 0.7.0|https://github.com/sympy/sympy/wiki/Release-Notes-for-0.7.0]]
+[[Release Notes for 0.7.0|https://github.com/sympy/sympy/wiki/Release-Notes-Old]]
+
+[[Old Release Notes|https://github.com/sympy/sympy/wiki/Release-Notes-Old]]
 
 For information on writing release notes, see [Writing Release
 Notes](https://github.com/sympy/sympy/wiki/Writing-Release-Notes).
