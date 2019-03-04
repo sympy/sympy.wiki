@@ -101,7 +101,7 @@ guidelines should be followed:
 
    - Typo fixes
    - Changes to documentation (unless they are major)
-   - Changes to tests
+   - Changes to tests or new tests
    - Changes to "developer files" (files that are not included in the release
      tarball)
    - Refactorings that do not affect end-user behavior (however, bug fixes and
