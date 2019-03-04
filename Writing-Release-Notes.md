@@ -166,6 +166,8 @@ guidelines should be followed:
    fixes". The release notes will appear on the release notes page on the
    wiki, so they should be written from that point of view.
 
+9. **Release notes should be self contained.** Each bullet point of the release notes entry will be added to the release notes page separately. They should not reference each other, and they should not reference other text in the pull request description, which will not be added to the release notes page at all. 
+
 ## Highlights
 
 At the top of the release notes are highlights for the release. These are
