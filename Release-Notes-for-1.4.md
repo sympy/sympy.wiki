@@ -453,6 +453,14 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - Fixed `mathematica_code` printing `ComplexInfinity` as `zoo` ([#16128](https://github.com/sympy/sympy/pull/16128) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `mathematica_code` printing `Indeterminate` as `nan` ([#16128](https://github.com/sympy/sympy/pull/16128) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `mathematica_code` printing `TribonacciConstant` as `TribonacciConstant`, now uses explicit formula. ([#16128](https://github.com/sympy/sympy/pull/16128) by [@sylee957](https://github.com/sylee957))
+
+  - `mathematica_code` will give warning `(* Not supported in Wolfram Language: *)` for classes not implemented or not printable. ([#16128](https://github.com/sympy/sympy/pull/16128) by [@sylee957](https://github.com/sylee957))
+
   - Added the Fold_frac_powers and fold_short_frac flags to the mathml presentation printer ([#16075](https://github.com/sympy/sympy/pull/16075) by [@shubhamabhang77](https://github.com/shubhamabhang77))
 
   * Added MathML presentation printer for `re`, `im`, `Abs`, `Determinant`, `Interval`, and `Tuple` ([#16065](https://github.com/sympy/sympy/pull/16065) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
