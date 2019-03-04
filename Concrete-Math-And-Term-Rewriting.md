@@ -1,5 +1,3 @@
-# Concrete Math And Term Rewriting
-
 # Concrete mathematics
 
 ## Hypergeometric terms
