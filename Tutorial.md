@@ -1,5 +1,3 @@
-# Tutorial
-
 ## Introduction
 
 <!-- wikitest release,master -->
