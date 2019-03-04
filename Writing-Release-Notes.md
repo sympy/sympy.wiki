@@ -104,7 +104,7 @@ guidelines should be followed:
    - Changes to tests or new tests
    - Changes to "developer files" (files that are not included in the release
      tarball)
-   - Refactorings that do not affect end-user behavior (however, bug fixes and
+   - Refactorings that do not affect end-user behavior (note, bug fixes and
      performance improvements **do** affect end-user behavior and should have
      release notes entries)
 
