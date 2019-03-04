@@ -96,7 +96,7 @@ guidelines should be followed:
 1. **Changes that are very minor, such as typo fixes or fixes that do not
    affect end users of SymPy do not need release notes entries.** In this
    case, just add `NO ENTRY` to the pull request description under `<!-- BEGIN
-   RELEASE NOTES -->` to appease the bot. Examples of things that **do not need
+   RELEASE NOTES -->` to appease the bot. Examples of things that **DO NOT need
    release notes entries** include
 
    - Typo fixes
