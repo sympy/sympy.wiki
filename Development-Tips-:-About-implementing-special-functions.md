@@ -1,5 +1,3 @@
-# About implementing special functions
-
 # Intro
 
 On this page I'd like to describe the process of implementing new
