@@ -121,7 +121,7 @@ guidelines should be followed:
    Even so, **release notes entries should be complete sentences.**
 
 3. **Do not include the pull request number or author names.** The [SymPy
-   Bot](https://github.com/sympy/sympy-bot) will add theses to the entry
+   Bot](https://github.com/sympy/sympy-bot) will add these to the entry
    automatically.
 
 4. **Write release notes in a way that can be understood by end-users of
