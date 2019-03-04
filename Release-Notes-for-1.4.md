@@ -426,6 +426,8 @@ in addition to the automatic listing below.**
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  - returning  same equation for Eq(root, Symbol) instead of False. ([#15923](https://github.com/sympy/sympy/pull/15923) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
+
   * Remove get_monomials_set of MacaulayResultant ([#16025](https://github.com/sympy/sympy/pull/16025) by [@akritas](https://github.com/akritas) and [@jksuom](https://github.com/jksuom))
 
   - multivariate_resultants improved. ([#16013](https://github.com/sympy/sympy/pull/16013) by [@akritas](https://github.com/akritas) and [@jksuom](https://github.com/jksuom))
