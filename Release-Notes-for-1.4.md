@@ -408,6 +408,8 @@ in addition to the automatic listing below.**
   * remove deprecated unitsystems.py file. ([#15287](https://github.com/sympy/sympy/pull/15287) by [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.vector
+  * Added apostrophe on the ASCII printing of derivatives of physics.vector instead of the (Unicode) Newton dots. ([#15962](https://github.com/sympy/sympy/pull/15962) by [@parkereberry1923](https://github.com/parkereberry1923) and [@shivanikohlii](https://github.com/shivanikohlii))
+
   * printing of arbitrary order vector derivatives is fixed ([#15849](https://github.com/sympy/sympy/pull/15849) by [@oscargus](https://github.com/oscargus))
 
 * plotting
