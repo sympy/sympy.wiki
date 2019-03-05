@@ -86,6 +86,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  - function: Derivative with `count == wrt` now responds to subs ([#16171](https://github.com/sympy/sympy/pull/16171) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   * Removed special cache for integers and used standard cache. ([#15803](https://github.com/sympy/sympy/pull/15803) by [@debugger22](https://github.com/debugger22) and [@NoumbissiValere](https://github.com/NoumbissiValere))
 
   * Improvised Unicode text handling by subs ([#16093](https://github.com/sympy/sympy/pull/16093) by [@supreet11agrawal](https://github.com/supreet11agrawal))
