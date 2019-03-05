@@ -195,6 +195,10 @@ in addition to the automatic listing below.**
   * `FunctionClass` no longer raises an error when trying to do xreplace ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * crypto
+  - Improved speed for `rsa_public_key` and `rsa_private_key` ([#16162](https://github.com/sympy/sympy/pull/16162) by [@sylee957](https://github.com/sylee957))
+
+  - Raise deprecation warning if same prime numbers are given to `rsa_public_key` and `rsa_private_key` ([#16162](https://github.com/sympy/sympy/pull/16162) by [@sylee957](https://github.com/sylee957))
+
   * Added Blum Goldwasser cryptosystem ([#15825](https://github.com/sympy/sympy/pull/15825) by [@czgdp1807](https://github.com/czgdp1807))
 
 * diffgeom
