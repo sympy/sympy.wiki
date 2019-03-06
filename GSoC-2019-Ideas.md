@@ -879,14 +879,18 @@ improved greatly by a CAS implementation of the functions and some high level
 abstractions for constructing beam loading profiles.
 
 The deliverable would be a unit tested and documented sub-package for SymPy 2D
-beams that can solve many beam problems, add in arbitrary cross sections,
-plotting, be robust, and add any other relevant features.
+and 3D beams that can solve many beam problems, add in arbitrary cross
+sections, plotting, be robust, and add any other relevant features.
 
 **Status**
 
-A 2016 GSoC project made the first implementations of this:
+2017 and 2018 GSoC projects created the functionality shown here:
 
-https://github.com/sympy/sympy/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Asampadsaha5+
+https://docs.sympy.org/dev/modules/physics/continuum_mechanics/beam_problems.html
+
+The next steps involve making it easier to define complex cross sectional
+geometry via the geometry package, developing the 3D Beam into a well tested
+and robust class, and polishing to the plotting for 2D and 3D beams.
 
 **Involved Software**
 
@@ -894,13 +898,12 @@ Python, Git
 
 **Difficulty**
 
-Beginner
+Intermediate
 
 **Prerequisite Knowledge**
 
 No specific prerequisite knowledge is necessary but it would help if the
-student had some knowledge of how singularity functions and beam stress/strain
-analysis methods.
+student had some knowledge of beam stress/strain analysis methods.
 
 ## Classical Mechanics: Implement an O(N) Equation of Motions Method
 
@@ -1035,6 +1038,37 @@ Intermediate
 This project requires basic understanding of dynamical systems and at least
 understanding of one method of generating the equations of motion for a
 multi-body system.
+
+## System Dynamics: Bond Graph Tools
+
+**Idea**
+
+A [Bond Graph](https://en.wikipedia.org/wiki/Bond_graph) is a graphical tool
+for describing linear and non-linear models of multi-domain systems. The graphs
+are used to generate systems of ordinary differential equations. This project
+would involve developing a new package with an API that allows a user to
+construct and manipulate Bond Graphs. The graphs should be able to then
+generate the symbolic ordinary differential equations from the graph. Once
+the graph construction and equation generation are working visualization of the
+graphs and connection to the code generation tools could be developed.
+
+**Status**
+
+Not implemented.
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+
+This project requires the user to either know how to use Bond Graphs (or learn
+so quickly). General system dynamic and differential equation knowledge is
+needed too.
 
 # Computer Science, Graphics, and Infrastructure Projects
 
