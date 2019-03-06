@@ -463,6 +463,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - Added Lambda, floor, ceiling and exp functions to the mathml printer ([#16139](https://github.com/sympy/sympy/pull/16139) by [@shubhamabhang77](https://github.com/shubhamabhang77))
+
   * Issue with printing of minus signs in MathML presentation printer corrected. ([#16141](https://github.com/sympy/sympy/pull/16141) by [@oscargus](https://github.com/oscargus))
 
   * MathML printing pf negative powers more consistent with LaTeX output. ([#16141](https://github.com/sympy/sympy/pull/16141) by [@oscargus](https://github.com/oscargus))
