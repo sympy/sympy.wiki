@@ -727,6 +727,8 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * Added a function `unchanged` which evaluates if expression is changed or not ([#16189](https://github.com/sympy/sympy/pull/16189) by [@supreet11agrawal](https://github.com/supreet11agrawal))
+
   *  `rotations` function added to iterables.py ([#16136](https://github.com/sympy/sympy/pull/16136) by [@divyanshu132](https://github.com/divyanshu132) and [@smichr](https://github.com/smichr))
 
   * added high-level documentation to the docstring of `lambdify` to help clarify what it does and how it works. ([#13485](https://github.com/sympy/sympy/pull/13485) by [@asmeurer](https://github.com/asmeurer))
