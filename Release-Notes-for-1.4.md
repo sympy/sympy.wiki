@@ -630,6 +630,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  *  check for variable number of functions and equations in ode.py ([#16168](https://github.com/sympy/sympy/pull/16168) by [@divyanshu132](https://github.com/divyanshu132))
+
   * dsolve can now choose from multiple general solutions based in initial conditions. ([#16170](https://github.com/sympy/sympy/pull/16170) by [@sharma-kunal](https://github.com/sharma-kunal))
 
   * dsolve, constantsimp and odesimp no longer renumber inregration constants found in the original ODE. ([#16012](https://github.com/sympy/sympy/pull/16012) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@saurabhkgp21](https://github.com/saurabhkgp21), and [@smichr](https://github.com/smichr))
