@@ -207,6 +207,10 @@ in addition to the automatic listing below.**
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * functions
+  - differentiation of abs(function) automatically attempts to rewrite in terms of sign ([#16185](https://github.com/sympy/sympy/pull/16185) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
+  - a second doit will be done automatically if the first changed a Derivative but left Derivatives behind ([#16185](https://github.com/sympy/sympy/pull/16185) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   * Min and Max.rewrite(Piecewise) no longer require the arguments to have the real assumption set. ([#15932](https://github.com/sympy/sympy/pull/15932) by [@oscargus](https://github.com/oscargus))
 
   - use logcombine to combine "logs  with irrational coefficients" ([#15954](https://github.com/sympy/sympy/pull/15954) by [@RituRajSingh878](https://github.com/RituRajSingh878))
