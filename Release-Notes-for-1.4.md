@@ -602,6 +602,8 @@ in addition to the automatic listing below.**
   * Added `scalar=True` option to `theanocode.theano_function` to create a function which returns scalars instead of 0-dimensional arrays. ([#14949](https://github.com/sympy/sympy/pull/14949) by [@jlumpe](https://github.com/jlumpe))
 
 * series
+  * Improves fourier.FiniteFourierSeries class ([#16131](https://github.com/sympy/sympy/pull/16131) by [@ShubhamKJha](https://github.com/ShubhamKJha))
+
   *  catch ValueError from core in limit. ([#16157](https://github.com/sympy/sympy/pull/16157) by [@divyanshu132](https://github.com/divyanshu132))
 
   * added a check for finite fourier series in `fourier_series` ([#15979](https://github.com/sympy/sympy/pull/15979) by [@asmeurer](https://github.com/asmeurer) and [@ShubhamKJha](https://github.com/ShubhamKJha))
