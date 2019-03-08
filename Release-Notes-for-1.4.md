@@ -301,6 +301,12 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - Changed keywords for `jordan_block` explicit. Note that these will become keyword-only in the future when SymPy drops Python 2 support. ([#16102](https://github.com/sympy/sympy/pull/16102) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
+  - Improved the documentation of `jordan_block` ([#16102](https://github.com/sympy/sympy/pull/16102) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
+  - Raise `ValueError` when keyword arguments `'eigenval'` and `'eigenvalue'` have inconsistent value. ([#16102](https://github.com/sympy/sympy/pull/16102) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
   - Fixed `diagonalize` and `is_diagonalizable` giving wrong results for mutable matrices. ([#15887](https://github.com/sympy/sympy/pull/15887) by [@sylee957](https://github.com/sylee957))
 
   - Fixed possible cases where `jordan_form` can compute wrong result. ([#15868](https://github.com/sympy/sympy/pull/15868) by [@sylee957](https://github.com/sylee957))
