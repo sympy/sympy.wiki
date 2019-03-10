@@ -475,6 +475,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * MathML Presentation printing of integrals improved. ([#16210](https://github.com/sympy/sympy/pull/16210) by [@oscargus](https://github.com/oscargus))
+
   * Corrected LaTeX and pretty printing of `Gradient` ([#16211](https://github.com/sympy/sympy/pull/16211) by [@oscargus](https://github.com/oscargus))
 
   * Added MathML presentation printing for Range, Min, Max, exp, true, false, None ([#16126](https://github.com/sympy/sympy/pull/16126) by [@oscargus](https://github.com/oscargus))
