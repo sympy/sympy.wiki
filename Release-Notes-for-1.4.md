@@ -303,6 +303,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - Improved speed for `singular_values` for matrices ([#16238](https://github.com/sympy/sympy/pull/16238) by [@sylee957](https://github.com/sylee957))
+
   - Changed keywords for `jordan_block` explicit. Note that these will become keyword-only in the future when SymPy drops Python 2 support. ([#16102](https://github.com/sympy/sympy/pull/16102) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
   - Improved the documentation of `jordan_block` ([#16102](https://github.com/sympy/sympy/pull/16102) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
