@@ -110,7 +110,6 @@ projects below that you would be willing to mentor.
 * Ondřej Čertík - ondrej@certik.us
 * Jashanpreet Singh - jashansingh.4398@gmail.com
 * Amit Kumar - dtu.amit@gmail.com
-* Khilan Ravani - khilanravani@gmail.com
 
 # Table of Contents
 
@@ -442,8 +441,6 @@ See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https:
 **Resources**: *Handbook of Computational Group Theory* by *Derek F. Holt*, *Bettina Eick* and *Eamonn A. O'Brien*
 
 **Prerequisite Knowledge**: Basic knowledge of Abstract Algebra
-
-Potential mentor - co-mentor: Khilan (@khilanravani) 
 
 
 ## Risch algorithm for symbolic integration
