@@ -477,6 +477,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - Added support for `DenseNDimArray` and `SparseNDimArray` for `mathematica_code` ([#16221](https://github.com/sympy/sympy/pull/16221) by [@sylee957](https://github.com/sylee957))
+
   * printing C code for Min and Max objects with many arguments is much faster ([#15617](https://github.com/sympy/sympy/pull/15617) by [@clyring](https://github.com/clyring) and [@MaltNCigars](https://github.com/MaltNCigars))
 
   * MathML Presentation printing of integrals improved. ([#16210](https://github.com/sympy/sympy/pull/16210) by [@oscargus](https://github.com/oscargus))
