@@ -755,6 +755,8 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  - `strlines` added: prints a string into shorter lines in a format that can be copied and used in an equality test ([#16253](https://github.com/sympy/sympy/pull/16253) by [@smichr](https://github.com/smichr))
+
   * Added a function `unchanged` which evaluates if expression is changed or not ([#16189](https://github.com/sympy/sympy/pull/16189) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
   *  `rotations` function added to iterables.py ([#16136](https://github.com/sympy/sympy/pull/16136) by [@divyanshu132](https://github.com/divyanshu132) and [@smichr](https://github.com/smichr))
