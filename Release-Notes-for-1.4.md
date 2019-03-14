@@ -785,6 +785,9 @@ in addition to the automatic listing below.**
 
   * ordinal will convert an int to its ordinal representation, e.g. 12 -> 12th ([#15247](https://github.com/sympy/sympy/pull/15247) by [@smichr](https://github.com/smichr))
 
+* vector
+  * added Laplacian class to represent unevaluated laplacian. ([#16199](https://github.com/sympy/sympy/pull/16199) by [@FrackeR011](https://github.com/FrackeR011))
+
 * other
   - change the added test which was incorrectly numbered as 15266 instead of 15226 ([#16203](https://github.com/sympy/sympy/pull/16203) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
