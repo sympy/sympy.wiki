@@ -213,6 +213,8 @@ in addition to the automatic listing below.**
   * better removal of dummies from expressions involving derivatives ([#15049](https://github.com/sympy/sympy/pull/15049) by [@smichr](https://github.com/smichr))
 
 * functions
+  - Unnecessary evaluations will be trimmed out, if `evaluate=False` is passed to Min, Max. ([#16252](https://github.com/sympy/sympy/pull/16252) by [@sylee957](https://github.com/sylee957))
+
   - differentiation of abs(function) automatically attempts to rewrite in terms of sign ([#16185](https://github.com/sympy/sympy/pull/16185) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   - a second doit will be done automatically if the first changed a Derivative but left Derivatives behind ([#16185](https://github.com/sympy/sympy/pull/16185) by [@RituRajSingh878](https://github.com/RituRajSingh878))
