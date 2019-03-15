@@ -477,6 +477,10 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * `\text` is consistently used instead of `\mathrm` in LaTeX printer to get non-italic text. ([#16056](https://github.com/sympy/sympy/pull/16056) by [@oscargus](https://github.com/oscargus))
+
+  * Added option to select output format for `re` and `im` in LaTeX printer: `gothic_re_im` ([#16056](https://github.com/sympy/sympy/pull/16056) by [@oscargus](https://github.com/oscargus))
+
   * MathML presentation printing of classes in sympy.vector ([#16214](https://github.com/sympy/sympy/pull/16214) by [@oscargus](https://github.com/oscargus))
 
   - Added support for `DenseNDimArray` and `SparseNDimArray` for `mathematica_code` ([#16221](https://github.com/sympy/sympy/pull/16221) by [@sylee957](https://github.com/sylee957))
