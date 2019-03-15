@@ -86,6 +86,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * improve compatibility for unicode strings ([#16096](https://github.com/sympy/sympy/pull/16096) by [@divyanshu132](https://github.com/divyanshu132) and [@smichr](https://github.com/smichr))
+
   * improve of unicode strings by subs in python 2 ([#16205](https://github.com/sympy/sympy/pull/16205) by [@gaetano-guerriero](https://github.com/gaetano-guerriero))
 
   - function: Derivative with `count == wrt` now responds to subs ([#16171](https://github.com/sympy/sympy/pull/16171) by [@RituRajSingh878](https://github.com/RituRajSingh878))
