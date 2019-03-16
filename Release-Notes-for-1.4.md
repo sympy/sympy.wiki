@@ -483,6 +483,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Infinite `Range` objects no longer pretty print as if `oo` were included in the set. ([#16270](https://github.com/sympy/sympy/pull/16270) by [@asmeurer](https://github.com/asmeurer))
+
   * `\text` is consistently used instead of `\mathrm` in LaTeX printer to get non-italic text. ([#16056](https://github.com/sympy/sympy/pull/16056) by [@oscargus](https://github.com/oscargus))
 
   * Added option to select output format for `re` and `im` in LaTeX printer: `gothic_re_im` ([#16056](https://github.com/sympy/sympy/pull/16056) by [@oscargus](https://github.com/oscargus))
