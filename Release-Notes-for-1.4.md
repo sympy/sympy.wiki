@@ -485,6 +485,12 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Added MathML presentation printing for `nan` and `zoo` ([#16274](https://github.com/sympy/sympy/pull/16274) by [@oscargus](https://github.com/oscargus))
+
+  * Added MathML presentation printing for matrix functions (e.g. `Adjoint`) and special matrices (e.g. `Identity`) ([#16274](https://github.com/sympy/sympy/pull/16274) by [@oscargus](https://github.com/oscargus))
+
+  * Added MathML presentation printing for `SingularityFunction` ([#16274](https://github.com/sympy/sympy/pull/16274) by [@oscargus](https://github.com/oscargus))
+
   * Many functions with single character representations added to MathML Presentation printer ([#16099](https://github.com/sympy/sympy/pull/16099) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * Better MathML presentation printing of `Float` ([#16099](https://github.com/sympy/sympy/pull/16099) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
