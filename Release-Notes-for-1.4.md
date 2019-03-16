@@ -485,6 +485,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Added support for printing MatrixElement type objects for MathML presentation printer ([#16271](https://github.com/sympy/sympy/pull/16271) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
+
   * Added MathML presentation printing for `nan` and `zoo` ([#16274](https://github.com/sympy/sympy/pull/16274) by [@oscargus](https://github.com/oscargus))
 
   * Added MathML presentation printing for matrix functions (e.g. `Adjoint`) and special matrices (e.g. `Identity`) ([#16274](https://github.com/sympy/sympy/pull/16274) by [@oscargus](https://github.com/oscargus))
