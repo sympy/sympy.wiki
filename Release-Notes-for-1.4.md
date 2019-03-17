@@ -70,6 +70,8 @@ in addition to the automatic listing below.**
   * Fix wrong result in create_expand_pow_optimization() ([#15338](https://github.com/sympy/sympy/pull/15338) by [@zachetienne](https://github.com/zachetienne))
 
 * combinatorics
+  * fixed the input of FpGroup for trivial case ([#16083](https://github.com/sympy/sympy/pull/16083) by [@fchapoton](https://github.com/fchapoton))
+
   *  elementary and polycyclic groups has been added to perm_groups.py ([#16248](https://github.com/sympy/sympy/pull/16248) by [@divyanshu132](https://github.com/divyanshu132))
 
   * `PermutationGroup.is_normal` did not perform a check if the group that is tested to be a normal subgroup is even a subgroup. ([#15800](https://github.com/sympy/sympy/pull/15800) by [@FabianBall](https://github.com/FabianBall))
