@@ -485,6 +485,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  *  improved pretty printing of PI used for product of series ([#16281](https://github.com/sympy/sympy/pull/16281) by [@AnimeshSinha1309](https://github.com/AnimeshSinha1309))
+
   * Added support for printing MatrixElement type objects for MathML presentation printer ([#16271](https://github.com/sympy/sympy/pull/16271) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
   * Added MathML presentation printing for `nan` and `zoo` ([#16274](https://github.com/sympy/sympy/pull/16274) by [@oscargus](https://github.com/oscargus))
