@@ -489,6 +489,10 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  - Fixed `mathematica_code` mutating the dictionary passed to the argument `userfuncs` ([#16309](https://github.com/sympy/sympy/pull/16309) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `mathematica_code` ignoring list items passed to `userfuncs`. ([#16309](https://github.com/sympy/sympy/pull/16309) by [@sylee957](https://github.com/sylee957))
+
   * Added LaTeX, MathML presentation, and pretty printing of `Laplacian` ([#16293](https://github.com/sympy/sympy/pull/16293) by [@oscargus](https://github.com/oscargus))
 
   * Added LaTeX, MathML presentation, and pretty printing of `bell`, `bernoulli`, `fibonacci`, `lucas`, and `tribonacci` numbers ([#16293](https://github.com/sympy/sympy/pull/16293) by [@oscargus](https://github.com/oscargus))
