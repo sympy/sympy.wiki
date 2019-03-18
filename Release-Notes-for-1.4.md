@@ -489,6 +489,10 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Added LaTeX, MathML presentation, and pretty printing of `Laplacian` ([#16293](https://github.com/sympy/sympy/pull/16293) by [@oscargus](https://github.com/oscargus))
+
+  * Added LaTeX, MathML presentation, and pretty printing of `bell`, `bernoulli`, `fibonacci`, `lucas`, and `tribonacci` numbers ([#16293](https://github.com/sympy/sympy/pull/16293) by [@oscargus](https://github.com/oscargus))
+
   * Added printing methods for elliptic_e, elliptic_f, elliptic_pi, Ei, expint, jacobi, gegenbauer, chebyshevt, chebyshevu, legendre, assoc_legendre, laguerre, assoc_laguerre and hermite type objects for MathML presentation printer ([#16284](https://github.com/sympy/sympy/pull/16284) by [@pragyanmehrotra](https://github.com/pragyanmehrotra) and [@smichr](https://github.com/smichr))
 
   - change numpy matmul function. This fixes things like `lambdify(A, 2*A)` where `A` is a `MatrixSymbol`. ([#15953](https://github.com/sympy/sympy/pull/15953) by [@RituRajSingh878](https://github.com/RituRajSingh878))
