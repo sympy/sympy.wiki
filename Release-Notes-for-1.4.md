@@ -90,6 +90,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  - replace with more than one symbol is exact unless `exact` is explicitly made False ([#16322](https://github.com/sympy/sympy/pull/16322) by [@smichr](https://github.com/smichr))
+
   - arity function added to core.functions ([#16304](https://github.com/sympy/sympy/pull/16304) by [@smichr](https://github.com/smichr))
 
   * improve compatibility for unicode strings ([#16096](https://github.com/sympy/sympy/pull/16096) by [@divyanshu132](https://github.com/divyanshu132) and [@smichr](https://github.com/smichr))
