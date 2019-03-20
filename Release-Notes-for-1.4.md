@@ -464,6 +464,8 @@ in addition to the automatic listing below.**
   - Fixed `xlim` and `ylim` from `plot()` not properly handling sympy's number classes. ([#15265](https://github.com/sympy/sympy/pull/15265) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  - added `fraction` flag in `factor()` ([#16302](https://github.com/sympy/sympy/pull/16302) by [@Yathartha22](https://github.com/Yathartha22))
+
   * handling regression in `factor()` with `deep=True` from `1.3` ([#16277](https://github.com/sympy/sympy/pull/16277) by [@Yathartha22](https://github.com/Yathartha22))
 
   - returning  same equation for Eq(root, Symbol) instead of False. ([#15923](https://github.com/sympy/sympy/pull/15923) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
