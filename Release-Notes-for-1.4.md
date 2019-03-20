@@ -807,6 +807,8 @@ in addition to the automatic listing below.**
   * Remove automatic expansions of tensorial expressions. ([#15250](https://github.com/sympy/sympy/pull/15250) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * make variable names in generated cython code unique ([#16331](https://github.com/sympy/sympy/pull/16331) by [@anpandey](https://github.com/anpandey))
+
   * Test runner no longer forces `__future__` division so that the test behaviour is the same under the runner as when imported normally. ([#15587](https://github.com/sympy/sympy/pull/15587) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - `strlines` added: prints a string into shorter lines in a format that can be copied and used in an equality test ([#16253](https://github.com/sympy/sympy/pull/16253) by [@smichr](https://github.com/smichr))
