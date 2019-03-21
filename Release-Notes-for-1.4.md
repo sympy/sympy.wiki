@@ -317,6 +317,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Uncomment matrix derivative test w.r.t Trace. ([#16372](https://github.com/sympy/sympy/pull/16372) by [@Upabjojr](https://github.com/Upabjojr))
+
   - Added a new function ``rank_decomposition``. ([#16209](https://github.com/sympy/sympy/pull/16209) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
   - Improved speed for `singular_values` for matrices ([#16238](https://github.com/sympy/sympy/pull/16238) by [@sylee957](https://github.com/sylee957))
