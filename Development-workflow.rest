@@ -790,8 +790,20 @@ often have different content)::
     A---B---C---D---a'---b' origin/master
 
 Rebasing is required if you want to edit your commit history (e.g., squash
-commits, edit commit messages, remove unnecessary commits). **In general, if
-you want to rebase you should only rebase before you submit a pull request.**
+commits, edit commit messages, remove unnecessary commits).
+
+**In general, if you want to rebase you should only rebase before you submit a pull request.**
+And this applies more for working as a team, 
+because rebasing breaks the commit log which other people have forked on.
+
+However, this may not apply much if you are not working for the PR in a team. 
+Though, people from the community may fetch and checkout your PR,
+but it would usually be for testing out, or making minor suggestions.
+
+Otherwise, if your commit is too old, or contains many redundant changes, 
+it would be a better practice to rebase and squash before asking for merge,
+because currently, **squash-and-merge** is not enabled in SymPy project.
+
 
 How to merge
 ~~~~~~~~~~~~
@@ -905,6 +917,17 @@ it so that the history is both master and your branch.  This commit contains
 all merge conflict resolution information, which is another advantage over
 rebasing (all merge conflict resolutions when rebasing are "sifted" into the
 commits that caused them, making them invisible).
+
+However, merging is not always a better option for every cases.
+If you want to completely delete redundant changes, 
+rebasing can be the only option because you can only use squash or drop by rebasing. 
+
+And if your project is not being worked on a team, 
+or your commit does not exceed a couple hundred lines, 
+the technical disadvantages of rebasing, as described above, 
+would not matter much. 
+But it can rather have advantage of making the history cleaner.
+
 
 Changing of commit messages
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
