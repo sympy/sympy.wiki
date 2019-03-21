@@ -1,8 +1,8 @@
 ======================
  Development workflow
 ======================
-.. contents::
-..
+
+.. contents:: Table Of Contents
 
 Introduction
 ============
