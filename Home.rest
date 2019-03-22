@@ -103,6 +103,17 @@ Projects / Ideas
 Google Summer of Code
 =====================
 
+GSoC 2019
+---------
+
+For Students:
+
+* [[GSoC 2019 Student Instructions]] -- How to get started with an application.
+* [[GSoC 2019 Ideas]] -- Ideas for Google Summer of Code projects
+* [[GSoC 2019 Application Template]] -- The template for student applications for Google Summer of Code
+* [[GSoC 2019 Current Applications]] -- A list of active proposals. Link your GSoC 2018 Project Proposal here
+
+
 GSoC 2018
 ---------
 
