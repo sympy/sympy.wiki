@@ -25,6 +25,51 @@ TODO: How to properly subclass Basic and Expr (and when to).
 
 ## Antipatterns
 
+### Unpacking singleton args
+
+If a function accepts `*args` don't unpack the args if there is only one and there is any chance that a sequence might make sense as an argument:
+
+**Don't**
+```Python
+def func(*args):
+    if len(args) == 1 and is_sequence(args[0]):
+        args = args[0]
+```
+**Do**
+```Python
+def func(*args):
+    if len(args) == 1 and is_sequence(args[0]):
+        raise ValueError('not expecting sequence as an argument')
+```
+**Reason**
+
+It is sometimes hard to predict when a sequence might make sense as an element in the
+args and there is no way to correct this later without a backwards compatibility break.
+
+Python chooses to do unpacking for `min`, for example
+```python
+>>> min(1, 2)
+1
+>>> min([1, 2])
+1
+```
+But lists can actually be compared
+```python
+>>> args = ([1,3],[2])
+>>> max(*args)
+[2]
+```
+The deviation from "preferably only one" way of handling args will eventually bite you:
+```python
+>>> args = ([1,3],)
+>>> max(*args)  # not the maximum arg, the maximum of the singleton sequence!
+3
+```
+
+**Note**
+
+This is not the same thing as allowing multiple interpretations of arguments as in `range(5)` and `range(1, 5)` where the first argument (in context) might imply that it is the second argument and a default value should be used for the first argument.
+
 ### Wild and match
 
 When using `Wild`, be sure to use the `exclude` keyword to make the pattern
