@@ -413,11 +413,9 @@ Algorithms to think about implementing:
 
 - Computation of various subgroups of infinite finitely presented groups
 - Computation of Galois groups for a given polynomial
-- Deciding if two groups are isomorphic
 - Finding kernels of homomorphisms with infinite domains
-- Using an automaton for word reduction in rewriting systems
 - Polycyclic presentation of groups and related algorithms
-- Quotient groups
+- Quotient groups 
 - Automorphism groups
 
 **Status**
@@ -427,12 +425,14 @@ Previous projects on the topic include:
 - [GSoC 2012 Aleksandar Makelov: Computational Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory)
 - [GSoC 2016 Gaurav Dhingra: Computational Group Theory](https://gxyd.github.io/blogs/Gsoc2016-project/)
 - [GSoC 2017 Valeriia Gladkova: Computational Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory)
+- [GSoC 2018 Ravi Charan: Computational Group Theory](https://ravicharann.github.io/blog//final-report/)
 
-Quite a lot of work has been done on permutation groups, but still some things remain (some of those mentioned in [GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc) are still relevant, e.g. subgroup intersection). Some work is already done on discrete groups. Nonetheless there is still much that can be done both for discrete groups and for Lie groups.
+Quite a lot of work has been done on permutation groups, but still, some things remain (some of those mentioned in [GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc) are still relevant, e.g. subgroup intersection). Some work is already done on discrete groups. Nonetheless, there is still much that can be done both for discrete groups and for Lie groups.
 
-Some major algorithms for finitely presented groups include coset enumeration (there's been work on modified Todd-Coxeter but it wasn't finished: see [this PR](https://github.com/sympy/sympy/pull/11361)), low index subgroup search and Reidemeister-Schreier algorithm for subgroup presentation. Rewriting systems together with the Knuth-Bendix completion algorithm are available but could be made more efficient.
+Some major algorithms for finitely presented groups include coset enumeration (there's been work on modified Todd-Coxeter in the 2018 GSoC project: see [this PR](https://github.com/sympy/sympy/pull/14830)), low index subgroup search and Reidemeister-Schreier algorithm for subgroup presentation. Rewriting systems together with the Knuth-Bendix completion algorithm are available but could be made more efficient.
 
-Additionally, the 2017 project implemented group homomorphisms.
+
+Additionally, the 2017 project implemented group homomorphisms and the 2018 project implemented the computation of the isomorphism between 2 groups, an automaton for word reduction and a few additional algorithms. Find the complete work done during 2018 in the project report in the link below. 
 
 See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory) reports for suggestions on where the work could continue.
 
@@ -441,6 +441,7 @@ See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https:
 **Resources**: *Handbook of Computational Group Theory* by *Derek F. Holt*, *Bettina Eick* and *Eamonn A. O'Brien*
 
 **Prerequisite Knowledge**: Basic knowledge of Abstract Algebra
+
 
 ## Risch algorithm for symbolic integration
 

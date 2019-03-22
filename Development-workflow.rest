@@ -1,8 +1,8 @@
 ======================
  Development workflow
 ======================
-.. contents::
-..
+
+.. contents:: Table Of Contents
 
 Introduction
 ============
@@ -605,7 +605,27 @@ which is part of the SymPy history)::
 
     Previously it took 450 seconds and 4 GB of RAM to compute.
 
+Co-Author
+"""""""""
 
+Occasionally, there can be multiple people working as a team for one PR, 
+or you have applied some suggestions from the community.
+
+Or even you may have got some help from people, 
+not as a code but in some valuable ideas.
+
+For these cases, you may use co-author feature of github. [13]_
+
+Though we don't strictly impose this,
+unless there is any petition about the authorship.
+
+And we can't, because we don't know anything behind your team.
+
+But we may encourage this 
+because it is a better practice to help the community 
+and encourage more people to participate in the open source project, 
+if not a single person who is just a bit better at writing code than peers 
+gets all the credits for some teamwork.
 
 
 Create a patch file or pull request for GitHub
@@ -770,8 +790,20 @@ often have different content)::
     A---B---C---D---a'---b' origin/master
 
 Rebasing is required if you want to edit your commit history (e.g., squash
-commits, edit commit messages, remove unnecessary commits). **In general, if
-you want to rebase you should only rebase before you submit a pull request.**
+commits, edit commit messages, remove unnecessary commits).
+
+**In general, if you want to rebase you should only rebase before you submit a pull request.**
+And this applies more for working as a team, 
+because rebasing breaks the commit log which other people have forked on.
+
+However, this may not apply much if you are not working for the PR in a team. 
+Though, people from the community may fetch and checkout your PR,
+but it would usually be for testing out, or making minor suggestions.
+
+Otherwise, if your commit is too old, or contains many redundant changes, 
+it would be a better practice to rebase and squash before asking for merge,
+because currently, **squash-and-merge** is not enabled in SymPy project.
+
 
 How to merge
 ~~~~~~~~~~~~
@@ -885,6 +917,17 @@ it so that the history is both master and your branch.  This commit contains
 all merge conflict resolution information, which is another advantage over
 rebasing (all merge conflict resolutions when rebasing are "sifted" into the
 commits that caused them, making them invisible).
+
+However, merging is not always a better option for every cases.
+If you want to completely delete redundant changes, 
+rebasing can be the only option because you can only use squash or drop by rebasing. 
+
+And if your project is not being worked on a team, 
+or your commit does not exceed a couple hundred lines, 
+the technical disadvantages of rebasing, as described above, 
+would not matter much. 
+But it can rather have advantage of making the history cleaner.
+
 
 Changing of commit messages
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1076,7 +1119,7 @@ by Sage guide [10]:
 .. [10] http://doc.sagemath.org/html/en/developer/index.html
 .. [11] https://help.github.com/en/articles/set-up-git
 .. [12] https://help.github.com/en/articles/troubleshooting-ssh
-
+.. [13] https://help.github.com/en/articles/creating-a-commit-with-multiple-authors
 
 
 

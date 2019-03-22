@@ -1,5 +1,7 @@
 We track papers that cite or mention SymPy in this Zotero group: https://www.zotero.org/groups/525293/sympy. If you would like access to the group, please email the group owner and request to be added as a member.
 
+If you are writing a paper and want to cite SymPy, please [cite our paper](https://github.com/sympy/sympy#citation).
+
 Below is an incomplete list of papers and presentations that mention SymPy which was created before moving them to Zotero. 
 
 See also [Google Scholar](http://scholar.google.com/scholar?q=sympy&hl=en&btnG=Search&as_sdt=1%2C32&as_sdtp=on).
