@@ -75,7 +75,7 @@ extension](http://pypi.python.org/pypi/numpydoc) is used. Sympy docstring also _
   Not all sections are required, although every docstring should have some examples. Do not use unsupported sections -- use "Examples" as the section even if there is only one example. (TODO: Add support for variant section names). The above is a suggested order for the sections.  Use this if you are not sure what order to put the sections in, but also use your best judgment.
 
   For more details see **[A guide to NumPy/SciPy
-  documentation](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)**. There is also
+  documentation](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard)**. There is also
   a guide to documenting classes and modules on the same page.
 
   * Not all sections start with underlined section header. _Summary_ and _Extended summary_ sections don't use any additional formatting mechanism, while the _Deprecation warning_ section uses just _note_ Sphinx directive,
