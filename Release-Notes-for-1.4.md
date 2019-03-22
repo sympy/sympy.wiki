@@ -700,6 +700,19 @@ in addition to the automatic listing below.**
 
   * implemented expression-based recursive sequence class ([#15184](https://github.com/sympy/sympy/pull/15184) by [@rwbogl](https://github.com/rwbogl))
 
+* sets
+  * `Union` and `Intersection` now work with Python sets as input. ([#16344](https://github.com/sympy/sympy/pull/16344) by [@asmeurer](https://github.com/asmeurer))
+
+  * `Union` and `Intersection` no longer automatically denest arguments. This means to pass a list or generator to `Union`/`Intersection`, you must use `Union(*list_of_sets)`. ([#16344](https://github.com/sympy/sympy/pull/16344) by [@asmeurer](https://github.com/asmeurer))
+
+  * `Union` and `Intersection` now subclass from `LatticeOp`. ([#16344](https://github.com/sympy/sympy/pull/16344) by [@asmeurer](https://github.com/asmeurer))
+
+  * Handle non-set objects in `Eq` with `Interval` or `FiniteSet`. ([#16344](https://github.com/sympy/sympy/pull/16344) by [@asmeurer](https://github.com/asmeurer))
+
+  * fix an infinite recursion issue that could occur taking the intersection of finite sets with symbolic elements. ([#16344](https://github.com/sympy/sympy/pull/16344) by [@asmeurer](https://github.com/asmeurer))
+
+  * `Intersection` no longer returns an object with an unnecessary `UniversalSet` in some cases (for instance, `Intersection(FiniteSet(0, x), FiniteSet(x, y))` now returns `FiniteSet(x, 0)` instead of `Union({x}, Intersection(FiniteSet(0), UniversalSet()))`). ([#16344](https://github.com/sympy/sympy/pull/16344) by [@asmeurer](https://github.com/asmeurer))
+
 * simplify
   * fixed docstring of `logcombine` function of simplify ([#15861](https://github.com/sympy/sympy/pull/15861) by [@jmig5776](https://github.com/jmig5776))
 
