@@ -1371,7 +1371,7 @@ that "x" in sin(x) is in the range [0, 1e-3], then there are much faster
 polynomial approximations that give the same accuracy (the same might be
 possible if the range is say [1.5, 1.7], or any other finite range).
 
-See XX for the expansion of this idea, as this capability is independent of
+See https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#optimize-floating-point-expressions for the expansion of this idea, as this capability is independent of
 LFortran.
 
 # SymEngine Projects
