@@ -90,6 +90,10 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * matrices are now handled in Add/Mul using postprocessors. ([#15948](https://github.com/sympy/sympy/pull/15948) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
+
+  * the experimental `_constructor_postprocessor_mapping` API no longer applies postprocessors from subexpressions. Note that this API is experimental and may change or be removed in a future version of SymPy without deprecation. ([#15948](https://github.com/sympy/sympy/pull/15948) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
+
   - replace with more than one symbol is exact unless `exact` is explicitly made False ([#16322](https://github.com/sympy/sympy/pull/16322) by [@smichr](https://github.com/smichr))
 
   - arity function added to core.functions ([#16304](https://github.com/sympy/sympy/pull/16304) by [@smichr](https://github.com/smichr))
