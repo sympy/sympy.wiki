@@ -30,4 +30,7 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* matrices
+  * additions to derivatives of expressions to handle the derivative of the trace of a matrix. ([#15723](https://github.com/sympy/sympy/pull/15723) by [@Upabjojr](https://github.com/Upabjojr))
+
 ## Authors
