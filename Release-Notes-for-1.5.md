@@ -31,6 +31,8 @@ in addition to the automatic listing below.**
 ## Changes
 
 * matrices
+  * fixing bug when deriving a single vector. ([#16401](https://github.com/sympy/sympy/pull/16401) by [@Upabjojr](https://github.com/Upabjojr))
+
   * fixing bug with derivative in case of scalar multiplying trace. ([#16397](https://github.com/sympy/sympy/pull/16397) by [@Upabjojr](https://github.com/Upabjojr))
 
   * additions to derivatives of expressions to handle the derivative of the trace of a matrix. ([#15723](https://github.com/sympy/sympy/pull/15723) by [@Upabjojr](https://github.com/Upabjojr))
