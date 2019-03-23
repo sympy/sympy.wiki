@@ -124,6 +124,7 @@ doctoc --title " " GSoC-2019-Ideas.md
 
 
 - [High Priority](#high-priority)
+  - [Benchmarks and performance](#benchmarks-and-performance)
   - [Assumptions](#assumptions)
   - [Speed: Improve SymEngine - SymPy Integration](#speed-improve-symengine---sympy-integration)
 - [Mathematics Projects](#mathematics-projects)
@@ -157,7 +158,6 @@ doctoc --title " " GSoC-2019-Ideas.md
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
   - [Code Generation](#code-generation)
   - [Parsing](#parsing)
-  - [Benchmarks and performance](#benchmarks-and-performance)
   - [Improve the plotting module](#improve-the-plotting-module)
 - [User Application Projects](#user-application-projects)
   - [SymPy Live and SymPy Gamma (on Google App Engine)](#sympy-live-and-sympy-gamma-on-google-app-engine)
@@ -177,6 +177,46 @@ doctoc --title " " GSoC-2019-Ideas.md
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # High Priority
+
+## Benchmarks and performance
+
+**Idea**
+
+Speed is important for SymPy. One issue is that it's difficult to tell what is
+too slow, and, more importantly, if a given change makes things faster or
+slower.
+
+SymPy needs more benchmarks. It also needs an automated system to run them.
+That way, when someone adds some code that slows things down in an unexpected
+way, we will know about it.
+
+There are already some benchmarks at
+https://github.com/sympy/sympy_benchmarks, and some others in the main SymPy
+repo. But not all benchmarks are in the sympy_benchmarks repo. Also, the repo
+uses asv, but the results are run and hosted *ad hoc*, as we don't have a
+dedicated machine to run the benchmarks.
+
+This project should do the following:
+
+- Move benchmarks from the sympy repo to the sympy_benchmarks repo.
+- Add new benchmarks as needed.
+- Work with the community to set up a dedicated machine that can constantly
+  run asv to warn about benchmarks. It would also be nice if this could be set
+  up to warn for performance regressions on PRs.
+- Make improvements to SymPy to improve performance issues found
+  throughout the project.
+
+Some prior art:
+
+- ASV (what we are using now)
+- PyPy benchmarks page
+- See https://www.youtube.com/watch?v=d65dCD3VH9Q for some ideas/warnings
+  about setting up benchmarking.
+- See [this
+  discussion](https://groups.google.com/d/msgid/symengine/CADDwiVAaPYO7EXcd3Y5rhydgHPLbKO7HT%2BT%3DSOjAo6suSN3%3DLA%40mail.gmail.com)
+  on the SymEngine mailing list. It probably makes sense for this project to
+  support both SymPy and SymEngine benchmarks, although C++ experience is not
+  a requirement for this project.
 
 ## Assumptions
 
@@ -201,7 +241,7 @@ list of detailed issues can be found at [this
 issue](https://code.google.com/p/sympy/issues/detail?id=3631). You should take
 a look at the work started at https://github.com/sympy/sympy/pull/2508.
 
-[This mailing list post](https://groups.google.com/d/msg/sympy/PHR136kdxc4/eW4pKFcWmzIJ) by Aaron Meurer outlines the status of the project and some ideas of what to do. It is from 2015 but most of what is written there is still true. The main thing that is new is that the new assumptions call the old assumptions (`ask(Q.real(Symbol('x', real=True)))`). See also the prior GSoC projects on assumptions, including [this one](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sudhanshu-Mishra:-Assumptions), which was accepted, but there may be parts of it that were not completed, and https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Tom-Bachmann:-Removing-the-old-assumptions-module, which was not accepted (the student chose to do another project), but contains some good ideas. 
+[This mailing list post](https://groups.google.com/d/msg/sympy/PHR136kdxc4/eW4pKFcWmzIJ) by Aaron Meurer outlines the status of the project and some ideas of what to do. It is from 2015 but most of what is written there is still true. The main thing that is new is that the new assumptions call the old assumptions (`ask(Q.real(Symbol('x', real=True)))`). See also the prior GSoC projects on assumptions, including [this one](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sudhanshu-Mishra:-Assumptions), which was accepted, but there may be parts of it that were not completed, and https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Tom-Bachmann:-Removing-the-old-assumptions-module, which was not accepted (the student chose to do another project), but contains some good ideas.
 
 **Involved Software**
 
@@ -224,7 +264,7 @@ See here for more details:
 
 https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#improve-sympy-integration
 
-Potential mentor - Co-mentor: Shekhar (@Shekharrajak) 
+Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
 # Mathematics Projects
 
@@ -403,7 +443,7 @@ work.
 
 Algebraic and differential equations
 
-Potential mentor - Co-mentor: Shekhar (@Shekharrajak) 
+Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
 
 ## Optimize floating point expressions
@@ -444,7 +484,7 @@ Algorithms to think about implementing:
 - Computation of Galois groups for a given polynomial
 - Finding kernels of homomorphisms with infinite domains
 - Polycyclic presentation of groups and related algorithms
-- Quotient groups 
+- Quotient groups
 - Automorphism groups
 
 **Status**
@@ -461,7 +501,7 @@ Quite a lot of work has been done on permutation groups, but still, some things 
 Some major algorithms for finitely presented groups include coset enumeration (there's been work on modified Todd-Coxeter in the 2018 GSoC project: see [this PR](https://github.com/sympy/sympy/pull/14830)), low index subgroup search and Reidemeister-Schreier algorithm for subgroup presentation. Rewriting systems together with the Knuth-Bendix completion algorithm are available but could be made more efficient.
 
 
-Additionally, the 2017 project implemented group homomorphisms and the 2018 project implemented the computation of the isomorphism between 2 groups, an automaton for word reduction and a few additional algorithms. Find the complete work done during 2018 in the project report in the link below. 
+Additionally, the 2017 project implemented group homomorphisms and the 2018 project implemented the computation of the isomorphism between 2 groups, an automaton for word reduction and a few additional algorithms. Find the complete work done during 2018 in the project report in the link below.
 
 See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/) and [2017](https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Valeriia-Gladkova:-Group-Theory) reports for suggestions on where the work could continue.
 
@@ -647,7 +687,7 @@ Medium
 
 Probability theory
 
-**Potential mentor** - Co-mentor: Shekhar (@Shekharrajak) 
+**Potential mentor** - Co-mentor: Shekhar (@Shekharrajak)
 
 ## Cylindrical algebraic decomposition
 
@@ -1164,46 +1204,6 @@ languages.
 
 **Prerequisite Knowledge**
 
-## Benchmarks and performance
-
-**Idea**
-
-Speed is important for SymPy. One issue is that it's difficult to tell what is
-too slow, and, more importantly, if a given change makes things faster or
-slower.
-
-SymPy needs more benchmarks. It also needs an automated system to run them.
-That way, when someone adds some code that slows things down in an unexpected
-way, we will know about it.
-
-There are already some benchmarks at
-https://github.com/sympy/sympy_benchmarks, and some others in the main SymPy
-repo. But not all benchmarks are in the sympy_benchmarks repo. Also, the repo
-uses asv, but the results are run and hosted *ad hoc*, as we don't have a
-dedicated machine to run the benchmarks.
-
-This project should do the following:
-
-- Move benchmarks from the sympy repo to the sympy_benchmarks repo.
-- Add new benchmarks as needed.
-- Work with the community to set up a dedicated machine that can constantly
-  run asv to warn about benchmarks. It would also be nice if this could be set
-  up to warn for performance regressions on PRs.
-- Make improvements to SymPy to improve performance issues found
-  throughout the project.
-
-Some prior art:
-
-- ASV (what we are using now)
-- PyPy benchmarks page
-- See https://www.youtube.com/watch?v=d65dCD3VH9Q for some ideas/warnings
-  about setting up benchmarking.
-- See [this
-  discussion](https://groups.google.com/d/msgid/symengine/CADDwiVAaPYO7EXcd3Y5rhydgHPLbKO7HT%2BT%3DSOjAo6suSN3%3DLA%40mail.gmail.com)
-  on the SymEngine mailing list. It probably makes sense for this project to
-  support both SymPy and SymEngine benchmarks, although C++ experience is not
-  a requirement for this project.
-
 ## Improve the plotting module
 
 **Idea**
@@ -1315,7 +1315,7 @@ LFortran is currently written in Python. Down the line it will get rewritten int
 
 There are many potential projects regarding Fortran in general and . Please see the two ideas here first for background information:
 
-https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#code-generation  
+https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#code-generation
 https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#parsing
 
 And then read through LFortran's documentation, mainly the [Developer Tutorial](https://docs.lfortran.org/developer_tutorial/) to understand LFortran's AST and ASR.
