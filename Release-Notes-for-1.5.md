@@ -37,6 +37,14 @@ in addition to the automatic listing below.**
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
 * matrices
+  - matrix creation detects singleton lists in matrices so Matrix([1, [2]]) now raises an error ([#16341](https://github.com/sympy/sympy/pull/16341) by [@smichr](https://github.com/smichr))
+
+  - diag matrix shape defaults to square if only rows or cols is given ([#16341](https://github.com/sympy/sympy/pull/16341) by [@smichr](https://github.com/smichr))
+
+  - diag unpacking of lists (conversion of single lists to matrices) can be controlled with keyword `unpack`; dense.diag defaults to True while Matrix.diag (common.diag) defaults to False; `Matrix.diag(*[1, 2, 3]) == Matrix.diag([1, 2, 3], unpack=True)`) ([#16341](https://github.com/sympy/sympy/pull/16341) by [@smichr](https://github.com/smichr))
+
+  - diag accepts variable-length rows if keyword `strict` is set to False ([#16341](https://github.com/sympy/sympy/pull/16341) by [@smichr](https://github.com/smichr))
+
   - SparseMatrix will accept a list of lists with or without size specified ([#16343](https://github.com/sympy/sympy/pull/16343) by [@smichr](https://github.com/smichr))
 
   - SparseMatrix values in the instantiation dictionary can now be matrices (or lists that are interpreted like matrices but do not need to contain row x col elements, i.e. a list of ragged lists is acceptable) ([#16343](https://github.com/sympy/sympy/pull/16343) by [@smichr](https://github.com/smichr))
