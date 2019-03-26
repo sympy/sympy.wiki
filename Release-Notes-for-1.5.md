@@ -36,6 +36,9 @@ in addition to the automatic listing below.**
 * core
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
+* functions
+  * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
+
 * matrices
   - matrix creation detects singleton lists in matrices so Matrix([1, [2]]) now raises an error ([#16341](https://github.com/sympy/sympy/pull/16341) by [@smichr](https://github.com/smichr))
 
