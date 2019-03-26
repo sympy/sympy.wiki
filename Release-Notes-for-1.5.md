@@ -37,6 +37,10 @@ in addition to the automatic listing below.**
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
 * matrices
+  - SparseMatrix will accept a list of lists with or without size specified ([#16343](https://github.com/sympy/sympy/pull/16343) by [@smichr](https://github.com/smichr))
+
+  - SparseMatrix values in the instantiation dictionary can now be matrices (or lists that are interpreted like matrices but do not need to contain row x col elements, i.e. a list of ragged lists is acceptable) ([#16343](https://github.com/sympy/sympy/pull/16343) by [@smichr](https://github.com/smichr))
+
   * fixing bug when deriving a single vector. ([#16401](https://github.com/sympy/sympy/pull/16401) by [@Upabjojr](https://github.com/Upabjojr))
 
   * fixing bug with derivative in case of scalar multiplying trace. ([#16397](https://github.com/sympy/sympy/pull/16397) by [@Upabjojr](https://github.com/Upabjojr))
