@@ -33,6 +33,9 @@ in addition to the automatic listing below.**
 * combinatorics
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
+* core
+  * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
+
 * matrices
   * fixing bug when deriving a single vector. ([#16401](https://github.com/sympy/sympy/pull/16401) by [@Upabjojr](https://github.com/Upabjojr))
 
