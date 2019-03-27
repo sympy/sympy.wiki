@@ -31,6 +31,8 @@ in addition to the automatic listing below.**
 ## Changes
 
 * combinatorics
+  *  Added function for perfect group in perm_groups.py ([#16375](https://github.com/sympy/sympy/pull/16375) by [@divyanshu132](https://github.com/divyanshu132))
+
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
