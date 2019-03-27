@@ -36,6 +36,8 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  * string input to Float with underscores past the decimal and specified precision, e.g. Float('1.234_5', 12), now parsed correctly ([#16437](https://github.com/sympy/sympy/pull/16437) by [@shivanikohlii](https://github.com/shivanikohlii) and [@smichr](https://github.com/smichr))
+
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
 * functions
