@@ -110,6 +110,7 @@ projects below that you would be willing to mentor.
 * Ondřej Čertík - ondrej@certik.us
 * Jashanpreet Singh - jashansingh.4398@gmail.com
 * Amit Kumar - dtu.amit@gmail.com
+* Jason Moore - moorepants@gmail.com
 
 # Table of Contents
 
