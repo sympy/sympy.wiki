@@ -44,6 +44,8 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * matrices
+  * Derivatives of elementwise function applications on matrices are now supported. ([#16442](https://github.com/sympy/sympy/pull/16442) by [@Upabjojr](https://github.com/Upabjojr))
+
   - Matrix.`__mod__` is now defined so `ones(2) % 2 -> ones(2)` ([#16454](https://github.com/sympy/sympy/pull/16454) by [@smichr](https://github.com/smichr))
 
   - method `diagonal` extracts the kth diagonal like `row` and `col` extract the kth row or column. ([#16454](https://github.com/sympy/sympy/pull/16454) by [@smichr](https://github.com/smichr))
