@@ -44,6 +44,10 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * matrices
+  - Matrix.`__mod__` is now defined so `ones(2) % 2 -> ones(2)` ([#16454](https://github.com/sympy/sympy/pull/16454) by [@smichr](https://github.com/smichr))
+
+  - method `diagonal` extracts the kth diagonal like `row` and `col` extract the kth row or column. ([#16454](https://github.com/sympy/sympy/pull/16454) by [@smichr](https://github.com/smichr))
+
   * added support for Hadamard (i.e. elementwise) power of matrices. ([#16443](https://github.com/sympy/sympy/pull/16443) by [@Upabjojr](https://github.com/Upabjojr))
 
   - matrix creation detects singleton lists in matrices so Matrix([1, [2]]) now raises an error ([#16341](https://github.com/sympy/sympy/pull/16341) by [@smichr](https://github.com/smichr))
