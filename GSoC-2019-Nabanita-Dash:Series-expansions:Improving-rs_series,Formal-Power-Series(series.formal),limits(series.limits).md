@@ -3,14 +3,22 @@
 # The Student:
 
 Name: Nabanita Dash 
+
 Email:  dashnabanita@gmail.com
+
 GitHub profile: https://www.github.com/Naba7
+
 Other username : chad7
+
+
 # The Institute:
 
 Institute:International Institute of Information and Technology,Bhubaneswar,India
+
 Department: Computer Science and Engineering
+
 Year: Sophomore
+
 Degree : BTech
 
 # Programming Background
