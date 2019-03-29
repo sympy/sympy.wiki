@@ -2,7 +2,7 @@
 
 # The Student:
 
-Name: Nabanita Dash
+Name: Nabanita Dash 
 Email:  dashnabanita@gmail.com
 GitHub profile: https://www.github.com/Naba7
 Other username : chad7
@@ -13,7 +13,7 @@ Department: Computer Science and Engineering
 Year: Sophomore
 Degree : BTech
 
-## Programming Background
+# Programming Background
 I have been programming since last two years and from last one year in python.Apart from python I am proficient in C,C++,JAVA. For version control I use git and have been using Linux Ubuntu 18.04LTS.Apart from that I have used Gerrit. My favourite editor is _nano_ because of its efficiency and easy to use . I like python dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys.Till now,I have used python decorator which I think is an advanced feature for me. I like that SymPy has set up all its small tasks such as as_numer_denom , as_independent and larger modules such as series,integrate in a ordered fashion. It is so huge that it has covered almost everything. Symbolic integration and series expansion  are my favourite. My favourite feature is SymPy is rational_independent which returns a list of all the rationally independent terms.
 eg.
 ``>>> rational_independent([x**2, sin(x), x*sin(x), x**3], x)``
@@ -60,9 +60,9 @@ https://github.com/Naba7/DeepLearningProjects
 ## My PULL Requests
 I am a contributor of Coala organisation.
 1)SymPy
-#Merged Pull Request
+Merged Pull Request
 Commit: d36395a32b617d788206b2a289c674c824304956
-# Open Pull request
+Open Pull request
 https://github.com/sympy/sympy/pull/16377 
 
 2)Jupyterhub 
@@ -77,11 +77,11 @@ https://github.com/RaRe-Technologies/gensim/pull/2421.patch
 https://github.com/RaRe-Technologies/gensim/pull/2421.diff
 
 5)Yellowbrick
-# Merged Pull-request
+ Merged Pull-request
 https://github.com/Naba7/yellowbrick/pull/1 (commit- da4246d2b22e2c95e2c8ef9c83c09dcecf4e68bf)
-# Open issue
+ Open issue
 https://github.com/DistrictDataLabs/yellowbrick/issues/615
-# Code-base Blog
+ Code-base Blog
 https://twitter.com/explorer_07/status/1095421705034510336 or https://github.com/Naba7/NYPD_Hunchlab
 
 6)Haiku
@@ -109,20 +109,25 @@ Almost all the different series like Fourier,Taylor,Laurent,Stirling,Dirichlet,P
 
  Series when calculated upto a certain degree such as ``n`` gives an approximate but not an accurate solution. The finite series converts into a polynomial such as Sum(1/1-x) = 1 + x + x**2 + x**3 + x**4 + x**5 + ..... + x**n. Calculating the series-expansion turns to calculate the polynomial. SymPy makes efficient use of sparse polynomials for calculating the series-expansions. Manipulating series as multivariate polynomials is faster and more efficient rather than using SymPy ``series`` method which uses Gruntz algorithm or like formal power series which uses rational algorithm or DE.All the functions expand on any given series on some particularly specified ring. The coefficients of the calculated series depend on the ring being used
 >>> R, x, y = ring('x, y', RR)
+
 >>> rs_sin(x*y, x, 5)
+
 -0.166666666666667*x**3*y**3 + x*y
 
 rs_series is a function thats takes an expr and returns its expansion by using ring series functions.Basically,it returns a polynomial over the simplest possible ring and recursively builds the ring.
 
 >>> rs_series(sin(a + b)*cos(a + c)*tan(a**2 + b), a, 2)
+
 cos(b)*cos(c)*tan(b)*a - sin(b)*sin(c)*tan(b)*a + sin(b)*cos(c)*tan(b)
 
 It takes very less time to manipulate and return values.
 
 >>> %timeit ((sin(a) + cos(a))**10).series(a, 0, 5)
+
 1 loops, best of 3: 1.33 s per loop
 
 >>> %timeit rs_series((sin(a) + cos(a))**10, a, 5)
+
 100 loops, best of 3: 4.13 ms per loop
 
 In order to know which ring is used for the given expression,rs_series uses sring and other functions of polys.
