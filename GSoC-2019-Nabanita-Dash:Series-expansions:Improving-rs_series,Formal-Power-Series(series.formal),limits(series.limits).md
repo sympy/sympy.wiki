@@ -135,7 +135,7 @@ In mathematics, a series expansion is a method for calculating a function that c
 Series in SymPy include only Fourier Series and Formal Power Series.They have a clear-cut structure and functions that accomplises small tasks as well as their transforms.The issues with labels ``series`` expects to resolves all the problems and shortcomings of present series module.
 I am working on those issues as well as checking into XFAIL tests.
 
-1)Improve rs_series
+## 1)Improve rs_series
 
 Almost all the different series like Fourier,Taylor,Laurent,Stirling,Dirichlet,Puiseux,etc expand upto infinity in the domain of the function.Since,it is not possible to calculate the series upto infinity,we calculate it upto a certain point defined in its domain. So,we approximate it to be as for example:
  
@@ -171,7 +171,7 @@ rs_series is not so developed,so I want to develop and create some functions tha
 a)Since rs_csc , rs_sec , rs_negative_exp, rs_acos, rs_asec, rs_acsc, rs_acot, rs_asinh, rs_acosh,rs_factorial,rs_mod,rs_fourier,rs_fourier_transform,rs_laplace,rs_laplace_transform,rs_gradient,rs_divergence,rs_curl,rs_maclaurian,rs_taylor,rs_dirichlet,rs_stirling are not yet implemented in rs_series,I want to implement them.
 b)I want to add more methods to ring_series so that its implementation is more smooth,fast and efficient.
 
-2)Improve Formal Power Series
+## 2)Improve Formal Power Series
 
 WHY?
 
@@ -281,10 +281,7 @@ _k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables
 
 So,I checked the error is in formal.py as well as in solveset.
 
-
-
-
-3)Improving Limits
+## 3)Improving Limits
 
 I think of adding special functions for calculating limits at oo. 
 
@@ -300,7 +297,7 @@ f = Integral(2 * x, x)
 
 l = Limit(f, x, oo)
 
-# limit() breaks on the contained Integral.
+limit() breaks on the contained Integral.
 
 assert l.doit(deep=False) == l
 
