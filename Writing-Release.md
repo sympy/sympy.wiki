@@ -1,1 +1,0 @@
-Added function to calculate force acting on the rigid body
