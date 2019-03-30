@@ -870,9 +870,7 @@ in addition to the automatic listing below.**
   * added Laplacian class to represent unevaluated laplacian. ([#16199](https://github.com/sympy/sympy/pull/16199) by [@FrackeR011](https://github.com/FrackeR011))
 
 * other
-  - change the added test which was incorrectly numbered as 15266 instead of 15226 ([#16203](https://github.com/sympy/sympy/pull/16203) by [@RituRajSingh878](https://github.com/RituRajSingh878))
-
-
+  * The [release files on GitHub](https://github.com/sympy/sympy/releases/tag/sympy-1.4) now use SHA 256 hashes instead of MD5 hashes. ([#16388](https://github.com/sympy/sympy/pull/16388) by [@asmeurer](https://github.com/asmeurer))
 
   * Use the cdnjs.cloudflare.com CDN for Mathjax in the online documentation ([#15955](https://github.com/sympy/sympy/pull/15955) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
