@@ -239,7 +239,7 @@ Numerous related tasks are mentioned in the "Ideas" section.
 
 There has been a significant amount of merged and unmerged work on this topic. A
 list of detailed issues can be found at [this
-issue](https://code.google.com/p/sympy/issues/detail?id=3631). You should take
+issue](https://github.com/sympy/sympy/issues/6730). You should take
 a look at the work started at https://github.com/sympy/sympy/pull/2508.
 
 [This mailing list post](https://groups.google.com/d/msg/sympy/PHR136kdxc4/eW4pKFcWmzIJ) by Aaron Meurer outlines the status of the project and some ideas of what to do. It is from 2015 but most of what is written there is still true. The main thing that is new is that the new assumptions call the old assumptions (`ask(Q.real(Symbol('x', real=True)))`). See also the prior GSoC projects on assumptions, including [this one](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sudhanshu-Mishra:-Assumptions), which was accepted, but there may be parts of it that were not completed, and https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Tom-Bachmann:-Removing-the-old-assumptions-module, which was not accepted (the student chose to do another project), but contains some good ideas.
