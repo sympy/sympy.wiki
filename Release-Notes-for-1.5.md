@@ -84,4 +84,7 @@ in addition to the automatic listing below.**
 * stats
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
+* other
+  * Python 3.4 support has been removed. See https://github.com/sympy/sympy/wiki/Python-version-support-policy. ([#16492](https://github.com/sympy/sympy/pull/16492) by [@asmeurer](https://github.com/asmeurer))
+
 ## Authors
