@@ -118,7 +118,7 @@ guidelines should be followed:
    SymPy releases tend to contain hundreds of merged pull requests, so keeping
    the entries short makes the release notes file manageable.
 
-   Even so, **release notes entries should be complete sentences.**
+   Even so, **release notes entries should be complete sentences**, which start with a capital letter and end with a period.
 
 3. **Do not include the pull request number or author names.** The [SymPy
    Bot](https://github.com/sympy/sympy-bot) will add these to the entry
