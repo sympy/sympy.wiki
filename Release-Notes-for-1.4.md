@@ -793,6 +793,10 @@ in addition to the automatic listing below.**
   * as a convenience, `linear_eq_to_matrix` now accepts a single Expr as its first argument. ([#15212](https://github.com/sympy/sympy/pull/15212) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * stats
+  * PDF of Gumbel distribution corrected. ([#16529](https://github.com/sympy/sympy/pull/16529) by [@czgdp1807](https://github.com/czgdp1807))
+
+  * CDF of Gumbel distribution added. ([#16529](https://github.com/sympy/sympy/pull/16529) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Improved parameter handling by univariate continuous distributions ([#16159](https://github.com/sympy/sympy/pull/16159) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
   * Corrected documentation for Cauchy distribution ([#16159](https://github.com/sympy/sympy/pull/16159) by [@supreet11agrawal](https://github.com/supreet11agrawal))
