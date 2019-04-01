@@ -1,16 +1,16 @@
 ====================
-SymPy vs. Sage
+SymPy vs. SageMath
 ====================
 
-|SymPy| vs. |Sage|
+|SymPy| vs. |SageMath|
 
 .. |SymPy| image:: SymPy.png
-.. |Sage| image:: Sage.png
+.. |SageMath| image:: Sage.png
 
-SymPy_ and Sage_ are *Computer algebra systems*.
+SymPy_ and SageMath_ are *Computer algebra systems*.
 
 .. _SymPy: http://sympy.org/
-.. _Sage: http://www.sagemath.org/
+.. _SageMath: http://www.sagemath.org/
 
 **Computer Algebra System**
     A software program that facilitates symbolic mathematics.
@@ -20,7 +20,7 @@ SymPy_ and Sage_ are *Computer algebra systems*.
 SymPy
 +++++++
 
-**Sympy** is a Python library for symbolic computation that aims to become a full-featured computer algebra system and to keep the code simple to promote extensibility and comprehensibility.
+**SymPy** is a Python library for symbolic computation that aims to become a full-featured computer algebra system and to keep the code simple to promote extensibility and comprehensibility.
 
 SymPy was started by Ondřej Čertík in 2005 and he wrote some code in 2006 as well. In 11 March 2007, SymPy was realeased to the public.
 The latest stable release of SymPy as of time of writing is 1.1.1. There are more than 630 contributors to SymPy.
@@ -45,10 +45,10 @@ SymPy is available online at `SymPy Live`_. The site was developed specifically 
 \- \-: slow, needs better documentation.
 
 ++++++
-Sage
+SageMath
 ++++++
 
-**Sage** (previously **SAGE**) is a mathematical software with features covering many aspects of mathematics, including algebra, number theory and calculus.
+**SageMath** (nickname **Sage**) is a mathematical software with features covering many aspects of mathematics, including algebra, number theory and calculus.
 
 Sage was created by William A. Stein and the development began in 2005. The first public release was in the same year (24 February 2005).
 The latest stable release of Sage is Sage 6.2 (6 May 2014). There are more than 150 contributors to Sage.
