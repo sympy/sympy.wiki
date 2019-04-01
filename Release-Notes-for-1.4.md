@@ -516,6 +516,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Units are printed in a slightly better format in the LaTeX printer ([#16514](https://github.com/sympy/sympy/pull/16514) by [@oscargus](https://github.com/oscargus))
+
   * srepr now correctly prints subclasses of `Add` and `Mul`. ([#15121](https://github.com/sympy/sympy/pull/15121) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
 
   * Fixed `mathematica_code` mutating the dictionary passed to the argument `userfuncs` ([#16309](https://github.com/sympy/sympy/pull/16309) by [@sylee957](https://github.com/sylee957))
