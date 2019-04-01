@@ -224,18 +224,19 @@ class rs_laurent(LaurentSeries):
             return self * other**(-1)
 
 For rs_fourier,we can use ::
-def __fourier_cos__(func,limits,n):
-    from sympy.integrals import integrate
-    x,L=limits[0],limits[2]-limits[1]
-    cos_term = 2 * cos(2*n*pi*x/L)* rs_integrate(func * cos(2*n*pi*x/L,limits))/L
-    a0 = cos_term.subs(n,S.Zero)/2
-    return a0,cos_term
 
-def __fourier_sin__(func,limits,n):
+    def __fourier_cos__(func,limits,n):
+        from sympy.integrals import integrate
+        x,L=limits[0],limits[2]-limits[1]
+        cos_term = 2 * cos(2*n*pi*x/L)* rs_integrate(func * cos(2*n*pi*x/L,limits))/L
+        a0 = cos_term.subs(n,S.Zero)/2
+        return a0,cos_term
+
+    def __fourier_sin__(func,limits,n):
 	from sympy.integrals import integrate
-    x,L=limits[0],limits[2]-limits[1]
-    sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits))/L
-    return sin_term	
+        x,L=limits[0],limits[2]-limits[1]
+        sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits))/L
+        return sin_term	
 
 to make the implementation much faster.
 a)Since rs_csc , rs_sec , rs_negative_exp, rs_acos, rs_asec, rs_acsc, rs_acot, rs_asinh, rs_acosh,rs_factorial,rs_mod,rs_gradient,rs_divergence,rs_curl are not yet implemented in rs_series,I want to implement them.
