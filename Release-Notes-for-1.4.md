@@ -97,6 +97,8 @@ in addition to the automatic listing below.**
   * Sum.dummy_eq added to allow comparisons of Sums that have a dummy symbol in them ([#15239](https://github.com/sympy/sympy/pull/15239) by [@smichr](https://github.com/smichr))
 
 * core
+  * `count_ops` no longer handles objects with strings in their `.args` (all elements of `.args` for SymPy objects should be `Basic` subclasses). ([#15121](https://github.com/sympy/sympy/pull/15121) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
+
   * matrices are now handled in Add/Mul using postprocessors. ([#15948](https://github.com/sympy/sympy/pull/15948) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
 
   * the experimental `_constructor_postprocessor_mapping` API no longer applies postprocessors from subexpressions. Note that this API is experimental and may change or be removed in a future version of SymPy without deprecation. ([#15948](https://github.com/sympy/sympy/pull/15948) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
@@ -328,6 +330,8 @@ in addition to the automatic listing below.**
   * boolmap differentiations between Xor(x, y) and ~Xor(x, y) ([#15225](https://github.com/sympy/sympy/pull/15225) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * `MatrixSymbol.args[0]` is now a `Symbol` instead of a string. `MatrixSymbol.name` is still a string. ([#15121](https://github.com/sympy/sympy/pull/15121) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
+
   * fixing some common bugs with derivatives of matrix expressions. ([#16408](https://github.com/sympy/sympy/pull/16408) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Uncomment matrix derivative test w.r.t Trace. ([#16372](https://github.com/sympy/sympy/pull/16372) by [@Upabjojr](https://github.com/Upabjojr))
@@ -512,6 +516,8 @@ in addition to the automatic listing below.**
   * replace method will not raise an error when trying to replace a generator that is not present ([#15246](https://github.com/sympy/sympy/pull/15246) by [@smichr](https://github.com/smichr))
 
 * printing
+  * srepr now correctly prints subclasses of `Add` and `Mul`. ([#15121](https://github.com/sympy/sympy/pull/15121) by [@asmeurer](https://github.com/asmeurer) and [@smichr](https://github.com/smichr))
+
   * Fixed `mathematica_code` mutating the dictionary passed to the argument `userfuncs` ([#16309](https://github.com/sympy/sympy/pull/16309) by [@sylee957](https://github.com/sylee957))
 
   * Fixed `mathematica_code` ignoring list items passed to `userfuncs`. ([#16309](https://github.com/sympy/sympy/pull/16309) by [@sylee957](https://github.com/sylee957))
