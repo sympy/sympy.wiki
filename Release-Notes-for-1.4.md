@@ -287,6 +287,8 @@ in addition to the automatic listing below.**
   * fixed minor bug ([#15820](https://github.com/sympy/sympy/pull/15820) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * Fix connector to new version of MatchPy. ([#16356](https://github.com/sympy/sympy/pull/16356) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
+
   * Fix AssertionError in heurisch.py ([#16021](https://github.com/sympy/sympy/pull/16021) by [@FrackeR011](https://github.com/FrackeR011))
 
   * Added functionality to pass both Polygon type object and a list to point_sort in intpoly.py ([#15846](https://github.com/sympy/sympy/pull/15846) by [@sharma-kunal](https://github.com/sharma-kunal) and [@smichr](https://github.com/smichr))
