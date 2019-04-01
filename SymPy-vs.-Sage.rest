@@ -71,7 +71,7 @@ However, Sage is not pure Python, since it makes use of many external packages w
 \- \-: very large, not a library, complicated design.
 
 ++++++++++++++++++++
-Sympy (!)= Sage
+Sympy (!)= SageMath
 ++++++++++++++++++++
 
 Both *SymPy* and *Sage* are cost free open source CASes written entirely in Python (although Sage contains Cython code as well), the first one being released under a modified BSD license and the latter under a GNU GPL license.
@@ -89,7 +89,7 @@ Operating System Support
 +---------+---------+----------+-------+-----+---------+-------------------------------------+
 |  SymPy  |   Yes   |    Yes   |  Yes  | Yes |   Yes   |  Any system that supports Python    |
 +---------+---------+----------+-------+-----+---------+-------------------------------------+
-|  Sage   |   Yes   |    Yes   |  Yes  | No  |   Yes   |                                     |
+|SageMath |   Yes   |    Yes   |  Yes  | No  |   Yes   |                                     |
 +---------+---------+----------+-------+-----+---------+-------------------------------------+
 
 ------------------------
@@ -111,7 +111,7 @@ Functionality
 +----------+----------+------------+-------------+---------------------+-----------+--------------+-----------------------+------------------------+
 |  SymPy   |    No    |    Yes     |    Yes      |        Yes          |   Yes     |     Yes      |          Yes          |           Yes          |
 +----------+----------+------------+-------------+---------------------+-----------+--------------+-----------------------+------------------------+
-|  Sage    |    Yes   |    Yes     |    Yes      |        Yes          |   Yes     |     Yes      |          No           |           Yes          |
+| SageMath |    Yes   |    Yes     |    Yes      |        Yes          |   Yes     |     Yes      |          No           |           Yes          |
 +----------+----------+------------+-------------+---------------------+-----------+--------------+-----------------------+------------------------+
 
 +----------+-----------------------+---------+---------+--------------+----------+---------+
@@ -121,7 +121,7 @@ Functionality
 +----------+-----------------------+---------+---------+--------------+----------+---------+
 |  SymPy   |          Yes          |   No    |   Yes   |     No       |   Yes    |   Yes   |
 +----------+-----------------------+---------+---------+--------------+----------+---------+
-|  Sage    |          Yes          |   Yes   |   Yes   |     Yes      |   Yes    |   Yes   |
+| SageMath |          Yes          |   Yes   |   Yes   |     Yes      |   Yes    |   Yes   |
 +----------+-----------------------+---------+---------+--------------+----------+---------+
 
 \* It is recommended that people use NetworkX_ for Graph Theory.
