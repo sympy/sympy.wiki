@@ -1,10 +1,10 @@
 ### Title : 
 
-## <b><u>SymPy: Improving Assumptions</u></b>
+## SymPy: Improving Assumptions
 
 ------
 
-## <u>Table of contents</u>
+## Table of contents
 
 - [Basic information](#basic-information)
 - [Background and programming experience](#background-and-programming-experience)
@@ -14,8 +14,6 @@
 - [Timeline](#timeline)
 - [Notes](#notes)
 - [References](#references)
-
-------
 
 ------
 
