@@ -1,10 +1,10 @@
 ### Title : 
 
-## SymPy: Improving Assumptions
+### SymPy: Improving Assumptions
 
 ------
 
-## Table of contents
+### Table of contents
 
 - [Basic information](#basic-information)
 - [Background and programming experience](#background-and-programming-experience)
@@ -17,7 +17,7 @@
 
 ------
 
-## Basic Information
+### Basic Information
 
 - **Name :** Shubham Kumar Jha
 - **Email Id :** skjha832@gmail.com
