@@ -168,7 +168,77 @@ It takes very less time to manipulate and return values.
 In order to know which ring is used for the given expression,rs_series uses sring and other functions of polys.
 
 rs_series is not so developed,so I want to develop and create some functions that it can be completely replaced by series in SymPy. 
-a)Since rs_csc , rs_sec , rs_negative_exp, rs_acos, rs_asec, rs_acsc, rs_acot, rs_asinh, rs_acosh,rs_factorial,rs_mod,rs_fourier,rs_fourier_transform,rs_laplace,rs_laplace_transform,rs_gradient,rs_divergence,rs_curl,rs_maclaurian,rs_taylor,rs_dirichlet,rs_stirling are not yet implemented in rs_series,I want to implement them.
+
+Since Taylor Series has already been well defined as in rs_series.I plan to implement rs_laurent,rs_fourier,rs_fourier_transform,rs_maclaurian.
+
+Below,I have tried a non-working example of LaurentSeries as rs_laurent. fuck::
+class LaurentSeries(obj):
+	def __init__(cls, data):
+		pass
+class rs_laurent(LaurentSeries):
+	def __init__(self,data):
+		x = (data.atoms(Symbol)).pop() #  whole series by the lowest negative exponent.
+        lead = data.extract_leading_order(x)
+        if lead < 0:
+            self.ring, self.series = sring(data * (x**(-lead)), domain=QQ)
+        elif isinstance(data, PolyElement):
+            self.series = data
+            self.ring = data.ring
+        else:
+             self.ring, self.series = sring(data, domain=QQ)
+
+
+	def __check_analytic__(self):
+		if self.is_analytic:
+			return analytic_points
+		else:
+			return False
+	def __sum__(self,analytic_points):
+	    while i < analytic_points:
+	        PolyRing(self,data)
+	    while i > analytic_points && i < analytic_points:
+		PolyRing(self,data)
+	    while i > analytic_points:
+		PolyRing(self,data)
+        def __analytic_points__(self,data):
+    	    return analytic_points
+        def __constant_integrate__(An):
+    	    An= 0.5*pi*i * rs_integrate(self/(expr)**(n+1),x)
+            return An
+        def __add__(self,other):
+    	    return rs_laurent(self.series + other.series)
+        def __mul__(self, other):
+    	    if(self.ring.ngens == 1 and other.ring.ngens ==1):
+    		x = ((self.ring).gens)[0]
+    		prec = min((self.series).degree(), (other.series).degree()) + 1
+            return rs_laurent(rs_mul(self.series, other.series, x, prec))
+        def __pow__(self, n):
+            if(self.ring.ngens == 1):
+                x = ((self.ring).gens)[0]
+                prec = (self.series).degree() + 1
+            return rs_laurent(rs_pow(self.series, n, x, prec))
+
+        def __div__(self, other):
+            if(self.ring.ngens == 1 and other.ring.ngens == 1):
+                x = ((self.ring).gens)[0]
+            return self * other**(-1)
+
+For rs_fourier,we can use ::
+def __fourier_cos__(func,limits,n):
+    from sympy.integrals import integrate
+    x,L=limits[0],limits[2]-limits[1]
+    cos_term = 2 * cos(2*n*pi*x/L)* rs_integrate(func * cos(2*n*pi*x/L,limits))/L
+    a0 = cos_term.subs(n,S.Zero)/2
+    return a0,cos_term
+
+def __fourier_sin__(func,limits,n):
+	from sympy.integrals import integrate
+    x,L=limits[0],limits[2]-limits[1]
+    sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits))/L
+    return sin_term	
+
+to make the implementation much faster.
+a)Since rs_csc , rs_sec , rs_negative_exp, rs_acos, rs_asec, rs_acsc, rs_acot, rs_asinh, rs_acosh,rs_factorial,rs_mod,rs_gradient,rs_divergence,rs_curl are not yet implemented in rs_series,I want to implement them.
 b)I want to add more methods to ring_series so that its implementation is more smooth,fast and efficient.
 
 ## 2)Improve Formal Power Series
