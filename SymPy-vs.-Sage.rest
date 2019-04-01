@@ -51,7 +51,7 @@ SageMath
 **SageMath** (nickname **Sage**) is a mathematical software with features covering many aspects of mathematics, including algebra, number theory and calculus.
 
 Sage was created by William A. Stein and the development began in 2005. The first public release was in the same year (24 February 2005).
-The latest stable release of Sage is Sage 6.2 (6 May 2014). There are more than 150 contributors to Sage.
+The latest stable release of Sage is Sage 8.7 (23 March 2019). There are more than 150 contributors to Sage.
 
 Sage can be used in several ways:
 
@@ -76,8 +76,7 @@ Sympy (!)= SageMath
 
 Both *SymPy* and *Sage* are cost free open source CASes written entirely in Python (although Sage contains Cython code as well), the first one being released under a modified BSD license and the latter under a GNU GPL license.
 
-One of the differences between SymPy and Sage is the fact that Sage comes with a GUI - the Notebook graphical interface. This Notebook is useful because it allows you to write and run code, display 2d and 3d plots and organize and share your work. The Notebook is run by typing *notebook()* after you cd into the Sage directory and run *./sage*.
-The *notebook()* command starts the Sage notebook and opens your default browser to view it.
+One of the differences between SymPy and Sage is the fact that Sage comes with a GUI - the Jupyter Notebook. This Notebook is useful because it allows you to write and run code, display 2d and 3d plots and organize and share your work. The Notebook is run by typing *./sage -n jupyter* after you cd into the Sage directory.
 However, SymPy can use plotting as well, by installing Pyglet or matplotlib.
 
 ------------------------
