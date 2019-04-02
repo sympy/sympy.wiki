@@ -43,6 +43,9 @@ in addition to the automatic listing below.**
 * functions
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
+* integrals
+  * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
+
 * matrices
   - Added a keyword `rankcheck` for orthogonalize. ([#16456](https://github.com/sympy/sympy/pull/16456) by [@sylee957](https://github.com/sylee957))
 
