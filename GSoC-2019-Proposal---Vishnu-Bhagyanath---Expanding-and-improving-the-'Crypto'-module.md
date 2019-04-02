@@ -42,7 +42,7 @@ My projects so far have mainly been related to Machine Learning, which can be fo
  
 **Experience with Python** : 
 
-Most of the projects done above have been implemented using Python, Keras and Tensorflow. I use Python in solving most of my competitive programming problems unless time constraints must be met, in which case, C++ and the optimisations available generally does a better job.
+Most of the projects done above have been implemented using Python, Keras and Tensorflow. I use Python in solving most of my competitive programming problems unless time constraints must be met.
 
 My favorite feature in Python which other programming languages lack is the fact that the inbuilt implementation of dictionaries are very easy to use. Implementing an unordered_map in C++ can be time consuming and become complex when mapping from vectors to vectors or non-standard data types of the likes. This allows for easier memoization as and when needed.
 
