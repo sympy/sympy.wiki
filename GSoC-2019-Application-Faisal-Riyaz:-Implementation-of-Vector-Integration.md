@@ -11,12 +11,23 @@
 ### Personal Background
 I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.I am interested in computer science and math. I like watching MIT OCW videos.
 ### Programming Background
-I started programming about 5 years ago when i was introduced to C++ in high school. I have been programming in python since last year. I do
+I started programming about 5 years ago when i was introduced to C++ in high school. 
 I code on Ubuntu 16.04 and use gedit as my text editor. I use gedit because it is simple and fast. 
+
+I have been programming in python since last year. Python help me focus more on the algorithms than its implementation.  
+
+Sympy has many wonderful features. My favourite feature in Sympy is its ability to solve indefinte integrals. Some integrals are very difficult to solve manually but can be easily solved using Sympy.
+For example:
+```
+>>> Integrate(log(sin(x)*x**2, x) 
+
+```
 I am fairly comfortable with Git and GitHub, having used these over the past months for contributing to SymPy.
 I am familiar with SymPy's workflow and have set my development environment.
 ## Contributions 
-I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. Here is the list of all my [contributions](https://github.com/pulls?q=is%3Apr+author%3AFrackeR011+archived%3Afalse+user%3Asympy+sort%3Acreated-asc) so far in chronological order:
+I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. SymPy is the first project I contributed to and the experience was incredible.
+
+ Here is the list of all my [contributions](https://github.com/pulls?q=is%3Apr+author%3AFrackeR011+archived%3Afalse+user%3Asympy+sort%3Acreated-asc) so far in chronological order:
 * (**Merged**) `matrices: Improved speed of solve()` [#15341](https://github.com/sympy/sympy/pull/15341) 
 * (**Merged**) `trigsimp: changes order of TRmorrie and TR10i in trigsimp.py` [#15346](https://github.com/sympy/sympy/pull/15346)
 * (**Open**) `py-dy license added` [#15372](https://github.com/sympy/sympy/pull/15372)
