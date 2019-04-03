@@ -42,5 +42,10 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 * (**Merged**) `Disallow circles with imaginary radius.` [16158](https://github.com/sympy/sympy/pull/16158)
 * (**Merged**) `Added class to represent unevaluated laplacian.` [#16158](https://github.com/sympy/sympy/pull/16199)
 ## The Project
+### Overview
+### Motivation
+### The Plan
 ## Proposed Timeline
+### Post GSoC
+### Time commitment
 ## References
