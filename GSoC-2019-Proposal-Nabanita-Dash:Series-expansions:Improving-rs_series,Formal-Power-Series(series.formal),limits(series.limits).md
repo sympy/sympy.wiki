@@ -171,7 +171,8 @@ rs_series is not so developed,so I want to develop and create some functions tha
 
 Since Taylor Series has already been well defined as in rs_series.I plan to implement rs_laurent,rs_fourier,rs_fourier_transform,rs_maclaurian.
 
-Below,I have tried a non-working example of LaurentSeries as rs_laurent. fuck::
+Below,I have tried a non-working example of LaurentSeries as rs_laurent
+```
 class LaurentSeries(obj):
 	def __init__(cls, data):
 		pass
@@ -222,25 +223,34 @@ class rs_laurent(LaurentSeries):
             if(self.ring.ngens == 1 and other.ring.ngens == 1):
                 x = ((self.ring).gens)[0]
             return self * other**(-1)
-
-For rs_fourier,we can use ::
+```
+For rs_fourier,we can use
+```
 
     def __fourier_cos__(func,limits,n):
-        from sympy.integrals import integrate
         x,L=limits[0],limits[2]-limits[1]
-        cos_term = 2 * cos(2*n*pi*x/L)* rs_integrate(func * cos(2*n*pi*x/L,limits))/L
+        cos_term = 2 * cos(2*n*pi*x/L)* rs_integrate(func * cos(2*n*pi*x/L,limits),n)/L
         a0 = cos_term.subs(n,S.Zero)/2
         return a0,cos_term
 
     def __fourier_sin__(func,limits,n):
-	from sympy.integrals import integrate
-        x,L=limits[0],limits[2]-limits[1]
-        sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits))/L
+	x,L=limits[0],limits[2]-limits[1]
+        sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits),n)/L
         return sin_term	
+```
+b)I think the present ring_series needs to be improved by adding more functions to it.I think the present functions in it are okay.I want to implement new ring_series functions for making it easier to handle. Like there isn't any ring series for rs_csc for cosecx series or for secx series. I want to add it to ring_series to make the implementation of other functions using these will be smooth and efficient.
 
-to make the implementation much faster.
-a)Since rs_csc , rs_sec , rs_negative_exp, rs_acos, rs_asec, rs_acsc, rs_acot, rs_asinh, rs_acosh,rs_factorial,rs_mod,rs_gradient,rs_divergence,rs_curl are not yet implemented in rs_series,I want to implement them.
-b)I want to add more methods to ring_series so that its implementation is more smooth,fast and efficient.
+``csc x = x**(-1) + x/6 + 7*x**3/360 + 31*x**5/15120 + ...  , for 0<|x|<pi``
+
+``sec x = 1 + x**2/2 + 5*x**4/24 + 61*x**6/720 + ...  , for |x|<pi/2``
+
+In ring_series there is already rs_exp. Negative exponential index is required to most of the times for calculating any series. It can be calculated as `` rs_negative_exp = rs_cos*2 - rs_exp``.
+
+I plan to implement inverse trigonometric functions as ``rs_acos``, ``rs_asec``, ``rs_acsc``, ``rs_acot``, ``rs_asinh``, ``rs_acosh``.
+
+I have submitted a patch for rs_acos as in #16525. I will add more features to it.I want to discuss about this with my mentor.
+
+c)I plan to add imaginary number series to rs_series but I have no proper plans for it.I want to discuss with mentors on this. 
 
 ## 2)Improve Formal Power Series
 
@@ -249,11 +259,11 @@ WHY?
 1)The limits applied to check fps and calculate logarithmic singularity needs improvement as it creates XFAIL tests.I want to create an API that accepts the singularities points and revise it to give positive results
 
 
->>>f = asech(x) 
+``>>>f = asech(x)`` 
  
->>>fps(f, x)
+``>>>fps(f, x)``
  
-log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)
+``log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)``
 
  A logarithmic singularity is a singularity of an analytic function whose main z-dependent term is of order O(lnz). An example is the singularity of the Bessel function of the second kind
 Y_0(z)∼(2gamma)/pi+2/piln(1/2z)+... at z=0
@@ -356,11 +366,39 @@ So,I checked the error is in formal.py as well as in solveset.
 
 I think of adding special functions for calculating limits at oo. 
 
-https://github.com/sympy/sympy/issues/14590 according to no special functions have been used in limits code.
+According to,
+https://github.com/sympy/sympy/issues/14590 no special functions have been used in limits code::
 
 def test_exponential2():
     n = Symbol('n')
     assert limit((1 + x/(n + sin(n)))**n, n, oo) == exp(x)
+
+
+``4) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
+`` can it be implemented?``
+``8) limit(n/(n!)**(1/n),n,oo) = exp``
+``Wrong Result is printed as 0``
+``22) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
+``Wrong Result is printed as 0``
+``23) limit(N**x,x,oo) = 1*sign(1/(N-1))``
+``NotImplementedError``
+``24) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
+``NotImplementedError``
+``25) limit(x**(1/N),x,oo) = oo, for N>0``
+``NotImplementedError``
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 I plan of adding Integral bounds as of Diff in doit function of limits as t will clear 
 
