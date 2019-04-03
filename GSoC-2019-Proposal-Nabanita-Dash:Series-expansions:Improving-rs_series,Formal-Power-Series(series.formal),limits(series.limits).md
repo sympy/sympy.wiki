@@ -367,50 +367,30 @@ So,I checked the error is in formal.py as well as in solveset.
 I think of adding special functions for calculating limits at oo. 
 
 According to,
-https://github.com/sympy/sympy/issues/14590 no special functions have been used in limits code::
-
+https://github.com/sympy/sympy/issues/14590 some special functions have been used in limits code
+```
 def test_exponential2():
     n = Symbol('n')
     assert limit((1 + x/(n + sin(n)))**n, n, oo) == exp(x)
+```
+gives ``Limit((x/(n + sin(n)) + 1)**n, n, oo, dir='-')``
+while 
+``limit((1+x/n)**n,n,oo)`` gives ``exp(x)``. 
+``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.I can't find why the exact limits isn't shown.I want to work on this and resolve this.
 
-
-``4) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
+As,well these these are some of the limits which have not been implemented yet.
+``1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
 `` can it be implemented?``
-``8) limit(n/(n!)**(1/n),n,oo) = exp``
+``2) limit(n/(n!)**(1/n),n,oo) = exp(n)``
 ``Wrong Result is printed as 0``
-``22) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
+``3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
 ``Wrong Result is printed as 0``
-``23) limit(N**x,x,oo) = 1*sign(1/(N-1))``
+``4) limit(N**x,x,oo) = 1*sign(1/(N-1))``
 ``NotImplementedError``
-``24) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
+``5) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
 ``NotImplementedError``
-``25) limit(x**(1/N),x,oo) = oo, for N>0``
-``NotImplementedError``
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-I plan of adding Integral bounds as of Diff in doit function of limits as t will clear 
-
-f = Integral(2 * x, x)
-
-l = Limit(f, x, oo)
-
-limit() breaks on the contained Integral.
-
-assert l.doit(deep=False) == l
-
-I plan to improve summation and other ad-hoc criteria 
+``6) limit(x**(1/N),x,oo) = oo, for N>0``
+``NotImplementedError`` 
 
 
 ## TimeLine:
