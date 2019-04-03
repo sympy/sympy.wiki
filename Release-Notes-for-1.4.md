@@ -64,6 +64,8 @@ in addition to the automatic listing below.**
   * fixed minor bug ([#15820](https://github.com/sympy/sympy/pull/15820) by [@oscargus](https://github.com/oscargus))
 
 * codegen
+  * Fixed scaling of Octave/Matlab's incomplete gamma function. ([#16534](https://github.com/sympy/sympy/pull/16534) by [@cbm755](https://github.com/cbm755))
+
   * Improvements in parsing of indexed expressions into codegen array utilities. ([#15611](https://github.com/sympy/sympy/pull/15611) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Allow permutation of dimensions to be sunk into the expression tree. ([#15490](https://github.com/sympy/sympy/pull/15490) by [@Upabjojr](https://github.com/Upabjojr))
