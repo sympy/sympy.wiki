@@ -77,6 +77,9 @@ in addition to the automatic listing below.**
 
   * additions to derivatives of expressions to handle the derivative of the trace of a matrix. ([#15723](https://github.com/sympy/sympy/pull/15723) by [@Upabjojr](https://github.com/Upabjojr))
 
+* physics.continuum_mechanics
+  * Added plots examples in beam.py ([#16457](https://github.com/sympy/sympy/pull/16457) by [@LilJohny](https://github.com/LilJohny))
+
 * printing
   - pretty printing of BaseScalar and BaseVector matches the latex form with CoordSys as subscript ([#16422](https://github.com/sympy/sympy/pull/16422) by [@kangzhiq](https://github.com/kangzhiq) and [@smichr](https://github.com/smichr))
 
