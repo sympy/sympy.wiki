@@ -893,6 +893,9 @@ in addition to the automatic listing below.**
   * added Laplacian class to represent unevaluated laplacian. ([#16199](https://github.com/sympy/sympy/pull/16199) by [@FrackeR011](https://github.com/FrackeR011))
 
 * other
+  * SymPy is now distributed on PyPI as a wheel in addition to a source
+    tarball. ([#16388](https://github.com/sympy/sympy/pull/16388) by [@asmeurer](https://github.com/asmeurer))
+
   * The [release files on GitHub](https://github.com/sympy/sympy/releases/tag/sympy-1.4) now use SHA 256 hashes instead of MD5 hashes. ([#16388](https://github.com/sympy/sympy/pull/16388) by [@asmeurer](https://github.com/asmeurer))
 
   * Use the cdnjs.cloudflare.com CDN for Mathjax in the online documentation ([#15955](https://github.com/sympy/sympy/pull/15955) by [@oscarbenjamin](https://github.com/oscarbenjamin))
