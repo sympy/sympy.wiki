@@ -40,6 +40,11 @@ in addition to the automatic listing below.**
 
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
+* crypto
+  * added ```rot13``` and ```atbash``` ciphers
+
+    ([#16516](https://github.com/sympy/sympy/pull/16516) by [@znxftw](https://github.com/znxftw))
+
 * functions
   * fixed a bug with eval_rewrite_as_atan ([#16385](https://github.com/sympy/sympy/pull/16385) by [@OrestisVaggelis](https://github.com/OrestisVaggelis) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
