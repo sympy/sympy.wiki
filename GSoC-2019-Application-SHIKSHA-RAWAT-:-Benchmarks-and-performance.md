@@ -22,53 +22,279 @@ I am reasonably comfortable with Git and Github. I have been using these over th
 
 **GitHub Profile** : https://github.com/shiksha11
 
-## The Project
-### Implementation Plans
-I think the most important part of this project would be correctly identifying the patches or files in the codebase which are making computation slower and then adding benchmarks for them. Since this will help in identifying the code which has to be substituted to imporove performance.
 
-I would like to break the process into smaller parts which will help me provide a better insight to solve the problems.
+# CASE STUDY OF AN ISSUE RELATED TO PERFORMANCE
 
-More or less, the project can be broken into 4 stages:
+### SOURCE
+Because of my keen interest in benchmarking and profiling codes, I went through the issues with label "Performance".
+I found https://github.com/sympy/sympy/issues/16249 issue intriguing.
+
+### ANALYSIS
+Going through the comments and part of the codebase involved, I deduced that performance is being affected by the high complexity(O(n**2)) of the function(_find_localzeros) which was being called during the computation of the output.I observed that the high complexity is high  because the function is comparing every pair of arguments 
+
+### Profiling the part of codebase involved for output computation
+Input : I tried to find the Maximum value among 50 numbers.
+
+The results I got after profiling are:
+
+3553 function calls in 0.006 seconds
+
+   Ordered by: standard name
+
+    ncalls   tottime    percall    cumtime    percall filename:lineno(function)
+      642    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:1009(_handle_fromlist)
+
+        1    0.000    0.000    0.006    0.006 <ipython-input-58-f01740fe9027>:1(new1)
+
+       50    0.000    0.000    0.003    0.000 <ipython-input-58-f01740fe9027>:2(<genexpr>)
+
+      642    0.001    0.000    0.002    0.000 <ipython-input-58-f01740fe9027>:33(_is_connected)
+
+        1    0.001    0.001    0.006    0.006 <ipython-input-58-f01740fe9027>:6(_find_localzeros)
+
+        1    0.000    0.000    0.006    0.006 <string>:1(<module>)
+
+        1    0.000    0.000    0.000    0.000 basic.py:121(__hash__)
+
+        1    0.000    0.000    0.000    0.000 basic.py:96(__new__)
+
+        1    0.000    0.000    0.003    0.003 libmpf.py:410(from_float)
+
+        1    0.000    0.000    0.000    0.000 libmpf.py:64(dps_to_prec)
+
+        1    0.000    0.000    0.000    0.000 numbers.py:1109(_hashable_content)
+
+        1    0.000    0.000    0.000    0.000 numbers.py:1367(__hash__)
+
+       48    0.000    0.000    0.000    0.000 numbers.py:2008(__new__)
+
+       25    0.000    0.000    0.000    0.000 numbers.py:2205(__hash__)
+
+        1    0.000    0.000    0.000    0.000 numbers.py:739(__hash__)
+
+        1    0.000    0.000    0.003    0.003 numbers.py:954(__new__)
+       49    0.000    0.000    0.003    0.000 sympify.py:76(sympify)
+
+        1    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0x10993d6a8}
+
+        1    0.000    0.000    0.006    0.006 {built-in method builtins.exec}
+
+      642    0.001    0.000    0.001    0.000 {built-in method builtins.hasattr}
+
+       26    0.000    0.000    0.000    0.000 {built-in method builtins.hash}
+
+     1330    0.000    0.000    0.000    0.000 {built-in method builtins.id}
+
+       55    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}
+
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.round}
+
+        1    0.003    0.003    0.003    0.003 {built-in method gmpy2._mpmath_create}
+
+        1    0.000    0.000    0.000    0.000 {built-in method math.frexp}
+
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+
+       26    0.000    0.000    0.000    0.000 {method 'update' of 'set' objects}
+
+### Analysis
+Analyzing the results i found that _is_connected is being called a large number of times(for comparing)and this number increases manifold when the number of values passed as argument will increase.
+
+### Designing A Substitute
+I divided the _find_localzeros function into subparts and deduced that the number of comparisons can be reduced  if the arguments can be sorted. But this approach can be used only for numerical values and not symbolic.  As the complexity of the built-in function of python for sorting is O(n*logn). I tried to use that for performance improvement. This approach help me to get rid of _is_connected function for numerical values.
+
+### Profiling the optimized code
+I did profiling using the same input as in the above case and got the following result.
+
+   2680 function calls in 0.005 seconds
+
+   Ordered by: standard name
+
+     ncalls    tottime    percall   cumtime    percall filename:lineno(function)
+
+       20    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1009(_handle_fromlist)
+
+       50    0.000    0.000    0.000    0.000 <ipython-input-59-9afdc0d4cbe0>:16(<genexpr>)
+
+        1    0.000    0.000    0.005    0.005 <ipython-input-59-9afdc0d4cbe0>:3(new1)
+
+       50    0.000    0.000    0.000    0.000 <ipython-input-59-9afdc0d4cbe0>:4(<genexpr>)
+
+        1    0.000    0.000    0.005    0.005 <ipython-input-59-9afdc0d4cbe0>:7(_find_localzeros)
+        
+        1    0.000    0.000    0.005    0.005 <string>:1(<module>)
+
+        17    0.000    0.000    0.000    0.000 basic.py:121(__hash__)
+
+        4    0.000    0.000    0.002    0.000 basic.py:583(is_comparable)
+
+        4    0.000    0.000    0.000    0.000 basic.py:617(<listcomp>)
+
+        4    0.000    0.000    0.000    0.000 basic.py:630(func)
+
+        5    0.000    0.000    0.000    0.000 basic.py:96(__new__)
+
+       94    0.000    0.000    0.000    0.000 boolalg.py:313(__nonzero__)
+
+      114    0.000    0.000    0.000    0.000 boolalg.py:376(__nonzero__)
+
+      208    0.000    0.000    0.000    0.000 boolalg.py:406(<lambda>)
+
+        4    0.000    0.000    0.000    0.000 evalf.py:1265(<lambda>)
+
+        4    0.000    0.000    0.000    0.000 evalf.py:1303(evalf)
+
+        4    0.000    0.000    0.000    0.000 evalf.py:1363(evalf)
+
+        4    0.001    0.000    0.002    0.000 expr.py:1743(as_real_imag)
+
+       12    0.000    0.000    0.000    0.000 libmpf.py:330(from_int)
+
+        1    0.000    0.000    0.000    0.000 libmpf.py:410(from_float)
+
+       12    0.000    0.000    0.001    0.000 libmpf.py:549(mpf_cmp)
+
+       12    0.000    0.000    0.001    0.000 libmpf.py:601(mpf_lt)
+
+        5    0.000    0.000    0.000    0.000 libmpf.py:64(dps_to_prec)
+
+        7    0.001    0.000    0.001    0.000 libmpf.py:677(mpf_add)
+
+        7    0.000    0.000    0.001    0.000 libmpf.py:772(mpf_sub)
+
+        4    0.000    0.000    0.000    0.000 numbers.py:1088(_new)
+
+        1    0.000    0.000    0.000    0.000 numbers.py:1109(_hashable_content)
+
+        4    0.000    0.000    0.000    0.000 numbers.py:1124(_as_mpf_val)
+
+        4    0.000    0.000    0.003    0.001 numbers.py:1333(__lt__)
+
+       17    0.000    0.000    0.000    0.000 numbers.py:1367(__hash__)
+
+        4    0.000    0.000    0.000    0.000 numbers.py:1745(__eq__)
+
+        8    0.000    0.000    0.000    0.000 numbers.py:1802(__lt__)
+
+        8    0.000    0.000    0.000    0.000 numbers.py:2001(_as_mpf_val)
+
+       48    0.000    0.000    0.000    0.000 numbers.py:2008(__new__)
+
+        4    0.000    0.000    0.000    0.000 numbers.py:2159(__eq__)
+
+        3    0.000    0.000    0.000    0.000 numbers.py:2169(__gt__)
+
+      201    0.000    0.000    0.001    0.000 numbers.py:2178(__lt__)
+
+      257    0.001    0.000    0.001    0.000 numbers.py:2205(__hash__)
+
+        4    0.000    0.000    0.000    0.000 numbers.py:2546(__nonzero__)
+
+       17    0.000    0.000    0.000    0.000 numbers.py:739(__hash__)
+
+        8    0.000    0.000    0.000    0.000 numbers.py:80(mpf_norm)
+
+        1    0.000    0.000    0.000    0.000 numbers.py:954(__new__)
+
+        4    0.000    0.000    0.000    0.000 sympify.py:13(__init__)
+
+      428    0.000    0.000    0.001    0.000 sympify.py:375(_sympify)
+
+      526    0.001    0.000    0.001    0.000 sympify.py:76(sympify)
+
+        5    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0x10993d6a8}
+
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.all}
+
+        1    0.000    0.000    0.005    0.005 {built-in method builtins.exec}
+
+       44    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+
+      258    0.000    0.000    0.000    0.000 {built-in method builtins.hash}
+
+       87    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}
+
+        3    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+
+       13    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.min}
+
+        5    0.000    0.000    0.000    0.000 {built-in method builtins.round}
+
+        1    0.000    0.000    0.004    0.004 {built-in method builtins.sorted}
+
+       13    0.000    0.000    0.000    0.000 {built-in method gmpy2._mpmath_create}
+
+       15    0.000    0.000    0.000    0.000 {built-in method gmpy2._mpmath_normalize}
+
+        7    0.000    0.000    0.000    0.000 {built-in method gmpy2.bit_length}
+
+        8    0.000    0.000    0.000    0.000 {built-in method gmpy2.mpz}
+
+        1    0.000    0.000    0.000    0.000 {built-in method math.frexp}
+
+        1    0.000    0.000    0.000    0.000 {method 'add' of 'set' objects}
+
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+
+       16    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+
+
+### Profiling Analysis
+It could be deduced from the results of profiling that not only the function calls have decreased by a large number in the substituted code but also the time has decreased from 0.006 to 0.005 seconds and this has been done for 50 values only. This difference will be even higher when the number of values in the argument will increase.
+
+### Benchmarking
+I benchmarked the current and the optimized code for a input of 50 numbers.
+The results are:
+
+Here in the graph x-axis: Array size
+
+y- axis: time(seconds)
+
+https://drive.google.com/file/d/195SsV2QK1-T7pcR7woLHbywAphkF2dpZ/view?usp=sharing
+
+
+
+More or less, the project can be broken into 3 stages:
 
 ****STAGE 1****
 
-**Figuring out the main bottlenecks for sympy** : The best way to figure out these bottlenecks would be to designing a typical problem for each module for example mass spring damper for physics and computing time taken by sympy to give the output.If it is greater then expected or a predefined threshold than analyzing the codebase of that module for possible changes to decrease computation time. And the results of predefined benchmarks could also be used(http://www.moorepants.info/misc/sympy-asv/).
-
-The main bottlenecks which I could identify util now are matrices operations, evalf/subs operations and ode.
+**Figuring out the main bottlenecks for sympy** : The best way to figure out these bottlenecks would be to first profile the current part of codebase involved in a particular issue and analyzing it.
 
 ****STAGE 2****
 
-**Creating benchmarks** : On the basis of the bottlemecks identified in stage 1, it would be very easy to understand the requirements of new benchmarks.I think this(https://media.readthedocs.org/pdf/asv/v0.1.1/asv.pdf )documentation could come in handy for creating the benchmarks. 
+**Designing A Substitute** : A better approach with optimization has to be searched and its validity can be tested by profiling and comparing the output with outputs of profiling of current code as I did in the above case study.
 
 
 ****STAGE 3****
 
-**Improving performance** :  I think the best way to improve performance would be cleaning up the codebase first since making chances in the present code would be difficult because of the simultaneous changes being made by other participants in the gsoc period.But the part of the codebase not involved in any other idea could be optimized according to requirements.
-
-****STAGE 4****
-
-**Future Scope**: Figuring out a method by which each PR can also be calibrated about the how much slower or faster it will make the computations if merged. I think the author could also be made to provide information about the time taken for the problem degsigned in Stage 1 for the module to which that PR is related to give output.(Maybe some changes could be made in this idea).
-
-## TimeLine
-
-My semester will end on 10th May; hence I am not including the time before 10th May 2019 in the timeline.
-
-Listed below is the tentative timeline I would follow :
-
-### Pre Selection Period + Community Bonding Period 
-
-**May 11 - May 27**
-* Analyzing the already created benchmarks at https://github.com/sympy/sympy_benchmarks/tree/master/benchmarks.
-* Figuring out the required changes
+**Improving performance** : If appropriate substitute can be found then making the required changes and running the Travis CI build.
 
 
 
-### The Coding Period
+## The Project
+### Implementation Plans
+I think the most important part of this project would be correctly identifying the patches or files in the codebase which are making computation slower and then adding benchmarks for them. Since this will help in identifying the code which has to be substituted to improve performance.
+
+I would like to break the process into smaller parts which will help me provide a better insight to solve the problems.
 
 
+# Contributions to Sympy
 
+### Pull requests
 
+The following are the lists of merged/open pull requests I have created(listed in chronological order)
 
+[#15744](https://github.com/sympy/sympy/pull/15744) Mod Function : Made changes to give simplified output when dividend is a multiple of divisor.
+
+[#15842](https://github.com/sympy/sympy/pull/15842) Printing: Added root_noatation flag in latex.py and pretty.py. And updated docstrings and tests files according to the changes.
+
+[#15901](https://github.com/sympy/sympy/pull/15901) Printing : Added root_noatation flag in mathml.py.
+
+[#16509](https://github.com/sympy/sympy/pull/16509) Perfromance : Made changes to improve computation time when the number of arguments in Min/Max is large.
 
 
 
@@ -83,3 +309,5 @@ Listed below is the tentative timeline I would follow :
 
 
 
+
+> 
