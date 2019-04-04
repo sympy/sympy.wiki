@@ -1,1 +1,0 @@
-GSoC 2019 Application Jogi Miglani: Solvers: Extending solveset (Draft shared with Sympy)
