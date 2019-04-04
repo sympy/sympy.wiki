@@ -472,6 +472,8 @@ in addition to the automatic listing below.**
   * printing of arbitrary order vector derivatives is fixed ([#15849](https://github.com/sympy/sympy/pull/15849) by [@oscargus](https://github.com/oscargus))
 
 * plotting
+  * pygletplot is working again, although there seems to be issues on OS X. ([#16513](https://github.com/sympy/sympy/pull/16513) by [@asmeurer](https://github.com/asmeurer) and [@oscargus](https://github.com/oscargus))
+
   * Now if backend ```use_python_math``` is ```True``` then ```complex_wrap_evalf``` will be ```False```.
 
     ([#15786](https://github.com/sympy/sympy/pull/15786) by [@jmig5776](https://github.com/jmig5776))
