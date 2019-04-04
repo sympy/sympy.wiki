@@ -26,10 +26,10 @@ release notes entry would look like
 ```markdown
 <!-- BEGIN RELEASE NOTES -->
 * solvers
-  * added a new solver for logarithmic equations
+  * Added a new solver for logarithmic equations.
 
 * functions
-  * fixed a bug with log of integers
+  * Fixed a bug with log of integers.
 <!-- END RELEASE NOTES -->
 ```
 
