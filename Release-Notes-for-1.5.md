@@ -30,6 +30,9 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* codegen
+  * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
+
 * combinatorics
   *  Added function for perfect group in perm_groups.py ([#16375](https://github.com/sympy/sympy/pull/16375) by [@divyanshu132](https://github.com/divyanshu132))
 
