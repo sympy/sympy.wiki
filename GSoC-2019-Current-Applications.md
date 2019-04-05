@@ -11,3 +11,5 @@ GSoC 2019 Application Avi Shrivastava: [Implementing Galois Fields and pertainin
 GSoC 2019 Application Jogi Miglani: Solvers: Extending solveset (Draft shared with Sympy)
 
 GSoC 2019 Application Shubham Kumar Jha: [Improving Assumptions](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Shubham-Kumar-Jha-:-Improving-Assumptions#references)
+
+GSoC 2019 Application Divyanshu Thakur: [Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2019-Application-Divyanshu:-Group-Theory)
