@@ -9,3 +9,5 @@ GSoC 2019 Application Kunal Sharma: [Completing Solveset](https://docs.google.co
 GSoC 2019 Application Avi Shrivastava: [Implementing Galois Fields and pertaining functionalities](https://docs.google.com/document/d/1ZGBoJBysMrrnpO6jadfPpD-qNA0Aqndt3uI8WmL_lQQ/edit?usp=sharing)
 
 GSoC 2019 Application Jogi Miglani: Solvers: Extending solveset (Draft shared with Sympy)
+
+GSoC 2019 Application Shubham Kumar Jha: [Improving Assumptions](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Shubham-Kumar-Jha-:-Improving-Assumptions#references)
