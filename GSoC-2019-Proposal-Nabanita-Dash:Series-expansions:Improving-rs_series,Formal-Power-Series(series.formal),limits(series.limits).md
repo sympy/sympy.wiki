@@ -339,8 +339,7 @@ output:ValueError:
  
 (n**2 + 2*n)/x**2  contains non-linear terms in the variables to be evaluated```
 
-```
-f = x**(n - 2)*cos(x)
+```f = x**(n - 2)*cos(x)
 
 print(fps(f, x).truncate())
 
@@ -348,8 +347,7 @@ output:ValueError:
 
 (n**2 - 3*n + 2)/x**2 contains non-linear terms in the variables to be evaluated```
 
-```
-f = x**n*log(1 + x)
+```f = x**n*log(1 + x)
 
 fp = fps(f, x)
 
@@ -357,39 +355,54 @@ k = fp.ak.variables[0]
 
 output:ValueError:
 
-_k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables to be evaluated
-```
+_k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables to be evaluated```
+
 So,I checked the error is in formal.py as well as in solveset.
 
 ## Phase 3
-###Improving Limits
+### Improving Limits
 
 I think of adding special functions for calculating limits at oo.
 
 According to,
 https://github.com/sympy/sympy/issues/14590 some special functions have been used in limits code
-```
-def test_exponential2():
+
+```def test_exponential2():
     n = Symbol('n')
-    assert limit((1 + x/(n + sin(n)))**n, n, oo) == exp(x)
-```
+    assert limit((1 + x/(n + sin(n)))**n, n, oo) == exp(x)```
+
 gives ``Limit((x/(n + sin(n)) + 1)**n, n, oo, dir='-')``
 while
 ``limit((1+x/n)**n,n,oo)`` gives ``exp(x)``.
-``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.I can't find why the exact limits isn't shown.I want to work on this and resolve this.
+
+``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.
+
+I can't find why the exact limits isn't shown.I want to work on this and resolve this.
 
 As,well these these are some of the limits which have not been implemented yet.
+
 ``1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
+
 ``NotImplementedError``
+
 ``2) limit(n/(n!)**(1/n),n,oo) = exp(n)``
+
 ``Wrong Result is printed as 0``
+
 ``3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
+
 ``Wrong Result is printed as 0``
+
 ``4) limit(N**x,x,oo) = 1*sign(1/(N-1))``
+
 ``NotImplementedError``
+
 ``5) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
+
 ``NotImplementedError``
+
 ``6) limit(x**(1/N),x,oo) = oo, for N>0``
+
 ``NotImplementedError``
 
 
@@ -409,25 +422,25 @@ During this time I will discuss with my mentors and try to implement my ideas.I 
 ### Week 1,2
 I will start off working on Phase 1,as it will take more time than other phases.First I will implement rs_laurent with a rough class-structure creating a new module. I will be adding more new functions after discussing with my mentor.I will write tests for them.I will document my work too.
 
-###Week 3,4
+### Week 3,4
 I will add those ring_series functions as mentioned above in ``Phase-1 part b and c`` . I will clear all the tasks of week 1,2 if there will be anything left out.I will write tests for them.
 
-###Week 5
+### Week 5
 I will complete and wrap up everything of Phase-1 and start working on phase-2 as well as discuss ideas and implement them.I will document my work too.
 
-###Week 6,7
+### Week 6,7
 I will start working on Phase-2.I will implement those functions mentioned above and write tests for them.
 
-###Week 8,9 
+### Week 8,9 
 I will wrap up everything in phase-2 .I will document my work too.
 
-###Week 10,11
+### Week 10,11
 I will work on phase-3 ideas and discuss with mentor. I will write tests for them as well as complete the whole work.I will document my work too.
 
-###Week 12 
+### Week 12 
 I will complete the left-out work and plan to write a blog on the work-done,my experience with SymPy as well as with the mentors.
 
-###Post-GSoC
+### Post-GSoC
 I plan to work and understand the complete code-base as SymPy has fascinated me.I will continue helping new-comers and continue contributing to SymPy.
 
 I’m confident that I can finish this project in time and meet all the objectives.
