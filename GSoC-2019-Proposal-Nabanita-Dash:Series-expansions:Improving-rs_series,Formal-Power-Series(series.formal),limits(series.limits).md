@@ -30,20 +30,9 @@ I like python dictionaries because you can store large data which are related to
 ```
 @XFAIL
 def test_atan2():
-
-
-
 R, x = ring('x', EX)
-
-
-
 assert rs_atan(I,x,5) == EX(atan(I))
-
-
-
 assert rs_atan(I + a,x,3) == EX(atan(I +a))
-
-
 assert rs_atan(I*a,x,3) == EX(atan(I*a))
 ```
 
