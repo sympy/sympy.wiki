@@ -50,6 +50,9 @@ in addition to the automatic listing below.**
 
     ([#16516](https://github.com/sympy/sympy/pull/16516) by [@znxftw](https://github.com/znxftw))
 
+* external
+  * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
+
 * functions
   * fixed a bug with eval_rewrite_as_atan ([#16385](https://github.com/sympy/sympy/pull/16385) by [@OrestisVaggelis](https://github.com/OrestisVaggelis) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
