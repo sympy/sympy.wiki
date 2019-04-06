@@ -1,4 +1,4 @@
-GSoC 2019 Proposal Nabanita Dash:Series expansions
+GSoC 2019 Proposal Nabanita Dash:Series expansions:Improving rs_series,Formal Power Series(series.formal),limits(series.limits)
 
 ## About Me:
 
@@ -27,22 +27,33 @@ Degree : BTech
 I have been programming since last two years and from last one year in Python.Apart from Python I am proficient in C,C++,JAVA. For version control I use git and have been using Linux Ubuntu 18.04LTS.Apart from that I have used Gerrit. My favourite text-editor is _nano_ because of its efficiency and easy to use . 
 
 I like python dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in https://github.com/sympy/sympy/pull/16551/commits/fe5a27120a30a1a2fa91d2c88375e488fd116707
-
-```@XFAIL
+```
+@XFAIL
 def test_atan2():
+
+
+
 R, x = ring('x', EX)
+
+
+
 assert rs_atan(I,x,5) == EX(atan(I))
+
+
+
 assert rs_atan(I + a,x,3) == EX(atan(I +a))
-assert rs_atan(I*a,x,3) == EX(atan(I*a))```
+
+
+assert rs_atan(I*a,x,3) == EX(atan(I*a))
+```
 
 I like that SymPy has set up all its small tasks such as as``_numer_denom`` , ``as_independent`` and larger modules such as ``series``,``integrate`` in an ordered fashion. It is so huge that it has covered almost everything. Symbolic integration and series expansion  are my favourite. My favourite feature is SymPy is ``rational_independent`` which returns a list of all the rationally independent terms.
 
 eg.
-
-``>>> rational_independent([x**2, sin(x), x*sin(x), x**3], x)``
-
-``[x3+x2,xsin(x)+sin(x)]``
-
+```
+>>> rational_independent([x**2, sin(x), x*sin(x), x**3], x)
+[x3+x2,xsin(x)+sin(x)]
+```
 
 As a college project I have used LaTeX as in https://drive.google.com/drive/u/0/folders/1xwVXp1xuco688wkVbqygT2pFTONL3NXa
 
@@ -130,29 +141,30 @@ Almost all the different series like Fourier,Taylor,Laurent,Stirling,Dirichlet,P
  ``Sum(1/1-x)= 1 + x + x**2 + x**3 + x**4 + x**5 + ..... for -1<x<1``
 
  Series when calculated upto a certain degree such as ``n`` gives an approximate but not an accurate solution. The finite series converts into a polynomial such as Sum(1/1-x) = 1 + x + x**2 + x**3 + x**4 + x**5 + ..... + x**n. Calculating the series-expansion turns to calculate the polynomial. SymPy makes efficient use of sparse polynomials for calculating the series-expansions. Manipulating series as multivariate polynomials is faster and more efficient rather than using SymPy ``series`` method which uses Gruntz algorithm or like formal power series which uses rational algorithm or DE.All the functions expand on any given series on some particularly specified ring. The coefficients of the calculated series depend on the ring being used.
-
-```>>> R, x, y = ring('x, y', RR)
+```
+>>> R, x, y = ring('x, y', RR)
 
 >>> rs_sin(x*y, x, 5)
 
--0.166666666666667*x**3*y**3 + x*y```
-
+-0.166666666666667*x**3*y**3 + x*y
+```
 rs_series is a function thats takes an expr and returns its expansion by using ring series functions.Basically,it returns a polynomial over the simplest possible ring and recursively builds the ring.
+```
+>>> rs_series(sin(a + b)*cos(a + c)*tan(a**2 + b), a, 2)
 
-```>>> rs_series(sin(a + b)*cos(a + c)*tan(a**2 + b), a, 2)
-
-cos(b)*cos(c)*tan(b)*a - sin(b)*sin(c)*tan(b)*a + sin(b)*cos(c)*tan(b)```
-
+cos(b)*cos(c)*tan(b)*a - sin(b)*sin(c)*tan(b)*a + sin(b)*cos(c)*tan(b)
+```
 It takes very less time to manipulate and return values.
+```
+>>> %timeit ((sin(a) + cos(a))**10).series(a, 0, 5)
 
-```>>> %timeit ((sin(a) + cos(a))**10).series(a, 0, 5)
+1 loops, best of 3: 1.33 s per loop
+```
+```
+>>> %timeit rs_series((sin(a) + cos(a))**10, a, 5)
 
-1 loops, best of 3: 1.33 s per loop```
-
-```>>> %timeit rs_series((sin(a) + cos(a))**10, a, 5)
-
-100 loops, best of 3: 4.13 ms per loop```
-
+100 loops, best of 3: 4.13 ms per loop
+```
 In order to know which ring is used for the given expression,rs_series uses sring and other functions of polys.
 
 rs_series is not so developed,so I want to develop and create some functions that it can be completely replaced by series in SymPy.
@@ -210,8 +222,8 @@ class rs_laurent(LaurentSeries):
         def __div__(self, other):
             if(self.ring.ngens == 1 and other.ring.ngens == 1):
                 x = ((self.ring).gens)[0]
-            return self * other**(-1)```
-
+            return self * other**(-1)
+```
 For rs_fourier,we can use
 ```
 
@@ -224,8 +236,8 @@ For rs_fourier,we can use
     def __fourier_sin__(func,limits,n):
     x,L=limits[0],limits[2]-limits[1]
         sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits),n)/L
-        return sin_term ```    
-
+        return sin_term    
+```
 b)I think the present ring_series needs to be improved by adding more functions to it.I think the present functions in it are okay.I want to implement new ring_series functions for making it easier to handle. Like there isn't any ring series for rs_csc for cosecx series or for secx series. I want to add it to ring_series to make the implementation of other functions using these will be smooth and efficient.
 
 ``csc x = x**(-1) + x/6 + 7*x**3/360 + 31*x**5/15120 + ...  , for 0<|x|<pi``
@@ -260,15 +272,15 @@ Singularities with leading term consisting of nested logarithms, e.g., lnlnlnz, 
 
 The reference and example is from mathworld.wolfram.com
 
-```hyperbolic arc sine
+``hyperbolic arc sine
 
 Function ASinH(value As Double) As Double
 
     ASinH = Log(value + Sqr(value * value + 1))
 
-End Function```
+End Function``
 
-``` hyperbolic arc cosine
+`` hyperbolic arc cosine
 
   error if NUMBER is inside the range [-1,1]
 
@@ -276,9 +288,9 @@ Function ACosH(value As Double) As Double
 
     ACosH = Log(value + Sqr(value * value - 1))
 
-End Function```
-
-```hyperbolic arc tangent
+End Function
+``
+``hyperbolic arc tangent
 
   error if value is zero
 
@@ -286,17 +298,17 @@ Function ATanH(value As Double) As Double
 
     ATanH = Log((1 / value + 1) / (1 / value - 1)) / 2
 
-End Function```
-
-``` hyperbolic arc cotangent
+End Function
+``
+`` hyperbolic arc cotangent
 
 Function ACotH(value As Double) As Double
 
     ACotH = Log((value + 1) / (value - 1)) / 2
 
-End Function```
+End Function``
 
-```hyperbolic arc secant
+``hyperbolic arc secant
 
   error if value is outside the range [-1,1]
 
@@ -304,15 +316,15 @@ Function ASecH(value As Double) As Double
 
     ASecH = Log((Sqr(1 - value * value) + 1) / value)
 
-End Function```
+End Function``
 
-```hyperbolic arc cosecant
+`` hyperbolic arc cosecant
 
 Function ACscH(value As Double) As Double
 
     ACscH = Log((Sgn(value) * Sqr(1 + value * value) + 1) / value)
 
-End Function```
+End Function``
 
 the reference is from devx.com
 
@@ -326,17 +338,19 @@ print(fps(f, x).truncate(8))
 
 output:ValueError:
  
-(n**2 + 2*n)/x**2  contains non-linear terms in the variables to be evaluated```
-
-```f = x**(n - 2)*cos(x)
+(n**2 + 2*n)/x**2  contains non-linear terms in the variables to be evaluated
+```
+```
+f = x**(n - 2)*cos(x)
 
 print(fps(f, x).truncate())
 
 output:ValueError:
 
-(n**2 - 3*n + 2)/x**2 contains non-linear terms in the variables to be evaluated```
-
-```f = x**n*log(1 + x)
+(n**2 - 3*n + 2)/x**2 contains non-linear terms in the variables to be evaluated
+```
+```
+f = x**n*log(1 + x)
 
 fp = fps(f, x)
 
@@ -344,54 +358,39 @@ k = fp.ak.variables[0]
 
 output:ValueError:
 
-_k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables to be evaluated```
-
+_k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables to be evaluated
+```
 So,I checked the error is in formal.py as well as in solveset.
 
 ## Phase 3
-### Improving Limits
+###Improving Limits
 
 I think of adding special functions for calculating limits at oo.
 
 According to,
 https://github.com/sympy/sympy/issues/14590 some special functions have been used in limits code
-
-```def test_exponential2():
+```
+def test_exponential2():
     n = Symbol('n')
-    assert limit((1 + x/(n + sin(n)))**n, n, oo) == exp(x)```
-
+    assert limit((1 + x/(n + sin(n)))**n, n, oo) == exp(x)
+```
 gives ``Limit((x/(n + sin(n)) + 1)**n, n, oo, dir='-')``
 while
 ``limit((1+x/n)**n,n,oo)`` gives ``exp(x)``.
-
-``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.
-
-I can't find why the exact limits isn't shown.I want to work on this and resolve this.
+``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.I can't find why the exact limits isn't shown.I want to work on this and resolve this.
 
 As,well these these are some of the limits which have not been implemented yet.
-
 ``1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
-
 ``NotImplementedError``
-
 ``2) limit(n/(n!)**(1/n),n,oo) = exp(n)``
-
 ``Wrong Result is printed as 0``
-
 ``3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
-
 ``Wrong Result is printed as 0``
-
 ``4) limit(N**x,x,oo) = 1*sign(1/(N-1))``
-
 ``NotImplementedError``
-
 ``5) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
-
 ``NotImplementedError``
-
 ``6) limit(x**(1/N),x,oo) = oo, for N>0``
-
 ``NotImplementedError``
 
 
@@ -434,7 +433,7 @@ I plan to work and understand the complete code-base as SymPy has fascinated me.
 
 I’m confident that I can finish this project in time and meet all the objectives.
 
-##References:
+## References:
 
  1) https://groups.google.com/forum/#!searchin/sympy/series/sympy/hiRuIHa8ImA/JLOBsMr9yUcJ
  2) https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#series-expansions
