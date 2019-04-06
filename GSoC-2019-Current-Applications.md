@@ -13,3 +13,5 @@ GSoC 2019 Application Jogi Miglani: Solvers: Extending solveset (Draft shared wi
 GSoC 2019 Application Shubham Kumar Jha: [Improving Assumptions](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Shubham-Kumar-Jha-:-Improving-Assumptions#references)
 
 GSoC 2019 Application Divyanshu Thakur: [Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2019-Application-Divyanshu:-Group-Theory)
+
+GSoC 2019 Application Nabanita Dash: [Series Expansion](https://docs.google.com/document/d/1QPN9zLqCfef-MnoOcjmtdbhuj7KcjshSo7NietQ5hZs/edit#)
