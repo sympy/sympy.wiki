@@ -257,13 +257,13 @@ c)I plan to add imaginary number series to rs_series but I have no proper plans 
 
 1)The limits applied to check fps and calculate logarithmic singularity needs improvement as it creates XFAIL tests.I want to create an API that accepts the singularities points and revise it to give positive results
 
-
-```>>>f = asech(x)
+```
+>>>f = asech(x)
  
 >>>fps(f, x)
  
-log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)```
-
+log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)
+```
  A logarithmic singularity is a singularity of an analytic function whose main z-dependent term is of order ``O(lnz)``. An example is the singularity of the Bessel function of the second kind
 ``Y_0(z)∼(2gamma)/pi+2/piln(1/2z)+... at z=0``
 ,Green function and some trigonometric functions.
@@ -271,16 +271,17 @@ log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)```
 Singularities with leading term consisting of nested logarithms, e.g., lnlnlnz, are also considered logarithmic.
 
 The reference and example is from mathworld.wolfram.com
-
-``hyperbolic arc sine
+```
+hyperbolic arc sine
 
 Function ASinH(value As Double) As Double
 
     ASinH = Log(value + Sqr(value * value + 1))
 
-End Function``
-
-`` hyperbolic arc cosine
+End Function
+```
+```
+hyperbolic arc cosine
 
   error if NUMBER is inside the range [-1,1]
 
@@ -289,8 +290,9 @@ Function ACosH(value As Double) As Double
     ACosH = Log(value + Sqr(value * value - 1))
 
 End Function
-``
-``hyperbolic arc tangent
+```
+```
+hyperbolic arc tangent
 
   error if value is zero
 
@@ -299,16 +301,18 @@ Function ATanH(value As Double) As Double
     ATanH = Log((1 / value + 1) / (1 / value - 1)) / 2
 
 End Function
-``
-`` hyperbolic arc cotangent
+```
+```
+hyperbolic arc cotangent
 
 Function ACotH(value As Double) As Double
 
     ACotH = Log((value + 1) / (value - 1)) / 2
 
-End Function``
-
-``hyperbolic arc secant
+End Function
+```
+```
+hyperbolic arc secant
 
   error if value is outside the range [-1,1]
 
@@ -316,23 +320,24 @@ Function ASecH(value As Double) As Double
 
     ASecH = Log((Sqr(1 - value * value) + 1) / value)
 
-End Function``
-
-`` hyperbolic arc cosecant
+End Function
+```
+```
+hyperbolic arc cosecant
 
 Function ACscH(value As Double) As Double
 
     ACscH = Log((Sgn(value) * Sqr(1 + value * value) + 1) / value)
 
-End Function``
-
+End Function
+```
 the reference is from devx.com
 
 I want to add these series to improve and check logarithmic singularities.
 
 2)Some symbolic summation series also don't work because of non-linear terms in series.
-
-```f = x**n*sin(x**2)
+```
+f = x**n*sin(x**2)
 
 print(fps(f, x).truncate(8))
 
@@ -363,7 +368,7 @@ _k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables
 So,I checked the error is in formal.py as well as in solveset.
 
 ## Phase 3
-###Improving Limits
+### Improving Limits
 
 I think of adding special functions for calculating limits at oo.
 
@@ -380,17 +385,29 @@ while
 ``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.I can't find why the exact limits isn't shown.I want to work on this and resolve this.
 
 As,well these these are some of the limits which have not been implemented yet.
+
 ``1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
+
 ``NotImplementedError``
+
 ``2) limit(n/(n!)**(1/n),n,oo) = exp(n)``
+
 ``Wrong Result is printed as 0``
+
 ``3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
+
 ``Wrong Result is printed as 0``
+
 ``4) limit(N**x,x,oo) = 1*sign(1/(N-1))``
+
 ``NotImplementedError``
+
 ``5) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
+
 ``NotImplementedError``
+
 ``6) limit(x**(1/N),x,oo) = oo, for N>0``
+
 ``NotImplementedError``
 
 
