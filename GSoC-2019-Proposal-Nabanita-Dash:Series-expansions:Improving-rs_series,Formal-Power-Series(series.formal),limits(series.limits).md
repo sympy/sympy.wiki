@@ -386,30 +386,29 @@ while
 
 As,well these these are some of the limits which have not been implemented yet.
 
-``1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo``
-
-``NotImplementedError``
-
-``2) limit(n/(n!)**(1/n),n,oo) = exp(n)``
-
-``Wrong Result is printed as 0``
-
-``3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0``
-
-``Wrong Result is printed as 0``
-
-``4) limit(N**x,x,oo) = 1*sign(1/(N-1))``
-
-``NotImplementedError``
-
-``5) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0``
-
-``NotImplementedError``
-
-``6) limit(x**(1/N),x,oo) = oo, for N>0``
-
-``NotImplementedError``
-
+```
+1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo
+NotImplementedError
+```
+```
+2) limit(n/(n!)**(1/n),n,oo) = exp(n)
+Wrong Result is printed as 0
+```
+```
+3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0
+Wrong Result is printed as 0
+```
+```4) limit(N**x,x,oo) = 1*sign(1/(N-1))
+NotImplementedError
+```
+```
+5) limit(N**(1/x),x,oo) = 1, for N>0;0, for N=0;doesn't exist, N<0
+NotImplementedError
+```
+```
+6) limit(x**(1/N),x,oo) = oo, for N>0
+NotImplementedError
+```
 
 ## TimeLine:
 
@@ -459,6 +458,6 @@ I’m confident that I can finish this project in time and meet all the objectiv
  5) https://groups.google.com/forum/#!topic/sympy/JCmSrM0GBU0
  6) https://www.coursera.org/lecture/complex-analysis/laurent-series-BRQHO
  7) http://sites.millersville.edu/bikenaga/abstract-algebra-1/polynomial-rings/polynomial-rings.html
-        8)https://ocw.mit.edu/courses/mathematics/18-703-modern-algebra-spring-2013/lecture-notes/MIT18_703S13_pra_l_21.pdf
-9) https://en.wikipedia.org/wiki/Fourier_series
-10) https://en.wikipedia.org/wiki/List_of_limits
+ 8) https://en.wikipedia.org/wiki/Fourier_series
+ 9) https://en.wikipedia.org/wiki/List_of_limits
+10) https://ocw.mit.edu/courses/mathematics/18-703-modern-algebra-spring-2013/lecture-notes/MIT18_703S13_pra_l_21.pdf
