@@ -24,7 +24,7 @@ Year: Sophomore
 Degree : BTech
 
 # Programming Background
-I have been programming since last two years and from last one year in Python.Apart from Python I am proficient in C,C++,JAVA. For version control I use git and have been using Linux Ubuntu 18.04LTS.Apart from that I have used Gerrit. My favourite text-editor is _nano_ because of its efficiency and easy to use . 
+I have been programming since last two years and from last one year in Python.Apart from Python I am proficient in C,C++,JAVA. For version control I use git and have been using Linux Ubuntu 18.04LTS.Apart from that I have used Gerrit. My favourite text-editor is _nano_ because of its efficiency and easy to use .
 
 I like python dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in https://github.com/sympy/sympy/pull/16551/commits/fe5a27120a30a1a2fa91d2c88375e488fd116707
 ```
@@ -167,7 +167,7 @@ class LaurentSeries(obj):
         pass
 class rs_laurent(LaurentSeries):
     def __init__(self,data):
-        x = (data.atoms(Symbol)).pop() 
+        x = (data.atoms(Symbol)).pop()
         lead = data.extract_leading_order(x)
         if lead < 0:
             self.ring, self.series = sring(data * (x**(-lead)), domain=QQ)
@@ -190,18 +190,23 @@ class rs_laurent(LaurentSeries):
         PolyRing(self,data)
         while i > analytic_points:
         PolyRing(self,data)
+
         def __analytic_points__(self,data):
             return analytic_points
+
         def __constant_integrate__(An):
             An= 0.5*pi*i * rs_integrate(self/(expr)**(n+1),x)
             return An
+
         def __add__(self,other):
-            return rs_laurent(self.series + other.series)
+           return rs_laurent(self.series + other.series)
+
         def __mul__(self, other):
             if(self.ring.ngens == 1 and other.ring.ngens ==1):
             x = ((self.ring).gens)[0]
             prec = min((self.series).degree(), (other.series).degree()) + 1
             return rs_laurent(rs_mul(self.series, other.series, x, prec))
+
         def __pow__(self, n):
             if(self.ring.ngens == 1):
                 x = ((self.ring).gens)[0]
@@ -404,7 +409,7 @@ NotImplementedError
 
 I have made a tentative timeline to follow.I will stick to my timeline and be as much efficient as it requires.
 
-### Pre-GSoC 
+### Pre-GSoC
 
 I am planning to get a hold of SymPy during April-May.I am planning to resolve as many issues as possible and read the complete documentation related to rs_series and fps.I have already started implementing one of the function rs_acos of ring_series and will try to merge all the pull-requests that I have opened.
 
@@ -425,13 +430,13 @@ I will complete and wrap up everything of Phase-1 and start working on phase-2 a
 ### Week 6,7
 I will start working on Phase-2.I will implement those functions mentioned above and write tests for them.
 
-### Week 8,9 
+### Week 8,9
 I will wrap up everything in phase-2 .I will document my work too.
 
 ### Week 10,11
 I will work on phase-3 ideas and discuss with mentor. I will write tests for them as well as complete the whole work.I will document my work too.
 
-### Week 12 
+### Week 12
 I will complete the left-out work and plan to write a blog on the work-done,my experience with SymPy as well as with the mentors.
 
 ### Post-GSoC
