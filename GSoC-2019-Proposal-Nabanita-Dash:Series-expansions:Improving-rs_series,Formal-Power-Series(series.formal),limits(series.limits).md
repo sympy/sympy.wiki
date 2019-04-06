@@ -221,8 +221,8 @@ class rs_laurent(LaurentSeries):
         def __div__(self, other):
             if(self.ring.ngens == 1 and other.ring.ngens == 1):
                 x = ((self.ring).gens)[0]
-            return self * other**(-1)
-```
+            return self * other**(-1)```
+
 For rs_fourier,we can use
 ```
 
@@ -235,8 +235,8 @@ For rs_fourier,we can use
     def __fourier_sin__(func,limits,n):
     x,L=limits[0],limits[2]-limits[1]
         sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits),n)/L
-        return sin_term    
-```
+        return sin_term```    
+
 b)I think the present ring_series needs to be improved by adding more functions to it.I think the present functions in it are okay.I want to implement new ring_series functions for making it easier to handle. Like there isn't any ring series for rs_csc for cosecx series or for secx series. I want to add it to ring_series to make the implementation of other functions using these will be smooth and efficient.
 
 ``csc x = x**(-1) + x/6 + 7*x**3/360 + 31*x**5/15120 + ...  , for 0<|x|<pi``
@@ -271,15 +271,15 @@ Singularities with leading term consisting of nested logarithms, e.g., lnlnlnz, 
 
 The reference and example is from mathworld.wolfram.com
 
-``hyperbolic arc sine
+```hyperbolic arc sine
 
 Function ASinH(value As Double) As Double
 
     ASinH = Log(value + Sqr(value * value + 1))
 
-End Function``
+End Function```
 
-`` hyperbolic arc cosine
+``` hyperbolic arc cosine
 
   error if NUMBER is inside the range [-1,1]
 
@@ -287,9 +287,9 @@ Function ACosH(value As Double) As Double
 
     ACosH = Log(value + Sqr(value * value - 1))
 
-End Function
-``
-``hyperbolic arc tangent
+End Function```
+
+```hyperbolic arc tangent
 
   error if value is zero
 
@@ -297,17 +297,17 @@ Function ATanH(value As Double) As Double
 
     ATanH = Log((1 / value + 1) / (1 / value - 1)) / 2
 
-End Function
-``
-`` hyperbolic arc cotangent
+End Function```
+
+``` hyperbolic arc cotangent
 
 Function ACotH(value As Double) As Double
 
     ACotH = Log((value + 1) / (value - 1)) / 2
 
-End Function``
+End Function```
 
-``hyperbolic arc secant
+```hyperbolic arc secant
 
   error if value is outside the range [-1,1]
 
@@ -315,15 +315,15 @@ Function ASecH(value As Double) As Double
 
     ASecH = Log((Sqr(1 - value * value) + 1) / value)
 
-End Function``
+End Function```
 
-`` hyperbolic arc cosecant
+```hyperbolic arc cosecant
 
 Function ACscH(value As Double) As Double
 
     ACscH = Log((Sgn(value) * Sqr(1 + value * value) + 1) / value)
 
-End Function``
+End Function```
 
 the reference is from devx.com
 
@@ -337,8 +337,8 @@ print(fps(f, x).truncate(8))
 
 output:ValueError:
  
-(n**2 + 2*n)/x**2  contains non-linear terms in the variables to be evaluated
-```
+(n**2 + 2*n)/x**2  contains non-linear terms in the variables to be evaluated```
+
 ```
 f = x**(n - 2)*cos(x)
 
@@ -346,8 +346,8 @@ print(fps(f, x).truncate())
 
 output:ValueError:
 
-(n**2 - 3*n + 2)/x**2 contains non-linear terms in the variables to be evaluated
-```
+(n**2 - 3*n + 2)/x**2 contains non-linear terms in the variables to be evaluated```
+
 ```
 f = x**n*log(1 + x)
 
