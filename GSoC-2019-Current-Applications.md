@@ -18,5 +18,4 @@ GSoC 2019 Application Nabanita Dash: [Series Expansion](https://docs.google.com/
 
 GSoC 2019 Application Ritu Raj Singh: [ODEs Module](https://drive.google.com/file/d/1QQbRERLOHoN6DnH3kS92B_n0OETIcP3s/view?usp=sharing)
 
-GSoC 2019 Application Abhinav Anand : [Implementation of Vector Integration] 
-(https://docs.google.com/document/d/1zBWAMf0q9NTfehBCe0tU9H8FTjSPtd7LDRGZxFONUZw/edit?usp=sharing)
+GSoC 2019 Application Abhinav Anand : [Implementation of Vector Integration](https://docs.google.com/document/d/1zBWAMf0q9NTfehBCe0tU9H8FTjSPtd7LDRGZxFONUZw/edit?usp=sharing)
