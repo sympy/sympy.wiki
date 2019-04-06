@@ -398,7 +398,8 @@ Wrong Result is printed as 0
 3) limit(sin(a*x)/b*x,x,0) = a/b   , for b!=0
 Wrong Result is printed as 0
 ```
-```4) limit(N**x,x,oo) = 1*sign(1/(N-1))
+```
+4) limit(N**x,x,oo) = 1*sign(1/(N-1))
 NotImplementedError
 ```
 ```
