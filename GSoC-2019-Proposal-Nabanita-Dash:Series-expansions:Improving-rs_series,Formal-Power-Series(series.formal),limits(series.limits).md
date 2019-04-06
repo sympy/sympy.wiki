@@ -27,32 +27,21 @@ Degree : BTech
 I have been programming since last two years and from last one year in Python.Apart from Python I am proficient in C,C++,JAVA. For version control I use git and have been using Linux Ubuntu 18.04LTS.Apart from that I have used Gerrit. My favourite text-editor is _nano_ because of its efficiency and easy to use . 
 
 I like python dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in https://github.com/sympy/sympy/pull/16551/commits/fe5a27120a30a1a2fa91d2c88375e488fd116707
-```
-@XFAIL
+
+```@XFAIL
 def test_atan2():
-
-
-
 R, x = ring('x', EX)
-
-
-
 assert rs_atan(I,x,5) == EX(atan(I))
-
-
-
 assert rs_atan(I + a,x,3) == EX(atan(I +a))
-
-
 assert rs_atan(I*a,x,3) == EX(atan(I*a))```
 
 I like that SymPy has set up all its small tasks such as as``_numer_denom`` , ``as_independent`` and larger modules such as ``series``,``integrate`` in an ordered fashion. It is so huge that it has covered almost everything. Symbolic integration and series expansion  are my favourite. My favourite feature is SymPy is ``rational_independent`` which returns a list of all the rationally independent terms.
 
 eg.
 
-```>>> rational_independent([x**2, sin(x), x*sin(x), x**3], x)
+``>>> rational_independent([x**2, sin(x), x*sin(x), x**3], x)``
 
-[x3+x2,xsin(x)+sin(x)]```
+``[x3+x2,xsin(x)+sin(x)]``
 
 
 As a college project I have used LaTeX as in https://drive.google.com/drive/u/0/folders/1xwVXp1xuco688wkVbqygT2pFTONL3NXa
@@ -155,15 +144,15 @@ rs_series is a function thats takes an expr and returns its expansion by using r
 cos(b)*cos(c)*tan(b)*a - sin(b)*sin(c)*tan(b)*a + sin(b)*cos(c)*tan(b)```
 
 It takes very less time to manipulate and return values.
-```
->>> %timeit ((sin(a) + cos(a))**10).series(a, 0, 5)
 
-1 loops, best of 3: 1.33 s per loop
+```>>> %timeit ((sin(a) + cos(a))**10).series(a, 0, 5)
 
->>> %timeit rs_series((sin(a) + cos(a))**10, a, 5)
+1 loops, best of 3: 1.33 s per loop```
 
-100 loops, best of 3: 4.13 ms per loop
-```
+```>>> %timeit rs_series((sin(a) + cos(a))**10, a, 5)
+
+100 loops, best of 3: 4.13 ms per loop```
+
 In order to know which ring is used for the given expression,rs_series uses sring and other functions of polys.
 
 rs_series is not so developed,so I want to develop and create some functions that it can be completely replaced by series in SymPy.
@@ -235,7 +224,7 @@ For rs_fourier,we can use
     def __fourier_sin__(func,limits,n):
     x,L=limits[0],limits[2]-limits[1]
         sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits),n)/L
-        return sin_term```    
+        return sin_term ```    
 
 b)I think the present ring_series needs to be improved by adding more functions to it.I think the present functions in it are okay.I want to implement new ring_series functions for making it easier to handle. Like there isn't any ring series for rs_csc for cosecx series or for secx series. I want to add it to ring_series to make the implementation of other functions using these will be smooth and efficient.
 
