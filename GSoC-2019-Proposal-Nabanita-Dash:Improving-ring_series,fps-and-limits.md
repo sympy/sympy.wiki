@@ -1,4 +1,4 @@
-GSoC 2019 Proposal Nabanita Dash:Series expansions
+GSoC 2019 Proposal Nabanita Dash:Improving ring_series,fps and limits
 
 ## About Me:
 
