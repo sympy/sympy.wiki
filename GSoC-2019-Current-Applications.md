@@ -14,7 +14,7 @@ GSoC 2019 Application Shubham Kumar Jha: [Improving Assumptions](https://github.
 
 GSoC 2019 Application Divyanshu Thakur: [Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2019-Application-Divyanshu:-Group-Theory)
 
-GSoC 2019 Application Nabanita Dash: [Series Expansion](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Nabanita-Dash:Series-expansions)
+GSoC 2019 Application Nabanita Dash: [Series Expansion](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Nabanita-Dash:Improving-ring_series,fps-and-limits)
 
 GSoC 2019 Application Ritu Raj Singh: [ODEs Module](https://drive.google.com/file/d/1QQbRERLOHoN6DnH3kS92B_n0OETIcP3s/view?usp=sharing)
 
