@@ -27,7 +27,7 @@ I am reasonably comfortable with Git and Github. I have been using these over th
 
 ### SOURCE
 Because of my keen interest in benchmarking and profiling codes, I went through the issues with label "Performance".
-I found https://github.com/sympy/sympy/issues/16249 issue intriguing.
+I found https://github.com/sympy/sympy/issues/16249 issue intriguing. Below, I have described how I found the bottleneck for slow performance of Min/Max and further how I tried to substitute it with a code having better complexity.
 
 ### ANALYSIS
 Going through the comments and part of the codebase involved, I deduced that performance is being affected by the high complexity(O(n**2)) of the function(_find_localzeros) which was being called during the computation of the output.I observed that the high complexity is high  because the function is comparing every pair of arguments 
@@ -279,7 +279,61 @@ More or less, the project can be broken into 3 stages:
 ### Implementation Plans
 I think the most important part of this project would be correctly identifying the patches or files in the codebase which are making computation slower and then adding benchmarks for them. Since this will help in identifying the code which has to be substituted to improve performance.
 
-I would like to break the process into smaller parts which will help me provide a better insight to solve the problems.
+I would like to break the process into smaller parts which will help me provide a better insight to solve the problems. Going through the issues with tags "Performance" in the sympy repository I found the following issues intriguing and I would like to work benchmark and profile them and then find a substitute to improve performance.(following the steps of the above case study)
+
+1. [solve is very slow for linear equation system ](https://github.com/sympy/sympy/issues/14694)
+2. [Sum of many variable is slow](https://github.com/sympy/sympy/issues/13945)
+3. [Printing expressions in exceptions can be expensive](https://github.com/sympy/sympy/issues/8309)
+4. [Matrix multiplication is slow](https://github.com/sympy/sympy/issues/8236)
+ 
+
+## TimeLine
+
+My semester will end on 1st May; hence I am not including the time before 1st May 2019 in the timeline. In this period, however, I would like to work on the stats module and try to stay ahead of the timeline.
+
+Listed below is the tentative timeline I would follow:
+
+**Pre Selection Period + Community Bonding Period**
+
+**May 2 - May 27**
+
+The goal in this period would be to:
+
+* Through analysis of the present benchmarking repository of sympy( https://github.com/sympy/sympy_benchmarks) and digging out the regressions which could be further investigated.
+I will add the issue which issues to be investigated in the list which i have prepared above.
+Since the work I will do will always depend upon the results of profiling and benchmarking and the bottlenecks which I will find. So, the timeline I am writing below would be a bit uncertain and can change according to the results.
+
+
+### The Coding Period
+
+**MAY 27 - JUNE 10(Week 1,2)**
+
+Profiling and benchmarking half the issues which I have in the list(of issues) above. Analyzing the results of the profiling identifying the bottleneck.(All the steps which I am writing here would be implemented the way I have described in my case above)
+
+**June 20 - June 24 (Week 3,4)**
+Add new benchmarks as needed on the basis of results obtained in the previous week in the sympy repository.
+And start substituting the bottlenecks with better algorithms (if possible).
+
+**Phase 1 Evaluation**
+
+**June 24 - July 8 (Week 5, 6)**
+Profiling and benchmarking the other half the issues which I have in the list(of issues) above. Analyzing the results of the profiling identifying the bottleneck.
+
+**July 8 - July 24 (Week 7,8)**
+Add new benchmarks as needed on the basis of results obtained in the previous week in the sympy repository.
+Substitute the bottlenecks with better algorithms (if possible).
+
+**Phase 2 Evaluation**
+
+**July 22 - August 19 (Week 9,10,11,12)**
+I will try to profile and add required benchmarks for maximum possible regressions and issues in the previous weeks  so in this period my main aim would be substituting the bottlenecks.
+
+**August 19 - August 26 (Week 13)**
+Completion of any backlog before marking the completion of the project.
+
+**Final Submission**
+
+
 
 
 # Contributions to Sympy
