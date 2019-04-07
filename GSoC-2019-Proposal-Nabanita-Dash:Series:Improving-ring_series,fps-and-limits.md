@@ -1,4 +1,4 @@
-GSoC 2019 Proposal Nabanita Dash:Improving ring_series,fps and limits
+## GSoC 2019 Proposal Nabanita Dash:Improving ring_series,fps and limits
 
 ## About Me:
 
@@ -8,9 +8,13 @@ Name: Nabanita Dash
 
 Email:  dashnabanita@gmail.com
 
+Phone: +91 8249665459
+
 GitHub profile: https://www.github.com/Naba7
 
 Other username : chad7
+
+Time-zone : IST / (UTC + 5:30) 
 
 
 # The Institute:
