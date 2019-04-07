@@ -1,4 +1,4 @@
-GSoC 2019 Proposal Nabanita Dash:Series expansions:Improving rs_series,Formal Power Series(series.formal),limits(series.limits)
+GSoC 2019 Proposal Nabanita Dash:Series expansions
 
 ## About Me:
 
