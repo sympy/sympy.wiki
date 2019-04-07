@@ -768,6 +768,8 @@ in addition to the automatic listing below.**
   * `nc_simplify` can get better simplifications and now works on instances of `MatrixExpr` ([#15142](https://github.com/sympy/sympy/pull/15142) by [@valglad](https://github.com/valglad))
 
 * solvers
+  * Fix `linear_eq_to_matrix` on distributed terms. ([#16578](https://github.com/sympy/sympy/pull/16578) by [@cbm755](https://github.com/cbm755))
+
   * Rename order_reducible to nth_order_reducible ([#16399](https://github.com/sympy/sympy/pull/16399) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   *  check for variable number of functions and equations in ode.py ([#16168](https://github.com/sympy/sympy/pull/16168) by [@divyanshu132](https://github.com/divyanshu132))
