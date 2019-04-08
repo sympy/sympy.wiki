@@ -14,9 +14,9 @@ My work in Sympy during summer would be to figure out these bottlnecks, creating
 **University**: Birla Institute Of Technology,Mesra,Ranchi,India.
 
 ## Programming Background
-I am a second-year undergraduate student of Computer Science and Engineering at Birla Institute Of Technology,Mesra,Ranchi,India.
+I am a second-year undergraduate student of Computer Science and Engineering at Birla Institute Of Technology, Mesra, Ranchi, India.
 
-Being a student of computer science department, my primary interest has always been in Mathematics and Computer Science. I have 2 years of programming experience in Python. I have also developed some projects uisng python.
+Being a student of computer science department, my primary interest has always been in Mathematics and Computer Science. I have 2 years of programming experience in Python. I have also developed some projects using python.
 
 I am reasonably comfortable with Git and Github. I have been using these over the past months for contributing to Sympy and otherwise making me quite comfortable with them.
 
@@ -30,7 +30,7 @@ Because of my keen interest in benchmarking and profiling codes, I went through 
 I found https://github.com/sympy/sympy/issues/16249 issue intriguing. Below, I have described how I found the bottleneck for slow performance of Min/Max and further how I tried to substitute it with a code having better complexity.
 
 ### ANALYSIS
-Going through the comments and part of the codebase involved, I deduced that performance is being affected by the high complexity(O(n**2)) of the function(_find_localzeros) which was being called during the computation of the output.I observed that the high complexity is high  because the function is comparing every pair of arguments 
+Going through the comments and part of the codebase involved, I deduced that performance is being affected by the high complexity(O(n**2)) of the function(_find_localzeros) which was being called during the computation of the output.I observed that the high complexity is because the function is comparing every pair of arguments 
 
 ### Profiling the part of codebase involved for output computation
 Input : I tried to find the Maximum value among 50 numbers.
@@ -100,10 +100,10 @@ The results I got after profiling are:
        26    0.000    0.000    0.000    0.000 {method 'update' of 'set' objects}
 
 ### Analysis
-Analyzing the results i found that _is_connected is being called a large number of times(for comparing)and this number increases manifold when the number of values passed as argument will increase.
+Analyzing the results I found that _is_connected is being called a large number of times(for comparing)and this number increases manifold when the number of values passed as argument will increase.
 
 ### Designing A Substitute
-I divided the _find_localzeros function into subparts and deduced that the number of comparisons can be reduced  if the arguments can be sorted. But this approach can be used only for numerical values and not symbolic.  As the complexity of the built-in function of python for sorting is O(n*logn). I tried to use that for performance improvement. This approach help me to get rid of _is_connected function for numerical values.
+I divided the _find_localzeros function into subparts and deduced that the number of comparisons can be reduced  if the arguments can be sorted. But this approach can be used only for numerical values and not symbolic.  As the complexity of the built-in function of python for sorting is O(n*logn). I tried to use that for performance improvement. This approach helped me to get rid of _is_connected function for numerical values.
 
 ### Profiling the optimized code
 I did profiling using the same input as in the above case and got the following result.
@@ -266,7 +266,7 @@ More or less, the project can be broken into 3 stages:
 
 ****STAGE 2****
 
-**Designing A Substitute** : A better approach with optimization has to be searched and its validity can be tested by profiling and comparing the output with outputs of profiling of current code as I did in the above case study.
+**Designing A Substitute** : A better approach with optimization has to be searched and its validity can be tested by profiling and comparing the output, with outputs of profiling of current code, as I did in the above case study.
 
 
 ****STAGE 3****
@@ -279,7 +279,7 @@ More or less, the project can be broken into 3 stages:
 ### Implementation Plans
 I think the most important part of this project would be correctly identifying the patches or files in the codebase which are making computation slower and then adding benchmarks for them. Since this will help in identifying the code which has to be substituted to improve performance.
 
-I would like to break the process into smaller parts which will help me provide a better insight to solve the problems. Going through the issues with tags "Performance" in the sympy repository I found the following issues intriguing and I would like to work benchmark and profile them and then find a substitute to improve performance.(following the steps of the above case study)
+I would like to break the process into smaller parts which will help me provide a better insight to solve the problems. Going through the issues with tags "Performance" in the sympy repository I found the following issues intriguing and I would like to benchmark and profile them and then find a substitute to improve performance.(following the steps of the above case study)
 
 1. [solve is very slow for linear equation system ](https://github.com/sympy/sympy/issues/14694)
 2. [Sum of many variable is slow](https://github.com/sympy/sympy/issues/13945)
@@ -289,18 +289,17 @@ I would like to break the process into smaller parts which will help me provide 
 
 ## TimeLine
 
-My semester will end on 1st May; hence I am not including the time before 1st May 2019 in the timeline. In this period, however, I would like to work on the stats module and try to stay ahead of the timeline.
-
+My semester will end on 1st May; hence I am not including the time before 1st May 2019 in the timeline.
 Listed below is the tentative timeline I would follow:
 
 **Pre Selection Period + Community Bonding Period**
 
 **May 2 - May 27**
 
-The goal in this period would be to:
+The goal in this period would be:
 
-* Through analysis of the present benchmarking repository of sympy( https://github.com/sympy/sympy_benchmarks) and digging out the regressions which could be further investigated.
-I will add the issue which issues to be investigated in the list which i have prepared above.
+* Through analysis of the present benchmarking repository of sympy( https://github.com/sympy/sympy_benchmarks) and digging out the regressions which could be further investigated.I will add the issue which can be investigated in the list which I have prepared above.
+
 Since the work I will do will always depend upon the results of profiling and benchmarking and the bottlenecks which I will find. So, the timeline I am writing below would be a bit uncertain and can change according to the results.
 
 
@@ -308,7 +307,7 @@ Since the work I will do will always depend upon the results of profiling and be
 
 **MAY 27 - JUNE 10(Week 1,2)**
 
-Profiling and benchmarking half the issues which I have in the list(of issues) above. Analyzing the results of the profiling identifying the bottleneck.(All the steps which I am writing here would be implemented the way I have described in my case above)
+Profiling and benchmarking half the issues which I have in the list(of issues) above. Analyzing the results of the profiling to identify the bottleneck.(All the steps which I am writing here would be implemented the way I have described in my case study above)
 
 **June 20 - June 24 (Week 3,4)**
 Add new benchmarks as needed on the basis of results obtained in the previous week in the sympy repository.
@@ -333,6 +332,12 @@ Completion of any backlog before marking the completion of the project.
 
 **Final Submission**
 
+### Any Plans/Commitments (During GSoC)
+I have no prior plans or commitments during this summer.
+My end-semester exams will end on 1st May and the new semester starts around 15th July. (But I can manage academics and gsoc work in parallel, and will compensate in advance for this in the community bonding period)
+Hence I can give about 50 hours per week throughout the whole program.
+
+
 
 # Contributions to Sympy
 
@@ -348,6 +353,16 @@ The following are the lists of merged/open pull requests I have created(listed i
 
 [#16509](https://github.com/sympy/sympy/pull/16509) Perfromance : Made changes to improve computation time when the number of arguments in Min/Max is large.(Open)
 
+**References**
+* https://github.com/sympy/sympy/issues
+
+* https://stackoverflow.com/questions/5232052/what-are-the-different-code-benchmarking-techniques
+
+* https://www.quora.com/What-is-the-time-complexity-of-the-Python-built-in-sorted-function
+
+* https://docs.python.org/2/library/profile.html
+
+* https://github.com/sympy/sympy_benchmarks
 
 
 
