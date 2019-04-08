@@ -1,0 +1,1 @@
+GSoC 2019 Proposal Brijesh Vora: [Implement-Solvers-in-Symengine](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Brijesh-Vora:-Implement-Solvers-in-Symengine)
