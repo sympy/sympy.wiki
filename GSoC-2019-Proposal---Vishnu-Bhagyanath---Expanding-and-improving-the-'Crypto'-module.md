@@ -114,3 +114,5 @@ Patch requirement
 2.**[PR #16516](https://github.com/sympy/sympy/pull/16516)(Closed - Merged)** : Implementing ROT13 and Atbash in Crypto.
 
 *I opened this pull request to start with the simplest implementation possible in the crypto module, where I plan to contribute more. I learnt about the code quality required at SymPy through this PR and also the tests to implement when creating a new function*
+
+*I had further plans to submit a PR involving some actual coding before the application phase but got caught up with a bit of college work in the middle, and intend to do so as soon as possible.*
