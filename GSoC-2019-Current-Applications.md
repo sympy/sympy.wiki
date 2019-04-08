@@ -23,3 +23,6 @@ GSoC 2019 Application Abhinav Anand : [Implementation of Vector Integration](htt
 GSoC 2019 Application Ankit Pandey: [Codegen Matrix Expressions](https://anpandey.github.io/gsoc/gsoc-application.pdf)
 
 GSoC 2019 Application Arooshi Verma: [System Dynamics: Bond Graph Tools](https://docs.google.com/document/d/1yjRjBZgTK5bDytG1VzktsBYfwI2Hn-8KQIiLGqY088Q/edit?usp=sharing)
+
+GSoC 2019 Application Shiksha Rawat: [Benchmarks and performance]
+(https://github.com/sympy/sympy/wiki/GSoC-2019-Application-SHIKSHA-RAWAT-:-Benchmarks-and-performance)
