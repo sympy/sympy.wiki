@@ -41,6 +41,7 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 * (**Merged**) `Replaced var[0] with v1[0] in diophantine.py` [#16117](https://github.com/sympy/sympy/pull/16117)
 * (**Merged**) `Disallow circles with imaginary radius.` [16158](https://github.com/sympy/sympy/pull/16158)
 * (**Merged**) `Added class to represent unevaluated laplacian.` [#16158](https://github.com/sympy/sympy/pull/16199)
+* (**Merged**) `core.relational.py: Eq without rhs now raises ValueError` [#16567](https://github.com/sympy/sympy/pull/16567)
 ## The Project
 ### Overview
 ### Motivation
