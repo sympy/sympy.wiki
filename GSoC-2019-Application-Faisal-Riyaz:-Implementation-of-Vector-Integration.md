@@ -48,5 +48,15 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 ### The Plan
 ## Proposed Timeline
 ### Post GSoC
+If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
+I plan to actively maintain and review vector module. I am looking forward for a long term association with Sympy Community.
 ### Time commitment
+
+I will be able to devote 40 hours for Sympy per week on an average.
+I plan to devote around 5-6 hours on weekdays and 7-8 hours on weekends.
+
+I will be doing a research internship at RISE-lab, IIT madras under Professor V. Kamakoti. 
+The internship will last between June 8, 2019 to July 31, 2019. Although a large portion of GSoC coding period will overlap with research internship, I assure the community that it will not affect my work and commitment toward GSoC project. I have been contributing to Sympy from November. I am familiar  I am confident that i will be able to get more than enough time for GSoC. 
+
+I plan to start early and complete important and difficult part of project before first evaluation. 
 ## References
