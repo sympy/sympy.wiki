@@ -25,3 +25,5 @@ GSoC 2019 Application Ankit Pandey: [Codegen Matrix Expressions](https://anpande
 GSoC 2019 Application Arooshi Verma: [System Dynamics: Bond Graph Tools](https://docs.google.com/document/d/1yjRjBZgTK5bDytG1VzktsBYfwI2Hn-8KQIiLGqY088Q/edit?usp=sharing)
 
 GSoC 2019 Application Shiksha Rawat: [Benchmarks and performance](https://github.com/sympy/sympy/wiki/GSoC-2019-Application-SHIKSHA-RAWAT-:-Benchmarks-and-performance)
+
+GSoC-2019-Application Brijesh-Vora: [Implement-Solvers-in-Symengine](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Brijesh-Vora:-Implement-Solvers-in-Symengine)
