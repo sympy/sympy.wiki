@@ -334,21 +334,19 @@ Completion of any backlog before marking the completion of the project.
 **Final Submission**
 
 
-
-
 # Contributions to Sympy
 
 ### Pull requests
 
 The following are the lists of merged/open pull requests I have created(listed in chronological order)
 
-[#15744](https://github.com/sympy/sympy/pull/15744) Mod Function : Made changes to give simplified output when dividend is a multiple of divisor.
+[#15744](https://github.com/sympy/sympy/pull/15744) Mod Function : Made changes to give simplified output when dividend is a multiple of divisor.(Closed)
 
-[#15842](https://github.com/sympy/sympy/pull/15842) Printing: Added root_noatation flag in latex.py and pretty.py. And updated docstrings and tests files according to the changes.
+[#15842](https://github.com/sympy/sympy/pull/15842) Printing: Added root_noatation flag in latex.py and pretty.py. And updated docstrings and tests files according to the changes.(Merged)
 
-[#15901](https://github.com/sympy/sympy/pull/15901) Printing : Added root_noatation flag in mathml.py.
+[#15901](https://github.com/sympy/sympy/pull/15901) Printing : Added root_noatation flag in mathml.py.(Merged)
 
-[#16509](https://github.com/sympy/sympy/pull/16509) Perfromance : Made changes to improve computation time when the number of arguments in Min/Max is large.
+[#16509](https://github.com/sympy/sympy/pull/16509) Perfromance : Made changes to improve computation time when the number of arguments in Min/Max is large.(Open)
 
 
 
