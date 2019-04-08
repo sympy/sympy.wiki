@@ -56,6 +56,10 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  *  nT function should provide faster partition counting for integers ([#16459](https://github.com/sympy/sympy/pull/16459) by [@abhinav28071999](https://github.com/abhinav28071999) and [@smichr](https://github.com/smichr))
+
+  * nT always returns Integer for integer input ([#16459](https://github.com/sympy/sympy/pull/16459) by [@abhinav28071999](https://github.com/abhinav28071999) and [@smichr](https://github.com/smichr))
+
   * fixed a bug with eval_rewrite_as_atan ([#16385](https://github.com/sympy/sympy/pull/16385) by [@OrestisVaggelis](https://github.com/OrestisVaggelis) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
