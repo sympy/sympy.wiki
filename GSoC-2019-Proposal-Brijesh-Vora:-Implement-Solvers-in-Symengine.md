@@ -248,17 +248,17 @@ If the time permits I would also like to implement polysys.py, bivariate.py,  de
 
 ## Contributions to Sympy
 
-**Reviewed the PR**: #15378
+**Reviewed the PR**: [#15378](https://github.com/sympy/sympy/pull/15378)
 
-**Reviewed the PR** :#1401 
+**Reviewed the PR** :[#1401](https://github.com/symengine/symengine/pull/1401) 
 
-**closed PR**: #16256
+**closed PR**: [#16256](https://github.com/sympy/sympy/pull/16256)
 
-**Opened a PR**: #16580
+**Opened a PR**: [#16580](https://github.com/sympy/sympy/pull/16580)
 
 ## Contributions to other organization:
 
-**Merged PR**: #27151 in godot. ( C++ )
+**Merged PR**: [#27151](https://github.com/godotengine/godot/pull/27151) in godot. ( C++ )
 
 
 ## TIMELINE
