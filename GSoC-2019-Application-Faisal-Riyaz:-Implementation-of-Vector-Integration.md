@@ -51,10 +51,27 @@ I would like to add the feature of
 #### Surface
 #### Volume
 #### Integration over Curve
+Line integrals may appear in any one of these forms:
+
+1. I = \int_{C} \mathbf{V}.dr
+
+2 ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%5Cmathbf%7BV%7D%20%5Ctimes%20dr)
+
+3 ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%7B%5Cphi%20%7D%20d%5Cmathbf%7Br%7D)
+ 
 ##### Length of Curve
 #### Integration over Surface
+Surface integrals may appear in any one of these forms:
+
+1. 
+
+2. 
+
+3. 
+
 ##### Surface Area
 #### Integration over Volume
+Volume integrals are simpler and has one form as volume element is a scalar.
 ##### Volume
 #### Stokes's Theorem
 #### Gauss's Theorem
