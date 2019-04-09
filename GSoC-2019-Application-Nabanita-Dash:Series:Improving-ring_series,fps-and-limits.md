@@ -6,9 +6,8 @@
 
 Name: Nabanita Dash
 
-Email:  b117030@iiit-bh.ac.in
-
-        dashnabanita@gmail.com
+Email:  b117030@iiit-bh.ac.in,   
+       dashnabanita@gmail.com
 
 Phone: +91 8249665459
 
