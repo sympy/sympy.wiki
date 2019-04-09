@@ -1,4 +1,4 @@
-## GSoC 2019 Proposal Nabanita Dash:Improving ring_series,fps and limits
+Improving ring_series,fps and limits
 
 ## About Me:
 
@@ -6,15 +6,16 @@
 
 Name: Nabanita Dash
 
-Email:  dashnabanita@gmail.com
+Email:  b117030@iiit-bh.ac.in
+          dashnabanita@gmail.com
 
 Phone: +91 8249665459
 
-GitHub profile: https://www.github.com/Naba7
+GitHub profile: @Naba7
 
 Other username : chad7
 
-Time-zone : IST / (UTC + 5:30) 
+Time-zone : IST / (UTC + 5:30)
 
 
 # The Institute:
@@ -28,9 +29,10 @@ Year: Sophomore
 Degree : BTech
 
 # Programming Background
-I have been programming since last two years and from last one year in Python.Apart from Python I am proficient in C,C++,JAVA. For version control I use git and have been using Linux Ubuntu 18.04LTS.Apart from that I have used Gerrit. My favourite text-editor is _nano_ because of its efficiency and easy to use .
+I have been programming from the past two years in different languages like C,C++,Java,and Python. Out of all I love programming in Python more.
+Not only I contribute to open source software,but also ardently use it. I have been using Ubuntu as my primary development environment and Git and Github(and sometimes Gerrit) for managing my projects while working in a team. My favourite text-editor is Nano/vim because of its efficiency and easy to use . I also use Sublime text Editor and Jupyter Notebook for my personal projects in python.
 
-I like python dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in https://github.com/sympy/sympy/pull/16551/commits/fe5a27120a30a1a2fa91d2c88375e488fd116707
+Coming to expressing my love for Python(and SymPy in specific),I would like to take this opportunity to explain what certain features of Python I really loved working on.I like python Dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys and values.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in https://github.com/sympy/sympy/pull/16551/commits/fe5a27120a30a1a2fa91d2c88375e488fd116707
 ```
 @XFAIL
 def test_atan2():
@@ -48,74 +50,95 @@ eg.
 [x3+x2,xsin(x)+sin(x)]
 ```
 
-As a college project I have used LaTeX as in https://drive.google.com/drive/u/0/folders/1xwVXp1xuco688wkVbqygT2pFTONL3NXa
+As a college project I have used LaTeX as in here
 
 I am interested in Machine learning,Deep learning especially Natural Language Processing. Below are the links to my projects:
 
-1.https://www.github.com/Naba7/Machine_learning
+1. Machine_Learning_Projects
 
-2.https://github.com/Naba7/DeepLearningProjects
+2. Deep_Learning_Projects
 
-My mathematical background is sufficient for the project as I have taken courses on Discrete Mathematics,ODE and PDE,Computational Number Theory,Linear Algebra.I am familiar with real and complex analysis.
+My mathematical background is sufficient for the project as I have taken courses on Discrete Mathematics,Ordinary Differential Equations and Partial Differential Equations,Computational Number Theory,Linear Algebra.I am familiar with real and complex analysis.
 
 ## My Contributions
 
-I am a contributor of Coala organisation.
+I am a contributor of Coala organisation. I had participated in Coala winter of code in last year and I got introduced to open source for the first time. 
 
-1)SymPy
-### Merged Pull Request
+### 1)SymPy
 
-https://github.com/sympy/sympy/pull/16198 :
-I resolved this while I had created an issue #16193,git:// don’t do server notifications but https:// do.
-https://github.com/sympy/sympy/pull/16402 :
-Changed mpf(0) to None in S.Zero
+I have contributed to ``evalf``, ``sets``, ``subs``,``rs_series`` in SymPy. I have read almost the whole of ``series`` module as well as ``polys`` module.I really want to continue that streak with Google Summer of Code contributing to ring_series as well as series module.
 
-### Open Pull request
+ Merged Pull Request
 
-https://github.com/sympy/sympy/pull/16377 :
-https://github.com/sympy/sympy/pull/16551 : Added tests for rs_atan
-https://github.com/sympy/sympy/pull/16403 : Calling EmptySet using singleton
-https://github.com/sympy/sympy/pull/16479 : Created a function for iterable objects called as _subs_args
+ #16198 : I resolved this while I had created an issue #16193 ,git:// don’t do server notifications but https:// do.
+ #16402 : Changed mpf(0) to None in S.Zero
 
-https://github.com/sympy/sympy/pull/16525 : Added a new function rs_acos
+ Other Pull request
+
+ #16377 : changed mpf(0) to None (closed)
+ #16551 : Added tests for rs_atan(open)
+ #16403 : Calling EmptySet using singleton(open)
+ #16479 : Created a function for iterable objects called as _subs_args(open)
+ #16525 : Added a new function rs_acos(open)
  
-### Issue Raised
- https://github.com/sympy/sympy/issues/16193
+ Issue Raised
+
+ #16193 (closed) : git:// don’t do server notifications,but https:// does
 
 As a college project I have used LaTeX as in
-https://drive.google.com/drive/u/0/folders/1xwVXp1xuco688wkVbqygT2pFTONL3NXa
+ Algorithm_questions 
 
 2)Jupyterhub
- https://github.com/jupyterhub/outreachy/pull/26/commits/43b1f695379eb5d8234816f673a4fda471036f76
+I had participated in Outreachy last year during October,I contributed here. I had to write some code for an authenticator to read names and passwords from a csvfile and check against a list and authenticating the actual users. The open pull request is :  @here 
 
-3)I had participated in Hactoberfest in October-2018.The email from DigitalOcean got some schwag which motivated me to continue contributing to open-source organisations.
-https://docs.google.com/document/d/165lZZ7ZzZu04yoarJgtHdw6jKEGvaai5TM20QHdJYaQ/edit?usp=sharing
-My GitHub profile is https://github.com/Naba7/
+3) I successfully completed the Hactoberfest (@here) which boosted up my contributions to open source.
+
+My GitHub profile is https://github.com/Naba7/ 
 
 4)Gensim
-https://github.com/RaRe-Technologies/gensim/pull/2421.patch
+I have contributed to Gensim finding it the best place for first-timers who get introduced to NLP. Some of my contributions are : 
+Issues raised:
+#2337 : module object was not callable
+#2338 : Documentation issue;mistyping of matrices
+#2348 : Sign of lsi_vector gets reversed
+#2352 : veclen documentation
 
-https://github.com/RaRe-Technologies/gensim/pull/2421.diff
+Pull-requests:
+#2247 : fixed typo in KeyedVectors.wmdistance
+#2250 : tried fixing a bug which appeared
 
 5)Yellowbrick
- Merged Pull-request
+I actually started to know git and contributed to yellowbrick.
 
-https://github.com/Naba7/yellowbrick/pull/1 (commit- da4246d2b22e2c95e2c8ef9c83c09dcecf4e68bf)
- Open issue
+Issues Raised:
+#701 : Matplotlib version(>=3.0.0) don’t support Yellowbrick
+#702 : Broken links on quickstart documentation
+#703 : Update fit to fit_transform in Jointplot plot
+#709 : Update prediction error plot in docs
+#716 : JointPlot visualiser was not poofing
+#722 : data folder is not created 
+#723 : Parallel coordinates have different index
 
-https://github.com/DistrictDataLabs/yellowbrick/issues/615
- Code-base Blog
+Merged Pull requests:
+#715 : Repairs broken links in documentation for rank2d and jointplot
+#755 : changed labels to y vector,passed labels as list
 
-https://twitter.com/explorer_07/status/1095421705034510336 or https://github.com/Naba7/NYPD_Hunchlab
+Code-base Blog
+I had written a code-base blog using yellowbrick in one of my personal projects on detecting crimes at a particular place. The link to repository is NYPD_Hunchlab 
 
 6)Haiku
-https://review.haiku-os.org/c/haiku/+/1195
-https://github.com/HaikuArchives/BePDF/pull/86/commits/173d165fbe2737471b1e48dfc42cc9c262deffa0
-https://github.com/HaikuArchives/BePDF/pull/86/commits/255e6c5df53e2b01ac566bac5d80ce8ecd01a79e
-https://review.haiku-os.org/q/owner:dashnabanita%2540gmail.com
+
+Tickets involved with:
+#1131 : Added my name to contributors list
+#1195 : TranslationErrors.h has been moved to a different location
+#86 : Typo in file attachment as well as added hi.catkeys to translate document to hindi
+
 
 ## My Project:
 Series expansions:Improving rs_series,Formal Power Series(series.formal),limits(series.limits)
+ 
+## Abstract:
+The present series function in SymPy is very slow and full of issues and errors.In 2015 rs_series was implemented as GSoC project and now Taylor series is completely defined though not all ring_series functions have been implemented.I want to implement Laurent series and Fourier series so that negative powers can be handled using rs_series. I want to add more ring_series functions to make it more efficient to handle. As a sum of this rs_series will then be ready to get merged as main series function in SymPy. I plan to improve formal power series by adding hyperbolic arc trigonometric functions and improve limits code by adding more special functions.
 
 ### Introduction:
 
@@ -213,13 +236,13 @@ class rs_laurent(LaurentSeries):
 
         def __pow__(self, n):
             if(self.ring.ngens == 1):
-                x = ((self.ring).gens)[0]
-                prec = (self.series).degree() + 1
+            x = ((self.ring).gens)[0]
+            prec = (self.series).degree() + 1
             return rs_laurent(rs_pow(self.series, n, x, prec))
 
         def __div__(self, other):
             if(self.ring.ngens == 1 and other.ring.ngens == 1):
-                x = ((self.ring).gens)[0]
+            x = ((self.ring).gens)[0]
             return self * other**(-1)
 ```
 For rs_fourier,we can use
@@ -236,7 +259,7 @@ For rs_fourier,we can use
         sin_term = 2 * sin(2*n*pi*x/L)* rs_integrate(func * sin(2*n*pi*x/L,limits),n)/L
         return sin_term    
 ```
-b)I think the present ring_series needs to be improved by adding more functions to it.I think the present functions in it are okay.I want to implement new ring_series functions for making it easier to handle. Like there isn't any ring series for rs_csc for cosecx series or for secx series. I want to add it to ring_series to make the implementation of other functions using these will be smooth and efficient.
+b)The present ring_series needs to be improved by adding more functions to it.I want to implement new ring_series functions for making it easier to handle. Like there isn't any ring series for rs_csc for cosecx series or for secx series. I want to add it to ring_series to make the implementation of other functions using these will be smooth and efficient.
 
 ``csc x = x**(-1) + x/6 + 7*x**3/360 + 31*x**5/15120 + ...  , for 0<|x|<pi``
 
@@ -246,14 +269,12 @@ In ring_series there is already rs_exp. Negative exponential index is required t
 
 I plan to implement inverse trigonometric functions as ``rs_acos``, ``rs_asec``, ``rs_acsc``, ``rs_acot``, ``rs_asinh``, ``rs_acosh``.
 
-I have submitted a patch for rs_acos as in #16525. I will add more features to it.I want to discuss about this with my mentor.
-
-c)I plan to add imaginary number series to rs_series but I have no proper plans for it.I want to discuss with mentors on this.
+I have submitted a patch for rs_acos as in #16525. I will add more features to it.
 
 ## Phase 2
 ### Improve Formal Power Series
 
-1)The limits applied to check fps and calculate logarithmic singularity needs improvement as it creates XFAIL tests.I want to create an API that accepts the singularities points and revise it to give positive results
+1)The limits applied to check fps and calculate logarithmic singularity needs improvement as it creates XFAIL tests.I want to create an API that accepts the singularities points and revise it to give positive results.
 
 ```
 >>>f = asech(x)
@@ -268,13 +289,12 @@ log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)
 
 Singularities with leading term consisting of nested logarithms, e.g., lnlnlnz, are also considered logarithmic.
 
-The reference and example is from mathworld.wolfram.com
+The reference and example is from mathworld.wolfram
 ```
 hyperbolic arc sine
 
 Function ASinH(value As Double) As Double
-
-    ASinH = Log(value + Sqr(value * value + 1))
+ASinH = Log(value + Sqr(value * value + 1))
 
 End Function
 ```
@@ -284,8 +304,7 @@ hyperbolic arc cosine
   error if NUMBER is inside the range [-1,1]
 
 Function ACosH(value As Double) As Double
-
-    ACosH = Log(value + Sqr(value * value - 1))
+ACosH = Log(value + Sqr(value * value - 1))
 
 End Function
 ```
@@ -295,8 +314,7 @@ hyperbolic arc tangent
   error if value is zero
 
 Function ATanH(value As Double) As Double
-
-    ATanH = Log((1 / value + 1) / (1 / value - 1)) / 2
+ATanH = Log((1 / value + 1) / (1 / value - 1)) / 2
 
 End Function
 ```
@@ -304,8 +322,7 @@ End Function
 hyperbolic arc cotangent
 
 Function ACotH(value As Double) As Double
-
-    ACotH = Log((value + 1) / (value - 1)) / 2
+ACotH = Log((value + 1) / (value - 1)) / 2
 
 End Function
 ```
@@ -315,8 +332,7 @@ hyperbolic arc secant
   error if value is outside the range [-1,1]
 
 Function ASecH(value As Double) As Double
-
-    ASecH = Log((Sqr(1 - value * value) + 1) / value)
+ASecH = Log((Sqr(1 - value * value) + 1) / value)
 
 End Function
 ```
@@ -324,14 +340,13 @@ End Function
 hyperbolic arc cosecant
 
 Function ACscH(value As Double) As Double
-
-    ACscH = Log((Sgn(value) * Sqr(1 + value * value) + 1) / value)
+ACscH = Log((Sgn(value) * Sqr(1 + value * value) + 1) / value)
 
 End Function
 ```
-the reference is from devx.com
+the reference is from devx
 
-I want to add these series to improve and check logarithmic singularities.
+I want to add these series to improve and check logarithmic singularities in formal power series.
 
 2)Some symbolic summation series also don't work because of non-linear terms in series.
 ```
@@ -363,15 +378,15 @@ output:ValueError:
 
 _k*(_k + 1) + n**2 - 2*n*(_k + 1) + n contains non-linear terms in the variables to be evaluated
 ```
-So,I checked the error is in formal.py as well as in solveset.
+So,I checked the error is in formal.py as well as in solveset. I will modify the truncate() as well as fps code to make it work with non-linear terms of the variable.
 
 ## Phase 3
 ### Improving Limits
 
-I think of adding special functions for calculating limits at oo.
+I would like to add special functions for calculating limits at oo.
 
 According to,
-https://github.com/sympy/sympy/issues/14590 some special functions have been used in limits code
+ #14590 and  #15055 some special functions have been used in limits code,are not implemented till now. As the below example shows:
 ```
 def test_exponential2():
     n = Symbol('n')
@@ -380,9 +395,11 @@ def test_exponential2():
 gives ``Limit((x/(n + sin(n)) + 1)**n, n, oo, dir='-')``
 while
 ``limit((1+x/n)**n,n,oo)`` gives ``exp(x)``.
-``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo``.I can't find why the exact limits isn't shown.I want to work on this and resolve this.
+``limit(sin(n),n,oo)`` gives ``AccumBounds(-1, 1)`` and ``limit(n+sin(n),n,oo)`` gives ``oo`.
 
-As,well these these are some of the limits which have not been implemented yet.
+These limits use ``numer_denom`` and after that the special functions of limits is not used,so this results to wrong outputs.
+
+As,well these are some of the limits which have not been implemented yet.
 
 ```
 1) limit(1 + 1/2 + 1/3 + 1/4 + 1/5 + ..... + 1/n ,n,oo) = oo
@@ -409,18 +426,18 @@ NotImplementedError
 NotImplementedError
 ```
 
+I plan to implement above mentioned limits and improve limits code.
+
 ## TimeLine:
 
-I have made a tentative timeline to follow.I will stick to my timeline and be as much efficient as it requires.
+I have made a tentative timeline to follow.I will stick to my timeline and be as much efficient as it requires.I am available for 35 to 40 hours a week from May 6,2019 to September 3,2019.
 
 ### Pre-GSoC
 
-I am planning to get a hold of SymPy during April-May.I am planning to resolve as many issues as possible and read the complete documentation related to rs_series and fps.I have already started implementing one of the function rs_acos of ring_series and will try to merge all the pull-requests that I have opened.
-
-I will try to create more ring_series functions and implement them.I will learn and understand the ring_series,fps,limits code by merging more PRs.
+I am planning to get a hold of SymPy during April-May.I will resolve as many issues as possible and read the complete documentation of polys and series modules. I have already started implementing one of the function rs_acos of ring_series and will try to merge all the pull-requests that I have opened.
 
 ### Community Bonding Period(May7-May26)
-During this time I will discuss with my mentors and try to implement my ideas.I would have understood the codebase,so it won’t be a problem for me to start off soon.
+During this time I will discuss with my mentors and come up with a proper design document and implementation details covering the asks. Since I have already worked on the codebase extensively, I can focus more on the implementation challenges.
 
 ### Week 1,2
 I will start off working on Phase 1,as it will take more time than other phases.First I will implement rs_laurent with a rough class-structure creating a new module. I will be adding more new functions after discussing with my mentor.I will write tests for them.I will document my work too.
@@ -432,13 +449,13 @@ I will add those ring_series functions as mentioned above in ``Phase-1 part b an
 I will complete and wrap up everything of Phase-1 and start working on phase-2 as well as discuss ideas and implement them.I will document my work too.
 
 ### Week 6,7
-I will start working on Phase-2.I will implement those functions mentioned above and write tests for them.
+I will start working on Phase-2.I will implement singularity_check method as well as improve truncate() method of formal power series as mentioned above and write tests for them.
 
 ### Week 8,9
 I will wrap up everything in phase-2 .I will document my work too.
 
 ### Week 10,11
-I will work on phase-3 ideas and discuss with mentor. I will write tests for them as well as complete the whole work.I will document my work too.
+I will work on phase-3 ideas and discuss with my mentor. I will write tests for them as well as complete the whole work.I will document my work too.
 
 ### Week 12
 I will complete the left-out work and plan to write a blog on the work-done,my experience with SymPy as well as with the mentors.
@@ -446,7 +463,10 @@ I will complete the left-out work and plan to write a blog on the work-done,my e
 ### Post-GSoC
 I plan to work and understand the complete code-base as SymPy has fascinated me.I will continue helping new-comers and continue contributing to SymPy.
 
-I’m confident that I can finish this project in time and meet all the objectives.
+I’m confident that I can finish this project in time and meet all the objectives as:
+
+
+
 
 ## References:
 
@@ -460,3 +480,7 @@ I’m confident that I can finish this project in time and meet all the objectiv
  8) https://en.wikipedia.org/wiki/Fourier_series
  9) https://en.wikipedia.org/wiki/List_of_limits
 10) https://ocw.mit.edu/courses/mathematics/18-703-modern-algebra-spring-2013/lecture-notes/MIT18_703S13_pra_l_21.pdf
+
+11) http://www.devx.com/vb2themax/Tip/19026
+12) http://mathworld.wolfram.com/LogarithmicSingularity.html 
+
