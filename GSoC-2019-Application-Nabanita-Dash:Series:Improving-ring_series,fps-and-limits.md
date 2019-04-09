@@ -68,13 +68,13 @@ I am a contributor of Coala organisation. I had participated in Coala winter of 
 
 I have contributed to ``evalf``, ``sets``, ``subs``,``rs_series`` in SymPy. I have read almost the whole of ``series`` module as well as ``polys`` module.I really want to continue that streak with Google Summer of Code contributing to ring_series as well as series module.
 
- Merged Pull Request
+### Merged Pull Request
 
  [#16198](https://github.com/sympy/sympy/pull/16198) : I resolved this while I had created an issue [#16193](https://github.com/sympy/sympy/issues/16193) ,git:// don’t do server notifications but https:// do.
  
 [#16402](https://github.com/sympy/sympy/pull/16402) : Changed mpf(0) to None in S.Zero
 
- Other Pull request
+### Other Pull request
 
  [#16377](https://github.com/sympy/sympy/pull/16377) : changed mpf(0) to None (closed)
 
@@ -89,12 +89,12 @@ _subs_args(open)
  [#16525](https://github.com/sympy/sympy/pull/16525) : Added a new function rs_acos(open)
 
  
- Issue Raised
+### Issue Raised
 
  [#16193](https://github.com/sympy/sympy/issues/16193) (closed) : git:// don’t do server notifications,but https:// does
 
 As a college project I have used LaTeX as in
- Algorithm_questions 
+ [Algorithm_questions](https://github.com/Naba7/LaTex) 
 
 2)Jupyterhub
 I had participated in Outreachy last year during October,I contributed here. I had to write some code for an authenticator to read names and passwords from a csvfile and check against a list and authenticating the actual users. The open pull request is : [@here](https://github.com/jupyterhub/outreachy/pull/26/commits/43b1f695379eb5d8234816f673a4fda471036f76%20) 
