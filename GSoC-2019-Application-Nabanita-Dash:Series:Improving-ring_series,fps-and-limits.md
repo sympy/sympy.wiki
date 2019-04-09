@@ -1,4 +1,4 @@
-Improving ring_series,fps and limits
+# Improving ring_series,fps and limits
 
 ## About Me:
 
@@ -7,11 +7,12 @@ Improving ring_series,fps and limits
 Name: Nabanita Dash
 
 Email:  b117030@iiit-bh.ac.in
-          dashnabanita@gmail.com
+
+        dashnabanita@gmail.com
 
 Phone: +91 8249665459
 
-GitHub profile: @Naba7
+GitHub profile: [@Naba7](https://www.github.com/Naba7)
 
 Other username : chad7
 
@@ -32,7 +33,7 @@ Degree : BTech
 I have been programming from the past two years in different languages like C,C++,Java,and Python. Out of all I love programming in Python more.
 Not only I contribute to open source software,but also ardently use it. I have been using Ubuntu as my primary development environment and Git and Github(and sometimes Gerrit) for managing my projects while working in a team. My favourite text-editor is Nano/vim because of its efficiency and easy to use . I also use Sublime text Editor and Jupyter Notebook for my personal projects in python.
 
-Coming to expressing my love for Python(and SymPy in specific),I would like to take this opportunity to explain what certain features of Python I really loved working on.I like python Dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys and values.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in https://github.com/sympy/sympy/pull/16551/commits/fe5a27120a30a1a2fa91d2c88375e488fd116707
+Coming to expressing my love for Python(and SymPy in specific),I would like to take this opportunity to explain what certain features of Python I really loved working on.I like python Dictionaries because you can store large data which are related to each other like any other data-structure and extract values with their corresponding keys and values.Till now,I have used python decorator like ``@XFAIL`` which I think is an advanced feature for me. I have used it while writing some tests for rs_atan as in [#16551](https://github.com/sympy/sympy/pull/16551)
 ```
 @XFAIL
 def test_atan2():
@@ -50,13 +51,13 @@ eg.
 [x3+x2,xsin(x)+sin(x)]
 ```
 
-As a college project I have used LaTeX as in here
+As a college project I have used LaTeX as in [@here](https://github.com/Naba7/LaTex)
 
 I am interested in Machine learning,Deep learning especially Natural Language Processing. Below are the links to my projects:
 
-1. Machine_Learning_Projects
+1. [Machine_Learning_Projects](https://www.github.com/Naba7/Machine_learning)
 
-2. Deep_Learning_Projects
+2. [Deep_Learning_Projects](https://github.com/Naba7/DeepLearningProjects)
 
 My mathematical background is sufficient for the project as I have taken courses on Discrete Mathematics,Ordinary Differential Equations and Partial Differential Equations,Computational Number Theory,Linear Algebra.I am familiar with real and complex analysis.
 
@@ -70,68 +71,68 @@ I have contributed to ``evalf``, ``sets``, ``subs``,``rs_series`` in SymPy. I ha
 
  Merged Pull Request
 
- #16198 : I resolved this while I had created an issue #16193 ,git:// don’t do server notifications but https:// do.
- #16402 : Changed mpf(0) to None in S.Zero
+ [#16198](https://github.com/sympy/sympy/pull/16198) : I resolved this while I had created an issue [#16193](https://github.com/sympy/sympy/issues/16193) ,git:// don’t do server notifications but https:// do.
+ [#16402](https://github.com/sympy/sympy/pull/16402) : Changed mpf(0) to None in S.Zero
 
  Other Pull request
 
- #16377 : changed mpf(0) to None (closed)
- #16551 : Added tests for rs_atan(open)
- #16403 : Calling EmptySet using singleton(open)
- #16479 : Created a function for iterable objects called as _subs_args(open)
- #16525 : Added a new function rs_acos(open)
+ [#16377](https://github.com/sympy/sympy/pull/16377) : changed mpf(0) to None (closed)
+ [#16551](https://github.com/sympy/sympy/pull/16551) : Added tests for rs_atan(open)
+ [#16403](https://github.com/sympy/sympy/pull/16403) : Calling EmptySet using singleton(open)
+ [#16479](https://github.com/sympy/sympy/pull/16479) : Created a function for iterable objects called as _subs_args(open)
+ [#16525](https://github.com/sympy/sympy/pull/16525) : Added a new function rs_acos(open)
  
  Issue Raised
 
- #16193 (closed) : git:// don’t do server notifications,but https:// does
+ [#16193](https://github.com/sympy/sympy/issues/16193) (closed) : git:// don’t do server notifications,but https:// does
 
 As a college project I have used LaTeX as in
  Algorithm_questions 
 
 2)Jupyterhub
-I had participated in Outreachy last year during October,I contributed here. I had to write some code for an authenticator to read names and passwords from a csvfile and check against a list and authenticating the actual users. The open pull request is :  @here 
+I had participated in Outreachy last year during October,I contributed here. I had to write some code for an authenticator to read names and passwords from a csvfile and check against a list and authenticating the actual users. The open pull request is : [@here](https://github.com/jupyterhub/outreachy/pull/26/commits/43b1f695379eb5d8234816f673a4fda471036f76%20) 
 
-3) I successfully completed the Hactoberfest (@here) which boosted up my contributions to open source.
+3) I successfully completed the Hactoberfest [@here](https://hacktoberfest.digitalocean.com/) which boosted up my contributions to open source.
 
-My GitHub profile is https://github.com/Naba7/ 
+My GitHub profile is [@Naba7](https://github.com/Naba7/) 
 
 4)Gensim
 I have contributed to Gensim finding it the best place for first-timers who get introduced to NLP. Some of my contributions are : 
 Issues raised:
-#2337 : module object was not callable
-#2338 : Documentation issue;mistyping of matrices
-#2348 : Sign of lsi_vector gets reversed
-#2352 : veclen documentation
+[#2337](https://github.com/RaRe-Technologies/gensim/issues/2337) : module object was not callable
+[#2338](https://github.com/RaRe-Technologies/gensim/issues/2338) : Documentation issue;mistyping of matrices
+[#2348](https://github.com/RaRe-Technologies/gensim/issues/2348) : Sign of lsi_vector gets reversed
+[#2352](https://github.com/RaRe-Technologies/gensim/issues/2352) : veclen documentation
 
 Pull-requests:
-#2247 : fixed typo in KeyedVectors.wmdistance
-#2250 : tried fixing a bug which appeared
+[#2247](https://github.com/RaRe-Technologies/gensim/pull/2247) : fixed typo in KeyedVectors.wmdistance
+[#2250](https://github.com/RaRe-Technologies/gensim/pull/2250) : tried fixing a bug which appeared
 
 5)Yellowbrick
 I actually started to know git and contributed to yellowbrick.
 
 Issues Raised:
-#701 : Matplotlib version(>=3.0.0) don’t support Yellowbrick
-#702 : Broken links on quickstart documentation
-#703 : Update fit to fit_transform in Jointplot plot
-#709 : Update prediction error plot in docs
-#716 : JointPlot visualiser was not poofing
-#722 : data folder is not created 
-#723 : Parallel coordinates have different index
+[#701](https://github.com/DistrictDataLabs/yellowbrick/issues/701) : Matplotlib version(>=3.0.0) don’t support Yellowbrick
+[#702](https://github.com/DistrictDataLabs/yellowbrick/issues/702) : Broken links on quickstart documentation
+[#703](https://github.com/DistrictDataLabs/yellowbrick/issues/703) : Update fit to fit_transform in Jointplot plot
+[#709](https://github.com/DistrictDataLabs/yellowbrick/issues/709) : Update prediction error plot in docs
+[#716](https://github.com/DistrictDataLabs/yellowbrick/issues/716) : JointPlot visualiser was not poofing
+[#722](https://github.com/DistrictDataLabs/yellowbrick/issues/722) : data folder is not created 
+[#723](https://github.com/DistrictDataLabs/yellowbrick/issues/723) : Parallel coordinates have different index
 
 Merged Pull requests:
-#715 : Repairs broken links in documentation for rank2d and jointplot
-#755 : changed labels to y vector,passed labels as list
+[#715](https://github.com/DistrictDataLabs/yellowbrick/pull/715) : Repairs broken links in documentation for rank2d and jointplot
+[#755](https://github.com/DistrictDataLabs/yellowbrick/pull/755) : changed labels to y vector,passed labels as list
 
 Code-base Blog
-I had written a code-base blog using yellowbrick in one of my personal projects on detecting crimes at a particular place. The link to repository is NYPD_Hunchlab 
+I had written a code-base blog using yellowbrick in one of my personal projects on detecting crimes at a particular place. The link to repository is [NYPD_Hunchlab](https://github.com/Naba7/NYPD_Hunchlab) 
 
 6)Haiku
 
 Tickets involved with:
-#1131 : Added my name to contributors list
-#1195 : TranslationErrors.h has been moved to a different location
-#86 : Typo in file attachment as well as added hi.catkeys to translate document to hindi
+[#1131](https://review.haiku-os.org/c/haiku/+/1131) : Added my name to contributors list
+[#1195](https://review.haiku-os.org/c/haiku/+/1195) : TranslationErrors.h has been moved to a different location
+[#86](https://github.com/HaikuArchives/BePDF/pull/86) : Typo in file attachment as well as added hi.catkeys to translate document to hindi
 
 
 ## My Project:
@@ -185,9 +186,14 @@ In order to know which ring is used for the given expression,rs_series uses srin
 
 rs_series is not so developed,so I want to develop and create some functions that it can be completely replaced by series in SymPy.
 
-Since Taylor Series has already been well defined as in rs_series.I plan to implement rs_laurent,rs_fourier,rs_fourier_transform,rs_maclaurian.
 
-Below,I have tried a non-working example of LaurentSeries as rs_laurent
+Expressions involving fractional powers and constant fractional powers will never simplify which leads to similar issues as manipulating with Laurent series and Puiseux series.Then we will isolate polys and series behaviour from one another and introduce a boolean flag series in the list of allowed Options for polynomials in sympy.polys.polyoptions.Options. Thus, when we want sring to allow rational exponents we supply a series=True flag to sring.
+
+
+Since Taylor Series has already been well defined as in rs_series.I plan to implement rs_laurent,rs_fourier,rs_fourier_transform,rs_maclaurian using polys module only .I want to improve it so that laurent series can be used by PolyRing element rather than switching between options.
+
+
+Below,I have tried a non-working example of Laurent Series as rs_laurent
 ```
 class LaurentSeries(obj):
     def __init__(cls, data):
@@ -284,12 +290,12 @@ I have submitted a patch for rs_acos as in #16525. I will add more features to i
 log(2) - log(x) - x**2/4 - 3*x**4/64 + O(x**6)
 ```
  A logarithmic singularity is a singularity of an analytic function whose main z-dependent term is of order ``O(lnz)``. An example is the singularity of the Bessel function of the second kind
-``Y_0(z)∼(2gamma)/pi+2/piln(1/2z)+... at z=0``
+``Y_0(z)∼(2gamma)/pi+2/pi ln(1/2z)+... at z=0``
 ,Green function and some trigonometric functions.
 
 Singularities with leading term consisting of nested logarithms, e.g., lnlnlnz, are also considered logarithmic.
 
-The reference and example is from mathworld.wolfram
+The reference and example is from [mathworld.wolfram](http://mathworld.wolfram.com/LogarithmicSingularity.html)
 ```
 hyperbolic arc sine
 
@@ -344,7 +350,7 @@ ACscH = Log((Sgn(value) * Sqr(1 + value * value) + 1) / value)
 
 End Function
 ```
-the reference is from devx
+the reference is from [devx](http://www.devx.com/vb2themax/Tip/19026)
 
 I want to add these series to improve and check logarithmic singularities in formal power series.
 
@@ -386,7 +392,7 @@ So,I checked the error is in formal.py as well as in solveset. I will modify the
 I would like to add special functions for calculating limits at oo.
 
 According to,
- #14590 and  #15055 some special functions have been used in limits code,are not implemented till now. As the below example shows:
+[#14590](https://github.com/sympy/sympy/issues/14590) and [#15055](https://github.com/sympy/sympy/issues/15055) some special functions have been used in limits code,are not implemented till now. As the below example shows:
 ```
 def test_exponential2():
     n = Symbol('n')
@@ -470,17 +476,17 @@ I’m confident that I can finish this project in time and meet all the objectiv
 
 ## References:
 
- 1) https://groups.google.com/forum/#!searchin/sympy/series/sympy/hiRuIHa8ImA/JLOBsMr9yUcJ
- 2) https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#series-expansions
+ 1) [https://groups.google.com/forum/#!searchin/sympy/series/sympy/hiRuIHa8ImA/JLOBsMr9yUcJ](https://groups.google.com/forum/#!searchin/sympy/series/sympy/hiRuIHa8ImA/JLOBsMr9yUcJ)
+ 2) [https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#series-expansions](https://github.com/sympy/sympy/wiki/GSoC-2019-Ideas#series-expansions)
  3) "Formal Power Series" by Dominik Gruntz and Wolfram Koepf
  4) "Computing limits of Sequences" by Manuel Kauers
- 5) https://groups.google.com/forum/#!topic/sympy/JCmSrM0GBU0
- 6) https://www.coursera.org/lecture/complex-analysis/laurent-series-BRQHO
- 7) http://sites.millersville.edu/bikenaga/abstract-algebra-1/polynomial-rings/polynomial-rings.html
- 8) https://en.wikipedia.org/wiki/Fourier_series
- 9) https://en.wikipedia.org/wiki/List_of_limits
-10) https://ocw.mit.edu/courses/mathematics/18-703-modern-algebra-spring-2013/lecture-notes/MIT18_703S13_pra_l_21.pdf
+ 5) [https://groups.google.com/forum/#!topic/sympy/JCmSrM0GBU0](https://groups.google.com/forum/#!topic/sympy/JCmSrM0GBU0)
+ 6) [https://www.coursera.org/lecture/complex-analysis/laurent-series-BRQHO](https://www.coursera.org/lecture/complex-analysis/laurent-series-BRQHO)
+ 7) [http://sites.millersville.edu/bikenaga/abstract-algebra-1/polynomial-rings/polynomial-rings.html](http://sites.millersville.edu/bikenaga/abstract-algebra-1/polynomial-rings/polynomial-rings.html)
+ 8) [https://en.wikipedia.org/wiki/Fourier_series](https://en.wikipedia.org/wiki/Fourier_series)
+ 9) [https://en.wikipedia.org/wiki/List_of_limits](https://en.wikipedia.org/wiki/List_of_limits)
+10) [https://ocw.mit.edu/courses/mathematics/18-703-modern-algebra-spring-2013/lecture-notes/MIT18_703S13_pra_l_21.pdf](https://ocw.mit.edu/courses/mathematics/18-703-modern-algebra-spring-2013/lecture-notes/MIT18_703S13_pra_l_21.pdf)
 
-11) http://www.devx.com/vb2themax/Tip/19026
-12) http://mathworld.wolfram.com/LogarithmicSingularity.html 
+11) [http://www.devx.com/vb2themax/Tip/19026](http://www.devx.com/vb2themax/Tip/19026)
+12) [http://mathworld.wolfram.com/LogarithmicSingularity.html](http://mathworld.wolfram.com/LogarithmicSingularity.html) 
 
