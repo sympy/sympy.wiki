@@ -5,7 +5,7 @@
 | **Name**  | Faisal Riyaz  |
 |  **University** |  [Aligarh Muslim University](https://www.amu.ac.in/) |
 | **Email**  | [faisalriyaz011@gmail.com](mailto:faisalriyaz011@gmail.com) |
-| **Github gandle**  | [FrackeR011](https://github.com/FrackeR011)  |
+| **Github Handle**  | [FrackeR011](https://github.com/FrackeR011)  |
 | **Time zone**  |  IST (UTC +5:30) |
 ## Personal Background
 I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
@@ -51,20 +51,41 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 * (**Merged**) `Added class to represent unevaluated laplacian.` [#16158](https://github.com/sympy/sympy/pull/16199)
 * (**Merged**) `core.relational.py: Eq without rhs now raises ValueError` [#16567](https://github.com/sympy/sympy/pull/16567)
 # The Project
-## Overview
-I would like to add the feature of 
-Currently, Sympy does not support integration over surfaces.
-## Motivation
+## Overview and Motivation
+My project aims at adding the functionality of vector integration over Curves, Surfaces and Volumes.
+
+Prasoon Shukla had done a Google Summer of Code project on writing a vector calculus module for Sympy.
+The development of `vector` module began during Prasoon's GSoC. In his GSoC [proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Prasoon-Shukla:-Vector-Calculus-Module),.
+
+Currently sympy.vector package supports basic integration of vectors like we integrate expressions.
+**Example``
+``` 
+>>> C = CoordSys3D('C')
+
+>>> x = Symbol('x')
+
+>>> v = 4*x**2*C.i + x**3*C.j + x*C.k
+
+>>> integrate(v, x)
+
+```
+Some work on integration was done by Prasoon but it could not get merged.  
+
+Vector calculus has many applications in the field of physics and mathematics. Some of the applications are listed below:
+* The work done on a point object when it is displaced under a force **F** along a curve C is equal to line integral of **F** along curve C.  
+* The net charge enclosed inside a surface is directly directly proportional to the flux across the surface.
+Flux across a surface due to a vector field is equal to the surface integral of the vector field.
+      
 ## The Plan
 The major components which i plan to implement will be the following classes:
 1. Curve
 2. Surface
 3. Volume
-4. implictSurface
-5. lineIntegral
-6. surfaceIntegral
-7. volumeIntegral
+4. lineIntegral
+5. surfaceIntegral
+6. volumeIntegral
 
+To integrate over a curve, surface or volume, user will have to first initialise an object representing that region. This object will be passed as a parameter to methods responsible for integration over region. 
 I will be explaining the workflow using examples. For these examples, we will assume the following code has been executed:
 ```
 >>> from sympy import *
@@ -72,24 +93,29 @@ I will be explaining the workflow using examples. For these examples, we will as
 >>> C = CoordSys3D('C')
 >>> S = C.create_new('S', transformation="spherical")
 ``` 
-Apart from the classes list above, classes to represent commonly used curves,surfaces and  
 
 Each of theses classes are explained in more detail below.  
 ### Curve
 This class represents a curve defined parametrically in space.
-#### Parameters
+#### Method
+curveLength
+**Example**
 ```
 >>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2) )
 >>> Curve(S.r=4, S.theta=t, (t, 0, pi))
 ``` 
 ### Surface
-#### Parameters
+This class represents a surface defined parametrically in space. To define a surface, we need two paramters 
+#### Method
+surfaceArea
+**Example**
 ```
 >>> Surface(C.x=r*cos(theta), C.y=r*sin(theta), C.z=r, (r, 0, 2), (theta, 0, 2*pi)) 
 
 >>> Surface(S.r=4)
 ```
 ### Volume
+This class represents a volume defined parametrically in space.
 ### Parameters
 ### Integration over Curve
 Line integrals may appear in any one of these forms:
@@ -100,16 +126,27 @@ Line integrals may appear in any one of these forms:
 
 3.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7Br%7D)
 
+Most commonly encountered line integrals are of form 1 and form 2.  
+
+To integrate over a curve,user will have to first create an object of `Curve` class representing that curve. This object of Curve class will be passed as parameter to `lineIntegrate` function. lineIntegrate function will return an object of `lineIntegral` class representing unevaluated line integral. 
+
+To use integral of type 3, cross parameter has to bet set true.
+To evaluate the integral, `evalf()` method must be used.
+ 
+**Example**
 ```
->>> vectorField =  
+>>> vectorField = C.x**2*C.i + C.y**3*C.j + C.k 
 
 >>> lineIntegrate(vectorField, Cur)
+lineIntegral(vectorField, Cur)
 
 >>> lineIntegrate(vectorField, Cur, cross=True)
+lineIntegral(vectorField, Cur, cross=True)
 
->>> scalarField = 
+>>> scalarField = C.x**2*C.y*C.z
 
 >>> lineIntegrate(scalarField, Cur) 
+lineIntegral(scalarField, Cur) 
 ``` 
 #### Parameters
 #### Length of Curve
@@ -123,31 +160,46 @@ Surface integrals may appear in any one of these forms:
 
 3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7B%5Csigma%20%7D)  
 
+Differential area in general orthogonal curvilinear system is defined as
      ![equation](https://latex.codecogs.com/gif.latex?d%5Cmathbf%7B%5Csigma%20%7D%20%3D%20h_%7B2%7Dh_%7B3%7D%20dq_%7B2%7D%20dq_%7B3%7D%5Cboldsymbol%7Be_%7B1%7D%7D%20&plus;%20h_%7B3%7Dh_%7B1%7Ddq_%7B3%7Ddq_%7B1%7D%5Cmathbf%7Be_%7B2%7D%7D%20&plus;%20h_%7B1%7Dh_%7B2%7Ddq_%7B1%7Ddq_%7B2%7D%5Cmathbf%7Be_%7B3%7D%7D)
 
-**Parameters**
-* field: field can be vector or scalar field. 
-* cross: cross will identify the type of integral which needs to be performed
+Surface integrals of form 2 are most commonly encountered.
+
+To integrate over a surface,user will have to first create an object of `Surface` class representing required Surface. This object of Surface class will be passed as parameter to `surfaceIntegrate` function. surfaceIntegrate function will return an object of `surfaceIntegral` class representing unevaluated line integral. 
+
+To use integral of type 3, cross parameter has to bet set true.
+To evaluate the integral, `evalf()` method must be used.
+ 
+cross: cross will identify the type of integral which needs to be performed
+
+**Example**
 ```
->>> vectorField =  
+>>> vectorField = C.x**2*C.i + C.y**3*C.j + C.k  
 
 >>> surfaceIntegrate(vectorField, Cur)
+surfaceIntegral(vectorField, Cur)
 
->>> scalarField = 
+>>> scalarField = C.x**2*C.y*C.z
 
 >>> surfaceIntegrate(scalarField, Cur)
+surfaceIntegral(scalarField, Cur)
 
 >>> surfaceIntegrate(vectorField, Cur, cross=True)
+surfaceIntegral(vectorField, Cur, cross=True)
  
 ```
 #### Parameters
+
 #### Surface Area
 ### Integration over Volume
 1. ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BV%7D%20%5Cmathbf%7BV%7D%20d%5Ctau)
 
 2. ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BV%7D%20%5Cphi%20d%5Ctau)
 
+Differential area in general orthogonal curvilinear system is defined as
    ![equation](https://latex.codecogs.com/gif.latex?d%5Ctau%20%3D%20h_%7B1%7Dh_%7B2%7Dh_%7B3%7Ddq_%7B1%7Ddq_%7B2%7Ddq_%7B3%7D)
+
+**Example**
 ```
 >>> vectorField =  
 
@@ -159,21 +211,32 @@ Surface integrals may appear in any one of these forms:
 
 ```
 Volume integrals are simpler and has one form as volume element is a scalar.
+
+To integrate over a volume,user will have to first create an object of `Volume` class representing required Volume. This object of Volume class will be passed as parameter to `volumeIntegrate` function. volumeIntegrate function will return an object of `volumeIntegral` class representing unevaluated line integral.
+ 
 #### Volume
-### Stokes's Theorem
-Stokes' theorem relates surface integral of curl of the vector field to a line integral of the vector field around the boundary of the surface.
-#### Parameters
-### Gauss's Theorem
-Gauss's theorem relates surface integral of a vector field to a volume integral of the divergence of vector field.
-#### Parameters    
-### Green's Theorem
-Green's theorem gives the relationship between a line integral around a simple closed curve C and a double integral over the plane region D bounded by C.
-#### Parameters
-### Implicit region
-#### Parameters
+This method will return volume bounded by the Surface.
+
+
+Apart from the classes list above, classes to represent commonly used curves,surfaces and regions can be very helpful. 
+I plan to add following classes:
+* Circle
+* Disk
+* Sphere
+* solidCylinder
+* solidSphere
+These classes will inherit from `Surface` and `Volume` class.
+
+**Example**
 ```
-implicitRegion(C.x**2 + C.y**2 = 4 , C.z >= 0, C.z <= 4)
-```
+>>> d = Disk(center_x=0, center_y=0, radius=4)
+>>> field = 10
+>>> surfaceIntegrate(field, d)
+160*pi
+>>> V = solidSphere(center_x=0, center_y=2, radius=3)
+360*pi
+```   
+
 ### Make express function work for different co-ordinate systems
 Currently, express only works for conversion between cartesion coordinate systems. 
 It gives wrong result when used to express a scalar field into different curvilinear system. 
@@ -204,13 +267,46 @@ Some relevant courses which i have opted at university are mentioned below:
        
 # Proposed Timeline
 **May 6 - 27, 2019: Community Bonding Period**
+*The goal of community bonding period is to get acquainted with SymPy, my mentors and other students of the program. I will read more in detail on this topic and rectify any left out loopholes. I will discuss the proposed project with my mentors and will act further according to their advices.
+
+*I will create a blog and start writing short summaries of conversations happening with the mentors and progress of the project every week.
+
+**Week 1, 2**
+
+**Goal**: In these two weeks, I plan to work on Curve and lineIntegral class. 
+
+**Week 3, 4**
+
+**Goal**: Complete implementation of `Surface` class.
+This is probably the most difficult part of the project. I have not yet figured about the internals of 'Surface` class.
 
 **Phase 1 evaluation**
 
+**Week 5, 6**
+
+**Goal**: Complete implementation of `volumeIntegral` class.
+
+**Week 7, 8**
+
+**Goal**: Complete implementation of `Volume` class.
+
 **Phase 2 evaluation**
+
+**Week 9**
+
+**Goal**: Complete implementation of `volumeIntegral` class.
+
+**Week 10, 11**
+
+**Goal**: Fix `express` function
+
+**Week 12, 13**
+
+**Goal**: Complete any pending work and write documentation 
 
 ## Post GSoC
 If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
+
 Visualization is an important important aspect when it comes to problems involving surface and volume integration. Features for plotting Surface and Volume objects can be of great help to users using vector integration functions. I would like to help with this. 
  
 I am looking forward for a long term association with Sympy Community. I plan to actively maintain and review vector module. I am particularly interested in `core` module.
