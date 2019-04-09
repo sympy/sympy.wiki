@@ -96,16 +96,17 @@ _subs_args(open)
 As a college project I have used LaTeX as in
  [Algorithm_questions](https://github.com/Naba7/LaTex) 
 
-2)Jupyterhub
+### 2)Jupyterhub
 I had participated in Outreachy last year during October,I contributed here. I had to write some code for an authenticator to read names and passwords from a csvfile and check against a list and authenticating the actual users. The open pull request is : [@here](https://github.com/jupyterhub/outreachy/pull/26/commits/43b1f695379eb5d8234816f673a4fda471036f76%20) 
 
-3) I successfully completed the Hactoberfest [@here](https://hacktoberfest.digitalocean.com/) which boosted up my contributions to open source.
+### 3) 
+I successfully completed the Hactoberfest [@here](https://hacktoberfest.digitalocean.com/) which boosted up my contributions to open source.
 
 My GitHub profile is [@Naba7](https://github.com/Naba7/) 
 
-4)Gensim
+### 4)Gensim
 I have contributed to Gensim finding it the best place for first-timers who get introduced to NLP. Some of my contributions are : 
-Issues raised:
+### Issues raised:
 [#2337](https://github.com/RaRe-Technologies/gensim/issues/2337) : module object was not callable
 
 [#2338](https://github.com/RaRe-Technologies/gensim/issues/2338) : Documentation issue;mistyping of matrices
@@ -115,16 +116,16 @@ Issues raised:
 [#2352](https://github.com/RaRe-Technologies/gensim/issues/2352) : veclen documentation
 
 
-Pull-requests:
+### Pull-requests:
 
 [#2247](https://github.com/RaRe-Technologies/gensim/pull/2247) : fixed typo in KeyedVectors.wmdistance
 
 [#2250](https://github.com/RaRe-Technologies/gensim/pull/2250) : tried fixing a bug which appeared
 
-5)Yellowbrick
+### 5)Yellowbrick
 I actually started to know git and contributed to yellowbrick.
 
-Issues Raised:
+### Issues Raised:
 
 [#701](https://github.com/DistrictDataLabs/yellowbrick/issues/701) : Matplotlib version(>=3.0.0) don’t support Yellowbrick
 
@@ -141,18 +142,18 @@ Issues Raised:
 
 [#723](https://github.com/DistrictDataLabs/yellowbrick/issues/723) : Parallel coordinates have different index
 
-Merged Pull requests:
+### Merged Pull requests:
 
 [#715](https://github.com/DistrictDataLabs/yellowbrick/pull/715) : Repairs broken links in documentation for rank2d and jointplot
 
 [#755](https://github.com/DistrictDataLabs/yellowbrick/pull/755) : changed labels to y vector,passed labels as list
 
-Code-base Blog
+### Code-base Blog
 I had written a code-base blog using yellowbrick in one of my personal projects on detecting crimes at a particular place. The link to repository is [NYPD_Hunchlab](https://github.com/Naba7/NYPD_Hunchlab) 
 
-6)Haiku
+### 6)Haiku
 
-Tickets involved with:
+### Tickets involved with:
 
 [#1131](https://review.haiku-os.org/c/haiku/+/1131) : Added my name to contributors list
 
