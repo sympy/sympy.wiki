@@ -44,8 +44,23 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 * (**Merged**) `core.relational.py: Eq without rhs now raises ValueError` [#16567](https://github.com/sympy/sympy/pull/16567)
 ## The Project
 ### Overview
+I would like to add the feature of 
 ### Motivation
 ### The Plan
+#### Curve
+#### Surface
+#### Volume
+#### Integration over Curve
+##### Length of Curve
+#### Integration over Surface
+##### Surface Area
+#### Integration over Volume
+##### Volume
+#### Stokes's Theorem
+#### Gauss's Theorem
+#### Green's Theorem
+#### Implicit region
+#### make express function work for different co-ordinate sytems
 ## Proposed Timeline
 ### Post GSoC
 If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
