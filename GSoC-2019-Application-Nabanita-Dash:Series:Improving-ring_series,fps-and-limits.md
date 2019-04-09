@@ -71,15 +71,23 @@ I have contributed to ``evalf``, ``sets``, ``subs``,``rs_series`` in SymPy. I ha
  Merged Pull Request
 
  [#16198](https://github.com/sympy/sympy/pull/16198) : I resolved this while I had created an issue [#16193](https://github.com/sympy/sympy/issues/16193) ,git:// don’t do server notifications but https:// do.
- [#16402](https://github.com/sympy/sympy/pull/16402) : Changed mpf(0) to None in S.Zero
+ 
+[#16402](https://github.com/sympy/sympy/pull/16402) : Changed mpf(0) to None in S.Zero
 
  Other Pull request
 
  [#16377](https://github.com/sympy/sympy/pull/16377) : changed mpf(0) to None (closed)
+
  [#16551](https://github.com/sympy/sympy/pull/16551) : Added tests for rs_atan(open)
+
  [#16403](https://github.com/sympy/sympy/pull/16403) : Calling EmptySet using singleton(open)
- [#16479](https://github.com/sympy/sympy/pull/16479) : Created a function for iterable objects called as _subs_args(open)
+
+ [#16479](https://github.com/sympy/sympy/pull/16479) : Created a function for iterable objects called as 
+
+_subs_args(open)
+
  [#16525](https://github.com/sympy/sympy/pull/16525) : Added a new function rs_acos(open)
+
  
  Issue Raised
 
@@ -99,28 +107,44 @@ My GitHub profile is [@Naba7](https://github.com/Naba7/)
 I have contributed to Gensim finding it the best place for first-timers who get introduced to NLP. Some of my contributions are : 
 Issues raised:
 [#2337](https://github.com/RaRe-Technologies/gensim/issues/2337) : module object was not callable
+
 [#2338](https://github.com/RaRe-Technologies/gensim/issues/2338) : Documentation issue;mistyping of matrices
+
 [#2348](https://github.com/RaRe-Technologies/gensim/issues/2348) : Sign of lsi_vector gets reversed
+
 [#2352](https://github.com/RaRe-Technologies/gensim/issues/2352) : veclen documentation
 
+
 Pull-requests:
+
 [#2247](https://github.com/RaRe-Technologies/gensim/pull/2247) : fixed typo in KeyedVectors.wmdistance
+
 [#2250](https://github.com/RaRe-Technologies/gensim/pull/2250) : tried fixing a bug which appeared
 
 5)Yellowbrick
 I actually started to know git and contributed to yellowbrick.
 
 Issues Raised:
+
 [#701](https://github.com/DistrictDataLabs/yellowbrick/issues/701) : Matplotlib version(>=3.0.0) don’t support Yellowbrick
+
 [#702](https://github.com/DistrictDataLabs/yellowbrick/issues/702) : Broken links on quickstart documentation
+
 [#703](https://github.com/DistrictDataLabs/yellowbrick/issues/703) : Update fit to fit_transform in Jointplot plot
+
 [#709](https://github.com/DistrictDataLabs/yellowbrick/issues/709) : Update prediction error plot in docs
+
 [#716](https://github.com/DistrictDataLabs/yellowbrick/issues/716) : JointPlot visualiser was not poofing
+
+
 [#722](https://github.com/DistrictDataLabs/yellowbrick/issues/722) : data folder is not created 
+
 [#723](https://github.com/DistrictDataLabs/yellowbrick/issues/723) : Parallel coordinates have different index
 
 Merged Pull requests:
+
 [#715](https://github.com/DistrictDataLabs/yellowbrick/pull/715) : Repairs broken links in documentation for rank2d and jointplot
+
 [#755](https://github.com/DistrictDataLabs/yellowbrick/pull/755) : changed labels to y vector,passed labels as list
 
 Code-base Blog
@@ -129,8 +153,11 @@ I had written a code-base blog using yellowbrick in one of my personal projects 
 6)Haiku
 
 Tickets involved with:
+
 [#1131](https://review.haiku-os.org/c/haiku/+/1131) : Added my name to contributors list
+
 [#1195](https://review.haiku-os.org/c/haiku/+/1195) : TranslationErrors.h has been moved to a different location
+
 [#86](https://github.com/HaikuArchives/BePDF/pull/86) : Typo in file attachment as well as added hi.catkeys to translate document to hindi
 
 
