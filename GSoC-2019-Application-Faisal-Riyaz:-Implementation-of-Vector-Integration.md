@@ -49,6 +49,9 @@ I would like to add the feature of
 ### The Plan
 #### Curve
 #### Surface
+```
+Surface( C.x = 
+```
 #### Volume
 #### Integration over Curve
 Line integrals may appear in any one of these forms:
@@ -58,7 +61,16 @@ Line integrals may appear in any one of these forms:
 2 ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%5Cmathbf%7BV%7D%20%5Ctimes%20dr)
 
 3 ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%7B%5Cphi%20%7D%20d%5Cmathbf%7Br%7D)
- 
+
+```
+>>> vectorField =  
+
+>>> LineIntegrate(vectorField, Cur)
+
+>>> scalarField = 
+
+>>> LineIntegrate(scalarField, Cur) 
+``` 
 ##### Length of Curve
 #### Integration over Surface
 Surface integrals may appear in any one of these forms:
@@ -69,8 +81,30 @@ Surface integrals may appear in any one of these forms:
 
 3. 
 
+```
+>>> vectorField =  
+
+>>> surfaceIntegrate(vectorField, Cur)
+
+>>> scalarField = 
+
+>>> surfaceIntegrate(scalarField, Cur)
+
+>>> surfaceIntegrate(vectorField, Cur, cross=True)
+ 
+```
 ##### Surface Area
 #### Integration over Volume
+```
+>>> vectorField =  
+
+>>> volumeIntegrate(vectorField, Cur)
+
+>>> scalarField = 
+
+>>> volumeIntegrate(scalarField, Cur) 
+
+```
 Volume integrals are simpler and has one form as volume element is a scalar.
 ##### Volume
 #### Stokes's Theorem
