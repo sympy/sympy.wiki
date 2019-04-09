@@ -1,4 +1,4 @@
-## About me
+> ## About me
 ### Basic Information
 | **Heading**  |  **Details** |
 |---|---|
@@ -8,7 +8,9 @@
 | **Github gandle**  | [FrackeR011](https://github.com/FrackeR011)  |
 | **Time zone**  |  IST (UTC +5:30) |
 ### Personal Background
-I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.I am interested in computer science and math. I like watching video lectures of MIT OCW.
+I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
+
+I am interested in computer science and math. I like watching video lectures of MIT OCW.
 ### Programming Background
 I started programming about 5 years ago when i was introduced to C++ in high school. 
 I code on Ubuntu 16.04 and use gedit as my text editor. I use gedit because it is simple and fast. 
@@ -18,6 +20,7 @@ I have been programming in python since last year. Python help me focus more on 
 Sympy has many wonderful features. My favourite feature in Sympy is its ability to solve indefinte integrals. Some integrals are very difficult to solve manually but can be easily solved using Sympy.
 For example:
 ```
+>>> x = Symbol('x')
 >>> Integrate(log(sin(x)*x**2, x) 
 
 ```
@@ -114,8 +117,11 @@ Surface integrals may appear in any one of these forms:
 Volume integrals are simpler and has one form as volume element is a scalar.
 ##### Volume
 #### Stokes's Theorem
+Stokes' theorem relates surface integral of curl of the vector field to a line integral of the vector field around the boundary of the surface.
 #### Gauss's Theorem
+Gauss's theorem relates surface integral of a vector field to a volume integral of the divergence of vector field.    
 #### Green's Theorem
+Green's theorem gives the relationship between a line integral around a simple closed curve C and a double integral over the plane region D bounded by C.
 #### Implicit region
 ```
 implicitRegion(C.x**2 + C.y**2 = 4 , C.z >= 0, C.z <= 4)
@@ -130,7 +136,7 @@ I plan to actively maintain and review vector module. I am looking forward for a
 I will be able to devote 40 hours for Sympy per week on an average.
 I plan to devote around 5-6 hours on weekdays and 7-8 hours on weekends.
 
-I will be doing a research internship at RISE-lab, IIT madras under Professor V. Kamakoti. 
+I will be doing a research internship at [RISE-lab](https://www.cse.iitm.ac.in/lab_details.php?arg=OQ==), IIT madras under Professor [V. Kamakoti](https://scholar.google.co.in/citations?user=pfG0_pEAAAAJ&hl=en). 
 The internship will last between June 8, 2019 to July 31, 2019. Although a large portion of GSoC coding period will overlap with research internship, I assure the community that it will not affect my work and commitment toward GSoC project. In fact, working in a research labratory might help me better appreciate Sympy. I have been contributing to Sympy from November. I am familiar  I am confident that i will be able to get more than enough time for GSoC. 
 
 I plan to start early and complete important and difficult part of project before first evaluation. 
