@@ -1,5 +1,5 @@
-## About me
-### Basic Information
+# About me
+## Basic Information
 | **Heading**  |  **Details** |
 |---|---|
 | **Name**  | Faisal Riyaz  |
@@ -7,11 +7,11 @@
 | **Email**  | [faisalriyaz011@gmail.com](mailto:faisalriyaz011@gmail.com) |
 | **Github gandle**  | [FrackeR011](https://github.com/FrackeR011)  |
 | **Time zone**  |  IST (UTC +5:30) |
-### Personal Background
+## Personal Background
 I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
-
+</font>
 I am interested in computer science and math. I like watching video lectures of MIT OCW.
-### Programming Background
+## Programming Background
 I started programming about 5 years ago when i was introduced to C++ in high school. 
 I code on Ubuntu 16.04 and use gedit as my text editor. I use gedit because it is simple and fast. 
 
@@ -44,30 +44,36 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 * (**Merged**) `Disallow circles with imaginary radius.` [16158](https://github.com/sympy/sympy/pull/16158)
 * (**Merged**) `Added class to represent unevaluated laplacian.` [#16158](https://github.com/sympy/sympy/pull/16199)
 * (**Merged**) `core.relational.py: Eq without rhs now raises ValueError` [#16567](https://github.com/sympy/sympy/pull/16567)
-## The Project
-### Overview
+# The Project
+## Overview
 I would like to add the feature of 
 Currently, Sympy does not support integration over surfaces.
-### Motivation
-### The Plan
-#### Curve
+## Motivation
+## The Plan
+### Curve
+This class represents a curve defined parametrically in space.
+#### Parameters
 ```
-Curve(C.x = 2*t**2, C.y = 4*t, t)
+>>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2) )
+>>> Curve(S.r=4, S.theta=t, (t, 0, pi))
 ``` 
-#### Surface
+### Surface
+#### Parameters
 ```
-Surface(C.x = , C.y =, alpha, beta) 
-Surface(S.r = 4)
+>>> Surface(C.x=r*cos(theta), C.y=r*sin(theta), C.z=r, (r, 0, 2), (theta, 0, 2*pi)) 
+
+>>> Surface(S.r=4)
 ```
-#### Volume
-#### Integration over Curve
+### Volume
+### Parameters
+### Integration over Curve
 Line integrals may appear in any one of these forms:
 
-1. I = \int_{C} \mathbf{V}.dr
+1.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Cboldsymbol%7BV%7D.d%5Cboldsymbol%7Br%7D)
 
-2 ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%5Cmathbf%7BV%7D%20%5Ctimes%20dr)
+2     ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%5Cmathbf%7BV%7D%20%5Ctimes%20dr)
 
-3 ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%7B%5Cphi%20%7D%20d%5Cmathbf%7Br%7D)
+3     ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%7B%5Cphi%20%7D%20d%5Cmathbf%7Br%7D)
 
 ```
 >>> vectorField =  
@@ -80,15 +86,17 @@ Line integrals may appear in any one of these forms:
 
 >>> lineIntegrate(scalarField, Cur) 
 ``` 
-##### Length of Curve
-#### Integration over Surface
+#### Parameters
+#### Length of Curve
+
+### Integration over Surface
 Surface integrals may appear in any one of these forms:
 
-1. 
+1.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Co%20d%5Cboldsymbol%7Br%7D)
 
-2. 
+2.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cboldsymbol%7BV%7D.d%5Cboldsymbol%7Br%7D)
 
-3. 
+3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cmathbf%7Br%7D)  
 
 ```
 >>> vectorField =  
@@ -102,8 +110,14 @@ Surface integrals may appear in any one of these forms:
 >>> surfaceIntegrate(vectorField, Cur, cross=True)
  
 ```
-##### Surface Area
-#### Integration over Volume
+#### Parameters
+#### Surface Area
+### Integration over Volume
+1. ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BV%7D%20%5Cmathbf%7BV%7D%20d%5Ctau)
+
+2. ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BV%7D%20%5Cphi%20d%5Ctau)
+
+   ![equation](https://latex.codecogs.com/gif.latex?d%5Ctau%20%3D%20h_%7B1%7Dh_%7B2%7Dh_%7B3%7Ddq_%7B1%7Ddq_%7B2%7Ddq_%7B3%7D)
 ```
 >>> vectorField =  
 
@@ -115,27 +129,45 @@ Surface integrals may appear in any one of these forms:
 
 ```
 Volume integrals are simpler and has one form as volume element is a scalar.
-##### Volume
-#### Stokes's Theorem
+#### Volume
+### Stokes's Theorem
 Stokes' theorem relates surface integral of curl of the vector field to a line integral of the vector field around the boundary of the surface.
-#### Gauss's Theorem
-Gauss's theorem relates surface integral of a vector field to a volume integral of the divergence of vector field.    
-#### Green's Theorem
+#### Parameters
+### Gauss's Theorem
+Gauss's theorem relates surface integral of a vector field to a volume integral of the divergence of vector field.
+#### Parameters    
+### Green's Theorem
 Green's theorem gives the relationship between a line integral around a simple closed curve C and a double integral over the plane region D bounded by C.
-#### Implicit region
+#### Parameters
+### Implicit region
+#### Parameters
 ```
 implicitRegion(C.x**2 + C.y**2 = 4 , C.z >= 0, C.z <= 4)
 ```
-#### Make express function work for different co-ordinate systems
-### How i fit in?
+### Make express function work for different co-ordinate systems
+Currently, express can only convert vector  
+## How i fit in?
+I have been contributing to Sympy for past 4-5 months and i am passionate about the project.
 
-I have had a course on vector calculus. I have been contributing to Sympy for a while now and i am passionate about the project. Since i am major  
-## Proposed Timeline
-### Post GSoC
-If there are parts of project that are left unimplemented I will try to complete them post GSoC.
+I have had a course on **vector calculus**. The implementation is within limits of my mathematical knowledge.
+Among the many projects listed in ideas page, i found this project most interesting and within my capability.
+Some relevant courses which i have opted at university are mentioned below:
+* Introduction to Data Structures and Algorithms
+* Design and Analysis of Algorithms
+* Object Oriented Programming
+* Software Engineering
+* Discrete Mathematics
+* Numerical Analysis
+       
+# Proposed Timeline
+## Post GSoC
+If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
+Features for plotting Surface and Volume objects can be of great help to users using vector integration functions. I would like to help with this. 
  
-I plan to actively maintain and review vector module. I am particularly interested in `core` module. I am looking forward for a long term association with Sympy Community. 
-### Time commitment
+I am looking forward for a long term association with Sympy Community. I plan to actively maintain and review vector module. I am particularly interested in `core` module.
+There are many other interesting open projects which i would like to contribute and support. 
+
+## Time commitment
 
 I will be able to devote 40 hours for Sympy per week on an average.
 I plan to devote around 5-6 hours on weekdays and 7-8 hours on weekends.
@@ -145,4 +177,5 @@ The internship will last between June 8, 2019 to July 31, 2019. Although a large
 
 I plan to start early and complete important and difficult part of project before first evaluation. 
 ## References
-* Mathematical Methods for Physicists by George Arfken 
+* Mathematical Methods for Physicists by George Arfken
+* [Prasoon's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Prasoon-Shukla:-Vector-Calculus-Module) 
