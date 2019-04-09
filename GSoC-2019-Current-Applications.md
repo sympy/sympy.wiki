@@ -27,3 +27,5 @@ GSoC 2019 Application Arooshi Verma: [System Dynamics: Bond Graph Tools](https:/
 GSoC 2019 Application Shiksha Rawat: [Benchmarks and performance](https://github.com/sympy/sympy/wiki/GSoC-2019-Application-SHIKSHA-RAWAT-:-Benchmarks-and-performance)
 
 GSoC-2019-Application Brijesh-Vora: [Implement-Solvers-in-Symengine](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Brijesh-Vora:-Implement-Solvers-in-Symengine)
+
+GSoC 2019 Application Arighna Chakrabarty: [Improving Series Expansions](https://docs.google.com/document/d/1SImlbrM082Wkwk__DfmA6asteh--XypkV-B0TsxOOSU/edit?usp=sharing)
