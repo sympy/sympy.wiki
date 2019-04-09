@@ -21,7 +21,9 @@ Sympy has many wonderful features. My favourite feature in Sympy is its ability 
 For example:
 ```
 >>> x = Symbol('x')
->>> Integrate(log(sin(x)*x**2, x) 
+
+>>> integrate(x**5*log(x)**2, x)
+x**6*log(x)**2/6 - x**6*log(x)/18 + x**6/108
 
 ```
 I am fairly comfortable with Git and GitHub, having used these over the past months for contributing to SymPy.
@@ -145,7 +147,9 @@ Green's theorem gives the relationship between a line integral around a simple c
 implicitRegion(C.x**2 + C.y**2 = 4 , C.z >= 0, C.z <= 4)
 ```
 ### Make express function work for different co-ordinate systems
-Currently, express can only convert vector  
+Currently, express only works for conversion between cartesion coordinate systems. 
+
+It gives wrong result when used to express a scalar field into different curvilinear system. A pull request was made by Szymon to adapt `express` for transformation equations. Unfortunately, it is still unmerged. 
 ## How i fit in?
 I have been contributing to Sympy for past 4-5 months and i am passionate about the project.
 
