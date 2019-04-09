@@ -1,5 +1,4 @@
-## Table of Contents
-### About me
+## About me
 ### Basic Information
 | **Heading**  |  **Details** |
 |---|---|
@@ -45,12 +44,17 @@ I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. S
 ## The Project
 ### Overview
 I would like to add the feature of 
+Currently, Sympy does not support integration over surfaces.
 ### Motivation
 ### The Plan
 #### Curve
+```
+Curve(C.x = 2*t**2, C.y = 4*t, t)
+``` 
 #### Surface
 ```
-Surface( C.x = 
+Surface(C.x = , C.y =, alpha, beta) 
+Surface(S.r = 4)
 ```
 #### Volume
 #### Integration over Curve
@@ -114,7 +118,7 @@ Volume integrals are simpler and has one form as volume element is a scalar.
 #### Green's Theorem
 #### Implicit region
 ```
-implicitRegion(x**2 + y**2 = 4 , z >= 0, z <= 4)
+implicitRegion(C.x**2 + C.y**2 = 4 , C.z >= 0, C.z <= 4)
 ```
 #### Make express function work for different co-ordinate systems
 ## Proposed Timeline
@@ -131,3 +135,4 @@ The internship will last between June 8, 2019 to July 31, 2019. Although a large
 
 I plan to start early and complete important and difficult part of project before first evaluation. 
 ## References
+* Mathematical Methods for Physicists by George Arfken 
