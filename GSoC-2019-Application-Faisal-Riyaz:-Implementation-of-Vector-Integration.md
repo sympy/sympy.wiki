@@ -1,4 +1,4 @@
-> ## About me
+## About me
 ### Basic Information
 | **Heading**  |  **Details** |
 |---|---|
@@ -127,10 +127,14 @@ Green's theorem gives the relationship between a line integral around a simple c
 implicitRegion(C.x**2 + C.y**2 = 4 , C.z >= 0, C.z <= 4)
 ```
 #### Make express function work for different co-ordinate systems
+### How i fit in?
+
+I have had a course on vector calculus. I have been contributing to Sympy for a while now and i am passionate about the project. Since i am major  
 ## Proposed Timeline
 ### Post GSoC
-If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
-I plan to actively maintain and review vector module. I am looking forward for a long term association with Sympy Community.
+If there are parts of project that are left unimplemented I will try to complete them post GSoC.
+ 
+I plan to actively maintain and review vector module. I am particularly interested in `core` module. I am looking forward for a long term association with Sympy Community. 
 ### Time commitment
 
 I will be able to devote 40 hours for Sympy per week on an average.
