@@ -468,7 +468,16 @@ I will complete the left-out work and plan to write a blog on the work-done,my e
 ### Post-GSoC
 I plan to work and understand the complete code-base as SymPy has fascinated me.I will continue helping new-comers and continue contributing to SymPy.
 
-I’m confident that I can finish this project in time and meet all the objectives as:
+###Commitments
+
+1)As I started resolving issues in SymPy,I liked the ring_series module and concept used in SymPy. It fascinated me as only polynomials were used to represent series and manipulate them using other ring_series functions.As I started exploring I got a hold of it and now I plan to improve it. I’m confident that I can finish this project in time and meet all the objectives .
+I will be constantly contributing to SymPy,resolving issues ,improving ring_series functions and continue learning with SymPy.
+2) I can give 35-40 hours per week for 3 months to SymPy.I can give more time if required to clear backlogs.
+3) I have also applied to yellowbrick under GSoC-19
+4) I am participating in Outreachy this summer in Haiku organisation.I have talked with my mentor and he has given his consent to my participation in GSoC-19. If selected, I will give 30-35 hours to Haiku.
+5) SymPy will be my first priority during the summers.
+
+
 
 
 
