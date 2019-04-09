@@ -17,6 +17,7 @@ I code on Ubuntu 16.04 and use gedit as my text editor. I use gedit because it i
 
 I have been programming in python since last year. Python help me focus more on the algorithms than its implementation.  
 
+I have been contributing to Sympy from past 4-5 months. 
 Sympy has many wonderful features. My favourite feature in Sympy is its ability to solve indefinte integrals. Some integrals are very difficult to solve manually but can be easily solved using Sympy.
 For example:
 ```
@@ -26,8 +27,9 @@ For example:
 x**6*log(x)**2/6 - x**6*log(x)/18 + x**6/108
 
 ```
+
 I am fairly comfortable with Git and GitHub, having used these over the past months for contributing to SymPy.
-I am familiar with SymPy's workflow and have set my development environment.
+
 ## Contributions 
 I started contributing to Sympy in November 2018 by fixing Easy to Fix issues. SymPy is the first project I contributed to and the experience was incredible.
 
@@ -94,9 +96,9 @@ Line integrals may appear in any one of these forms:
 ### Integration over Surface
 Surface integrals may appear in any one of these forms:
 
-1.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Co%20d%5Cboldsymbol%7Br%7D)
+1.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20.%20d%5Cboldsymbol%7B%5Csigma%20%7D)
 
-2.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cboldsymbol%7BV%7D.d%5Cboldsymbol%7Br%7D)
+2.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cphi%20d%5Cboldsymbol%7B%5Csigma%20%7D)
 
 3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7B%5Csigma%20%7D)  
 
@@ -193,7 +195,7 @@ I will be able to devote 40 hours for Sympy per week on an average.
 I plan to devote around 5-6 hours on weekdays and 7-8 hours on weekends.
 
 I will be doing a research internship at [RISE-lab](https://www.cse.iitm.ac.in/lab_details.php?arg=OQ==), IIT madras under Professor [V. Kamakoti](https://scholar.google.co.in/citations?user=pfG0_pEAAAAJ&hl=en). 
-The internship will last between June 8, 2019 to July 31, 2019. Although a large portion of GSoC coding period will overlap with research internship, I assure the community that it will not affect my work and commitment toward GSoC project. In fact, working in a research labratory might help me better appreciate Sympy. I have been contributing to Sympy from November. I am familiar  I am confident that i will be able to get more than enough time for GSoC. 
+The internship will last between June 8, 2019 to July 31, 2019. Although a large portion of GSoC coding period will overlap with research internship, I assure the community that it will not affect my work and commitment toward GSoC project. In fact, working in a research labratory might help me better appreciate Sympy. I have been contributing to Sympy from November. 
 
 I plan to start early and complete important and difficult part of project before first evaluation. 
 ## References
