@@ -73,9 +73,9 @@ Line integrals may appear in any one of these forms:
 
 1.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Cboldsymbol%7BV%7D.d%5Cboldsymbol%7Br%7D)
 
-2     ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%5Cmathbf%7BV%7D%20%5Ctimes%20dr)
+2.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Co%20d%5Cboldsymbol%7Br%7D)
 
-3     ![equation](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cint%20_%7BC%7D%7B%5Cphi%20%7D%20d%5Cmathbf%7Br%7D)
+3.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7Br%7D)
 
 ```
 >>> vectorField =  
@@ -98,7 +98,7 @@ Surface integrals may appear in any one of these forms:
 
 2.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cboldsymbol%7BV%7D.d%5Cboldsymbol%7Br%7D)
 
-3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cmathbf%7Br%7D)  
+3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7B%5Csigma%20%7D)  
 
 ```
 >>> vectorField =  
@@ -174,9 +174,15 @@ Some relevant courses which i have opted at university are mentioned below:
 * Numerical Analysis
        
 # Proposed Timeline
+**May 6 - 27, 2019: Community Bonding Period**
+
+**Phase 1 evaluation**
+
+**Phase 2 evaluation**
+
 ## Post GSoC
 If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
-Features for plotting Surface and Volume objects can be of great help to users using vector integration functions. I would like to help with this. 
+Visualization is an important important aspect when it comes to problems involving surface and volume integration. Features for plotting Surface and Volume objects can be of great help to users using vector integration functions. I would like to help with this. 
  
 I am looking forward for a long term association with Sympy Community. I plan to actively maintain and review vector module. I am particularly interested in `core` module.
 There are many other interesting open projects which i would like to contribute and support. 
