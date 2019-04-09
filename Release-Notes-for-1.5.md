@@ -73,6 +73,10 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  - matrices comprised of blocks that are not size-symmetry are detected in BlockMatrix and can be handled with Matrix ([#16462](https://github.com/sympy/sympy/pull/16462) by [@smichr](https://github.com/smichr))
+
+  - Matrix creation involving matrices expands the matrices unless evaluate is False ([#16462](https://github.com/sympy/sympy/pull/16462) by [@smichr](https://github.com/smichr))
+
   * improvements to matrix derivatives, some refactory of the matrix derivative algorithm. ([#16544](https://github.com/sympy/sympy/pull/16544) by [@Upabjojr](https://github.com/Upabjojr))
 
   - Added a keyword `rankcheck` for orthogonalize. ([#16456](https://github.com/sympy/sympy/pull/16456) by [@sylee957](https://github.com/sylee957))
