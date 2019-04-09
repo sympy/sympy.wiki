@@ -2,7 +2,7 @@
 Sympy, being a Computer Algebra System offers great functionality and extensive support for symbolic computing. 
 But speed is also an important feature. As of now it is also difficult to figure out the bottlenecks for sympy.
 
-My work in Sympy during summer would be to figure out these bottlnecks, creating benchmarks for them and then improving overall performance of sympy.
+My work in Sympy during summer would be to figure out these bottlenecks, creating benchmarks for them and then improving overall performance of sympy.
 
 ## ABOUT ME
 **NAME**: Shiksha Rawat
@@ -13,7 +13,7 @@ My work in Sympy during summer would be to figure out these bottlnecks, creating
 
 **University**: Birla Institute Of Technology,Mesra,Ranchi,India.
 
-## Programming Background
+## PROGRAMMING BACKGROUND
 I am a second-year undergraduate student of Computer Science and Engineering at Birla Institute Of Technology, Mesra, Ranchi, India.
 
 Being a student of computer science department, my primary interest has always been in Mathematics and Computer Science. I have 2 years of programming experience in Python. I have also developed some projects using python.
@@ -32,7 +32,7 @@ I found https://github.com/sympy/sympy/issues/16249 issue intriguing. Below, I h
 ### ANALYSIS
 Going through the comments and part of the codebase involved, I deduced that performance is being affected by the high complexity(O(n**2)) of the function(_find_localzeros) which was being called during the computation of the output.I observed that the high complexity is because the function is comparing every pair of arguments 
 
-### Profiling the part of codebase involved for output computation
+### PROFILING THE PART OF CODEBASE INVOLVED FOR OUTPUT COMPUTATION
 Input : I tried to find the Maximum value among 50 numbers.
 
 The results I got after profiling are:
@@ -99,13 +99,13 @@ The results I got after profiling are:
 
        26    0.000    0.000    0.000    0.000 {method 'update' of 'set' objects}
 
-### Analysis
+### ANALYSIS
 Analyzing the results I found that _is_connected is being called a large number of times(for comparing)and this number increases manifold when the number of values passed as argument will increase.
 
-### Designing A Substitute
+### DESIGNING A SUBSTITUTE
 I divided the _find_localzeros function into subparts and deduced that the number of comparisons can be reduced  if the arguments can be sorted. But this approach can be used only for numerical values and not symbolic.  As the complexity of the built-in function of python for sorting is O(n*logn). I tried to use that for performance improvement. This approach helped me to get rid of _is_connected function for numerical values.
 
-### Profiling the optimized code
+### PROFILING THE OPTIMIZED CODE
 I did profiling using the same input as in the above case and got the following result.
 
    2680 function calls in 0.005 seconds
@@ -243,11 +243,11 @@ I did profiling using the same input as in the above case and got the following 
        16    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
 
 
-### Profiling Analysis
+### PROFILING ANALYSIS
 It could be deduced from the results of profiling that not only the function calls have decreased by a large number in the substituted code but also the time has decreased from 0.006 to 0.005 seconds and this has been done for 50 values only. This difference will be even higher when the number of values in the argument will increase.
 
-### Benchmarking
-I benchmarked the current and the optimized code for a input of 50 numbers.
+###BENCHMARKING
+I benchmarked the current and the optimized code for input of 50 numbers.
 The results are:
 
 Here in the graph x-axis: Array size
@@ -275,8 +275,8 @@ More or less, the project can be broken into 3 stages:
 
 
 
-## The Project
-### Implementation Plans
+## THE PROJECT
+### IMPLEMENTATION PLAN
 I think the most important part of this project would be correctly identifying the patches or files in the codebase which are making computation slower and then adding benchmarks for them. Since this will help in identifying the code which has to be substituted to improve performance.
 
 I would like to break the process into smaller parts which will help me provide a better insight to solve the problems. Going through the issues with tags "Performance" in the sympy repository I found the following issues intriguing and I would like to benchmark and profile them and then find a substitute to improve performance.(following the steps of the above case study)
@@ -287,7 +287,7 @@ I would like to break the process into smaller parts which will help me provide 
 4. [Matrix multiplication is slow](https://github.com/sympy/sympy/issues/8236)
  
 
-## TimeLine
+## TIMELINE
 
 My semester will end on 1st May; hence I am not including the time before 1st May 2019 in the timeline.
 Listed below is the tentative timeline I would follow:
@@ -303,7 +303,7 @@ The goal in this period would be:
 Since the work I will do will always depend upon the results of profiling and benchmarking and the bottlenecks which I will find. So, the timeline I am writing below would be a bit uncertain and can change according to the results.
 
 
-### The Coding Period
+### THE CODING PERIOD
 
 **MAY 27 - JUNE 10(Week 1,2)**
 
@@ -339,9 +339,9 @@ Hence I can give about 50 hours per week throughout the whole program.
 
 
 
-# Contributions to Sympy
+# CONTRIBUTIONS TO SYMPY
 
-### Pull requests
+### PULL REQUESTS
 
 The following are the lists of merged/open pull requests I have created(listed in chronological order)
 
@@ -353,7 +353,7 @@ The following are the lists of merged/open pull requests I have created(listed i
 
 [#16509](https://github.com/sympy/sympy/pull/16509) Perfromance : Made changes to improve computation time when the number of arguments in Min/Max is large.(Open)
 
-**References**
+**REFERENCES**
 * https://github.com/sympy/sympy/issues
 
 * https://stackoverflow.com/questions/5232052/what-are-the-different-code-benchmarking-techniques
