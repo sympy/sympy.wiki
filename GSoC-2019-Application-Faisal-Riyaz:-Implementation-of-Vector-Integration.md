@@ -65,6 +65,13 @@ The major components which i plan to implement will be the following classes:
 6. surfaceIntegral
 7. volumeIntegral
 
+I will be explaining the workflow using examples. For these examples, we will assume the following code has been executed:
+```
+>>> from sympy import *
+>>> from sympy.vector import *
+>>> C = CoordSys3D('C')
+>>> S = C.create_new('S', transformation="spherical")
+``` 
 Apart from the classes list above, classes to represent commonly used curves,surfaces and  
 
 Each of theses classes are explained in more detail below.  
@@ -117,6 +124,10 @@ Surface integrals may appear in any one of these forms:
 3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7B%5Csigma%20%7D)  
 
      ![equation](https://latex.codecogs.com/gif.latex?d%5Cmathbf%7B%5Csigma%20%7D%20%3D%20h_%7B2%7Dh_%7B3%7D%20dq_%7B2%7D%20dq_%7B3%7D%5Cboldsymbol%7Be_%7B1%7D%7D%20&plus;%20h_%7B3%7Dh_%7B1%7Ddq_%7B3%7Ddq_%7B1%7D%5Cmathbf%7Be_%7B2%7D%7D%20&plus;%20h_%7B1%7Dh_%7B2%7Ddq_%7B1%7Ddq_%7B2%7D%5Cmathbf%7Be_%7B3%7D%7D)
+
+**Parameters**
+* field: field can be vector or scalar field. 
+* cross: cross will identify the type of integral which needs to be performed
 ```
 >>> vectorField =  
 
@@ -216,4 +227,5 @@ The internship will last between June 8, 2019 to July 31, 2019. Although a large
 I plan to start early and complete important and difficult part of project before first evaluation. 
 ## References
 * Mathematical Methods for Physicists by George Arfken
-* [Prasoon's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Prasoon-Shukla:-Vector-Calculus-Module) 
+* [Prasoon's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Prasoon-Shukla:-Vector-Calculus-Module)
+* [Szymon's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Szymon-Mieszczak:-Implementation-of-multiple-types-of-coordinate-systems-for-vectors)
