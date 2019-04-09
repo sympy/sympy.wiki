@@ -10,7 +10,9 @@
 ## Personal Background
 I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
 </font>
-I am interested in computer science and math. I like watching video lectures of MIT OCW.
+I am interested in computer science and math. 
+
+I enjoy watching video lectures on MIT OCW particularly related to Computer Science.
 ## Programming Background
 I started programming about 5 years ago when i was introduced to C++ in high school. 
 I code on Ubuntu 16.04 and use gedit as my text editor. I use gedit because it is simple and fast. 
@@ -54,6 +56,18 @@ I would like to add the feature of
 Currently, Sympy does not support integration over surfaces.
 ## Motivation
 ## The Plan
+The major components which i plan to implement will be the following classes:
+1. Curve
+2. Surface
+3. Volume
+4. implictSurface
+5. lineIntegral
+6. surfaceIntegral
+7. volumeIntegral
+
+Apart from the classes list above, classes to represent commonly used curves,surfaces and  
+
+Each of theses classes are explained in more detail below.  
 ### Curve
 This class represents a curve defined parametrically in space.
 #### Parameters
@@ -102,6 +116,7 @@ Surface integrals may appear in any one of these forms:
 
 3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7B%5Csigma%20%7D)  
 
+     ![equation](https://latex.codecogs.com/gif.latex?d%5Cmathbf%7B%5Csigma%20%7D%20%3D%20h_%7B2%7Dh_%7B3%7D%20dq_%7B2%7D%20dq_%7B3%7D%5Cboldsymbol%7Be_%7B1%7D%7D%20&plus;%20h_%7B3%7Dh_%7B1%7Ddq_%7B3%7Ddq_%7B1%7D%5Cmathbf%7Be_%7B2%7D%7D%20&plus;%20h_%7B1%7Dh_%7B2%7Ddq_%7B1%7Ddq_%7B2%7D%5Cmathbf%7Be_%7B3%7D%7D)
 ```
 >>> vectorField =  
 
@@ -187,7 +202,8 @@ If there are parts of project that are left unimplemented I will try to complete
 Visualization is an important important aspect when it comes to problems involving surface and volume integration. Features for plotting Surface and Volume objects can be of great help to users using vector integration functions. I would like to help with this. 
  
 I am looking forward for a long term association with Sympy Community. I plan to actively maintain and review vector module. I am particularly interested in `core` module.
-There are many other interesting open projects which i would like to contribute and support. 
+
+I am looking to contribute to some other open source projects
 
 ## Time commitment
 
