@@ -65,11 +65,13 @@ Line integrals may appear in any one of these forms:
 ```
 >>> vectorField =  
 
->>> LineIntegrate(vectorField, Cur)
+>>> lineIntegrate(vectorField, Cur)
+
+>>> lineIntegrate(vectorField, Cur, cross=True)
 
 >>> scalarField = 
 
->>> LineIntegrate(scalarField, Cur) 
+>>> lineIntegrate(scalarField, Cur) 
 ``` 
 ##### Length of Curve
 #### Integration over Surface
@@ -111,7 +113,10 @@ Volume integrals are simpler and has one form as volume element is a scalar.
 #### Gauss's Theorem
 #### Green's Theorem
 #### Implicit region
-#### make express function work for different co-ordinate sytems
+```
+implicitRegion(x**2 + y**2 = 4 , z >= 0, z <= 4)
+```
+#### Make express function work for different co-ordinate systems
 ## Proposed Timeline
 ### Post GSoC
 If there are parts of project that are left unimplemented I will try to complete them post GSoC. 
