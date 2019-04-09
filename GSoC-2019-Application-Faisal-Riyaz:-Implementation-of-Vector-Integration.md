@@ -183,11 +183,12 @@ It gives wrong result when used to express a scalar field into different curvili
 S.phi + S.r + S.theta
 ```
 The correct answer should be:
+
 `r*sin(theta)*cos(phi) + r*sin(theta)*sin(phi) + r*cos(theta)`
 
 A [pull request](https://github.com/sympy/sympy/pull/13191) was made by Szymon to adapt `express` for transformation equations. Unfortunately, it is still unmerged. 
 
-To realize full benefit of different curvilinear system which vector module support, correct working of `express` is essential.    
+I would like to start from the work done by Szymon and complete .   
 ## How i fit in?
 I have been contributing to Sympy for past 4-5 months and i am passionate about the project.
 
