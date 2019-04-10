@@ -114,6 +114,8 @@ in addition to the automatic listing below.**
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
 
 * printing
+  * Fixed alignment of expressions inside sums in pretty printer ([#16503](https://github.com/sympy/sympy/pull/16503) by [@anpandey](https://github.com/anpandey))
+
   - Add support for `HadamardProduct` in mathml presentation printer. ([#16483](https://github.com/sympy/sympy/pull/16483) by [@sylee957](https://github.com/sylee957))
 
   - pretty printing of BaseScalar and BaseVector matches the latex form with CoordSys as subscript ([#16422](https://github.com/sympy/sympy/pull/16422) by [@kangzhiq](https://github.com/kangzhiq) and [@smichr](https://github.com/smichr))
