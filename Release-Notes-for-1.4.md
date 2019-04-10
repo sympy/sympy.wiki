@@ -47,6 +47,19 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+- Deprecate keyword arguments 'rows' and 'cols' for jordan_block
+[#16208](https://github.com/sympy/sympy/issues/16208).
+
+- Deprecate support for same primes in rsa_public_key and rsa_private_key
+  [#16172](https://github.com/sympy/sympy/issues/16172).
+
+- Deprecate _cache_is_diagonalizable and _cache_eigenvects
+  [#16163](https://github.com/sympy/sympy/issues/16163).
+
+- sympy.physics.quantum.matrixutils uses deprecated np.matrix
+  [#15563](https://github.com/sympy/sympy/issues/15563).
+
+
 ## Changes
 
 * algebras
