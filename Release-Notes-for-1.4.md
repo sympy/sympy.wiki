@@ -923,3 +923,116 @@ in addition to the automatic listing below.**
   * The script tm_sympy is now executed by the Python interpreter in $PATH ([#15465](https://github.com/sympy/sympy/pull/15465) by [@mardukbp](https://github.com/mardukbp))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 104 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 66 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- 2torus*
+- Shubham Abhang*
+- adhoc-king*
+- Saurabh Agarwal
+- Supreet Agrawal*
+- Alkiviadis G. Akritas
+- alejandrogroso@hotmail.com*
+- amsuhane*
+- Fredrik Andersson*
+- azure-pipelines[bot]*
+- Fabian Ball
+- Oscar Benjamin
+- Parker Berry*
+- Marduk Bolaños*
+- Francesco Bonazzi
+- Ondřej Čertík
+- Frédéric Chapoton*
+- Matthew Craven*
+- Björn Dahlgren
+- damianos*
+- dandiez*
+- Nabanita Dash*
+- Prayush Dawda*
+- Robert Dougherty-Bliss*
+- Alexander Dunlap*
+- Zachariah Etienne*
+- etkewa@gmail.com*
+- eward
+- Isuru Fernando
+- Mauro Garavello
+- Matthias Geier*
+- Noumbissi valere Gille Geovan*
+- Valeriia Gladkova
+- Brian E. Granger
+- Andrey Grozin*
+- Nicolás Guarín-Zapata
+- Gaetano Guerriero*
+- Oscar Gustafsson*
+- Daniel Ingram*
+- Susumu Ishizuka*
+- Alpesh Jamgade*
+- Shubham Kumar Jha*
+- jhanwar*
+- JMSS-Unknown
+- Yathartha Joshi
+- kkkkx*
+- klaasvanaarsen*
+- Shivani Kohli*
+- Ayushman Koul
+- Leonid Kovalev
+- Bavish Kulur*
+- Ritesh Kumar*
+- S.Y. Lee
+- Vera Lozhkina*
+- Jared Lumpe
+- Colin B. Macdonald
+- Vishesh Mangla*
+- Pragyan Mehrotra*
+- Ehren Metcalfe
+- Aaron Meurer
+- Jogi Miglani*
+- Sudhanshu Mishra
+- Mohitbalwani26*
+- Jason Moore
+- Sidhant Nagpal
+- Takumasa Nakamura*
+- Abdullah Javed Nesar
+- Austin Palmer
+- Ankit Pandey*
+- Samnan Rahee*
+- Zach Raines
+- rationa-kunal*
+- Faisal Riyaz*
+- Martin Roelfs*
+- Mikel Rouco*
+- Safiya03*
+- Stan Schymanski
+- Rohit Sharma*
+- sharma-kunal*
+- shiksha11*
+- Avi Shrivastava
+- Jason Siefken
+- Jashanpreet Singh
+- Gagandeep Singh
+- Ritu Raj Singh*
+- Arun Singh*
+- Rajiv Ranjan Singh*
+- Animesh Sinha*
+- SirJohnFranklin*
+- sirnicolaf*
+- Gleb Siroki
+- Chris Smith
+- Nicko van Someren*
+- Anthony Sottile*
+- Bhavya Srivastava*
+- Kalevi Suominen
+- Gaurang Tandon*
+- Nimish Telang
+- Divyanshu Thakur*
+- Martin Ueding*
+- ViacheslavP*
+- Ethan Ward
+- Jonathan Warner*
+- whitesource-bolt-for-github[bot]*
