@@ -35,14 +35,14 @@ Furthermore, deprecation warnings should inform users of a way to change their c
 
 All deprecations should use `SymPyDeprecationWarning` in `sympy.utilities.exceptions`. If a function or method is deprecated, you can use the `@deprecated` decorator. There are useful flags to this function that will generate warning messages automatically. The `issue`, `feature`, and `deprecated_since_version` flags are required (the `@deprecated` decorator sets `feature` automatically). The other flags, such as `use_instead` are useful, but you can also write your own custom message instead.  Please see the docstring of `SymPyDeprecationWarning` for more information.
 
-Add a test for the deprecated behavior. All `SymPyDeprecationWarnings` are set to raise as exceptions in the tests, so you can just use 
+Add a test for the deprecated behavior. All `SymPyDeprecationWarnings` are set to raise as exceptions in the tests, so you can just use
 
 ```
 with raises(SymPyDeprecationWarning):
     <deprecated behavior>
 ```
 
-This should be the only part of the test suite that uses the deprecated behavior. Everything else should be changed to use the new, undeprecated behavior. 
+This should be the only part of the test suite that uses the deprecated behavior. Everything else should be changed to use the new, undeprecated behavior.
 
 # Deprecation removal issues
 
@@ -64,6 +64,10 @@ pages of discussion, much of which may be irrelevant or contradictory to the
 final decision.
 
 Deprecation removal issues should have the "Deprecation removal" tag. These issues should not be closed until the deprecated feature is removed entirely.
+
+Finally, make sure to add the deprecation removal issue to the "backwards
+compatibility breaks and deprecations" section of the release notes (the bot
+does not do this automatically).
 
 # How long should deprecations last?
 
