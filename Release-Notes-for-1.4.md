@@ -1,6 +1,6 @@
 These are the release notes for SymPy 1.4.
 
-SymPy 1.4 has not been released yet.
+SymPy 1.4 was released on April 9, 2019.
 
 This version of SymPy has been tested on Python 2.7, 3.4, 3.5, 3.6, 3.7 and
 PyPy. See our [Python version support
