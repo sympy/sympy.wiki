@@ -35,6 +35,8 @@ There are many changes in 1.4 (see below). Some of the highlights are
 * `subs` and `Subs` have been improved in a number of ways.
 
 * SymPy objects now renders as LaTeX automatically in Jupyter notebooks.
+  `init_printing` is still required to LaTeX render non-SymPy objects such as
+  lists of expressions or Python ints.
 
 **Please feel free to manually add any major changes for this release here, in
 addition to the automatic change listed below.**
