@@ -30,7 +30,12 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* assumptions
+  * Matrix diagonal assumption now matches the identity matrix and diagonalized vectors. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
+
 * codegen
+  * some fixes useful for future usages of matrix derivatives. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
+
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
