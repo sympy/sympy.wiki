@@ -129,6 +129,11 @@ in addition to the automatic listing below.**
 * plotting
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
 
+* polys
+  - Remove leading term created by rounding error in long division ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
+
+  - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
+
 * printing
   * Fixed alignment of expressions inside sums in pretty printer ([#16503](https://github.com/sympy/sympy/pull/16503) by [@anpandey](https://github.com/anpandey))
 
