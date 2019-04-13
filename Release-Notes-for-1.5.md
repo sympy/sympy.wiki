@@ -81,6 +81,10 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  - `Plane.distance` can now return the minimum distance w.r.t to a `Segment` or a `Ray` ([#16637](https://github.com/sympy/sympy/pull/16637) by [@czgdp1807](https://github.com/czgdp1807) and [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  - Fixed a bug in `Plane.intersection` which was leading to erroneous intersection points ([#16637](https://github.com/sympy/sympy/pull/16637) by [@czgdp1807](https://github.com/czgdp1807) and [@sidhantnagpal](https://github.com/sidhantnagpal))
+
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
