@@ -91,6 +91,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  * use objects in sympy/codegen/array_utils.py for matrix expression derivatives. ([#16630](https://github.com/sympy/sympy/pull/16630) by [@Upabjojr](https://github.com/Upabjojr))
+
   - `banded` added to sparsetools.py as a helper to create a banded matrices ([#16452](https://github.com/sympy/sympy/pull/16452) by [@smichr](https://github.com/smichr))
 
   - matrices comprised of blocks that are not size-symmetry are detected in BlockMatrix and can be handled with Matrix ([#16462](https://github.com/sympy/sympy/pull/16462) by [@smichr](https://github.com/smichr))
