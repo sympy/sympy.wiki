@@ -55,6 +55,8 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  - Fixed `AssocOp` reversing the order of operands ([#16519](https://github.com/sympy/sympy/pull/16519) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
   * sympy.core.exprtools.Factors() now splits each rational factor into a seaprate numerator and denominator ([#16527](https://github.com/sympy/sympy/pull/16527) by [@AnimeshSinha1309](https://github.com/AnimeshSinha1309))
 
   * removed unused parameter from process_split function ([#16614](https://github.com/sympy/sympy/pull/16614) by [@smellslikekeenspirit](https://github.com/smellslikekeenspirit) and [@smichr](https://github.com/smichr))
