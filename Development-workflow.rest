@@ -515,6 +515,24 @@ If you want to stage only part of your changes, you can use the interactive comm
 
 and choose the changes you want in the resulting interface.
 
+Deleting junk files
+~~~~~~~~~~~~~~~~~~~
+
+A lot of editors create some configuration files, binary files, or temporary files
+if you work on the SymPy directory, which should be removed before merging your
+commits.
+
+Tracking down individual files can be cumbersome.
+
+You may think of using ``.gitignore``, however, editing the ``.gitignore`` itself
+would have the agreement from the community.
+
+Using ``.git/info/exclude`` would be the best, because it is only applied locally.
+
+https://stackoverflow.com/questions/22906851/when-would-you-use-git-info-exclude-instead-of-gitignore-to-exclude-files
+
+https://help.github.com/en/articles/ignoring-files
+
 Writing commit messages
 ~~~~~~~~~~~~~~~~~~~~~~~
 
