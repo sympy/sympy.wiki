@@ -518,9 +518,8 @@ and choose the changes you want in the resulting interface.
 Deleting junk files
 ~~~~~~~~~~~~~~~~~~~
 
-A lot of editors create some configuration files, binary files, or temporary files
-if you work on the SymPy directory, which should be removed before merging your
-commits.
+A lot of editors can create some configuration files, binary files, or temporary files
+in your SymPy directory, which should be removed before merging your commits.
 
 Tracking down individual files can be cumbersome.
 
