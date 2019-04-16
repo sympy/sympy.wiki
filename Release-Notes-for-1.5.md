@@ -41,6 +41,8 @@ in addition to the automatic listing below.**
   * Added functions `minimum` and `maximum` to find minimum and maximum values of an expression in a given domain ([#16473](https://github.com/sympy/sympy/pull/16473) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * codegen
+  * `create_expand_pow_optimization` is now more robust ([#16654](https://github.com/sympy/sympy/pull/16654) by [@bjodah](https://github.com/bjodah) and [@smichr](https://github.com/smichr))
+
   * some fixes useful for future usages of matrix derivatives. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
 
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
