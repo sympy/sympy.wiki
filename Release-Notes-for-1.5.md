@@ -97,6 +97,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  * Add support for derivatives of Hadamard products and powers. ([#16673](https://github.com/sympy/sympy/pull/16673) by [@Upabjojr](https://github.com/Upabjojr))
+
   * added support for derivative of matrix scalar raised to non-integer powers. ([#16659](https://github.com/sympy/sympy/pull/16659) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@Upabjojr](https://github.com/Upabjojr))
 
   * Matrix expressions expressed as summations will now have differently named dummy variables. ([#16647](https://github.com/sympy/sympy/pull/16647) by [@Upabjojr](https://github.com/Upabjojr))
