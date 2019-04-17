@@ -33,3 +33,5 @@ GSoC 2019 Application Arighna Chakrabarty: [Improving Series Expansions](https:/
 GSoC 2019 Application Juan Barbosa: [SymPy optimizations and demonstrations for the generation of N body equations of motion](https://github.com/jsbarbosa/SummerOfCode/blob/master/SymPy.md)
 
 GSoC 2019 Application Supreet Agrawal: [Implementing Stochastic Processes and Extending Bivariate Distributions](https://drive.google.com/open?id=1E_gMnK1Y1XPX845k2JUAi-RDCxuWxMh1): [Markdown Version](https://github.com/supreet11agrawal/Proposal/blob/master/Proposal.md), [Google Docs Version](https://drive.google.com/open?id=1bIbJlw3IyNCtnlj59mgcJG8-rukqK2s2dnHaDarIjQI)
+
+GSoC 2019 Application Ishan Joshi: [Continuum mechanics: Creating a Rich beam Solver and Extending Continuum Mechanics module](https://docs.google.com/document/d/1LOtMTr9cCrzQ8_OnKrgkZs8wFS9N9PxlR10h3aKG0jg/edit?usp=sharing)
