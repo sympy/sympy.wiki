@@ -165,6 +165,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Added support for `HadamardPower` in latex printer. ([#16474](https://github.com/sympy/sympy/pull/16474) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
+
   * Fixed alignment of expressions inside sums in pretty printer ([#16503](https://github.com/sympy/sympy/pull/16503) by [@anpandey](https://github.com/anpandey))
 
   - Add support for `HadamardProduct` in mathml presentation printer. ([#16483](https://github.com/sympy/sympy/pull/16483) by [@sylee957](https://github.com/sylee957))
