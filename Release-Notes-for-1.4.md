@@ -42,7 +42,6 @@ There are many changes in 1.4 (see below). Some of the highlights are
 addition to the automatic change listed below.**
 
 ## Backwards compatibility breaks and deprecations
-
 **Please manually add any backwards compatibility breaks or
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
@@ -59,6 +58,12 @@ in addition to the automatic listing below.**
 - sympy.physics.quantum.matrixutils uses deprecated np.matrix
   [#15563](https://github.com/sympy/sympy/issues/15563).
 
+- Deprecate .data property in favor of the new .replace_with_arrays method in
+  the tensor module [#15278](https://github.com/sympy/sympy/pull/15278).
+
+- The deprecated unitsystems module has been removed.
+
+- The deprecated TIDS class have been removed.
 
 ## Changes
 
