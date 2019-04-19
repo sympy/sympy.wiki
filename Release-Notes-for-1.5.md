@@ -30,7 +30,21 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* assumptions
+  * Rational, irrational, transcendental and algebraic now imply finite in the assumptions system. This means that all symbols declared as rational, integer, odd etc are now automatically assumed finite. ([#16597](https://github.com/sympy/sympy/pull/16597) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Matrix diagonal assumption now matches the identity matrix and diagonalized vectors. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
+
+* calculus
+  * Added a function `stationary_points` to find stationary points of an expression in a given domain ([#16473](https://github.com/sympy/sympy/pull/16473) by [@supreet11agrawal](https://github.com/supreet11agrawal))
+
+  * Added functions `minimum` and `maximum` to find minimum and maximum values of an expression in a given domain ([#16473](https://github.com/sympy/sympy/pull/16473) by [@supreet11agrawal](https://github.com/supreet11agrawal))
+
 * codegen
+  * `create_expand_pow_optimization` is now more robust ([#16654](https://github.com/sympy/sympy/pull/16654) by [@bjodah](https://github.com/bjodah) and [@smichr](https://github.com/smichr))
+
+  * some fixes useful for future usages of matrix derivatives. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
+
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
@@ -41,6 +55,12 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  * added new clause `complex  ->   finite | infinite` in `_assume_rules` in assumptions.py. ([#16592](https://github.com/sympy/sympy/pull/16592) by [@ShubhamKJha](https://github.com/ShubhamKJha))
+
+  - Fixed `AssocOp` reversing the order of operands ([#16519](https://github.com/sympy/sympy/pull/16519) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
+  * sympy.core.exprtools.Factors() now splits each rational factor into a seaprate numerator and denominator ([#16527](https://github.com/sympy/sympy/pull/16527) by [@AnimeshSinha1309](https://github.com/AnimeshSinha1309))
+
   * removed unused parameter from process_split function ([#16614](https://github.com/sympy/sympy/pull/16614) by [@smellslikekeenspirit](https://github.com/smellslikekeenspirit) and [@smichr](https://github.com/smichr))
 
   * Eq(expr) now raises ValueError. Eq(expr, 0) should be used instead. ([#16567](https://github.com/sympy/sympy/pull/16567) by [@FrackeR011](https://github.com/FrackeR011))
@@ -67,12 +87,34 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  * improved response time of 2D Line/Segement interactions and Segment containment of Point ([#16668](https://github.com/sympy/sympy/pull/16668) by [@smichr](https://github.com/smichr))
+
+  - `Plane.distance` can now return the minimum distance w.r.t to a `Segment` or a `Ray` ([#16637](https://github.com/sympy/sympy/pull/16637) by [@czgdp1807](https://github.com/czgdp1807) and [@sidhantnagpal](https://github.com/sidhantnagpal))
+
+  - Fixed a bug in `Plane.intersection` which was leading to erroneous intersection points ([#16637](https://github.com/sympy/sympy/pull/16637) by [@czgdp1807](https://github.com/czgdp1807) and [@sidhantnagpal](https://github.com/sidhantnagpal))
+
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  * remove duplicated test. ([#16683](https://github.com/sympy/sympy/pull/16683) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added LaTeX and Pretty printers for elementwise function applications. ([#16675](https://github.com/sympy/sympy/pull/16675) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Introduction of `OneMatrix`, a matrix symbol representing matrices of only 1 entries. ([#16676](https://github.com/sympy/sympy/pull/16676) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Add support for derivatives of Hadamard products and powers. ([#16673](https://github.com/sympy/sympy/pull/16673) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * added support for derivative of matrix scalar raised to non-integer powers. ([#16659](https://github.com/sympy/sympy/pull/16659) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Matrix expressions expressed as summations will now have differently named dummy variables. ([#16647](https://github.com/sympy/sympy/pull/16647) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * use objects in sympy/codegen/array_utils.py for matrix expression derivatives. ([#16630](https://github.com/sympy/sympy/pull/16630) by [@Upabjojr](https://github.com/Upabjojr))
+
+  - `banded` added to sparsetools.py as a helper to create a banded matrices ([#16452](https://github.com/sympy/sympy/pull/16452) by [@smichr](https://github.com/smichr))
+
   - matrices comprised of blocks that are not size-symmetry are detected in BlockMatrix and can be handled with Matrix ([#16462](https://github.com/sympy/sympy/pull/16462) by [@smichr](https://github.com/smichr))
 
   - Matrix creation involving matrices expands the matrices unless evaluate is False ([#16462](https://github.com/sympy/sympy/pull/16462) by [@smichr](https://github.com/smichr))
@@ -107,13 +149,36 @@ in addition to the automatic listing below.**
 
   * additions to derivatives of expressions to handle the derivative of the trace of a matrix. ([#15723](https://github.com/sympy/sympy/pull/15723) by [@Upabjojr](https://github.com/Upabjojr))
 
+* parsing
+  - Fixed `parse_expr` not correctly parsing numeric strings to numbers if `split_symbols` is configured in  `transformations` ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
+  - more user-friendly errors are raised when bad input is given to `parse_expr` ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
+  - `split_symbols` transformation will recognize multi-digit integers ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
 * physics.continuum_mechanics
+  - `plot_loading_results()` now uses sympy's `PlotGrid` class to obtain subplots related to the beam. ([#16636](https://github.com/sympy/sympy/pull/16636) by [@ishanaj](https://github.com/ishanaj))
+
   * Added plots examples in beam.py ([#16457](https://github.com/sympy/sympy/pull/16457) by [@LilJohny](https://github.com/LilJohny))
+
+* physics.units
+  - gram is the reference unit for scale factors. ([#16650](https://github.com/sympy/sympy/pull/16650) by [@sympy](https://github.com/sympy) and [@Upabjojr](https://github.com/Upabjojr))
 
 * plotting
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
 
+* polys
+  * corrects `itermonomials` by replacing max with sum ([#16657](https://github.com/sympy/sympy/pull/16657) by [@czgdp1807](https://github.com/czgdp1807))
+
+  - Remove leading term created by rounding error in long division ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
+
+  - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
+
 * printing
+  - Added support for `HadamardPower` in latex printer. ([#16474](https://github.com/sympy/sympy/pull/16474) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Fixed alignment of expressions inside sums in pretty printer ([#16503](https://github.com/sympy/sympy/pull/16503) by [@anpandey](https://github.com/anpandey))
+
   - Add support for `HadamardProduct` in mathml presentation printer. ([#16483](https://github.com/sympy/sympy/pull/16483) by [@sylee957](https://github.com/sylee957))
 
   - pretty printing of BaseScalar and BaseVector matches the latex form with CoordSys as subscript ([#16422](https://github.com/sympy/sympy/pull/16422) by [@kangzhiq](https://github.com/kangzhiq) and [@smichr](https://github.com/smichr))
@@ -127,6 +192,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  * Addition of entropy to stats module ([#15693](https://github.com/sympy/sympy/pull/15693) by [@czgdp1807](https://github.com/czgdp1807))
+
   * removed bug in `marginal_distribution` for joint distributions of three or more variables ([#16574](https://github.com/sympy/sympy/pull/16574) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))

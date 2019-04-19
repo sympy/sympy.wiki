@@ -126,6 +126,15 @@ Line integrals may appear in any one of these forms:
 
 3.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7Br%7D)
 
+**Note**
+In case, image representing equations do not render, i list them in LaTeX below:
+1. `\int _{C}\boldsymbol{V}  . d \boldsymbol{r}`
+
+2. `\int _{C} \phi  d \boldsymbol{r}`
+
+3. `\int _{C}\boldsymbol{V}  \times d \boldsymbol{r}`
+
+
 Most commonly encountered line integrals are of form 1 and form 2.  
 
 To integrate over a curve,user will have to first create an object of `Curve` class representing that curve. This object of Curve class will be passed as parameter to `lineIntegrate` function. lineIntegrate function will return an object of `lineIntegral` class representing unevaluated line integral. 
@@ -160,8 +169,20 @@ Surface integrals may appear in any one of these forms:
 
 3.   ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BS%7D%20%5Cmathbf%7BV%7D%20%5Ctimes%20d%5Cboldsymbol%7B%5Csigma%20%7D)  
 
+**LaTeX form of equations:**
+1. `\int _{S} \boldsymbol{V}  . d \boldsymbol{ \sigma }`
+
+2. `\int _{S} \phi  d \boldsymbol{ \sigma }`
+
+3. `\int _{S} \boldsymbol{V}  \times d \boldsymbol{ \sigma }`
+
 Differential area in general orthogonal curvilinear system is defined as
      ![equation](https://latex.codecogs.com/gif.latex?d%5Cmathbf%7B%5Csigma%20%7D%20%3D%20h_%7B2%7Dh_%7B3%7D%20dq_%7B2%7D%20dq_%7B3%7D%5Cboldsymbol%7Be_%7B1%7D%7D%20&plus;%20h_%7B3%7Dh_%7B1%7Ddq_%7B3%7Ddq_%7B1%7D%5Cmathbf%7Be_%7B2%7D%7D%20&plus;%20h_%7B1%7Dh_%7B2%7Ddq_%7B1%7Ddq_%7B2%7D%5Cmathbf%7Be_%7B3%7D%7D)
+
+**LaTeX form of equation:**
+```
+d\boldsymbol{\sigma } = h_{2}h_{3}dq_{2}dq_{3} \mathbf{e_{1}} + h_{3}h_{1}dq_{3}dq_{1} \mathbf{h_{2}} + h_{1}h_{2}dq_{1}dq_{2} \mathbf{e_{3}}
+```
 
 Surface integrals of form 2 are most commonly encountered.
 
@@ -196,8 +217,17 @@ surfaceIntegral(vectorField, Cur, cross=True)
 
 2. ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BV%7D%20%5Cphi%20d%5Ctau)
 
+
+**LaTeX form of equations:**
+1. `\int _{V} \boldsymbol{V}  d \tau` 
+
+2. `\int _{V} \phi d \tau`
+
 Differential area in general orthogonal curvilinear system is defined as
    ![equation](https://latex.codecogs.com/gif.latex?d%5Ctau%20%3D%20h_%7B1%7Dh_%7B2%7Dh_%7B3%7Ddq_%7B1%7Ddq_%7B2%7Ddq_%7B3%7D)
+
+**LaTeX form of equation:**
+`d\tau = h_{1}h_{2}h_{3}dq_{1}dq_{2}dq_{3}`
 
 **Example**
 ```
