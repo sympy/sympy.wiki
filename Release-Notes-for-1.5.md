@@ -99,6 +99,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  * Allow matrix expressions to be derived by a scalar. ([#16693](https://github.com/sympy/sympy/pull/16693) by [@Upabjojr](https://github.com/Upabjojr))
+
   * remove duplicated test. ([#16683](https://github.com/sympy/sympy/pull/16683) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added LaTeX and Pretty printers for elementwise function applications. ([#16675](https://github.com/sympy/sympy/pull/16675) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
