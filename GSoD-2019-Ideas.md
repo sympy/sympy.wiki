@@ -80,7 +80,7 @@ SymPy has four main sources of technical writing.
   functions are missing doctests and which functions are not included in
   Sphinx.
 
-- **High level documentation.*** Most of the documentation in SymPy is in the
+- **High level documentation.** Most of the documentation in SymPy is in the
   form of low level documentation for specific functions (in the form of
   docstrings). We have very few high level guides on how to use specific
   features. The goal of this project would be to find broad feature set(s)
