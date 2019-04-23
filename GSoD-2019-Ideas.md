@@ -65,7 +65,19 @@ SymPy has four main sources of technical documentation.
   codebase should follow. It would also involve updating the existing
   docstrings to follow this guide. Here are some relevant issues
 
-  -
+  - https://github.com/sympy/sympy/issues/15370
+  - https://github.com/sympy/sympy/issues/12710
+  - https://github.com/sympy/sympy/wiki/Writing-Documentation
+
+- **Missing docstrings/doctests.** Every public function in SymPy should have
+  a docstring with examples (doctests). At present most do, but some are
+  missing examples or a docstring at all. The goal of this project would be to
+  identify which functions are missing documentation and add it. Similarly,
+  every docstring in SymPy's codebase should be accessible from the Sphinx
+  documentation at https://docs.sympy.org, but some are not. The tool
+  `./bin/coverage_doctest.py` in the main SymPy repo can help identify which
+  functions are missing doctests and which functions are not included in
+  Sphinx.
 
 - **High level documentation.*** Most of the documentation in SymPy is in the
   form of low level documentation for specific functions (in the form of
@@ -100,7 +112,8 @@ SymPy has four main sources of technical documentation.
   (and others)
 
   Some of these guides may also need to be rewritten so that they are more
-  appropriate for new contributors.
+  appropriate for new contributors. Any gaps in the existing documentation
+  should be identified as well.
 
   Note that this idea and the previous one are similar to one another.
 
