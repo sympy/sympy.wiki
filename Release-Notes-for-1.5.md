@@ -55,6 +55,14 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  - round added to compatibility ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
+  - under Python 3, Number.round == round(Number) ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
+  - Number.round rounds to even on tie and does so in cases that Python misses, e.g. round(12.345,2) -> 12.35 in Python but 12.34 in SymPy whereas round(4.5) -> 4 in both. ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
+  - Integer input is now returned as Integer ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
   * added new clause `complex  ->   finite | infinite` in `_assume_rules` in assumptions.py. ([#16592](https://github.com/sympy/sympy/pull/16592) by [@ShubhamKJha](https://github.com/ShubhamKJha))
 
   - Fixed `AssocOp` reversing the order of operands ([#16519](https://github.com/sympy/sympy/pull/16519) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
