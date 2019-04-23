@@ -52,6 +52,8 @@ SymPy has four main sources of technical writing.
     https://github.com/sympy/sympy/wiki/Release-Notes-for-1.5)
   - Various pages that different people have added.
 
+[SymEngine](https://github.com/symengine/symengine) which is a very fast C++ core that SymPy can optionally use, has some documentation in the [doc](https://github.com/symengine/symengine/tree/437ab942adbc13f25c83ef4bca6d04ad033aa8fc/doc) directory.
+
 ## Ideas
 
 - **Consistency across docstrings.** As noted above, the docstrings in the SymPy
