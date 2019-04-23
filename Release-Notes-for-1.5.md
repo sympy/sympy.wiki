@@ -87,6 +87,8 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  - Added Director Circle Feature For Ellipse ([#16560](https://github.com/sympy/sympy/pull/16560) by [@iamrajiv](https://github.com/iamrajiv))
+
   * improved response time of 2D Line/Segement interactions and Segment containment of Point ([#16668](https://github.com/sympy/sympy/pull/16668) by [@smichr](https://github.com/smichr))
 
   - `Plane.distance` can now return the minimum distance w.r.t to a `Segment` or a `Ray` ([#16637](https://github.com/sympy/sympy/pull/16637) by [@czgdp1807](https://github.com/czgdp1807) and [@sidhantnagpal](https://github.com/sidhantnagpal))
