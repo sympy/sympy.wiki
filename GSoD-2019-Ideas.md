@@ -103,10 +103,11 @@ SymPy has four main sources of technical writing.
 - **Clean up new contributor documentation.** This includes the development
   guide on the wiki as well as other documents such as
 
-  - https://github.com/sympy/sympy/wiki/Development-workflow (our main new
-    contributor guide)
-  - https://github.com/sympy/sympy/wiki/Introduction-to-contributing (another
-    new contributor guide, which should perhaps be merged into the prior one)
+  - https://github.com/sympy/sympy/wiki/Development-workflow (our new
+    contributor guide that has extensive contribution documentation)
+  - https://github.com/sympy/sympy/wiki/Introduction-to-contributing (a
+    simpler new contributor intro page that isn't as overwhelming as the main
+    development workflow page)
   - https://github.com/sympy/sympy/wiki/Writing-Release-Notes (guide on
     writing release notes for pull requests)
 
