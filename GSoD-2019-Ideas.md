@@ -80,7 +80,7 @@ SymPy has four main sources of technical writing.
   functions are missing doctests and which functions are not included in
   Sphinx.
 
-- **High level documentation.** Most of the documentation in SymPy is in the
+- **High level documentation.*** Most of the documentation in SymPy is in the
   form of low level documentation for specific functions (in the form of
   docstrings). We have very few high level guides on how to use specific
   features. The goal of this project would be to find broad feature set(s)
@@ -91,6 +91,12 @@ SymPy has four main sources of technical writing.
   - A guide on how to use equation solvers in SymPy
   - A guide on simplification functions in SymPy
   - A guide on SymPy's plotting module
+
+- **Organization of Documentation** The documentation has examples, tutorials,
+  user guides, API declarations, and other various items. Many of these items are 
+  mixed together or inconsistently organized. It would be helpful to define all of
+  the types/styles of documentation and organize them in a clear way and define
+  a technical writing guide that helps developers maintain the defined organization.
 
 - **Clean up our developer documentation.** Right now our developer
   documentation lives mostly on the wiki. It is very spread out, and some
