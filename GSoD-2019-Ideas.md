@@ -127,6 +127,8 @@ SymPy has four main sources of technical writing.
 
   Note that this idea and the previous one are similar to one another.
 
+- **SymEngine.** Create a webpage with documentation. The documentation should be generated from the source code, probably using Doxygen, and probably converted to Sphinx. Improve the documentation in the source code to look nice.
+
 - **Other.** If you have an idea that isn't listed on this page, please
   let us know. We are not technical writers, so we do not necessarily even know in
   what ways our technical documentation should be improved.
