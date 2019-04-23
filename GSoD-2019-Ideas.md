@@ -5,7 +5,7 @@
 student, you are looking for [Google Summer of Code
 (GSoC)](https://summerofcode.withgoogle.com/). See [[GSoC-2019-Ideas]].**
 
-SymPy has four main sources of technical documentation.
+SymPy has four main sources of technical writing.
 
 - The SymPy website: https://sympy.org. The sources for this are at
   https://github.com/sympy/sympy.github.com. The SymPy website has basic
