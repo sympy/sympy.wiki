@@ -55,6 +55,14 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  - round added to compatibility ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
+  - under Python 3, Number.round == round(Number) ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
+  - Number.round rounds to even on tie and does so in cases that Python misses, e.g. round(12.345,2) -> 12.35 in Python but 12.34 in SymPy whereas round(4.5) -> 4 in both. ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
+  - Integer input is now returned as Integer ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
+
   * added new clause `complex  ->   finite | infinite` in `_assume_rules` in assumptions.py. ([#16592](https://github.com/sympy/sympy/pull/16592) by [@ShubhamKJha](https://github.com/ShubhamKJha))
 
   - Fixed `AssocOp` reversing the order of operands ([#16519](https://github.com/sympy/sympy/pull/16519) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
@@ -87,6 +95,8 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  - Added Director Circle Feature For Ellipse ([#16560](https://github.com/sympy/sympy/pull/16560) by [@iamrajiv](https://github.com/iamrajiv))
+
   * improved response time of 2D Line/Segement interactions and Segment containment of Point ([#16668](https://github.com/sympy/sympy/pull/16668) by [@smichr](https://github.com/smichr))
 
   - `Plane.distance` can now return the minimum distance w.r.t to a `Segment` or a `Ray` ([#16637](https://github.com/sympy/sympy/pull/16637) by [@czgdp1807](https://github.com/czgdp1807) and [@sidhantnagpal](https://github.com/sidhantnagpal))
@@ -99,6 +109,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  * Allow matrix expressions to be derived by a scalar. ([#16693](https://github.com/sympy/sympy/pull/16693) by [@Upabjojr](https://github.com/Upabjojr))
+
   * remove duplicated test. ([#16683](https://github.com/sympy/sympy/pull/16683) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added LaTeX and Pretty printers for elementwise function applications. ([#16675](https://github.com/sympy/sympy/pull/16675) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
@@ -161,6 +173,9 @@ in addition to the automatic listing below.**
 
   * Added plots examples in beam.py ([#16457](https://github.com/sympy/sympy/pull/16457) by [@LilJohny](https://github.com/LilJohny))
 
+* physics.optics
+  * modified two functions in `physics.optics.utils`, namely: `refraction_angle()` and `deviation()` so they now also accept an angle of incidence. This is useful if the user wants to work the angles instead of inputting ray-like objects. ([#16512](https://github.com/sympy/sympy/pull/16512) by [@Trave11er](https://github.com/Trave11er))
+
 * physics.units
   - gram is the reference unit for scale factors. ([#16650](https://github.com/sympy/sympy/pull/16650) by [@sympy](https://github.com/sympy) and [@Upabjojr](https://github.com/Upabjojr))
 
@@ -175,6 +190,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added printing of `UniversalSet()` for LaTeX ,pretty, MathML presentation, and str printers. ([#16631](https://github.com/sympy/sympy/pull/16631) by [@oscargus](https://github.com/oscargus))
+
+  * added LaTeX printers for class `OneMatrix`. ([#16692](https://github.com/sympy/sympy/pull/16692) by [@Upabjojr](https://github.com/Upabjojr))
+
   - Added support for `HadamardPower` in latex printer. ([#16474](https://github.com/sympy/sympy/pull/16474) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
 
   * Fixed alignment of expressions inside sums in pretty printer ([#16503](https://github.com/sympy/sympy/pull/16503) by [@anpandey](https://github.com/anpandey))
