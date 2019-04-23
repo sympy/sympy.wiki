@@ -6,5 +6,104 @@ student, you are looking for Google Summer of Code (GSoC). See
 
 SymPy has four main sources of technical documentation.
 
-- The SymPy website: sympy.org. The sources for this are at
-  https://github.com/sympy/sympy.github.com.
+- The SymPy website: https://sympy.org. The sources for this are at
+  https://github.com/sympy/sympy.github.com. The SymPy website has basic
+  information on SymPy and how to obtain it, as well as examples to advertise
+  it to people, but it does not have technical documentation.
+
+- The SymPy documentation: https://docs.sympy.org. This is the main place
+  where people go to learn how to use SymPy. It contains a tutorial for SymPy,
+  as well as technical documentation for all the modules. The sources for this
+  are hosted in the main SymPy repo in the [`doc`
+  directory](https://github.com/sympy/sympy/tree/master/doc), and are built
+  using the Sphinx site generator and uploaded to the docs.sympy.org site
+  automatically. The docs website also contains a built in shell (SymPy Live)
+  that allows people to iteratively execute examples.
+
+- The SymPy source code: https://github.com/sympy/sympy. Most functions have
+  documentation attached to it in the form of a "docstring", which explains
+  the function and includes examples, called "doctests". These examples are
+  tested as part of the test suite, so that we know that they always produce
+  the output that they say that they do.  [Here is an example
+  docstring](https://github.com/sympy/sympy/blob/b176f6a1d9890b42dc361857c887992315e3d5ad/sympy/functions/elementary/complexes.py#L22-L47).
+  Most docstrings are also automatically included in the Sphinx documentation
+  above, so that they appear on https://docs.sympy.org
+  ([here](https://docs.sympy.org/latest/modules/functions/elementary.html#sympy.functions.elementary.complexes.im)
+  is that same docstring on the SymPy website). The docstrings are formatted
+  in a specific way so that Sphinx can render them correctly for the docs
+  website.
+
+  The SymPy sources all contain sparse technical documentation in the form of
+  source code comments, although this does not generally constitute anything
+  substantial.
+
+- The SymPy wiki: https://github.com/sympy/sympy/wiki (where this ideas page
+  is hosted). The SymPy wiki can be edited by anyone. It contains various
+  types of documentation, including:
+
+  - High-level developer documentation (example:
+    https://github.com/sympy/sympy/wiki/Args-Invariant)
+  - Guides for new contributors (example:
+    https://github.com/sympy/sympy/wiki/Introduction-to-contributing)
+  - Development policies (example:
+    https://github.com/sympy/sympy/wiki/Python-version-support-policy)
+  - Release notes (example:
+    https://github.com/sympy/sympy/wiki/Release-Notes-for-1.5)
+  - Various pages that different people have added.
+
+## Ideas
+
+- **Consistency across docstrings.** As noted above, the docstrings in the SymPy
+  source code use a specific formatting so that Sphinx can render them
+  properly. For example, they can have special "see also" sections with lists
+  of similar functions that Sphinx automatically converts into cross
+  references to the corresponding documentation. However, the docstrings
+  across the codebase are not consistent in this formatting. There are also
+  other ways that they could be made consistent beyond formatting, such as the
+  way things are worded and terms that are used. The goal of this project
+  would be to create a guide for documentation that all docstrings in the
+  codebase should follow. It would also involve updating the existing
+  docstrings to follow this guide. Here are some relevant issues
+
+  -
+
+- **High level documentation.*** Most of the documentation in SymPy is in the
+  form of low level documentation for specific functions (in the form of
+  docstrings). We have very few high level guides on how to use specific
+  features. The goal of this project would be to find broad feature set(s)
+  that are missing high level documentation in https://docs.sympy.org and
+  write high level documentation, in the RST format for them. Typically these
+  would involve multiple functions. Examples:
+
+  - A guide on how to use equation solvers in SymPy
+  - A guide on simplification functions in SymPy
+  - A guide on SymPy's plotting module
+
+- **Clean up our developer documentation.** Right now our developer
+  documentation lives mostly on the wiki. It is very spread out, and some
+  pages are incomplete or outdated. The pages would be cleaned up and put in a
+  more consistent style. It may be more appropriate to move it from the wiki to
+  our main documentation site (this should be discussed with us). This may
+  also include finding places that need better documentation. The
+  discoverability of such documentation should be improved.
+
+- **Clean up new contributor documentation.** This includes the development
+  guide on the wiki as well as other documents such as
+
+  - https://github.com/sympy/sympy/wiki/Development-workflow (our main new
+    contributor guide)
+  - https://github.com/sympy/sympy/wiki/Introduction-to-contributing (another
+    new contributor guide, which should perhaps be merged into the prior one)
+  - https://github.com/sympy/sympy/wiki/Writing-Release-Notes (guide on
+    writing release notes for pull requests)
+
+  (and others)
+
+  Some of these guides may also need to be rewritten so that they are more
+  appropriate for new contributors.
+
+  Note that this idea and the previous one are similar to one another.
+
+- **Other.** If you have an idea that isn't listed on this page, please
+  let us know. We are not technical writers, so we do necessarily even know in
+  what ways our technical documentation should be improved.
