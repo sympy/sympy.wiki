@@ -221,6 +221,8 @@ in addition to the automatic listing below.**
   * Make the 'indices' parameter in .replace_with_arrays optional. ([#16493](https://github.com/sympy/sympy/pull/16493) by [@kangzhiq](https://github.com/kangzhiq))
 
 * other
+  * Fixed a bug in coverage_doctest ([#16729](https://github.com/sympy/sympy/pull/16729) by [@Bharat123rox](https://github.com/Bharat123rox))
+
   * Python 3.4 support has been removed. See https://github.com/sympy/sympy/wiki/Python-version-support-policy. ([#16492](https://github.com/sympy/sympy/pull/16492) by [@asmeurer](https://github.com/asmeurer))
 
 ## Authors
