@@ -55,6 +55,8 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  * numbers - Float(oo) now gives oo; inf can be created with float(oo), if needed ([#16727](https://github.com/sympy/sympy/pull/16727) by [@smichr](https://github.com/smichr))
+
   - round added to compatibility ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
 
   - under Python 3, Number.round == round(Number) ([#16608](https://github.com/sympy/sympy/pull/16608) by [@smichr](https://github.com/smichr))
