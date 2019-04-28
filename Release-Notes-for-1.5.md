@@ -90,6 +90,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * log(-oo) now returns complex `oo + I*pi` ([#16745](https://github.com/sympy/sympy/pull/16745) by [@smichr](https://github.com/smichr))
+
   *  nT function should provide faster partition counting for integers ([#16459](https://github.com/sympy/sympy/pull/16459) by [@abhinav28071999](https://github.com/abhinav28071999) and [@smichr](https://github.com/smichr))
 
   * nT always returns Integer for integer input ([#16459](https://github.com/sympy/sympy/pull/16459) by [@abhinav28071999](https://github.com/abhinav28071999) and [@smichr](https://github.com/smichr))
