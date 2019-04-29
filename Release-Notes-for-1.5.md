@@ -41,6 +41,8 @@ in addition to the automatic listing below.**
   * Added functions `minimum` and `maximum` to find minimum and maximum values of an expression in a given domain ([#16473](https://github.com/sympy/sympy/pull/16473) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * codegen
+  * Fortran code generation now supports complex variables by default (COMPLEX*16) ([#15885](https://github.com/sympy/sympy/pull/15885) by [@oscargus](https://github.com/oscargus))
+
   * `create_expand_pow_optimization` is now more robust ([#16654](https://github.com/sympy/sympy/pull/16654) by [@bjodah](https://github.com/bjodah) and [@smichr](https://github.com/smichr))
 
   * some fixes useful for future usages of matrix derivatives. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
@@ -196,6 +198,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Theano printing now supports complex variables, conjugates and constant functions ([#15885](https://github.com/sympy/sympy/pull/15885) by [@oscargus](https://github.com/oscargus))
+
   * Added printing of `UniversalSet()` for LaTeX ,pretty, MathML presentation, and str printers. ([#16631](https://github.com/sympy/sympy/pull/16631) by [@oscargus](https://github.com/oscargus))
 
   * added LaTeX printers for class `OneMatrix`. ([#16692](https://github.com/sympy/sympy/pull/16692) by [@Upabjojr](https://github.com/Upabjojr))
