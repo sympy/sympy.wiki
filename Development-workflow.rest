@@ -464,6 +464,8 @@ If you have trailing whitespace it will show errors. This one will fix unwanted 
 
     $ ./bin/strip_whitespace <file>
 
+Or you may also specify your editor settings to trim trailing whitespaces.
+
 If you want to test only one set of tests try::
 
     $ ./bin/test sympy/concrete/tests/test_products.py
@@ -632,18 +634,6 @@ Or even you may have got some help from people,
 not as a code but in some valuable ideas.
 
 For these cases, you may use co-author feature of github. [13]_
-
-Though we don't strictly impose this,
-unless there is any petition about the authorship.
-
-And we can't, because we don't know anything behind your team.
-
-But we may encourage this 
-because it is a better practice to help the community 
-and encourage more people to participate in the open source project, 
-if not a single person who is just a bit better at writing code than peers 
-gets all the credits for some teamwork.
-
 
 Create a patch file or pull request for GitHub
 ----------------------------------------------
