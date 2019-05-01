@@ -57,6 +57,8 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  * exprtools - factor_terms now factors constants out of Integrals ([#16088](https://github.com/sympy/sympy/pull/16088) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
+
   * Rational no longer accepts nan, oo or -oo as input ([#16744](https://github.com/sympy/sympy/pull/16744) by [@smichr](https://github.com/smichr))
 
   * numbers - Float(oo) now gives oo; inf can be created with float(oo), if needed ([#16727](https://github.com/sympy/sympy/pull/16727) by [@smichr](https://github.com/smichr))
@@ -216,6 +218,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * simplify
+  * simplify will now factor constants out of an Integral ([#16088](https://github.com/sympy/sympy/pull/16088) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
+
   * Improves the code for posify ([#16450](https://github.com/sympy/sympy/pull/16450) by [@ShubhamKJha](https://github.com/ShubhamKJha))
 
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
