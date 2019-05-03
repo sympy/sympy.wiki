@@ -57,6 +57,8 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  - nfloat handles containers better ([#16771](https://github.com/sympy/sympy/pull/16771) by [@smichr](https://github.com/smichr))
+
   * exprtools - factor_terms now factors constants out of Integrals ([#16088](https://github.com/sympy/sympy/pull/16088) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
 
   * Rational no longer accepts nan, oo or -oo as input ([#16744](https://github.com/sympy/sympy/pull/16744) by [@smichr](https://github.com/smichr))
