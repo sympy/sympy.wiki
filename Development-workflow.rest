@@ -405,6 +405,10 @@ Create a new branch
 Typically, you will create a new branch to begin work on a new issue. Also pull request related with them.
 See the next section for naming branches.
 
+Remember, **never begin your work in master**. 
+While it is technically possible to make your git workflow regardless of the name of branch, it would be the best to avoid because it would be too difficult to manage your workflow.
+However, if you had only made your changes in your working directory (by modifying or creating new files in your computer), but not in your staging area or repository (by `git add` or `git commit`), you may patiently follow the process as below and your master branch will remain clean.
+
 To create and checkout (that is, make it the working branch) a new branch, say `1234_sequences` ::
 
     $ git branch 1234_sequences
@@ -418,7 +422,8 @@ To view all branches, with your current branch highlighted, type::
 
     $ git branch
 
-And remember, **never type the following commands in master**: `git merge`, `git commit`, `git rebase`.
+And remember, **never type the following commands in master**: `git merge`, `git add`, `git commit`, `git rebase`.
+If you had made some commits to your local master by accident, you would either have to hard reset or rebase to drop the commits.
 
 Branch names
 ~~~~~~~~~~~~
