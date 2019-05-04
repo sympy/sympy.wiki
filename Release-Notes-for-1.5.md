@@ -202,6 +202,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added function to print out Indexed ([#16766](https://github.com/sympy/sympy/pull/16766) by [@kangzhiq](https://github.com/kangzhiq))
+
   * New function `multiline_latex` which simplifies generating code for long expressions ([#15944](https://github.com/sympy/sympy/pull/15944) by [@oscargus](https://github.com/oscargus))
 
   * Theano printing now supports complex variables, conjugates and constant functions ([#15885](https://github.com/sympy/sympy/pull/15885) by [@oscargus](https://github.com/oscargus))
