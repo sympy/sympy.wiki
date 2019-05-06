@@ -233,6 +233,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  * Added `quantile` function ([#16542](https://github.com/sympy/sympy/pull/16542) by [@supreet11agrawal](https://github.com/supreet11agrawal))
+
   * Addition of entropy to stats module ([#15693](https://github.com/sympy/sympy/pull/15693) by [@czgdp1807](https://github.com/czgdp1807))
 
   * removed bug in `marginal_distribution` for joint distributions of three or more variables ([#16574](https://github.com/sympy/sympy/pull/16574) by [@czgdp1807](https://github.com/czgdp1807))
