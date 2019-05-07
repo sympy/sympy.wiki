@@ -83,7 +83,8 @@ Development
 * [[Jupyter Workflow]] -- Tips for using Jupyter Notebooks
 * [[Pushing patches]] -- Guide for people who get push access to the official git repo
 * [[Writing documentation]] -- how to write docstrings, tutorials etc.
-* [[Updating .mailmap/AUTHORS]] -- details about how .mailmap works and tools for monitoring authors
+* [[Adding Someone to AUTHORS]] -- details about how .mailmap works and tools for monitoring authors
+* [[Using .mailmap]]
 * [[Deprecating policy]] -- deprecating an existing method/function/class
 * [[Python Version]] -- what Python versions we support and how long we do
 * [[git hg rosetta stone]] -- direct translation of hg commands to git
