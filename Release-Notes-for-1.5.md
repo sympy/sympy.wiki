@@ -231,6 +231,9 @@ in addition to the automatic listing below.**
 * series
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
+* sets
+  * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
+
 * simplify
   * simplify will now factor constants out of an Integral ([#16088](https://github.com/sympy/sympy/pull/16088) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
 
