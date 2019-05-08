@@ -208,6 +208,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - dot should be faster at generating output and now respects commutativity ([#16781](https://github.com/sympy/sympy/pull/16781) by [@Shekharrajak](https://github.com/Shekharrajak), [@smichr](https://github.com/smichr), and [@sylee957](https://github.com/sylee957))
+
   * Added function to print out Indexed ([#16766](https://github.com/sympy/sympy/pull/16766) by [@kangzhiq](https://github.com/kangzhiq))
 
   * New function `multiline_latex` which simplifies generating code for long expressions ([#15944](https://github.com/sympy/sympy/pull/15944) by [@oscargus](https://github.com/oscargus))
