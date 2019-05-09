@@ -57,6 +57,8 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * core
+  * `isinstance` for Python numeric ABCs now works for the basic SymPy number types. ([#16652](https://github.com/sympy/sympy/pull/16652) by [@EasyAsPi23](https://github.com/EasyAsPi23), [@parkereberry1923](https://github.com/parkereberry1923), and [@shivanikohlii](https://github.com/shivanikohlii))
+
   - replace docstring updated to clarify use of exact flag ([#16785](https://github.com/sympy/sympy/pull/16785) by [@smichr](https://github.com/smichr))
 
   - nfloat handles containers better ([#16771](https://github.com/sympy/sympy/pull/16771) by [@smichr](https://github.com/smichr))
