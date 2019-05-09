@@ -200,6 +200,8 @@ in addition to the automatic listing below.**
   - gram is the reference unit for scale factors. ([#16650](https://github.com/sympy/sympy/pull/16650) by [@sympy](https://github.com/sympy) and [@Upabjojr](https://github.com/Upabjojr))
 
 * plotting
+  * Fixed issue with x-axis log scale range. ([#16796](https://github.com/sympy/sympy/pull/16796) by [@oscargus](https://github.com/oscargus))
+
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
 
 * polys
