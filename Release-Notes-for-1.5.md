@@ -56,6 +56,9 @@ in addition to the automatic listing below.**
 
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
+* concrete
+  * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
+
 * core
   * Added an `eval_trigsimp` method to relational. ([#16782](https://github.com/sympy/sympy/pull/16782) by [@meganly](https://github.com/meganly))
 
