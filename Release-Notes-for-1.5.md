@@ -249,6 +249,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  - arguments of null Range(0, 0, 1) are now Integers (solves printing problem) ([#16820](https://github.com/sympy/sympy/pull/16820) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
