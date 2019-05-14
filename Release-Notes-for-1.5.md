@@ -210,6 +210,9 @@ in addition to the automatic listing below.**
 * physics.units
   - gram is the reference unit for scale factors. ([#16650](https://github.com/sympy/sympy/pull/16650) by [@sympy](https://github.com/sympy) and [@Upabjojr](https://github.com/Upabjojr))
 
+* physics.vector
+  * fix ReferenceFrame ```_w_diff_dcm``` method ([#16828](https://github.com/sympy/sympy/pull/16828) by [@zhouzq-thu](https://github.com/zhouzq-thu))
+
 * plotting
   * Fixed issue with x-axis log scale range. ([#16796](https://github.com/sympy/sympy/pull/16796) by [@oscargus](https://github.com/oscargus))
 
