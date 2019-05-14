@@ -263,6 +263,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  * Random variable can be used as given_condition ([#15836](https://github.com/sympy/sympy/pull/15836) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Addition of Multinomial Distribution to `sympy.stats.joint_rv_types` ([#16808](https://github.com/sympy/sympy/pull/16808) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Added `quantile` function ([#16542](https://github.com/sympy/sympy/pull/16542) by [@supreet11agrawal](https://github.com/supreet11agrawal))
