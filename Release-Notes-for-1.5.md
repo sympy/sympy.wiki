@@ -134,6 +134,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  - `MatAdd` and `MatMul` will use `GenericZeroMatrix` and `GenericIdentity` for `identity` ([#16853](https://github.com/sympy/sympy/pull/16853) by [@sylee957](https://github.com/sylee957))
+
   - Fix `AttributeError` raised while `Transpose` is applied for matrix-scalar multiplication containing symbolic scalar. ([#16812](https://github.com/sympy/sympy/pull/16812) by [@sylee957](https://github.com/sylee957))
 
   - Improved canonicalization for `HadamardProduct` ([#16685](https://github.com/sympy/sympy/pull/16685) by [@sylee957](https://github.com/sylee957) and [@Upabjojr](https://github.com/Upabjojr))
