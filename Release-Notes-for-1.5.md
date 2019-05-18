@@ -62,6 +62,10 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - numbers: Integer//d corrected for case when d is not an integer ([#16840](https://github.com/sympy/sympy/pull/16840) by [@smichr](https://github.com/smichr))
+
+  - divmod(a, b) behavior matches Python's when arguments involve oo or nan ([#16840](https://github.com/sympy/sympy/pull/16840) by [@smichr](https://github.com/smichr))
+
   * Added an `eval_trigsimp` method to relational. ([#16782](https://github.com/sympy/sympy/pull/16782) by [@meganly](https://github.com/meganly))
 
   * `isinstance` for Python numeric ABCs now works for the basic SymPy number types. ([#16652](https://github.com/sympy/sympy/pull/16652) by [@EasyAsPi23](https://github.com/EasyAsPi23), [@parkereberry1923](https://github.com/parkereberry1923), and [@shivanikohlii](https://github.com/shivanikohlii))
