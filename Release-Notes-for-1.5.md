@@ -62,6 +62,20 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - comparison of Rational and Floats is more accurate ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - subs involving Float exponents will now retain the float as in `(x**(4.*y)).subs(x**(2.0*y), z) -> z**2.0` instead of `z**2`. ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - `equals` corrected to not make decisions based on numbers that evaluate without precision; self consistency based on solving for surds and an attempt to find minpoly are now attempted for all numberical expressions ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - Number can be used to instantiate oo and nan from strings ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - more stringent checks on the use of underscores in numbers passed as strings to Float are now made ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - checks for malformed mpf values passed to Float are now made ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - `1/S(0)` now returns `zoo` ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
   - numbers: Integer//d corrected for case when d is not an integer ([#16840](https://github.com/sympy/sympy/pull/16840) by [@smichr](https://github.com/smichr))
 
   - divmod(a, b) behavior matches Python's when arguments involve oo or nan ([#16840](https://github.com/sympy/sympy/pull/16840) by [@smichr](https://github.com/smichr))
@@ -122,6 +136,10 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  - `ellipse.is_tangent` is more careful about deciding if a line that intersects at two points is not tangent -- it is possible to calculate an intersection as two point that are symbolically different but actually represent the same point in which case the line is tangent ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
+  - `Point.affine_rank` now uses an `iszerofunc` that assumes numbers less than 1e-12 are zero during rank calculation. ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
+
   - Added Director Circle Feature For Ellipse ([#16560](https://github.com/sympy/sympy/pull/16560) by [@iamrajiv](https://github.com/iamrajiv))
 
   * improved response time of 2D Line/Segement interactions and Segment containment of Point ([#16668](https://github.com/sympy/sympy/pull/16668) by [@smichr](https://github.com/smichr))
