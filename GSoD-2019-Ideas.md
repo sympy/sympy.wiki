@@ -71,6 +71,7 @@ https://github.com/symengine/symengine points to sympy.org). There is https://sy
 
   - https://github.com/sympy/sympy/issues/15370
   - https://github.com/sympy/sympy/issues/12710
+  - https://github.com/sympy/sympy/issues/15375
   - https://github.com/sympy/sympy/wiki/Writing-Documentation
 
 - **Missing docstrings/doctests.** Every public function in SymPy should have
