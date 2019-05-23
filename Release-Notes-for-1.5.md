@@ -62,6 +62,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - Mod(a, b).rewrite(floor) is now defined to give `a - b*floor(a/b)` ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
+
   - comparison of Rational and Floats is more accurate ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
 
   - subs involving Float exponents will now retain the float as in `(x**(4.*y)).subs(x**(2.0*y), z) -> z**2.0` instead of `z**2`. ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
@@ -285,6 +287,12 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  - containment checks improved, especially for interactions between Integer-types ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
+
+  - `imageset` simplifies to Range when possible ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
+
+  - `imageset` over integers does not introduce symbolic `Mod` ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
+
   - fancyset Range recognizes null ranges when start or stop is infinite and step is wrong sign ([#16862](https://github.com/sympy/sympy/pull/16862) by [@smichr](https://github.com/smichr))
 
   - bug fix in ImageSet contains method makes it more robust for multivariate cases ([#16862](https://github.com/sympy/sympy/pull/16862) by [@smichr](https://github.com/smichr))
