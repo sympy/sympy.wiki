@@ -10,7 +10,7 @@
 
 | Week # | Goals | Blog Post | Status/PR Links (if any) |
 | ---------- | --------------- | ----- | ---------- |
-| Community Bonding | lambert, bivariate | -- | --
+| Community Bonding | lambert, bivariate | [First meeting](https://jmig5776.github.io//gsoc-cbp) | --
 
 ## Meeting Schedule
 
