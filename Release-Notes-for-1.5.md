@@ -119,6 +119,8 @@ in addition to the automatic listing below.**
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
 * crypto
+  - corrected morse encode for 1 in `sympy/crypto/crypto.py` ([#16886](https://github.com/sympy/sympy/pull/16886) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   * added ```rot13``` and ```atbash``` ciphers
 
     ([#16516](https://github.com/sympy/sympy/pull/16516) by [@znxftw](https://github.com/znxftw))
