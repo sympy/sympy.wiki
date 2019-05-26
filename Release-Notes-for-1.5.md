@@ -313,6 +313,10 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  - Added missing checks and property `set` for crv_types ([#16858](https://github.com/sympy/sympy/pull/16858) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
+  - Corrected `_moment_generating_function` for `Gumbel` distribution ([#16858](https://github.com/sympy/sympy/pull/16858) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   * Generalized Multivariate Log Gamma Distribution has been added to `sympy.stats.joint_rv_types` ([#16825](https://github.com/sympy/sympy/pull/16825) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Refactored sympy.stats.frv_types and sympy.stats.frv ([#16765](https://github.com/sympy/sympy/pull/16765) by [@czgdp1807](https://github.com/czgdp1807))
