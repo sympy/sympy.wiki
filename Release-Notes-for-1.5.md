@@ -272,6 +272,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added printing of OneMatrix to latex, str, pretty, and MathML presentation printers. ([#16906](https://github.com/sympy/sympy/pull/16906) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   - dot should be faster at generating output and now respects commutativity ([#16781](https://github.com/sympy/sympy/pull/16781) by [@Shekharrajak](https://github.com/Shekharrajak), [@smichr](https://github.com/smichr), and [@sylee957](https://github.com/sylee957))
 
   * Added function to print out Indexed ([#16766](https://github.com/sympy/sympy/pull/16766) by [@kangzhiq](https://github.com/kangzhiq))
