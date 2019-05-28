@@ -173,6 +173,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  - Mutable attributes zero and one added to replace hardcoded S.Zero and S.One ([#16898](https://github.com/sympy/sympy/pull/16898) by [@jksuom](https://github.com/jksuom))
+
   - `Matrix.pinv` will use rank decomposition by default. ([#16305](https://github.com/sympy/sympy/pull/16305) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
   - Added `method` option for `Matrix.pinv` ([#16305](https://github.com/sympy/sympy/pull/16305) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
