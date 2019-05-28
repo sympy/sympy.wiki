@@ -351,6 +351,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * Added a new array object ArrayComprehension for list comprehension. ([#16845](https://github.com/sympy/sympy/pull/16845) by [@kangzhiq](https://github.com/kangzhiq))
+
   * Make the 'indices' parameter in .replace_with_arrays optional. ([#16493](https://github.com/sympy/sympy/pull/16493) by [@kangzhiq](https://github.com/kangzhiq))
 
 * utilities
