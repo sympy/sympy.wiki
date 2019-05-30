@@ -1,1 +1,0 @@
-Hello sir, can you help me on installing IKBT on windows ? Thanks 
