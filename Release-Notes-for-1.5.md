@@ -330,6 +330,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  * joint_rv_types can now be imported with `from sympy.stats import *` ([#16919](https://github.com/sympy/sympy/pull/16919) by [@czgdp1807](https://github.com/czgdp1807))
+
   - Added missing checks and property `set` for crv_types ([#16858](https://github.com/sympy/sympy/pull/16858) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   - Corrected `_moment_generating_function` for `Gumbel` distribution ([#16858](https://github.com/sympy/sympy/pull/16858) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
