@@ -11,7 +11,7 @@
 
 **Phase 2** - @ritesh99rakesh will work on Random Walks and @czgdp1807 will work on Random Matrices.
 
-**Phase 3** - In this phase @ritesh99rakesh will work on exporting random variables and dependence of RVs and @czgdp1807 will work on supporting integration and assumptions of dependence of random variables.
+**Phase 3** - In this phase @ritesh99rakesh will work on exporting random variables and measures dependence of RVs and @czgdp1807 will work on supporting integration and assumptions of dependence of random variables.
 
 ### Blogs for updates
 **Gagandeep Singh(@czgdp1807)** - https://czgdp1807.github.io
