@@ -16,4 +16,4 @@
 ### Blogs for updates
 **Gagandeep Singh(@czgdp1807)** - https://czgdp1807.github.io
 
-**Ritesh Kumar(@ritesh99rakesh)** -  TO BE UPDATED
+**Ritesh Kumar(@ritesh99rakesh)** -  https://ritesh99rakesh.github.io
