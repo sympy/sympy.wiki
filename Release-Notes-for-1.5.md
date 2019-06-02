@@ -335,6 +335,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  - Added Log-logistic distribution in `sympy/stats/crv_types.py` ([#16848](https://github.com/sympy/sympy/pull/16848) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   - Addition of Inverse Normal distribution to `sympy/stats/crv_types.py` ([#16814](https://github.com/sympy/sympy/pull/16814) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   * joint_rv_types can now be imported with `from sympy.stats import *` ([#16919](https://github.com/sympy/sympy/pull/16919) by [@czgdp1807](https://github.com/czgdp1807))
