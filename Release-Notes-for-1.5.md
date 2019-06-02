@@ -239,6 +239,11 @@ in addition to the automatic listing below.**
 
   * additions to derivatives of expressions to handle the derivative of the trace of a matrix. ([#15723](https://github.com/sympy/sympy/pull/15723) by [@Upabjojr](https://github.com/Upabjojr))
 
+* ntheory
+  - `continued_fraction` now imports as a function instead of a module; the new function is a high-level interface to `continued_fraction_periodic` that allows the input of valid expressions like `(2 - 3*sqrt(5))/7 -> [-1, 3, [18, 2, 1, 1, 4, 10, 4, 1, 1, 2]]` ([#16923](https://github.com/sympy/sympy/pull/16923) by [@smichr](https://github.com/smichr))
+
+  - `continued_fraction_periodic` no longer returns continued fractions with more than negative number ([#16923](https://github.com/sympy/sympy/pull/16923) by [@smichr](https://github.com/smichr))
+
 * parsing
   - Fixed `parse_expr` not correctly parsing numeric strings to numbers if `split_symbols` is configured in  `transformations` ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
