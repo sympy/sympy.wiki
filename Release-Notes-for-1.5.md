@@ -172,6 +172,8 @@ in addition to the automatic listing below.**
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
+  * Symbolic bounds do not cause errors when doing variable transformations. ([#16947](https://github.com/sympy/sympy/pull/16947) by [@oscargus](https://github.com/oscargus))
+
   * `rubi.utility_function`, `exp` is renamed to `rubi_exp` in rubi.py file ([#16548](https://github.com/sympy/sympy/pull/16548) by [@Shekharrajak](https://github.com/Shekharrajak) and [@Upabjojr](https://github.com/Upabjojr))
 
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
