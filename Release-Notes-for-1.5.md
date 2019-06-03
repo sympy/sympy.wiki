@@ -379,6 +379,8 @@ in addition to the automatic listing below.**
   * Make the 'indices' parameter in .replace_with_arrays optional. ([#16493](https://github.com/sympy/sympy/pull/16493) by [@kangzhiq](https://github.com/kangzhiq))
 
 * utilities
+  - `lambdify` will properly catch up the submodules used in external module import. ([#16933](https://github.com/sympy/sympy/pull/16933) by [@sylee957](https://github.com/sylee957))
+
   * fixes a bug in generated code with unused array arguments ([#16792](https://github.com/sympy/sympy/pull/16792) by [@spcornelius](https://github.com/spcornelius))
 
 * other
