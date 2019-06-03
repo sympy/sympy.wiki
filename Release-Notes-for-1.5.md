@@ -64,6 +64,10 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - numbers still compare the same as they do in Python (`Float(1) == 1`) except when they appear in an Expression, e.g. `x**2.0 != x**2` ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
+
+  - bugfix to `disambiguate` was made ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
+
   * The assumptions system is changed so that only finite numbers can be considered real, positive, negative, nonnegative, nonpositive or nonzero (since nonzero implies real). This means that any symbol declared with e.g. real=True is now automatically considered finite. It also means that infinities can not be considered positive or negative since they are not real (e.g. oo.is_positive is now False). ([#16666](https://github.com/sympy/sympy/pull/16666) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
 
   * New assumptions extended_real, extended_positive etc are added that allow for positive and negative infinity. The equivalent of `Symbol('x', real=True)` in version 1.4 is now `Symbol('x', extended_real=True)`. The equivalent of `Symbol('x', negative=False)` is now `Symbol('x', extended_negative=False)` although it is usually better to use `Symbol('x', nonnegative=True)` (which implies both real=True and finite=True as well). Code that previously checked `if x.is_positive` should now be written as `if x.is_extended_positive` if it is intended that infinities should be allowed. ([#16666](https://github.com/sympy/sympy/pull/16666) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
@@ -313,6 +317,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  - `FiniteSet(1) == FiniteSet(1.0)` ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
+
   - containment checks improved, especially for interactions between Integer-types ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
 
   - `imageset` simplifies to Range when possible ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
