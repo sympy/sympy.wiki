@@ -316,6 +316,8 @@ in addition to the automatic listing below.**
   - pretty printing of BaseScalar and BaseVector matches the latex form with CoordSys as subscript ([#16422](https://github.com/sympy/sympy/pull/16422) by [@kangzhiq](https://github.com/kangzhiq) and [@smichr](https://github.com/smichr))
 
 * series
+  * sympy.fps returns a `Formal Power Series` object for `polynomial` functions. ([#16943](https://github.com/sympy/sympy/pull/16943) by [@ArighnaIITG](https://github.com/ArighnaIITG))
+
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
