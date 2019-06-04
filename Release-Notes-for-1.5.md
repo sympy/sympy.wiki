@@ -50,6 +50,8 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  * added method for Composition-Series computation ([#16881](https://github.com/sympy/sympy/pull/16881) by [@divyanshu132](https://github.com/divyanshu132))
+
   - Fixed `Partition` raising error when `set`s or `FiniteSet`s are given as arguments. ([#16887](https://github.com/sympy/sympy/pull/16887) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
   * added method for Abelian Invariants computation ([#16670](https://github.com/sympy/sympy/pull/16670) by [@divyanshu132](https://github.com/divyanshu132))
