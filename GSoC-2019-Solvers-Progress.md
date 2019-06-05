@@ -11,6 +11,7 @@
 | Week # | Goals | Blog Post | Status/PR Links (if any) |
 | ---------- | --------------- | ----- | ---------- |
 | Community Bonding | lambert, bivariate | [First meeting](https://jmig5776.github.io//gsoc-cbp) | --
+|1| proof of correctness and pull request|[Week 1](https://jmig5776.github.io//gsoc-week-1) | [# 16890](https://github.com/sympy/sympy/pull/16890)
 
 ## Meeting Schedule
 
@@ -40,3 +41,23 @@
 
 #### Pull Requests to review (if any): 
 - None yet
+
+### Meeting #02 (Week 1)
+* Date: Sunday 2nd June, 2019
+* Time: 11:30 AM - 12:30 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar
+
+#### Minutes of Meeting:
+- Discussion on code of [# 16890](https://github.com/sympy/sympy/pull/16890)
+Amit requested changes at the pull request to describe the problem in detail and describe the plan more briefly. And more discussion was there on various test cases.
+
+- Proof Of Correctness
+As my solution to the problem was based on some heuristics so it is necessary to give proof of correctness.
+
+#### Goals
+
+ - Proof of Correctness and changes in pull request
+ - Writing tests for modular equations
+
+#### Pull Requests to review (if any): 
+- [# 16890](https://github.com/sympy/sympy/pull/16890)
