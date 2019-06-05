@@ -49,9 +49,11 @@
 
 #### Minutes of Meeting:
 - Discussion on code of [# 16890](https://github.com/sympy/sympy/pull/16890)
+
 Amit requested changes at the pull request to describe the problem in detail and describe the plan more briefly. And more discussion was there on various test cases.
 
 - Proof Of Correctness
+
 As my solution to the problem was based on some heuristics so it is necessary to give proof of correctness.
 
 #### Goals
