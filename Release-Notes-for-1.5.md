@@ -329,6 +329,10 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  - Rationals added to fancysets ([#16896](https://github.com/sympy/sympy/pull/16896) by [@smichr](https://github.com/smichr))
+
+  - interactions between Z, N, N0 and R is improved ([#16896](https://github.com/sympy/sympy/pull/16896) by [@smichr](https://github.com/smichr))
+
   - `FiniteSet(1) == FiniteSet(1.0)` ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
 
   - containment checks improved, especially for interactions between Integer-types ([#16864](https://github.com/sympy/sympy/pull/16864) by [@smichr](https://github.com/smichr))
