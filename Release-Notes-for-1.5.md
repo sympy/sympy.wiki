@@ -66,6 +66,10 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - `sympify` will now convert all dict-types input to Dict ([#16963](https://github.com/sympy/sympy/pull/16963) by [@smichr](https://github.com/smichr))
+
+  - `N` now uses `rational=True` which gives the desired precision when evaluating string expressions, treating floats as exact ([#16963](https://github.com/sympy/sympy/pull/16963) by [@smichr](https://github.com/smichr))
+
   - numbers still compare the same as they do in Python (`Float(1) == 1`) except when they appear in an Expression, e.g. `x**2.0 != x**2` ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
 
   - bugfix to `disambiguate` was made ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
