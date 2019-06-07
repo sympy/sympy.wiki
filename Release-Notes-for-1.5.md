@@ -329,6 +329,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  - processing of arguments of an intersection is more canonical ([#16988](https://github.com/sympy/sympy/pull/16988) by [@smichr](https://github.com/smichr))
+
   - Rationals added to fancysets ([#16896](https://github.com/sympy/sympy/pull/16896) by [@smichr](https://github.com/smichr))
 
   - interactions between Z, N, N0 and R is improved ([#16896](https://github.com/sympy/sympy/pull/16896) by [@smichr](https://github.com/smichr))
