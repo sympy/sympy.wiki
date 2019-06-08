@@ -297,6 +297,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * fixed bug of display of parentheses in `mathml` ([#16985](https://github.com/sympy/sympy/pull/16985) by [@pekochun](https://github.com/pekochun))
+
   * Mathematica printing support for numerous functions related to special integrals and factorials added. ([#16921](https://github.com/sympy/sympy/pull/16921) by [@oscargus](https://github.com/oscargus))
 
   * Added printing of OneMatrix to latex, str, pretty, and MathML presentation printers. ([#16906](https://github.com/sympy/sympy/pull/16906) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
