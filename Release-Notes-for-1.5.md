@@ -400,6 +400,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * Added specific case for sparse array in derive_by_array ([#16937](https://github.com/sympy/sympy/pull/16937) by [@kangzhiq](https://github.com/kangzhiq))
+
   * added support for assumptions on IndexedBase ([#16085](https://github.com/sympy/sympy/pull/16085) by [@bsamseth](https://github.com/bsamseth))
 
   * Added functions to ArrayComprehension. ([#16969](https://github.com/sympy/sympy/pull/16969) by [@kangzhiq](https://github.com/kangzhiq))
