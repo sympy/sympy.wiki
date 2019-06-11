@@ -276,6 +276,9 @@ in addition to the automatic listing below.**
 * physics.optics
   * modified two functions in `physics.optics.utils`, namely: `refraction_angle()` and `deviation()` so they now also accept an angle of incidence. This is useful if the user wants to work the angles instead of inputting ray-like objects. ([#16512](https://github.com/sympy/sympy/pull/16512) by [@Trave11er](https://github.com/Trave11er))
 
+* physics.quantum
+  * Pow expressions handled in Commutator expansion ([#16423](https://github.com/sympy/sympy/pull/16423) by [@versusvoid](https://github.com/versusvoid))
+
 * physics.units
   - gram is the reference unit for scale factors. ([#16650](https://github.com/sympy/sympy/pull/16650) by [@sympy](https://github.com/sympy) and [@Upabjojr](https://github.com/Upabjojr))
 
