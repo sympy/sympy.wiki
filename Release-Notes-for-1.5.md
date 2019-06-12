@@ -154,6 +154,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Corrected error handling of Fibonacci polynomials. ([#17012](https://github.com/sympy/sympy/pull/17012) by [@oscargus](https://github.com/oscargus))
+
   * log(-oo) now returns complex `oo + I*pi` ([#16745](https://github.com/sympy/sympy/pull/16745) by [@smichr](https://github.com/smichr))
 
   *  nT function should provide faster partition counting for integers ([#16459](https://github.com/sympy/sympy/pull/16459) by [@abhinav28071999](https://github.com/abhinav28071999) and [@smichr](https://github.com/smichr))
@@ -302,6 +304,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Corrected LaTeX printing of Bell, Bernoulli, Fibonacci, and Tribonacci polynomials. ([#17012](https://github.com/sympy/sympy/pull/17012) by [@oscargus](https://github.com/oscargus))
+
   * fixed bug of display of parentheses in `mathml` ([#16985](https://github.com/sympy/sympy/pull/16985) by [@pekochun](https://github.com/pekochun))
 
   * Mathematica printing support for numerous functions related to special integrals and factorials added. ([#16921](https://github.com/sympy/sympy/pull/16921) by [@oscargus](https://github.com/oscargus))
