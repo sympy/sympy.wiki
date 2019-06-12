@@ -68,6 +68,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * added support for inheriting assumptions from symbols to Function ([#17009](https://github.com/sympy/sympy/pull/17009) by [@bsamseth](https://github.com/bsamseth) and [@smichr](https://github.com/smichr))
+
   - `sympify` will now convert all dict-types input to Dict ([#16963](https://github.com/sympy/sympy/pull/16963) by [@smichr](https://github.com/smichr))
 
   - `N` now uses `rational=True` which gives the desired precision when evaluating string expressions, treating floats as exact ([#16963](https://github.com/sympy/sympy/pull/16963) by [@smichr](https://github.com/smichr))
@@ -409,6 +411,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * added support for inheriting assumptions from symbols to IndexedBase ([#17009](https://github.com/sympy/sympy/pull/17009) by [@bsamseth](https://github.com/bsamseth) and [@smichr](https://github.com/smichr))
+
   * Added specific case for sparse array in __mul__, __rmul__ and tests ([#17014](https://github.com/sympy/sympy/pull/17014) by [@kangzhiq](https://github.com/kangzhiq))
 
   * Added specific case for sparse array in derive_by_array ([#16937](https://github.com/sympy/sympy/pull/16937) by [@kangzhiq](https://github.com/kangzhiq))
