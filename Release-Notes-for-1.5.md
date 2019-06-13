@@ -417,6 +417,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * Added specific cases for sparse array in tensorproduct and tests ([#17000](https://github.com/sympy/sympy/pull/17000) by [@kangzhiq](https://github.com/kangzhiq))
+
   * added support for inheriting assumptions from symbols to IndexedBase ([#17009](https://github.com/sympy/sympy/pull/17009) by [@bsamseth](https://github.com/bsamseth) and [@smichr](https://github.com/smichr))
 
   * Added specific case for sparse array in __mul__, __rmul__ and tests ([#17014](https://github.com/sympy/sympy/pull/17014) by [@kangzhiq](https://github.com/kangzhiq))
