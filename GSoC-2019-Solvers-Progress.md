@@ -12,6 +12,7 @@
 | ---------- | --------------- | ----- | ---------- |
 | Community Bonding | lambert, bivariate | [First meeting](https://jmig5776.github.io//gsoc-cbp) | --
 |1| proof of correctness and pull request|[Week 1](https://jmig5776.github.io//gsoc-week-1) | [# 16890](https://github.com/sympy/sympy/pull/16890)
+|2| Continuing with lambert|[Week 2](https://jmig5776.github.io//gsoc-week-2) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -63,3 +64,27 @@ As my solution to the problem was based on some heuristics so it is necessary to
 
 #### Pull Requests to review (if any): 
 - [# 16890](https://github.com/sympy/sympy/pull/16890)
+
+### Meeting #03 (Week 2)
+* Date: Saturday 8th June, 2019
+* Time: 12:00 - 01:00 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar, Harsh Gupta
+
+#### Minutes of Meeting:
+- Changing the plan of [# 16890](https://github.com/sympy/sympy/pull/16890)
+
+Previously implemented approach was not very accurate. So Amit and Yathartha requested 
+to change the plan and solve the problem of lambert by considering the even degrees
+which results in more than one equation.
+
+Harsh also provided his opinion on whatever we were going to implement that 
+everything should be well documented and strategised.
+
+#### Goals
+
+ - Implementing new plan
+ - Proof of correctness of new plan
+
+#### Pull Requests to review (if any): 
+- [# 16890](https://github.com/sympy/sympy/pull/16890)
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
