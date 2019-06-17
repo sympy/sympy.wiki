@@ -386,6 +386,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  * `joint_distribution` added to `StochasticProcess`. ([#17030](https://github.com/sympy/sympy/pull/17030) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Gumbel distribution(minimum and maximum) have been added to `sympy.stats` ([#16528](https://github.com/sympy/sympy/pull/16528) by [@czgdp1807](https://github.com/czgdp1807) and [@sylee957](https://github.com/sylee957))
 
   * `StochasticProcess` and `DiscreteMarkovChain` added to `sympy.stats`. ([#16981](https://github.com/sympy/sympy/pull/16981) by [@czgdp1807](https://github.com/czgdp1807))
