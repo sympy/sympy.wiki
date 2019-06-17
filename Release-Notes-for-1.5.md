@@ -31,6 +31,8 @@ in addition to the automatic listing below.**
 ## Changes
 
 * assumptions
+  *  add refine_re() ,  refine_im() ([#17019](https://github.com/sympy/sympy/pull/17019) by [@vighneshq](https://github.com/vighneshq))
+
   * Rational, irrational, transcendental and algebraic now imply finite in the assumptions system. This means that all symbols declared as rational, integer, odd etc are now automatically assumed finite. ([#16597](https://github.com/sympy/sympy/pull/16597) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Matrix diagonal assumption now matches the identity matrix and diagonalized vectors. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
