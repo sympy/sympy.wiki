@@ -70,6 +70,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * improved code in Expr.\__lt\__ and other functions. ([#16956](https://github.com/sympy/sympy/pull/16956) by [@ShubhamKJha](https://github.com/ShubhamKJha))
+
   * added support for inheriting assumptions from symbols to Function ([#17009](https://github.com/sympy/sympy/pull/17009) by [@bsamseth](https://github.com/bsamseth) and [@smichr](https://github.com/smichr))
 
   - `sympify` will now convert all dict-types input to Dict ([#16963](https://github.com/sympy/sympy/pull/16963) by [@smichr](https://github.com/smichr))
