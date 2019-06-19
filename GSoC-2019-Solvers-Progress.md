@@ -13,6 +13,7 @@
 | Community Bonding | lambert, bivariate | [First meeting](https://jmig5776.github.io//gsoc-cbp) | --
 |1| proof of correctness and pull request|[Week 1](https://jmig5776.github.io//gsoc-week-1) | [# 16890](https://github.com/sympy/sympy/pull/16890)
 |2| Continuing with lambert|[Week 2](https://jmig5776.github.io//gsoc-week-2) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
+|3| Lambert, creating `power_list`|[Week 3](https://jmig5776.github.io//gsoc-week-3) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -84,6 +85,30 @@ everything should be well documented and strategised.
 
  - Implementing new plan
  - Proof of correctness of new plan
+
+#### Pull Requests to review (if any): 
+- [# 16890](https://github.com/sympy/sympy/pull/16890)
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #04 (Week 3)
+* Date: Sunday 16th June, 2019
+* Time: 12:00 - 01:00 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar, Shekhar Prasad Rajak
+
+#### Minutes of Meeting:
+- Discussing the code of [# 16890](https://github.com/sympy/sympy/pull/16890)
+
+In this meeting mainly it was discussed to improve the code quality and make routine of independent working code.
+
+- Code Quality
+Every programmer should master this skill to write a good quality code. Everything from naming, documentation to make routines includes in this skill.
+
+And it comes that a new feature in polytools is required named `power_list` to return powers of symbols present in an expression. An approach I will be impelementing this week.
+
+#### Goals
+
+ - Implementing `power_list`
+ - Code quality
 
 #### Pull Requests to review (if any): 
 - [# 16890](https://github.com/sympy/sympy/pull/16890)
