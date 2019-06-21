@@ -387,6 +387,8 @@ in addition to the automatic listing below.**
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
+  - bugfix to TRmorrie in fu.py ([#17067](https://github.com/sympy/sympy/pull/17067) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
+
   * simplify will now factor constants out of an Integral ([#16088](https://github.com/sympy/sympy/pull/16088) by [@RituRajSingh878](https://github.com/RituRajSingh878) and [@smichr](https://github.com/smichr))
 
   * Improves the code for posify ([#16450](https://github.com/sympy/sympy/pull/16450) by [@ShubhamKJha](https://github.com/ShubhamKJha))
