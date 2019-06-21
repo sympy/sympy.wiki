@@ -1,1 +1,0 @@
-Could we have an example of the syntax to solve a system of differential equations?
