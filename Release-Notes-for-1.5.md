@@ -320,6 +320,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added MathML presentation printing of some constants and spaces. ([#17075](https://github.com/sympy/sympy/pull/17075) by [@oscargus](https://github.com/oscargus))
+
+  * Added MathML presentation printing of `Contains` and `Dagger`. ([#17075](https://github.com/sympy/sympy/pull/17075) by [@oscargus](https://github.com/oscargus))
+
   * Mathematica printing of special polynomials. ([#17023](https://github.com/sympy/sympy/pull/17023) by [@oscargus](https://github.com/oscargus))
 
   * Mathematica printing of missing trigonometric functions. ([#17023](https://github.com/sympy/sympy/pull/17023) by [@oscargus](https://github.com/oscargus))
