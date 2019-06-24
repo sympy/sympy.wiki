@@ -322,6 +322,14 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Added an option `standard` for python code printers to print rational numbers or print statement with python2 semantics. (May be removed after dropping python 2 compatibility) ([#16901](https://github.com/sympy/sympy/pull/16901) by [@sylee957](https://github.com/sylee957))
+
+  - `MpmathPrinter` will print rational numbers like `mpf(1)/mpf(2)` ([#16901](https://github.com/sympy/sympy/pull/16901) by [@sylee957](https://github.com/sylee957))
+
+  - python code printer will print `sqrt` as `math.sqrt` ([#16901](https://github.com/sympy/sympy/pull/16901) by [@sylee957](https://github.com/sylee957))
+
+  - `NumPyPrinter` will print negative integer powers as negative floating point powers, like `x**(-1.0)` which had caused `ValueError`. And may also resolve some relevant issues in `lambdify` ([#16901](https://github.com/sympy/sympy/pull/16901) by [@sylee957](https://github.com/sylee957))
+
   * Added MathML presentation printing of some constants and spaces. ([#17075](https://github.com/sympy/sympy/pull/17075) by [@oscargus](https://github.com/oscargus))
 
   * Added MathML presentation printing of `Contains` and `Dagger`. ([#17075](https://github.com/sympy/sympy/pull/17075) by [@oscargus](https://github.com/oscargus))
