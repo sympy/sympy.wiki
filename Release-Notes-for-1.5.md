@@ -322,6 +322,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Add support for optimizations to numpy printer. ([#17041](https://github.com/sympy/sympy/pull/17041) by [@anpandey](https://github.com/anpandey))
+
+  * The numpy and octave printers print matrix expressions like `A**-1*x` using a `solve`. ([#17041](https://github.com/sympy/sympy/pull/17041) by [@anpandey](https://github.com/anpandey))
+
   - Added an option `standard` for python code printers to print rational numbers or print statement with python2 semantics. (May be removed after dropping python 2 compatibility) ([#16901](https://github.com/sympy/sympy/pull/16901) by [@sylee957](https://github.com/sylee957))
 
   - `MpmathPrinter` will print rational numbers like `mpf(1)/mpf(2)` ([#16901](https://github.com/sympy/sympy/pull/16901) by [@sylee957](https://github.com/sylee957))
