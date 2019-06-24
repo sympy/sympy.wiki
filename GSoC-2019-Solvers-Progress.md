@@ -14,6 +14,7 @@
 |1| proof of correctness and pull request|[Week 1](https://jmig5776.github.io//gsoc-week-1) | [# 16890](https://github.com/sympy/sympy/pull/16890)
 |2| Continuing with lambert|[Week 2](https://jmig5776.github.io//gsoc-week-2) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |3| Lambert, creating `power_list`|[Week 3](https://jmig5776.github.io//gsoc-week-3) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
+|4| creating `power_list`,Discussing `_solve_modular`|[Week 4](https://jmig5776.github.io//gsoc-week-4) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -109,6 +110,41 @@ And it comes that a new feature in polytools is required named `power_list` to r
 
  - Implementing `power_list`
  - Code quality
+
+#### Pull Requests to review (if any): 
+- [# 16890](https://github.com/sympy/sympy/pull/16890)
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #05 (Week 4)
+* Date: Sunday 22th June, 2019
+* Time: 12:30 - 01:30 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi
+
+#### Minutes of Meeting:
+- Discussing previous week's progress
+
+In the previous week many things happened very suddenly. In the starting of the
+week it was decided that we had to create a function `power_list` which could
+return powers. So I thought to create this type of function as a new feature in
+this PR [#17043](https://github.com/sympy/sympy/pull/17043).
+But as @jksoum and @smichr advised that this function can act as
+helper function in `bivariate` itself so it was decided to make it as helper
+function there. And we discussed the code for handling modular equations also.
+
+### Next week goals
+
+* Implementing and get plan for defining imageset union
+
+As per the timeline we decided that Imageset Union should be defined first rather
+than code for handling nested trigonometric equation solver. So according to
+timeline this week goes for discussion and getting plan for implementing imageset
+union. A PR [#17079](https://github.com/sympy/sympy/pull/17079) is also started
+based on fundamental approach to solve the problem.
+
+* Getting merge Lambert Solver
+
+Most of the work had been done only a little improvement is to be done in `power_list`
+function. Hope it gets merged by this week.
 
 #### Pull Requests to review (if any): 
 - [# 16890](https://github.com/sympy/sympy/pull/16890)
