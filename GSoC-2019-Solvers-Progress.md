@@ -131,7 +131,7 @@ But as @jksoum and @smichr advised that this function can act as
 helper function in `bivariate` itself so it was decided to make it as helper
 function there. And we discussed the code for handling modular equations also.
 
-### Next week goals
+#### Next week goals
 
 * Implementing and get plan for defining imageset union
 
