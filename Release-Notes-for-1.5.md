@@ -322,6 +322,14 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * New option decimal_separator added to LaTeX printer which applies to floats and also affects lists, tuples, and sets. ([#16711](https://github.com/sympy/sympy/pull/16711) by [@rimibis](https://github.com/rimibis) and [@rimibiswas](https://github.com/rimibiswas))
+
+  * Added a new argument for latex in latex.py for decimal separator and list, set, and tuple element separator ([#16711](https://github.com/sympy/sympy/pull/16711) by [@rimibis](https://github.com/rimibis) and [@rimibiswas](https://github.com/rimibiswas))
+
+  * print_float in latex.py now has a check to determine what type of decimal separator to print out ([#16711](https://github.com/sympy/sympy/pull/16711) by [@rimibis](https://github.com/rimibis) and [@rimibiswas](https://github.com/rimibiswas))
+
+  * _print in printer.py now has a check to determine what type of decimal separator to print out ([#16711](https://github.com/sympy/sympy/pull/16711) by [@rimibis](https://github.com/rimibis) and [@rimibiswas](https://github.com/rimibiswas))
+
   * Add support for optimizations to numpy printer. ([#17041](https://github.com/sympy/sympy/pull/17041) by [@anpandey](https://github.com/anpandey))
 
   * The numpy and octave printers print matrix expressions like `A**-1*x` using a `solve`. ([#17041](https://github.com/sympy/sympy/pull/17041) by [@anpandey](https://github.com/anpandey))
