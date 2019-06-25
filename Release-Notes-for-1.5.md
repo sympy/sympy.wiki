@@ -322,6 +322,16 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * `erf2` and `Li` are printed using `erf`and `li`, respectively, if the latter is supported, but not the former for all code printers. ([#17080](https://github.com/sympy/sympy/pull/17080) by [@oscargus](https://github.com/oscargus))
+
+  * Better `LambertW` printing for LaTeX, pretty, and MathML presentation. ([#17080](https://github.com/sympy/sympy/pull/17080) by [@oscargus](https://github.com/oscargus))
+
+  * Mathematica printing for many special functions added. ([#17080](https://github.com/sympy/sympy/pull/17080) by [@oscargus](https://github.com/oscargus))
+
+  * Some functions added to Octave printer. ([#17080](https://github.com/sympy/sympy/pull/17080) by [@oscargus](https://github.com/oscargus))
+
+  * Some functions added to pretty printer. ([#17080](https://github.com/sympy/sympy/pull/17080) by [@oscargus](https://github.com/oscargus))
+
   * New option decimal_separator added to LaTeX printer which applies to floats and also affects lists, tuples, and sets. ([#16711](https://github.com/sympy/sympy/pull/16711) by [@rimibis](https://github.com/rimibis) and [@rimibiswas](https://github.com/rimibiswas))
 
   * Added a new argument for latex in latex.py for decimal separator and list, set, and tuple element separator ([#16711](https://github.com/sympy/sympy/pull/16711) by [@rimibis](https://github.com/rimibis) and [@rimibiswas](https://github.com/rimibiswas))
