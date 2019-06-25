@@ -202,6 +202,9 @@ in addition to the automatic listing below.**
 
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
+* logic
+  * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
+
 * matrices
   - Added properties `is_positive_definite`, `is_positive_semidefinite`, `is_negative_definite`, `is_negative_semidefinite`, `is_indefinite` for testing out definitiveness of matrix ([#16819](https://github.com/sympy/sympy/pull/16819) by [@sylee957](https://github.com/sylee957))
 
