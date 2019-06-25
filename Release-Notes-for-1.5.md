@@ -287,6 +287,8 @@ in addition to the automatic listing below.**
   - `split_symbols` transformation will recognize multi-digit integers ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
 * physics.continuum_mechanics
+  - Beam class now accepts Geometry object representing the shape of the cross-section ([#17055](https://github.com/sympy/sympy/pull/17055) by [@ishanaj](https://github.com/ishanaj))
+
   * added a new function polar_moment() ([#16439](https://github.com/sympy/sympy/pull/16439) by [@arooshiverma](https://github.com/arooshiverma) and [@oscargus](https://github.com/oscargus))
 
   - `plot_loading_results()` now uses sympy's `PlotGrid` class to obtain subplots related to the beam. ([#16636](https://github.com/sympy/sympy/pull/16636) by [@ishanaj](https://github.com/ishanaj))
