@@ -196,6 +196,8 @@ in addition to the automatic listing below.**
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
+  - assumptions based upon definite integration limits are automatically applied to integration variables ([#17093](https://github.com/sympy/sympy/pull/17093) by [@smichr](https://github.com/smichr))
+
   * correcting the documentation link to SymPy's Wiki. ([#17101](https://github.com/sympy/sympy/pull/17101) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Symbolic bounds do not cause errors when doing variable transformations. ([#16947](https://github.com/sympy/sympy/pull/16947) by [@oscargus](https://github.com/oscargus))
