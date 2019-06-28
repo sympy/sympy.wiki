@@ -162,6 +162,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `Contains` allowed in `Piecewise` ([#17115](https://github.com/sympy/sympy/pull/17115) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
+
   * Fixed issue with `as_real_imag()` for Fresnel integrals. ([#16996](https://github.com/sympy/sympy/pull/16996) by [@oscargus](https://github.com/oscargus))
 
   * Added case for direct evaluation of Gegenbauer polynomials. ([#16996](https://github.com/sympy/sympy/pull/16996) by [@oscargus](https://github.com/oscargus))
