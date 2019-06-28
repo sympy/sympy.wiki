@@ -70,6 +70,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - powers with a base that is an Add that contains any Float coefficients are automatically factored to make the largest coefficient 1. ([#16762](https://github.com/sympy/sympy/pull/16762) by [@smichr](https://github.com/smichr))
+
   * Fixed a bug in the integer square root function for small inputs. ([#17038](https://github.com/sympy/sympy/pull/17038) by [@mdickinson](https://github.com/mdickinson))
 
   * improved code in Expr.\__lt\__ and other functions. ([#16956](https://github.com/sympy/sympy/pull/16956) by [@ShubhamKJha](https://github.com/ShubhamKJha))
