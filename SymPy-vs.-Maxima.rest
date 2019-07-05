@@ -257,7 +257,7 @@ The following is an expand example in iSymPy:
      3      2          2    3
     a  - 3⋅a ⋅b + 3⋅a⋅b  - b
 
-*separate* retwrites or separates a power of product to a product of powers but without any expanding, i.e., rewriting products to summations. Notice that the summations are left untouched. If this is not the requested behavior, apply 'expand' to input expressions.
+*separate* rewrites or separates a power of product to a product of powers but without any expanding, i.e., rewriting products to summations. Notice that the summations are left untouched. If this is not the requested behavior, apply 'expand' to input expressions.
 
 ::
 
