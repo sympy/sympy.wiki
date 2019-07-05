@@ -457,6 +457,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * stats
+  * `DiscreteMarkovChain` is now able to handle complex queries. ([#17083](https://github.com/sympy/sympy/pull/17083) by [@czgdp1807](https://github.com/czgdp1807))
+
   * symbolic dimensions allowed for finite distributions ([#16962](https://github.com/sympy/sympy/pull/16962) by [@czgdp1807](https://github.com/czgdp1807))
 
   - `random_symbols` are now canonically sorted by name ([#16934](https://github.com/sympy/sympy/pull/16934) by [@czgdp1807](https://github.com/czgdp1807))
