@@ -164,6 +164,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  - log bug fixed which generated zoo when a Rational arg contained a power of the Integer base ([#17150](https://github.com/sympy/sympy/pull/17150) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
+
   * acsc(0) is automatically evaluated ([#17147](https://github.com/sympy/sympy/pull/17147) by [@ethankward](https://github.com/ethankward))
 
   * `Contains` allowed in `Piecewise` ([#17115](https://github.com/sympy/sympy/pull/17115) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
