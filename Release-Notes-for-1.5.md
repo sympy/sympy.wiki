@@ -154,6 +154,8 @@ in addition to the automatic listing below.**
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
 * crypto
+  * Improved documentation. ([#17107](https://github.com/sympy/sympy/pull/17107) by [@oscargus](https://github.com/oscargus))
+
   - corrected morse encode for 1 in `sympy/crypto/crypto.py` ([#16886](https://github.com/sympy/sympy/pull/16886) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   * added ```rot13``` and ```atbash``` ciphers
