@@ -410,6 +410,8 @@ in addition to the automatic listing below.**
   - pretty printing of BaseScalar and BaseVector matches the latex form with CoordSys as subscript ([#16422](https://github.com/sympy/sympy/pull/16422) by [@kangzhiq](https://github.com/kangzhiq) and [@smichr](https://github.com/smichr))
 
 * series
+  * Implemented composition and inversion operation of two formal power series in `sympy.series.formal` ([#17064](https://github.com/sympy/sympy/pull/17064) by [@ArighnaIITG](https://github.com/ArighnaIITG))
+
   * Implemented convolution operation of two formal power series in `sympy.series.formal` ([#17017](https://github.com/sympy/sympy/pull/17017) by [@ArighnaIITG](https://github.com/ArighnaIITG))
 
   * Added support for formal power series with symbolic `x**n` terms in `sympy.series.formal` ([#16869](https://github.com/sympy/sympy/pull/16869) by [@ArighnaIITG](https://github.com/ArighnaIITG))
