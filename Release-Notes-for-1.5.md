@@ -456,6 +456,8 @@ in addition to the automatic listing below.**
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
+  - `simplify` will now apply doit to an expression by default; this can be disabled by passing `doit=False` ([#17164](https://github.com/sympy/sympy/pull/17164) by [@debugger22](https://github.com/debugger22) and [@smichr](https://github.com/smichr))
+
   - simplify tests for Expr.is_zero ([#17110](https://github.com/sympy/sympy/pull/17110) by [@smichr](https://github.com/smichr))
 
   - bugfix to TRmorrie in fu.py ([#17067](https://github.com/sympy/sympy/pull/17067) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
