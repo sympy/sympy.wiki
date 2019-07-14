@@ -223,6 +223,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * logic
+  - `bool_map` detects different between `Xor(*a)` and `~Xor(*a)` when `len(a) > 2` ([#17176](https://github.com/sympy/sympy/pull/17176) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
+
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
