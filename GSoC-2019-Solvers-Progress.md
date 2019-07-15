@@ -16,6 +16,7 @@
 |3| Lambert, creating `power_list`|[Week 3](https://jmig5776.github.io//gsoc-week-3) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |4| creating `power_list`,Discussing `_solve_modular`|[Week 4](https://jmig5776.github.io//gsoc-week-4) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |5| Documentation improvement in Lambert|[Week 5](https://jmig5776.github.io//gsoc-week-5) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
+|6| Removal of `power_list`|[Week 6](https://jmig5776.github.io//gsoc-week-6) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -166,6 +167,27 @@ Mentors suggested me to work upon the code improvements and documentation improv
 The main improvement left is of Documentation and code readability.
 
 * Improving _solve_modular PR also.
+
+* If time left then find plan for Imageset Union.
+
+#### Pull Requests to review (if any): 
+- [# 16890](https://github.com/sympy/sympy/pull/16890)
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #07 (Week 6)
+* Date: Sunday 7th July, 2019
+* Time: 1:45 - 2:45 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar
+
+#### Minutes of Meeting:
+- Discussing previous week's progress
+
+In this meeting both the mentors were convinced by the code for Lambert’s. And few modifications in documentation and code clean up were suggested by them. In this week the whole idea of power_list was droppped because @smichr suggested code for replacing the symbol more targetted as we wanted by which the whole code was improved. And it was decided to work upon on _solve_modular mainly now onwards.
+
+#### Next week goals
+* Getting merge existing PR for Lambert
+
+* Work upon _solve_modular PR
 
 * If time left then find plan for Imageset Union.
 
