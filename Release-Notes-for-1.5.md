@@ -166,6 +166,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Changed Piecewise.doit() to avoid recursively evaluating itself. ([#17188](https://github.com/sympy/sympy/pull/17188) by [@Pristine-Cat](https://github.com/Pristine-Cat) and [@smichr](https://github.com/smichr))
+
   * `acos` with purely imaginary input is automatically rewritten to `asin`. ([#17154](https://github.com/sympy/sympy/pull/17154) by [@oscargus](https://github.com/oscargus))
 
   - Added `multigamma` function in `sympy/functions/special/gamma_functions.py` ([#16843](https://github.com/sympy/sympy/pull/16843) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
