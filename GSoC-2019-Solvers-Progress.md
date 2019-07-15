@@ -15,6 +15,7 @@
 |2| Continuing with lambert|[Week 2](https://jmig5776.github.io//gsoc-week-2) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |3| Lambert, creating `power_list`|[Week 3](https://jmig5776.github.io//gsoc-week-3) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |4| creating `power_list`,Discussing `_solve_modular`|[Week 4](https://jmig5776.github.io//gsoc-week-4) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
+|5| removal of `power_list` in Lambert|[Week 5](https://jmig5776.github.io//gsoc-week-5) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -145,6 +146,28 @@ based on fundamental approach to solve the problem.
 
 Most of the work had been done only a little improvement is to be done in `power_list`
 function. Hope it gets merged by this week.
+
+#### Pull Requests to review (if any): 
+- [# 16890](https://github.com/sympy/sympy/pull/16890)
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #06 (Week 5)
+* Date: Saturday 29th June, 2019
+* Time: 11:30 - 12:30 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar
+
+#### Minutes of Meeting:
+- Discussing previous week's progress
+
+Mentors suggested me to work upon the code improvements and documentation improvement. And make it more readable to user. Although somehow @smichr had some doubts on the logic that we were implementing. Although a lot of progress has been there. So I decided to create and discussion for thinking new logic for implementing Lambert all solutions and work on the current PR as goes on.
+
+#### Next week goals
+* Improving existing PR for Lambert
+The main improvement left is of Documentation and code readability.
+
+* Improving _solve_modular PR also.
+
+* If time left then find plan for Imageset Union.
 
 #### Pull Requests to review (if any): 
 - [# 16890](https://github.com/sympy/sympy/pull/16890)
