@@ -344,6 +344,8 @@ in addition to the automatic listing below.**
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
 
 * polys
+  * The zero roots are added after non-trivial roots have been translated ([#17200](https://github.com/sympy/sympy/pull/17200) by [@aaditkamat](https://github.com/aaditkamat))
+
   * itermonomials is now a generator. ([#16561](https://github.com/sympy/sympy/pull/16561) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
   * itermonomials now accepts (besides the list of variables) either a list of degrees (one degree for each variable) or an integer (same degree for all the variables) for either the `min_degrees` and `max_degrees` parameters. `min_degrees` can also be omitted, in which case it corresponds to a 0 (single int) or a list of 0's. ([#16561](https://github.com/sympy/sympy/pull/16561) by [@ctsiagkalis](https://github.com/ctsiagkalis))
