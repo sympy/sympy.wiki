@@ -166,6 +166,12 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Improve presentation of some tan, cot values for n * pi/5, n * pi/8, n * pi/10. ([#17196](https://github.com/sympy/sympy/pull/17196) by [@gschintgen](https://github.com/gschintgen))
+
+  * Make asec, acsc recognize exact values resulting in a rational multiple of pi. ([#17196](https://github.com/sympy/sympy/pull/17196) by [@gschintgen](https://github.com/gschintgen))
+
+  * Make asin, acos, atan, acot recognize some additional exact values. ([#17196](https://github.com/sympy/sympy/pull/17196) by [@gschintgen](https://github.com/gschintgen))
+
   * RisingFactorial(x, k) where k is a noninteger, x is a negative integer automatically evaluates to 0. ([#17173](https://github.com/sympy/sympy/pull/17173) by [@ethankward](https://github.com/ethankward))
 
   * Changed Piecewise.doit() to avoid recursively evaluating itself. ([#17188](https://github.com/sympy/sympy/pull/17188) by [@Pristine-Cat](https://github.com/Pristine-Cat) and [@smichr](https://github.com/smichr))
