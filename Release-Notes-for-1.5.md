@@ -492,6 +492,8 @@ in addition to the automatic listing below.**
   * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
 
 * stats
+  * `ContinuousMarkovChain` have been added to `sympy.stats` ([#17163](https://github.com/sympy/sympy/pull/17163) by [@czgdp1807](https://github.com/czgdp1807))
+
   - Added  Exponentially modified Gaussian `ExGaussian` distribution to `sympy/stats/crv_types.py` ([#17076](https://github.com/sympy/sympy/pull/17076) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   * `DiscreteMarkovChain` is now able to handle complex queries. ([#17083](https://github.com/sympy/sympy/pull/17083) by [@czgdp1807](https://github.com/czgdp1807))
