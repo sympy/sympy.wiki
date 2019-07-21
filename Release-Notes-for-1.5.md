@@ -365,6 +365,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - added relational operator printing for various languages ([#17239](https://github.com/sympy/sympy/pull/17239) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   * Added support for a number of functions and constants to the MathML content printer. ([#17194](https://github.com/sympy/sympy/pull/17194) by [@oscargus](https://github.com/oscargus))
 
   * `erf2` and `Li` are printed using `erf`and `li`, respectively, if the latter is supported, but not the former for all code printers. ([#17080](https://github.com/sympy/sympy/pull/17080) by [@oscargus](https://github.com/oscargus))
