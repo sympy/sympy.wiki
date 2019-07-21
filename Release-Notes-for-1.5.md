@@ -486,6 +486,9 @@ in addition to the automatic listing below.**
 
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
+* solvers
+  * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
+
 * stats
   - Added  Exponentially modified Gaussian `ExGaussian` distribution to `sympy/stats/crv_types.py` ([#17076](https://github.com/sympy/sympy/pull/17076) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
