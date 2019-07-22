@@ -494,6 +494,8 @@ in addition to the automatic listing below.**
   * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
 
 * stats
+  - Added factorial moment function under `sympy/stats/rv_interface.py` ([#17077](https://github.com/sympy/sympy/pull/17077) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   - Added `ExponentialPower` distribution to `sympy/stats/crv_types.py` ([#17070](https://github.com/sympy/sympy/pull/17070) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   - Added skellam distribution to `sympy/stats/drv_types.py` ([#17099](https://github.com/sympy/sympy/pull/17099) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
