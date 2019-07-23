@@ -67,6 +67,10 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * concrete
+  - Fixed `Sum` casting dense matrix into sparse matrix. ([#17241](https://github.com/sympy/sympy/pull/17241) by [@sylee957](https://github.com/sylee957))
+
+  - `Sum` will cast mutable matrices into immutable variant after computation ([#17241](https://github.com/sympy/sympy/pull/17241) by [@sylee957](https://github.com/sylee957))
+
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
