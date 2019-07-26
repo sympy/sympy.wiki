@@ -505,6 +505,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * `diop_solve` docstring updated to state that `diophantine()` method is recommended over helper functions. ([#17193](https://github.com/sympy/sympy/pull/17193) by [@Abhi58](https://github.com/Abhi58) and [@smichr](https://github.com/smichr))
+
   * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
 
 * stats
