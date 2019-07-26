@@ -178,6 +178,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `exp()` now reduces its argument mod `2*pi*I`. ([#17251](https://github.com/sympy/sympy/pull/17251) by [@gschintgen](https://github.com/gschintgen))
+
   * Improve presentation of some tan, cot values for n * pi/5, n * pi/8, n * pi/10. ([#17196](https://github.com/sympy/sympy/pull/17196) by [@gschintgen](https://github.com/gschintgen))
 
   * Make asec, acsc recognize exact values resulting in a rational multiple of pi. ([#17196](https://github.com/sympy/sympy/pull/17196) by [@gschintgen](https://github.com/gschintgen))
