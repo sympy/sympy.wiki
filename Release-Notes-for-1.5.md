@@ -379,6 +379,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * NumPy printer now handles identity matrices ([#17022](https://github.com/sympy/sympy/pull/17022) by [@anpandey](https://github.com/anpandey))
+
   - added relational operator printing for various languages ([#17239](https://github.com/sympy/sympy/pull/17239) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   * Added support for a number of functions and constants to the MathML content printer. ([#17194](https://github.com/sympy/sympy/pull/17194) by [@oscargus](https://github.com/oscargus))
