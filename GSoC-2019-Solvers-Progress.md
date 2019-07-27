@@ -18,6 +18,7 @@
 |5| Documentation improvement in Lambert|[Week 5](https://jmig5776.github.io//gsoc-week-5) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |6| Removal of `power_list`|[Week 6](https://jmig5776.github.io//gsoc-week-6) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |7| Completed and merged Lambert Solver|[Week 7](https://jmig5776.github.io//gsoc-week-7) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
+|8| Work on _solve_modular|[Week 8](https://jmig5776.github.io//gsoc-week-8) | [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -199,7 +200,7 @@ In this meeting both the mentors were convinced by the code for Lambert’s. And
 ### Meeting #08 (Week 7)
 * Date: Monday 15th July, 2019
 * Time: 6:00 - 7:00 PM (IST)
-* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar
+* Attendees: Jogi Miglani, Yathartha Joshi
 
 #### Minutes of Meeting:
 - Merged Lambert solver PR
@@ -371,6 +372,38 @@ args = [d/(a*b)*t for t in roots(t**p - e, t).keys()]
 
 #### Next week goals
 
+* Work upon _solve_modular PR
+
+* If time left then find plan for Imageset Union.
+
+#### Pull Requests to review (if any): 
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #09 (Week 8)
+* Date: Saturday 20th July, 2019
+* Time: 12:30 - 1:30 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar
+
+#### Minutes of Meeting:
+- Defining goals for time left of GSoC
+
+In this meeting the goals for the time left for GSoC were decided as follows:-
+
+1. Lambert:- Completed and merged.
+
+2. Solve modular:-
+What I experienced with lambert's PR that got stretched so much which I was not
+expecting. Algorithms made from heuristics takes so much time to be ready for
+merging so I really don't know how much time it will take. But It is sure that
+it will be completed before the final evaluation.
+
+3. ImageSet Union:- This task will be taken after the solve modular. This is a
+very complex task and will need proper guidance and algorithm. I had searched
+for some research papers, but what I found out was not that what we want.
+Before GSoC final evaluation this task will be started to implement, but I am
+not really sure if it would get merged before final evaluation.
+
+#### Next week goals
 * Work upon _solve_modular PR
 
 * If time left then find plan for Imageset Union.
