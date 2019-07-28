@@ -78,6 +78,10 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * More cases of relations with `frac`, `ceiling`, and `floor` leads to automatic evaluation. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
+
+  * `frac(zoo)` no longer leads to an error. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
+
   * recusion error involving as_real_imag was removed ([#17253](https://github.com/sympy/sympy/pull/17253) by [@smichr](https://github.com/smichr))
 
   * negation of expressions has been optimized ([#17253](https://github.com/sympy/sympy/pull/17253) by [@smichr](https://github.com/smichr))
@@ -391,6 +395,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added LaTeX printing for `frac`. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
+
   * Fixed LaTeX printing of `Derivative`when the derivation variable has a superscript. ([#17288](https://github.com/sympy/sympy/pull/17288) by [@oscargus](https://github.com/oscargus))
 
   * Added LaTeX, pretty and MathML presentation printing of `stieltjes` and Mathieu functions. ([#17074](https://github.com/sympy/sympy/pull/17074) by [@oscargus](https://github.com/oscargus))
