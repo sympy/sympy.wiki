@@ -391,6 +391,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Fixed LaTeX printing of `Derivative`when the derivation variable has a superscript. ([#17288](https://github.com/sympy/sympy/pull/17288) by [@oscargus](https://github.com/oscargus))
+
   * Added LaTeX, pretty and MathML presentation printing of `stieltjes` and Mathieu functions. ([#17074](https://github.com/sympy/sympy/pull/17074) by [@oscargus](https://github.com/oscargus))
 
   * Improved printing of integer polynomials (`bell(n, x)` etc) for pretty and MathML presentation printers. ([#17074](https://github.com/sympy/sympy/pull/17074) by [@oscargus](https://github.com/oscargus))
