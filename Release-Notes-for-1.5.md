@@ -38,6 +38,8 @@ in addition to the automatic listing below.**
   * Matrix diagonal assumption now matches the identity matrix and diagonalized vectors. ([#16586](https://github.com/sympy/sympy/pull/16586) by [@Upabjojr](https://github.com/Upabjojr))
 
 * calculus
+  * Improved finite difference approximation for non-equidistant discretization steps. ([#17248](https://github.com/sympy/sympy/pull/17248) by [@vezeli](https://github.com/vezeli))
+
   * Added a function `stationary_points` to find stationary points of an expression in a given domain ([#16473](https://github.com/sympy/sympy/pull/16473) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
   * Added functions `minimum` and `maximum` to find minimum and maximum values of an expression in a given domain ([#16473](https://github.com/sympy/sympy/pull/16473) by [@supreet11agrawal](https://github.com/supreet11agrawal))
