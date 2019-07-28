@@ -254,6 +254,10 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - Fixed symbolic `DotProduct` multiplied with matrices giving error. ([#17275](https://github.com/sympy/sympy/pull/17275) by [@sylee957](https://github.com/sylee957))
+
+  - `DotProduct` is properly considered a scalar. ([#17275](https://github.com/sympy/sympy/pull/17275) by [@sylee957](https://github.com/sylee957))
+
   * Fixed MatrixArithmetic.__pow__() to handle neg/num cases correctly. ([#17206](https://github.com/sympy/sympy/pull/17206) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Added usage of `_matrix_pow_by_jordan_blocks()` in `MatPow.doit()` where aplicable. ([#17179](https://github.com/sympy/sympy/pull/17179) by [@Pristine-Cat](https://github.com/Pristine-Cat))
