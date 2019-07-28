@@ -256,6 +256,9 @@ in addition to the automatic listing below.**
 
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
+* interactive
+  * The LaTeX output can be scaled by using `scale` in `init_printing`. ([#17277](https://github.com/sympy/sympy/pull/17277) by [@oscargus](https://github.com/oscargus))
+
 * logic
   - `bool_map` detects different between `Xor(*a)` and `~Xor(*a)` when `len(a) > 2` ([#17176](https://github.com/sympy/sympy/pull/17176) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
 
