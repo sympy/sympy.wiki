@@ -391,6 +391,12 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added LaTeX, pretty and MathML presentation printing of `stieltjes` and Mathieu functions. ([#17074](https://github.com/sympy/sympy/pull/17074) by [@oscargus](https://github.com/oscargus))
+
+  * Improved printing of integer polynomials (`bell(n, x)` etc) for pretty and MathML presentation printers. ([#17074](https://github.com/sympy/sympy/pull/17074) by [@oscargus](https://github.com/oscargus))
+
+  * Added MathML presentation printing of `euler`. ([#17074](https://github.com/sympy/sympy/pull/17074) by [@oscargus](https://github.com/oscargus))
+
   * NumPy printer now handles identity matrices ([#17022](https://github.com/sympy/sympy/pull/17022) by [@anpandey](https://github.com/anpandey))
 
   - added relational operator printing for various languages ([#17239](https://github.com/sympy/sympy/pull/17239) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
