@@ -602,6 +602,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * Bugfix of `__getitem__` for single item array ([#17282](https://github.com/sympy/sympy/pull/17282) by [@kangzhiq](https://github.com/kangzhiq))
+
   * Modified the behavior of `__getitem__` on Array to better match NumPy ([#17226](https://github.com/sympy/sympy/pull/17226) by [@kangzhiq](https://github.com/kangzhiq))
 
   * Added specific cases for sparse array in `permutedims `and tests ([#17035](https://github.com/sympy/sympy/pull/17035) by [@kangzhiq](https://github.com/kangzhiq))
