@@ -180,6 +180,10 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * KroneckerDelta can be rewritten as Piecewise. ([#17215](https://github.com/sympy/sympy/pull/17215) by [@ethankward](https://github.com/ethankward))
+
+  * Piecewise can be rewritten as KroneckerDelta ([#17215](https://github.com/sympy/sympy/pull/17215) by [@ethankward](https://github.com/ethankward))
+
   * `exp()` now reduces its argument mod `2*pi*I`. ([#17251](https://github.com/sympy/sympy/pull/17251) by [@gschintgen](https://github.com/gschintgen))
 
   * Improve presentation of some tan, cot values for n * pi/5, n * pi/8, n * pi/10. ([#17196](https://github.com/sympy/sympy/pull/17196) by [@gschintgen](https://github.com/gschintgen))
@@ -500,6 +504,8 @@ in addition to the automatic listing below.**
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
+  * simplify attempts to simplify expressions containing KroneckerDelta. ([#17215](https://github.com/sympy/sympy/pull/17215) by [@ethankward](https://github.com/ethankward))
+
   - `simplify` will now apply doit to an expression by default; this can be disabled by passing `doit=False` ([#17164](https://github.com/sympy/sympy/pull/17164) by [@debugger22](https://github.com/debugger22) and [@smichr](https://github.com/smichr))
 
   - simplify tests for Expr.is_zero ([#17110](https://github.com/sympy/sympy/pull/17110) by [@smichr](https://github.com/smichr))
