@@ -398,6 +398,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Mathematica code printer will put an additional parenthesis to the printed result of `TribonacciConstant` to fix the precedence control. ([#17291](https://github.com/sympy/sympy/pull/17291) by [@sylee957](https://github.com/sylee957))
+
   * Added LaTeX printing for `frac`. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
 
   * Fixed LaTeX printing of `Derivative`when the derivation variable has a superscript. ([#17288](https://github.com/sympy/sympy/pull/17288) by [@oscargus](https://github.com/oscargus))
