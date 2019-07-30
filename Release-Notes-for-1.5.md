@@ -269,6 +269,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - Fixed `block_collapse` giving `AttributeError` with sparse matrices. ([#17296](https://github.com/sympy/sympy/pull/17296) by [@sylee957](https://github.com/sylee957))
+
   - Fixed symbolic `DotProduct` multiplied with matrices giving error. ([#17275](https://github.com/sympy/sympy/pull/17275) by [@sylee957](https://github.com/sylee957))
 
   - `DotProduct` is properly considered a scalar. ([#17275](https://github.com/sympy/sympy/pull/17275) by [@sylee957](https://github.com/sylee957))
