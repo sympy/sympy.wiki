@@ -645,6 +645,8 @@ in addition to the automatic listing below.**
   * Make the 'indices' parameter in .replace_with_arrays optional. ([#16493](https://github.com/sympy/sympy/pull/16493) by [@kangzhiq](https://github.com/kangzhiq))
 
 * utilities
+  * Fixed a bug that would crash lambdify if expression contained E with no power. ([#17315](https://github.com/sympy/sympy/pull/17315) by [@johanbluecreek](https://github.com/johanbluecreek))
+
   -  Using stirling method in multiset_partitions method docstring instead of old S2 manually defined method ([#17191](https://github.com/sympy/sympy/pull/17191) by [@Abhi58](https://github.com/Abhi58))
 
   * remove `sympy_dir` variable from `sympy.utilities.runtests`. Use `get_sympy_dir()` instead (note that this is not really public API). ([#17180](https://github.com/sympy/sympy/pull/17180) by [@asmeurer](https://github.com/asmeurer))
