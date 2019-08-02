@@ -78,6 +78,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * improvements to non-commutative matching ([#17223](https://github.com/sympy/sympy/pull/17223) by [@anpandey](https://github.com/anpandey))
+
   * More cases of relations with `frac`, `ceiling`, and `floor` leads to automatic evaluation. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
 
   * `frac(zoo)` no longer leads to an error. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
