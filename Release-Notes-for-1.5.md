@@ -410,6 +410,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added MathML content printing of `Piecewise`. ([#17294](https://github.com/sympy/sympy/pull/17294) by [@gbernardino](https://github.com/gbernardino) and [@oscargus](https://github.com/oscargus))
+
   * LaTeX printing of non-trivial derivative counts fixed. ([#17298](https://github.com/sympy/sympy/pull/17298) by [@oscargus](https://github.com/oscargus))
 
   - Mathematica code printer will put an additional parenthesis to the printed result of `TribonacciConstant` to fix the precedence control. ([#17291](https://github.com/sympy/sympy/pull/17291) by [@sylee957](https://github.com/sylee957))
