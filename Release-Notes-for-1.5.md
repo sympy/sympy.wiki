@@ -381,6 +381,8 @@ in addition to the automatic listing below.**
   * Added plots examples in beam.py ([#16457](https://github.com/sympy/sympy/pull/16457) by [@LilJohny](https://github.com/LilJohny))
 
 * physics.mechanics
+  * fix typo in physics documentation code snippet ([#17320](https://github.com/sympy/sympy/pull/17320) by [@JosephRedfern](https://github.com/JosephRedfern))
+
   * Replaces qdots with generalized speeds in force-list ([#16700](https://github.com/sympy/sympy/pull/16700) by [@VirtualAcoustics](https://github.com/VirtualAcoustics))
 
 * physics.optics
