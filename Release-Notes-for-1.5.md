@@ -31,6 +31,10 @@ in addition to the automatic listing below.**
 ## Changes
 
 * assumptions
+  * Performance of ask and satask is now improved. ([#17144](https://github.com/sympy/sympy/pull/17144) by [@rlamy](https://github.com/rlamy) and [@ShubhamKJha](https://github.com/ShubhamKJha))
+
+  * Implemented new `cnf.py` to handle logical computations using low-level Python built-ins. ([#17144](https://github.com/sympy/sympy/pull/17144) by [@rlamy](https://github.com/rlamy) and [@ShubhamKJha](https://github.com/ShubhamKJha))
+
   *  add refine_re() ,  refine_im() ([#17019](https://github.com/sympy/sympy/pull/17019) by [@vighneshq](https://github.com/vighneshq))
 
   * Rational, irrational, transcendental and algebraic now imply finite in the assumptions system. This means that all symbols declared as rational, integer, odd etc are now automatically assumed finite. ([#16597](https://github.com/sympy/sympy/pull/16597) by [@oscarbenjamin](https://github.com/oscarbenjamin))
