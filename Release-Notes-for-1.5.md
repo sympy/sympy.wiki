@@ -190,6 +190,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Abs will now separate numeric numerator or denominator in a fraction so Abs(2/x) -> 2/Abs(x) ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * Added automatic evaluation for `log(exp()`. ([#17301](https://github.com/sympy/sympy/pull/17301) by [@gschintgen](https://github.com/gschintgen))
 
   * log() now recognizes algebraic values having a complex argument of `I*n*pi/3`, `I*n*pi/4`, `I*n*pi/5`,  `I*n*pi/6`, `I*n*pi/8`, `I*n*pi/10` or `I*n*pi/12` ([#17201](https://github.com/sympy/sympy/pull/17201) by [@gschintgen](https://github.com/gschintgen) and [@smichr](https://github.com/smichr))
@@ -549,6 +551,10 @@ in addition to the automatic listing below.**
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
+  * `collect_abs` is added to radsimp to put mutliple Abs in a term under a single Abs ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
+  * `separatevars` will now separate args of Abs when they are separable ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * simplify attempts to simplify expressions containing KroneckerDelta. ([#17215](https://github.com/sympy/sympy/pull/17215) by [@ethankward](https://github.com/ethankward))
 
   - `simplify` will now apply doit to an expression by default; this can be disabled by passing `doit=False` ([#17164](https://github.com/sympy/sympy/pull/17164) by [@debugger22](https://github.com/debugger22) and [@smichr](https://github.com/smichr))
@@ -564,6 +570,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * `solve` will separate `Abs(x/y)` as `Abs(x)/Abs(y)` when solving for `x` if `x` is real so NotImplemented is no longer raised. ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * `diop_solve` docstring updated to state that `diophantine()` method is recommended over helper functions. ([#17193](https://github.com/sympy/sympy/pull/17193) by [@Abhi58](https://github.com/Abhi58) and [@smichr](https://github.com/smichr))
 
   * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
