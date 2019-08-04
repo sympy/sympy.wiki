@@ -190,6 +190,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Negative index Laguerre, Legrande, and Chebyshev U polynomials are handled better. ([#17010](https://github.com/sympy/sympy/pull/17010) by [@oscargus](https://github.com/oscargus))
+
   * Abs will now separate numeric numerator or denominator in a fraction so Abs(2/x) -> 2/Abs(x) ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * Added automatic evaluation for `log(exp()`. ([#17301](https://github.com/sympy/sympy/pull/17301) by [@gschintgen](https://github.com/gschintgen))
