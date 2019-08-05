@@ -58,6 +58,10 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  - `Permutation` will be an instance of `Atom` instead of `Basic`. ([#17340](https://github.com/sympy/sympy/pull/17340) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `Permutation` raising error when used as an element of `FiniteSet`. ([#17340](https://github.com/sympy/sympy/pull/17340) by [@sylee957](https://github.com/sylee957))
+
   * added polycyclic group class and methods ([#16991](https://github.com/sympy/sympy/pull/16991) by [@divyanshu132](https://github.com/divyanshu132))
 
   *  fix check_homomorphism for elements in relator not in generator ([#16394](https://github.com/sympy/sympy/pull/16394) by [@divyanshu132](https://github.com/divyanshu132))
