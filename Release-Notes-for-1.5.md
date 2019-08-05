@@ -646,6 +646,14 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  - Added .fully_symmetric(), .no_symmetry(), .direct_product(), .riemann() methods for TensorSymmetry generation. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
+
+  - Added tensor_heads() static method. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
+
+  - Deprecated TensorType class. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
+
+  - Deprecated tensorhead() and tensorsymmetry() static methods. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
+
   * Bugfix of `__getitem__` for single item array ([#17282](https://github.com/sympy/sympy/pull/17282) by [@kangzhiq](https://github.com/kangzhiq))
 
   * Modified the behavior of `__getitem__` on Array to better match NumPy ([#17226](https://github.com/sympy/sympy/pull/17226) by [@kangzhiq](https://github.com/kangzhiq))
