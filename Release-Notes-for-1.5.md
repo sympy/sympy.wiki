@@ -287,6 +287,12 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - Fixed `SparseMatrix.diagonal_solve` only solving the first column of the RHS matrix. ([#17254](https://github.com/sympy/sympy/pull/17254) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `SparseMatrix.upper_triangular_solve` and `SparseMatrix.lower_triangular_solve` only solving the first column of the RHS matrix. ([#17254](https://github.com/sympy/sympy/pull/17254) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `SparseMatrix.upper_triangular_solve` and `SparseMatrix.lower_triangular_solve`  not working if RHS is an immutable matrix. ([#17254](https://github.com/sympy/sympy/pull/17254) by [@sylee957](https://github.com/sylee957))
+
   - Transposing `BlockDiagMatrix` will return `BlockDiagMatrix` instead of `BlockMatrix` ([#17297](https://github.com/sympy/sympy/pull/17297) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `block_collapse` casting `BlockDiagMatrix` to `BlockMatrix` unnecessarily when matrix-scalar multiplication is distributed, inside an `Inverse` or `Transpose` ([#17297](https://github.com/sympy/sympy/pull/17297) by [@sylee957](https://github.com/sylee957))
