@@ -385,6 +385,10 @@ in addition to the automatic listing below.**
   - `continued_fraction_periodic` no longer returns continued fractions with more than negative number ([#16923](https://github.com/sympy/sympy/pull/16923) by [@smichr](https://github.com/smichr))
 
 * parsing
+  * Added a new Parser for parsing Fortran source code ([#17356](https://github.com/sympy/sympy/pull/17356) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101))
+
+  * Added SymPyExpression to handle parsed SymPy expressions ([#17356](https://github.com/sympy/sympy/pull/17356) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101))
+
   - Fixed `parse_expr` not correctly parsing numeric strings to numbers if `split_symbols` is configured in  `transformations` ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
   - more user-friendly errors are raised when bad input is given to `parse_expr` ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
