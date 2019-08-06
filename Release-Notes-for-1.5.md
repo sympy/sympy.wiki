@@ -287,6 +287,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  * added tests for current matmul failure and inoptimal cases ([#17353](https://github.com/sympy/sympy/pull/17353) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   - Fixed `SparseMatrix.diagonal_solve` only solving the first column of the RHS matrix. ([#17254](https://github.com/sympy/sympy/pull/17254) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `SparseMatrix.upper_triangular_solve` and `SparseMatrix.lower_triangular_solve` only solving the first column of the RHS matrix. ([#17254](https://github.com/sympy/sympy/pull/17254) by [@sylee957](https://github.com/sylee957))
@@ -565,6 +567,8 @@ in addition to the automatic listing below.**
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
+  * removed hyperexpand dependance on return from from matrix multiplication ([#17353](https://github.com/sympy/sympy/pull/17353) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   * `collect_abs` is added to radsimp to put mutliple Abs in a term under a single Abs ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * `separatevars` will now separate args of Abs when they are separable ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
