@@ -19,6 +19,7 @@
 |6| Removal of `power_list`|[Week 6](https://jmig5776.github.io//gsoc-week-6) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |7| Completed and merged Lambert Solver|[Week 7](https://jmig5776.github.io//gsoc-week-7) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |8| Work on _solve_modular|[Week 8](https://jmig5776.github.io//gsoc-week-8) | [# 16976](https://github.com/sympy/sympy/pull/16976)
+|9| Work on both _solve_modular and ImageSet Union|[Week 9](https://jmig5776.github.io//gsoc-week-9) | [# 16976](https://github.com/sympy/sympy/pull/16976)
 
 ## Meeting Schedule
 
@@ -407,6 +408,24 @@ not really sure if it would get merged before final evaluation.
 * Work upon _solve_modular PR
 
 * If time left then find plan for Imageset Union.
+
+#### Pull Requests to review (if any): 
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #10 (Week 9)
+* Date: Saturday 27th July, 2019
+* Time: 1:30 - 2:30 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi, Amit Kumar
+
+#### Minutes of Meeting:
+- Discussing previous week’s progress
+
+1. Progress of _solve_modular:- In PR #16976 I implemented the basic design of _solve_modular. Some very good suggestion by Yathartha for creating _invert_modular were very helpful. Now basically the _solve_modular first do preprocessing and invert it and then find solution and in final domain intersection takes place.
+
+2. Progress of ImageSet Union:- In PR #17079 I will be implementing an algorithm based on heurestics for performing ImageSet Union this week. Basic code is being already written for defining a function and only algorithm part is left which will be performed in this week.
+
+#### Next week goals
+* Improve Code of both the PR's i.e _solve_modular and Imageset Union
 
 #### Pull Requests to review (if any): 
 - [# 16976](https://github.com/sympy/sympy/pull/16976)
