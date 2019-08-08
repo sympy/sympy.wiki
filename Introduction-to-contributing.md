@@ -10,6 +10,13 @@ The tutorial is also available on video:
 - [Symbolic Computation with Python using SymPy | SciPy 2016](https://www.youtube.com/watch?v=AqnpuGbM6-Q)
 - SymPy Tutorial SciPy 2014 [Part 1](https://www.youtube.com/watch?v=Lgp442bibDM) [Part 2](https://www.youtube.com/watch?v=_PTe10whFKo) [Part 3](https://www.youtube.com/watch?v=qleGSnrnxgc)
 
+Read the paper
+==============
+
+We authored a journal paper in 2017 that provides a high level look at SymPy and its capabilities. You can read it here:
+
+https://peerj.com/articles/cs-103/
+
 Peruse the documentation
 ========================
 
