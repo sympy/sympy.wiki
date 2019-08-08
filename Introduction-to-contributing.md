@@ -15,6 +15,11 @@ Peruse the documentation
 
 Beside the tutorial, there is a lot more information in the [documentation](http://docs.sympy.org/latest/index.html). It's probably a good idea to at least browse through the different topics to get an idea of what else is available. For example, the [architecture](http://docs.sympy.org/latest/guide.html#sympy-s-architecture) section gives an overview of how the SymPy code is organized and is useful for a contributor to know about.
 
+Review the Code of Conduct
+==========================
+
+Participants in the SymPy community are expected to abide by our [Code of Conduct](https://github.com/sympy/sympy/blob/master/CODE_OF_CONDUCT.md). Please review this before getting started.
+
 Join our mailing list and introduce yourself
 ============================================
 
@@ -34,7 +39,7 @@ even course work in (say) algebra, or books read.
 Join the Gitter chat room
 =========================
 
-We have a live chat room where we discuss things about SymPy at Gitter: https://gitter.im/sympy/sympy. Here you may find other SymPy developers and you can ask questions in real time. 
+We have a live chat room where we discuss things about SymPy at Gitter: https://gitter.im/sympy/sympy. Here you may find other SymPy developers and you can ask questions in real time.
 
 Peruse the Wiki
 ===============
