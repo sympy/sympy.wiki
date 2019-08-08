@@ -416,6 +416,10 @@ in addition to the automatic listing below.**
   * Pow expressions handled in Commutator expansion ([#16423](https://github.com/sympy/sympy/pull/16423) by [@versusvoid](https://github.com/versusvoid))
 
 * physics.units
+  * Updated the values of physical constants (such as Planck's constant) to reflect the current [2018 CODATA values](https://physics.nist.gov/cuu/pdf/wallet_2018.pdf). ([#17273](https://github.com/sympy/sympy/pull/17273) by [@CameronKing](https://github.com/CameronKing))
+
+  * More physical constant are derived from their fundamental definitions. ([#17273](https://github.com/sympy/sympy/pull/17273) by [@CameronKing](https://github.com/CameronKing))
+
   - gram is the reference unit for scale factors. ([#16650](https://github.com/sympy/sympy/pull/16650) by [@sympy](https://github.com/sympy) and [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.vector
