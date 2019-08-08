@@ -535,6 +535,8 @@ in addition to the automatic listing below.**
   - pretty printing of BaseScalar and BaseVector matches the latex form with CoordSys as subscript ([#16422](https://github.com/sympy/sympy/pull/16422) by [@kangzhiq](https://github.com/kangzhiq) and [@smichr](https://github.com/smichr))
 
 * series
+  * Added `FiniteFormalPowerSeries` class in `sympy.series.formal` ([#17134](https://github.com/sympy/sympy/pull/17134) by [@ArighnaIITG](https://github.com/ArighnaIITG))
+
   * moved implementation of bidirectional limit from limit() to Limit.doit() ([#17326](https://github.com/sympy/sympy/pull/17326) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Implemented `aseries` function in `sympy.core.expr` and `sympy.series.aseries`. ([#17167](https://github.com/sympy/sympy/pull/17167) by [@ArighnaIITG](https://github.com/ArighnaIITG))
