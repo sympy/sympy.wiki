@@ -426,6 +426,10 @@ in addition to the automatic listing below.**
   * fix ReferenceFrame ```_w_diff_dcm``` method ([#16828](https://github.com/sympy/sympy/pull/16828) by [@zhouzq-thu](https://github.com/zhouzq-thu))
 
 * plotting
+  * Fixed `ValueError` raising when using `Plot.show()` with Matplotlib backend. ([#17352](https://github.com/sympy/sympy/pull/17352) by [@oscargus](https://github.com/oscargus))
+
+  * Fixed error for `plot`, `plot3d`, `plot_parametric`, `plot3d_parametric_line`, `plot3d_parametric_surface` when showing empty plot using Matplotlib backend. ([#17352](https://github.com/sympy/sympy/pull/17352) by [@oscargus](https://github.com/oscargus))
+
   * Fixed issue with x-axis log scale range. ([#16796](https://github.com/sympy/sympy/pull/16796) by [@oscargus](https://github.com/oscargus))
 
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
