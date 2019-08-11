@@ -606,6 +606,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * the gcd of parameterized ternary solutions is now removed ([#17348](https://github.com/sympy/sympy/pull/17348) by [@smichr](https://github.com/smichr))
+
   - In checkodesol, added recurrence relation of Bessel function to reduce expression contains Bessel function. ([#16707](https://github.com/sympy/sympy/pull/16707) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * `solve` will separate `Abs(x/y)` as `Abs(x)/Abs(y)` when solving for `x` if `x` is real so NotImplemented is no longer raised. ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
