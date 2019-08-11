@@ -31,6 +31,8 @@ in addition to the automatic listing below.**
 ## Changes
 
 * assumptions
+  * Queries for properties of matrices have been fixed, like. `Q.hermitian`, etc. ([#17336](https://github.com/sympy/sympy/pull/17336) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Performance of ask and satask is now improved. ([#17144](https://github.com/sympy/sympy/pull/17144) by [@rlamy](https://github.com/rlamy) and [@ShubhamKJha](https://github.com/ShubhamKJha))
 
   * Implemented new `cnf.py` to handle logical computations using low-level Python built-ins. ([#17144](https://github.com/sympy/sympy/pull/17144) by [@rlamy](https://github.com/rlamy) and [@ShubhamKJha](https://github.com/ShubhamKJha))
