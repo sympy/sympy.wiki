@@ -680,6 +680,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * Modified __iter__ function and added new class named nditer ([#17308](https://github.com/sympy/sympy/pull/17308) by [@kangzhiq](https://github.com/kangzhiq))
+
   - Added .fully_symmetric(), .no_symmetry(), .direct_product(), .riemann() methods for TensorSymmetry generation. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
 
   - Added tensor_heads() static method. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
