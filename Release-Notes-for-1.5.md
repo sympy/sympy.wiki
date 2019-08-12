@@ -266,6 +266,8 @@ in addition to the automatic listing below.**
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
+  * added rules in manualintegrate to cover all cases of rational functions with quadratic denominator ([#17359](https://github.com/sympy/sympy/pull/17359) by [@miguelmarco](https://github.com/miguelmarco))
+
   * Integration with complex constants works better in some cases. ([#17045](https://github.com/sympy/sympy/pull/17045) by [@oscargus](https://github.com/oscargus))
 
   - assumptions based upon definite integration limits are automatically applied to integration variables ([#17093](https://github.com/sympy/sympy/pull/17093) by [@smichr](https://github.com/smichr))
