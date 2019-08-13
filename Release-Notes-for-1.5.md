@@ -452,6 +452,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Fixed LaTeX printer not printing the second argument of `LambertW`. ([#17398](https://github.com/sympy/sympy/pull/17398) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed Mathematica printer giving error when printing `LambertW` with 2 arguments. ([#17398](https://github.com/sympy/sympy/pull/17398) by [@sylee957](https://github.com/sylee957))
+
   * Pretty printing of `Sum` and `Product` no longer depends on variable assumptions. ([#17386](https://github.com/sympy/sympy/pull/17386) by [@oscargus](https://github.com/oscargus))
 
   - Added flag `assumptions` to control verbosity for `print_tree` ([#17361](https://github.com/sympy/sympy/pull/17361) by [@sylee957](https://github.com/sylee957))
