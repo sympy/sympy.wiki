@@ -249,6 +249,8 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  - Added a method `cut_section()` for the Polygon class which returns a segment of the polygon that lies above the given intersecting line. ([#17001](https://github.com/sympy/sympy/pull/17001) by [@ishanaj](https://github.com/ishanaj))
+
   * Fixed a bug with intersection segment and ray. ([#17159](https://github.com/sympy/sympy/pull/17159) by [@Metloff](https://github.com/Metloff))
 
   - `ellipse.is_tangent` is more careful about deciding if a line that intersects at two points is not tangent -- it is possible to calculate an intersection as two point that are symbolically different but actually represent the same point in which case the line is tangent ([#16770](https://github.com/sympy/sympy/pull/16770) by [@smichr](https://github.com/smichr))
