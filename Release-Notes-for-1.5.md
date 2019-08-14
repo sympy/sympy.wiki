@@ -295,6 +295,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  * Fixing problems related to derivation of matrix expressions by scalars. ([#17413](https://github.com/sympy/sympy/pull/17413) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Fixing bug preventing the simplification of ElementwiseApplyFunc. ([#17417](https://github.com/sympy/sympy/pull/17417) by [@Upabjojr](https://github.com/Upabjojr))
 
   * added tests for current matmul failure and inoptimal cases ([#17353](https://github.com/sympy/sympy/pull/17353) by [@Pristine-Cat](https://github.com/Pristine-Cat))
