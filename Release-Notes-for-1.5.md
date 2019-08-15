@@ -206,6 +206,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * exp and log now expand Product and Sum objects. ([#17412](https://github.com/sympy/sympy/pull/17412) by [@Upabjojr](https://github.com/Upabjojr))
+
   * `beta` can be rewritten as `gamma`. ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
 
   * Negative index Laguerre, Legrande, and Chebyshev U polynomials are handled better. ([#17010](https://github.com/sympy/sympy/pull/17010) by [@oscargus](https://github.com/oscargus))
