@@ -450,6 +450,8 @@ in addition to the automatic listing below.**
   * fix ReferenceFrame ```_w_diff_dcm``` method ([#16828](https://github.com/sympy/sympy/pull/16828) by [@zhouzq-thu](https://github.com/zhouzq-thu))
 
 * plotting
+  * Plots with fractional exponents and negative base values works again. ([#17409](https://github.com/sympy/sympy/pull/17409) by [@oscargus](https://github.com/oscargus))
+
   * Fixed `ValueError` raising when using `Plot.show()` with Matplotlib backend. ([#17352](https://github.com/sympy/sympy/pull/17352) by [@oscargus](https://github.com/oscargus))
 
   * Fixed error for `plot`, `plot3d`, `plot_parametric`, `plot3d_parametric_line`, `plot3d_parametric_surface` when showing empty plot using Matplotlib backend. ([#17352](https://github.com/sympy/sympy/pull/17352) by [@oscargus](https://github.com/oscargus))
