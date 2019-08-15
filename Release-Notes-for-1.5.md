@@ -472,6 +472,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Add parenthesis before circ in LaTeX printer for Hadamard powers when the precedence of the exponent is lower than the precedence of multiplication. ([#17423](https://github.com/sympy/sympy/pull/17423) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added SciPy `lambdify` support for `fresnelc`, `fresnels`, `lowergamma` and `uppergamma`. ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
 
   * Added Python code generation support for `beta` (with automatic rewrite to `gamma` if required). ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
