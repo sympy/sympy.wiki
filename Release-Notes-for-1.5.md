@@ -81,6 +81,14 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * concrete
+  * Faster evaluation of certain summations and products. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
+  * Direct summation of `Sum` with matrices supported. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
+  * Summation and product variables inherit properties from their limits. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
+  * Fixed issue where non-commutativity was not honored in `Sum.doit()`. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
   - Fixed `Sum` casting dense matrix into sparse matrix. ([#17241](https://github.com/sympy/sympy/pull/17241) by [@sylee957](https://github.com/sylee957))
 
   - `Sum` will cast mutable matrices into immutable variant after computation ([#17241](https://github.com/sympy/sympy/pull/17241) by [@sylee957](https://github.com/sylee957))
@@ -88,6 +96,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * Fixed issue when doing `xreplace` on an expression with `Range`. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
   * improvements to non-commutative matching ([#17223](https://github.com/sympy/sympy/pull/17223) by [@anpandey](https://github.com/anpandey))
 
   * More cases of relations with `frac`, `ceiling`, and `floor` leads to automatic evaluation. ([#17271](https://github.com/sympy/sympy/pull/17271) by [@oscargus](https://github.com/oscargus))
@@ -609,6 +619,10 @@ in addition to the automatic listing below.**
   * Added documentation and examples for sympy.sets.fancysets.Reals. ([#16787](https://github.com/sympy/sympy/pull/16787) by [@highpost](https://github.com/highpost))
 
 * simplify
+  * The result after `doit()` is only returned if it is smaller than before `doit()`. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
+  * The content of a `Piecewise` is simplified even when only parts of the expression is a `Piecewise`. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
+
   * removed hyperexpand dependance on return from from matrix multiplication ([#17353](https://github.com/sympy/sympy/pull/17353) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * `collect_abs` is added to radsimp to put mutliple Abs in a term under a single Abs ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
