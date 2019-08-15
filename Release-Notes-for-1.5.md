@@ -196,6 +196,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `beta` can be rewritten as `gamma`. ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
+
   * Negative index Laguerre, Legrande, and Chebyshev U polynomials are handled better. ([#17010](https://github.com/sympy/sympy/pull/17010) by [@oscargus](https://github.com/oscargus))
 
   * Abs will now separate numeric numerator or denominator in a fraction so Abs(2/x) -> 2/Abs(x) ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
@@ -460,6 +462,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added SciPy `lambdify` support for `fresnelc`, `fresnels`, `lowergamma` and `uppergamma`. ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
+
+  * Added Python code generation support for `beta` (with automatic rewrite to `gamma` if required). ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
+
   - Fixed LaTeX printer not printing the second argument of `LambertW`. ([#17398](https://github.com/sympy/sympy/pull/17398) by [@sylee957](https://github.com/sylee957))
 
   - Fixed Mathematica printer giving error when printing `LambertW` with 2 arguments. ([#17398](https://github.com/sympy/sympy/pull/17398) by [@sylee957](https://github.com/sylee957))
