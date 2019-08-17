@@ -315,6 +315,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  * Fixed a missing import when calculating smith normal form. ([#17436](https://github.com/sympy/sympy/pull/17436) by [@isuruf](https://github.com/isuruf))
+
   * Fixing problems related to derivation of matrix expressions by scalars. ([#17413](https://github.com/sympy/sympy/pull/17413) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fixing bug preventing the simplification of ElementwiseApplyFunc. ([#17417](https://github.com/sympy/sympy/pull/17417) by [@Upabjojr](https://github.com/Upabjojr))
