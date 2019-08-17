@@ -208,6 +208,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Added range assumption for the indices of KroneckerDelta. ([#17433](https://github.com/sympy/sympy/pull/17433) by [@Upabjojr](https://github.com/Upabjojr))
+
   * exp and log now expand Product and Sum objects. ([#17412](https://github.com/sympy/sympy/pull/17412) by [@Upabjojr](https://github.com/Upabjojr))
 
   * `beta` can be rewritten as `gamma`. ([#17394](https://github.com/sympy/sympy/pull/17394) by [@oscargus](https://github.com/oscargus))
