@@ -417,6 +417,8 @@ in addition to the automatic listing below.**
   - `continued_fraction_periodic` no longer returns continued fractions with more than negative number ([#16923](https://github.com/sympy/sympy/pull/16923) by [@smichr](https://github.com/smichr))
 
 * parsing
+  * Added a new Parser to parse C source code. ([#16974](https://github.com/sympy/sympy/pull/16974) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101))
+
   * Added a new Parser for parsing Fortran source code ([#17356](https://github.com/sympy/sympy/pull/17356) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101))
 
   * Added SymPyExpression to handle parsed SymPy expressions ([#17356](https://github.com/sympy/sympy/pull/17356) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101))
