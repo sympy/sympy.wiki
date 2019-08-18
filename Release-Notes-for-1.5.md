@@ -677,6 +677,8 @@ in addition to the automatic listing below.**
   * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
 
 * stats
+  * Circular ensembles have been added in `sympy.stats`. ([#17304](https://github.com/sympy/sympy/pull/17304) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Matrices with random expressions have been added in `sympy.stats`. ([#17306](https://github.com/sympy/sympy/pull/17306) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Random matrices have been added to `sympy.stats` ([#17174](https://github.com/sympy/sympy/pull/17174) by [@czgdp1807](https://github.com/czgdp1807))
