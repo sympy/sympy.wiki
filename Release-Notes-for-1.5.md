@@ -740,6 +740,8 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  * Enabled lamda expression in ArrayComprehension ([#17408](https://github.com/sympy/sympy/pull/17408) by [@kangzhiq](https://github.com/kangzhiq))
+
   * FIxed bug of index with slicing ([#17393](https://github.com/sympy/sympy/pull/17393) by [@kangzhiq](https://github.com/kangzhiq))
 
   * Modified __iter__ function and added new class named nditer ([#17308](https://github.com/sympy/sympy/pull/17308) by [@kangzhiq](https://github.com/kangzhiq))
