@@ -691,6 +691,8 @@ in addition to the automatic listing below.**
   * improved `bivariate` to return all lambert solutions ([#16890](https://github.com/sympy/sympy/pull/16890) by [@jmig5776](https://github.com/jmig5776))
 
 * stats
+  - Allow symbolic parameters in `sympy/stats/joint_rv_types` ([#17268](https://github.com/sympy/sympy/pull/17268) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
+
   - Added sample methods for finite RVs under `frv_types.py` ([#17445](https://github.com/sympy/sympy/pull/17445) by [@ritesh99rakesh](https://github.com/ritesh99rakesh))
 
   * Circular ensembles have been added in `sympy.stats`. ([#17304](https://github.com/sympy/sympy/pull/17304) by [@czgdp1807](https://github.com/czgdp1807))
