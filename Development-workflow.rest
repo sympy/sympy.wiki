@@ -703,6 +703,10 @@ The description (also called the OP or Opening Paragraph) is a good place to:
 
 It is best to just fill out the pull request template (the text that is there when you open a pull request). If you fill out all the sections in the template, you will have a good pull request description.
 
+It is not unlikely that your description or title will need to change as the review process begins. The title can be changed after pressing the button to the right of it labelled "Edit" and the contents of the OP can be changed by selecting "Edit" from the dropdown menu that appears when you click on the three dots in the upper right hand corner of the OP text box:
+
+    [[https://user-images.githubusercontent.com/90703/63224266-53ab6d00-c187-11e9-96c5-078b202fe9a6.png]]
+
 See also `github's own guidelines for pull requests <https://github.com/blog/1943-how-to-write-the-perfect-pull-request>`_
 
 
