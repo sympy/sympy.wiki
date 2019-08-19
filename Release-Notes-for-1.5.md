@@ -331,6 +331,10 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - `ZeroMatrix`, `OneMatrix`, `Identity`, `DFT`, `FuncMatrix` will give `ValueError` when invalid  dimensions (non-integers or negative or non-real) are given. ([#17314](https://github.com/sympy/sympy/pull/17314) by [@sylee957](https://github.com/sylee957))
+
+  - `FuncMatrix` will only accept SymPy `Lambda` or a string form of python `lambda` ([#17314](https://github.com/sympy/sympy/pull/17314) by [@sylee957](https://github.com/sylee957))
+
   - Added `Matrix.log` for computing matrix logarithm. ([#17221](https://github.com/sympy/sympy/pull/17221) by [@sylee957](https://github.com/sylee957))
 
   * Fixed a missing import when calculating smith normal form. ([#17436](https://github.com/sympy/sympy/pull/17436) by [@isuruf](https://github.com/isuruf))
