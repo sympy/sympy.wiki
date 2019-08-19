@@ -218,6 +218,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * atanh(tanh(x)), acosh(cosh(x)) and asinh(sinh(x)) are automatically evaluated ([#17429](https://github.com/sympy/sympy/pull/17429) by [@ethankward](https://github.com/ethankward))
+
   * floor and ceiling can be evaluated automatically as positive or negative ([#17313](https://github.com/sympy/sympy/pull/17313) by [@ethankward](https://github.com/ethankward))
 
   * Inequalities with floor and ceiling and integers are automatically simplified ([#17313](https://github.com/sympy/sympy/pull/17313) by [@ethankward](https://github.com/ethankward))
