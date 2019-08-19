@@ -816,6 +816,8 @@ in addition to the automatic listing below.**
   * fixes a bug in generated code with unused array arguments ([#16792](https://github.com/sympy/sympy/pull/16792) by [@spcornelius](https://github.com/spcornelius))
 
 * other
+  * it should now be possible to run tests from any directory ([#17410](https://github.com/sympy/sympy/pull/17410) by [@smichr](https://github.com/smichr) and [@Soniyanayak51](https://github.com/Soniyanayak51))
+
   * Fixed a bug in coverage_doctest ([#16729](https://github.com/sympy/sympy/pull/16729) by [@Bharat123rox](https://github.com/Bharat123rox))
 
   * Python 3.4 support has been removed. See https://github.com/sympy/sympy/wiki/Python-version-support-policy. ([#16492](https://github.com/sympy/sympy/pull/16492) by [@asmeurer](https://github.com/asmeurer))
