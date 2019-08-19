@@ -216,6 +216,10 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * floor and ceiling can be evaluated automatically as positive or negative ([#17313](https://github.com/sympy/sympy/pull/17313) by [@ethankward](https://github.com/ethankward))
+
+  * Inequalities with floor and ceiling and integers are automatically simplified ([#17313](https://github.com/sympy/sympy/pull/17313) by [@ethankward](https://github.com/ethankward))
+
   * Added series expansion for `LambertW`. ([#17390](https://github.com/sympy/sympy/pull/17390) by [@oscargus](https://github.com/oscargus))
 
   * `Piecewise` with identical conditions bug fixed. ([#17432](https://github.com/sympy/sympy/pull/17432) by [@oscargus](https://github.com/oscargus))
