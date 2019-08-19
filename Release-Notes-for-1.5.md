@@ -100,6 +100,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * `is_constant` (correctly) returns `None` for cases where it earlier (incorrectly) returned `True`. ([#17448](https://github.com/sympy/sympy/pull/17448) by [@oscargus](https://github.com/oscargus))
+
   * Fixed issue when doing `xreplace` on an expression with `Range`. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
 
   * improvements to non-commutative matching ([#17223](https://github.com/sympy/sympy/pull/17223) by [@anpandey](https://github.com/anpandey))
