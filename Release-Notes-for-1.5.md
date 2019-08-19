@@ -508,6 +508,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * `str` now gives more copy-paste-friendly code. ([#17295](https://github.com/sympy/sympy/pull/17295) by [@oscargus](https://github.com/oscargus) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Pretty printing of `HadamardPower`. ([#17295](https://github.com/sympy/sympy/pull/17295) by [@oscargus](https://github.com/oscargus) and [@Upabjojr](https://github.com/Upabjojr))
+
   * Printer for ElementwiseApplyFunc now uses circle before parenthesis ([#17416](https://github.com/sympy/sympy/pull/17416) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Add parenthesis before circ in LaTeX printer for Hadamard powers when the precedence of the exponent is lower than the precedence of multiplication. ([#17423](https://github.com/sympy/sympy/pull/17423) by [@Upabjojr](https://github.com/Upabjojr))
