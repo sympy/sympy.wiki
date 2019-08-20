@@ -496,6 +496,8 @@ in addition to the automatic listing below.**
   * fix ReferenceFrame ```_w_diff_dcm``` method ([#16828](https://github.com/sympy/sympy/pull/16828) by [@zhouzq-thu](https://github.com/zhouzq-thu))
 
 * plotting
+  * Plotting of `Piecewise` with `Eq` or `Ne` works. ([#17460](https://github.com/sympy/sympy/pull/17460) by [@oscargus](https://github.com/oscargus))
+
   * Plots with fractional exponents and negative base values works again. ([#17409](https://github.com/sympy/sympy/pull/17409) by [@oscargus](https://github.com/oscargus))
 
   * Fixed `ValueError` raising when using `Plot.show()` with Matplotlib backend. ([#17352](https://github.com/sympy/sympy/pull/17352) by [@oscargus](https://github.com/oscargus))
