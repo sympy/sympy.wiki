@@ -289,6 +289,10 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  - added methods in the polygon class to calculate section modulus, polar second moment of area and first moment of area of a two-dimensional polygon ([#17153](https://github.com/sympy/sympy/pull/17153) by [@ishanaj](https://github.com/ishanaj))
+
+  - added methods in the ellipse class to calculate section modulus and polar second moment of area of a two-dimensional ellipse ([#17153](https://github.com/sympy/sympy/pull/17153) by [@ishanaj](https://github.com/ishanaj))
+
   - Added a method `cut_section()` for the Polygon class which returns a segment of the polygon that lies above the given intersecting line. ([#17001](https://github.com/sympy/sympy/pull/17001) by [@ishanaj](https://github.com/ishanaj))
 
   * Fixed a bug with intersection segment and ray. ([#17159](https://github.com/sympy/sympy/pull/17159) by [@Metloff](https://github.com/Metloff))
