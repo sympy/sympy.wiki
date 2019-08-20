@@ -218,6 +218,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  - remove a bug for `as_leading_term()` for exponential functions. ([#17447](https://github.com/sympy/sympy/pull/17447) by [@maurogaravello](https://github.com/maurogaravello))
+
   * Added Marcum Q-function. ([#17078](https://github.com/sympy/sympy/pull/17078) by [@ethankward](https://github.com/ethankward))
 
   * atanh(tanh(x)), acosh(cosh(x)) and asinh(sinh(x)) are automatically evaluated ([#17429](https://github.com/sympy/sympy/pull/17429) by [@ethankward](https://github.com/ethankward))
