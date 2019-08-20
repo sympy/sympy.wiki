@@ -10,3 +10,12 @@ Blog: link to your blog
 
 Report: link to your final report on the wiki
 
+### Gagandeep Singh (Enhancement of Statistics Module): Francesco Bonazzi, Sidhant Nagpal
+
+Application: https://docs.google.com/document/d/1oIeaROiJyglpbris7X1uZPRE5ZeO0pD1ygCFhBIeATI/edit?usp=sharing
+
+Weekly Meetings: https://gitter.im/sympy/stats
+
+Blog: https://czgdp1807.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Gagandeep-:-Statistics
