@@ -702,6 +702,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * added `_solve_modular` to handle equations of type a - mod(b, c) = 0 where b is expr ([#16976](https://github.com/sympy/sympy/pull/16976) by [@jmig5776](https://github.com/jmig5776))
+
   * the gcd of parameterized ternary solutions is now removed ([#17348](https://github.com/sympy/sympy/pull/17348) by [@smichr](https://github.com/smichr))
 
   - In checkodesol, added recurrence relation of Bessel function to reduce expression contains Bessel function. ([#16707](https://github.com/sympy/sympy/pull/16707) by [@RituRajSingh878](https://github.com/RituRajSingh878))
