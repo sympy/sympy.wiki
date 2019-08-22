@@ -28,7 +28,7 @@ Weekly Meetings: https://github.com/sympy/sympy/wiki/GSoC-2019-Solvers-Progress
 
 Blog: https://jmig5776.github.io
 
-Report: https://jmig5776.github.io//gsoc-final-report
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Jogi-Miglani---Solvers:-Extending-solveset
 
 ### Divyanshu Thakur (Group Theory): Kalevi Suominen
 
