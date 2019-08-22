@@ -489,6 +489,9 @@ in addition to the automatic listing below.**
 * physics.quantum
   * Pow expressions handled in Commutator expansion ([#16423](https://github.com/sympy/sympy/pull/16423) by [@versusvoid](https://github.com/versusvoid))
 
+* physics.secondquant
+  * Fixed bug in `NO.get_subNO`. ([#17475](https://github.com/sympy/sympy/pull/17475) by [@oscargus](https://github.com/oscargus))
+
 * physics.units
   * Updated the values of physical constants (such as Planck's constant) to reflect the current [2018 CODATA values](https://physics.nist.gov/cuu/pdf/wallet_2018.pdf). ([#17273](https://github.com/sympy/sympy/pull/17273) by [@CameronKing](https://github.com/CameronKing))
 
