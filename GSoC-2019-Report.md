@@ -29,3 +29,14 @@ Weekly Meetings: https://github.com/sympy/sympy/wiki/GSoC-2019-Solvers-Progress
 Blog: https://jmig5776.github.io
 
 Report: https://jmig5776.github.io//gsoc-final-report
+
+### Divyanshu Thakur (Group Theory): Kalevi Suominen
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2019-Application-Divyanshu:-Group-Theory
+
+Weekly Meetings: https://gitter.im/sympy/GroupTheory
+
+Blog: https://divyanshu132.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Divyanshu-Thakur:-Group-Theory
+
