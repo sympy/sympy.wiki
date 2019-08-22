@@ -220,8 +220,6 @@ in addition to the automatic listing below.**
 * functions
   * Added missing 'return' keyword in sympy.functions.atan2._eval_evalf ([#17469](https://github.com/sympy/sympy/pull/17469) by [@Geektrovert](https://github.com/Geektrovert))
 
-  * Added test for sympy.functions.atan2._eval_evalf ([#17469](https://github.com/sympy/sympy/pull/17469) by [@Geektrovert](https://github.com/Geektrovert))
-
   * Abs(x) for imaginary x can now rewrite as Piecewise. ([#17439](https://github.com/sympy/sympy/pull/17439) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - remove a bug for `as_leading_term()` for exponential functions. ([#17447](https://github.com/sympy/sympy/pull/17447) by [@maurogaravello](https://github.com/maurogaravello))
