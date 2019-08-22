@@ -85,6 +85,7 @@ New __iter__ for Array module
 Although the sparse array can be efficient in storage, when it comes to vector operations, the default data structure in SymPy(termed as Dictionary of Keys) does not have the best performance. In order to solve the problem, some new formats of storage were introduced in order to provide more possibilities for specific operations: some would be advantageous in incremental construction(such as LIL), while others would be more efficient in vector products(such as CSR).
 
 Related PRs:
+
 [#17160](https://github.com/sympy/sympy/pull/17160)
 Implemented LIL format for sparse array
 
