@@ -218,6 +218,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `Abs` can be rewritten as `conjugate`. ([#17472](https://github.com/sympy/sympy/pull/17472) by [@oscargus](https://github.com/oscargus))
+
   * Added missing 'return' keyword in sympy.functions.atan2._eval_evalf ([#17469](https://github.com/sympy/sympy/pull/17469) by [@Geektrovert](https://github.com/Geektrovert))
 
   * Abs(x) for imaginary x can now rewrite as Piecewise. ([#17439](https://github.com/sympy/sympy/pull/17439) by [@oscarbenjamin](https://github.com/oscarbenjamin))
