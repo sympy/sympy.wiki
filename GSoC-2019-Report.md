@@ -19,3 +19,13 @@ Weekly Meetings: https://gitter.im/sympy/stats
 Blog: https://czgdp1807.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Gagandeep-:-Statistics
+
+### Jogi Miglani (Solvers: Extending solveset): Yathartha Joshi, Amit Kumar, Shekhar Prasad Rajak
+
+Application: https://github.com/jmig5776/GSoC_2019_proposal/blob/master/proposal.pdf
+
+Weekly Meetings: https://github.com/sympy/sympy/wiki/GSoC-2019-Solvers-Progress
+
+Blog: https://jmig5776.github.io
+
+Report: https://jmig5776.github.io//gsoc-final-report
