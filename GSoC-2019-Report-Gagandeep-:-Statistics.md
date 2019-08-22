@@ -10,7 +10,7 @@ I am, Gagandeep Singh, a third year Bachelor of Technology student at Indian Ins
 The project plan was focused on the following areas of statistics that were required to be added to `sympy.stats`.
 
 1. **Community Bonding** - I was supposed to add, Dirichlet Distribution, Multivariate Ewens Distribution, Multinomial Distribution, Negative multinomial distribution, and Generalized multivariate log-gamma distribution to `sympy.stats.joint_rv_types`.
-2. **Phase 1** - I was supposed to work on stochastic processes, primraly on Markov chains, including it's API design, algorithm and implementation.
+2. **Phase 1** - I was supposed to work on stochastic processes, primarily on Markov chains, including it's API design, algorithm and implementation.
 3. **Phase 2** - I was expected to work on random matrices, including Gaussian ensembles and matrices with random expressions as their elements.
 4. **Phase 3** - I planned to work on assumptions of dependence, improving result generation by `sympy.stats` and improving other modules so that `sympy.stats` can function properly.
 
@@ -34,7 +34,7 @@ This section describes the actual work done during the coding period in terms of
 
 - [#16897](https://github.com/sympy/sympy/pull/16897) : This was related to `sympy.core` and it helped in removing disparity in the results of special function `gamma`.
 
-- [#16908](https://github.com/sympy/sympy/pull/16908) : This PR improved `sympy.stats.frv` by allowing conditions with foriegn symbols.
+- [#16908](https://github.com/sympy/sympy/pull/16908) : This PR improved `sympy.stats.frv` by allowing conditions with foreign symbols.
 
 - [#16913](https://github.com/sympy/sympy/pull/16913) : This removed the unreachable code from `sympy.stats.frv`.
 
@@ -44,7 +44,7 @@ This section describes the actual work done during the coding period in terms of
 
 - [#16981](https://github.com/sympy/sympy/pull/16981) : This PR added the architecture of stochastic processes. It also added discrete Markov chain to `sympy.stats`.
 
-- [#17030](https://github.com/sympy/sympy/pull/17030) : Some features like, `joint_dsitribution` were added to stochastic processes in this PR.
+- [#17030](https://github.com/sympy/sympy/pull/17030) : Some features like, `joint_distribution` were added to stochastic processes in this PR.
 
 - [#17046](https://github.com/sympy/sympy/pull/17046) : Some common properties of discrete Markov chains, like fundamental matrix, fixed row vector were added.
 
@@ -74,7 +74,7 @@ This section contains some of my PRs related to miscellanous issues like, workfl
 
 - [#16899](https://github.com/sympy/sympy/pull/16899) : This was a workflow related to PR to ignore the `.vscode` folder.
 
-- [#17003](https://github.com/sympy/sympy/pull/17003) : This PR ignored the `__pycahce__` folder by adding it `.gitignore` file.
+- [#17003](https://github.com/sympy/sympy/pull/17003) : This PR ignored the `__pycache__` folder by adding it `.gitignore` file.
 
 ### Future Work
 
