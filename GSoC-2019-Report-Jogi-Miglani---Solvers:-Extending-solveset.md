@@ -31,7 +31,7 @@ Here is all the brief description about the PRs merged:
 In this PR a new solver `_solve_modular` was made for solving modular equations.
 
 ### What type of equations to be considered and what domain?
-```
+```python
 A - Mod(B, C) = 0
 
     A -> This can or cannot be a function specifically(Linear, nth degree single
@@ -47,14 +47,14 @@ mentioned type equation should return True.
 
 ### Working of `_solve_modular`
 In the starting of it there is a check if domain is a subset of Integers.
-```
+```python
 domain.is_subset(S.Integers)
 ```
 Only domain of integers and it subset are being considered while solving
 these equations.
 Now after this it separates out a modterm and the rest term on either
 sides by this code.
-```
+```python
 modterm = list(f.atoms(Mod))[0]
 rhs = -(S.One)*(f.subs(modterm, S.Zero))
 if f.as_coefficients_dict()[modterm].is_negative:
@@ -64,7 +64,7 @@ if f.as_coefficients_dict()[modterm].is_negative:
 ```
 Now the equation is being inverted with the helper routine `_invert_modular`
 like this.
-```
+```python
 n = Dummy('n', integer=True)
 f_x, g_n = _invert_modular(modterm, rhs, n, symbol)
 ```
@@ -73,13 +73,13 @@ recursive calls to itself so if define the n there then it was going to have
 many instances which of no use. Thats y I am defining it in `_solve_modular`.
 
 Now after the equation is inverted now solution finding takes place.
-```
+```python
 if f_x is modterm and g_n is rhs:
         return unsolved_result
 ```
 First of all if `_invert_modular` fails to invert then a ConditionSet is being
 returned.
-```
+```python
     if f_x is symbol:
         if domain is not S.Integers:
             return domain.intersect(g_n)
@@ -89,7 +89,7 @@ And if `_invert_modular` is fully able to invert the equation then only domain
 intersection needs to takes place. `_invert_modular` inverts the equation
 considering S.Integers as its default domain.
 
-```
+```python
     if isinstance(g_n, ImageSet):
         lamda_expr = g_n.lamda.expr
         lamda_vars = g_n.lamda.variables
@@ -112,14 +112,14 @@ This function helps to convert the equation `A - Mod(B, C) = 0` to a
 form (f_x, g_n).
 First of all it checks the possible instances of invertible cases if not then
 it returns the equation as it is.
-```
+```python
 a, m = modterm.args
 if not isinstance(a, (Dummy, Symbol, Add, Mul, Pow)):
         return modterm, rhs
 ```
 Now here is the check for complex arguments and returns the equation as it is
 if somewhere it finds I.
-```
+```python
 if rhs.is_real is False or any(term.is_real is False \
             for term in list(_term_factors(a))):
         # Check for complex arguments
@@ -129,13 +129,13 @@ Now after this we check of emptyset as a solution by checking range of both
 sides of equation.
 As modterm can have values between [0, m - 1] and if rhs is out of this range
 then emptySet is being returned.
-```
+```python
 if (abs(rhs) - abs(m)).is_positive or (abs(rhs) - abs(m)) is S.Zero:
         # if rhs has value greater than value of m.
         return symbol, EmptySet()
 ```
 Now the equation haveing these types are being returned as the following
-```
+```python
 if a is symbol:
         return symbol, ImageSet(Lambda(n, m*n + rhs), S.Integers)
 
@@ -152,7 +152,7 @@ if a is symbol:
             return _invert_modular(Mod(h, m), (rhs*invert(g, m)) % m, n, symbol)
 ```
 The more peculiar case is of `a.is_Pow` which is handled as following.
-```
+```python
 if a.is_Pow:
         # base**expo = a
         base, expo = a.args
@@ -204,13 +204,13 @@ bug for not returning all solutions of lambert.
 
 ## Explaining the function `_solve_lambert` (main function to solve lambert equations)
 
-```
+```python
 Input - f, symbol, gens
 OutPut - Solution of f = 0 if its lambert type expression else NotImplementedError
 ```
 This function separates out cases as below based on the main function present in
 the main equation.
-```
+```python
 For the first ones:
 1a1) B**B = R != 0 (when 0, there is only a solution if the base is 0,
                    but if it is, the exp is 0 and 0**0=1
@@ -228,7 +228,7 @@ For the first ones:
 ```
 If the equation are of type 1a1, 1a2 and 1b then the mainlog of the equation is
 taken into concern as the deciding factor lies in the main logarithmic term of equation.
-```
+```python
 For the next two,
    collect on main exp
    2a) (b*B + c)*exp(d*B + g) = R
@@ -243,7 +243,7 @@ For the next two,
 ```
 If the equation are of type 2a and 2b then the mainexp of the equation is
 taken into concern as the deciding factor lies in the main exponential term of equation.
-```
+```python
 3) d*p**(a*B + b) + c*B = R
    collect on main pow
    log(R - c*B) - a*B*log(p) = log(d) + b*log(p)
@@ -252,7 +252,7 @@ If the equation are of type 3 then the mainpow of the equation is
 taken into concern as the deciding factor lies in the main power term of equation.
 
 Eventually from all of the three cases the equation is meant to be converted to this form:-
-```
+```python
 f(x, a..f) = a*log(b*X + c) + d*X - f = 0 which has the
 solution,  X = -c/b + (a/d)*W(d/(a*b)*exp(c*d/a/b)*exp(f/a)).
 ```
@@ -294,7 +294,7 @@ all the equations generated from them.(with the help of `_solve_even_degree_expr
 
 How I preprocess the equation?
 So what I do is I replace all the even powers of x present with even powers of t(dummy variable).
-```
+```python
 Code for targeted replacement
 lhs = lhs.replace(
             lambda i:  # find symbol**even
@@ -327,7 +327,7 @@ Earlier the function_lambert has the working like :-
 
 1. Find all the values of a, b, c, d, e in the required loagrithmic equation
 2. Then it defines a solution of the form
-```
+```python
 -c/b + (a/d)*l where l = LambertW(d/(a*b)*exp(c*d/a/b)*exp(-f/a), k)
 ```
 and then it included that solution.
@@ -335,19 +335,19 @@ I agree everything seems flawless here. but try to see the step where we are def
 
 Let us suppose a hypothetical algorithm just like algorithm used in `_lambert`
 in which equation to be solved is
-```
+```python
 x**3 - 1 = 0
 ```
 and in which we define solution of the form
-```
+```python
 x = exp(I*2*pi/n) where n is the power of x in equation
 ```
 so the algorithm will give solution
-```
+```python
 x = exp(I*2*pi/3) # but expected was [1, exp(I*2*pi/3), exp(-I*2*pi/3)]
 ```
 which can be found by finding all solutions of
-```
+```python
 x**n - exp(2*I*pi) = 0
 ```
 by a different correct algorithm. Thats y it was wrong.
@@ -358,7 +358,7 @@ possiblity of having more than one roots is in exp(), because if the algorithm
 would have been like `x = a`, where a is some real constant then there is not
 any possiblity of further roots rather than solution like `x = a**(1/n)`.
 And its been done in code like this:
-```
+```python
 code
 num, den = ((c*d-b*f)/a/b).as_numer_denom()
 p, den = den.as_coeff_Mul()
