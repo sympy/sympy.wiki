@@ -20,6 +20,7 @@
 |7| Completed and merged Lambert Solver|[Week 7](https://jmig5776.github.io//gsoc-week-7) | [# 16890](https://github.com/sympy/sympy/pull/16890), [# 16976](https://github.com/sympy/sympy/pull/16976)
 |8| Work on _solve_modular|[Week 8](https://jmig5776.github.io//gsoc-week-8) | [# 16976](https://github.com/sympy/sympy/pull/16976)
 |9| Work on both _solve_modular and ImageSet Union|[Week 9](https://jmig5776.github.io//gsoc-week-9) | [# 16976](https://github.com/sympy/sympy/pull/16976)
+|10| Work on both _solve_modular and ImageSet Union|[Week 10](https://jmig5776.github.io//gsoc-week-10) | [# 16976](https://github.com/sympy/sympy/pull/16976), [# 17079](https://github.com/sympy/sympy/pull/17079)
 
 ## Meeting Schedule
 
@@ -429,3 +430,31 @@ not really sure if it would get merged before final evaluation.
 
 #### Pull Requests to review (if any): 
 - [# 16976](https://github.com/sympy/sympy/pull/16976)
+
+### Meeting #11 (Week 10)
+* Date: Sunday 4th August, 2019
+* Time: 1:00 - 2:00 PM (IST)
+* Attendees: Jogi Miglani, Yathartha Joshi
+
+#### Minutes of Meeting:
+- Discussing previous week's progress
+
+1. Progress of `_solve_modular`:- In PR [#16976](https://github.com/sympy/sympy/pull/16976)
+After discussing with Yathartha, I decided to change the basic model of the `_solve_modular `
+such that I should be able to target equations more efficiently and also the rest
+of the types of equation should return ConditionSet. Cases like `Mod(a**x, m) - rhs = 0`
+are special type and will be handled differently with the helper functions of ntheory module.
+
+2. Progress of ImageSet Union:- In PR [#17079](https://github.com/sympy/sympy/pull/17079)
+This PR is currently been left for review.
+
+- Next week goals
+
+* Work upon `_solve_modular`
+- In the following week I will be changing the domain of solving equations to
+Integers only.
+
+#### Pull Requests to review (if any): 
+- [# 16976](https://github.com/sympy/sympy/pull/16976)
+- [# 17079](https://github.com/sympy/sympy/pull/17079)
+
