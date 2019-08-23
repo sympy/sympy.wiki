@@ -19,7 +19,7 @@ My name is [Divyanshu Thakur](https://github.com/divyanshu132) and I have comple
 6. [Extended Polycyclic Group docstrings ](https://github.com/sympy/sympy/pull/17476): Other additional missing sections were introduced in the docstrings of ``pc_groups.py`` like ``Parameters``, ``Returns`` and ``See Also``.
 
 ## Future Work
-A lot of things have been covered during the GSoC period, things that remain will be continued by me post GSoC and I hope this report will be useful for whosoever wishes to contribute to the ``Group Theory`` module in future.
+A lot of things have been covered during the GSoC period, things that remain will be continued by me post GSoC and I hope this report will be useful for anyone wishes to contribute to the ``Group Theory`` module in future.
 Following is a list that comprises of all the ideas which can extend my GSoC project.
 
  - Extending the functionalities of polycyclic groups, Implementing Canonical polycyclic sequence to check if two polycylic subgroups are equal.
