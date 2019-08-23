@@ -717,6 +717,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * `equals` is used less often making solution process faster in some cases ([#17477](https://github.com/sympy/sympy/pull/17477) by [@smichr](https://github.com/smichr))
+
   * added `_solve_modular` to handle equations of type a - mod(b, c) = 0 where b is expr ([#16976](https://github.com/sympy/sympy/pull/16976) by [@jmig5776](https://github.com/jmig5776))
 
   * the gcd of parameterized ternary solutions is now removed ([#17348](https://github.com/sympy/sympy/pull/17348) by [@smichr](https://github.com/smichr))
