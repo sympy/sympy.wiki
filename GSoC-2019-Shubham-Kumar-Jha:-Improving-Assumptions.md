@@ -35,7 +35,7 @@ During the project, I tried to work on them and improve the overall performance.
   | test_satask       | 1.06 s  | 36.26 s        |
   | assumptions\tests | 7.61 s  | 127.21         |
 
-* **[Unmerged] [#17379: Reduce the need for costly rcall() on SymPy expression ](https://github.com/sympy/sympy/pull/17379)**
+* **[Merged] [#17379: Reduce the need for costly rcall() on SymPy expression ](https://github.com/sympy/sympy/pull/17379)**
 
   This PR addresses [3]. Again the in-between construction of SymPy objects was reduced. *sathandlers* were rewritten to use the constructs from [#17144](https://github.com/sympy/sympy/pull/17144). This adds subtle performance gain to querying.
 
