@@ -22,6 +22,7 @@
 |9| Work on both _solve_modular and ImageSet Union|[Week 9](https://jmig5776.github.io//gsoc-week-9) | [# 16976](https://github.com/sympy/sympy/pull/16976)
 |10| Work on both _solve_modular and ImageSet Union|[Week 10](https://jmig5776.github.io//gsoc-week-10) | [# 16976](https://github.com/sympy/sympy/pull/16976), [# 17079](https://github.com/sympy/sympy/pull/17079)
 |11| Completed _solve_modular and work on ImageSet Union|[Week 11](https://jmig5776.github.io//gsoc-week-11) | [# 16976](https://github.com/sympy/sympy/pull/16976), [# 17079](https://github.com/sympy/sympy/pull/17079)
+|12| Final report of GSoC 2019|[Week 12](https://jmig5776.github.io//gsoc-final-report) | [final report link](https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Jogi-Miglani---Solvers:-Extending-solveset)
 
 ## Meeting Schedule
 
@@ -636,3 +637,8 @@ a**x - For this `totient` is being used in the picture whose meaning can be
 #### Pull Requests to review (if any): 
 - [# 16976](https://github.com/sympy/sympy/pull/16976)
 - [# 17079](https://github.com/sympy/sympy/pull/17079)
+
+### Meeting #12 (Week 12)
+
+Final report of GSoC 2019 of Solvers: Extending solveset is [here](https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Jogi-Miglani---Solvers:-Extending-solveset).
+
