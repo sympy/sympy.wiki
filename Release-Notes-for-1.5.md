@@ -218,6 +218,10 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `atan2(0, x)` is now correct even if `x` is complex. ([#17278](https://github.com/sympy/sympy/pull/17278) by [@oscargus](https://github.com/oscargus))
+
+  * `Piecewise` conditions with `re` or `im` are no longer broken. ([#17278](https://github.com/sympy/sympy/pull/17278) by [@oscargus](https://github.com/oscargus))
+
   * `Abs` can be rewritten as `conjugate`. ([#17472](https://github.com/sympy/sympy/pull/17472) by [@oscargus](https://github.com/oscargus))
 
   * Added missing 'return' keyword in sympy.functions.atan2._eval_evalf ([#17469](https://github.com/sympy/sympy/pull/17469) by [@Geektrovert](https://github.com/Geektrovert))
