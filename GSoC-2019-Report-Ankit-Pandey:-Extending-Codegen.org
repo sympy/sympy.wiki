@@ -1,6 +1,3 @@
-#+TITLE: GSoC Final Report: Ankit Pandey
-#+AUTHOR: Ankit Pandey
-
 ** About Me
 
 My name is Ankit, and I'm an undergraduate student at Grinnell College in
