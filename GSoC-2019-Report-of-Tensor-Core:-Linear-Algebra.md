@@ -1,4 +1,4 @@
-This page is served as a summary of the work that has done and still needs to be done regarding the project of Tensor core: Linear Algebra at the end of the GSoC 2019 program. 
+This page is served as a summary of the work that has been done and still needs to be done regarding the project of Tensor Core: Linear Algebra at the end of the GSoC 2019 program. 
 # About me
 I am Zhiqi KANG, a 4th-year undergraduate from Université de Technologie de Compiègne, France. My preferred programming language is Python and Java.
 # Project plan
@@ -14,7 +14,7 @@ The major goal of this project is to improve the newly implemented module `Array
   2. implement integration over arrays
   3. Extra work if the time permits
 
-Some work has not yet been completed, especially for the phase 3 due to a lack of time after some extra implementation and encoutered difficulties. I will continously contribute to the `Array` module to accomplish these tasks.
+Some work has not yet been completed, especially for the phase 3 due to a lack of time after some extra implementation and encountered difficulties. I will continously contribute to the `Array` module to accomplish these tasks.
 
 # Pull request
 ## Merged
@@ -35,7 +35,7 @@ Added functions to ArrayComprehension
   
 ### Replacing dense array by sparse array
 
-In many cases in SymPy, a sparse array is cast to a dense array, which will lead to a extra storage cost and a loss of efficiency. The sparse array is a special type of array whose elements are mostly(generally more than 50%) zeros. As a result, storing only the non-zero value would provide an advantage in economising the space. A good efficiency can also be found in  some operations since the algorithm was optimized.
+In many cases in SymPy, a sparse array is cast to a dense array, which will lead to a extra storage cost and a loss of efficiency. The sparse array is a special type of array whose elements are mostly(generally more than 50%) zeros. As a result, storing only the non-zero value would provide an advantage in economising the space. A good efficiency can also be found in some operations since the algorithm was optimized.
 
 Related PRs:
 
@@ -56,7 +56,7 @@ Added cases in permutedims for sparse arrays
 
 ### Implementation of a NumPy-like behavior
 
-Since `Array` module is newly developed, it can accept modification to follow the example of standrd library such as NumPy, Julia, etc. A more standardized syntax and behavior can bring out a good consistancy with other libraries and a improved effeciency while operating. In this task what was mostly considered is a NumPy-like behavior in getting items from an array.
+Since `Array` module is newly developed, it can accept modification to follow the example of standrd library such as NumPy. A more standardized syntax and behavior can bring out a good consistancy with other libraries and a improved effeciency while operating. In this task what was mostly considered is a NumPy-like behavior in getting items from an array.
 
 Related PRs:
 
@@ -69,7 +69,7 @@ Fixed bug of __getitem__ for single item array
 [#17393](https://github.com/sympy/sympy/pull/17393)
 Fixed bug of index with slicing in Array
 
-### Implementation of a lazy-evaluation operator
+### Implementation of a lazy-evaluation operators
 A lazy-evaluation allows the value to be calculated and returned only if needed, which can save a great deal of storage compared with a eager-evaluation where all operations are executed at once and stored in the cache waiting to be used. Since the operations often involve high dimension `Array`, it is pratical to implement lazy operator in this module. Typically, a new class `Flatten` was created to flatten the array in a lazy-evalution way.
 
 Related PRs:
@@ -94,4 +94,4 @@ Implemented LIL format for sparse array
 * Implementation of integration over arrays
 
 # Conclusion
-Participating in this program allows me to learn a lot of things, from how to contribute to a Open-source community to how to ameliorate the algorithm to improve the efficiency of code. I would like to thank my mentors Francesco and Sartaj who has been patient and helpful during the entire project. I would like to thank the SymPy community and all the members who have offered me help, it is a great pleasure to join such a excellent community.There is still a lot for me to learn and to practice. To sum up, I will keep contributing to SymPy in the future and always remember the precious experience that I have accumulated during the summer.
+Participating in this program allows me to learn a lot of things, from how to contribute to a open source community to how to ameliorate the algorithm to improve the efficiency of code. I would like to thank my mentors Francesco and Sartaj who have been patient and helpful during the entire project. I would like to thank the SymPy community and all the members who have offered me help, it is a great pleasure to join such a excellent community.There is still a lot for me to learn and to practice. To sum up, I will keep contributing to SymPy in the future and always remember the precious experience that I have accumulated during the summer.
