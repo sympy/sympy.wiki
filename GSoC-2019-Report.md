@@ -40,7 +40,7 @@ Blog: https://divyanshu132.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Divyanshu-Thakur:-Group-Theory
 
-### Shubham Kumar Jha (Improving Assumptions ): Aaron Meurer, Kalevi Suominen
+### Shubham Kumar Jha (Improving Assumptions): Aaron Meurer, Kalevi Suominen
 
 Application: https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Shubham-Kumar-Jha-:-Improving-Assumptions#references
 
@@ -49,3 +49,14 @@ Weekly Meetings: https://gitter.im/sympy/Assumptions
 Blog: https://shubhamkjha.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Shubham-Kumar-Jha:-Improving-Assumptions
+
+
+### Ankit Pandey (Extending Codegen): Ondřej Čertík, Aaron Meurer
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2019-Application-Ankit-Pandey:-Extending-Codegen
+
+Weekly Meetings: https://lfortran.zulipchat.com/#narrow/stream/198616-GSoC-2019.20Ankit
+
+Blog: https://anpandey.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Ankit-Pandey:-Extending-Codegen
