@@ -71,3 +71,13 @@ Weekly Meetings: https://lfortran.zulipchat.com/#narrow/stream/198520-GSoC-2019.
 Blog: https://sc0rpi0n101.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Nikhil-Maan:-Creating-a-C-and-Fortran-parser-for-SymPy
+
+### Zhiqi KANG (Tensor Core: Linear Algebra): Francesco Bonazzi, Sartaj Singh
+
+Application: https://docs.google.com/document/d/1w_-hWrrT89Dr70Xo1TPkQdU80UIVku0Y9cNHADgdfJg/edit#heading=h.7dl1462zb0v0
+
+Weekly Meetings: https://gitter.im/sympy-gsoc2019-tensor-core/community
+
+Blog: https://kangzhiq.com
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-of-Tensor-Core:-Linear-Algebra
