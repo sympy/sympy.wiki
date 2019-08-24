@@ -60,3 +60,14 @@ Weekly Meetings: https://lfortran.zulipchat.com/#narrow/stream/198616-GSoC-2019.
 Blog: https://anpandey.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Ankit-Pandey:-Extending-Codegen
+
+
+### Nikhil Maan (Creating a C and Fortran Parser): Ondřej Čertík, Aaron Meurer
+
+Application: https://docs.google.com/document/d/1BBtkgzomB50k3pcVQzp-YS0ZP0Wme_YorYdaKsR1MlY/edit?usp=sharing
+
+Weekly Meetings: https://lfortran.zulipchat.com/#narrow/stream/198520-GSoC-2019.20Nikhil
+
+Blog: https://sc0rpi0n101.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Nikhil-Maan:-Creating-a-C-and-Fortran-parser-for-SymPy
