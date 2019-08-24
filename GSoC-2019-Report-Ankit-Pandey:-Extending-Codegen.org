@@ -1,3 +1,6 @@
+# -*- mode: org; -*-
+#+AUTHOR: Ankit Pandey
+
 ** About Me
 
 My name is Ankit, and I'm an undergraduate student at Grinnell College in
@@ -17,19 +20,19 @@ there were some major differences in the plan and actual implementation.
 Here's a selection of some of the pull requests within the SymPy project that
 I filed over the summer:
 
-- *[[https://github.com/sympy/sympy/pull/16931][#16931]]* /LFortran code printing/
+- *(Open) [[https://github.com/sympy/sympy/pull/16931][#16931]]* /LFortran code printing/
   + A code generator that utilizes the LFortran interpreter
-- *[[https://github.com/sympy/sympy/pull/17022][#17022]]* /NumPy print support for identity/
+- *(Merged) [[https://github.com/sympy/sympy/pull/17022][#17022]]* /NumPy print support for identity/
   + A minor extension to the NumPy printer
-- *[[https://github.com/sympy/sympy/pull/17041][#17041]]* /Add optimization of numpy code involving matrix inverses/
+- *(Merged) [[https://github.com/sympy/sympy/pull/17041][#17041]]* /Add optimization of numpy code involving matrix inverses/
   + Introduces a =matrix_nodes= module that allows the optional rewriting of
     select matrix multiplications to an equivalent matrix solving operation
-- *[[https://github.com/sympy/sympy/pull/17223][#17223]]* /Rewrite of non-commutative multiplication matching/
+- *(Merged) [[https://github.com/sympy/sympy/pull/17223][#17223]]* /Rewrite of non-commutative multiplication matching/
   + A complete rewrite of non-commutative matching in SymPy's core
-- *[[https://github.com/sympy/sympy/pull/17299][#17299]]* /Convert matrix expressions to Indexed/
+- *(Open) [[https://github.com/sympy/sympy/pull/17299][#17299]]* /Convert matrix expressions to Indexed/
   + Adds functionality to convert a matrix expression to a contraction
     represented by an =Indexed= object
-- *[[https://github.com/sympy/sympy/pull/17365][#17365]]* /Add matrix wildcards/
+- *(Open) [[https://github.com/sympy/sympy/pull/17365][#17365]]* /Add matrix wildcards/
   + A wildcard capable of matching any matrix sub-expression
 
 Additionally, I made a number of (very minor) contributions to the LFortran
