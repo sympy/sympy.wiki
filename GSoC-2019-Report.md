@@ -48,7 +48,7 @@ Weekly Meetings: https://gitter.im/sympy/Assumptions
 
 Blog: https://shubhamkjha.github.io/
 
-Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Shubham-Kumar-Jha:-Improving-Assumptions
+Report:https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Shubham-Kumar-Jha:-Improving-Assumptions
 
 
 ### Ankit Pandey (Extending Codegen): Ondřej Čertík, Aaron Meurer
