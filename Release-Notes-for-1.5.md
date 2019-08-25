@@ -62,6 +62,8 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  * Extended polycyclic group docstrings ([#17476](https://github.com/sympy/sympy/pull/17476) by [@divyanshu132](https://github.com/divyanshu132))
+
   * added documentation for polycyclic groups ([#17399](https://github.com/sympy/sympy/pull/17399) by [@divyanshu132](https://github.com/divyanshu132))
 
   * added methods to compute induced-pcgs and exp vector for pc subgroup ([#17317](https://github.com/sympy/sympy/pull/17317) by [@divyanshu132](https://github.com/divyanshu132))
