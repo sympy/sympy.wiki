@@ -725,6 +725,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  - added a method to dsolve for removing the redundant solution ([#17419](https://github.com/sympy/sympy/pull/17419) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   * Fixes nonlinsolve bug which raised an AttributeError ([#17494](https://github.com/sympy/sympy/pull/17494) by [@sachin-4099](https://github.com/sachin-4099))
 
   * `equals` is used less often making solution process faster in some cases ([#17477](https://github.com/sympy/sympy/pull/17477) by [@smichr](https://github.com/smichr))
