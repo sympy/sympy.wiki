@@ -12,7 +12,7 @@ SymPy currently has two systems for assumptions handling. The former (**Old Assu
 
 The aim of this project was to improve the speed of **New Assumptions** and make it more powerful. Also, this project attempts to synchronize both the systems, so that developments in the new system can be used in the codebase.
 
-A more detailed idea of the project can be found in [my proposal](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Shubham-Kumar-Jha-:-Improving-Assumptions#references).
+A more detailed idea of the project can be found in [my proposal](https://github.com/sympy/sympy/wiki/GSoC-2019-Proposal-Shubham-Kumar-Jha-:-Improving-Assumptions).
 
 ### Work Done
 
