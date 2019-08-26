@@ -677,6 +677,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * Added `is_empty` which returns `True`, `False` or `None` and deprecated `is_EmptySet`. ([#17491](https://github.com/sympy/sympy/pull/17491) by [@gschintgen](https://github.com/gschintgen))
+
   * `as_relational` has been added to `Range`. ([#17145](https://github.com/sympy/sympy/pull/17145) by [@czgdp1807](https://github.com/czgdp1807))
 
   - Naturals0.intersect(Range) is handled correctly now ([#16995](https://github.com/sympy/sympy/pull/16995) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
