@@ -18,13 +18,13 @@ A more detailed idea of the project can be found in [my proposal](https://github
 
 This project has brought great improvements in the performance of **New Assumptions**. Now querying has become very fast ( ~ 20X ).
 
-Since the  problem has been in SymPy's pipeline for long time, there has been many attempts at it. In the initial phase, I tried to review all such works and benchmark them. The code related to the new system was also profiled. The results of profiling suggested the following:
+Since the problem has been in SymPy's pipeline for a long time, there have been many attempts at it. In the initial phase, I tried to review all such works and benchmark them. The code related to the new system was also profiled. The results of the profiling suggested the following:
 
 * [1]  The new system was built on top of SymPy core. Hence a great amount of time was spent in creating SymPy objects. Some of the constructors also sorted arguments, which was a huge performance bottleneck. 
-* [2]  The evaluation of CNF of expressions ( required for solving ) was itself very time consuming.
+* [2]  The evaluation of CNF of expressions ( required for solving ) was itself very time-consuming.
 * [3]  A great amount of time was also spent in *rcall()* during the evaluation of *sathandlers*.
 
-During the project, I tried to work on them and improve the overall performance. The following are the PRs made for these:
+During the project, I tried to work on them and improve the overall performance of querying. The following are the PRs made for these:
 
 * **[Merged]** [**#17144 : Improvement in satask**](https://github.com/sympy/sympy/pull/17144) 
 
