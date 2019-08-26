@@ -545,6 +545,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Setting `allow_unknown_functions=True` will not attempt to print in the unsupported form if the rewriting scheme exists. ([#17501](https://github.com/sympy/sympy/pull/17501) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `pycode(beta(x, y), allow_unknown_functions=True)` printing unsupported function in python `math` module even if the rewriting scheme exists. ([#17501](https://github.com/sympy/sympy/pull/17501) by [@sylee957](https://github.com/sylee957))
+
   * `str` now gives more copy-paste-friendly code. ([#17295](https://github.com/sympy/sympy/pull/17295) by [@oscargus](https://github.com/oscargus) and [@Upabjojr](https://github.com/Upabjojr))
 
   * Pretty printing of `HadamardPower`. ([#17295](https://github.com/sympy/sympy/pull/17295) by [@oscargus](https://github.com/oscargus) and [@Upabjojr](https://github.com/Upabjojr))
@@ -854,6 +858,8 @@ in addition to the automatic listing below.**
   * Make the 'indices' parameter in .replace_with_arrays optional. ([#16493](https://github.com/sympy/sympy/pull/16493) by [@kangzhiq](https://github.com/kangzhiq))
 
 * utilities
+  - Fixed `beta` function error in `lambdify` with the option `module='math'` ([#17501](https://github.com/sympy/sympy/pull/17501) by [@sylee957](https://github.com/sylee957))
+
   * Fixed a bug that would crash lambdify if expression contained E with no power. ([#17315](https://github.com/sympy/sympy/pull/17315) by [@johanbluecreek](https://github.com/johanbluecreek))
 
   -  Using stirling method in multiset_partitions method docstring instead of old S2 manually defined method ([#17191](https://github.com/sympy/sympy/pull/17191) by [@Abhi58](https://github.com/Abhi58))
