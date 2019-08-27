@@ -28,6 +28,8 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+* Deprecate `is_EmptySet` in favor of `is_empty` [#16946](https://github.com/sympy/sympy/issues/16946).
+
 ## Changes
 
 * assumptions
