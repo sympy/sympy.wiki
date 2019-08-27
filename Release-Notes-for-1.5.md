@@ -258,7 +258,7 @@ in addition to the automatic listing below.**
 
   * Abs will now separate numeric numerator or denominator in a fraction so Abs(2/x) -> 2/Abs(x) ([#17307](https://github.com/sympy/sympy/pull/17307) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
-  * Added automatic evaluation for `log(exp()`. ([#17301](https://github.com/sympy/sympy/pull/17301) by [@gschintgen](https://github.com/gschintgen))
+  * Added automatic evaluation for `log(exp())`. ([#17301](https://github.com/sympy/sympy/pull/17301) by [@gschintgen](https://github.com/gschintgen))
 
   * log() now recognizes algebraic values having a complex argument of `I*n*pi/3`, `I*n*pi/4`, `I*n*pi/5`,  `I*n*pi/6`, `I*n*pi/8`, `I*n*pi/10` or `I*n*pi/12` ([#17201](https://github.com/sympy/sympy/pull/17201) by [@gschintgen](https://github.com/gschintgen) and [@smichr](https://github.com/smichr))
 
