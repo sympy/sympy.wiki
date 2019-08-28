@@ -875,6 +875,10 @@ in addition to the automatic listing below.**
   * fixes a bug in generated code with unused array arguments ([#16792](https://github.com/sympy/sympy/pull/16792) by [@spcornelius](https://github.com/spcornelius))
 
 * other
+  - Edited all the header names of the doc file to match the name of submodule. ([#17499](https://github.com/sympy/sympy/pull/17499) by [@harsh9200](https://github.com/harsh9200))
+
+  - Sorted the Index in alphabetical order. ([#17499](https://github.com/sympy/sympy/pull/17499) by [@harsh9200](https://github.com/harsh9200))
+
   * it should now be possible to run tests from any directory ([#17410](https://github.com/sympy/sympy/pull/17410) by [@smichr](https://github.com/smichr) and [@Soniyanayak51](https://github.com/Soniyanayak51))
 
   * Fixed a bug in coverage_doctest ([#16729](https://github.com/sympy/sympy/pull/16729) by [@Bharat123rox](https://github.com/Bharat123rox))
