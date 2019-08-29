@@ -354,6 +354,8 @@ in addition to the automatic listing below.**
   * The LaTeX output can be scaled by using `scale` in `init_printing`. ([#17277](https://github.com/sympy/sympy/pull/17277) by [@oscargus](https://github.com/oscargus))
 
 * logic
+  * And/Or will supress errors if evaluation of other args during subs gives False/True ([#17534](https://github.com/sympy/sympy/pull/17534) by [@smichr](https://github.com/smichr))
+
   * Added pycosat as an optional dependency to improve performance while solving SAT problems. ([#17440](https://github.com/sympy/sympy/pull/17440) by [@certik](https://github.com/certik), [@debugger22](https://github.com/debugger22), and [@ShubhamKJha](https://github.com/ShubhamKJha))
 
   * Fixed bug in simplification. ([#17444](https://github.com/sympy/sympy/pull/17444) by [@oscargus](https://github.com/oscargus))
