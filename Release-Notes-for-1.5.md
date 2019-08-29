@@ -681,6 +681,14 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * Range accepts symbolic arguments ([#17512](https://github.com/sympy/sympy/pull/17512) by [@smichr](https://github.com/smichr))
+
+  * an infinite step is allowed for Range ([#17512](https://github.com/sympy/sympy/pull/17512) by [@smichr](https://github.com/smichr))
+
+  * all integers can be represented with `Range(-oo, oo)`; for this Range, the step must be 1 ([#17512](https://github.com/sympy/sympy/pull/17512) by [@smichr](https://github.com/smichr))
+
+  * `Range(range(3))` should now be written `sympify(range(3))` ([#17512](https://github.com/sympy/sympy/pull/17512) by [@smichr](https://github.com/smichr))
+
   * Intervals starting with oo or ending with -oo return an empty set ([#17490](https://github.com/sympy/sympy/pull/17490) by [@smichr](https://github.com/smichr) and [@Soniyanayak51](https://github.com/Soniyanayak51))
 
   * Added `is_empty` which returns `True`, `False` or `None` and deprecated `is_EmptySet`. ([#17491](https://github.com/sympy/sympy/pull/17491) by [@gschintgen](https://github.com/gschintgen))
