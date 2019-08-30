@@ -32,6 +32,9 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* abc
+  * document the `_clash` variables in the sympy.abc docstring ([#17548](https://github.com/sympy/sympy/pull/17548) by [@asmeurer](https://github.com/asmeurer))
+
 * assumptions
   * Improved the code in sathandlers to speed up satask. ([#17379](https://github.com/sympy/sympy/pull/17379) by [@ShubhamKJha](https://github.com/ShubhamKJha))
 
