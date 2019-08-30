@@ -227,6 +227,12 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  - Fixed `H0=Heaviside(0)` making the function to have `Heaviside(0)` as a second argument. ([#16612](https://github.com/sympy/sympy/pull/16612) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@sylee957](https://github.com/sylee957))
+
+  - Rewriting `Heaviside` to `sign` will respect the definition of `Heaviside(0)`. Users should manually set `H0=1/2` or substitute the `Heaviside(0)` into a definition to yield previous result. ([#16612](https://github.com/sympy/sympy/pull/16612) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@sylee957](https://github.com/sylee957))
+
+  - Rewriting `sign` to `Heaviside` will automatically set `H0=1/2` for `Heaviside` ([#16612](https://github.com/sympy/sympy/pull/16612) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@sylee957](https://github.com/sylee957))
+
   * `atan2(0, x)` is now correct even if `x` is complex. ([#17278](https://github.com/sympy/sympy/pull/17278) by [@oscargus](https://github.com/oscargus))
 
   * `Piecewise` conditions with `re` or `im` are no longer broken. ([#17278](https://github.com/sympy/sympy/pull/17278) by [@oscargus](https://github.com/oscargus))
