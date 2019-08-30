@@ -94,6 +94,10 @@ in addition to the automatic listing below.**
   *  To check solvability omit calculation of derived_series() if Order is odd ([#16413](https://github.com/sympy/sympy/pull/16413) by [@divyanshu132](https://github.com/divyanshu132))
 
 * concrete
+  * Better assumptions on `Sum` and `Product`. ([#17414](https://github.com/sympy/sympy/pull/17414) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
+  * Empty summations leads to zero result. ([#17414](https://github.com/sympy/sympy/pull/17414) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
   * Faster evaluation of certain summations and products. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
 
   * Direct summation of `Sum` with matrices supported. ([#17259](https://github.com/sympy/sympy/pull/17259) by [@oscargus](https://github.com/oscargus))
