@@ -365,6 +365,10 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - `HadamardProduct.as_explicit` now supports matrix to matrix power. ([#16508](https://github.com/sympy/sympy/pull/16508) by [@sylee957](https://github.com/sylee957))
+
+  - Added missing doc for `HadamardProduct` and `HadamardPower`. ([#16508](https://github.com/sympy/sympy/pull/16508) by [@sylee957](https://github.com/sylee957))
+
   - Make it clear in the FunctionMatrix docstring that it works with symbolic shapes ([#17468](https://github.com/sympy/sympy/pull/17468) by [@asmeurer](https://github.com/asmeurer))
 
   - `ZeroMatrix`, `OneMatrix`, `Identity`, `DFT`, `FuncMatrix` will give `ValueError` when invalid  dimensions (non-integers or negative or non-real) are given. ([#17314](https://github.com/sympy/sympy/pull/17314) by [@sylee957](https://github.com/sylee957))
