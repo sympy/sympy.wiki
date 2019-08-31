@@ -84,6 +84,8 @@ Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-of-Tensor-Core:-Lin
 
 ### Ritesh Kumar (Enhancement of Statistics Module): Francesco Bonazzi, Sidhant Nagpal
 
+Application: https://github.com/ritesh99rakesh/gsocProposal/blob/master/SymPy.pdf
+
 Weekly Meetings: https://gitter.im/sympy/stats
 
 Blog: https://ritesh99rakesh.github.io/
