@@ -81,3 +81,11 @@ Weekly Meetings: https://gitter.im/sympy-gsoc2019-tensor-core/community
 Blog: https://kangzhiq.com
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Report-of-Tensor-Core:-Linear-Algebra
+
+### Ritesh Kumar (Enhancement of Statistics Module): Francesco Bonazzi, Sidhant Nagpal
+
+Weekly Meetings: https://gitter.im/sympy/stats
+
+Blog: https://ritesh99rakesh.github.io/
+
+Report: https://gist.github.com/ritesh99rakesh/3bcf890df9eecc5d626531a243b245f2
