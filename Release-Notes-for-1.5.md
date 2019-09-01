@@ -118,6 +118,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * Fixes TypeError: _xreplace error while differentiating function of function ([#17503](https://github.com/sympy/sympy/pull/17503) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Improved simplification of relations ([#15905](https://github.com/sympy/sympy/pull/15905) by [@oscargus](https://github.com/oscargus))
 
   * `is_constant` (correctly) returns `None` for cases where it earlier (incorrectly) returned `True`. ([#17448](https://github.com/sympy/sympy/pull/17448) by [@oscargus](https://github.com/oscargus))
