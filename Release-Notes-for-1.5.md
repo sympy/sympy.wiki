@@ -36,6 +36,8 @@ in addition to the automatic listing below.**
   * document the `_clash` variables in the sympy.abc docstring ([#17548](https://github.com/sympy/sympy/pull/17548) by [@asmeurer](https://github.com/asmeurer))
 
 * algebras
+  * Implement division for quaternions and more flexible operations with other expressions. ([#17554](https://github.com/sympy/sympy/pull/17554) by [@maxencemayrand](https://github.com/maxencemayrand))
+
   * Fix a bug where multiplication of a complex number by a quaternion is performed in the wrong order. ([#17551](https://github.com/sympy/sympy/pull/17551) by [@maxencemayrand](https://github.com/maxencemayrand))
 
 * assumptions
