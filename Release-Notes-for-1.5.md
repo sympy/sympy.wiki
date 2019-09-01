@@ -234,6 +234,10 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Lambda function signatures are generalised to allow unpacking of tuple arguments. Lambda functions have a new property `signature` to represent the "shape" of the arguments. The `variables` property is now a flattened form of the signature. ([#17474](https://github.com/sympy/sympy/pull/17474) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Lambda now requires a tuple rather than a list for the signature argument (non-tuple iterables are deprecated) ([#17474](https://github.com/sympy/sympy/pull/17474) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Fixed `H0=Heaviside(0)` making the function to have `Heaviside(0)` as a second argument. ([#16612](https://github.com/sympy/sympy/pull/16612) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@sylee957](https://github.com/sylee957))
 
   - Rewriting `Heaviside` to `sign` will respect the definition of `Heaviside(0)`. Users should manually set `H0=1/2` or substitute the `Heaviside(0)` into a definition to yield previous result. ([#16612](https://github.com/sympy/sympy/pull/16612) by [@Sc0rpi0n101](https://github.com/Sc0rpi0n101) and [@sylee957](https://github.com/sylee957))
