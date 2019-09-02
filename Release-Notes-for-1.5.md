@@ -713,6 +713,12 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * Improved handling of intersections involving FiniteSets. Evaluation will only occur when it is generally valid and the result will always return as an Intersection when not fully evaluated. ([#17526](https://github.com/sympy/sympy/pull/17526) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Set.is_subset now returns True, False or None (previously an Intersection was returned instead of None). ([#17526](https://github.com/sympy/sympy/pull/17526) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * FiniteSet._eval_Eq is fixed so that it doesn't evaluate when not possible due to arbitrary symbols in the elements (e.g. Eq(FiniteSet(x, y), FiniteSet(x))). ([#17526](https://github.com/sympy/sympy/pull/17526) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Range accepts symbolic arguments ([#17512](https://github.com/sympy/sympy/pull/17512) by [@smichr](https://github.com/smichr))
 
   * an infinite step is allowed for Range ([#17512](https://github.com/sympy/sympy/pull/17512) by [@smichr](https://github.com/smichr))
