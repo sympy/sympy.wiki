@@ -783,6 +783,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  - modify dsolve for the equation having factors ([#17338](https://github.com/sympy/sympy/pull/17338) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   - removed lie_group bug ([#17527](https://github.com/sympy/sympy/pull/17527) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   - added a method to dsolve for removing the redundant solution ([#17419](https://github.com/sympy/sympy/pull/17419) by [@RituRajSingh878](https://github.com/RituRajSingh878))
