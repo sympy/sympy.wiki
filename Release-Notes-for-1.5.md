@@ -240,6 +240,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  - remove a bug for as_leading_term() for the gamma and factorial functions. ([#17496](https://github.com/sympy/sympy/pull/17496) by [@maurogaravello](https://github.com/maurogaravello))
+
   * Lambda function signatures are generalised to allow unpacking of tuple arguments. Lambda functions have a new property `signature` to represent the "shape" of the arguments. The `variables` property is now a flattened form of the signature. ([#17474](https://github.com/sympy/sympy/pull/17474) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Lambda now requires a tuple rather than a list for the signature argument (non-tuple iterables are deprecated) ([#17474](https://github.com/sympy/sympy/pull/17474) by [@oscarbenjamin](https://github.com/oscarbenjamin))
