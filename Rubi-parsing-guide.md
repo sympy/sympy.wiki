@@ -2,7 +2,7 @@
 
 ## Parsing Rules
 
-rubi is originally written and tested on mathematica. All code and tests in mathematica format is publicly available on it's [website](http://www.apmaths.uwo.ca/~arich/).
+rubi is originally written and tested on Mathematica. All code and tests in Mathematica format is publicly available on its [website](http://www.apmaths.uwo.ca/~arich/).
 
 The rubi code is parsed into sympy format in 2 steps:
 
