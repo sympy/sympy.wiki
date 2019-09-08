@@ -397,6 +397,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  * more fixes to matrix derivatives and related modules. ([#17583](https://github.com/sympy/sympy/pull/17583) by [@Upabjojr](https://github.com/Upabjojr))
+
   - `HadamardProduct.as_explicit` now supports matrix to matrix power. ([#16508](https://github.com/sympy/sympy/pull/16508) by [@sylee957](https://github.com/sylee957))
 
   - Added missing doc for `HadamardProduct` and `HadamardPower`. ([#16508](https://github.com/sympy/sympy/pull/16508) by [@sylee957](https://github.com/sylee957))
