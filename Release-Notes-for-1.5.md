@@ -793,6 +793,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  - Add solvers for Bessel and Airy differential equations in dsolve ([#16581](https://github.com/sympy/sympy/pull/16581) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   - removed bug from factorable ([#17586](https://github.com/sympy/sympy/pull/17586) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   - modify dsolve for the equation having factors ([#17338](https://github.com/sympy/sympy/pull/17338) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@RituRajSingh878](https://github.com/RituRajSingh878))
