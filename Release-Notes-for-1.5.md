@@ -721,6 +721,18 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * ProductSet no longer automatically flattens its arguments but provides a flatten() method instead. This also means that the Cartesian product of sets is not associative. ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * The ProductSet of no sets is no longer the empty set. Instead is the set consisting of the empty tuple. ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Passing an iterable argument to ProductSet is now deprecated. An iterable should be unpacked when passed to ProductSet. ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Fixed printing of unary ProductSets ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * ProductSet.as_relational always returns relationals ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Equalities involving Tuples can now evaluate and some bugs for equalities involving FiniteSets are fixed. ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Fixed `as_relational` giving error for `Complement` and `SymmetricDifference` ([#17572](https://github.com/sympy/sympy/pull/17572) by [@sylee957](https://github.com/sylee957))
 
   * Improved handling of intersections involving FiniteSets. Evaluation will only occur when it is generally valid and the result will always return as an Intersection when not fully evaluated. ([#17526](https://github.com/sympy/sympy/pull/17526) by [@oscarbenjamin](https://github.com/oscarbenjamin))
