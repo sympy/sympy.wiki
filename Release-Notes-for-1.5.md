@@ -362,6 +362,8 @@ in addition to the automatic listing below.**
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
+  * Refactory of RUBI in order to allow generating a decision tree. ([#17614](https://github.com/sympy/sympy/pull/17614) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Fixed `integrate` bug which raised an error instead of returning an unevaluated Integral ([#17489](https://github.com/sympy/sympy/pull/17489) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Integrals with abs, conjugate, re, im, DiracDelta, or sign will not use the `heurisch` step by default. ([#17272](https://github.com/sympy/sympy/pull/17272) by [@oscargus](https://github.com/oscargus))
