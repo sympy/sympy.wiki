@@ -530,6 +530,8 @@ in addition to the automatic listing below.**
   - `split_symbols` transformation will recognize multi-digit integers ([#16632](https://github.com/sympy/sympy/pull/16632) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
 * physics.continuum_mechanics
+  - a new method `draw()` has been added in the beam module which gives functionality to draw the beam diagrams using matplotlib ([#17345](https://github.com/sympy/sympy/pull/17345) by [@ishanaj](https://github.com/ishanaj))
+
   - Beam class now accepts Geometry object representing the shape of the cross-section ([#17055](https://github.com/sympy/sympy/pull/17055) by [@ishanaj](https://github.com/ishanaj))
 
   * added a new function polar_moment() ([#16439](https://github.com/sympy/sympy/pull/16439) by [@arooshiverma](https://github.com/arooshiverma) and [@oscargus](https://github.com/oscargus))
@@ -563,6 +565,8 @@ in addition to the automatic listing below.**
   * fix ReferenceFrame ```_w_diff_dcm``` method ([#16828](https://github.com/sympy/sympy/pull/16828) by [@zhouzq-thu](https://github.com/zhouzq-thu))
 
 * plotting
+  -  functionalities of adding markers, annotations, rectangles, filling color in a plot have been added to the matplotlib backend of the plotting module ([#17345](https://github.com/sympy/sympy/pull/17345) by [@ishanaj](https://github.com/ishanaj))
+
   * Plotting of `Piecewise` with `Eq` or `Ne` works. ([#17460](https://github.com/sympy/sympy/pull/17460) by [@oscargus](https://github.com/oscargus))
 
   * Plots with fractional exponents and negative base values works again. ([#17409](https://github.com/sympy/sympy/pull/17409) by [@oscargus](https://github.com/oscargus))
