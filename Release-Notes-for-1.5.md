@@ -226,6 +226,8 @@ in addition to the automatic listing below.**
   * changed mpf(0) in evalf_sum to None ([#16402](https://github.com/sympy/sympy/pull/16402) by [@Naba7](https://github.com/Naba7) and [@smichr](https://github.com/smichr))
 
 * crypto
+  * Rail fence cipher has been added to `sympy.crypto.crypto` ([#17617](https://github.com/sympy/sympy/pull/17617) by [@czgdp1807](https://github.com/czgdp1807), [@oscargus](https://github.com/oscargus), [@sylee957](https://github.com/sylee957), and [@yogesh1997](https://github.com/yogesh1997))
+
   - Extended `rsa_public_key` and `rsa_private_key` to handle any arbitrary multiprime RSA or multipower RSA case. ([#17371](https://github.com/sympy/sympy/pull/17371) by [@hannah-kari](https://github.com/hannah-kari), [@shivanikohlii](https://github.com/shivanikohlii), and [@sylee957](https://github.com/sylee957))
 
   - Added an optional argument `factors` for `encipher_rsa` and `decipher_rsa`, which allows to use chinese remainder theorem to compute the modulo. ([#17371](https://github.com/sympy/sympy/pull/17371) by [@hannah-kari](https://github.com/hannah-kari), [@shivanikohlii](https://github.com/shivanikohlii), and [@sylee957](https://github.com/sylee957))
