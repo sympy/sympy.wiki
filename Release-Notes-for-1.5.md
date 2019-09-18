@@ -597,6 +597,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Added a Maple code printer. ([#17266](https://github.com/sympy/sympy/pull/17266) by [@stevenleeS0ht](https://github.com/stevenleeS0ht) and [@sylee957](https://github.com/sylee957))
+
   - Fixed missing parenthesis for set operators `Union`, `Intersection`, `Complement`, `SymmetricDifference`, `ProductSet` ([#17538](https://github.com/sympy/sympy/pull/17538) by [@sylee957](https://github.com/sylee957))
 
   - Setting `allow_unknown_functions=True` will not attempt to print in the unsupported form if the rewriting scheme exists. ([#17501](https://github.com/sympy/sympy/pull/17501) by [@sylee957](https://github.com/sylee957))
