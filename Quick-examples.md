@@ -98,14 +98,11 @@ or
 ### Solve a recurrence relation
 Solve \( { y }_{ 0 }=1,\quad { y }_{ 1 }=4,\quad { y }_{ n }=2{ y }_{ n-1 }+5{ y }_{ n-2 } \) :
 ```py
->>> f=Function('f')
->>> var('y')
-y
->>> var('n',integer=True)
-n
+>>> y=Function('y')
+>>> n=Symbol('n', integer=True)
 >>> f=y(n)-2*y(n-1)-5*y(n-2)
 >>> rsolve(f,y(n),[1,4])
-(1/2 + sqrt(6)/4)*(1 + sqrt(6))**n + (-sqrt(6) + 1)**n*(-sqrt(6)/4 + 1/2)
+(1/2 - sqrt(6)/4)*(1 - sqrt(6))**n + (1/2 + sqrt(6)/4)*(1 + sqrt(6))**n
 ```
 
 
