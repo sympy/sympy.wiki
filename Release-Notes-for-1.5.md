@@ -599,6 +599,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * `rust_code` now executes correct method for `MatrixSymbol` elements. ([#17635](https://github.com/sympy/sympy/pull/17635) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Added a Maple code printer. ([#17266](https://github.com/sympy/sympy/pull/17266) by [@stevenleeS0ht](https://github.com/stevenleeS0ht) and [@sylee957](https://github.com/sylee957))
 
   - Fixed missing parenthesis for set operators `Union`, `Intersection`, `Complement`, `SymmetricDifference`, `ProductSet` ([#17538](https://github.com/sympy/sympy/pull/17538) by [@sylee957](https://github.com/sylee957))
