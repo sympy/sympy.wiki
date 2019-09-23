@@ -401,6 +401,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - Fixed `Add(ZeroMatrix(2, 2), ZeroMatrix(2, 2))` or other similar expressions giving `S.Zero` instead of `ZeroMatrix`. ([#17630](https://github.com/sympy/sympy/pull/17630) by [@sylee957](https://github.com/sylee957))
+
   - Fixed `Matrix.orthogonalize` and `Matrix.QRdecomposition` giving wrong result for complex vectors because of using dot without conjugation. ([#17589](https://github.com/sympy/sympy/pull/17589) by [@sylee957](https://github.com/sylee957))
 
   * more fixes to matrix derivatives and related modules. ([#17583](https://github.com/sympy/sympy/pull/17583) by [@Upabjojr](https://github.com/Upabjojr))
