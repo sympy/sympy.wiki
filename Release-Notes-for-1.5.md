@@ -118,6 +118,10 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - Fixed `Mod(Pow(a, b, evaluate=False), c)` returning non-sympified integer output if `a, b, c` are numeric integers. ([#17637](https://github.com/sympy/sympy/pull/17637) by [@sylee957](https://github.com/sylee957))
+
+  - Extended modular exponentiation computation for nested integer powers, so it can efficiently compute the modulus of a tetration. ([#17637](https://github.com/sympy/sympy/pull/17637) by [@sylee957](https://github.com/sylee957))
+
   - removed match bug ([#17582](https://github.com/sympy/sympy/pull/17582) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   - Fixed `Eq.canonical` and `Ne.canonical` giving error when there are sets. ([#17574](https://github.com/sympy/sympy/pull/17574) by [@sylee957](https://github.com/sylee957))
