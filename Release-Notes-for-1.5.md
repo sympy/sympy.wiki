@@ -931,6 +931,12 @@ in addition to the automatic listing below.**
   * Improved paramter handling by F Distribution ([#16312](https://github.com/sympy/sympy/pull/16312) by [@supreet11agrawal](https://github.com/supreet11agrawal))
 
 * tensor
+  - Extended `.substitute_indices()` method for all tensor expressions. ([#17516](https://github.com/sympy/sympy/pull/17516) by [@drybalka](https://github.com/drybalka))
+
+  - Deprecated `.fun_eval()` in favor of `.substitute_indices()`. ([#17516](https://github.com/sympy/sympy/pull/17516) by [@drybalka](https://github.com/drybalka))
+
+  - Deprecated `.__call__()` for all tensor expressions. ([#17516](https://github.com/sympy/sympy/pull/17516) by [@drybalka](https://github.com/drybalka))
+
   * Enabled lamda expression in ArrayComprehension ([#17408](https://github.com/sympy/sympy/pull/17408) by [@kangzhiq](https://github.com/kangzhiq))
 
   * FIxed bug of index with slicing ([#17393](https://github.com/sympy/sympy/pull/17393) by [@kangzhiq](https://github.com/kangzhiq))
