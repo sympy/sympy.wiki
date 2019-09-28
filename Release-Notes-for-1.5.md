@@ -835,6 +835,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  - `nonlinsolve` will not return unevaluated `ConditionSet` with `FiniteSet` in its `condition` parameter, instead, it will use a relational `And(Eq(...) ...)` for the parameter for depicting the system of unsolved equations. ([#17651](https://github.com/sympy/sympy/pull/17651) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sylee957](https://github.com/sylee957))
+
   - Add solvers for Bessel and Airy differential equations in dsolve ([#16581](https://github.com/sympy/sympy/pull/16581) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   - removed bug from factorable ([#17586](https://github.com/sympy/sympy/pull/17586) by [@RituRajSingh878](https://github.com/RituRajSingh878))
