@@ -250,6 +250,14 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `hyper` and `appellf1` supports `evaluate` keyword. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
+  * Many functions now use `is_zero` to evaluate which leads to smaller expressions. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
+  * Better `is_zero` check for many functions. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
+  * `beta` evaluates expressions if one of the arguments is `1`. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
   * `sinc.diff()` now returns a `Piecewise` so it is possible to evaluate at `0`. ([#17539](https://github.com/sympy/sympy/pull/17539) by [@oscargus](https://github.com/oscargus))
 
   - remove a bug for as_leading_term() for the gamma and factorial functions. ([#17496](https://github.com/sympy/sympy/pull/17496) by [@maurogaravello](https://github.com/maurogaravello))
