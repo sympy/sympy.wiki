@@ -991,6 +991,8 @@ in addition to the automatic listing below.**
   * fixes a bug in generated code with unused array arguments ([#16792](https://github.com/sympy/sympy/pull/16792) by [@spcornelius](https://github.com/spcornelius))
 
 * other
+  - PyPy 3 is now tested and supported. ([#17607](https://github.com/sympy/sympy/pull/17607) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Made `[Source]` from the documentation redirect to the SymPy GitHub repository instead of having a copy of the source code in the documentation files. ([#17504](https://github.com/sympy/sympy/pull/17504) by [@sylee957](https://github.com/sylee957))
 
   - Edited all the header names of the doc file to match the name of submodule. ([#17499](https://github.com/sympy/sympy/pull/17499) by [@harsh9200](https://github.com/harsh9200))
