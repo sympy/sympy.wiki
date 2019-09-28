@@ -250,6 +250,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Fixed conversion of UndefinedFunction to sage ([#13476](https://github.com/sympy/sympy/pull/13476) by [@isuruf](https://github.com/isuruf) and [@rwst](https://github.com/rwst))
+
   * `hyper` and `appellf1` supports `evaluate` keyword. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
 
   * Many functions now use `is_zero` to evaluate which leads to smaller expressions. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
