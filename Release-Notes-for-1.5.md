@@ -747,6 +747,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * Cleaned up inheritance scheme for ComplexRegion and Complexes. ([#17519](https://github.com/sympy/sympy/pull/17519) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Implemented iteration methods for `Complement`, `SymmetricDifference`. ([#17584](https://github.com/sympy/sympy/pull/17584) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `is_iterable` for `Complement` and `SymmetricDifference` to give `True` if the predicate can easily be determined. ([#17584](https://github.com/sympy/sympy/pull/17584) by [@sylee957](https://github.com/sylee957))
