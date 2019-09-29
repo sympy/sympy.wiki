@@ -403,6 +403,8 @@ in addition to the automatic listing below.**
   * fixing connector to MatchPy to new MatchPy version. ([#16472](https://github.com/sympy/sympy/pull/16472) by [@asmeurer](https://github.com/asmeurer) and [@Upabjojr](https://github.com/Upabjojr))
 
 * interactive
+  * Guess the best foreground color for LaTeX rendering if  `None` (new default) is given in `init_printing`. ([#17244](https://github.com/sympy/sympy/pull/17244) by [@oscargus](https://github.com/oscargus))
+
   * `init_printing(use_latex='svg')` renders an svg which can be useful for some shells. ([#17290](https://github.com/sympy/sympy/pull/17290) by [@oscargus](https://github.com/oscargus))
 
   * The LaTeX output can be scaled by using `scale` in `init_printing`. ([#17277](https://github.com/sympy/sympy/pull/17277) by [@oscargus](https://github.com/oscargus))
