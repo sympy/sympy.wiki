@@ -250,6 +250,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * added debug function to capture relevant information. ([#17670](https://github.com/sympy/sympy/pull/17670) by [@kenluck2001](https://github.com/kenluck2001))
+
   * Fixed conversion of UndefinedFunction to sage ([#13476](https://github.com/sympy/sympy/pull/13476) by [@isuruf](https://github.com/isuruf) and [@rwst](https://github.com/rwst))
 
   * `hyper` and `appellf1` supports `evaluate` keyword. ([#17510](https://github.com/sympy/sympy/pull/17510) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
@@ -382,6 +384,8 @@ in addition to the automatic listing below.**
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
+  * Added an improvement to gather more information to enhance debugging functionality of the integration module. ([#17670](https://github.com/sympy/sympy/pull/17670) by [@kenluck2001](https://github.com/kenluck2001))
+
   * Refactory of RUBI in order to allow generating a decision tree. ([#17614](https://github.com/sympy/sympy/pull/17614) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fixed `integrate` bug which raised an error instead of returning an unevaluated Integral ([#17489](https://github.com/sympy/sympy/pull/17489) by [@sachin-4099](https://github.com/sachin-4099))
