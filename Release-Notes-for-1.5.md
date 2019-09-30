@@ -72,6 +72,8 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  * Reduce sympy import time by 20% by inlining definitions in polyhedron ([#17662](https://github.com/sympy/sympy/pull/17662) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Extended polycyclic group docstrings ([#17476](https://github.com/sympy/sympy/pull/17476) by [@divyanshu132](https://github.com/divyanshu132))
 
   * added documentation for polycyclic groups ([#17399](https://github.com/sympy/sympy/pull/17399) by [@divyanshu132](https://github.com/divyanshu132))
@@ -625,6 +627,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Fixed printing Permutation with srepr ([#17662](https://github.com/sympy/sympy/pull/17662) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `rust_code` now executes correct method for `MatrixSymbol` elements. ([#17635](https://github.com/sympy/sympy/pull/17635) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Added a Maple code printer. ([#17266](https://github.com/sympy/sympy/pull/17266) by [@stevenleeS0ht](https://github.com/stevenleeS0ht) and [@sylee957](https://github.com/sylee957))
