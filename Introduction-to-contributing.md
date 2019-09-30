@@ -13,14 +13,14 @@ The tutorial is also available on video:
 Read the paper
 ==============
 
-We authored a journal paper in 2017 that provides a high level look at SymPy and its capabilities. You can read it here:
+We authored a journal paper in 2017 that provides a high-level look at SymPy and its capabilities. You can read it here:
 
 https://peerj.com/articles/cs-103/
 
 Peruse the documentation
 ========================
 
-Beside the tutorial, there is a lot more information in the [documentation](http://docs.sympy.org/latest/index.html). It's probably a good idea to at least browse through the different topics to get an idea of what else is available. For example, the [architecture](http://docs.sympy.org/latest/guide.html#sympy-s-architecture) section gives an overview of how the SymPy code is organized and is useful for a contributor to know about.
+Besides the tutorial, there is a lot more information in the [documentation](http://docs.sympy.org/latest/index.html). It's probably a good idea to at least browse through the different topics to get an idea of what else is available. For example, the [architecture](http://docs.sympy.org/latest/guide.html#sympy-s-architecture) section gives an overview of how the SymPy code is organized and is useful for a contributor to know about.
 
 Review the Code of Conduct
 ==========================
@@ -39,14 +39,14 @@ To introduce yourself please send us an informative first email so that we can g
 - particular expertise (physics? biology? ...subtopics)
 - particular algorithmic interests
 - level of familiarity with symbolic math systems "computer algebra". Perhaps
-even course work in (say) algebra, or books read.
+even course work in (say) algebra or books read.
 - your familiarity with SymPy (e.g. how have you used SymPy)?
 - other possibly relevant information -- geographical location? native language?
 
 Join the Gitter chat room
 =========================
 
-We have a live chat room where we discuss things about SymPy at Gitter: https://gitter.im/sympy/sympy. Here you may find other SymPy developers and you can ask questions in real time.
+We have a live chat room where we discuss things about SymPy at Gitter: https://gitter.im/sympy/sympy. Here you may find other SymPy developers and you can ask questions in real-time.
 
 Peruse the Wiki
 ===============
@@ -58,19 +58,19 @@ Setup your development environment
 
 We use the [Git](http://git-scm.com) version control system to track the software [changes over time](https://github.com/sympy/sympy/commits/master) and to effectively manage [contributions from many different authors](https://github.com/sympy/sympy/network). We also utilize Github, a web interface to Git, extensively and use it for communication, issue tracking, merging patches (i.e. Pull Requests), etc.
 
-You will need to read through the [[Development Workflow]] page and follow the instructions to setup your development environment before making a contribution. It is easiest for us if you make use of Github's "Pull Request" system for sending in patches and code contributions.
+You will need to read through the [[Development Workflow]] page and follow the instructions to set up your development environment before making a contribution. It is easiest for us if you make use of Github's "Pull Request" system for sending in patches and code contributions.
 
 Identify something to work on
 =============================
 
-There are lots of ways to contribute to SymPy. Most contributions center around fixing software bugs and adding new features. But there are other things we need help with to, like maintaining our websites, writing documentation, preparing tutorials, answering people's questions on the mailing lists, chat room, and issue tracker. Here are some following ways to get started with a contribution:
+There are lots of ways to contribute to SymPy. Most contributions center around fixing software bugs and adding new features. But there are other things we need help with too, like maintaining our websites, writing documentation, preparing tutorials, answering people's questions on the mailing lists, chat room, and issue tracker. Here are some following ways to get started with a contribution:
 
 SymPy Codebase
 --------------
 
-The best way to start with the main code base is to fix some existing bugs. Peruse the ["Easy to fix" issues](https://github.com/sympy/sympy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Easy+to+Fix%22) in the issue tracker and see if one interests you. If you'd like to try to fix it, then create a message in the issue saying that you'd like to work on it. If it isn't clear how to fix it, ask for suggestions on how to do it in the issue itself, on the mailing list, or on Gitter.
+The best way to start with the main codebase is to fix some existing bugs. Peruse the ["Easy to fix" issues](https://github.com/sympy/sympy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Easy+to+Fix%22) in the issue tracker and see if one interests you. If you'd like to try to fix it, then create a message in the issue saying that you'd like to work on it. If it isn't clear how to fix it, ask for suggestions on how to do it in the issue itself, on the mailing list, or on Gitter.
 
-SymPy's code is organized into Python packages and modules. The core code is in the `sympy/core` directory and other packages in the `sympy` directory have more specific code, for example `sympy/printing` handles how SymPy objects are printed to the terminal, in IPython notebooks, or in our web applications.
+SymPy's code is organized into Python packages and modules. The core code is in the `/sympy/core` directory and other packages in the `/sympy` directory have more specific code, for example `/sympy/printing` handles how SymPy objects are printed to the terminal, in IPython notebooks, or in our web applications.
 
 Project Ideas Page
 ------------------
