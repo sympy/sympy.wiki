@@ -38,8 +38,12 @@ The SymPy website’s primary function is to advertise the software to users and
 
 This is the main place where users go to learn how to use SymPy. It contains a tutorial for SymPy as well as technical documentation for all of the modules. The source files are hosted in the main SymPy repository in the `doc directory <https://github.com/sympy/sympy/tree/master/doc>`_ at and are built using the `Sphinx site generator <http://www.sphinx-doc.org/en/master/>`_ and uploaded to the docs.sympy.org site automatically. The docs website also contains a built-in shell (SymPy Live) that allows users to interactively execute examples. There are two primary types of pages that are generated from different source files in the docs directory:
 
-* Narrative Pages: reStructuredText files that correspond to manually written documentation pages not present in the Python source code. Examples are the `tutorial RST files <https://github.com/sympy/sympy/tree/master/doc/src/tutorial>`_. In general, if your documentation is not API documentation it belongs in a narrative page.
-* API Documentation Pages: reStructuredText files that contain directives that generate the Application Programming Interface documentation. These are automatically generated from the SymPy Python source code.
+* Narrative Pages: reStructuredText files that correspond to manually written documentation pages not present in 
+  the Python source code. Examples are the `tutorial RST files 
+  <https://github.com/sympy/sympy/tree/master/doc/src/tutorial>`_. In general, if your documentation is not API 
+  documentation it belongs in a narrative page.
+* API Documentation Pages: reStructuredText files that contain directives that generate the Application 
+  Programming Interface documentation. These are automatically generated from the SymPy Python source code.
 
 **SymPy Source Code** https://github.com/sympy/sympy
 
@@ -190,13 +194,12 @@ To use this class, define the ``_rewrite`` and ``_expand`` methods.
 
 Sometimes a variable will be the same in both math and code, and can even appear in the same paragraph, making it difficult to know if it should be formatted as math or code. If the sentence in question is discussing mathematics, then LaTeX should be used, but if the sentence is discussing the SymPy implementation specifically, then code should be used.
 
-**Examples**
+**Example**
 
-def stirling(n, k, d=None, kind=2, signed=False):
+  ::
 
-“””
-
-...
+      def stirling(n, k, d=None, kind=2, signed=False):
+          """"
 
 The first kind of Stirling number counts the number of permutations of ``n`` distinct items that have ``k`` cycles... This counts the ways to partition $n$ consecutive integers into $k$ groups with no pairwise difference less than $d$.
 
@@ -223,9 +226,10 @@ For example, Chebyshev polynomials are named after Pafnuty Lvovich Tchebychev, w
 
 **Example**
 
-class chebyshevt(OrthogonalPolynomial):
-    r"""
-    Chebyshev polynomial of the first kind, $T_n(x)$
+  ::
+
+      class chebyshevt(OrthogonalPolynomial):
+          r""" Chebyshev polynomial of the first kind, $T_n(x)$
 
 **Capitalization**
 
@@ -246,8 +250,10 @@ Across SymPy documentation, please write in:
 
 * The present tense (e.g., In the following section, we are going to learn...)
 * The first-person inclusive plural (e.g., We did this the long way, but now we can try it the short way...)
-* Use the generic pronoun “you” instead of “one.” Or use “the reader” or “the user.” (e.g., You can access this function by... or The user can then access this function by...)
-* Use the gender-neutral pronoun “they” instead of “he” or “she.” (e.g., A good docstring tells the user exactly what they need to know.)
+* Use the generic pronoun “you” instead of “one.” Or use “the reader” or “the user.” (e.g., You can access this 
+  function by... or The user can then access this function by...)
+* Use the gender-neutral pronoun “they” instead of “he” or “she.” (e.g., A good docstring tells the user exactly 
+  what they need to know.)
 
 Avoid extraneous or belittling words such as “obviously,” “easily,” “simply,” “just,” or “straightforward.”
 
@@ -262,7 +268,30 @@ To contribute to SymPy’s docstrings, please read these guidelines in full.
 
 A documentation string (docstring) is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the ``__doc__`` special attribute of that object.
 
+**Example**
 
+Here is a basic docstring::
+
+  def fdiff(self, argindex=1):
+        """
+        Returns the first derivative of a Heaviside Function.
+
+        Examples
+        ========
+
+        >>> from sympy import Heaviside, diff
+        >>> from sympy.abc import x
+
+        >>> Heaviside(x).fdiff()
+        DiracDelta(x)
+
+        >>> Heaviside(x**2 - 1).fdiff()
+        DiracDelta(x**2 - 1)
+
+        >>> diff(Heaviside(x)).fdiff()
+        DiracDelta(x, 1)
+
+        """
 
 Every public function, class, and method should have a docstring that describes what it does. A public function is one that is intended to be used by the end-user, or the public. Documentation is important for public functions because they will be seen and used by many people.
 
@@ -279,3 +308,27 @@ Remember that the primary consumers of docstrings are other human beings, not ma
 Keep in mind that while Sphinx is the primary way users consume docstrings, and therefore the first platform to keep in mind while writing docstrings (especially for public functions), it is not the only way users consume docstrings. You can also view docstrings using ``help()`` or ``?`` in IPython. When using ``help()``, for instance, it will show you all of the docstrings on private methods. Additionally, anyone reading the source code directly will see every docstring.
 
 All public functions, classes, and methods and their corresponding docstrings should be imported into the Sphinx docs, instructions on which can be found at the end of this guide.
+
+Docstring Formatting
+--------------------
+
+Docstrings are are written in `reStructuredText <http://docutils.sourceforge.net/rst.html>`_ format extended by `Sphinx <http://www.sphinx-doc.org/en/master/>`_. Here is a concise guide to `Quick reStructuredText <http://docutils.sourceforge.net/docs/user/rst/quickref.html>`_. More in-depth information about using reStructuredText can be found in the `Sphinx Documentation <http://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_.
+
+In order for Sphinx to render docstrings nicely in the HTML documentation, some formatting guidelines should be followed when writing docstrings:
+
+* Always use """triple double quotes""" around docstrings. Use r"""raw triple double quotes""" if you use any 
+  backslashes in your docstrings.
+* Include a blank line before the docstring’s closing quotes.
+* Lines should not be longer than 80 characters.
+* Always write class-level docstrings under the class definition line, as that is better to read in the source 
+  code.
+* The various methods on the class can be mentioned in the docstring or examples if they are important, but 
+  details on them should go in the docstring for the method itself.
+* In order to make section underlining work nicely in docstrings, `numpydoc Sphinx extension 
+  <https://pypi.org/project/numpydoc/>`_ is used. (WORK IN PROGRESS: this may change via issues `#17599 
+  <https://github.com/sympy/sympy/issues/17599>`_ and `#17618 <https://github.com/sympy/sympy/issues/17618>`_.)
+* Always double check that you have formatted your docstring correctly:
+1. Make sure that your docstring is imported into Sphinx.
+2. Build the Sphinx docs (``cd doc; make html``).
+3. Make sure that Sphinx doesn't output any errors.
+4. Open the page in ``_build/html`` and make sure that it is formatted correctly.
