@@ -596,3 +596,38 @@ Here is an example of a correctly formatted docstring::
     .. [4] http://functions.wolfram.com/GammaBetaErf/Gamma/
 
     """
+
+Docstrings for Classes that are Mathematical Functions
+------------------------------------------------------
+
+SymPy is unusual in that it also has classes that are mathematical functions. The docstrings for classes that are mathematical functions should include details specific to this kind of class, as noted below:
+
+* The Explanation section should include a mathematical definition of the function. This should use LaTeX math. 
+  Use $$ for inline math and .. math:: for display math, which should be used for the main definition. The 
+  variable names in the formulas should match the names of the parameters, and the LaTeX formatting should match 
+  the LaTeX pretty printing used by SymPy. As relevant, the mathematical definitions should mention their domain 
+  of definition, especially if the domain is different from the complex numbers.
+
+* If there are multiple conventions in the literature for a function, make sure to clearly specify which 
+  convention SymPy uses.
+
+* The Explanation section may also include some important mathematical facts about the function. These can 
+  alternately be demonstrated in the Examples section. Mathematical discussions should not be too long, as users 
+  can check the references for more details.
+
+* The docstring does not need to discuss every implementation detail such as at which operations are defined on 
+  the function or at which points it evaluates in the "eval" method. Important or illuminating instances of these 
+  can be shown in the Examples section.
+
+* The docstring should go on the class level (right under the line that has "class"). The "eval" method should not 
+  have a docstring.
+
+* Private methods on the class, that is, any method that starts with an underscore, do not need to be documented. 
+  They can still be documented if you like, but note that these docstrings are not pulled into the Sphinx 
+  documentation, so they will only be seen by developers who are reading the code, so if there is anything very 
+  important that you want to mention here, it should go in the class-level docstring as well.
+
+Best Practices for Writing Docstrings
+-------------------------------------
+
+When writing docstrings, please follow all of the same formatting, style, and tone preferences as when writing narrative documentation. For guidelines, see Best Practices for Writing Documentation, Formatting, Style, and Tone.
