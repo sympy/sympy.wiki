@@ -1,0 +1,11 @@
+==================
+General Guidelines
+==================
+Documentation is one of the most highly valued aspects of an open source project. Documentation teaches users and contributors how to use a project, how to contribute, and the standards of conduct within an open source community. But according to GitHub’s `Open Source Survey <https://opensourcesurvey.org/2017/>`_, incomplete or confusing documentation is the most commonly encountered problem in open source. This style guide aims to change that.
+
+The purpose of this style guide is to provide the SymPy community with a set of style and formatting guidelines that can be utilized and followed when writing SymPy documentation. Adhering to the guidelines offered in this style guide will bring greater consistency and clarity to SymPy’s documentation, supporting its mission to become a full-featured, open source computer algebra system (CAS).
+
+The SymPy documentation found at `docs.sympy.org <https://docs.sympy.org/latest/index.html>`_ is generated from docstrings in the source code and dedicated narrative documentation files in the `/doc/src directory <https://github.com/sympy/sympy/tree/master/doc/src>`_. Both are written in `reStructuredText <http://docutils.sourceforge.net/rst.html>`_ format extended by `Sphinx <http://www.sphinx-doc.org/en/master/>`_. Sphinx is also used to compile documentation to various formats such as HTML and LaTeX.
+
+If you are contributing to SymPy for the first time, please read our `Introduction to Contributing <https://github.com/sympy/sympy/wiki/Introduction-to-contributing>`_ page as well as this guide.
+
