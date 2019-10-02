@@ -13,7 +13,7 @@ Documentation is one of the most highly valued aspects of an open source project
 
 The purpose of this style guide is to provide the SymPy community with a set of style and formatting guidelines that can be utilized and followed when writing SymPy documentation. Adhering to the guidelines offered in this style guide will bring greater consistency and clarity to SymPy’s documentation, supporting its mission to become a full-featured, open source computer algebra system (CAS).
 
-The SymPy documentation found at `docs.sympy.org <https://docs.sympy.org/latest/index.html>`_ is generated from docstrings in the source code and dedicated narrative documentation files in the `/doc/src directory <https://github.com/sympy/sympy/tree/master/doc/src>`_. Both are written in `reStructuredText <http://docutils.sourceforge.net/rst.html>`_ format extended by `Sphinx <http://www.sphinx-doc.org/en/master/>`_. Sphinx is also used to compile documentation to various formats such as HTML and LaTeX.
+The SymPy documentation found at `docs.sympy.org <https://docs.sympy.org/latest/index.html>`_ is generated from docstrings in the source code and dedicated narrative documentation files in the `doc directory <https://github.com/sympy/sympy/tree/master/doc/src>`_. Both are written in `reStructuredText <http://docutils.sourceforge.net/rst.html>`_ format extended by `Sphinx <http://www.sphinx-doc.org/en/master/>`_. Sphinx is also used to compile documentation to various formats such as HTML and LaTeX.
 
 If you are contributing to SymPy for the first time, please read our `Introduction to Contributing <https://github.com/sympy/sympy/wiki/Introduction-to-contributing>`_ page as well as this guide.
 
@@ -54,3 +54,93 @@ The SymPy Wiki can be edited by anyone without review. It contains various types
 * Development policies (for example: https://github.com/sympy/sympy/wiki/Python-version-support-policy)
 * Release notes (for example: https://github.com/sympy/sympy/wiki/Release-Notes-for-1.5)
 * Various pages that different contributors have added
+
+Narrative Documentation Guidelines
+==================================
+
+Extensive documentation, or documentation that is not centered around an API reference, should be written as a narrative document in the Sphinx docs (located in the `doc directory <https://github.com/sympy/sympy/tree/master/doc>`_). The narrative documents do not reside in the Python source files, but as standalone restructured files in the doc directory. SymPy’s narrative documentation is defined as the collective documents, tutorials, and guides that teach users how to use SymPy.
+
+Steps to Writing Documentation
+------------------------------
+
+The first step to contributing to the code base is creating your development environment. Please find instructions on how to create your development environment in our `Development Workflow – Create Your Environment <https://github.com/sympy/sympy/wiki/Development-workflow#create-your-environment>`_ guide.
+
+Once you have created your development environment, follow these steps:
+
+1. Installation
+---------------
+
+**Debian/Ubuntu**
+
+For Debian/Ubuntu, install the prerequisites:
+
+``apt-get install python-sphinx texlive-latex-recommended dvipng librsvg2-bin imagemagick docbook2x graphviz python -m pip install sphinx-math-dollar``
+
+And do:
+
+``make html``
+
+If you get mpmath error, install python-mpmath package:
+
+``apt-get install python-mpmath``
+
+If you get matplotlib error, install python-matplotlib package:
+
+``apt-get install python-matplotlib``
+
+And to view it, do:
+
+``firefox _build/html/index.html``
+
+**Fedora**
+
+For Fedora (and maybe other RPM-based distributions), install the prerequisites:
+
+``dnf install python3-sphinx librsvg2 ImageMagick docbook2X texlive-dvipng-bin texlive-scheme-medium librsvg2-tools python -m pip install sphinx-math-dollar``
+
+After that, run:
+
+``make html``
+
+If you get mpmath error, install python3-mpmath package:
+
+``dnf install python3-mpmath``
+
+If you get matplotlib error, install python3-matplotlib package:
+
+``dnf install python3-matplotlib``
+
+And view it at:
+
+``_build/html/index.html``
+
+**Mac**
+
+For Mac, first install homebrew: https://brew.sh/
+
+Then install these packages with homebrew:
+
+``brew install imagemagick graphviz docbook librsvg``
+
+Install these packages with either pip or conda:
+
+``python -m pip install mpmath matplotlib sphinx sphinx-math-dollar``
+
+Or:
+
+``conda install -c conda-forge mpmpath matplotlib sphinx sphinx-math-dollar``
+
+**Windows 10**
+
+Making your Sphinx build successful on the Windows system is tricky because some dependencies like ``dvipng`` or ``docbook2x`` are not available.
+
+For Windows 10, however, the Windows Subsystem for Linux can be a possible workaround solution, and you can install Ubuntu shell on your Windows system after following the tutorial below:
+
+https://github.com/MicrosoftDocs/WSL/blob/live/WSL/install-win10.md
+
+In your command prompt, run ``ubuntu`` to transfer to Linux terminal, and follow the Debian/Ubuntu tutorial above to install the dependencies, and then you can run ``make html`` to build. (Note that you also have to install ``make`` via ``apt-get install make``.)
+
+If you want to change the directory in your prompt to your working folder of SymPy in the Windows file system, you can prepend ``cd /mnt/`` to your file path in Windows, and run in your shell to navigate to the folder. (Also note that Linux uses ``/`` instead of ``\`` for file paths.)
+
+This method provides better compatibility than Cygwin or MSYS2 and more convenience than a virtual machine if you partially need a Linux environment for your workflow, however this method is only viable for Windows 10 64-bit users.
+
