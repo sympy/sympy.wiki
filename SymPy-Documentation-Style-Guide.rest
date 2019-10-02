@@ -332,3 +332,25 @@ In order for Sphinx to render docstrings nicely in the HTML documentation, some 
 2. Build the Sphinx docs (``cd doc; make html``).
 3. Make sure that Sphinx doesn't output any errors.
 4. Open the page in ``_build/html`` and make sure that it is formatted correctly.
+
+Docstring Sections
+------------------
+
+In SymPy’s docstrings, it is preferred that function, class, and method docstrings consist of the following sections in this order:
+
+1. Single-Sentence Summary
+2. Explanation
+3. Examples
+4. Parameters
+5. See Also
+6. References
+
+WORK IN PROGRESS via issue `#17643 <https://github.com/sympy/sympy/issues/17643>`_: The Single-Sentence Summary and Examples sections are **required** for every docstring. Checks will not pass if these sections are not included in a docstring.
+
+Do not change the names of these supported sections, for example, the heading “Examples” as a plural should be used even if there is only one example. If you wish to include a section that is not listed in these main section headings, you can add a subheading of your choice under Explanation, Examples, or Parameters. (WORK IN PROGRESS via issue `#17618 <https://github.com/sympy/sympy/issues/17618>`_.)
+
+Additionally, SymPy will continue to support all of the section headings listed in the `NumPy Docstring Guide <https://numpydoc.readthedocs.io/en/latest/format.html>`_.
+
+Headings should be underlined with the same length in equals signs and subheadings should be underlined with the same length in hyphens.
+
+If a section is not required and that information for the function in question is unnecessary, do not use it. Unnecessary sections and cluttered docstrings can make a function harder to understand. Aim for the minimal amount of information required to understand the function.
