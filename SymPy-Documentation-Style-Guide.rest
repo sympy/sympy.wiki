@@ -1,4 +1,10 @@
-==================
+===============================
+SymPy Documentation Style Guide
+===============================
+**A Writing Resource for Documentation and Docstrings**
+
+.. contents:: Table Of Contents
+
 General Guidelines
 ==================
 Documentation is one of the most highly valued aspects of an open source project. Documentation teaches users and contributors how to use a project, how to contribute, and the standards of conduct within an open source community. But according to GitHub’s `Open Source Survey <https://opensourcesurvey.org/2017/>`_, incomplete or confusing documentation is the most commonly encountered problem in open source. This style guide aims to change that.
