@@ -354,3 +354,159 @@ Additionally, SymPy will continue to support all of the section headings listed 
 Headings should be underlined with the same length in equals signs and subheadings should be underlined with the same length in hyphens.
 
 If a section is not required and that information for the function in question is unnecessary, do not use it. Unnecessary sections and cluttered docstrings can make a function harder to understand. Aim for the minimal amount of information required to understand the function.
+
+1. Single-Sentence Summary
+--------------------------
+
+This section is **required** for every docstring and checks will not pass if it is not included (WIP issue `#17643 <https://github.com/sympy/sympy/issues/17643>`_). No heading is necessary for this section.
+
+This section consists of a one-line sentence ending in a period that describes the function, class, or method's effect.
+
+Deprecation warnings should go directly after the Single-Sentence Summary, so as to notify users right away. Deprecation warnings should be written as a note in the Sphinx directive:
+
+``.. note:: Deprecated in Sympy 0.7.1.``
+
+2. Explanation Section
+----------------------
+
+This section is encouraged. If you choose to include an Explanation section in your docstring, it should be labeled with the heading “Explanation” underlined with the same length in equals signs.
+
+This section consists of a more elaborate description of what the function, class, or method does when the concise Single-Sentence Summary will not suffice. This section should be used to clarify functionality in several sentences or paragraphs.
+
+3. Examples Section
+-------------------
+
+This section is **required** for every docstring and checks will not pass if it is not included (WIP issue `#17643 <https://github.com/sympy/sympy/issues/17643>`_). It should be labeled with the heading “Examples” (even if there is only one example) underlined with the same length in equals signs.
+
+This section consists of examples that show how the function works, called doctests. Doctests should be complicated enough that they fully demonstrate the API and functionality of the function, but simple enough that a user can understand them without too much thought. The perfect doctest tells the user exactly what they need to know about the function without reading any other part of the docstring.
+
+When multiple examples are provided, they should be separated by blank lines. Comments explaining the examples should have blank lines both above and below them.
+
+Do not think of doctests as tests. Think of them as examples that happen to be tested. They should demonstrate the API of the function to the user (i.e., what the input parameters look like, what the output looks like, and what it does). If you only want to test something, add a test to the relevant ``test_*.py file``.
+
+You can use the ``./bin/coverage_doctest.py`` script to test the doctest coverage of a file or module. Run the doctests with ``./bin/doctest``.
+
+You should only skip the testing of an example if it is impossible to test it. If necessary, testing of an example can be skipped by adding a special comment.
+
+**Example**
+
+>>> import random
+>>> random.random()      # doctest: +SKIP
+0.6868680200532414
+
+If an example is longer than 80 characters, it should be line wrapped. Examples should be line wrapped so that they are still valid Python code, using ``...`` continuation as in a Python prompt. For example, from the ODE module documentation:
+
+**Example**
+
+>>> from sympy import Function, dsolve, cos, sin
+>>> from sympy.abc import x
+>>> f = Function('f')
+>>> dsolve(cos(f(x)) - (x*sin(f(x)) - f(x)**2)*f(x).diff(x),
+... f(x), hint='1st_exact')
+Eq(x*cos(f(x)) + f(x)**3/3, C1)
+
+Here ``dsolve(cos(f(x)) - (x*sin(f(x)) - f(x)**2)*f(x).diff(x), f(x), hint='1st_exact')`` is too long, so we line break it after a comma so that it is readable, and put ``...`` on the continuation lines. If this is not done correctly, the doctests will fail. 
+
+The output of a command can also be line wrapped. No ``...`` should be used in this case. The doctester automatically accepts output that is line wrapped.
+
+**Example**
+
+>>> list(range(30))
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+22, 23, 24, 25, 26, 27, 28, 29]
+
+In general, you should run ``./bin/doctest`` to make sure your examples run correctly, and fix them if they do not.
+
+4. Parameters Section
+---------------------
+
+This section is encouraged. If you choose to include a Parameters section in your docstring, it should be labeled with the heading “Parameters” underlined with the same length in equals signs.
+
+If you have parameters listed in parentheses after a function, class, or method name, you must include a parameters section.
+
+This section consists of descriptions of the function arguments, keywords, and their respective types.
+
+Enclose variables in single backticks. The colon must be preceded by a space, or omitted if the type is absent. For the parameter types, be as precise as possible. If it is not necessary to specify a keyword argument, use ``optional``. Optional keyword parameters have default values, which are displayed as part of the function signature. They can also be detailed in the description.
+
+When a parameter can only assume one of a fixed set of values, those values can be listed in braces, with the default appearing first. When two or more input parameters have exactly the same type, shape, and description, they can be combined.
+
+If the Parameters section is not formatted correctly, the documentation build will render incorrectly.
+
+WORK IN PROGRESS via issue `#17644 <https://github.com/sympy/sympy/issues/17644>`_ and via related issue `#17618 <https://github.com/sympy/sympy/issues/17618>`_: Returns can be listed as a subheading within the Parameters section.
+
+**Example**
+
+Here is an example of a correctly formatted Parameters section::
+
+  def opt_cse(exprs, order='canonical'):
+    """ 
+    Find optimization opportunities in Adds, Muls, Pows and negative
+    coefficient Muls.
+
+    Parameters
+    ==========
+
+    exprs : list of sympy expressions
+        The expressions to optimize.
+    order : string, 'none' or 'canonical'
+        The order by which Mul and Add arguments are processed. For large
+        expressions where speed is a concern, use the setting order='none'.
+    """
+
+5. See Also Section
+-------------------
+
+This section is encouraged. If you choose to include a See Also section in your docstring, it should be labeled with the heading “See Also” underlined with the same length in equals signs.
+
+This section consists of a listing of related functions, classes, and methods. The related items can be described with a concise fragment (not a full sentence) if desired, but this is not required. If the description spans more than one line, subsequent lines must be indented.
+
+Do not reference classes with ``class:Classname``, ``class:`Classname```, or ``:class:`Classname```, but rather only by their name if they are in the same file as the See Also section, or by the full path if they are in a different file. Either way, the names listed in the See Also section should actually link to the other functions. (WORK IN PROGRESS via issue `#17619 <https://github.com/sympy/sympy/issues/17619>`_: provide a fix so that any name from the SymPy namespace links automatically so you do not have to use the full path even if the function is in a different file.)
+
+**Examples**
+
+Here is a correctly formatted See Also section with concise descriptions::
+
+  class erf(Function):
+    r"""
+    The Gauss error function.
+    
+    See Also
+    ========
+
+    erfc: Complementary error function.
+    erfi: Imaginary error function.
+    erf2: Two-argument error function.
+    erfinv: Inverse error function.
+    erfcinv: Inverse Complementary error function.
+    erf2inv: Inverse two-argument error function.
+    """
+
+Here is a correctly formatted See Also section with just a list of names::
+
+  class besselj(BesselBase):
+    r"""
+    Bessel function of the first kind.
+
+    See Also
+    ========
+
+    bessely, besseli, besselk
+    """
+
+6. References Section
+---------------------
+
+This section is encouraged. If you choose to include a References section in your docstring, it should be labeled with the heading “References” underlined with the same length in equals signs.
+
+This section consists of a list of references cited anywhere in the previous sections.
+
+The References section should include links to Wikipedia, Wolfram MathWorld, DLMF, paper citations, and/or any other resources giving general information about the function. References are meant to augment the docstring, but should not be required to understand it. References are numbered, starting from one, in the order in which they are cited.
+
+References for papers should include, in this order: reference citation, author name, title of work, journal or publication, year published, page number.
+
+**Examples**
+
+[Kozen89]
+D. Kozen, S. Landau, Polynomial Decomposition Algorithms, Journal of Symbolic Computation 7 (1989), pp. 445-456
+
+[R340]https://en.wikipedia.org/wiki/Airy_function
