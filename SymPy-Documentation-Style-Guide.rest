@@ -603,7 +603,8 @@ Docstrings for Classes that are Mathematical Functions
 SymPy is unusual in that it also has classes that are mathematical functions. The docstrings for classes that are mathematical functions should include details specific to this kind of class, as noted below:
 
 * The Explanation section should include a mathematical definition of the function. This should use LaTeX math. 
-  Use $$ for inline math and .. math:: for display math, which should be used for the main definition. The 
+  Use `$$ for inline math <https://github.com/sympy/sympy/wiki/SymPy-Documentation-Style-Guide#formatting- 
+  preferences>`_ and .. math:: for display math, which should be used for the main definition. The 
   variable names in the formulas should match the names of the parameters, and the LaTeX formatting should match 
   the LaTeX pretty printing used by SymPy. As relevant, the mathematical definitions should mention their domain 
   of definition, especially if the domain is different from the complex numbers.
@@ -628,6 +629,6 @@ SymPy is unusual in that it also has classes that are mathematical functions. Th
   important that you want to mention here, it should go in the class-level docstring as well.
 
 Best Practices for Writing Docstrings
--------------------------------------
+=====================================
 
-When writing docstrings, please follow all of the same formatting, style, and tone preferences as when writing narrative documentation. For guidelines, see Best Practices for Writing Documentation, Formatting, Style, and Tone.
+When writing docstrings, please follow all of the same formatting, style, and tone preferences as when writing narrative documentation. For guidelines, see `Best Practices for Writing Documentation <https://github.com/sympy/sympy/wiki/SymPy-Documentation-Style-Guide#best-practices-for-writing-documentation>`_, Formatting, Style, and Tone.
