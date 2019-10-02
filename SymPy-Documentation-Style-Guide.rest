@@ -262,28 +262,7 @@ To contribute to SymPy’s docstrings, please read these guidelines in full.
 
 A documentation string (docstring) is a string literal that occurs as the first statement in a module, function, class, or method definition. Such a docstring becomes the ``__doc__`` special attribute of that object.
 
-**Example**
 
-def fdiff(self, argindex=1):
-        """
-        Returns the first derivative of a Heaviside Function.
-
-        Examples
-        ========
-
-        >>> from sympy import Heaviside, diff
-        >>> from sympy.abc import x
-
-        >>> Heaviside(x).fdiff()
-        DiracDelta(x)
-
-        >>> Heaviside(x**2 - 1).fdiff()
-        DiracDelta(x**2 - 1)
-
-        >>> diff(Heaviside(x)).fdiff()
-        DiracDelta(x, 1)
-
-        """
 
 Every public function, class, and method should have a docstring that describes what it does. A public function is one that is intended to be used by the end-user, or the public. Documentation is important for public functions because they will be seen and used by many people.
 
