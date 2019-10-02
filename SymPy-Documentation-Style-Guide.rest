@@ -515,7 +515,7 @@ D. Kozen, S. Landau, Polynomial Decomposition Algorithms, Journal of Symbolic Co
 [R340]https://en.wikipedia.org/wiki/Airy_function
 
 Sample Docstring
-----------------
+================
 
 Here is an example of a correctly formatted docstring::
 
@@ -598,7 +598,7 @@ Here is an example of a correctly formatted docstring::
     """
 
 Docstrings for Classes that are Mathematical Functions
-------------------------------------------------------
+======================================================
 
 SymPy is unusual in that it also has classes that are mathematical functions. The docstrings for classes that are mathematical functions should include details specific to this kind of class, as noted below:
 
@@ -632,3 +632,79 @@ Best Practices for Writing Docstrings
 =====================================
 
 When writing docstrings, please follow all of the same formatting, style, and tone preferences as when writing narrative documentation. For guidelines, see `Best Practices for Writing Documentation <https://github.com/sympy/sympy/wiki/SymPy-Documentation-Style-Guide#best-practices-for-writing-documentation>`_, Formatting, Style, and Tone.
+
+Importing Docstrings into the Sphinx Documentation
+==================================================
+
+Here is a part of the ``doc/src/modules/geometry.txt`` file that imports the relevant docstrings from geometry module into documentation::
+
+ Utils
+ =====
+
+ .. module:: sympy.geometry.util
+
+ .. autofunction:: intersection
+
+ .. autofunction:: convex_hull
+
+ .. autofunction:: are_similar
+
+ Points
+ ======
+
+ .. module:: sympy.geometry.point
+
+ .. autoclass:: Point
+    :members:
+
+ Lines
+ =====
+
+ .. module:: sympy.geometry.line
+
+ .. autoclass:: LinearEntity
+    :members:
+
+ .. autoclass:: Line
+    :members:
+
+ .. autoclass:: Ray
+    :members:
+
+ .. autoclass:: Segment
+    :members:
+
+ Curves
+ ======
+
+ .. module:: sympy.geometry.curve
+
+ .. autoclass:: Curve
+    :members:
+
+ Ellipses
+ ========
+
+ .. module:: sympy.geometry.ellipse
+
+ .. autoclass:: Ellipse
+    :members:
+
+ .. autoclass:: Circle
+    :members:
+
+ Polygons
+ ========
+
+ .. module:: sympy.geometry.polygon
+
+ .. autoclass:: Polygon
+    :members:
+
+ .. autoclass:: RegularPolygon
+    :members:
+
+ .. autoclass:: Triangle
+    :members:
+
+First namespace is set to particular submodule (file) with ``.. module::`` directive, then docstrings are imported with ``.. autoclass::`` or ``.. autofunction::`` relative to that submodule (file). Other methods are either cumbersome to use (using full paths for all objects) or break something (importing relative to main module using ``.. module:: sympy.geometry`` breaks viewcode Sphinx extension). All files in ``doc/src/modules/`` should use this format.
