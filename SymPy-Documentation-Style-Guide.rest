@@ -1,12 +1,14 @@
 ===============================
 SymPy Documentation Style Guide
 ===============================
+
 **A Writing Resource for Documentation and Docstrings**
 
 .. contents:: Table Of Contents
 
 General Guidelines
 ==================
+
 Documentation is one of the most highly valued aspects of an open source project. Documentation teaches users and contributors how to use a project, how to contribute, and the standards of conduct within an open source community. But according to GitHub’s `Open Source Survey <https://opensourcesurvey.org/2017/>`_, incomplete or confusing documentation is the most commonly encountered problem in open source. This style guide aims to change that.
 
 The purpose of this style guide is to provide the SymPy community with a set of style and formatting guidelines that can be utilized and followed when writing SymPy documentation. Adhering to the guidelines offered in this style guide will bring greater consistency and clarity to SymPy’s documentation, supporting its mission to become a full-featured, open source computer algebra system (CAS).
@@ -15,3 +17,40 @@ The SymPy documentation found at `docs.sympy.org <https://docs.sympy.org/latest/
 
 If you are contributing to SymPy for the first time, please read our `Introduction to Contributing <https://github.com/sympy/sympy/wiki/Introduction-to-contributing>`_ page as well as this guide.
 
+Types of Documentation
+======================
+
+There are four main locations where SymPy’s documentation can be found:
+
+**SymPy Website** https://sympy.org
+
+The SymPy website’s primary function is to advertise the software to users and developers. It also serves as an initial location to point viewers to other relevant resources on the web. The SymPy website has basic information on SymPy and how to obtain it, as well as examples to advertise it to users, but it does not have technical documentation. The source files are located in the SymPy `webpage directory <https://github.com/sympy/sympy.github.com>`_. Appropriate items for the website are:
+
+* General descriptions of what SymPy and the SymPy community are
+* Explanations/demonstrations of major software features
+* Listings of other major software that uses SymPy
+* Getting started info for users (download and install instructions)
+* Getting started info for developers
+* Where users can get help and support on using SymPy
+* News about SymPy
+
+**SymPy Documentation** https://docs.sympy.org
+
+This is the main place where users go to learn how to use SymPy. It contains a tutorial for SymPy as well as technical documentation for all of the modules. The source files are hosted in the main SymPy repository in the `doc directory <https://github.com/sympy/sympy/tree/master/doc>`_ at and are built using the `Sphinx site generator <http://www.sphinx-doc.org/en/master/>`_ and uploaded to the docs.sympy.org site automatically. The docs website also contains a built-in shell (SymPy Live) that allows users to interactively execute examples. There are two primary types of pages that are generated from different source files in the docs directory:
+
+* Narrative Pages: reStructuredText files that correspond to manually written documentation pages not present in the Python source code. Examples are the `tutorial RST files <https://github.com/sympy/sympy/tree/master/doc/src/tutorial>`_. In general, if your documentation is not API documentation it belongs in a narrative page.
+* API Documentation Pages: reStructuredText files that contain directives that generate the Application Programming Interface documentation. These are automatically generated from the SymPy Python source code.
+
+**SymPy Source Code** https://github.com/sympy/sympy
+
+Most functions and classes have documentation written inside it in the form of a docstring, which explains the function and includes examples called doctests. The purpose of these docstrings are to explain the API of that class or function. The doctests examples are tested as part of the test suite, so that we know that they always produce the output that they say that they do. Here is an `example docstring <https://github.com/sympy/sympy/blob/b176f6a1d9890b42dc361857c887992315e3d5ad/sympy/functions/elementary/complexes.py#L22-L47>`_. Most docstrings are also automatically included in the Sphinx documentation above, so that they appear on the SymPy Documentation website. Here is that `same docstring <https://docs.sympy.org/latest/modules/functions/elementary.html#sympy.functions.elementary.complexes.im>`_ on the SymPy website. The docstrings are formatted in a specific way so that Sphinx can render them correctly for the docs website. The SymPy sources all contain sparse technical documentation in the form of source code comments, although this does not generally constitute anything substantial and is not displayed on the documentation website.
+
+**SymPy Wiki** https://github.com/sympy/sympy/wiki
+
+The SymPy Wiki can be edited by anyone without review. It contains various types of documentation, including:
+
+* High-level developer documentation (for example: https://github.com/sympy/sympy/wiki/Args-Invariant)
+* Guides for new contributors (for example: https://github.com/sympy/sympy/wiki/Introduction-to-contributing)
+* Development policies (for example: https://github.com/sympy/sympy/wiki/Python-version-support-policy)
+* Release notes (for example: https://github.com/sympy/sympy/wiki/Release-Notes-for-1.5)
+* Various pages that different contributors have added
