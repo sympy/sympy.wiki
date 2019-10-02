@@ -272,26 +272,26 @@ A documentation string (docstring) is a string literal that occurs as the first 
 
 Here is a basic docstring::
 
-  def fdiff(self, argindex=1):
-        """
-        Returns the first derivative of a Heaviside Function.
+ def fdiff(self, argindex=1):
+    """
+    Returns the first derivative of a Heaviside Function.
 
-        Examples
-        ========
+    Examples
+    ========
 
-        >>> from sympy import Heaviside, diff
-        >>> from sympy.abc import x
+    >>> from sympy import Heaviside, diff
+    >>> from sympy.abc import x
 
-        >>> Heaviside(x).fdiff()
-        DiracDelta(x)
+    >>> Heaviside(x).fdiff()
+    DiracDelta(x)
 
-        >>> Heaviside(x**2 - 1).fdiff()
-        DiracDelta(x**2 - 1)
+    >>> Heaviside(x**2 - 1).fdiff()
+    DiracDelta(x**2 - 1)
 
-        >>> diff(Heaviside(x)).fdiff()
-        DiracDelta(x, 1)
+    >>> diff(Heaviside(x)).fdiff()
+    DiracDelta(x, 1)
 
-        """
+    """
 
 Every public function, class, and method should have a docstring that describes what it does. A public function is one that is intended to be used by the end-user, or the public. Documentation is important for public functions because they will be seen and used by many people.
 
@@ -438,7 +438,7 @@ WORK IN PROGRESS via issue `#17644 <https://github.com/sympy/sympy/issues/17644>
 
 Here is an example of a correctly formatted Parameters section::
 
-  def opt_cse(exprs, order='canonical'):
+ def opt_cse(exprs, order='canonical'):
     """ 
     Find optimization opportunities in Adds, Muls, Pows and negative
     coefficient Muls.
@@ -451,6 +451,7 @@ Here is an example of a correctly formatted Parameters section::
     order : string, 'none' or 'canonical'
         The order by which Mul and Add arguments are processed. For large
         expressions where speed is a concern, use the setting order='none'.
+
     """
 
 5. See Also Section
@@ -466,7 +467,7 @@ Do not reference classes with ``class:Classname``, ``class:`Classname```, or ``:
 
 Here is a correctly formatted See Also section with concise descriptions::
 
-  class erf(Function):
+ class erf(Function):
     r"""
     The Gauss error function.
     
@@ -479,11 +480,12 @@ Here is a correctly formatted See Also section with concise descriptions::
     erfinv: Inverse error function.
     erfcinv: Inverse Complementary error function.
     erf2inv: Inverse two-argument error function.
+
     """
 
 Here is a correctly formatted See Also section with just a list of names::
 
-  class besselj(BesselBase):
+ class besselj(BesselBase):
     r"""
     Bessel function of the first kind.
 
@@ -491,6 +493,7 @@ Here is a correctly formatted See Also section with just a list of names::
     ========
 
     bessely, besseli, besselk
+
     """
 
 6. References Section
@@ -510,3 +513,86 @@ References for papers should include, in this order: reference citation, author 
 D. Kozen, S. Landau, Polynomial Decomposition Algorithms, Journal of Symbolic Computation 7 (1989), pp. 445-456
 
 [R340]https://en.wikipedia.org/wiki/Airy_function
+
+Sample Docstring
+----------------
+
+Here is an example of a correctly formatted docstring::
+
+ class gamma(Function):
+    r"""
+    The gamma function
+
+    .. math::
+        \Gamma(x) := \int^{\infty}_{0} t^{x-1} e^{-t} \mathrm{d}t.
+   
+    Explanation
+    ===========
+
+    The ``gamma`` function implements the function which passes through the
+    values of the factorial function (i.e., `\Gamma(n) = (n - 1)!`), when n is
+    an integer. More generally, `\Gamma(z)` is defined in the whole complex
+    plane except at the negative integers where there are simple poles.
+
+    Examples
+    ========
+
+    >>> from sympy import S, I, pi, oo, gamma
+    >>> from sympy.abc import x
+
+    Several special values are known:
+
+    >>> gamma(1)
+    1
+    >>> gamma(4)
+    6
+    >>> gamma(S(3)/2)
+    sqrt(pi)/2
+
+    The Gamma function obeys the mirror symmetry:
+
+    >>> from sympy import conjugate
+    >>> conjugate(gamma(x))
+    gamma(conjugate(x))
+
+    Differentiation with respect to x is supported:
+
+    >>> from sympy import diff
+    >>> diff(gamma(x), x)
+    gamma(x)*polygamma(0, x)
+
+    Series expansion is also supported:
+
+    >>> from sympy import series
+    >>> series(gamma(x), x, 0, 3)
+    1/x - EulerGamma + x*(EulerGamma**2/2 + pi**2/12) + x**2*(-EulerGamma*pi**2/12 +   
+    polygamma(2, 1)/6 - EulerGamma**3/6) + O(x**3)
+
+    We can numerically evaluate the gamma function to arbitrary precision
+    on the whole complex plane:
+
+    >>> gamma(pi).evalf(40)
+    2.288037795340032417959588909060233922890
+    >>> gamma(1+I).evalf(20)
+    0.49801566811835604271 - 0.15494982830181068512*I
+
+    See Also
+    ========
+
+    lowergamma: Lower incomplete gamma function.
+    uppergamma: Upper incomplete gamma function.
+    polygamma: Polygamma function.
+    loggamma: Log Gamma function.
+    digamma: Digamma function.
+    trigamma: Trigamma function.
+    sympy.functions.special.beta_functions.beta: Euler Beta function.
+
+    References
+    ==========
+
+    .. [1] https://en.wikipedia.org/wiki/Gamma_function
+    .. [2] http://dlmf.nist.gov/5
+    .. [3] http://mathworld.wolfram.com/GammaFunction.html
+    .. [4] http://functions.wolfram.com/GammaBetaErf/Gamma/
+
+    """
