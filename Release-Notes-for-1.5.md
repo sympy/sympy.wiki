@@ -367,6 +367,8 @@ in addition to the automatic listing below.**
   * special: fix _add_bsplines ([#16359](https://github.com/sympy/sympy/pull/16359) by [@Corwinpro](https://github.com/Corwinpro))
 
 * geometry
+  * wrote excenters method to Polygon class. ([#13363](https://github.com/sympy/sympy/pull/13363) by [@czgdp1807](https://github.com/czgdp1807) and [@Newman101](https://github.com/Newman101))
+
   * Multiplying a factor by point's coordinates has been implemented. ([#17655](https://github.com/sympy/sympy/pull/17655) by [@drnextgis](https://github.com/drnextgis))
 
   - added methods in the polygon class to calculate section modulus, polar second moment of area and first moment of area of a two-dimensional polygon ([#17153](https://github.com/sympy/sympy/pull/17153) by [@ishanaj](https://github.com/ishanaj))
