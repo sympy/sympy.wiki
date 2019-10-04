@@ -74,6 +74,10 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  - Added a new predicate `is_symmetric` to test out if a permutation group is a symmetric group. ([#17677](https://github.com/sympy/sympy/pull/17677) by [@sylee957](https://github.com/sylee957))
+
+  - Added a new predicate `is_alternating` to test out if a permutation group is a alternating group. ([#17677](https://github.com/sympy/sympy/pull/17677) by [@sylee957](https://github.com/sylee957))
+
   - Fixed `PermutationGroup.is_primitive()` giving an error for a group that is not transitive, instead of giving `False`. ([#17680](https://github.com/sympy/sympy/pull/17680) by [@sylee957](https://github.com/sylee957))
 
   * Reduce sympy import time by 20% by inlining definitions in polyhedron ([#17662](https://github.com/sympy/sympy/pull/17662) by [@oscarbenjamin](https://github.com/oscarbenjamin))
