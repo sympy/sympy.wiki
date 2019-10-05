@@ -43,6 +43,10 @@ in addition to the automatic listing below.**
   * Fix a bug where multiplication of a complex number by a quaternion is performed in the wrong order. ([#17551](https://github.com/sympy/sympy/pull/17551) by [@maxencemayrand](https://github.com/maxencemayrand))
 
 * assumptions
+  - Fixed `refine(re(x), Q.imaginary(x))` giving python zero instead of sympy zero. ([#17700](https://github.com/sympy/sympy/pull/17700) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `refine(im(x), Q.real(x))` giving python zero instead of sympy zero. ([#17700](https://github.com/sympy/sympy/pull/17700) by [@sylee957](https://github.com/sylee957))
+
   * Improved the code in sathandlers to speed up satask. ([#17379](https://github.com/sympy/sympy/pull/17379) by [@ShubhamKJha](https://github.com/ShubhamKJha))
 
   * Queries for properties of matrices have been fixed, like. `Q.hermitian`, etc. ([#17336](https://github.com/sympy/sympy/pull/17336) by [@czgdp1807](https://github.com/czgdp1807))
