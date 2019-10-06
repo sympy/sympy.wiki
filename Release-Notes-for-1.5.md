@@ -132,6 +132,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * Fix `get_integer_part` for the case `expr=S(0)`, `return_ints=True` (should return `0,0` instead of `None, None, None, None`) ([#17682](https://github.com/sympy/sympy/pull/17682) by [@theHamsta](https://github.com/theHamsta))
+
   - Fixed `Mod(Pow(a, b, evaluate=False), c)` returning non-sympified integer output if `a, b, c` are numeric integers. ([#17637](https://github.com/sympy/sympy/pull/17637) by [@sylee957](https://github.com/sylee957))
 
   - Extended modular exponentiation computation for nested integer powers, so it can efficiently compute the modulus of a tetration. ([#17637](https://github.com/sympy/sympy/pull/17637) by [@sylee957](https://github.com/sylee957))
