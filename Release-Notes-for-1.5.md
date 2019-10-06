@@ -646,6 +646,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Added symbol for printing `ProductSet`. ([#17561](https://github.com/sympy/sympy/pull/17561) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed parenthesis for set operators `Union`, `Intersection`, `SymmetricDifference`, `Complement`, and `ProductSet` for mathml presentation printer. ([#17561](https://github.com/sympy/sympy/pull/17561) by [@sylee957](https://github.com/sylee957))
+
   * Fixed printing Permutation with srepr ([#17662](https://github.com/sympy/sympy/pull/17662) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `rust_code` now executes correct method for `MatrixSymbol` elements. ([#17635](https://github.com/sympy/sympy/pull/17635) by [@czgdp1807](https://github.com/czgdp1807))
