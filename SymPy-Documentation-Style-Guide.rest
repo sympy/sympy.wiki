@@ -76,25 +76,25 @@ Once you have created your development environment, follow these steps:
 
 **Debian/Ubuntu**
 
-For Debian/Ubuntu, install the prerequisites:
+For Debian/Ubuntu, install the prerequisites::
 
-``apt-get install python-sphinx texlive-latex-recommended dvipng librsvg2-bin imagemagick docbook2x graphviz python -m pip install sphinx-math-dollar``
+   apt-get install python-sphinx texlive-latex-recommended dvipng librsvg2-bin imagemagick docbook2x graphviz python -m pip install sphinx-math-dollar
 
-And do:
+And do::
 
-``make html``
+   make html
 
-If you get mpmath error, install python-mpmath package:
+If you get mpmath error, install python-mpmath package::
 
-``apt-get install python-mpmath``
+   apt-get install python-mpmath
 
-If you get matplotlib error, install python-matplotlib package:
+If you get matplotlib error, install python-matplotlib package::
 
-``apt-get install python-matplotlib``
+   apt-get install python-matplotlib
 
-And to view it, do:
+And to view it, do::
 
-``firefox _build/html/index.html``
+   firefox _build/html/index.html
 
 **Fedora**
 
