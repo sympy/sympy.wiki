@@ -266,6 +266,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * Fixed maximum recursion errors and improved performance for `stirling`. ([#17707](https://github.com/sympy/sympy/pull/17707) by [@sachin-4099](https://github.com/sachin-4099) and [@sylee957](https://github.com/sylee957))
+
   * made digamma and trigamma into Function subclasses ([#17615](https://github.com/sympy/sympy/pull/17615) by [@arun-y99](https://github.com/arun-y99) and [@sylee957](https://github.com/sylee957))
 
   * added debug function to capture relevant information. ([#17670](https://github.com/sympy/sympy/pull/17670) by [@kenluck2001](https://github.com/kenluck2001))
