@@ -622,6 +622,10 @@ in addition to the automatic listing below.**
   * added functions `wigner_d_small` and `wigner_d`. ([#12767](https://github.com/sympy/sympy/pull/12767) by [@czgdp1807](https://github.com/czgdp1807) and [@oscarlazoarjona](https://github.com/oscarlazoarjona))
 
 * plotting
+  - `textplot` correctly handles the singularities and imaginary values encountered in plot ([#17727](https://github.com/sympy/sympy/pull/17727) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed misaligned x-axes labeling in `textplot` ([#17727](https://github.com/sympy/sympy/pull/17727) by [@sylee957](https://github.com/sylee957))
+
   -  functionalities of adding markers, annotations, rectangles, filling color in a plot have been added to the matplotlib backend of the plotting module ([#17345](https://github.com/sympy/sympy/pull/17345) by [@ishanaj](https://github.com/ishanaj))
 
   * Plotting of `Piecewise` with `Eq` or `Ne` works. ([#17460](https://github.com/sympy/sympy/pull/17460) by [@oscargus](https://github.com/oscargus))
