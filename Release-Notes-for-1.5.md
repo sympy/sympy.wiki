@@ -622,6 +622,8 @@ in addition to the automatic listing below.**
   * added functions `wigner_d_small` and `wigner_d`. ([#12767](https://github.com/sympy/sympy/pull/12767) by [@czgdp1807](https://github.com/czgdp1807) and [@oscarlazoarjona](https://github.com/oscarlazoarjona))
 
 * plotting
+  - Fixed `plot_implicit` for composite boolean regions like `(y > 2) & (y > x)` ([#17711](https://github.com/sympy/sympy/pull/17711) by [@sylee957](https://github.com/sylee957))
+
   - `textplot` correctly handles the singularities and imaginary values encountered in plot ([#17727](https://github.com/sympy/sympy/pull/17727) by [@sylee957](https://github.com/sylee957))
 
   - Fixed misaligned x-axes labeling in `textplot` ([#17727](https://github.com/sympy/sympy/pull/17727) by [@sylee957](https://github.com/sylee957))
@@ -656,6 +658,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Fixed `str` to print `Xor` to the python operator `^`. ([#17711](https://github.com/sympy/sympy/pull/17711) by [@sylee957](https://github.com/sylee957))
+
   * `numexpr` now supports `Piecewise` ([#17673](https://github.com/sympy/sympy/pull/17673) by [@czgdp1807](https://github.com/czgdp1807) and [@louisabraham](https://github.com/louisabraham))
 
   * `print_gtk` now works with python3. ([#14202](https://github.com/sympy/sympy/pull/14202) by [@oscargus](https://github.com/oscargus) and [@TitanSnow](https://github.com/TitanSnow))
