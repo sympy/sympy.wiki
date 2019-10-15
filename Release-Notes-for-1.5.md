@@ -662,6 +662,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * Printing of multivariate ImageSets is fixed. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Fixed `str` to print `Xor` to the python operator `^`. ([#17711](https://github.com/sympy/sympy/pull/17711) by [@sylee957](https://github.com/sylee957))
 
   * `numexpr` now supports `Piecewise` ([#17673](https://github.com/sympy/sympy/pull/17673) by [@czgdp1807](https://github.com/czgdp1807) and [@louisabraham](https://github.com/louisabraham))
@@ -812,6 +814,12 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * ImageSet can now represent sets of nested tuples and can have base sets that are nested ProductSets without flattening. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * The definition of ImageSet is now tightened so that in `ImageSet(lamda, S1, S2, ...)` the number of set arguments must match the number of arguments accepted by the lamda function. Also `ImageSet` no longer implicitly combines arguments into a flattened `ProductSet` so `ImageSet(lamda, S1*S2, S3)` is not equivalent to `ImageSet(lamda, S1, S2, S2)`. This means that `ImageSet` is well defined in all cases including when mixing sets of tuples and `ProductSet` as base sets: the set `ImageSet(lamda, S1, S2, ...)` always means that set of `lamda(x1, x2, ...)` where `x1` in `S1`, etc. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * ImageSet now has attributes base_sets which returns a list of sets and base_pset which returns a ProductSet of the basesets. In the new tighter definition of `ImageSet` these are more useful than the `base_set` attribute. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Added `PowerSet` for representing symbolic power set. ([#17581](https://github.com/sympy/sympy/pull/17581) by [@sylee957](https://github.com/sylee957))
 
   - Fixed table-of-contents in the set documentation. ([#17581](https://github.com/sympy/sympy/pull/17581) by [@sylee957](https://github.com/sylee957))
