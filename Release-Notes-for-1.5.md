@@ -916,6 +916,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  - added method in dsolve to solve 2nd order ode in hyper functions ([#17603](https://github.com/sympy/sympy/pull/17603) by [@RituRajSingh878](https://github.com/RituRajSingh878))
+
   * checkodesol now works for series solutions of ODEs. ([#17588](https://github.com/sympy/sympy/pull/17588) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - `nonlinsolve` will not return unevaluated `ConditionSet` with `FiniteSet` in its `condition` parameter, instead, it will use a relational `And(Eq(...) ...)` for the parameter for depicting the system of unsolved equations. ([#17651](https://github.com/sympy/sympy/pull/17651) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sylee957](https://github.com/sylee957))
