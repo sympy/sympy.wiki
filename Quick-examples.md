@@ -1,5 +1,6 @@
 This page gives quick examples of common symbolic calculations in SymPy. Print it and keep it under your pillow!
-<!-- wikitest release -->
+
+Also take a look at the [introductory tutorial](https://docs.sympy.org/latest/tutorial/index.html).
 
 ## Elementary operations
 ```py
