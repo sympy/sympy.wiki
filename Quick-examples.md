@@ -49,8 +49,8 @@ Suppressing evaluation :
 ```
 Allowing evaluation
 ```python
->>> latex('exp(x*2)/2')
-'exp(x*2)/2'
+>>> latex(exp(x*2)/2)
+'\\frac{e^{2 x}}{2}'
 ```
 
 ## Algebra
