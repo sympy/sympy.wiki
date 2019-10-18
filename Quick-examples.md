@@ -6,7 +6,7 @@ This page gives quick examples of common symbolic calculations in SymPy. Print i
  >>> from sympy import *
  >>> x, y, z, t = symbols('x y z t')
  >>> k, m, n = symbols('k m n', integer=True)
- >>> f, g, h = map(Function, 'fgh')
+ >>> f, g, h = symbols('fgh', cls=Function)
 ```
 
 ### Construct a symbolic expression
