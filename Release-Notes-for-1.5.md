@@ -132,6 +132,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * Some bugs when running without the cache have been fixed. ([#17704](https://github.com/sympy/sympy/pull/17704) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * test_var is using `exec` instead of calling `var` directly ([#17705](https://github.com/sympy/sympy/pull/17705) by [@sachin-4099](https://github.com/sachin-4099))
 
   * sympy.core.function.nfloat() now handles ExprCondPair expressions, Boolean expressions and expressions that are subclasses of MatrixBase. ([#17706](https://github.com/sympy/sympy/pull/17706) by [@molysgaard](https://github.com/molysgaard) and [@sylee957](https://github.com/sylee957))
