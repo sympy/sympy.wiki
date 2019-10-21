@@ -918,6 +918,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * `solve` now acknowledges `dict=True` for Relational args ([#17723](https://github.com/sympy/sympy/pull/17723) by [@AtharvaKhare](https://github.com/AtharvaKhare) and [@czgdp1807](https://github.com/czgdp1807))
+
   - added method in dsolve to solve 2nd order ode in hyper functions ([#17603](https://github.com/sympy/sympy/pull/17603) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * checkodesol now works for series solutions of ODEs. ([#17588](https://github.com/sympy/sympy/pull/17588) by [@oscarbenjamin](https://github.com/oscarbenjamin))
