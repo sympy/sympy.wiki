@@ -453,6 +453,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  - Fixed `Matrix.gauss_jordan_solve` raising `ShapeError` for immutable matrices. ([#17769](https://github.com/sympy/sympy/pull/17769) by [@sylee957](https://github.com/sylee957))
+
   - Fixed `Add(ZeroMatrix(2, 2), ZeroMatrix(2, 2))` or other similar expressions giving `S.Zero` instead of `ZeroMatrix`. ([#17630](https://github.com/sympy/sympy/pull/17630) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `Matrix.orthogonalize` and `Matrix.QRdecomposition` giving wrong result for complex vectors because of using dot without conjugation. ([#17589](https://github.com/sympy/sympy/pull/17589) by [@sylee957](https://github.com/sylee957))
@@ -918,6 +920,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  - Fixed `linsolve` raising errors for `ImmutableMatrix`. ([#17769](https://github.com/sympy/sympy/pull/17769) by [@sylee957](https://github.com/sylee957))
+
   * `solve` now acknowledges `dict=True` for Relational args ([#17723](https://github.com/sympy/sympy/pull/17723) by [@AtharvaKhare](https://github.com/AtharvaKhare) and [@czgdp1807](https://github.com/czgdp1807))
 
   - added method in dsolve to solve 2nd order ode in hyper functions ([#17603](https://github.com/sympy/sympy/pull/17603) by [@RituRajSingh878](https://github.com/RituRajSingh878))
