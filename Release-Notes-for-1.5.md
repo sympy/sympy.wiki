@@ -132,6 +132,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  - In the (old) assumptions, `complex=True` now implies `finite=True`. Note that the default assumption for Symbol is `complex=None`, which allows for the possibility for it to be infinite. ([#17699](https://github.com/sympy/sympy/pull/17699) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@ShubhamKJha](https://github.com/ShubhamKJha))
+
   * Some bugs when running without the cache have been fixed. ([#17704](https://github.com/sympy/sympy/pull/17704) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * test_var is using `exec` instead of calling `var` directly ([#17705](https://github.com/sympy/sympy/pull/17705) by [@sachin-4099](https://github.com/sachin-4099))
