@@ -653,6 +653,8 @@ in addition to the automatic listing below.**
   - plotting module can now create subplots i.e can plot more than one plot in a single figure using `PlotGrid` ([#16276](https://github.com/sympy/sympy/pull/16276) by [@ishanaj](https://github.com/ishanaj))
 
 * polys
+  * get_dixon_matrix() now computes only the necessary monomials for the Dixon matrix. ([#17749](https://github.com/sympy/sympy/pull/17749) by [@ctsiagkalis](https://github.com/ctsiagkalis))
+
   * Poly(domain='RR[x, y]') now works ([#14396](https://github.com/sympy/sympy/pull/14396) by [@3nr1c](https://github.com/3nr1c))
 
   * The zero roots are added after non-trivial roots have been translated ([#17200](https://github.com/sympy/sympy/pull/17200) by [@aaditkamat](https://github.com/aaditkamat))
