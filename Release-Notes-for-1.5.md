@@ -824,6 +824,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  - `Set.powerset` will return `PowerSet` instead of `None` for infinite sets. ([#17775](https://github.com/sympy/sympy/pull/17775) by [@sylee957](https://github.com/sylee957))
+
   * ImageSet can now represent sets of nested tuples and can have base sets that are nested ProductSets without flattening. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The definition of ImageSet is now tightened so that in `ImageSet(lamda, S1, S2, ...)` the number of set arguments must match the number of arguments accepted by the lamda function. Also `ImageSet` no longer implicitly combines arguments into a flattened `ProductSet` so `ImageSet(lamda, S1*S2, S3)` is not equivalent to `ImageSet(lamda, S1, S2, S2)`. This means that `ImageSet` is well defined in all cases including when mixing sets of tuples and `ProductSet` as base sets: the set `ImageSet(lamda, S1, S2, ...)` always means that set of `lamda(x1, x2, ...)` where `x1` in `S1`, etc. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
