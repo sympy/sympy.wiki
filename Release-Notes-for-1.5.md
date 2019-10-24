@@ -621,6 +621,8 @@ in addition to the automatic listing below.**
   * Fixed bug in `NO.get_subNO`. ([#17475](https://github.com/sympy/sympy/pull/17475) by [@oscargus](https://github.com/oscargus))
 
 * physics.units
+  * Refactory of the units module. Scale factors and dimensions are now both global and relative to single unit systems. ([#17766](https://github.com/sympy/sympy/pull/17766) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Updated the values of physical constants (such as Planck's constant) to reflect the current [2018 CODATA values](https://physics.nist.gov/cuu/pdf/wallet_2018.pdf). ([#17273](https://github.com/sympy/sympy/pull/17273) by [@CameronKing](https://github.com/CameronKing))
 
   * More physical constant are derived from their fundamental definitions. ([#17273](https://github.com/sympy/sympy/pull/17273) by [@CameronKing](https://github.com/CameronKing))
