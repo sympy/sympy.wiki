@@ -80,6 +80,12 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  - Fixed `PermutationGroup.is_cyclic` giving wrong result for the cyclic groups created with explicitly specified generators. ([#17781](https://github.com/sympy/sympy/pull/17781) by [@sylee957](https://github.com/sylee957))
+
+  - `PermutationGroup.is_cyclic` automatically updates the cache for `is_abelian`. ([#17781](https://github.com/sympy/sympy/pull/17781) by [@sylee957](https://github.com/sylee957))
+
+  - Improved the algorithm of `PermutationGroup.is_cyclic` to detect some trivial cases like the group order of `15`, `35`, etc. ([#17781](https://github.com/sympy/sympy/pull/17781) by [@sylee957](https://github.com/sylee957))
+
   - Added a new predicate `is_symmetric` to test out if a permutation group is a symmetric group. ([#17677](https://github.com/sympy/sympy/pull/17677) by [@sylee957](https://github.com/sylee957))
 
   - Added a new predicate `is_alternating` to test out if a permutation group is a alternating group. ([#17677](https://github.com/sympy/sympy/pull/17677) by [@sylee957](https://github.com/sylee957))
