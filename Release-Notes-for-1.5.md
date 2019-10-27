@@ -680,6 +680,10 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Added `tensorflow_version` option for tensorflow code printers. ([#17103](https://github.com/sympy/sympy/pull/17103) by [@czgdp1807](https://github.com/czgdp1807) and [@sylee957](https://github.com/sylee957))
+
+  - Fixed lambdify for tensorflow version >= 2. ([#17103](https://github.com/sympy/sympy/pull/17103) by [@czgdp1807](https://github.com/czgdp1807) and [@sylee957](https://github.com/sylee957))
+
   * Printing of multivariate ImageSets is fixed. ([#17593](https://github.com/sympy/sympy/pull/17593) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - Fixed `str` to print `Xor` to the python operator `^`. ([#17711](https://github.com/sympy/sympy/pull/17711) by [@sylee957](https://github.com/sylee957))
