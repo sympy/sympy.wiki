@@ -940,6 +940,8 @@ in addition to the automatic listing below.**
   * logcombine: log(x) + log(2) will now combine without the use of `force` ([#16429](https://github.com/sympy/sympy/pull/16429) by [@jmig5776](https://github.com/jmig5776) and [@smichr](https://github.com/smichr))
 
 * solvers
+  * Fixes **NotImplementedError** for an equation containing absolute value in Python 3 ([#17767](https://github.com/sympy/sympy/pull/17767) by [@sachin-4099](https://github.com/sachin-4099))
+
   - Fixed `linsolve` raising errors for `ImmutableMatrix`. ([#17769](https://github.com/sympy/sympy/pull/17769) by [@sylee957](https://github.com/sylee957))
 
   * `solve` now acknowledges `dict=True` for Relational args ([#17723](https://github.com/sympy/sympy/pull/17723) by [@AtharvaKhare](https://github.com/AtharvaKhare) and [@czgdp1807](https://github.com/czgdp1807))
