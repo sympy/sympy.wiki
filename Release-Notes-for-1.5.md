@@ -684,6 +684,14 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  - Added constants `S.Exp1`, `S.GoldenRatio`, `S.EulerGamma`, `S.Catalan`, `S.Nan`, `S.Infinity` and `S.NegativeInfinity` for `mpmath` printer. ([#17815](https://github.com/sympy/sympy/pull/17815) by [@sylee957](https://github.com/sylee957))
+
+  - Added constants `S.Exp1`, `S.Pi`, `S.EulerGamma`, `S.Nan`, `S.Infinity` and `S.NegativeInfinity` for `numpy` printer. ([#17815](https://github.com/sympy/sympy/pull/17815) by [@sylee957](https://github.com/sylee957))
+
+  - Added constants `S.GoldenRatio`, `S.Pi` for `scipy` printer. ([#17815](https://github.com/sympy/sympy/pull/17815) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `scipy` printer printing the wrong constant for `S.Exp1`. ([#17815](https://github.com/sympy/sympy/pull/17815) by [@sylee957](https://github.com/sylee957))
+
   - Added `tensorflow_version` option for tensorflow code printers. ([#17103](https://github.com/sympy/sympy/pull/17103) by [@czgdp1807](https://github.com/czgdp1807) and [@sylee957](https://github.com/sylee957))
 
   - Fixed lambdify for tensorflow version >= 2. ([#17103](https://github.com/sympy/sympy/pull/17103) by [@czgdp1807](https://github.com/czgdp1807) and [@sylee957](https://github.com/sylee957))
