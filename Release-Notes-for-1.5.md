@@ -80,6 +80,8 @@ in addition to the automatic listing below.**
   * support for recognizing diagonalized vectors. ([#16549](https://github.com/sympy/sympy/pull/16549) by [@Upabjojr](https://github.com/Upabjojr))
 
 * combinatorics
+  - Defined `Eq` for `Permutation` of same degree. ([#17793](https://github.com/sympy/sympy/pull/17793) by [@sylee957](https://github.com/sylee957))
+
   - Fixed `PermutationGroup.is_cyclic` giving wrong result for the cyclic groups created with explicitly specified generators. ([#17781](https://github.com/sympy/sympy/pull/17781) by [@sylee957](https://github.com/sylee957))
 
   - `PermutationGroup.is_cyclic` automatically updates the cache for `is_abelian`. ([#17781](https://github.com/sympy/sympy/pull/17781) by [@sylee957](https://github.com/sylee957))
