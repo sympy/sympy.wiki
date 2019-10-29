@@ -1126,6 +1126,8 @@ in addition to the automatic listing below.**
   * fixes a bug in generated code with unused array arguments ([#16792](https://github.com/sympy/sympy/pull/16792) by [@spcornelius](https://github.com/spcornelius))
 
 * other
+  - Added a new documentation style guide ([#17715](https://github.com/sympy/sympy/pull/17715) by [@lglattly](https://github.com/lglattly))
+
   * The headers in docstrings for "Examples", "See Also", "References" and so on are now rendered larger in the HTML documentation. ([#17675](https://github.com/sympy/sympy/pull/17675) by [@asmeurer](https://github.com/asmeurer))
 
   - PyPy 3 is now tested and supported. ([#17607](https://github.com/sympy/sympy/pull/17607) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
