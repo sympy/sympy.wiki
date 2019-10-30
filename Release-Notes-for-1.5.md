@@ -426,6 +426,8 @@ in addition to the automatic listing below.**
   * Fix `p_parameter` for Parabolas with symbolic variables ([#16601](https://github.com/sympy/sympy/pull/16601) by [@jsbarbosa](https://github.com/jsbarbosa) and [@sidhantnagpal](https://github.com/sidhantnagpal))
 
 * integrals
+  * Added some documentation on the integration internals to the integration documentation in Sphinx. ([#17698](https://github.com/sympy/sympy/pull/17698) by [@asmeurer](https://github.com/asmeurer))
+
   * Added an improvement to gather more information to enhance debugging functionality of the integration module. ([#17670](https://github.com/sympy/sympy/pull/17670) by [@kenluck2001](https://github.com/kenluck2001))
 
   * Refactory of RUBI in order to allow generating a decision tree. ([#17614](https://github.com/sympy/sympy/pull/17614) by [@Upabjojr](https://github.com/Upabjojr))
@@ -628,6 +630,8 @@ in addition to the automatic listing below.**
   * Pow expressions handled in Commutator expansion ([#16423](https://github.com/sympy/sympy/pull/16423) by [@versusvoid](https://github.com/versusvoid))
 
 * physics.secondquant
+  * Added `FockStateFermionBra` and `FockStateFermionKet` to `sympy.physics.secondquant.__all__`. ([#17698](https://github.com/sympy/sympy/pull/17698) by [@asmeurer](https://github.com/asmeurer))
+
   * Fixed bug in `NO.get_subNO`. ([#17475](https://github.com/sympy/sympy/pull/17475) by [@oscargus](https://github.com/oscargus))
 
 * physics.units
@@ -1126,6 +1130,10 @@ in addition to the automatic listing below.**
   * fixes a bug in generated code with unused array arguments ([#16792](https://github.com/sympy/sympy/pull/16792) by [@spcornelius](https://github.com/spcornelius))
 
 * other
+  * Fix various references throughout the docs so that they link properly. ([#17698](https://github.com/sympy/sympy/pull/17698) by [@asmeurer](https://github.com/asmeurer))
+
+  * Added several missing docstrings to the Sphinx documentation. ([#17698](https://github.com/sympy/sympy/pull/17698) by [@asmeurer](https://github.com/asmeurer))
+
   - Added a new documentation style guide ([#17715](https://github.com/sympy/sympy/pull/17715) by [@lglattly](https://github.com/lglattly))
 
   * The headers in docstrings for "Examples", "See Also", "References" and so on are now rendered larger in the HTML documentation. ([#17675](https://github.com/sympy/sympy/pull/17675) by [@asmeurer](https://github.com/asmeurer))
