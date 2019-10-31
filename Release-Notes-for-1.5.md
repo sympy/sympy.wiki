@@ -142,6 +142,8 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
+  * `Catalan` now supports `_eval_rewrite_as_Sum` ([#17821](https://github.com/sympy/sympy/pull/17821) by [@cbm755](https://github.com/cbm755) and [@czgdp1807](https://github.com/czgdp1807))
+
   * fix sympify(evaluate=False) with undefined functions ([#17816](https://github.com/sympy/sympy/pull/17816) by [@ethankward](https://github.com/ethankward))
 
   - In the (old) assumptions, `complex=True` now implies `finite=True`. Note that the default assumption for Symbol is `complex=None`, which allows for the possibility for it to be infinite. ([#17699](https://github.com/sympy/sympy/pull/17699) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@ShubhamKJha](https://github.com/ShubhamKJha))
