@@ -473,6 +473,8 @@ in addition to the automatic listing below.**
   * `And` can be rewritten as `Nor`, `Or` as `Nand`, and `Xor` as either `Or`or `And`. ([#16194](https://github.com/sympy/sympy/pull/16194) by [@oscargus](https://github.com/oscargus) and [@shubhamabhang77](https://github.com/shubhamabhang77))
 
 * matrices
+  * fix the problem that Matrix.elementary_row_op() could judge whether col/row is within the valid range wrongly. ([#17831](https://github.com/sympy/sympy/pull/17831) by [@Hou-Rui](https://github.com/Hou-Rui))
+
   - Fixed `Matrix.gauss_jordan_solve` raising `ShapeError` for immutable matrices. ([#17769](https://github.com/sympy/sympy/pull/17769) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `Add(ZeroMatrix(2, 2), ZeroMatrix(2, 2))` or other similar expressions giving `S.Zero` instead of `ZeroMatrix`. ([#17630](https://github.com/sympy/sympy/pull/17630) by [@sylee957](https://github.com/sylee957))
