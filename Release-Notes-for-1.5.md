@@ -625,6 +625,8 @@ in addition to the automatic listing below.**
   * Added plots examples in beam.py ([#16457](https://github.com/sympy/sympy/pull/16457) by [@LilJohny](https://github.com/LilJohny))
 
 * physics.mechanics
+  * `parallel_axis` method has been added to `Particle` and `RigidBody`. ([#17783](https://github.com/sympy/sympy/pull/17783) by [@czgdp1807](https://github.com/czgdp1807) and [@moorepants](https://github.com/moorepants))
+
   * fix typo in physics documentation code snippet ([#17320](https://github.com/sympy/sympy/pull/17320) by [@JosephRedfern](https://github.com/JosephRedfern))
 
   * Replaces qdots with generalized speeds in force-list ([#16700](https://github.com/sympy/sympy/pull/16700) by [@VirtualAcoustics](https://github.com/VirtualAcoustics))
