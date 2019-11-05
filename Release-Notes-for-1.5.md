@@ -698,6 +698,8 @@ in addition to the automatic listing below.**
   - Define is_Exact and get_exact methods for FractionField ([#16596](https://github.com/sympy/sympy/pull/16596) by [@jksuom](https://github.com/jksuom))
 
 * printing
+  * combining accents do no longer count in pretty printing leading to that right hand brackets are not messed up ([#17717](https://github.com/sympy/sympy/pull/17717) by [@czgdp1807](https://github.com/czgdp1807), [@gkorepanov](https://github.com/gkorepanov), and [@oscargus](https://github.com/oscargus))
+
   - Added constants `S.Exp1`, `S.GoldenRatio`, `S.EulerGamma`, `S.Catalan`, `S.Nan`, `S.Infinity` and `S.NegativeInfinity` for `mpmath` printer. ([#17815](https://github.com/sympy/sympy/pull/17815) by [@sylee957](https://github.com/sylee957))
 
   - Added constants `S.Exp1`, `S.Pi`, `S.EulerGamma`, `S.Nan`, `S.Infinity` and `S.NegativeInfinity` for `numpy` printer. ([#17815](https://github.com/sympy/sympy/pull/17815) by [@sylee957](https://github.com/sylee957))
