@@ -632,6 +632,8 @@ in addition to the automatic listing below.**
   * Replaces qdots with generalized speeds in force-list ([#16700](https://github.com/sympy/sympy/pull/16700) by [@VirtualAcoustics](https://github.com/VirtualAcoustics))
 
 * physics.optics
+  * added module `polarization`. ([#17818](https://github.com/sympy/sympy/pull/17818) by [@oscarlazoarjona](https://github.com/oscarlazoarjona))
+
   * modified two functions in `physics.optics.utils`, namely: `refraction_angle()` and `deviation()` so they now also accept an angle of incidence. This is useful if the user wants to work the angles instead of inputting ray-like objects. ([#16512](https://github.com/sympy/sympy/pull/16512) by [@Trave11er](https://github.com/Trave11er))
 
 * physics.quantum
