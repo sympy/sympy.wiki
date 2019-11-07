@@ -866,6 +866,8 @@ in addition to the automatic listing below.**
   * Added expand method for SeqFormula ([#16368](https://github.com/sympy/sympy/pull/16368) by [@pragyanmehrotra](https://github.com/pragyanmehrotra))
 
 * sets
+  * FiniteSets print explicitly as e.g. `FiniteSet(0, 1)` under `str` and `repr`. ([#17845](https://github.com/sympy/sympy/pull/17845) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * EmptySet (as imported from sympy) is now the singleton instance of the empty set rather than the class. ([#17839](https://github.com/sympy/sympy/pull/17839) by [@isuruf](https://github.com/isuruf), [@Naba7](https://github.com/Naba7), and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - `Set.powerset` will return `PowerSet` instead of `None` for infinite sets. ([#17775](https://github.com/sympy/sympy/pull/17775) by [@sylee957](https://github.com/sylee957))
