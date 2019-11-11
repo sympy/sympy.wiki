@@ -1,5 +1,7 @@
 Here are release notes for SymPy releases.
 
+[[Release Notes for 1.5|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.4]]
+
 [[Release Notes for 1.4|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.4]]
 
 [[Release Notes for 1.3|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.3]]
