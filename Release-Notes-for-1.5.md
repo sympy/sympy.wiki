@@ -30,6 +30,18 @@ in addition to the automatic listing below.**
 
 * Deprecate `is_EmptySet` in favor of `is_empty` [#16946](https://github.com/sympy/sympy/issues/16946).
 
+* Lambda now requires a tuple rather than a list for the signature argument (non-tuple iterables are deprecated) ([#17474](https://github.com/sympy/sympy/pull/17474) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* Eq(expr) now raises ValueError. Eq(expr, 0) should be used instead. ([#16567](https://github.com/sympy/sympy/pull/16567) by [@FrackeR011](https://github.com/FrackeR011))
+
+* Refactory of the units module. Scale factors and dimensions are now both global and relative to single unit systems. ([#17766](https://github.com/sympy/sympy/pull/17766) by [@Upabjojr](https://github.com/Upabjojr))
+
+* get_dixon_matrix() now computes only the necessary monomials for the Dixon matrix. ([#17749](https://github.com/sympy/sympy/pull/17749) by [@ctsiagkalis](https://github.com/ctsiagkalis))
+
+* The ProductSet of no sets is no longer the empty set. Instead is the set consisting of the empty tuple. ([#17557](https://github.com/sympy/sympy/pull/17557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* Deprecated tensorhead() and tensorsymmetry() static methods. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
+
 ## Changes
 
 * abc
