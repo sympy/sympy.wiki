@@ -288,6 +288,8 @@ in addition to the automatic listing below.**
   * Use `LooseVersion` instead of `StrictVersion` for checking external module dependencies ([#16570](https://github.com/sympy/sympy/pull/16570) by [@mgeier](https://github.com/mgeier))
 
 * functions
+  * `sympy.functions.special.bessel.jn` now has `eval` method ([#17849](https://github.com/sympy/sympy/pull/17849) by [@czgdp1807](https://github.com/czgdp1807), [@darknight009](https://github.com/darknight009), and [@gxyd](https://github.com/gxyd))
+
   * `rewrite(Integral)` has been added to `sympy.functions.special.elliptic_integrals` ([#17806](https://github.com/sympy/sympy/pull/17806) by [@cbm755](https://github.com/cbm755) and [@czgdp1807](https://github.com/czgdp1807))
 
   * Fixed maximum recursion errors and improved performance for `stirling`. ([#17707](https://github.com/sympy/sympy/pull/17707) by [@sachin-4099](https://github.com/sachin-4099) and [@sylee957](https://github.com/sylee957))
