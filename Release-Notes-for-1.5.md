@@ -42,6 +42,14 @@ in addition to the automatic listing below.**
 
 * Deprecated tensorhead() and tensorsymmetry() static methods. ([#17124](https://github.com/sympy/sympy/pull/17124) by [@drybalka](https://github.com/drybalka))
 
+* Rational, irrational, transcendental and algebraic now imply finite in the assumptions system. This means that all symbols declared as rational, integer, odd etc are now automatically assumed finite. ([#16597](https://github.com/sympy/sympy/pull/16597) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* In the (old) assumptions, `complex=True` now implies `finite=True`. Note that the default assumption for Symbol is `complex=None`, which allows for the possibility for it to be infinite. ([#17699](https://github.com/sympy/sympy/pull/17699) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@ShubhamKJha](https://github.com/ShubhamKJha))
+
+* The assumptions system is changed so that only finite numbers can be considered real, positive, negative, nonnegative, nonpositive or nonzero (since nonzero implies real). This means that any symbol declared with e.g. real=True is now automatically considered finite. It also means that infinities can not be considered positive or negative since they are not real (e.g. oo.is_positive is now False). ([#16666](https://github.com/sympy/sympy/pull/16666) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
+
+* New assumptions extended_real, extended_positive etc are added that allow for positive and negative infinity. The equivalent of `Symbol('x', real=True)` in version 1.4 is now `Symbol('x', extended_real=True)`. The equivalent of `Symbol('x', negative=False)` is now `Symbol('x', extended_negative=False)` although it is usually better to use `Symbol('x', nonnegative=True)` (which implies both real=True and finite=True as well). Code that previously checked `if x.is_positive` should now be written as `if x.is_extended_positive` if it is intended that infinities should be allowed. ([#16666](https://github.com/sympy/sympy/pull/16666) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
+
 ## Changes
 
 * abc
