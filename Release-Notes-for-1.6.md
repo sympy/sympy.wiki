@@ -30,4 +30,11 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* tensor
+  - `.dummy_fmt` changed to `.dummy_name` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
+
+  - `metric` parameter for TensorIndexType is now split into 2 optional parameters `metric_name` and `metric_symmetry` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
+
+  - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
+
 ## Authors
