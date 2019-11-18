@@ -1,1 +1,0 @@
-Please review the new SymPy Documentation Style Guide in the pull request: https://github.com/sympy/sympy/pull/17715
