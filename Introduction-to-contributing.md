@@ -92,6 +92,8 @@ Both of these end up displayed on the documentation website:
 
 \* Every function and class in SymPy has a string below call signature explaining the use of the object. This is what is displayed in Python when you type `help(function_name)`.
 
+While contributing to or improving upon our documentation, please follow the [SymPy Documentation Style Guide] (https://docs.sympy.org/dev/documentation-style-guide.html).
+
 SymPy Websites
 --------------
 
