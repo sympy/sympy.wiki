@@ -126,32 +126,7 @@ Note, however, that some functions do have uppercase letters where it makes sens
 Documentation strings
 ---------------------
 
-``prime``'s docstring is an example of a well formatted docstring::
-
-        """Return the nth prime.
-
-	Primes are indexed as prime(1) = 2, prime(2) = 3, etc.... The nth prime is
-	approximately n*log(n) and can never be larger than 2**n.
-
-	See Also
-	========
-	sympy.ntheory.primetest.isprime, primerange, primepi
-
-	References
-	==========
-	.. [1] http://primes.utm.edu/glossary/xpage/BertrandsPostulate.html
-
-	Examples
-	========
-	>>> from sympy import prime
-	>>> prime(10)
-	29
-	>>> prime(1)
-	2
-
-	"""
-
-For more information see [[Writing documentation]] article on wiki.
+For information on writing and formatting docstrings, please see the `SymPy Documentation Style Guide <https://docs.sympy.org/dev/documentation-style-guide.html>`_.
 
 Python 3
 --------
