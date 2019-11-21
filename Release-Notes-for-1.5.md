@@ -1002,8 +1002,6 @@ in addition to the automatic listing below.**
 
   - Fixed `linsolve` raising errors for `ImmutableMatrix`. ([#17769](https://github.com/sympy/sympy/pull/17769) by [@sylee957](https://github.com/sylee957))
 
-  * `solve` now acknowledges `dict=True` for Relational args ([#17723](https://github.com/sympy/sympy/pull/17723) by [@AtharvaKhare](https://github.com/AtharvaKhare) and [@czgdp1807](https://github.com/czgdp1807))
-
   - added method in dsolve to solve 2nd order ode in hyper functions ([#17603](https://github.com/sympy/sympy/pull/17603) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * checkodesol now works for series solutions of ODEs. ([#17588](https://github.com/sympy/sympy/pull/17588) by [@oscarbenjamin](https://github.com/oscarbenjamin))
