@@ -34,7 +34,7 @@ Results
 
 This project resulted in an official SymPy Documentation Style Guide that will provide the SymPy community with a set of style and formatting guidelines that can be utilized and followed when writing SymPy documentation. This comprehensive document that is now available as a writing resource will bring greater consistency and clarity to SymPy’s documentation, supporting its mission to become a full-featured, open source computer algebra system (CAS).
 
-The SymPy Documentation Style Guide can be found here: https://docs.sympy.org/dev/documentation-style-guide.html#
+The SymPy Documentation Style Guide can be found here: https://docs.sympy.org/dev/documentation-style-guide.html
 
 Here is the merged pull request that shows the addition of the new style guide: https://github.com/sympy/sympy/pull/17715
 
