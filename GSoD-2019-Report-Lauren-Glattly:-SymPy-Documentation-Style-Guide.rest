@@ -42,6 +42,10 @@ Here is the merged pull request that shows the edits to the Special submodule th
 
 Here is the merged pull request that shows edits to the solvers.py file that now implements the style guide: https://github.com/sympy/sympy/pull/17921
 
+Other merged pull requests showing small edits to the READMEs and an update to the style guide:
+https://github.com/sympy/sympy/pull/17922
+https://github.com/sympy/sympy/pull/17863
+
 Future Work
 ===========
 
