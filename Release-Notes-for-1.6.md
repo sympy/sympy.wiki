@@ -48,4 +48,8 @@ in addition to the automatic listing below.**
 
   - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
+* other
+  - updated the README.rst and doc/README.rst with links to the SymPy Documentation Style
+    Guide. ([#17922](https://github.com/sympy/sympy/pull/17922) by [@lglattly](https://github.com/lglattly))
+
 ## Authors
