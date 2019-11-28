@@ -91,3 +91,14 @@ Weekly Meetings: https://gitter.im/sympy/stats
 Blog: https://ritesh99rakesh.github.io/
 
 Report: https://gist.github.com/ritesh99rakesh/3bcf890df9eecc5d626531a243b245f2
+
+### Ishan Joshi (Creating a rich beam solving system and Extending Continuum mechanics module): Jashanpreet Singh Sraw, Yathartha Joshi
+
+Application: https://github.com/ishanaj/Google-Summer-of-Code/blob/master/GSoC'19%20Project%20Proposal.pdf
+
+Weekly Meetings: https://gitter.im/sympy/RichBeamSolvingSystem
+
+Blog: https://ishanaj.wordpress.com/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2019-Final-Report-Ishan-Joshi:-Creating-a-rich-beam-solving-system-and-extending-continuum-mechanics-module
+
