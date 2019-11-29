@@ -10,7 +10,7 @@ more information on when we plan to drop support for older Python versions.
 **Important: SymPy 1.5 will be the last version of SymPy to support Python** (with the exception of a possible 1.5.1 release if it is required). Python 2 itself is no longer supported by the core Python developers as of January 1, 2020. If you are still using Python 2, we recommend switching to Python 3. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy).
 
-Install SymPy with
+Install SymPy with (currently this will install SymPy 1.4 as 1.5 has not yet been released).
 
     pip install -U sympy
 
