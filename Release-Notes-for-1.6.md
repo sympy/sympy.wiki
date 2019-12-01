@@ -44,6 +44,11 @@ in addition to the automatic listing below.**
 * parsing
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
 
+* sets
+  * The logic for the Set.is_subset method is made correct. This prevents incorrectly returning True or False but also means that the method returns None more often in cases where a determination should be possible. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * solvers
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
