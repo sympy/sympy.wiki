@@ -13,7 +13,7 @@ The following entities are currently available in the geometry module:
 * Point
 * Line, Ray, Segment
 * Ellipse, Circle
-* Polygon, RegularPolygon, Triangle
+* Polygon, RegularPolygon, Triangle, Plane
 
 Most of the work one will do will be through the properties and methods of these entities, but several global methods exist for one's usage:
 
