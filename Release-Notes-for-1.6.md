@@ -39,6 +39,10 @@ in addition to the automatic listing below.**
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * matrices
+  - Fixed `FunctionMatrix.replace` raising `TypeError: 'property' object is not iterable` when the function is not a `Lambda` instance. ([#17998](https://github.com/sympy/sympy/pull/17998) by [@sylee957](https://github.com/sylee957))
+
+  - `FunctionMatrix` and `ElementwiseApplyFunction` will always wrap the function inside `Lambda`. ([#17998](https://github.com/sympy/sympy/pull/17998) by [@sylee957](https://github.com/sylee957))
+
   - Cleaned up unnecessary slowdown for `MatMul.doit` when it contains explicit matrices. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
