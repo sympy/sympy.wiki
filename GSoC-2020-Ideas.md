@@ -651,15 +651,16 @@ Calculus
 The [Probability/Statistics module](http://docs.sympy.org/dev/modules/stats)
 supports many univariate and some multivariate distributions and basic operations such as computing
 probabilities and expected values. Support for multivariate distribution was added in GSoC 2018.
-There are other possible ideas:
-
-- More robust multivariate distributions.
-- Random matrices.
+There are other possible ideas along with their current status:
+- More robust multivariate distributions - [Community Bonding](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#community-bonding)
+- Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
 - More examples and testing for conjugate distributions (probably related to compound distributions introduced in GSoC 2018).
 - Ability to export expressions of random variables to external libraries (e.g. to PyMC3, PyStan),
-- Support assumptions of dependence between random variables.
-- Stochastic processes: Markov chains, random walks. These can be viewed as joint distributions of infinite dimension.
-- Support integration and equation solving for common probability tasks (e.g. deriving the CDF, the quantile function often leads to equations or integrals that SymPy is unable to solve, even if the solutions exist).
+- Support assumptions of dependence between random variables - 
+- Stochastic processes: Markov chains, random walks. These can be viewed as joint distributions of infinite dimension - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1)
+- Support integration and equation solving for common probability tasks (e.g. deriving the CDF, the quantile function often leads to equations or integrals that SymPy is unable to solve, even if the solutions exist) - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1) , [Phase 2](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-2)
+- Circular Ensembles -[Future Work](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#future-work)
+In addition, feel free to contact @czgdp1807 for further improvements.
 
 **References**
 
@@ -679,6 +680,7 @@ Medium
 Probability theory
 
 **Potential mentor** - Co-mentor: Shekhar (@Shekharrajak)
+@czgdp1807 will be able to unofficially mentor.
 
 ## Cylindrical algebraic decomposition
 
