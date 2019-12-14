@@ -61,6 +61,8 @@ in addition to the automatic listing below.**
   * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Solving of hyperbolic equations improved in solveset. ([#14053](https://github.com/sympy/sympy/pull/14053) by [@gschintgen](https://github.com/gschintgen), [@ishanaj](https://github.com/ishanaj), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@oscargus](https://github.com/oscargus))
+
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * tensor
