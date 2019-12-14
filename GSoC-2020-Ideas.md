@@ -100,6 +100,7 @@ with. Finally, list your name with any
 projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
+* Francesco Bonazzi - franz.bonazzi@gmail.com
 
 
 # Table of Contents
