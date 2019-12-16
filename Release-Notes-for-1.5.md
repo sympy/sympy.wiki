@@ -53,6 +53,8 @@ in addition to the automatic listing below.**
 
 * New assumptions extended_real, extended_positive etc are added that allow for positive and negative infinity. The equivalent of `Symbol('x', real=True)` in version 1.4 is now `Symbol('x', extended_real=True)`. The equivalent of `Symbol('x', negative=False)` is now `Symbol('x', extended_negative=False)` although it is usually better to use `Symbol('x', nonnegative=True)` (which implies both real=True and finite=True as well). Code that previously checked `if x.is_positive` should now be written as `if x.is_extended_positive` if it is intended that infinities should be allowed. ([#16666](https://github.com/sympy/sympy/pull/16666) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
 
+* Numbers still compare the same as they do in Python (`Float(1) == 1`) except when they appear in an Expression, e.g. `x**2.0 != x**2` ([#16924](https://github.com/sympy/sympy/pull/16924) by [@smichr](https://github.com/smichr))
+
 ## Changes
 
 * abc
