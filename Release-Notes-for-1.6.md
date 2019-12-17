@@ -53,6 +53,14 @@ in addition to the automatic listing below.**
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
 
 * polys
+  * `interpolate` will no longer return nan when `x` is a supplied coordinate ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
+
+  * `interpolating_poly` will raise an error if either `x` is not a symbol ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
+
+  * `interpolating_poly` will raise an error if `X` or `Y` depend on `x` ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
+
+  * `interpolating-poly` will now use only the first `n` points in `X` and `Y` ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
+
   * Added `KSY_precondition()` to test for the Kapur-Saxena-Yang precondition ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
