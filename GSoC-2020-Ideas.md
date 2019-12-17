@@ -101,6 +101,7 @@ projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
+* Jogi Miglani - jmig5776@gmail.com
 
 
 # Table of Contents
