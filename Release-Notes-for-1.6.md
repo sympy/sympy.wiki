@@ -53,6 +53,8 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * parsing
+  - `parse_expr` can now be imported directly from sympy (`from sympy import parse_expr`). The various parsing transformers should still be imported from `sympy.parsing.sympy_parser`. ([#18074](https://github.com/sympy/sympy/pull/18074) by [@asmeurer](https://github.com/asmeurer))
+
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
 
 * polys
