@@ -167,8 +167,6 @@ in addition to the automatic listing below.**
   * `Range` can be passed as limit to `Sum` ([#16810](https://github.com/sympy/sympy/pull/16810) by [@czgdp1807](https://github.com/czgdp1807) and [@smichr](https://github.com/smichr))
 
 * core
-  - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18063](https://github.com/sympy/sympy/pull/18063) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
-
   * `Catalan` now supports `_eval_rewrite_as_Sum` ([#17821](https://github.com/sympy/sympy/pull/17821) by [@cbm755](https://github.com/cbm755) and [@czgdp1807](https://github.com/czgdp1807))
 
   * fix sympify(evaluate=False) with undefined functions ([#17816](https://github.com/sympy/sympy/pull/17816) by [@ethankward](https://github.com/ethankward))
