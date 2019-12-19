@@ -1198,3 +1198,144 @@ in addition to the automatic listing below.**
   * Python 3.4 support has been removed. See https://github.com/sympy/sympy/wiki/Python-version-support-policy. ([#16492](https://github.com/sympy/sympy/pull/16492) by [@asmeurer](https://github.com/asmeurer))
 
 ## Authors
+
+The following people contributed at least one patch to this release
+(names are given in alphabetical order by last name). A total of 132
+people contributed to this release. People with a * by their names
+contributed a patch for the first time for this release; 68 people
+contributed for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- Akash Nagaraj (akasnaga)*
+- Shubham Abhang
+- Abhi58*
+- Louis Abraham*
+- Sachin Agarwal
+- Harsh Agarwal*
+- Supreet Agrawal
+- Abhinav Anand*
+- Oscar Gerardo Lazo Arjona*
+- arooshiverma*
+- Juan Barbosa*
+- Oscar Benjamin
+- Gabriel Bernardino*
+- Parker Berry
+- Johan Blåbäck
+- Francesco Bonazzi
+- Ondřej Čertík
+- Arighna Chakrabarty
+- Pengning Chao*
+- Sean P. Cornelius*
+- Björn Dahlgren
+- Nabanita Dash
+- Anway De*
+- Gaurav Dhingra
+- Mark Dickinson*
+- dranknight09*
+- Zachariah Etienne
+- Isuru Fernando
+- Enric Florit*
+- Mauro Garavello
+- Matthias Geier
+- Sourav Ghosh
+- Lauren Glattly*
+- Christoph Gohle*
+- Erik R. Gomez*
+- Oscar Gustafsson
+- David Hagen*
+- hannah-kari*
+- Hou-Rui*
+- Hugo
+- Denis Ivanenko*
+- jgulian*
+- Shubham Kumar Jha
+- Ishan Joshi
+- Aadit Kamat*
+- kangzhiq
+- Hannah Kari*
+- Atharva Khare
+- Cameron King*
+- Shivani Kohli
+- George Korepanov*
+- Amit Kumar
+- Ritesh Kumar
+- Petr Kungurtsev*
+- Samesh Lakhotia*
+- Ronan Lamy
+- S.Y. Lee
+- Steven Lee*
+- Jun Lin*
+- luzpaz
+- Megan Ly*
+- Morten Olsen Lysgaard*
+- Nikhil Maan*
+- Colin B. Macdonald
+- Riccardo Magliocchetti*
+- Kirtan Mali*
+- Miguel Marco*
+- Maxence Mayrand
+- Pragyan Mehrotra
+- Henry Metlov*
+- Aaron Meurer
+- Jogi Miglani
+- Aaron Miller
+- Sudhanshu Mishra
+- Yogesh Mishra*
+- Jason Moore
+- Yeshwanth N*
+- Akshay Nagar
+- Akash Nagaraj*
+- Sidhant Nagpal
+- Prionti Nasir*
+- Soniya Nayak*
+- Abdullah Javed Nesar
+- Kenneth Emeka Odoh*
+- OrestisVaggelis*
+- Ankit Raj Pandey
+- pekochun*
+- Ruslan Pisarev
+- Tomasz Pytel*
+- Bharat Raghunathan*
+- Samnan Rahee
+- Shekhar Prasad Rajak
+- Rohit Rango
+- Joseph Redfern*
+- Juha Remes
+- Rimi*
+- rimibis*
+- Faisal Riyaz
+- Martin Roelfs
+- Denys Rybalka*
+- Denis Rykov*
+- Samesh*
+- Bendik Samseth*
+- Gilles Schintgen*
+- Stan Schymanski
+- Daniel Sears*
+- Stephan Seitz*
+- Vighnesh Shenoy*
+- Qingsha Shi*
+- Rajiv Ranjan Singh
+- Gagandeep Singh
+- Jashanpreet Singh
+- Ritu Raj Singh
+- Arun Singh
+- Sartaj Singh
+- Animesh Sinha
+- Gleb Siroki
+- Chris Smith
+- Ralf Stephan
+- Kalevi Suominen
+- Divyanshu Thakur
+- TitanSnow*
+- Ivan Tkachenko*
+- Charalampos Tsiagkalis*
+- Versus Void*
+- Ethan Ward
+- Jonathan Warner
+- Arun Yeragudipati*
+- Srinivasa Arun Yeragudipati*
+- Velibor Zeli*
+- Zhi-Qiang Zhou
+- znxftw*
