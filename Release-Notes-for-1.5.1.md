@@ -33,6 +33,8 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* core
+  - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18063](https://github.com/sympy/sympy/pull/18063) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
 
