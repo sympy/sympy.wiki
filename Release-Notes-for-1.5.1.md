@@ -36,6 +36,9 @@ in addition to the automatic listing below.**
 * core
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18063](https://github.com/sympy/sympy/pull/18063) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* utilities
+  - lambdify: avoid using scipy versions of numpy functions, which are deprecated, in lambdify. ([#18084](https://github.com/sympy/sympy/pull/18084) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sylee957](https://github.com/sylee957))
+
 ## Authors
 
 The following people contributed at least one patch to this release (names are
