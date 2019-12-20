@@ -57,6 +57,11 @@ in addition to the automatic listing below.**
 
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
 
+* physics.vector
+  * Added assumptions to dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
+
+  * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
+
 * polys
   * `interpolate` will no longer return nan when `x` is a supplied coordinate ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
 
