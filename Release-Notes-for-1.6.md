@@ -31,6 +31,10 @@ in addition to the automatic listing below.**
 ## Changes
 
 * combinatorics
+  - Fixed `Permutation` applying for negative integers. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
+
+  - Added `Permutation.apply` to use permutation as a symbolic function. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
+
   - Using `Permutation.print_cyclic` will raise deprecation warnings ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
@@ -46,6 +50,8 @@ in addition to the automatic listing below.**
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * matrices
+  - Added `PermutationMatrix` and `MatrixPermute` for matrix permutations. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
+
   - Fixed `FunctionMatrix.replace` raising `TypeError: 'property' object is not iterable` when the function is not a `Lambda` instance. ([#17998](https://github.com/sympy/sympy/pull/17998) by [@sylee957](https://github.com/sylee957))
 
   - `FunctionMatrix` and `ElementwiseApplyFunction` will always wrap the function inside `Lambda`. ([#17998](https://github.com/sympy/sympy/pull/17998) by [@sylee957](https://github.com/sylee957))
