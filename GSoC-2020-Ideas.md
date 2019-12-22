@@ -1574,11 +1574,15 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
 # Idea Prompts
 
 * Linear algebra
-  * Rewrite the Matrices module to be more like the polys module, i.e., allow
-    Matrix to use the polys ground types, and separate the internal data
-    (sparse vs. dense) from the Matrix interface.  The goal is to make the
-    matrices in SymPy much faster and more modular than they are now.
-  * Refactor the matrices module to have a cleaner orthogonal organization
+  * Improve the matrices module documentation
+  * Refactor the ``MatrixBase`` class.
+  * Add more special matrices to the matrix expressions module, and migrate some special matrices from the quantum physics 
+    module.
+  * Add more matrix decomposition methods: Singular Value Decomposition, Schur Decomposition, Polar Decomposition,
+    Hermite Decomposition, Principal Component Decomposition, ...
+  * Make the matrices use the specialized numeric data types (Modular integers, gaussian rationals, ...) from the 
+    ``polys`` module.
+  * Separate the internal data (sparse vs. dense) from the Matrix interface.
 * improve the integration algorithm
   * integration of functions on domains of maximum extent, etc.
   * Interesting idea: "SYMBOLIC COMPUTATION OF INTEGRALS BY RECURRENCE" by
