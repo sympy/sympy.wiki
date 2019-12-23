@@ -60,6 +60,9 @@ in addition to the automatic listing below.**
 
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
+* ntheory
+  * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
+
 * parsing
   - `parse_expr` can now be imported directly from sympy (`from sympy import parse_expr`). The various parsing transformers should still be imported from `sympy.parsing.sympy_parser`. ([#18074](https://github.com/sympy/sympy/pull/18074) by [@asmeurer](https://github.com/asmeurer))
 
