@@ -52,6 +52,8 @@ in addition to the automatic listing below.**
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * matrices
+  * Controls expression blowup by optimized intermediate simplification during multiplication. ([#18049](https://github.com/sympy/sympy/pull/18049) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   - Added `PermutationMatrix` and `MatrixPermute` for matrix permutations. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
 
   - Fixed `FunctionMatrix.replace` raising `TypeError: 'property' object is not iterable` when the function is not a `Lambda` instance. ([#17998](https://github.com/sympy/sympy/pull/17998) by [@sylee957](https://github.com/sylee957))
