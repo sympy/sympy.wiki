@@ -74,6 +74,9 @@ in addition to the automatic listing below.**
 
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
 
+* physics.mechanics
+  * KanesMethod.forcing no longer contains time derivatives of generalized coordinates if kinematical differential equations are supplied. ([#18078](https://github.com/sympy/sympy/pull/18078) by [@moorepants](https://github.com/moorepants))
+
 * physics.vector
   * Added assumptions to dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
