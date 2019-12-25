@@ -28,15 +28,14 @@ system like 'devnull@localhost'.
     git log --format='<%aE> %aN' | sort -u | awk -F'>' \
     '{print }' | uniq -c | grep -v '^ *1 '
 
-    To get the same information *without* using .mailmap, replace the
-    E and N with e and n:
+To get the same information *without* using .mailmap, replace the E and N with e and n:
 
-        git log --format='<%ae> %an' | sort -u | awk -F'>' \
-        '{print $1}' | uniq -c | grep -v '^ *1 '
+     git log --format='<%ae> %an' | sort -u | awk -F'>' \
+     '{print $1}' | uniq -c | grep -v '^ *1 '
 
-    And to just see the raw authors without counts shorten that to
+And to just see the raw authors without counts shorten that to
 
-        git log --format='<%ae> %an' | sort -u
+     git log --format='<%ae> %an' | sort -u
 
 The second command that can indicate when a .mailmap entry might be
 needed is the one that sees if a given name has more than one email
