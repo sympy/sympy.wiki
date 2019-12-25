@@ -25,8 +25,8 @@ someone modified their email name on the same account after making
 some commits or different people used a default email address on their
 system like 'devnull@localhost'.
 
-    git log --format='<%aE> %aN' | sort -u | awk -F'>' \`
-    `'{print }' | uniq -c | grep -v '^ *1 '
+    git log --format='<%aE> %aN' | sort -u | awk -F'>' \
+    '{print }' | uniq -c | grep -v '^ *1 '
 
     To get the same information *without* using .mailmap, replace the
     E and N with e and n:
