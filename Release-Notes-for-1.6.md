@@ -114,6 +114,13 @@ in addition to the automatic listing below.**
 
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
+* stats
+  * Added levy distribution in sympy/stats/crv_types.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
+
+  * Added test of levy distribution in sympy/stats/tests/test_continuous_rv.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
+
+  * Required change in sympy/stats/__init__.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
+
 * tensor
   - `.dummy_fmt` changed to `.dummy_name` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
