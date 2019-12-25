@@ -65,6 +65,8 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  - Added proper_divisor and proper_divisor_count functions ([#18085](https://github.com/sympy/sympy/pull/18085) by [@adhoc-king](https://github.com/adhoc-king) and [@czgdp1807](https://github.com/czgdp1807))
+
   * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
