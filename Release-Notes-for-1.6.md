@@ -40,6 +40,8 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  *  Added global_evaluate[0] condition in add, sub, mul, div functions in Infinity class. ([#18109](https://github.com/sympy/sympy/pull/18109) by [@namannimmo10](https://github.com/namannimmo10))
+
   * Moved .as_poly() from Basic to Expr. ([#18094](https://github.com/sympy/sympy/pull/18094) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
 
   * Fixed a bug in `Factors().as_expr()` that led to simplifications that are not generally valid for complex numbers. (Exponents were always multiplied in power-of-a-power situations.) ([#18087](https://github.com/sympy/sympy/pull/18087) by [@gschintgen](https://github.com/gschintgen))
