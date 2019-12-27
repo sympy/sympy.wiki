@@ -53,6 +53,9 @@ in addition to the automatic listing below.**
 
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
+* integrals
+  * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
+
 * matrices
   * Controls expression blowup by optimized intermediate simplification during multiplication. ([#18049](https://github.com/sympy/sympy/pull/18049) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
