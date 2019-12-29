@@ -124,6 +124,8 @@ in addition to the automatic listing below.**
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * diophantine.py - fixed bug where AttributeError was raised in some cases. ([#18167](https://github.com/sympy/sympy/pull/18167) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
+
   * Solving of hyperbolic equations improved in solveset. ([#14053](https://github.com/sympy/sympy/pull/14053) by [@gschintgen](https://github.com/gschintgen), [@ishanaj](https://github.com/ishanaj), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@oscargus](https://github.com/oscargus))
 
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
