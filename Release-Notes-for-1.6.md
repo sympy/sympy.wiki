@@ -54,6 +54,8 @@ in addition to the automatic listing below.**
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * integrals
+  * Added extra step to evaluate integral if `heurisch()` returns `None` in `heurisch_wrapper()` ([#18153](https://github.com/sympy/sympy/pull/18153) by [@risubaba](https://github.com/risubaba))
+
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
