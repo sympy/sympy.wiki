@@ -150,6 +150,8 @@ in addition to the automatic listing below.**
   * Required change in sympy/stats/__init__.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
 
 * tensor
+  * Fix PartialDerivative operator to correctly handle the valence (covariant/contravariant) of the deriving variable. ([#18166](https://github.com/sympy/sympy/pull/18166) by [@Upabjojr](https://github.com/Upabjojr))
+
   - `.dummy_fmt` changed to `.dummy_name` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
   - `metric` parameter for TensorIndexType is now split into 2 optional parameters `metric_name` and `metric_symmetry` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
