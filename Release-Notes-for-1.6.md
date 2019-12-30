@@ -131,6 +131,8 @@ in addition to the automatic listing below.**
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Reciprocal distribution has been added to `sympy.stats` ([#18131](https://github.com/sympy/sympy/pull/18131) by [@abhinav28071999](https://github.com/abhinav28071999))
+
   * Added levy distribution in sympy/stats/crv_types.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
 
   * Added test of levy distribution in sympy/stats/tests/test_continuous_rv.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
