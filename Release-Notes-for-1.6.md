@@ -40,6 +40,8 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Expr now uses cooperative dispatch for binary operations so it is possible for non-Expr Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Expr. This also means that any non-Expr Basic subclasses can not depend on `Expr.__add__` to create `Add(a, b)`: if a class is not a subclass of Expr and wants to define binary operations with Expr it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   *  Added global_evaluate[0] condition in add, sub, mul, div functions in Infinity class. ([#18109](https://github.com/sympy/sympy/pull/18109) by [@namannimmo10](https://github.com/namannimmo10))
 
   * Moved .as_poly() from Basic to Expr. ([#18094](https://github.com/sympy/sympy/pull/18094) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
@@ -114,6 +116,8 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Set now uses cooperative dispatch for binary operations so it is possible for non-Set Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Set. This also means that any non-Set Basic subclasses can not depend on `Expr.__add__` to create `Union(a, b)`: if a class is not a subclass of Set and wants to define binary operations with Set it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `SetExpr._eval_func()` is fixed so that `ImageSets` with linear maps involving complex numbers are now instantiated correctly. ([#18062](https://github.com/sympy/sympy/pull/18062) by [@gschintgen](https://github.com/gschintgen))
 
   * The logic for the Set.is_subset method is made correct. This prevents incorrectly returning True or False but also means that the method returns None more often in cases where a determination should be possible. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
