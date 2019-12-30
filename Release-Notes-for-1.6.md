@@ -116,6 +116,10 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Fixed `Rationals.boundary` to be `Reals`. (`is_open` and `is_closed` now both return `False`.) ([#18168](https://github.com/sympy/sympy/pull/18168) by [@gschintgen](https://github.com/gschintgen))
+
+  * `is_open` logic is improved. ([#18168](https://github.com/sympy/sympy/pull/18168) by [@gschintgen](https://github.com/gschintgen))
+
   * Set now uses cooperative dispatch for binary operations so it is possible for non-Set Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Set. This also means that any non-Set Basic subclasses can not depend on `Expr.__add__` to create `Union(a, b)`: if a class is not a subclass of Set and wants to define binary operations with Set it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `SetExpr._eval_func()` is fixed so that `ImageSets` with linear maps involving complex numbers are now instantiated correctly. ([#18062](https://github.com/sympy/sympy/pull/18062) by [@gschintgen](https://github.com/gschintgen))
