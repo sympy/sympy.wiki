@@ -94,6 +94,8 @@ in addition to the automatic listing below.**
   * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * Changes in `Poly.__new__()` to make it handle simplified Matrix ([#18159](https://github.com/sympy/sympy/pull/18159) by [@Smit-create](https://github.com/Smit-create))
+
   * `interpolate` will no longer return nan when `x` is a supplied coordinate ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
 
   * `interpolating_poly` will raise an error if either `x` is not a symbol ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
