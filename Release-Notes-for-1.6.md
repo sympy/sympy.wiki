@@ -118,6 +118,8 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * added appropriate error message when infinite ranges are sliced ([#17986](https://github.com/sympy/sympy/pull/17986) by [@arun-y99](https://github.com/arun-y99))
+
   * Added an `is_subset` handler to check whether a `Range` is included in a `FiniteSet`. ([#18137](https://github.com/sympy/sympy/pull/18137) by [@gschintgen](https://github.com/gschintgen))
 
   * Added a simple cache to `FiniteSet` in order to speed up some membership checks. ([#18137](https://github.com/sympy/sympy/pull/18137) by [@gschintgen](https://github.com/gschintgen))
