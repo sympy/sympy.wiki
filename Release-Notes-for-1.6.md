@@ -118,6 +118,12 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Added an `is_subset` handler to check whether a `Range` is included in a `FiniteSet`. ([#18137](https://github.com/sympy/sympy/pull/18137) by [@gschintgen](https://github.com/gschintgen))
+
+  * Added a simple cache to `FiniteSet` in order to speed up some membership checks. ([#18137](https://github.com/sympy/sympy/pull/18137) by [@gschintgen](https://github.com/gschintgen))
+
+  * Fixed `Range.contains()` logic for symbolic values. ([#18137](https://github.com/sympy/sympy/pull/18137) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixed `Rationals.boundary` to be `Reals`. (`is_open` and `is_closed` now both return `False`.) ([#18168](https://github.com/sympy/sympy/pull/18168) by [@gschintgen](https://github.com/gschintgen))
 
   * `is_open` logic is improved. ([#18168](https://github.com/sympy/sympy/pull/18168) by [@gschintgen](https://github.com/gschintgen))
