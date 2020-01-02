@@ -74,6 +74,8 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  *  In `def _sqrt_mod_prime_power(a, p, k):` it is assumed that p is a prime number. And this function calls `if not is_quad_residue(a, p):` in line 396. But `is_quad_residue(a, p)` again checks that p is prime or not. This leads to extra computation cost. ([#18184](https://github.com/sympy/sympy/pull/18184) by [@abhinav28071999](https://github.com/abhinav28071999))
+
   * Added check for zero in is_nthpow_residue. ([#18129](https://github.com/sympy/sympy/pull/18129) by [@erdOne](https://github.com/erdOne))
 
   - Added proper_divisor and proper_divisor_count functions ([#18085](https://github.com/sympy/sympy/pull/18085) by [@adhoc-king](https://github.com/adhoc-king) and [@czgdp1807](https://github.com/czgdp1807))
