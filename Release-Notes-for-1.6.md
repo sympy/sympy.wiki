@@ -122,6 +122,8 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Fixed and extended intersection handler for `Integer`-based `ImageSets`. ([#18200](https://github.com/sympy/sympy/pull/18200) by [@gschintgen](https://github.com/gschintgen))
+
   * added appropriate error message when infinite ranges are sliced ([#17986](https://github.com/sympy/sympy/pull/17986) by [@arun-y99](https://github.com/arun-y99))
 
   * Added an `is_subset` handler to check whether a `Range` is included in a `FiniteSet`. ([#18137](https://github.com/sympy/sympy/pull/18137) by [@gschintgen](https://github.com/gschintgen))
@@ -146,6 +148,8 @@ in addition to the automatic listing below.**
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Fixed a bug in `diophantine` where negative coefficients could lead to incomplete solutions in conjunction with `permute=True`. ([#18200](https://github.com/sympy/sympy/pull/18200) by [@gschintgen](https://github.com/gschintgen))
+
   * The diophantine solver no longer raises for unsympified inputs. ([#18201](https://github.com/sympy/sympy/pull/18201) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   *  fixed a bug in `diophantine` when using `permute=True` which caused incomplete permutations to be returned ([#18189](https://github.com/sympy/sympy/pull/18189) by [@abhinav28071999](https://github.com/abhinav28071999))
