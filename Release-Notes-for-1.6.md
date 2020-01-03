@@ -30,6 +30,11 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* assumptions
+  * Improved code in ask function using constructs from cnf module. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
 * combinatorics
   - Fixed `Permutation` applying for negative integers. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
 
