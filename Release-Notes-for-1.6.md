@@ -40,6 +40,10 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Renamed `core/evaluate` to `core/parameters` ([#18198](https://github.com/sympy/sympy/pull/18198) by [@JSS95](https://github.com/JSS95), [@mcpl-sympy](https://github.com/mcpl-sympy), and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Added `global_parameters`, which is a thread-local storage for global parameters such as `evaluate`, `distribute`, etc. ([#18198](https://github.com/sympy/sympy/pull/18198) by [@JSS95](https://github.com/JSS95), [@mcpl-sympy](https://github.com/mcpl-sympy), and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Relational is no longer a subclass of Expr and does not produce nonsensical results in arithmetic operations. This affects all Relational subclasses (Eq, Ne, Gt, Ge, Lt, Le). It is no longer possible to call meaningless `Expr` methods like `as_coeff_Mul` on `Relational` instances. ([#18053](https://github.com/sympy/sympy/pull/18053) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Expr now uses cooperative dispatch for binary operations so it is possible for non-Expr Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Expr. This also means that any non-Expr Basic subclasses can not depend on `Expr.__add__` to create `Add(a, b)`: if a class is not a subclass of Expr and wants to define binary operations with Expr it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
