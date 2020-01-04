@@ -190,6 +190,8 @@ in addition to the automatic listing below.**
   * Required change in sympy/stats/__init__.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
 
 * tensor
+  * Tensor module: refactory to allow mixing PartialDerivative and TensAdd. ([#18224](https://github.com/sympy/sympy/pull/18224) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Fix PartialDerivative operator to correctly handle the valence (covariant/contravariant) of the deriving variable. ([#18166](https://github.com/sympy/sympy/pull/18166) by [@Upabjojr](https://github.com/Upabjojr))
 
   - `.dummy_fmt` changed to `.dummy_name` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
