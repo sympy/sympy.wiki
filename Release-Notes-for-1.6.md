@@ -68,6 +68,9 @@ in addition to the automatic listing below.**
 
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
+* geometry
+  * Added new property for getting point's coordinates ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
+
 * integrals
   * Added extra step to evaluate integral if `heurisch()` returns `None` in `heurisch_wrapper()` ([#18153](https://github.com/sympy/sympy/pull/18153) by [@risubaba](https://github.com/risubaba))
 
