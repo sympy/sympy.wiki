@@ -179,6 +179,8 @@ in addition to the automatic listing below.**
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Added PowerFunction in `sympy/stats/crv_types.py` ([#18152](https://github.com/sympy/sympy/pull/18152) by [@Smit-create](https://github.com/Smit-create))
+
   * Reciprocal distribution has been added to `sympy.stats` ([#18131](https://github.com/sympy/sympy/pull/18131) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * Added levy distribution in sympy/stats/crv_types.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
