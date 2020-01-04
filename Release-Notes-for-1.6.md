@@ -45,6 +45,8 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Added try-except block in `sympy/core/relational.py` to handle `NotImplementedError` and return `ConditionSet` ([#18211](https://github.com/sympy/sympy/pull/18211) by [@Smit-create](https://github.com/Smit-create))
+
   * Renamed `core/evaluate` to `core/parameters` ([#18198](https://github.com/sympy/sympy/pull/18198) by [@JSS95](https://github.com/JSS95), [@mcpl-sympy](https://github.com/mcpl-sympy), and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added `global_parameters`, which is a thread-local storage for global parameters such as `evaluate`, `distribute`, etc. ([#18198](https://github.com/sympy/sympy/pull/18198) by [@JSS95](https://github.com/JSS95), [@mcpl-sympy](https://github.com/mcpl-sympy), and [@oscarbenjamin](https://github.com/oscarbenjamin))
