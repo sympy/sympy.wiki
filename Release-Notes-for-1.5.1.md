@@ -6,8 +6,8 @@ This version of SymPy has been tested on Python 2.7, 3.5, 3.6, 3.7, 3.8 and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
-SymPy 1.5.1 will be the last version of SymPy to support Python 2.7 and 3.5,
-which have reached their [end of
+SymPy 1.5.1 will be the last version of SymPy to support Python 2.7
+which has reached its [end of
 life](https://devguide.python.org/#status-of-python-branches).
 
 Install SymPy with
