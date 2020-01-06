@@ -142,6 +142,8 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Fixed `evalf()` for `Intervals` and `FiniteSets` having symbolic endpoints or containing symbolic elements. ([#18251](https://github.com/sympy/sympy/pull/18251) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixed `FiniteSet._complement()` for `Intervals` and `S.Reals`. Previously wrong results or exceptions could result from set differences involving `FiniteSets` containing non-reals or symbolic expressions. ([#18218](https://github.com/sympy/sympy/pull/18218) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed and extended intersection handler for `Integer`-based `ImageSets`. ([#18200](https://github.com/sympy/sympy/pull/18200) by [@gschintgen](https://github.com/gschintgen))
