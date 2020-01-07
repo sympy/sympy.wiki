@@ -96,6 +96,8 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  *  Added `dra` and `drm` to calculate digital root via addition and multiplication ([#16496](https://github.com/sympy/sympy/pull/16496) by [@abhinav28071999](https://github.com/abhinav28071999) and [@smichr](https://github.com/smichr))
+
   * Added `quadratic_congruence` solver function ([#18195](https://github.com/sympy/sympy/pull/18195) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * Make `nthroot_mod` , `primitive_root` and `_primitive_root_prime_iter` incompatible with composite modulo. ([#18194](https://github.com/sympy/sympy/pull/18194) by [@risubaba](https://github.com/risubaba))
