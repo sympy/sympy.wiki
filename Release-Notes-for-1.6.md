@@ -215,6 +215,8 @@ in addition to the automatic listing below.**
   - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
 * utilities
+  * Code for the test runner is moved to a new `sympy.testing` package. ([#18095](https://github.com/sympy/sympy/pull/18095) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - lambdify: avoid using scipy versions of numpy functions, which are deprecated, in lambdify. ([#18080](https://github.com/sympy/sympy/pull/18080) by [@sylee957](https://github.com/sylee957))
 
 * other
