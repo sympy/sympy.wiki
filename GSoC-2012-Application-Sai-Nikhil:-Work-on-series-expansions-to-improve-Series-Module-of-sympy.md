@@ -7,7 +7,7 @@ Hi, my Name is Sai Nikhil.I'm a third year(junior) undergraduate student(current
 
 **Email:** tsnlegend@gmail.com  
 **IRC:** sai_nikhil on freenode  
-**Github username:** tsndiffopera
+**Github username:** saint1729
 
 # My Coding Skills
 
