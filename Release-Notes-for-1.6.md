@@ -222,6 +222,8 @@ in addition to the automatic listing below.**
   - lambdify: avoid using scipy versions of numpy functions, which are deprecated, in lambdify. ([#18080](https://github.com/sympy/sympy/pull/18080) by [@sylee957](https://github.com/sylee957))
 
 * other
+  - Submodule names are no longer imported with `from sympy import *`. They can still be imported directly like `from sympy import core` or accessed like `sympy.core`, or like `sys.modules['sympy.simplify']` for modules that share names with SymPy functions. ([#18245](https://github.com/sympy/sympy/pull/18245) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * README.rst - Added the codecov Badge in readme.rst ([#18266](https://github.com/sympy/sympy/pull/18266) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
 
   - updated the README.rst and doc/README.rst with links to the SymPy Documentation Style
