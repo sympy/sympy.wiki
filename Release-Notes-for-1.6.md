@@ -81,6 +81,8 @@ in addition to the automatic listing below.**
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
+  * Fixed wrapper for NumPy matrices so SymPy iteration and indexing works correctly. ([#18160](https://github.com/sympy/sympy/pull/18160) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   * Added optional `dotprodsimp` intermediate simplification to many functions to control blowup. ([#18147](https://github.com/sympy/sympy/pull/18147) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Controls expression blowup by optimized intermediate simplification during multiplication. ([#18049](https://github.com/sympy/sympy/pull/18049) by [@Pristine-Cat](https://github.com/Pristine-Cat))
