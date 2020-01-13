@@ -31,6 +31,8 @@ in addition to the automatic listing below.**
 ## Changes
 
 * assumptions
+  * Matrices can now be checked for antihermitian property by using ask(Q.antihermitian()) which earlier generated incorrect results. ([#18303](https://github.com/sympy/sympy/pull/18303) by [@czgdp1807](https://github.com/czgdp1807))
+
   * Improved code in ask function using constructs from cnf module. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
   * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
