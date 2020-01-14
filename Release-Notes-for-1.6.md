@@ -207,6 +207,8 @@ in addition to the automatic listing below.**
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Fixed domain bug in probability method of ContinuousPspace in `sympy/stats/crv.py` ([#18311](https://github.com/sympy/sympy/pull/18311) by [@Smit-create](https://github.com/Smit-create))
+
   * Added Bernoulli Process in `sympy/stats/stochastic_process_types.py` ([#18173](https://github.com/sympy/sympy/pull/18173) by [@Smit-create](https://github.com/Smit-create))
 
   * Added `HermiteDistribution` in `sympy/stats/drv_types.py` ([#18233](https://github.com/sympy/sympy/pull/18233) by [@Smit-create](https://github.com/Smit-create))
