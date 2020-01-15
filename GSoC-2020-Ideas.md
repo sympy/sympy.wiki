@@ -617,7 +617,7 @@ Potential mentor: Oscar Benjamin
 **Idea**
 
 The current organisation of the ODE module (for solving ordinary differential equations)
-is hard to maintain and messy. It should be refactored.
+is hard to maintain and messy. It should be refactored. See [the issue](https://github.com/sympy/sympy/issues/18348)
 
 The idea is to organise each of the solvers into a class with a consistent interface. Then the
 main part of dsolve can loop over these classes rather than having a monolothic matching function.
