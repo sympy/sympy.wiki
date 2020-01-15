@@ -104,6 +104,8 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * Fixed is_nthpow_residue for numbers that are not powers of a primitive root. ([#18337](https://github.com/sympy/sympy/pull/18337) by [@abhinav28071999](https://github.com/abhinav28071999))
+
   * Fixes `nthroot_mod` for prime powers ([#18274](https://github.com/sympy/sympy/pull/18274) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * `nthroot_mod` now supports composite moduli ([#18199](https://github.com/sympy/sympy/pull/18199) by [@abhinav28071999](https://github.com/abhinav28071999))
