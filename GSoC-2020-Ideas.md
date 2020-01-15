@@ -102,6 +102,7 @@ projects below that you would be willing to mentor.
 * Aaron Meurer - asmeurer@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
 * Jogi Miglani - jmig5776@gmail.com
+* Oscar Benjamin - oscar.j.benjamin@gmail.com
 
 
 # Table of Contents
@@ -339,7 +340,7 @@ issues
    critical points where it is important to know if it has returned all the
    solutions. `solve` does not guarantee this.
 
-**Sailent Features of `solveset`**
+**Salient Features of `solveset`**
 
 * `solveset` has a cleaner input and output interface: `solveset` returns a set
   object and a set object take care of all the types of the output. For cases
@@ -545,20 +546,104 @@ of Bronstein's book (you should be able to read it for free via Google Books)
 and see how much of that you already know. If you are unsure, discuss this
 with Aaron Meurer (asmeurer).
 
-## Ordinary Differential Equations
+## Systems of Ordinary Differential Equations
+
+Note that for all current issues and pull requests for dsolve you can look at the
+[solve label in github](https://github.com/sympy/sympy/labels/solvers.dsolve)
 
 **Idea**
 
-Currently, SymPy only supports many basic types of differential equations, but
-there are plenty of methods that are not implemented. Maybe support for using
-Lie groups to help solve ODEs. See [the ODE
-docs](http://docs.sympy.org/dev/modules/solvers/ode.html) and the [current
-source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py) for
-information on what methods are currently implemented.
+Currently, SymPy supports many types of differential equations, but
+there are some methods that are not implemented and support for solving
+systems of ODEs is limited. See [the ODE docs](http://docs.sympy.org/dev/modules/solvers/ode.html)
+and the [current source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py)
+for information on what methods are currently implemented.
 
-There is limited support for solving systems of ODEs. Possible additions: linear systems with constant
-coefficients and nonconstant forcing term; general linear systems of more than two equations; determination
-and analysis of stability of equilibria of nonlinear autonomous systems.
+There are a few different ideas here:
+
+There is limited support for solving systems of ODEs. Currently a few special cases of
+small systems of ODEs are supported but much of this code is not tested, much is buggy
+and there is not much in the way of general purpose solvers. The system of "classification"
+for systems of ODEs should probably be removed and most of the methods there can be replaced
+by a few general purpose solvers.
+
+The most common class of systems of ODEs that is solvable is constant coefficient systems.
+Currently there are a number of methods that solve particular examples of this type and
+one general solver that is broken. Fixing that general solver and using it in replacement
+of each of the other solvers is a top priority for systems of ODEs [see issue](https://github.com/sympy/sympy/issues/15946)
+
+There are two generalisations of this that can also replace many of the other special case 
+methods currently handled in dsolve for systems:
+
+Generalising from constant coefficient systems we can have constant coefficient non-homogeneous
+systems e.g. `X' = A X + b`. These can be solved using e.g. [this](https://en.wikipedia.org/wiki/Matrix_exponential#Linear_differential_equations)
+
+Another generalisation is to solve systems `X' = A(t) X` where `A(t)` is not constant but is
+symmetric or has a symmetric integral.
+
+Another common class of systems of ODEs that is solvable is systems that can be solved
+simply by rearrangement and integration e.g. x' = y, y' = 1. Currently dsolve can not solve
+these. There is a solver called `nth_algebraic` for single ODEs that can solve this kind of
+equation. A version of that for systems of ODEs would be very useful.
+
+Another improvement is to consider systems of mixed order (e.g. a coupled 2nd order and a 1st order equation system). These can possibly be solved by recasting the equation in 1st order state space form.
+
+Another problem with solving systems of ODEs is that no rearrangement is done to solve the system
+so e.g. `x' + y' = 2` and `x' - y' = 0` should be trivially rearrangeable to `x' = 1` and `y' = 1`
+which is then solvable.
+
+Each of the ideas above will involve changes to the systems matching code (which is poorly
+organised right now).
+
+
+**Status**
+
+**Involved Software**
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+Differential equations
+
+Potential mentor: Oscar Benjamin
+
+## Refactor the ODE module and make it fast
+
+**Idea**
+
+The current organisation of the ODE module (for solving ordinary differential equations)
+is hard to maintain and messy. It should be refactored.
+
+The idea is to organise each of the solvers into a class with a consistent interface. Then the
+main part of dsolve can loop over these classes rather than having a monolothic matching function.
+
+This will make the code easier to maintain and understand and eliminate the need for global variables.
+
+This can also make dsolve *much* faster. Currently all the matching code for all of the methods
+runs for every ODE before a solution is returned. Some of the methods can return a solution much faster
+than other methods can run their matching code. Once everything is neatly organised into classes
+the main match and solve code can be changed to return the first solution that matches.
+
+**Status**
+
+**Involved Software**
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+Differential equations
+
+Potential mentor: Oscar Benjamin
+
+## Other ODE ideas
+
+At the time of writing (Jan 2020) I'm not sure about the ideas below. I think that the general Bessel solver algorithm is not but the others are already implemented...
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
