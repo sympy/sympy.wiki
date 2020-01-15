@@ -72,7 +72,7 @@ Yes
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
 
-2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018
+2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019
 
 
 **For each year your organization has participated, provide the counts of
@@ -100,7 +100,9 @@ successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
 
 2017: 8/9.
 
-2018: 7/7
+2018: 7/7.
+
+2019: 10/10.
 
 (The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
 
