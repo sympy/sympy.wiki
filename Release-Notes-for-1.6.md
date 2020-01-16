@@ -155,6 +155,8 @@ in addition to the automatic listing below.**
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  - Added NumPy printing for several matrix expressions. (`ZeroMatrix`, `OneMatrix`, `FunctionMatrix`, `HadamardProduct`, `KroneckerProduct`, `Adjoint`, `DiagonalOf`, `DiagMatrix`, `DiagonalMatrix`) ([#18351](https://github.com/sympy/sympy/pull/18351) by [@sylee957](https://github.com/sylee957) and [@vighneshq](https://github.com/vighneshq))
+
   - Added support for `FiniteSet` printing in mathml content markup. ([#17545](https://github.com/sympy/sympy/pull/17545) by [@sylee957](https://github.com/sylee957))
 
   - Added support for `Union`, `Intersection`, `Complement`, and `ProductSet` printing for mathml content markup. ([#17545](https://github.com/sympy/sympy/pull/17545) by [@sylee957](https://github.com/sylee957))
