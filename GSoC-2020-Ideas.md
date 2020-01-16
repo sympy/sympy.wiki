@@ -103,6 +103,7 @@ projects below that you would be willing to mentor.
 * Francesco Bonazzi - franz.bonazzi@gmail.com
 * Jogi Miglani - jmig5776@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
+* Kalevi Suominen - jksuom@gmail.com
 
 
 # Table of Contents
