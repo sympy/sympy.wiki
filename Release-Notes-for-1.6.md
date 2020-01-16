@@ -47,6 +47,8 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * `integer_ntroot` and `igcd` now use gmpy when it is installed ([#18276](https://github.com/sympy/sympy/pull/18276) by [@Smit-create](https://github.com/Smit-create))
+
   * Changed some partial derivatives like `diff(f(g(x), h(x)), x)` not to have dummy symbols. ([#18326](https://github.com/sympy/sympy/pull/18326) by [@sachin-4099](https://github.com/sachin-4099))
 
   * `subs` now works correctly with partial derivatives. ([#18326](https://github.com/sympy/sympy/pull/18326) by [@sachin-4099](https://github.com/sachin-4099))
