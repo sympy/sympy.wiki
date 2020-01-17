@@ -81,6 +81,8 @@ in addition to the automatic listing below.**
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * geometry
+  *  Added `bisectors` method for `Polygon` class. ([#18335](https://github.com/sympy/sympy/pull/18335) by [@namannimmo10](https://github.com/namannimmo10))
+
   *  Add `__call__ `method in `Class Curve`. ([#18250](https://github.com/sympy/sympy/pull/18250) by [@namannimmo10](https://github.com/namannimmo10))
 
   * Added new property for getting point's coordinates ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
