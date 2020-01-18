@@ -206,6 +206,8 @@ in addition to the automatic listing below.**
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  *  Fixed `dsolve` for some cases of linear non-homogeneous ODEs when using the method of undetermined coefficients. ([#18309](https://github.com/sympy/sympy/pull/18309) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
+
   *  Changed return type from None to [], as in #18199 the return type of nth_root was changed when all_root = True and no root exists ([#18285](https://github.com/sympy/sympy/pull/18285) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * ode.py - solve function is used to express the equation in factorised form ([#18214](https://github.com/sympy/sympy/pull/18214) by [@Mohitbalwani26](https://github.com/Mohitbalwani26) and [@smichr](https://github.com/smichr))
