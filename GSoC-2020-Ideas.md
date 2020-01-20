@@ -104,7 +104,7 @@ projects below that you would be willing to mentor.
 * Jogi Miglani - jmig5776@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
-
+* Ritu Raj Singh - RituRajSingh878@gmail.com
 
 # Table of Contents
 
@@ -646,32 +646,19 @@ Potential mentor: Oscar Benjamin
 
 ## Other ODE ideas
 
-At the time of writing (Jan 2020) I'm not sure about the ideas below. I think that the general Bessel solver algorithm is not but the others are already implemented...
-
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
-  * Separation ansatz:
-      * "A simple method to find out when an ordinary differential equation is separable" by José ́Ángel Cid
-
   * "Solving Differential Equations in Terms of Bessel Functions" by Ruben Debeerst.
+(basic idea is [already implemented](https://github.com/sympy/sympy/pull/16581).)
       * Webpage: http://rubendebeerst.de/master/
       * Master Thesis: http://rubendebeerst.de/master/master.pdf
       * Corresponding ISSAC 08 paper: http://rubendebeerst.de/master/paper_issac2008.pdf
 
   * Lie groups and symmetry related:
-      * An implementation of these methods was done for first order ODEs during gsoc13. But we can do the same tricks for second order ODEs too.
-      * "Computer Algebra Solving of First Order ODEs Using Symmetry Methods" by
-        E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota.
-        There is a short (15 pages) and an updated (24 pages) version of this paper.
-      * "Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by
-        E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota
-      * "Integrating factors for second order ODEs" by E.S. Cheb-Terrab and A.D. Roche
-      * "Symmetries and First Order ODE Patterns" by E.S. Cheb-Terrab and A.D. Roche
-      * "Abel ODEs: Equivalence and Integrable Classes" by E.S. Cheb-Terrab and A.D. Roche
+
+      * ["Integrating factors for second order ODEs" by E.S. Cheb-Terrab and A.D. Roche](https://drive.google.com/file/d/1-XktJVEzpRK9nOlaMjE7arEgMgGlV_sN/view?usp=sharing)
+      * ["Abel ODEs: Equivalence and Integrable Classes" by E.S. Cheb-Terrab and A.D. Roche](https://drive.google.com/file/d/1XpGRJc6ZQ_ReTgRSBc3_tnToZ-hjCNgS/view?usp=sharing)
         Note: Original version (12 pages): July 1999. Revised version (31 pages): January 2000
-      * "First order ODEs, Symmetries and Linear Transformations" by E.S. Cheb-Terrab and T. Kolokolnikov
-      * "Non-Liouvillian solutions for second order linear ODEs" by L. Chan, E.S. Cheb-Terrab
-      * And probably some more by these authors ...
 
 **Status**
 
