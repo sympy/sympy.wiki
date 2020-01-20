@@ -248,6 +248,8 @@ in addition to the automatic listing below.**
   * Required change in sympy/stats/__init__.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
 
 * tensor
+  * Added _eval_simplify method for class ImmutableDenseNDimArray ([#18369](https://github.com/sympy/sympy/pull/18369) by [@iamabhishek0](https://github.com/iamabhishek0))
+
   * Fixing bug in replacing indices in PartialDerivative tensor objects. ([#18242](https://github.com/sympy/sympy/pull/18242) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Tensor module: refactory to allow mixing PartialDerivative and TensAdd. ([#18224](https://github.com/sympy/sympy/pull/18224) by [@Upabjojr](https://github.com/Upabjojr))
