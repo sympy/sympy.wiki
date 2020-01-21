@@ -222,6 +222,8 @@ in addition to the automatic listing below.**
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  *  Now `dsolve` can solve linear non-homogeneous ODEs involving hyperbolic functions when using the method of undetermined coefficients. ([#18410](https://github.com/sympy/sympy/pull/18410) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
+
   *  Fixed `checkodesol` for some cases when the solution returned by `variation of parameters` was correct but `chekodesol` couldn't simplify it. ([#18376](https://github.com/sympy/sympy/pull/18376) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
 
   *  Fixed `dsolve` for some cases of linear non-homogeneous ODEs when using the method of undetermined coefficients. ([#18309](https://github.com/sympy/sympy/pull/18309) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
