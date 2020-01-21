@@ -103,6 +103,8 @@ in addition to the automatic listing below.**
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
+  * Pulled relevant MatrixReductions and MatrixSubspaces function implementations out of matrices/matrices.py into separate matrices/reductions.py and matrices/subspaces.py source files for easier maintenance and future matrix class overhaul. ([#18420](https://github.com/sympy/sympy/pull/18420) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   * Pulled many `MatrixDeterminant` function implementations out of `matrices/matrices.py` into a separate `matrices/determinant.py` source file for easier maintenance and future modification (caching, move to immutable matrices and separate mutable). ([#18342](https://github.com/sympy/sympy/pull/18342) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Fixed wrapper for NumPy matrices so SymPy iteration and indexing works correctly. ([#18160](https://github.com/sympy/sympy/pull/18160) by [@Pristine-Cat](https://github.com/Pristine-Cat))
