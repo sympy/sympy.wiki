@@ -31,6 +31,12 @@ in addition to the automatic listing below.**
 ## Changes
 
 * assumptions
+  *  Removed deprecated `Q.bounded` (use `Q.finite` instead). Deprecated since version `1.0` (issue: #9425) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+  *  Removed deprecated `Q.infinitesimal` (use `Q.zero` instead). Deprecated since version `1.0` (issue: #9675) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+  *  Removed deprecated `Q.infinity` (use `Q.infinte` instead). Deprecated since version  `1.0` (issue: #9426) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
   * Matrices can now be checked for antihermitian property by using ask(Q.antihermitian()) which earlier generated incorrect results. ([#18303](https://github.com/sympy/sympy/pull/18303) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Improved code in ask function using constructs from cnf module. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
