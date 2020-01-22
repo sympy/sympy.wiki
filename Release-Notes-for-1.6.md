@@ -126,6 +126,10 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * `is_nthpow_residue` no longer raises ValueError when a < 0 ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
+
+  * `polynomial_congruence` recognizes x**n + a = 0 mod m as a special case ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
+
   * Added general polynomial congruence solver ([#18294](https://github.com/sympy/sympy/pull/18294) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * Fixed is_nthpow_residue for numbers that are not powers of a primitive root. ([#18337](https://github.com/sympy/sympy/pull/18337) by [@abhinav28071999](https://github.com/abhinav28071999))
