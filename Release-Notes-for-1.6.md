@@ -196,6 +196,8 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Fixed minor issues in `Interval.contains()` ([#18426](https://github.com/sympy/sympy/pull/18426) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixed a bug in `FiniteSet`'s union handler that could lead to some elements being "dropped" if their membership in the other set can't be determined. ([#18356](https://github.com/sympy/sympy/pull/18356) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed `evalf()` for `Intervals` and `FiniteSets` having symbolic endpoints or containing symbolic elements. ([#18251](https://github.com/sympy/sympy/pull/18251) by [@gschintgen](https://github.com/gschintgen))
