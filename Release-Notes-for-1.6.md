@@ -55,6 +55,8 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Adding gmpy in integer_nthroot ( It works only for `n < 2**63`) ([#18380](https://github.com/sympy/sympy/pull/18380) by [@Smit-create](https://github.com/Smit-create))
+
   * Added new test case for relational ([#18416](https://github.com/sympy/sympy/pull/18416) by [@mijo2](https://github.com/mijo2))
 
   * Pow._eval_nseries fixed to accept all real exponents. ([#18406](https://github.com/sympy/sympy/pull/18406) by [@Smit-create](https://github.com/Smit-create))
