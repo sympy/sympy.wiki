@@ -204,6 +204,8 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Fixed bugs in `ComplexRegion.contains()` that could lead to incorrect results when membership is in fact undecidable or at least unknown. ([#18308](https://github.com/sympy/sympy/pull/18308) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixed minor issues in `Interval.contains()` ([#18426](https://github.com/sympy/sympy/pull/18426) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed a bug in `FiniteSet`'s union handler that could lead to some elements being "dropped" if their membership in the other set can't be determined. ([#18356](https://github.com/sympy/sympy/pull/18356) by [@gschintgen](https://github.com/gschintgen))
@@ -240,6 +242,8 @@ in addition to the automatic listing below.**
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Fixed `nonlinsolve`'s handling of intersections and complements in the final result. ([#18308](https://github.com/sympy/sympy/pull/18308) by [@gschintgen](https://github.com/gschintgen))
+
   *  Now `dsolve` can solve linear non-homogeneous ODEs involving hyperbolic functions when using the method of undetermined coefficients. ([#18410](https://github.com/sympy/sympy/pull/18410) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
 
   *  Fixed `checkodesol` for some cases when the solution returned by `variation of parameters` was correct but `chekodesol` couldn't simplify it. ([#18376](https://github.com/sympy/sympy/pull/18376) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
