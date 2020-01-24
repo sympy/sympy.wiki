@@ -105,6 +105,7 @@ projects below that you would be willing to mentor.
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
 * Ritu Raj Singh - RituRajSingh878@gmail.com
+* Sartaj Singh - singhsartaj94@gmail.com
 
 # Table of Contents
 
