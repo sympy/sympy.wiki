@@ -46,6 +46,8 @@ in addition to the automatic listing below.**
   * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * combinatorics
+  * Added `Permutation.conjugacy_class` and `Permutation.conjugacy_classes` for computing conjugacy classes in permutation groups. ([#18354](https://github.com/sympy/sympy/pull/18354) by [@lucjon](https://github.com/lucjon) and [@sachin-4099](https://github.com/sachin-4099))
+
   - Fixed `Permutation` applying for negative integers. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
 
   - Added `Permutation.apply` to use permutation as a symbolic function. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
