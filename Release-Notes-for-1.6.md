@@ -88,6 +88,8 @@ in addition to the automatic listing below.**
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  * polygamma(n, 1/2) with n a positive integer is automatically evaluated ([#18451](https://github.com/sympy/sympy/pull/18451) by [@ethankward](https://github.com/ethankward))
+
   *  floor and ceiling with float arguments now return Integers ([#18424](https://github.com/sympy/sympy/pull/18424) by [@mohitacecode](https://github.com/mohitacecode))
 
   *   Sympified output numbers for `factorial` and `binomial` used with `Mod`. ([#18339](https://github.com/sympy/sympy/pull/18339) by [@namannimmo10](https://github.com/namannimmo10))
