@@ -90,6 +90,8 @@ in addition to the automatic listing below.**
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  * Added proportional tolerance for falling factorial test ([#18456](https://github.com/sympy/sympy/pull/18456) by [@mijo2](https://github.com/mijo2))
+
   * polygamma(n, 1/2) with n a positive integer is automatically evaluated ([#18451](https://github.com/sympy/sympy/pull/18451) by [@ethankward](https://github.com/ethankward))
 
   *  floor and ceiling with float arguments now return Integers ([#18424](https://github.com/sympy/sympy/pull/18424) by [@mohitacecode](https://github.com/mohitacecode))
