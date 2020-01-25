@@ -169,6 +169,8 @@ in addition to the automatic listing below.**
   * KanesMethod.forcing no longer contains time derivatives of generalized coordinates if kinematical differential equations are supplied. ([#18078](https://github.com/sympy/sympy/pull/18078) by [@moorepants](https://github.com/moorepants))
 
 * physics.vector
+  * Fixed test failure for test_dyadic with cache off ([#18405](https://github.com/sympy/sympy/pull/18405) by [@Smit-create](https://github.com/Smit-create))
+
   * Added assumptions to dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
   * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
