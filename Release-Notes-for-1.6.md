@@ -195,6 +195,12 @@ in addition to the automatic listing below.**
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * Removed deprecated `Ccodeprinter` (Use `C89Printer` or `C99Printer` instead). Deprecated since version `1.1` (Issue : #12220). ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  * Removed deprecated `file` viewer option in `preview`. Deprecated since version `0.7.3`(Issue: #7018) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  *  Removed deprecated `StringIO` viewer option in `preview`. Deprecated since version `0.7.2`(Issue: #7083) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
   - Fixed `Range` with symbols raising error when printed with `LaTeX`. ([#18418](https://github.com/sympy/sympy/pull/18418) by [@sylee957](https://github.com/sylee957))
 
   - Added NumPy printing for several matrix expressions. (`ZeroMatrix`, `OneMatrix`, `FunctionMatrix`, `HadamardProduct`, `KroneckerProduct`, `Adjoint`, `DiagonalOf`, `DiagMatrix`, `DiagonalMatrix`) ([#18351](https://github.com/sympy/sympy/pull/18351) by [@sylee957](https://github.com/sylee957) and [@vighneshq](https://github.com/vighneshq))
