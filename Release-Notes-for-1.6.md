@@ -251,6 +251,8 @@ in addition to the automatic listing below.**
   * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  *  Fixing bug in cancel function ([#18107](https://github.com/sympy/sympy/pull/18107) by [@namannimmo10](https://github.com/namannimmo10))
+
   *  Fixed IndexError using cse with RootOf ([#18273](https://github.com/sympy/sympy/pull/18273) by [@sachin-4099](https://github.com/sachin-4099))
 
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
