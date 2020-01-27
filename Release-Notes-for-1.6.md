@@ -28,6 +28,14 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+* matrices
+  *  The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`. 
+  *  `Matrix.is_zero` is now always `False`. 
+
+This is because in general `is_zero` means the number `zero` so a matrix can never be `zero`. 
+
+To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. (#18464 by @sylee957)
+
 ## Changes
 
 * assumptions
