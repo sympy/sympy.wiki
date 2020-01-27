@@ -126,6 +126,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
+  * Immutable matrices return themselves on call to as_immutable(). ([#18441](https://github.com/sympy/sympy/pull/18441) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   - **Not backwards compatible**: The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`. `Matrix.is_zero` is now always `False`. This is because in general `is_zero` means the number zero so a matrix can never be zero. To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. ([#18464](https://github.com/sympy/sympy/pull/18464) by [@sylee957](https://github.com/sylee957))
 
   * Pulled all MatrixEigen function implementations out of matrices/matrices.py into a separate matrices/eigen.py source file for easier maintenance and future matrix class overhaul. ([#18425](https://github.com/sympy/sympy/pull/18425) by [@Pristine-Cat](https://github.com/Pristine-Cat))
