@@ -28,16 +28,37 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+* matrices
+  *  The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`. 
+  *  `Matrix.is_zero` is now always `False`. 
+
+This is because in general `is_zero` means the number `zero` so a matrix can never be `zero`. 
+
+To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. (#18464 by @sylee957)
+
 ## Changes
 
 * assumptions
+  *  Updated `Mul.is_imaginary` to support infinite values. ([#18192](https://github.com/sympy/sympy/pull/18192) by [@namannimmo10](https://github.com/namannimmo10))
+
+  *  Removed deprecated `Q.bounded` (use `Q.finite` instead). Deprecated since version `1.0` (issue: #9425) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+  *  Removed deprecated `Q.infinitesimal` (use `Q.zero` instead). Deprecated since version `1.0` (issue: #9675) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+  *  Removed deprecated `Q.infinity` (use `Q.infinte` instead). Deprecated since version  `1.0` (issue: #9426) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
   * Matrices can now be checked for antihermitian property by using ask(Q.antihermitian()) which earlier generated incorrect results. ([#18303](https://github.com/sympy/sympy/pull/18303) by [@czgdp1807](https://github.com/czgdp1807))
 
   * Improved code in ask function using constructs from cnf module. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
   * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
+* calculus
+  * Fixes Recursion Error in `AccumulationBounds.__pow__` by adding a check on denominator ([#18450](https://github.com/sympy/sympy/pull/18450) by [@Smit-create](https://github.com/Smit-create))
+
 * combinatorics
+  * Added `Permutation.conjugacy_class` and `Permutation.conjugacy_classes` for computing conjugacy classes in permutation groups. ([#18354](https://github.com/sympy/sympy/pull/18354) by [@lucjon](https://github.com/lucjon) and [@sachin-4099](https://github.com/sachin-4099))
+
   - Fixed `Permutation` applying for negative integers. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
 
   - Added `Permutation.apply` to use permutation as a symbolic function. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
@@ -47,6 +68,20 @@ in addition to the automatic listing below.**
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  *  Added check for `AccumBounds`. ([#18478](https://github.com/sympy/sympy/pull/18478) by [@smichr](https://github.com/smichr) and [@Smit-create](https://github.com/Smit-create))
+
+  * Adding gmpy in integer_nthroot ( It works only for `n < 2**63`) ([#18380](https://github.com/sympy/sympy/pull/18380) by [@Smit-create](https://github.com/Smit-create))
+
+  * Added new test case for relational ([#18416](https://github.com/sympy/sympy/pull/18416) by [@mijo2](https://github.com/mijo2))
+
+  * Pow._eval_nseries fixed to accept all real exponents. ([#18406](https://github.com/sympy/sympy/pull/18406) by [@Smit-create](https://github.com/Smit-create))
+
+  * `integer_ntroot` and `igcd` now use gmpy when it is installed ([#18276](https://github.com/sympy/sympy/pull/18276) by [@Smit-create](https://github.com/Smit-create))
+
+  * Changed some partial derivatives like `diff(f(g(x), h(x)), x)` not to have dummy symbols. ([#18326](https://github.com/sympy/sympy/pull/18326) by [@sachin-4099](https://github.com/sachin-4099))
+
+  * `subs` now works correctly with partial derivatives. ([#18326](https://github.com/sympy/sympy/pull/18326) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Subclass of `Function` can inherit its `nargs` attribute to its subclasses. ([#18258](https://github.com/sympy/sympy/pull/18258) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
   * Added try-except block in `sympy/core/relational.py` to handle `NotImplementedError` and return `ConditionSet` ([#18211](https://github.com/sympy/sympy/pull/18211) by [@Smit-create](https://github.com/Smit-create))
@@ -68,11 +103,21 @@ in addition to the automatic listing below.**
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  * Added proportional tolerance for falling factorial test ([#18456](https://github.com/sympy/sympy/pull/18456) by [@mijo2](https://github.com/mijo2))
+
+  * polygamma(n, 1/2) with n a positive integer is automatically evaluated ([#18451](https://github.com/sympy/sympy/pull/18451) by [@ethankward](https://github.com/ethankward))
+
+  *  floor and ceiling with float arguments now return Integers ([#18424](https://github.com/sympy/sympy/pull/18424) by [@mohitacecode](https://github.com/mohitacecode))
+
+  *   Sympified output numbers for `factorial` and `binomial` used with `Mod`. ([#18339](https://github.com/sympy/sympy/pull/18339) by [@namannimmo10](https://github.com/namannimmo10))
+
   * Maximum recursion depth is no longer exceeded when subfactorial is called on large numbers ([#17983](https://github.com/sympy/sympy/pull/17983) by [@sachin-4099](https://github.com/sachin-4099))
 
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * geometry
+  *  Added `bisectors` method for `Polygon` class. ([#18335](https://github.com/sympy/sympy/pull/18335) by [@namannimmo10](https://github.com/namannimmo10))
+
   *  Add `__call__ `method in `Class Curve`. ([#18250](https://github.com/sympy/sympy/pull/18250) by [@namannimmo10](https://github.com/namannimmo10))
 
   * Added new property for getting point's coordinates ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
@@ -83,6 +128,16 @@ in addition to the automatic listing below.**
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
+  * Immutable matrices return themselves on call to as_immutable(). ([#18441](https://github.com/sympy/sympy/pull/18441) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
+  - **Not backwards compatible**: The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`. `Matrix.is_zero` is now always `False`. This is because in general `is_zero` means the number zero so a matrix can never be zero. To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. ([#18464](https://github.com/sympy/sympy/pull/18464) by [@sylee957](https://github.com/sylee957))
+
+  * Pulled all MatrixEigen function implementations out of matrices/matrices.py into a separate matrices/eigen.py source file for easier maintenance and future matrix class overhaul. ([#18425](https://github.com/sympy/sympy/pull/18425) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
+  * Pulled relevant MatrixReductions and MatrixSubspaces function implementations out of matrices/matrices.py into separate matrices/reductions.py and matrices/subspaces.py source files for easier maintenance and future matrix class overhaul. ([#18420](https://github.com/sympy/sympy/pull/18420) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
+  * Pulled many `MatrixDeterminant` function implementations out of `matrices/matrices.py` into a separate `matrices/determinant.py` source file for easier maintenance and future modification (caching, move to immutable matrices and separate mutable). ([#18342](https://github.com/sympy/sympy/pull/18342) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   * Fixed wrapper for NumPy matrices so SymPy iteration and indexing works correctly. ([#18160](https://github.com/sympy/sympy/pull/18160) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Added optional `dotprodsimp` intermediate simplification to many functions to control blowup. ([#18147](https://github.com/sympy/sympy/pull/18147) by [@Pristine-Cat](https://github.com/Pristine-Cat))
@@ -100,6 +155,14 @@ in addition to the automatic listing below.**
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * `is_nthpow_residue` no longer raises ValueError when a < 0 ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
+
+  * `polynomial_congruence` recognizes x**n + a = 0 mod m as a special case ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
+
+  * Added general polynomial congruence solver ([#18294](https://github.com/sympy/sympy/pull/18294) by [@abhinav28071999](https://github.com/abhinav28071999))
+
+  * Fixed is_nthpow_residue for numbers that are not powers of a primitive root. ([#18337](https://github.com/sympy/sympy/pull/18337) by [@abhinav28071999](https://github.com/abhinav28071999))
+
   * Fixes `nthroot_mod` for prime powers ([#18274](https://github.com/sympy/sympy/pull/18274) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * `nthroot_mod` now supports composite moduli ([#18199](https://github.com/sympy/sympy/pull/18199) by [@abhinav28071999](https://github.com/abhinav28071999))
@@ -127,11 +190,17 @@ in addition to the automatic listing below.**
   * KanesMethod.forcing no longer contains time derivatives of generalized coordinates if kinematical differential equations are supplied. ([#18078](https://github.com/sympy/sympy/pull/18078) by [@moorepants](https://github.com/moorepants))
 
 * physics.vector
+  * Fixed test failure for test_dyadic with cache off ([#18405](https://github.com/sympy/sympy/pull/18405) by [@Smit-create](https://github.com/Smit-create))
+
   * Added assumptions to dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
   * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * Added  `expand` in `simplify` method of `ExpressionDomain` ([#18472](https://github.com/sympy/sympy/pull/18472) by [@Smit-create](https://github.com/Smit-create))
+
+  * Fixed the issue of cancel not expanding the product of irrational conjugates and added Tests ([#18448](https://github.com/sympy/sympy/pull/18448) by [@iamabhishek0](https://github.com/iamabhishek0))
+
   * Prevent creation of CC from changing the context of RealElement. ([#18312](https://github.com/sympy/sympy/pull/18312) by [@V1krant](https://github.com/V1krant))
 
   * Changes in `Poly.__new__()` to make it handle simplified Matrix ([#18159](https://github.com/sympy/sympy/pull/18159) by [@Smit-create](https://github.com/Smit-create))
@@ -149,6 +218,16 @@ in addition to the automatic listing below.**
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * Removed deprecated `Ccodeprinter` (Use `C89Printer` or `C99Printer` instead). Deprecated since version `1.1` (Issue : #12220). ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  * Removed deprecated `file` viewer option in `preview`. Deprecated since version `0.7.3`(Issue: #7018) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  *  Removed deprecated `StringIO` viewer option in `preview`. Deprecated since version `0.7.2`(Issue: #7083) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  - Fixed `Range` with symbols raising error when printed with `LaTeX`. ([#18418](https://github.com/sympy/sympy/pull/18418) by [@sylee957](https://github.com/sylee957))
+
+  - Added NumPy printing for several matrix expressions. (`ZeroMatrix`, `OneMatrix`, `FunctionMatrix`, `HadamardProduct`, `KroneckerProduct`, `Adjoint`, `DiagonalOf`, `DiagMatrix`, `DiagonalMatrix`) ([#18351](https://github.com/sympy/sympy/pull/18351) by [@sylee957](https://github.com/sylee957) and [@vighneshq](https://github.com/vighneshq))
+
   - Added support for `FiniteSet` printing in mathml content markup. ([#17545](https://github.com/sympy/sympy/pull/17545) by [@sylee957](https://github.com/sylee957))
 
   - Added support for `Union`, `Intersection`, `Complement`, and `ProductSet` printing for mathml content markup. ([#17545](https://github.com/sympy/sympy/pull/17545) by [@sylee957](https://github.com/sylee957))
@@ -158,6 +237,12 @@ in addition to the automatic listing below.**
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  * Fixed bugs in `ComplexRegion.contains()` that could lead to incorrect results when membership is in fact undecidable or at least unknown. ([#18308](https://github.com/sympy/sympy/pull/18308) by [@gschintgen](https://github.com/gschintgen))
+
+  * Fixed minor issues in `Interval.contains()` ([#18426](https://github.com/sympy/sympy/pull/18426) by [@gschintgen](https://github.com/gschintgen))
+
+  * Fixed a bug in `FiniteSet`'s union handler that could lead to some elements being "dropped" if their membership in the other set can't be determined. ([#18356](https://github.com/sympy/sympy/pull/18356) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixed `evalf()` for `Intervals` and `FiniteSets` having symbolic endpoints or containing symbolic elements. ([#18251](https://github.com/sympy/sympy/pull/18251) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed `FiniteSet._complement()` for `Intervals` and `S.Reals`. Previously wrong results or exceptions could result from set differences involving `FiniteSets` containing non-reals or symbolic expressions. ([#18218](https://github.com/sympy/sympy/pull/18218) by [@gschintgen](https://github.com/gschintgen))
@@ -185,11 +270,21 @@ in addition to the automatic listing below.**
   * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  *  Fixing bug in cancel function ([#18107](https://github.com/sympy/sympy/pull/18107) by [@namannimmo10](https://github.com/namannimmo10))
+
   *  Fixed IndexError using cse with RootOf ([#18273](https://github.com/sympy/sympy/pull/18273) by [@sachin-4099](https://github.com/sachin-4099))
 
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Fixed `nonlinsolve`'s handling of intersections and complements in the final result. ([#18308](https://github.com/sympy/sympy/pull/18308) by [@gschintgen](https://github.com/gschintgen))
+
+  *  Now `dsolve` can solve linear non-homogeneous ODEs involving hyperbolic functions when using the method of undetermined coefficients. ([#18410](https://github.com/sympy/sympy/pull/18410) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
+
+  *  Fixed `checkodesol` for some cases when the solution returned by `variation of parameters` was correct but `chekodesol` couldn't simplify it. ([#18376](https://github.com/sympy/sympy/pull/18376) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
+
+  *  Fixed `dsolve` for some cases of linear non-homogeneous ODEs when using the method of undetermined coefficients. ([#18309](https://github.com/sympy/sympy/pull/18309) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
+
   *  Changed return type from None to [], as in #18199 the return type of nth_root was changed when all_root = True and no root exists ([#18285](https://github.com/sympy/sympy/pull/18285) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * ode.py - solve function is used to express the equation in factorised form ([#18214](https://github.com/sympy/sympy/pull/18214) by [@Mohitbalwani26](https://github.com/Mohitbalwani26) and [@smichr](https://github.com/smichr))
@@ -207,6 +302,8 @@ in addition to the automatic listing below.**
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Fixes Wrong Integral result from SingleContinuousPSpace ([#18336](https://github.com/sympy/sympy/pull/18336) by [@Smit-create](https://github.com/Smit-create))
+
   * Fixed domain bug in probability method of ContinuousPspace in `sympy/stats/crv.py` ([#18311](https://github.com/sympy/sympy/pull/18311) by [@Smit-create](https://github.com/Smit-create))
 
   * Added Bernoulli Process in `sympy/stats/stochastic_process_types.py` ([#18173](https://github.com/sympy/sympy/pull/18173) by [@Smit-create](https://github.com/Smit-create))
@@ -224,6 +321,12 @@ in addition to the automatic listing below.**
   * Required change in sympy/stats/__init__.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
 
 * tensor
+  * Implemented derivatives with respect to symbols in tensor expressions ([#18093](https://github.com/sympy/sympy/pull/18093) by [@joha2](https://github.com/joha2) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Implemented derivatives with respect to tensors in tensor expressions ([#18093](https://github.com/sympy/sympy/pull/18093) by [@joha2](https://github.com/joha2) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added _eval_simplify method for class ImmutableDenseNDimArray ([#18369](https://github.com/sympy/sympy/pull/18369) by [@iamabhishek0](https://github.com/iamabhishek0))
+
   * Fixing bug in replacing indices in PartialDerivative tensor objects. ([#18242](https://github.com/sympy/sympy/pull/18242) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Tensor module: refactory to allow mixing PartialDerivative and TensAdd. ([#18224](https://github.com/sympy/sympy/pull/18224) by [@Upabjojr](https://github.com/Upabjojr))

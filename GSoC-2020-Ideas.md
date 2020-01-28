@@ -102,7 +102,10 @@ projects below that you would be willing to mentor.
 * Aaron Meurer - asmeurer@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
 * Jogi Miglani - jmig5776@gmail.com
-
+* Oscar Benjamin - oscar.j.benjamin@gmail.com
+* Kalevi Suominen - jksuom@gmail.com
+* Ritu Raj Singh - RituRajSingh878@gmail.com
+* Sartaj Singh - singhsartaj94@gmail.com
 
 # Table of Contents
 
@@ -130,7 +133,9 @@ doctoc --title " " GSoC-2020-Ideas.md
   - [Optimize floating point expressions](#optimize-floating-point-expressions)
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
-  - [Ordinary Differential Equations](#ordinary-differential-equations)
+  - [Systems of Ordinary Differential Equations](#systems-of-ordinary-differential-equations)
+  - [Refactor the ODE module and make it fast](#refactor-the-ODE-module-and-make-it-fast)
+  - [Other ODE ideas](#other-ode-ideas)
   - [Series expansions](#series-expansions)
   - [Probability](#probability)
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
@@ -339,7 +344,7 @@ issues
    critical points where it is important to know if it has returned all the
    solutions. `solve` does not guarantee this.
 
-**Sailent Features of `solveset`**
+**Salient Features of `solveset`**
 
 * `solveset` has a cleaner input and output interface: `solveset` returns a set
   object and a set object take care of all the types of the output. For cases
@@ -545,45 +550,116 @@ of Bronstein's book (you should be able to read it for free via Google Books)
 and see how much of that you already know. If you are unsure, discuss this
 with Aaron Meurer (asmeurer).
 
-## Ordinary Differential Equations
+## Systems of Ordinary Differential Equations
+
+Note that for all current issues and pull requests for dsolve you can look at the
+[solve label in github](https://github.com/sympy/sympy/labels/solvers.dsolve)
 
 **Idea**
 
-Currently, SymPy only supports many basic types of differential equations, but
-there are plenty of methods that are not implemented. Maybe support for using
-Lie groups to help solve ODEs. See [the ODE
-docs](http://docs.sympy.org/dev/modules/solvers/ode.html) and the [current
-source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py) for
-information on what methods are currently implemented.
+Currently, SymPy supports many types of differential equations, but
+there are some methods that are not implemented and support for solving
+systems of ODEs is limited. See [the ODE docs](http://docs.sympy.org/dev/modules/solvers/ode.html)
+and the [current source](https://github.com/sympy/sympy/blob/master/sympy/solvers/ode.py)
+for information on what methods are currently implemented.
 
-There is limited support for solving systems of ODEs. Possible additions: linear systems with constant
-coefficients and nonconstant forcing term; general linear systems of more than two equations; determination
-and analysis of stability of equilibria of nonlinear autonomous systems.
+There are a few different ideas here:
+
+There is limited support for solving systems of ODEs. Currently a few special cases of
+small systems of ODEs are supported but much of this code is not tested, much is buggy
+and there is not much in the way of general purpose solvers. The system of "classification"
+for systems of ODEs should probably be removed and most of the methods there can be replaced
+by a few general purpose solvers.
+
+The most common class of systems of ODEs that is solvable is constant coefficient systems.
+Currently there are a number of methods that solve particular examples of this type and
+one general solver that is broken. Fixing that general solver and using it in replacement
+of each of the other solvers is a top priority for systems of ODEs [see issue](https://github.com/sympy/sympy/issues/15946)
+
+There are two generalisations of this that can also replace many of the other special case 
+methods currently handled in dsolve for systems:
+
+Generalising from constant coefficient systems we can have constant coefficient non-homogeneous
+systems e.g. `X' = A X + b`. These can be solved using e.g. [this](https://en.wikipedia.org/wiki/Matrix_exponential#Linear_differential_equations)
+
+Another generalisation is to solve systems `X' = A(t) X` where `A(t)` is not constant but is
+symmetric or has a symmetric integral.
+
+Another common class of systems of ODEs that is solvable is systems that can be solved
+simply by rearrangement and integration e.g. x' = y, y' = 1. Currently dsolve can not solve
+these. There is a solver called `nth_algebraic` for single ODEs that can solve this kind of
+equation. A version of that for systems of ODEs would be very useful.
+
+Another improvement is to consider systems of mixed order (e.g. a coupled 2nd order and a 1st order equation system). These can possibly be solved by recasting the equation in 1st order state space form.
+
+Another problem with solving systems of ODEs is that no rearrangement is done to solve the system
+so e.g. `x' + y' = 2` and `x' - y' = 0` should be trivially rearrangeable to `x' = 1` and `y' = 1`
+which is then solvable.
+
+Each of the ideas above will involve changes to the systems matching code (which is poorly
+organised right now).
+
+
+**Status**
+
+**Involved Software**
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+Differential equations
+
+Potential mentor: Oscar Benjamin
+
+## Refactor the ODE module and make it fast
+
+**Idea**
+
+The current organisation of the ODE module (for solving ordinary differential equations)
+is hard to maintain and messy. It should be refactored. See [the issue](https://github.com/sympy/sympy/issues/18348)
+
+The idea is to organise each of the solvers into a class with a consistent interface. Then the
+main part of dsolve can loop over these classes rather than having a monolothic matching function.
+
+This will make the code easier to maintain and understand and eliminate the need for global variables.
+
+This can also make dsolve *much* faster. Currently all the matching code for all of the methods
+runs for every ODE before a solution is returned. Some of the methods can return a solution much faster
+than other methods can run their matching code. Once everything is neatly organised into classes
+the main match and solve code can be changed to return the first solution that matches.
+
+**Status**
+
+**Involved Software**
+
+**Difficulty**
+
+Medium
+
+**Prerequisite Knowledge**
+
+Differential equations
+
+Potential mentor: Oscar Benjamin
+
+## Other ODE ideas
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
-  * Separation ansatz:
-      * "A simple method to find out when an ordinary differential equation is separable" by José ́Ángel Cid
-
   * "Solving Differential Equations in Terms of Bessel Functions" by Ruben Debeerst.
+(basic idea is [already implemented](https://github.com/sympy/sympy/pull/16581).)
       * Webpage: http://rubendebeerst.de/master/
       * Master Thesis: http://rubendebeerst.de/master/master.pdf
       * Corresponding ISSAC 08 paper: http://rubendebeerst.de/master/paper_issac2008.pdf
 
   * Lie groups and symmetry related:
-      * An implementation of these methods was done for first order ODEs during gsoc13. But we can do the same tricks for second order ODEs too.
-      * "Computer Algebra Solving of First Order ODEs Using Symmetry Methods" by
-        E.S. Cheb-Terrab, L.G.S. Duarte and L.A.C.P. da Mota.
-        There is a short (15 pages) and an updated (24 pages) version of this paper.
-      * "Computer Algebra Solving of Second Order ODEs Using Symmetry Methods" by
-        E.S. Cheb-Terrab, L.G.S. Duarte, L.A.C.P. da Mota
-      * "Integrating factors for second order ODEs" by E.S. Cheb-Terrab and A.D. Roche
-      * "Symmetries and First Order ODE Patterns" by E.S. Cheb-Terrab and A.D. Roche
-      * "Abel ODEs: Equivalence and Integrable Classes" by E.S. Cheb-Terrab and A.D. Roche
+
+      * ["Integrating factors for second order ODEs" by E.S. Cheb-Terrab and A.D. Roche](https://drive.google.com/file/d/1-XktJVEzpRK9nOlaMjE7arEgMgGlV_sN/view?usp=sharing)
+      * ["Abel ODEs: Equivalence and Integrable Classes" by E.S. Cheb-Terrab and A.D. Roche](https://drive.google.com/file/d/1XpGRJc6ZQ_ReTgRSBc3_tnToZ-hjCNgS/view?usp=sharing)
         Note: Original version (12 pages): July 1999. Revised version (31 pages): January 2000
-      * "First order ODEs, Symmetries and Linear Transformations" by E.S. Cheb-Terrab and T. Kolokolnikov
-      * "Non-Liouvillian solutions for second order linear ODEs" by L. Chan, E.S. Cheb-Terrab
-      * And probably some more by these authors ...
 
 **Status**
 
