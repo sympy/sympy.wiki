@@ -53,7 +53,9 @@ line to characterize your submission. You should specify at least three
 keywords.*
 
 SymPy
+
 Symbolic Mathematics
+
 Python
 
 ### Tutorial Description
