@@ -5,6 +5,10 @@ If you are interested in co-submitting, please contact Aaron Meurer
 to https://www.scipy2020.scipy.org/tutorials and click "submit your tutorial",
 then create an account on EasyChair).
 
+## Quetions for other submitters
+
+- Is 10 minute breaks every hour enough?
+
 ## Submission Instructions
 
 (This is take from the submission site)
@@ -95,6 +99,91 @@ required for their particular use-case.
 *A more detailed outline of the tutorial content, including the duration of
 each part and exercise sessions. Please include a description of how you plan
 to make the tutorial hands-on.*
+
+We will expect tutorial attendees to have the tutorial materials installed
+on their computers prior to the tutorial. This way we will not waste time in
+the beginning getting things installed. The tutorial will also be available as
+a Binder for those that do not wish to install things locally.
+
+All tutorial materials will be Jupyter notebooks. For each topic discussed
+below (except for the presentation), we will demonstrate the feature, then the
+attendees will complete a short exercise in the accompanying notebook. We will
+aim for each exercise to be completed quickly, so that we can have a fast
+turnaround time. We will encourage attendees to work with each other and to
+ask questions to the instructors as they work. Some topics will also include
+optional advanced exercises for the students that finished the easier
+exercises more quickly.
+
+Introduction to SymPy (presentation) (10 min.)
+
+  This will be a short presentation introducing the tutorial presenters,
+  SymPy, and the SymPy community. This presentation will also give an
+  opportunity for helpers assist anyone who has had difficulty installing
+  SymPy or loading the tutorial materials on their computer.
+
+Introduction to Symbolic Computation (20 min.)
+
+  We will introduce the basics of symbolic computation with SymPy. Topics will
+  include: how to create expressions, avoiding common gotchas and pitfalls,
+  using SymPy in the Jupyter notebook, and pretty printing.
+
+Basic operations (20 min.)
+
+  More basic operations for expression manipulation. Topics will include
+  substitution, numeric evaluation, and parsing strings into SymPy expressions.
+
+Break (10 min.)
+
+Simplification (25 min.)
+
+  This section will go over the most important ways to simplify expressions in
+  SymPy. Topics will include simplification functions for polynomials,
+  rational functions, powers, trigonometric functions, exponentials and
+  logarithms, special functions, and advanced simplification techniques.
+
+Calculus (25 min.)
+
+  This section will go over how to use SymPy to solve the most basic
+  operations in calculus. Topic will include equation solving, derivatives,
+  integrals, limits, series expansions, and differential equations.
+
+Break (10 min.)
+
+Matrices (25 min.)
+
+  This section will cover the basics of using matrices in SymPy. Topics will
+  include, basic matrix operations, determinants, eigenvalues and
+  eigenvectors, and matrix expressions.
+
+Advanced expression manipulation (25 min.)
+
+  This section will go into more details about how to do advanced expression
+  manipulation. This section will teach you how SymPy expression trees work,
+  and teach the basic expression manipulation building blocks that will make
+  it possible to build an arbitrary expression manipulation algorithm.
+
+Break (10 min.)
+
+Code Generation (30 min.)
+
+  This section will go over the basics of how to use SymPy to generate fast
+  code. Topics will include interfacing SymPy with NumPy via lambdify,
+  generating code for C, Fortran, and other languages. We have given a whole
+  tutorial on this topic in the past (SciPy 2017, see
+  https://www.sympy.org/scipy-2017-codegen-tutorial/). As this section is only
+  30 minutes, this will be a very condensed version covering only the basic
+  topics, with pointers to resources if attendees are interested in learning
+  more.
+
+Advanced Topics (30 min.)
+
+  At this point, if the tutorial attendees have any additional topics in SymPy
+  that they would like to learn about, the presenters can demonstrate them
+  live. SymPy has dozens of submodules and this tutorial only covers the very
+  surface of what is possible. We have done a similar thing in past
+  introductory tutorials and have had good experience with it. If there are no
+  requests from the attendees, the presenters will choose some of their
+  favorite parts of SymPy to demonstrate.
 
 ### Additional Tutorial Information
 
