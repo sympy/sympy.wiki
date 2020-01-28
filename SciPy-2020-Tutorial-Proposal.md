@@ -5,7 +5,7 @@ If you are interested in co-submitting, please contact Aaron Meurer
 to https://www.scipy2020.scipy.org/tutorials and click "submit your tutorial",
 then create an account on EasyChair).
 
-## Quetions for other submitters
+## Questions for other submitters
 
 - Is 10 minute breaks every hour enough?
 
