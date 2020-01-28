@@ -192,6 +192,19 @@ Advanced Topics (30 min.)
 *If available, the tutorial notes, slides, exercise files, and IPython
 notebooks, even if they are preliminary.*
 
+Tutorial materials will be at https://github.com/sympy/scipy-2020-tutorial
+
+Certain materials may be based on materials from the 2016 tutorial.
+https://github.com/sympy/scipy-2016-tutorial However, we anticipate that most
+materials will be largely rewritten, as we are using a slightly different
+tutorial outline this year. We will also use the student feedback from
+previous years in guiding which parts should be presented differently.
+
+Some parts of the section on code generation may be based on the materials
+from the SciPy 2017 SymPy code generation tutorial.
+https://github.com/sympy/scipy-2017-codegen-tutorial As noted above, this
+tutorial will only be able cover the very basic topics.
+
 ### Tutorial Prerequisites
 
 *(optional)*
