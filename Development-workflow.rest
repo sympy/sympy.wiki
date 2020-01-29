@@ -313,7 +313,6 @@ Then assign your read-and-write repo to a remote called "github"::
 
     $ git remote add github git@github.com:mynick/sympy.git
 
-
 For more information about GitHub forking and tuning see: [8]_, [9]_ and [11]_.
 
 Install other software
@@ -322,17 +321,18 @@ Install other software
 SymPy development uses a few tools that are not included in a basic Python distribution.  You won't really need them until you are getting ready to submit a pull request, but to save time later, you can install:
 
 * Sphinx documentation generator (package sphinx-doc on Debian-based systems)
-* Python coverage library (package python-coverage)
 * Programs needed for building docs, such as rsvg-convert. An up-to-date list is is 
   maintained in doc/README.rst
+* Python coverage library (package python-coverage)
+* Flake8, a Python style checking and enforcement tool. Note that Flake8 must be installed for the exact Python version that you are using for development.
 
 Set up virtual environments
 ---------------------------
 
 You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda has the advantage that all software installs are binary and that you can easily switch between python versions. Here is an example of using conda to create two development virtual environments, one for python 2.7 and one for python 3.5::
 
-  $ conda create -n sympy-dev-py27 python=2.7 mpmath
-  $ conda create -n sympy-dev-py35 python=3.5 mpmath
+  $ conda create -n sympy-dev-py27 python=2.7 mpmath flake8
+  $ conda create -n sympy-dev-py35 python=3.5 mpmath flake8
 
 You now have two environments that you can use for testing your development copy of SymPy. For example, clone your SymPy fork from Github::
 
@@ -352,6 +352,10 @@ After the tests run, then try the tests in the Python 3.5 environment::
   (sympy-dev-py27)$ source deactivate
   $ source activate sympy-dev-py35
   (sympy-dev-py35)$ bin/test
+
+You may also want to try out the Flake8 style enforcement tool. If everything works fine, there should be no output from ``flake8``. This command may take a few minutes to complete::
+
+  (sympy-dev-py35)$ flake8 sympy
 
 You can also install SymPy into the environment if you wish (so you can use the development version from any location on your filesystem)::
 
@@ -451,6 +455,12 @@ If you want to test only one set of tests try::
     $ ./bin/test sympy/concrete/tests/test_products.py
 
 But remember that all tests should pass before committing.
+
+This includes the style checks done by the Flake8 tool. You can run these additional tests using the following command::
+
+    $ flake8 sympy
+
+Just as with SymPy's own test suite, it's also possible to restrict ``flake8`` checking to a single file by appending its name on the command line.
 
 Note that all tests will be run when you make your pull request automatically
 by Travis CI, so do not worry too much about running every possible test. You
