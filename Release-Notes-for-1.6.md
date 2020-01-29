@@ -218,6 +218,9 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * Added min and max options for printers to set a range for floating point numbers that can\
+    be printed in fixed-point format. ([#18477](https://github.com/sympy/sympy/pull/18477) by [@mijo2](https://github.com/mijo2))
+
   * Removed deprecated `Ccodeprinter` (Use `C89Printer` or `C99Printer` instead). Deprecated since version `1.1` (Issue : #12220). ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
 
   * Removed deprecated `file` viewer option in `preview`. Deprecated since version `0.7.3`(Issue: #7018) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
