@@ -352,6 +352,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - lambdify: avoid using scipy versions of numpy functions, which are deprecated, in lambdify. ([#18080](https://github.com/sympy/sympy/pull/18080) by [@sylee957](https://github.com/sylee957))
 
 * other
+  * Updated README to include details about how to install SymPy using PyPI ([#18518](https://github.com/sympy/sympy/pull/18518) by [@mijo2](https://github.com/mijo2))
+
   * Corrected an inconsistency in the "Advanced Expression Manipulation" section of the tutorial. ([#18287](https://github.com/sympy/sympy/pull/18287) by [@Smit-create](https://github.com/Smit-create))
 
   - Submodule names are no longer imported with `from sympy import *`. They can still be imported directly like `from sympy import core` or accessed like `sympy.core`, or like `sys.modules['sympy.simplify']` for modules that share names with SymPy functions. ([#18245](https://github.com/sympy/sympy/pull/18245) by [@oscarbenjamin](https://github.com/oscarbenjamin))
