@@ -68,6 +68,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * basic - sorting in subs is improved so unsorted arguments will prefer replacing more complicated patterns first (e.g. the second derivative before the first derivative). ([#18043](https://github.com/sympy/sympy/pull/18043) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
+
   * Remove deprecated `bounded`, `unbounded` and `infinitesimal`. Deprecated since version `0.7.6` (issue #8071) ([#18503](https://github.com/sympy/sympy/pull/18503) by [@Smit-create](https://github.com/Smit-create))
 
   *  Added check for `AccumBounds`. ([#18478](https://github.com/sympy/sympy/pull/18478) by [@smichr](https://github.com/smichr) and [@Smit-create](https://github.com/Smit-create))
