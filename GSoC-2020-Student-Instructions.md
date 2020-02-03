@@ -19,7 +19,14 @@ These are the steps to follow for applying to GSoC with SymPy:
    - particular algorithmic interests
    - level of familiarity with symbolic math systems "computer algebra". Perhaps even course work in (say) algebra, or books read.
    - your familiarity with SymPy (e.g. how have you used SymPy)?
-   - other possibly relevant information -- geographical location? native language?
+   - other possibly relevant information -- geographical location? native
+     language?
+
+   Note that the first time you post to the mailing list, your message will be
+   moderated. Do not post the same message twice. This is an anti-spam
+   measure. After you are moderated your posts will appear immediately. If you
+   do not see your post after 24 hours of submitting it ask someone to
+   moderate your post on the Gitter channel.
 2. Go through our [[Introduction to Contributing]] page to see how to get started developing SymPy.
 3. Review our [[ideas page|GSoC 2020 Ideas]] to see if you find a project that is interesting to you.
 4. You will need to create an account on GitHub and submit at least one patch to SymPy along with your application. See the [instructions](GSoC-2020-Application-Template#patch-requirement) on the application template.
