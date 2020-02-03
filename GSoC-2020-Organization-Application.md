@@ -10,6 +10,8 @@ that it doesn't accidentally end up in the final application.
 
 Each answer can be no more than 1000 characters long.
 
+# Organization Application
+
 **Why does your org want to participate in Google Summer of Code?**
 *[No more than 1000 characters]*
 
