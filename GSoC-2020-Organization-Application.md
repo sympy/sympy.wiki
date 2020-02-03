@@ -13,7 +13,7 @@ Each answer can be no more than 1000 characters long.
 **Why does your org want to participate in Google Summer of Code?**
 *[No more than 1000 characters]*
 
-SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 70 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
+SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 79 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
 
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
 
@@ -22,9 +22,9 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 
 1-5
 
-6-10
+**6-10**
 
-**11-15**
+11-15
 
 16-20
 
@@ -33,7 +33,7 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 11 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2020-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+We currently have 7 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2020-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
 
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
 
@@ -60,7 +60,8 @@ Typically students are active enough during the summer that they are entrusted w
 
 Even so, we understand that the students are only being paid for the summer, and typically go back to school after the program is over, so we understand if some students don’t stay involved after the summer is over. We will not make it a requirement for students to stay involved, but we will indicate to students that we would prefer if they did.
 
-This year, 8 out of the 11 people who are signed up as mentors are former students.
+This year, 4 out of the 7 people who are signed up as mentors are former
+students. Previous years have been similar.
 
 **Has your org been accepted as a mentoring org in Google Summer of Code
 before?**
@@ -102,7 +103,7 @@ successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
 
 2018: 7/7.
 
-2019: 10/10.
+2019: 9/9
 
 (The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
 
