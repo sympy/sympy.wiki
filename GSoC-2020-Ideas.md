@@ -106,6 +106,7 @@ projects below that you would be willing to mentor.
 * Kalevi Suominen - jksuom@gmail.com
 * Ritu Raj Singh - RituRajSingh878@gmail.com
 * Sartaj Singh - singhsartaj94@gmail.com
+* Isuru Fernando - isuruf@gmail.com
 
 # Table of Contents
 
