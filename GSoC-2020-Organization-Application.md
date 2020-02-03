@@ -33,15 +33,14 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 7 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2020-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Many mentors have also mentored in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project has one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+We currently have 7 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2020-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Most of the mentors show have signed up have either mentored in the past or were students in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project will have one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
 
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
-
 
 **How will you help your students stay on schedule to complete their projects?**
 *[No more than 1000 characters]*
 
-Our primary goal here will be to notice when a student is falling behind as soon as possible, so that we can fix the problem. If we wait until the mid- or final evaluations and nothing has been done, then we will have no choice but to fail the student. So we want to catch it right away, so we can work with the student. The public weekly meetings and blog posts will allow the student’s mentors and the org admins to notice if a student is falling behind right away. In many cases, the timeline in the student’s proposal may be found to be unrealistic and need to be modified, for instance, due to unforeseen technical challenges.
+Our primary goal here will be to notice when a student is falling behind as soon as possible, so that we can fix the problem. If we wait until one of the evaluations and nothing has been done, then we will have no choice but to fail the student. So we want to catch it right away, so we can work with the student. The public weekly meetings and blog posts will allow the student’s mentors and the org admins to notice if a student is falling behind right away. In many cases, the timeline in the student’s proposal may be found to be unrealistic and need to be modified, for instance, due to unforeseen technical challenges.
 
 Ultimately, if their mentor is not able to help the student, then the SymPy admins (Aaron Meurer and Ondřej Čertík) will step in. We usually give a student a reasonable, mutually agreed, set of goals to achieve in a week or two, and if the student starts making sufficient progress (with our help) then we will pass the student. Otherwise we fail the student.
 
@@ -56,12 +55,9 @@ Students will be required to blog at least once a week on their progress. These 
 **How will you keep students involved with your community after GSoC?**
 *[No more than 1000 characters]*
 
-Typically students are active enough during the summer that they are entrusted with push access the SymPy repository by the end of the summer. Because of SymPy’s code review rules, this doesn’t mean that they are able to push their own code, but rather that they are able to push other people’s code, after review. This empowers them and encourages them to stick around. We also encourage students to review pull requests, and generally interact with the community during the summer, which makes them more likely to stay involved longer.
+Starting last year, we implemented a policy that every passing student is given push access at the end of the summer, if they do not already have it. Because of SymPy’s code review rules, this doesn’t mean that they are able to push their own code, but rather that they are able to push other people’s code, after review. This empowers them and encourages them to stick around. We also encourage students to review pull requests, and generally interact with the community during the summer. This new policy has been successful in keeping more students active after the summer.
 
 Even so, we understand that the students are only being paid for the summer, and typically go back to school after the program is over, so we understand if some students don’t stay involved after the summer is over. We will not make it a requirement for students to stay involved, but we will indicate to students that we would prefer if they did.
-
-This year, 4 out of the 7 people who are signed up as mentors are former
-students. Previous years have been similar.
 
 **Has your org been accepted as a mentoring org in Google Summer of Code
 before?**
@@ -73,8 +69,31 @@ Yes
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
 
-2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019
+2019
 
+2018
+
+2017
+
+2016
+
+2015
+
+2014
+
+2013
+
+2012
+
+2011
+
+2010
+
+2009
+
+2008
+
+2007
 
 **For each year your organization has participated, provide the counts of
 successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
@@ -110,7 +129,15 @@ successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
 **If your org has applied for GSoC before but not been accepted, select the
 years:** *[Checkboxes]*
 
-2007, 2008, 2009, 2010, 2015
+2015
+
+2010
+
+2009
+
+2008
+
+2007
 
 **If you are a new organization to GSoC, is there a Google employee or
 previously participating organization who will vouch for you? If so, please
