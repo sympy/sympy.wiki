@@ -255,7 +255,7 @@ All applications should follow our application template https://github.com/sympy
 **Application Instructions. Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).**
 *[1500 characters]*
 
-Students who are interested in applying should start with the application instructions https://github.com/sympy/sympy/wiki/GSoC-2020-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+Make sure you have read the application instructions https://github.com/sympy/sympy/wiki/GSoC-2020-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
 
 All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Template.
 
@@ -271,25 +271,30 @@ contact options.**
 
 **Chat. Link to a web page that describes how to get on your IRC channel or
 other realtime communication system.**
+*[Must be a valid URL]*
 
 https://gitter.im/sympy/sympy
 
 **Mailing list. Link to a page describing how to join your organization's
 mailing list.**
+*[Must be a valid URL]*
 
 https://groups.google.com/forum/#!forum/sympy
 
 **General Email. A general purpose contact email for your organization.**
+*[Must be a valid email]*
 
 <!-- Blank -->
 
 ## Links
 
 **Twitter URL (optional)**
+*[Must be a valid URL]*
 
 https://twitter.com/sympy
 
 **Blog URL (optional)**
+*[Must be a valid URL]*
 
 https://planet.sympy.org/
 
