@@ -168,6 +168,132 @@ No
 *[No more than 500 characters]*
 
 
+# Profile information
+
+Information for the GSoC profile, which needs to be filled out along with the
+application
+
+## Public Profile
+
+**Name**
+
+SymPy
+
+**Website URL. http://www.yourproject.org/**
+
+https://www.sympy.org/
+
+**Tagline. A very short description of your organization.**
+*[80 characters]*
+
+Symbolic mathematics in Python
+
+**Upload logo**
+*[24-bit PNG, minimum height 256 pixels.]*
+
+Use `make logo` in the `doc` directory of the sympy repo and upload
+`doc/_build/logo/sympy-notext-500px.png`.
+
+**Background color hex**
+
+#EEE
+
+*(This is the same as the background on the website)*
+
+**Primary open source license. The open source license that your organization uses.
+**
+*[Popdown menu]*
+
+BSD 3-clause "New" or "Revised" License (BSD-3-Clause)
+
+**Organization Category. Select which category fits your organization best. Some organizations may fit into multiple categories, you must choose one. Used to help students filter the organization list.**
+*[Popdown menu]*
+
+Science and Medicine
+
+**Technology Tags. Enter keywords for the primary specific technologies your
+organization uses. Examples: Python, Javascript, MySQL, Hadoop, OpenGL,
+Arduino**
+*[Up to 5. Separated by commas]*
+
+Python
+
+**Topic Tags. Enter keywords for general topics that describe your
+organization. Examples: Vision, Robotics, Cloud, Graphics, Web, Real time**
+*[Up to 5. Separated by commas]*
+
+Mathematics, Symbolic mathematics, Physics
+
+
+**Ideas list. Enter the URL of your Ideas List page. This will be linked from
+your organization page.**
+
+https://github.com/sympy/sympy/wiki/GSoC-2020-Ideas
+
+## Descriptions
+
+**These descriptions will be displayed on the organization list
+page (Short Description) and on your organization's page (Long Description).
+[More details](https://developers.google.com/open-source/gsoc/help/org-profile#descriptions).**
+
+**Short Description**
+*[180 characters]*
+
+SymPy is a Python library for symbolic mathematics. It is a full-featured computer algebra system (CAS). SymPy is written entirely in Python.
+
+**Long Description**
+*[2000 characters]*
+
+SymPy is a Python library for symbolic mathematics. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. SymPy is written entirely in Python.
+
+Students who are interested in applying should start with the application instructions https://github.com/sympy/sympy/wiki/GSoC-2020-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+
+Our ideas list is at https://github.com/sympy/sympy/wiki/GSoC-2020-Ideas. Please discuss your idea with us on our mailing list.
+
+All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Template.
+
+**Application Instructions. Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).**
+*[1500 characters]*
+
+Students who are interested in applying should start with the application instructions https://github.com/sympy/sympy/wiki/GSoC-2020-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+
+All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Template.
+
+**Tags. Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization. You can also use these to designate "sub-organizations" if you are an umbrella organization.**
+*[Up to 10. Comma separated]*
+
+SymPy, SymEngine
+
+## Contact Methods.
+
+**You must complete at least one of the following three
+contact options.**
+
+**Chat. Link to a web page that describes how to get on your IRC channel or
+other realtime communication system.**
+
+https://gitter.im/sympy/sympy
+
+**Mailing list. Link to a page describing how to join your organization's
+mailing list.**
+
+https://groups.google.com/forum/#!forum/sympy
+
+**General Email. A general purpose contact email for your organization.**
+
+<!-- Blank -->
+
+## Links
+
+**Twitter URL (optional)**
+
+https://twitter.com/sympy
+
+**Blog URL (optional)**
+
+https://planet.sympy.org/
+
+
 # Links (This is not part of the application)
 - [[GSoC-2020-Ideas]] -- Ideas for Google Summer of Code projects
 - [[GSoC-2020-Application-Template]] -- The template for student applications
