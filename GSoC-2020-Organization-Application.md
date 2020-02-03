@@ -158,6 +158,12 @@ your source code.**
 
 http://github.com/sympy/sympy
 
+**Is your organization part of any government? This will not affect your selection into the program. However, as stated in the Program Rules, we can not issue org stipends to orgs that are part of any government. This includes public universities, government research institutions, etc..
+**
+*[Yes or No]*
+
+No
+
 **Anything else we should know (optional)?**
 *[No more than 500 characters]*
 
