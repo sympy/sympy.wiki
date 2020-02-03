@@ -264,6 +264,13 @@ https://github.com/sympy/sympy/wiki/GSoC-2020-Ideas#improve-sympy-integration
 
 Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
+## SymPy Live and SymPy Gamma
+
+This is high priority because the current infrastructure does not support
+Python 3, and we have dropped Python 2 support. See
+[below](#sympy-live-and-sympy-gamma-on-google-app-engine) for more information
+on this project idea.
+
 # Mathematics Projects
 
 ## Rule-based Integration (RUBI)
@@ -576,7 +583,7 @@ Currently there are a number of methods that solve particular examples of this t
 one general solver that is broken. Fixing that general solver and using it in replacement
 of each of the other solvers is a top priority for systems of ODEs [see issue](https://github.com/sympy/sympy/issues/15946)
 
-There are two generalisations of this that can also replace many of the other special case 
+There are two generalisations of this that can also replace many of the other special case
 methods currently handled in dsolve for systems:
 
 Generalising from constant coefficient systems we can have constant coefficient non-homogeneous
@@ -734,7 +741,7 @@ There are other possible ideas along with their current status:
 - Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
 - More examples and testing for conjugate distributions (probably related to compound distributions introduced in GSoC 2018).
 - Ability to export expressions of random variables to external libraries (e.g. to PyMC3, PyStan),
-- Support assumptions of dependence between random variables - 
+- Support assumptions of dependence between random variables -
 - Stochastic processes: Markov chains, random walks. These can be viewed as joint distributions of infinite dimension - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1)
 - Support integration and equation solving for common probability tasks (e.g. deriving the CDF, the quantile function often leads to equations or integrals that SymPy is unable to solve, even if the solutions exist) - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1) , [Phase 2](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-2)
 - Circular Ensembles -[Future Work](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#future-work)
@@ -1652,11 +1659,11 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
 * Linear algebra
   * Improve the matrices module documentation
   * Refactor the ``MatrixBase`` class.
-  * Add more special matrices to the matrix expressions module, and migrate some special matrices from the quantum physics 
+  * Add more special matrices to the matrix expressions module, and migrate some special matrices from the quantum physics
     module.
   * Add more matrix decomposition methods: Singular Value Decomposition, Schur Decomposition, Polar Decomposition,
     Hermite Decomposition, Principal Component Decomposition, ...
-  * Make the matrices use the specialized numeric data types (Modular integers, gaussian rationals, ...) from the 
+  * Make the matrices use the specialized numeric data types (Modular integers, gaussian rationals, ...) from the
     ``polys`` module.
   * Separate the internal data (sparse vs. dense) from the Matrix interface.
 * improve the integration algorithm
