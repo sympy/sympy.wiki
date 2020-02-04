@@ -136,6 +136,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
+  * Pulled out and cleaned up implementeations inverse function and last of the solvers from `MatrixBase` to other source files. ([#18564](https://github.com/sympy/sympy/pull/18564) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   * Pulled out and cleaned up implementeations of upper/lower_triangular_solve, cholesky decomposition and cholesky_solve. ([#18519](https://github.com/sympy/sympy/pull/18519) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Immutable matrices return themselves on call to as_immutable(). ([#18441](https://github.com/sympy/sympy/pull/18441) by [@Pristine-Cat](https://github.com/Pristine-Cat))
