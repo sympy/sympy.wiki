@@ -68,6 +68,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Add,_eval_as_leading_term() has been fixed ([#18340](https://github.com/sympy/sympy/pull/18340) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Updated the definition of atoms method of class Basic ([#18532](https://github.com/sympy/sympy/pull/18532) by [@mijo2](https://github.com/mijo2))
 
   * basic - sorting in subs is improved so unsorted arguments will prefer replacing more complicated patterns first (e.g. the second derivative before the first derivative). ([#18043](https://github.com/sympy/sympy/pull/18043) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
