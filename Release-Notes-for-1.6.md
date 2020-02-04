@@ -205,6 +205,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * Fixed polynomial gcd bug ([#18566](https://github.com/sympy/sympy/pull/18566) by [@Smit-create](https://github.com/Smit-create))
+
   * Added check for expressions containing GoldenRatio and TribonacciConstant ([#18535](https://github.com/sympy/sympy/pull/18535) by [@Smit-create](https://github.com/Smit-create))
 
   * Added  `expand` in `simplify` method of `ExpressionDomain` ([#18472](https://github.com/sympy/sympy/pull/18472) by [@Smit-create](https://github.com/Smit-create))
