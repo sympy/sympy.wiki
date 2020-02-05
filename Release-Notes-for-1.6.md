@@ -259,6 +259,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
 * sets
+  *    Added test case for sets with | operation ([#18576](https://github.com/sympy/sympy/pull/18576) by [@rashmi123456789](https://github.com/rashmi123456789))
+
   * Fixed bugs in `ComplexRegion.contains()` that could lead to incorrect results when membership is in fact undecidable or at least unknown. ([#18308](https://github.com/sympy/sympy/pull/18308) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed minor issues in `Interval.contains()` ([#18426](https://github.com/sympy/sympy/pull/18426) by [@gschintgen](https://github.com/gschintgen))
