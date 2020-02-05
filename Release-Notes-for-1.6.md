@@ -54,6 +54,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * calculus
+  * Updated docstrings of maximum, minimum, stationary_points and AccumBounds.intersection ([#18581](https://github.com/sympy/sympy/pull/18581) by [@mijo2](https://github.com/mijo2))
+
   * Fixes Recursion Error in `AccumulationBounds.__pow__` by adding a check on denominator ([#18450](https://github.com/sympy/sympy/pull/18450) by [@Smit-create](https://github.com/Smit-create))
 
 * combinatorics
