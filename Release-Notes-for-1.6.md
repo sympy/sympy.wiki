@@ -214,6 +214,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed aspect_ratio in plot ([#18537](https://github.com/sympy/sympy/pull/18537) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * add condition for f == 0 to Piecewise solution for symbolic quartic polynomials ([#18571](https://github.com/sympy/sympy/pull/18571) by [@harsh9200](https://github.com/harsh9200))
+
   * Fixed polynomial gcd bug ([#18566](https://github.com/sympy/sympy/pull/18566) by [@Smit-create](https://github.com/Smit-create))
 
   * Added check for expressions containing GoldenRatio and TribonacciConstant ([#18535](https://github.com/sympy/sympy/pull/18535) by [@Smit-create](https://github.com/Smit-create))
