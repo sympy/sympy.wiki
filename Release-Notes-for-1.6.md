@@ -140,6 +140,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * matrices
+  * Implemented General Matrix Analytic functions ([#18565](https://github.com/sympy/sympy/pull/18565) by [@abhinav28071999](https://github.com/abhinav28071999))
+
   * Enabled intermediate matrix product simplification to control expression blowup during matrix operations. ([#18572](https://github.com/sympy/sympy/pull/18572) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Pulled out and cleaned up implementeations inverse function and last of the solvers from `MatrixBase` to other source files. ([#18564](https://github.com/sympy/sympy/pull/18564) by [@Pristine-Cat](https://github.com/Pristine-Cat))
