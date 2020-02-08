@@ -142,7 +142,7 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 * matrices
   * Implemented General Matrix Analytic functions ([#18565](https://github.com/sympy/sympy/pull/18565) by [@abhinav28071999](https://github.com/abhinav28071999))
 
-  * Enabled intermediate matrix product simplification to control expression blowup during matrix operations. ([#18572](https://github.com/sympy/sympy/pull/18572) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+  * Enabled intermediate matrix product simplification to control expression blowup during certain matrix operations. ([#18572](https://github.com/sympy/sympy/pull/18572) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18147](https://github.com/sympy/sympy/pull/18147) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18049](https://github.com/sympy/sympy/pull/18049) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Pulled out and cleaned up implementeations inverse function and last of the solvers from `MatrixBase` to other source files. ([#18564](https://github.com/sympy/sympy/pull/18564) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
@@ -159,10 +159,6 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Pulled many `MatrixDeterminant` function implementations out of `matrices/matrices.py` into a separate `matrices/determinant.py` source file for easier maintenance and future modification (caching, move to immutable matrices and separate mutable). ([#18342](https://github.com/sympy/sympy/pull/18342) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Fixed wrapper for NumPy matrices so SymPy iteration and indexing works correctly. ([#18160](https://github.com/sympy/sympy/pull/18160) by [@Pristine-Cat](https://github.com/Pristine-Cat))
-
-  * Added optional `dotprodsimp` intermediate simplification to many functions to control blowup. ([#18147](https://github.com/sympy/sympy/pull/18147) by [@Pristine-Cat](https://github.com/Pristine-Cat))
-
-  * Controls expression blowup by optimized intermediate simplification during multiplication. ([#18049](https://github.com/sympy/sympy/pull/18049) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   - Added `PermutationMatrix` and `MatrixPermute` for matrix permutations. ([#18032](https://github.com/sympy/sympy/pull/18032) by [@mrocklin](https://github.com/mrocklin) and [@sylee957](https://github.com/sylee957))
 
