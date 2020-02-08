@@ -144,19 +144,13 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   * Enabled intermediate matrix product simplification to control expression blowup during certain matrix operations. ([#18572](https://github.com/sympy/sympy/pull/18572) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18147](https://github.com/sympy/sympy/pull/18147) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18049](https://github.com/sympy/sympy/pull/18049) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
-  * Pulled out and cleaned up implementeations inverse function and last of the solvers from `MatrixBase` to other source files. ([#18564](https://github.com/sympy/sympy/pull/18564) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+  * Added environment variable check `SYMPY_DOTPRODSIMP=0` to turn off the new `dotprodsimp` simplification in case the structure of the new results breaks user code. Should be removed after next live release. ([#18572](https://github.com/sympy/sympy/pull/18572) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
-  * Pulled out and cleaned up implementeations of upper/lower_triangular_solve, cholesky decomposition and cholesky_solve. ([#18519](https://github.com/sympy/sympy/pull/18519) by [@Pristine-Cat](https://github.com/Pristine-Cat))
+  * Pulled out and cleaned up many matrix function implementations from `matrices.py` into individual matrix source files `determinant.py`, `reductions.py`, `subspaces.py`, `eigen.py`, `decompositions.py`, `solvers.py` and `inverse.py`. ([#18564](https://github.com/sympy/sympy/pull/18564) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18519](https://github.com/sympy/sympy/pull/18519) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18425](https://github.com/sympy/sympy/pull/18425) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18420](https://github.com/sympy/sympy/pull/18420) by [@Pristine-Cat](https://github.com/Pristine-Cat)) ([#18342](https://github.com/sympy/sympy/pull/18342) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Immutable matrices return themselves on call to as_immutable(). ([#18441](https://github.com/sympy/sympy/pull/18441) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   - **Not backwards compatible**: The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`. `Matrix.is_zero` is now always `False`. This is because in general `is_zero` means the number zero so a matrix can never be zero. To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. ([#18464](https://github.com/sympy/sympy/pull/18464) by [@sylee957](https://github.com/sylee957))
-
-  * Pulled all MatrixEigen function implementations out of matrices/matrices.py into a separate matrices/eigen.py source file for easier maintenance and future matrix class overhaul. ([#18425](https://github.com/sympy/sympy/pull/18425) by [@Pristine-Cat](https://github.com/Pristine-Cat))
-
-  * Pulled relevant MatrixReductions and MatrixSubspaces function implementations out of matrices/matrices.py into separate matrices/reductions.py and matrices/subspaces.py source files for easier maintenance and future matrix class overhaul. ([#18420](https://github.com/sympy/sympy/pull/18420) by [@Pristine-Cat](https://github.com/Pristine-Cat))
-
-  * Pulled many `MatrixDeterminant` function implementations out of `matrices/matrices.py` into a separate `matrices/determinant.py` source file for easier maintenance and future modification (caching, move to immutable matrices and separate mutable). ([#18342](https://github.com/sympy/sympy/pull/18342) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Fixed wrapper for NumPy matrices so SymPy iteration and indexing works correctly. ([#18160](https://github.com/sympy/sympy/pull/18160) by [@Pristine-Cat](https://github.com/Pristine-Cat))
 
