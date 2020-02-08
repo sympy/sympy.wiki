@@ -330,6 +330,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * sympify expression in compute_expectation ([#18577](https://github.com/sympy/sympy/pull/18577) by [@Smit-create](https://github.com/Smit-create))
+
   * Added moyal distribution ([#18446](https://github.com/sympy/sympy/pull/18446) by [@Smit-create](https://github.com/Smit-create))
 
   * Fixes Wrong Integral result from SingleContinuousPSpace ([#18336](https://github.com/sympy/sympy/pull/18336) by [@Smit-create](https://github.com/Smit-create))
