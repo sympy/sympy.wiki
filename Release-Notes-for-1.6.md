@@ -353,6 +353,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Required change in sympy/stats/__init__.py ([#18096](https://github.com/sympy/sympy/pull/18096) by [@Smit-create](https://github.com/Smit-create))
 
 * tensor
+  * Fix Idx object to accept non-integer bound ([#18605](https://github.com/sympy/sympy/pull/18605) by [@Smit-create](https://github.com/Smit-create))
+
   * Implemented derivatives with respect to symbols in tensor expressions ([#18093](https://github.com/sympy/sympy/pull/18093) by [@joha2](https://github.com/joha2) and [@Upabjojr](https://github.com/Upabjojr))
 
   * Implemented derivatives with respect to tensors in tensor expressions ([#18093](https://github.com/sympy/sympy/pull/18093) by [@joha2](https://github.com/joha2) and [@Upabjojr](https://github.com/Upabjojr))
