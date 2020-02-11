@@ -264,6 +264,9 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   - LaTeX and pretty printer will print permutation in 2-line array notation when `perm_cyclic=False`. ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
 
+* series
+  * Order(0) now returns an object of Order Type ([#18629](https://github.com/sympy/sympy/pull/18629) by [@iamabhishek0](https://github.com/iamabhishek0))
+
 * sets
   *    Added test case for sets with | operation ([#18576](https://github.com/sympy/sympy/pull/18576) by [@rashmi123456789](https://github.com/rashmi123456789))
 
