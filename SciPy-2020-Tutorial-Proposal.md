@@ -11,7 +11,7 @@ then create an account on EasyChair).
 
 ## Submission Instructions
 
-(This is take from the submission site)
+(This is taken from the submission site)
 
 Proposals must be submitted by February 11, 2020.
 
