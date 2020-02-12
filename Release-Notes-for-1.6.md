@@ -207,6 +207,9 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 * physics.mechanics
   * KanesMethod.forcing no longer contains time derivatives of generalized coordinates if kinematical differential equations are supplied. ([#18078](https://github.com/sympy/sympy/pull/18078) by [@moorepants](https://github.com/moorepants))
 
+* physics.quantum
+  * Added new OrthogonalBra and OrthogonalKet classes for orthogonal states. ([#18182](https://github.com/sympy/sympy/pull/18182) by [@m93a](https://github.com/m93a))
+
 * physics.vector
   * Fixed test failure for test_dyadic with cache off ([#18405](https://github.com/sympy/sympy/pull/18405) by [@Smit-create](https://github.com/Smit-create))
 
