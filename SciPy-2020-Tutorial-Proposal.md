@@ -236,17 +236,20 @@ the attendees' level of understanding of the topic.*
 past experiences as a trainer/teacher/speaker, and (ideally) links to videos
 of these experiences if available.*
 
-Aaron Meurer: Aaron is the lead developer of SymPy and has been contributing
+- Aaron Meurer: Aaron is the lead developer of SymPy and has been contributing
 to it since 2009. He is a Scientific Software Engineer at Quansight. He has
 co-taught tutorials at past SciPy conferences (videos for these tutorials can
 be found on the Enthought YouTube page):
 
-- SciPy 2011: “SymPy tutorial” https://conference.scipy.org/scipy2011/tutorials.php#mateusz
-- SciPy 2013: “SymPy tutorial” https://conference.scipy.org/scipy2013/tutorial_detail.php?id=101
-- SciPy 2014: “SymPy tutorial” https://conference.scipy.org/scipy2014/schedule/presentation/1661/
-- SciPy 2016: “SymPy tutorial” https://scipy2016.scipy.org/ehome/146062/332960/
-- SciPy 2017: Tutorial "SymPy Code Generation" http://www.sympy.org/scipy-2017-codegen-tutorial
-- SciPy 2019: Tutorial "RAPIDS: Open GPU Data Science" https://github.com/Quansight/scipy-2019-rapids-tutorial
+  - SciPy 2011: “SymPy tutorial” https://conference.scipy.org/scipy2011/tutorials.php#mateusz
+  - SciPy 2013: “SymPy tutorial” https://conference.scipy.org/scipy2013/tutorial_detail.php?id=101
+  - SciPy 2014: “SymPy tutorial” https://conference.scipy.org/scipy2014/schedule/presentation/1661/
+  - SciPy 2016: “SymPy tutorial” https://scipy2016.scipy.org/ehome/146062/332960/
+  - SciPy 2017: Tutorial "SymPy Code Generation" http://www.sympy.org/scipy-2017-codegen-tutorial
+  - SciPy 2019: Tutorial "RAPIDS: Open GPU Data Science" https://github.com/Quansight/scipy-2019-rapids-tutorial
+
+- S.Y. Lee: He is a developer of SymPy and has been contributing to it since 2018, and had been one of the most active participants for the recent years. He is currently studying Electronic Engineering in Sogang University. He had mostly 
+ been maintaining the matrices module and helped establishing the documentation standards, resolving issues with the development workflow for the community.
 
 ### Paper (optional)
 
