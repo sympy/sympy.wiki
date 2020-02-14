@@ -325,6 +325,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Updated docstring of public functions in polysys ([#18641](https://github.com/sympy/sympy/pull/18641) by [@mijo2](https://github.com/mijo2))
+
   *  Fixed NoneType Error Bug in solvers.solvers.unrad() ([#18324](https://github.com/sympy/sympy/pull/18324) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Fixed `nonlinsolve`'s handling of intersections and complements in the final result. ([#18308](https://github.com/sympy/sympy/pull/18308) by [@gschintgen](https://github.com/gschintgen))
