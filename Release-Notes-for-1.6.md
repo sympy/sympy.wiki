@@ -346,6 +346,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Updated some documentation in NormalGamma and JointRV functions ([#18589](https://github.com/sympy/sympy/pull/18589) by [@akash9712](https://github.com/akash9712) and [@mijo2](https://github.com/mijo2))
+
   * `DiscreteUniform` raises ValueError for duplicate args ([#18614](https://github.com/sympy/sympy/pull/18614) by [@smichr](https://github.com/smichr) and [@Smit-create](https://github.com/Smit-create))
 
   * sympify expression in compute_expectation ([#18577](https://github.com/sympy/sympy/pull/18577) by [@Smit-create](https://github.com/Smit-create))
