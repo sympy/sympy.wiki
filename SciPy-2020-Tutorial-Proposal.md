@@ -46,6 +46,7 @@ https://www.scipy2020.scipy.org/tutorials.
 
 ### Abstract
 
+
 ### Keywords
 
 *Type a list of keywords (also known as key phrases or key terms), one per
@@ -248,8 +249,16 @@ be found on the Enthought YouTube page):
   - SciPy 2017: Tutorial "SymPy Code Generation" http://www.sympy.org/scipy-2017-codegen-tutorial
   - SciPy 2019: Tutorial "RAPIDS: Open GPU Data Science" https://github.com/Quansight/scipy-2019-rapids-tutorial
 
-- S.Y. Lee: He is a developer of SymPy and has been contributing to it since 2018, and had been one of the most active participants for the recent years. He is currently studying Electronic Engineering in Sogang University. He had mostly 
+- S.Y. Lee: He is a developer of SymPy and has been contributing to it since 2018, and had been one of the most active participants for the recent years. He is currently studying Electronic Engineering in Sogang University. He had mostly
  been maintaining the matrices module and helped establishing the documentation standards, resolving issues with the development workflow for the community.
+
+- Oscar's background is in Theoretical Physics and Computational Neuroscience.
+  He currently works at the University of Bristol, UK as a Lecturer in
+  Engineering Mathematics. As part of this role he has extensive experience
+  teaching both Undergraduates and Postgraduates. Examples of his units
+  include Introductory and Intermediate Python along with Scientific
+  Computing, in which he uses NumPy, SciPy and SymPy for mathematical
+  modelling and numerical analysis.
 
 ### Paper (optional)
 
