@@ -107,6 +107,7 @@ projects below that you would be willing to mentor.
 * Ritu Raj Singh - RituRajSingh878@gmail.com
 * Sartaj Singh - singhsartaj94@gmail.com
 * Isuru Fernando - isuruf@gmail.com
+* Ondřej Čertík - ondrej@certik.us
 
 # Table of Contents
 
