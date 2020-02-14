@@ -52,7 +52,9 @@ symbolic computing, basic symbolic operations, simplification, calculus,
 matrices, advanced expression manipulation, code generation, and select
 advanced topics. The tutorial does not have any prerequisites beyond knowledge
 of Python and basic freshman level mathematics. It will be presented with
-Jupyter notebooks with regular exercises for the attendees.
+Jupyter notebooks with regular exercises for the attendees. After attending
+this tutorial, attendees will be able to start using SymPy to solve their own
+problems.
 
 ### Keywords
 
@@ -93,11 +95,11 @@ on some advanced topics. We will start by discussing the basics of how to
 build mathematical expressions with SymPy and manipulate them. We will look at
 how to avoid some of the more common pitfalls and gotchas when using the
 SymPy. We will then move onto the most common functions in SymPy such as
-solvers, simplification functions, functions for doing operations from
-calculus such as differentiation and integration, matrices, and so on.
-Finally, as time permits, we will look into more advanced topics, such as code
-generation, extending SymPy, interfacing with other libraries such as NumPy,
-and additional SymPy submodules.
+simplification functions, solvers, functions for doing operations from
+calculus such as differentiation and integration, and matrices. Finally, as
+time permits, we will look into more advanced topics, such as code generation,
+extending SymPy, interfacing with other libraries such as NumPy, and
+additional SymPy submodules.
 
 After attending this tutorial, attendees will be able to start using SymPy
 to solve their own problems. They will also be armed with the knowledge of how
@@ -117,25 +119,25 @@ a Binder for those that do not wish to install things locally.
 
 All tutorial materials will be Jupyter notebooks. For each topic discussed
 below (except for the presentation), we will demonstrate the feature, then the
-attendees will complete a short exercise in the accompanying notebook. We will
-aim for each exercise to be completed quickly, so that we can have a fast
-turnaround time. We will encourage attendees to work with each other and to
-ask questions to the instructors as they work. Some topics will also include
-optional advanced exercises for the students that finished the easier
-exercises more quickly.
+attendees will complete short exercises in the accompanying notebook. We will
+aim for each individual exercise to be completable quickly, so that we can
+have a fast turnaround time. We will encourage attendees to work with each
+other and to ask questions to the instructors as they work. Some topics will
+also include optional advanced exercises for the students that finish the
+easier exercises more quickly.
 
 Introduction to SymPy (presentation) (10 min.)
 
   This will be a short presentation introducing the tutorial presenters,
   SymPy, and the SymPy community. This presentation will also give an
-  opportunity for helpers assist anyone who has had difficulty installing
+  opportunity for helpers to assist anyone who has had difficulty installing
   SymPy or loading the tutorial materials on their computer.
 
 Introduction to Symbolic Computation (20 min.)
 
   We will introduce the basics of symbolic computation with SymPy. Topics will
   include: how to create expressions, avoiding common gotchas and pitfalls,
-  using SymPy in the Jupyter notebook, and pretty printing.
+  using SymPy in the Jupyter notebook, and pretty printing SymPy expressions.
 
 Basic operations (20 min.)
 
@@ -154,7 +156,7 @@ Simplification (25 min.)
 Calculus (25 min.)
 
   This section will go over how to use SymPy to solve the most basic
-  operations in calculus. Topic will include equation solving, derivatives,
+  operations in calculus. Topics will include equation solving, derivatives,
   integrals, limits, series expansions, and differential equations.
 
 Break (10 min.)
@@ -168,16 +170,16 @@ Matrices (25 min.)
 Advanced expression manipulation (25 min.)
 
   This section will go into more details about how to do advanced expression
-  manipulation. This section will teach you how SymPy expression trees work,
-  and teach the basic expression manipulation building blocks that will make
-  it possible to build an arbitrary expression manipulation algorithm.
+  manipulation. This section will teach how SymPy expression trees work, and
+  teach the basic expression manipulation building blocks for writing
+  arbitrary algorithms that manipulates SymPy expressions.
 
 Break (10 min.)
 
 Code Generation (30 min.)
 
   This section will go over the basics of how to use SymPy to generate fast
-  code. Topics will include interfacing SymPy with NumPy via lambdify,
+  code. Topics will include interfacing SymPy with NumPy via lambdify and
   generating code for C, Fortran, and other languages. We have given a whole
   tutorial on this topic in the past (SciPy 2017, see
   https://www.sympy.org/scipy-2017-codegen-tutorial/). As this section is only
@@ -203,7 +205,7 @@ notebooks, even if they are preliminary.*
 Tutorial materials will be at https://github.com/sympy/scipy-2020-tutorial
 
 Certain materials may be based on materials from the 2016 tutorial.
-https://github.com/sympy/scipy-2016-tutorial However, we anticipate that most
+https://github.com/sympy/scipy-2016-tutorial However, we anticipate that many
 materials will be largely rewritten, as we are using a slightly different
 tutorial outline this year. We will also use the student feedback from
 previous years in guiding which parts should be presented differently.
@@ -211,7 +213,7 @@ previous years in guiding which parts should be presented differently.
 Some parts of the section on code generation may be based on the materials
 from the SciPy 2017 SymPy code generation tutorial.
 https://github.com/sympy/scipy-2017-codegen-tutorial As noted above, this
-tutorial will only be able cover the very basic topics.
+section of tutorial will only be able cover the very basic topics.
 
 ### Tutorial Prerequisites
 
@@ -223,7 +225,9 @@ chose level appropriate tutorials.*
 This tutorial is a beginner level tutorial and only requires knowledge of how
 to use Python. Knowledge of mathematics up to basic calculus is recommended.
 More advanced mathematical topics will be explained as part of the tutorial.
-Knowledge of other Python libraries such as NumPy is NOT required.
+Knowledge of other Python libraries such as NumPy is NOT required. Basic
+knowledge of how to execute code in the Jupyter notebook is required for the
+tutorial exercises.
 
 ### Please indicate the appropriate level of the attendees' Python knowledge.
 
@@ -245,19 +249,23 @@ past experiences as a trainer/teacher/speaker, and (ideally) links to videos
 of these experiences if available.*
 
 - Aaron Meurer: Aaron is the lead developer of SymPy and has been contributing
-to it since 2009. He is a Scientific Software Engineer at Quansight. He has
-co-taught tutorials at past SciPy conferences (videos for these tutorials can
-be found on the Enthought YouTube page):
+  to it since 2009. He is a Scientific Software Engineer at Quansight. He has
+  co-taught tutorials at past SciPy conferences (videos for these tutorials
+  can be found on the Enthought YouTube page):
 
   - SciPy 2011: “SymPy tutorial” https://conference.scipy.org/scipy2011/tutorials.php#mateusz
   - SciPy 2013: “SymPy tutorial” https://conference.scipy.org/scipy2013/tutorial_detail.php?id=101
   - SciPy 2014: “SymPy tutorial” https://conference.scipy.org/scipy2014/schedule/presentation/1661/
   - SciPy 2016: “SymPy tutorial” https://scipy2016.scipy.org/ehome/146062/332960/
-  - SciPy 2017: Tutorial "SymPy Code Generation" http://www.sympy.org/scipy-2017-codegen-tutorial
-  - SciPy 2019: Tutorial "RAPIDS: Open GPU Data Science" https://github.com/Quansight/scipy-2019-rapids-tutorial
+  - SciPy 2017: "SymPy Code Generation" http://www.sympy.org/scipy-2017-codegen-tutorial
+  - SciPy 2019: "RAPIDS: Open GPU Data Science" https://github.com/Quansight/scipy-2019-rapids-tutorial
 
-- S.Y. Lee: He is a developer of SymPy and has been contributing to it since 2018, and had been one of the most active participants for the recent years. He is currently studying Electronic Engineering in Sogang University. He had mostly
- been maintaining the matrices module and helped establishing the documentation standards, resolving issues with the development workflow for the community.
+- S.Y. Lee: He is a developer of SymPy and has been contributing to it since
+  2018, and had been one of the most active participants for the recent years.
+  He is currently studying Electronic Engineering in Sogang University. He had
+  mostly been maintaining the matrices module and helped establishing the
+  documentation standards, resolving issues with the development workflow for
+  the community.
 
 - Oscar's background is in Theoretical Physics and Computational Neuroscience.
   He currently works at the University of Bristol, UK as a Lecturer in
@@ -265,7 +273,7 @@ be found on the Enthought YouTube page):
   teaching both Undergraduates and Postgraduates. Examples of his units
   include Introductory and Intermediate Python along with Scientific
   Computing, in which he uses NumPy, SciPy and SymPy for mathematical
-  modelling and numerical analysis.
+  modeling and numerical analysis.
 
 ### Paper (optional)
 
