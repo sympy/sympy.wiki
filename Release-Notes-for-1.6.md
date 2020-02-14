@@ -141,6 +141,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added new property for getting point's coordinates ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
 
 * integrals
+  * Added integration over summation ([#18491](https://github.com/sympy/sympy/pull/18491) by [@mijo2](https://github.com/mijo2))
+
   * Added extra step to evaluate integral if `heurisch()` returns `None` in `heurisch_wrapper()` ([#18153](https://github.com/sympy/sympy/pull/18153) by [@risubaba](https://github.com/risubaba))
 
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
