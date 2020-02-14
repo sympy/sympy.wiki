@@ -46,6 +46,13 @@ https://www.scipy2020.scipy.org/tutorials.
 
 ### Abstract
 
+SymPy is a Python library for symbolic mathematics. This tutorial will
+introduce SymPy to a beginner audience. It will cover an introduction to
+symbolic computing, basic symbolic operations, simplification, calculus,
+matrices, advanced expression manipulation, code generation, and select
+advanced topics. The tutorial does not have any prerequisites beyond knowledge
+of Python and basic freshman level mathematics. It will be presented with
+Jupyter notebooks with regular exercises for the attendees.
 
 ### Keywords
 
