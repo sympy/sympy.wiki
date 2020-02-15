@@ -258,6 +258,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * added Python printer for KroneckerDelta ([#18185](https://github.com/sympy/sympy/pull/18185) by [@m93a](https://github.com/m93a))
+
   * Added min and max options for printers to set a range for floating point numbers that can\
     be printed in fixed-point format. ([#18477](https://github.com/sympy/sympy/pull/18477) by [@mijo2](https://github.com/mijo2))
 
