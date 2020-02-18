@@ -153,6 +153,23 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
+* logic
+  * Added a new normal form - `ANFform`. Function `ANFform` converts a list of truth values to an expression in Algebraic Normal Form (ANF). ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new method `BooleanFunction.to_anf` that converts an expression to ANF by equivalent transformations. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new function `is_anf` that checks if an expression is ANF. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new function `to_anf` that converts an expression to ANF if it is not ANF. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new function `distribute_xor_over_and`. Given a sentence `s` consisting of conjunction and exclusive disjunctions of literals, it returns an equivalent exclusive disjunction. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new function `bool_minterm` that returns the k-th minterm of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new function `bool_maxterm` that returns the k-th maxterm of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
+  * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
+
 * matrices
   * Faster Matrix Inverse using Block Matrix ([#18608](https://github.com/sympy/sympy/pull/18608) by [@abhinav28071999](https://github.com/abhinav28071999))
 
