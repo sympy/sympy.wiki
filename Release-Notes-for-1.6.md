@@ -258,6 +258,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed aspect_ratio in plot ([#18537](https://github.com/sympy/sympy/pull/18537) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  *  Fixed initialization of `orig_ext` and added `from_AlgebraicField()` to `AlgebraicField`. ([#18669](https://github.com/sympy/sympy/pull/18669) by [@mohitacecode](https://github.com/mohitacecode))
+
   * BREAKING CHANGE: Poly and PurePoly now subclass Basic rather than Expr. This means that they no longer have various Expr methods such as `expand` that do not make sense for Poly. Use `as_expr` to convert the Poly to an Expr before using Expr methods. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * BREAKING CHANGE: Poly instances with different domains now always compare unequal with `p1 == p2` and `p1.eq(p2)`. Previously Poly instances that had the same expression and generators would compare equal even if the domains were different. In some cases it might be necessary to specify the domain when comparing e.g. `if p == Poly(x, x, domain='QQ')`. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
