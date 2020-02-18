@@ -123,6 +123,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  * Added _eval_nseries() functionality to hyper ([#18630](https://github.com/sympy/sympy/pull/18630) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
+
   - Fix number of terms in exp._eval_nseries. ([#18598](https://github.com/sympy/sympy/pull/18598) by [@mohitacecode](https://github.com/mohitacecode))
 
   * Fixes TypeError while using simplify ([#18640](https://github.com/sympy/sympy/pull/18640) by [@Smit-create](https://github.com/Smit-create))
