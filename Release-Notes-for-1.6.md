@@ -255,6 +255,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
 * plotting
+  * Added backend option ([#18677](https://github.com/sympy/sympy/pull/18677) by [@Smit-create](https://github.com/Smit-create))
+
   * Fixed aspect_ratio in plot ([#18537](https://github.com/sympy/sympy/pull/18537) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
