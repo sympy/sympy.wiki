@@ -173,6 +173,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  *  Added `test_decomposition.py` file which contain all the decomposition-related tests. ([#18685](https://github.com/sympy/sympy/pull/18685) by [@mohitacecode](https://github.com/mohitacecode))
+
   *  Added `test_determinant.py` file which contain all the determinant-related tests. ([#18668](https://github.com/sympy/sympy/pull/18668) by [@mohitacecode](https://github.com/mohitacecode))
 
   * Faster Matrix Inverse using Block Matrix ([#18608](https://github.com/sympy/sympy/pull/18608) by [@abhinav28071999](https://github.com/abhinav28071999))
