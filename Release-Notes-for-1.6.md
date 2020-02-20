@@ -210,17 +210,17 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
-  * Added a function which finds the greatest integer of a number p which divides factorial of n without calculating the factorial. ([#18671](https://github.com/sympy/sympy/pull/18671) by [@sachin-4099](https://github.com/sachin-4099))
+  * Added `multiplicty_in_factorial(p, n)` to find the multiplicity of `p` in `n!` without calculating the factorial. ([#18671](https://github.com/sympy/sympy/pull/18671) by [@sachin-4099](https://github.com/sachin-4099))
 
   * implemented gaussian prime test ([#18673](https://github.com/sympy/sympy/pull/18673) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * `is_nthpow_residue` no longer raises ValueError when a < 0 ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
 
-  * `polynomial_congruence` recognizes x**n + a = 0 mod m as a special case ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
+  * `polynomial_congruence` recognizes `x**n + a = 0 mod m` as a special case ([#18398](https://github.com/sympy/sympy/pull/18398) by [@abhinav28071999](https://github.com/abhinav28071999))
 
-  * Added general polynomial congruence solver ([#18294](https://github.com/sympy/sympy/pull/18294) by [@abhinav28071999](https://github.com/abhinav28071999))
+  * Added `polynomial_congruence(expr, m)` to find values congruent (mod m) to a polynomial ([#18294](https://github.com/sympy/sympy/pull/18294) by [@abhinav28071999](https://github.com/abhinav28071999))
 
-  * Fixed is_nthpow_residue for numbers that are not powers of a primitive root. ([#18337](https://github.com/sympy/sympy/pull/18337) by [@abhinav28071999](https://github.com/abhinav28071999))
+  * `is_nthpow_residue` handles numbers that are not powers of a primitive root. ([#18337](https://github.com/sympy/sympy/pull/18337) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   * Fixes `nthroot_mod` for prime powers ([#18274](https://github.com/sympy/sympy/pull/18274) by [@abhinav28071999](https://github.com/abhinav28071999))
 
