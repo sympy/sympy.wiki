@@ -1,6 +1,7 @@
 # Release Notes for SymPy 0.7.1
 
-These are the release notes for SymPy 0.7.1. SymPy 0.7.1 was released on July 29, 2011.
+These are the release notes for SymPy 0.7.1. SymPy 0.7.1 was released on July 29, 2011. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 ## Major changes
 
@@ -8,11 +9,11 @@ These are the release notes for SymPy 0.7.1. SymPy 0.7.1 was released on July 29
   Python 2.4.  If you still need to use SymPy under Python 2.4 for some
   reason, you will need to use SymPy 0.7.0 or earlier.
 
-- The Pyglet plotting library is now an (optional) external dependency. 
+- The Pyglet plotting library is now an (optional) external dependency.
   Previously, we shipped a version of Pyglet with SymPy, but this was
   old and buggy.  The plan is to eventually make the plotting in SymPy
   much more modular, so that it supports many backends, but this has not
-  been done yet.  For now, still only Pyglet is directly supported. 
+  been done yet.  For now, still only Pyglet is directly supported.
   Note that Pyglet is only an optional dependency and is only needed for
   plotting. The rest of SymPy can still be used without any dependencies
   (except for Python).
@@ -48,7 +49,7 @@ These are the release notes for SymPy 0.7.1. SymPy 0.7.1 was released on July 29
 
 - pow operator also works as expected: `R3 = Interval(-oo, oo)**3 ; (3, -5, 0) in R3 == True`
 
-- Subtraction, union, measurement all work taking complex intersections into account. 
+- Subtraction, union, measurement all work taking complex intersections into account.
 
 - Added as_relational method to sets, producing boolean statements using And, Or, Eq, Lt, Gt, etc...
 
@@ -128,7 +129,7 @@ In addition to the more noticeable changes listed above, there have been numerou
 
 ## Authors
 
-The following people contributed at least one patch to this release (names are given in alphabetical order by last name).  A total of 26 people contributed to this release.  People with a * by their names contributed a patch for the first time for this release.  Five people contributed for the first time for this release.  
+The following people contributed at least one patch to this release (names are given in alphabetical order by last name).  A total of 26 people contributed to this release.  People with a * by their names contributed a patch for the first time for this release.  Five people contributed for the first time for this release.
 
 Thanks to everyone who contributed to this release!
 

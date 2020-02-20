@@ -1,7 +1,8 @@
 # Release Notes for SymPy 0.7.2
 
 These are the release notes for SymPy 0.7.2. SymPy 0.7.2 was released on
-October 16, 2012.
+October 16, 2012. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 ## Major Changes
 

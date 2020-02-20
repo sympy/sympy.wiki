@@ -1,4 +1,6 @@
-These are the release notes for SymPy 1.6.
+These are the release notes for SymPy 1.6. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
+
 
 SymPy 1.6 has not been released yet.
 
@@ -29,10 +31,10 @@ addition to the automatic change listed below.**
 in addition to the automatic listing below.**
 
 * matrices
-  *  The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`. 
-  *  `Matrix.is_zero` is now always `False`. 
+  *  The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`.
+  *  `Matrix.is_zero` is now always `False`.
 
-This is because in general `is_zero` means the number `zero` so a matrix can never be `zero`. 
+This is because in general `is_zero` means the number `zero` so a matrix can never be `zero`.
 
 To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. (#18464 by @sylee957)
 

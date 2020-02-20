@@ -1,4 +1,5 @@
-SymPy 1.1 was released on July 6th, 2017.
+SymPy 1.1 was released on July 6th, 2017. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 SymPy 1.1 supports Python 2.7, 3.3, 3.4, 3.5, 3.6, and PyPy. It can be downloaded [here](https://github.com/sympy/sympy/releases/tag/sympy-1.1).
 
@@ -8,13 +9,13 @@ SymPy 1.1 supports Python 2.7, 3.3, 3.4, 3.5, 3.6, and PyPy. It can be downloade
 - `as_finite_diff` is now deprecated. Users are encouraged to use `Derivative.as_finite_difference` instead.
 A new helper function called `differentiate_finite` helps the user to differentiate an expression and replace
 `Derivative` instances with finite difference approximations.
-- `nsolve` now returns `Float` and `Matrix` objects (it previously returned `mpmath.mpf` and `mpmath.matrix` objects). 
-- Using `prec=XX` to denote number of decimal digits in constructing a `Float` is now deprecated.Use `dps=XX` instead for decimal precision, and `precision=XX` for binary precision.If no precision argument is supplied default `dps=15`/`precision=53` is used.([#12227](https://github.com/sympy/sympy/pull/12227))  
+- `nsolve` now returns `Float` and `Matrix` objects (it previously returned `mpmath.mpf` and `mpmath.matrix` objects).
+- Using `prec=XX` to denote number of decimal digits in constructing a `Float` is now deprecated.Use `dps=XX` instead for decimal precision, and `precision=XX` for binary precision.If no precision argument is supplied default `dps=15`/`precision=53` is used.([#12227](https://github.com/sympy/sympy/pull/12227))
 - `CCodePrinter` is now deprecated. Users are encouraged to use `C89CodePrinter` or `C99CodePrinter`.
 - `ImmutableMatrix`: The base class for `ImmutableMatrix` is now `ImmutableDenseMatrix`.  `ImmutableMatrix` is maintained an alias for `ImmutableDenseMatrix`
 - `has_Field` and `has_Ring` attributes for domains are now deprecated and replaced with `is_Field` and `is_Ring` ([#12719](https://github.com/sympy/sympy/pull/12719)).
-- `CoordSysCartesian` is now deprecated. User are encouraged to use `CoordSys3D`. 
-- `delop` property in `CoordSys3D` is now deprecated. User are encouraged to use `Del()` class directly. 
+- `CoordSysCartesian` is now deprecated. User are encouraged to use `CoordSys3D`.
+- `delop` property in `CoordSys3D` is now deprecated. User are encouraged to use `Del()` class directly.
 
 # New features
 
@@ -33,7 +34,7 @@ problems (Sampad Kumar Saha's GSoC project).
 
 - Tensorflow support in lambdify ([#11439](https://github.com/sympy/sympy/pull/11439))
 - Addition of llvmJIT code generation.
-- Addition of Rust code generation. 
+- Addition of Rust code generation.
 - Code-generation for C++ enabled by `cxxcode` and the classes `CXX98CodePrinter` & `CXX11CodePrinter`.
 - `ccode` now takes a kwarg `standard` (either `c89` or `c99`) and can now print `Min` & `Max`.
 - New module `sympy.codegen.cfunctions` with support classes for C99 math functions (`expm1`, `log1p`, `exp2`, `log2`).

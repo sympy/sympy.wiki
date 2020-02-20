@@ -1,11 +1,12 @@
-These are the release notes for SymPy 1.0.
+These are the release notes for SymPy 1.0. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 SymPy 1.0 was released on March 9th, 2016.
 
 This version of SymPy has been tested on Python 2.6, 2.7, 3.2, 3.3, 3.4, 3.5, and
 PyPy.
 
-Install SymPy with 
+Install SymPy with
 
     pip install -U sympy
 

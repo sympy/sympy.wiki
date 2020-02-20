@@ -1,4 +1,5 @@
-These are the release notes for SymPy 1.5.1.
+These are the release notes for SymPy 1.5.1. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 SymPy 1.5.1 was released on 5th January 2020.
 

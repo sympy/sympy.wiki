@@ -1,4 +1,5 @@
-These are the release notes for SymPy 1.4.
+These are the release notes for SymPy 1.4. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 SymPy 1.4 was released on April 9, 2019.
 

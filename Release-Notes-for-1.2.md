@@ -1,4 +1,5 @@
-These are the release notes for SymPy 1.2.
+These are the release notes for SymPy 1.2. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 SymPy 1.2 was released on Jul 9, 2018.
 

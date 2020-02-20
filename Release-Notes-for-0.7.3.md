@@ -2,7 +2,8 @@
 
 These are the release notes for SymPy 0.7.3, which was released on July 13,
 2013.  It can be downloaded from
-https://github.com/sympy/sympy/releases/tag/sympy-0.7.3.
+https://github.com/sympy/sympy/releases/tag/sympy-0.7.3.  You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 This version of SymPy has been tested on Python 2.5, 2.6, 2.7, 3.2, 3.3, and
 PyPy.

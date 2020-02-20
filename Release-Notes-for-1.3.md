@@ -1,4 +1,5 @@
-These are the release notes for SymPy 1.3.
+These are the release notes for SymPy 1.3. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 SymPy 1.3 was released on September 14, 2018.
 

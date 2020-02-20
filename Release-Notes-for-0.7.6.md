@@ -1,4 +1,5 @@
-These are the release notes for SymPy 0.7.6. You can download it from [here](https://github.com/sympy/sympy/releases/tag/sympy-0.7.6).
+These are the release notes for SymPy 0.7.6. You can download it from [here](https://github.com/sympy/sympy/releases/tag/sympy-0.7.6). You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 Sympy 0.7.6. was released on November 20th, 2014.
 

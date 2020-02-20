@@ -1,6 +1,8 @@
 # Introduction
 
-This page documents the major changes made to SymPy in each release and git (small bugfixes are not included here).
+This page documents the major changes made to SymPy in each release and git
+(small bugfixes are not included here).  You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
 <!--
 We try to mimic http://kernelnewbies.org/LinuxChanges
@@ -48,12 +50,12 @@ date: 20 December 2009
 
   * many documentation improvements, including docstrings and doctests
   * new assumptions system (GSoC) (See [http://docs.sympy.org/modules/assumptions.html assumptions documentation] for more information or have a look at [http://fseoane.net/blog/?cat=16 Fabian's blog].)
-    * Note: This is going to replace the old assumption system. It is encouraged to use it for new code, however it is not completely finished and parts of sympy have yet to be rewritten to use it; this scheduled for the 0.7 release. 
+    * Note: This is going to replace the old assumption system. It is encouraged to use it for new code, however it is not completely finished and parts of sympy have yet to be rewritten to use it; this scheduled for the 0.7 release.
   * improvements to test runner
   * printing improvements (especially LaTeX, but also mathml and pretty printing)
-  * discriminant of polys 
+  * discriminant of polys
   * block diagonal methods for matrices
-  * vast improvements to solving of ODEs (GSoC) (See [http://docs.sympy.org/modules/solvers/ode.html ODE documentation] for full details or [http://asmeurersympy.wordpress.com/ Aaron's blog]). 
+  * vast improvements to solving of ODEs (GSoC) (See [http://docs.sympy.org/modules/solvers/ode.html ODE documentation] for full details or [http://asmeurersympy.wordpress.com/ Aaron's blog]).
   * logcombine function
   * improvements to sets
   * better trigonometric simplification
@@ -484,12 +486,12 @@ date: 26 Apr 2008
   * improved isympy (interactive shell for !SymPy) ([http://hg.sympy.org/sympy/rev/075af554b091 commit 1], [http://hg.sympy.org/sympy/rev/01b152988acb 2], [http://hg.sympy.org/sympy/rev/194752e14bd7 3], [http://hg.sympy.org/sympy/rev/58cddca75b8f 4], [http://hg.sympy.org/sympy/rev/397a1bf465b9 5], [http://hg.sympy.org/sympy/rev/82d6521722e9 6])
   * pretty-printing improved ([http://hg.sympy.org/sympy/rev/16f56992f467 commit 1], [http://hg.sympy.org/sympy/rev/31c518a87450 2], [http://hg.sympy.org/sympy/rev/e12accf6a9d1 3])
   * Rel, Eq, Ne, Lt, Le, Gt, Ge implemented ([http://hg.sympy.org/sympy/rev/4bb011af2d0c commit 1])
-  * Limit class represents unevaluated limits now ([http://hg.sympy.org/sympy/rev/936e73c6bafd commit 1]) 
+  * Limit class represents unevaluated limits now ([http://hg.sympy.org/sympy/rev/936e73c6bafd commit 1])
   * Bailey-Borwein-Plouffe algorithm (finds the nth hexidecimal digit of pi without calculating the previous digits) implemented ([http://hg.sympy.org/sympy/rev/6d73013adce3 commit 1])
   * solver for transcendental equations added ([http://hg.sympy.org/sympy/rev/e2db18455951 commit 1])
   * .nseries() methods implemented (more robust/faster than .oseries) ([http://hg.sympy.org/sympy/rev/81f8e2c98500 commit 1], [http://hg.sympy.org/sympy/rev/a2eed9dc6a91 2])
   * multivariate Lambdas implemented ([http://hg.sympy.org/sympy/rev/0097b68ac3c5 commit 1])
-  
+
 ##### changes that affected speed:
 
   * `__eq__`/`__ne__`/`__nonzero__` returns True/False directly so dict lookups are not expensive anymore ([http://hg.sympy.org/sympy/rev/1f52bd36839c commit 1], [http://hg.sympy.org/sympy/rev/d9965888a005 2], [http://hg.sympy.org/sympy/rev/9e7131a4533b 3], [http://hg.sympy.org/sympy/rev/76542a035dd6 4], [http://hg.sympy.org/sympy/rev/92af27a9e8bd 5], [http://hg.sympy.org/sympy/rev/edcd763c6999 6])
@@ -724,7 +726,7 @@ People who contributed to this release:
   * geometry module
   * make the tarball conform to Debian policy
   * many small bugs fixed, see Issues for details
-  * known issues: 
+  * known issues:
      * there are many problems in the limits module (needs to be refactored), but all tests pass correctly (fixed in 0.5.4)
      * `import sympy` is slow again (fixed in 0.5.3)
      * the series expansion fails for some more complex expressions
@@ -732,7 +734,7 @@ People who contributed to this release:
 ## 0.5.1
 
   * importing sympy (`import sympy`) was made a lot faster (2.4s against 0.1s)
-  * known issues: 
+  * known issues:
      * there are many problems in the limits module (needs to be refactored), but all tests pass correctly (fixed in 0.5.4)
      * the series expansion fails for some more complex expressions
 
@@ -744,7 +746,7 @@ People who contributed to this release:
   * `numerics` module for fast arbitrary-precision numerical computations (much faster than the Python int and Decimal)
   * `plotting` module improved (colormaps, middle mouse button for zooming and more)
   * `sympy/modules/*` was moved to `sympy/*` and the `sympy/modules` directory was deleted
-  * known issues: 
+  * known issues:
      * there are many problems in the limits module (needs to be refactored), but all tests pass correctly (fixed in 0.5.4)
      * the series expansion fails for some more complex expressions
 
@@ -757,7 +759,7 @@ People who contributed to this release:
   * new term rewriting functions: collect() and together()
   * enhanced solver of polynomial equations
   * preliminary support for binary arithmetics
-  * more special functions (zeta, incomplete gamma etc.) 
+  * more special functions (zeta, incomplete gamma etc.)
 
 ## 0.4.2
 
@@ -804,13 +806,13 @@ People who contributed to this release:
   * Pauli algebra implemented using the NCSymbol class
   * polynomials (division, gcd, square free decomposition)
   * moved printing advanced stuff out of the core (see http://code.google.com/p/sympy/wiki/PrintingMathML)
-  * implemented slices on sympy's objects. Slices are now the recomended way to access all of sympy's nested objects. Examples: 
+  * implemented slices on sympy's objects. Slices are now the recomended way to access all of sympy's nested objects. Examples:
     * know the arguments of a function: `sin(x*y)[:] -- > (x*y,)`
     * arguments of Mul, Add, Pow, etc. : `(1+x)[:] --> (1,x)`
     * see also the new Basic.atoms function
   * Derivative and Limit class
   * easy usage (differentiation and other stuff) of unknown functions, see examples/relativity.py
-  * complex numbers work for `exp(I*x)` and stuff. evalc() method 
+  * complex numbers work for `exp(I*x)` and stuff. evalc() method
   * Initial support for assumptions (for example: x = Symbol('x', is_real=True) )
   * a lot of refactorings and small fixes (the c() was renamed to Basic.sympify())
   * debian package
