@@ -212,6 +212,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * Made divisor_sigma() symbolically recognize the case: `divisor_sigma(a**j*b**k)` ([#18688](https://github.com/sympy/sympy/pull/18688) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Added `multiplicty_in_factorial(p, n)` to find the multiplicity of `p` in `n!` without calculating the factorial. ([#18671](https://github.com/sympy/sympy/pull/18671) by [@sachin-4099](https://github.com/sachin-4099))
 
   * implemented gaussian prime test ([#18673](https://github.com/sympy/sympy/pull/18673) by [@abhinav28071999](https://github.com/abhinav28071999))
