@@ -110,6 +110,7 @@ projects below that you would be willing to mentor.
 * Ondřej Čertík - ondrej@certik.us
 * Amit Kumar - dtu.amit@gmail.com
 * Divyanshu Thakur - divyanshut120@gmail.com
+* Jason K. Moore - moorepants@gmail.com
 
 # Table of Contents
 
