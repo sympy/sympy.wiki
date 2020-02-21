@@ -111,6 +111,7 @@ projects below that you would be willing to mentor.
 * Amit Kumar - dtu.amit@gmail.com
 * Divyanshu Thakur - divyanshut120@gmail.com
 * Jason K. Moore - moorepants@gmail.com
+* Nikhil Maan - nikhilmaan22@gmail.com
 
 # Table of Contents
 
