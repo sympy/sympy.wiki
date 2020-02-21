@@ -108,6 +108,7 @@ projects below that you would be willing to mentor.
 * Sartaj Singh - singhsartaj94@gmail.com
 * Isuru Fernando - isuruf@gmail.com
 * Ondřej Čertík - ondrej@certik.us
+* Amit Kumar - dtu.amit@gmail.com
 
 # Table of Contents
 
