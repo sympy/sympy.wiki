@@ -95,3 +95,48 @@ X = C1 V1 exp(m1 t) + C2 V2 exp(m2 t) + ...
 ```
 where `C1, C2, ...` are the arbitrary constants of integration.
 
+Taking the example from the top of this document we can find the solution using this method
+```julia
+In [50]: eqs = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t), x(t))]                                                                                
+
+In [51]: eqs                                                                                                                                   
+Out[51]: 
+⎡d                d              ⎤
+⎢──(x(t)) = y(t), ──(y(t)) = x(t)⎥
+⎣dt               dt             ⎦
+
+In [52]: M = Matrix([[0, 1], [1, 0]])                                                                                                          
+
+In [53]: M                                                                                                                                     
+Out[53]: 
+⎡0  1⎤
+⎢    ⎥
+⎣1  0⎦
+
+In [54]: M.eigenvects()                                                                                                                        
+Out[54]: 
+⎡⎛       ⎡⎡-1⎤⎤⎞  ⎛      ⎡⎡1⎤⎤⎞⎤
+⎢⎜-1, 1, ⎢⎢  ⎥⎥⎟, ⎜1, 1, ⎢⎢ ⎥⎥⎟⎥
+⎣⎝       ⎣⎣1 ⎦⎦⎠  ⎝      ⎣⎣1⎦⎦⎠⎦
+
+In [55]: (m2, _, (V2,)), (m1, _, (V1,)) = M.eigenvects()                                                                                       
+
+In [56]: gensol = C1*V1*exp(m1*t) + C2*V2*exp(m2*t)                                                                                            
+
+In [57]: gensol                                                                                                                                
+Out[57]: 
+⎡    t       -t⎤
+⎢C₁⋅ℯ  - C₂⋅ℯ  ⎥
+⎢              ⎥
+⎢    t       -t⎥
+⎣C₁⋅ℯ  + C₂⋅ℯ  ⎦
+
+In [58]: sol = [Eq(x(t), gensol[0]), Eq(y(t), gensol[1])]                                                                                      
+
+In [59]: sol                                                                                                                                   
+Out[59]: 
+⎡           t       -t             t       -t⎤
+⎣x(t) = C₁⋅ℯ  - C₂⋅ℯ  , y(t) = C₁⋅ℯ  + C₂⋅ℯ  ⎦
+```
+This is the same as the solution given by `dsolve` apart from the sign of the arbitrary constant `C2` (the sign of the constant is arbitrary so this is equally correct).
+
