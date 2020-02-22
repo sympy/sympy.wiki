@@ -209,9 +209,73 @@ Out[92]:
 ⎢               ⎥
 ⎢         t     ⎥
 ⎣     C₂⋅ℯ      ⎦
-
+```
+This solution is found correctly by `dsolve`:
+```julia
 In [93]: dsolve(eqs)                                                                                                                           
 Out[93]: 
 ⎡                    t             t⎤
 ⎣x(t) = (C₁ + C₂⋅t)⋅ℯ , y(t) = C₂⋅ℯ ⎦
 ```
+
+Constant coefficients - matrix exponential
+------------------------------------------
+
+A better approach for handling constant coefficient homogeneous systems of ODEs is to use the *matrix exponential*. We define the exponential of a matrix using the Maclaurin series for `exp` as
+```
+exp(B) = I + B + B^2/2 + B^3/3! + ... + B^n/n! + ...
+```
+We can compute this in SymPy with
+```julia
+In [98]: M = Matrix([[1, 1], [0, 2]])                                                                                                          
+
+In [99]: M                                                                                                                                     
+Out[99]: 
+⎡1  1⎤
+⎢    ⎥
+⎣0  2⎦
+
+In [100]: M.exp()                                                                                                                              
+Out[100]: 
+⎡         2⎤
+⎢ℯ  -ℯ + ℯ ⎥
+⎢          ⎥
+⎢      2   ⎥
+⎣0    ℯ    ⎦
+```
+
+Given the matrix ODE `(1)` (`X' = A X`) we can write the general solution as
+```
+X = exp(A t) C
+```
+where `exp(A t)` is a matrix and `C` is a vector of arbitrary constants. If the initial conditions are `X(0) = X0` then the solution becomes
+```
+X = exp(A t) X0
+```
+
+Computing the matrix exponential of a diagonalisable matrix is as simple as diagonalising the matrix and then exponentiating the eigenvalues on the diagonal:
+```julia
+In [125]: M.diagonalize()                                                                                                                      
+Out[125]: 
+⎛⎡1  1⎤  ⎡1  0⎤⎞
+⎜⎢    ⎥, ⎢    ⎥⎟
+⎝⎣0  1⎦  ⎣0  2⎦⎠
+
+In [126]: P, D = M.diagonalize()                                                                                                               
+
+In [127]: P * D * P.inv()                                                                                                                      
+Out[127]: 
+⎡1  1⎤
+⎢    ⎥
+⎣0  2⎦
+
+In [128]: P * D.exp() * P.inv()                                                                                                                
+Out[128]: 
+⎡         2⎤
+⎢ℯ  -ℯ + ℯ ⎥
+⎢          ⎥
+⎢      2   ⎥
+⎣0    ℯ    ⎦
+```
+
+Of course this works for the case of diagonalisable (non-defective) matrices but to handle this in general we should use the *Jordan normal form*.
