@@ -40,8 +40,8 @@ Combining all of these points I would argue that *none* of the existing code for
 
 For an example of what I mean by refactoring the solving code see #18403 which does a similar refactor. That is for the single ODE case but we should do something similar for the systems code as well.
 
-General solvers
----------------
+Constant coefficients - eigenvectors and eigenvalues
+----------------------------------------------------
 
 Most systems of ODEs do not have any analytic solution. SymPy's goal is to provide analytic solutions for the small number of cases where they exist. The current ODE systems code attempts to enumerate many different particular examples of systems and provide their solutions. This is a bad approach that leads to a large amount of inconsistent and buggy code. It would be better to have a small number of general solvers that can handle wide classes of problems that can be expected to be solvable.
 
@@ -140,3 +140,78 @@ Out[59]:
 ```
 This is the same as the solution given by `dsolve` apart from the sign of the arbitrary constant `C2` (the sign of the constant is arbitrary so this is equally correct).
 
+The above approach works well for *diagonalisable* matrices. An `N x N` diagonalisable matrix has `N` eigenvectors and corresponding eigenvalues and the general solution as formulated above will have `N` arbitrary constants as required for the full general solution. However when the characteristic polynomial of the matrix has repeated roots it is possible that the matrix will be *defective*. In this case the matrix does not have a full set of eigenvectors and it is not possible to construct the general solution as above.
+
+Extending the approach above to handle defective matrices is possible but requires using *generalised eigenvectors*. I don't think that this is the right approach to take for `dsolve` but I will briefly illustrate how it works. Suppose that we have an ODE system with a `2 x 2` defective matrix such as
+```julia
+In [60]: eqs = [Eq(x(t).diff(t), x(t) + y(t)), Eq(y(t).diff(t), y(t))]                                                                         
+
+In [61]: eqs                                                                                                                                   
+Out[61]: 
+⎡d                       d              ⎤
+⎢──(x(t)) = x(t) + y(t), ──(y(t)) = y(t)⎥
+⎣dt                      dt             ⎦
+```
+Here the associated defective matrix is
+```
+In [62]: M = Matrix([[1, 1], [0, 1]])                                                                                                          
+
+In [63]: M                                                                                                                                     
+Out[63]: 
+⎡1  1⎤
+⎢    ⎥
+⎣0  1⎦
+
+In [64]: M.eigenvects()                                                                                                                        
+Out[64]: 
+⎡⎛      ⎡⎡1⎤⎤⎞⎤
+⎢⎜1, 2, ⎢⎢ ⎥⎥⎟⎥
+⎣⎝      ⎣⎣0⎦⎦⎠⎦
+```
+We see that the matrix only has one eigenvector `V1` even though it is a `2 x 2` matrix. The matrix has one eigenvalue with algebraic multiplicity two but geometric multiplicity one and there is only one eigenvector for that eigenvalue.
+
+Going back to `(1)` we can use a trial solution of the form `X = (V + b t W) exp(m t)` where `b` and `m` are constant scalars and `V` and `W` are constant vectors. Substituting this into `(1)` we find
+```
+X' = A X   -->   b W exp(m t) + m (V + b t W) exp(m t) = A (V + b t W) exp(m t)
+           -->   b W + m (V + b t W) = A (V + b t W)
+           -->   (b W + m V) + t (b m W) = A V + t (b A W)
+```
+Equating coefficients of t gives
+```
+A W = m W
+```
+so `W` needs to be an eigenvector of `A` with eigenvalue `m`. Equating constant coefficients gives
+```
+A V = m V + b W   -->  A V - m V = b W
+```
+which shows that `V` should be a generalised eigenvector for the eigenvalue `m` and constrains `b` for a particular choice of `V` and `W`.
+
+The general solution for the defective matrix ODE above can be found with
+```julia
+In [87]: eqs = [Eq(x(t).diff(t), x(t) + y(t)), Eq(y(t).diff(t), y(t))]                                                                         
+
+In [88]: eqs                                                                                                                                   
+Out[88]: 
+⎡d                       d              ⎤
+⎢──(x(t)) = x(t) + y(t), ──(y(t)) = y(t)⎥
+⎣dt                      dt             ⎦
+
+In [89]: m = 1                                                                                                                                 
+
+In [90]: W = Matrix([[1], [0]])                                                                                                                
+
+In [91]: V = Matrix([[0], [1]])                                                                                                                
+
+In [92]: C1*W*exp(m*t) + C2*(V+t*W)*exp(m*t)                                                                                                   
+Out[92]: 
+⎡    t         t⎤
+⎢C₁⋅ℯ  + C₂⋅t⋅ℯ ⎥
+⎢               ⎥
+⎢         t     ⎥
+⎣     C₂⋅ℯ      ⎦
+
+In [93]: dsolve(eqs)                                                                                                                           
+Out[93]: 
+⎡                    t             t⎤
+⎣x(t) = (C₁ + C₂⋅t)⋅ℯ , y(t) = C₂⋅ℯ ⎦
+```
