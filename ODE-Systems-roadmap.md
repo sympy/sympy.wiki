@@ -1,0 +1,97 @@
+Context
+-------
+
+This is written by Oscar Benjamin in Feb 2020 and represents my opinion of the state of SymPy at that time with a view to improvements that could be made in a 2020 GSOC project.
+
+Background
+----------
+
+An ODE system is a system of ODEs for multiple dependent variables. Currently SymPy can solve a variety of systems of ODEs through the `dsolve` function e.g.:
+```julia
+In [12]: t = Symbol('t')                                                                                                                       
+
+In [13]: x = Function('x')                                                                                                                     
+
+In [14]: y = Function('y')                                                                                                                     
+
+In [15]: eqs = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t), x(t))]                                                                                
+
+In [16]: eqs                                                                                                                                   
+Out[16]: 
+⎡d                d              ⎤
+⎢──(x(t)) = y(t), ──(y(t)) = x(t)⎥
+⎣dt               dt             ⎦
+
+In [17]: dsolve(eqs, [x(t), y(t)])                                                                                                             
+Out[17]: 
+⎡           t       -t             t       -t⎤
+⎣x(t) = C₁⋅ℯ  + C₂⋅ℯ  , y(t) = C₁⋅ℯ  - C₂⋅ℯ  ⎦
+```
+Although some simple cases work there are significant problems with the code for handling of systems of ODEs in `dsolve`:
+
+1. The code is badly organised and should be refactored.
+2. Many basic trivial cases are not currently handled.
+3. There are few general purpose solvers.
+4. Most of the current solvers are special cases of more general solvers that could be implemented.
+5. The solvers that are not special cases of more general solvers are for obscure systems that are unlikely to come up in practice.
+6. Much of the code is untested and broken.
+
+Combining all of these points I would argue that *none* of the existing code for solving systems of ODEs in `dsolve` needs to be kept. The only code that is worth keeping is the tests and probably those should end up being changed to some extent while doing this work. That does not mean that we should start by deleting that code: we should add new refactored general purpose solvers until the old code is not needed any more.
+
+For an example of what I mean by refactoring the solving code see #18403 which does a similar refactor. That is for the single ODE case but we should do something similar for the systems code as well.
+
+General solvers
+---------------
+
+Most systems of ODEs do not have any analytic solution. SymPy's goal is to provide analytic solutions for the small number of cases where they exist. The current ODE systems code attempts to enumerate many different particular examples of systems and provide their solutions. This is a bad approach that leads to a large amount of inconsistent and buggy code. It would be better to have a small number of general solvers that can handle wide classes of problems that can be expected to be solvable.
+
+The most basic class of systems of ODEs for which analytic solutions can be found is that of constant coefficient homogeneous systems of ODEs. For example the general 2x2 system of this class would look like
+```julia
+In [22]: a, b, c, d = symbols('a, b, c, d')                                                                                                    
+
+In [23]: eqs = [Eq(x(t).diff(t), a*x(t) + b*y(t)), Eq(y(t).diff(t), c*x(t) + d*y(t))]                                                          
+
+In [24]: eqs                                                                                                                                   
+Out[24]: 
+⎡d                           d                         ⎤
+⎢──(x(t)) = a⋅x(t) + b⋅y(t), ──(y(t)) = c⋅x(t) + d⋅y(t)⎥
+⎣dt                          dt                        ⎦
+```
+It is useful to think of such a system by grouping together the variables `x` and `y` in a vector `X := [x, y]`:
+```julia
+In [26]: eq = Eq(Matrix([[x(t).diff(t)], [y(t).diff(t)]]), Matrix([[a*x(t)+b*y(t)], [c*x(t)+d*y(t)]]))                                         
+
+In [27]: eq                                                                                                                                    
+Out[27]: 
+⎡d       ⎤                    
+⎢──(x(t))⎥                    
+⎢dt      ⎥   ⎡a⋅x(t) + b⋅y(t)⎤
+⎢        ⎥ = ⎢               ⎥
+⎢d       ⎥   ⎣c⋅x(t) + d⋅y(t)⎦
+⎢──(y(t))⎥                    
+⎣dt      ⎦ 
+```
+We can then pull out the derivative and factor the rhs into a matrix vector product
+```julia
+In [36]: eq = Eq(Derivative(Matrix([[x(t)], [y(t)]])), MatMul(Matrix([[a, b], [c, d]]), Matrix([[x(t)], [y(t)]])), evaluate=False)             
+
+In [37]: eq                                                                                                                                    
+Out[37]: 
+d ⎛⎡x(t)⎤⎞   ⎡a  b⎤ ⎡x(t)⎤
+──⎜⎢    ⎥⎟ = ⎢    ⎥⋅⎢    ⎥
+dt⎝⎣y(t)⎦⎠   ⎣c  d⎦ ⎣y(t)⎦
+```
+Now finally this is in the form of the matrix ODE
+```
+    X' = A * X                   (1)
+```
+where `X` is the vector `[x, y]`, `X'` is its derivative wrt `t` and `A` is a square constant matrix. We can use a trial solution `X = V exp(m t)` where `V` is a constant vector and `m` is a constant. Substituting the trial solution into (1) gives
+```
+X' = A X    -->    V m exp(m t) = A V exp(m t)   -->   A V = m V
+```
+which is the equation for an eigenvector and eigenvalues of the matrix `A`. What this shows is that `X = V exp(m t)` is a solution of (1) if V is an eigenvector of A and m is the corresponding eigenvalue. Given the full set of eigenvectors `V1, V2, ...` and eigenvalues `m1, m2, ...` the general solution of (1) is given as
+```
+X = C1 V1 exp(m1 t) + C2 V2 exp(m2 t) + ...
+```
+where `C1, C2, ...` are the arbitrary constants of integration.
+
