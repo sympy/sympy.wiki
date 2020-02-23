@@ -278,4 +278,93 @@ Out[128]:
 ⎣0    ℯ    ⎦
 ```
 
-Of course this works for the case of diagonalisable (non-defective) matrices but to handle this in general we should use the *Jordan normal form*.
+Of course this works for the case of diagonalisable (non-defective) matrices but to handle this in general we should use the *Jordan normal form*. Given a defective matrix there is no diagonalisation e.g.
+```julia
+In [129]: M = Matrix([[1, 1], [0, 1]])                                                                                                         
+
+In [130]: M.diagonalize()                                                                                                                      
+---------------------------------------------------------------------------
+MatrixError: Matrix is not diagonalizable
+```
+However there is a Jordan normal form
+```julia
+In [131]: M.jordan_form()                                                                                                                      
+Out[131]: 
+⎛⎡1  0⎤  ⎡1  1⎤⎞
+⎜⎢    ⎥, ⎢    ⎥⎟
+⎝⎣0  1⎦  ⎣0  1⎦⎠
+
+In [132]: P, J = M.jordan_form()                                                                                                               
+
+In [133]: P * J * P.inv()                                                                                                                      
+Out[133]: 
+⎡1  1⎤
+⎢    ⎥
+⎣0  1⎦
+```
+Unlike the diagonalisation the Jordan normal form exists for *any* square matrix over the complex numbers. The Jordan normal form decomposes into a matrix product where instead of a diagonal matrix we have a *block diagonal* matrix where the blocks are of a particular form known as *Jordan blocks*. If we know how to compute the matrix exponential of the Jordan blocks we can compute the matrix exponential of any square matrix
+```julia
+In [134]: P * J.exp() * P.inv()                                                                                                                
+Out[134]: 
+⎡ℯ  ℯ⎤
+⎢    ⎥
+⎣0  ℯ⎦
+
+In [135]: M.exp()                                                                                                                              
+Out[135]: 
+⎡ℯ  ℯ⎤
+⎢    ⎥
+⎣0  ℯ⎦
+```
+
+This provides a way to solve any constant coefficient system of ODEs. The one possible disadvantage of this approach is that it can lead to results involving complex numbers for a system of real ODEs e.g.
+```julia
+In [136]: eqs = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t), -x(t))]                                                                              
+
+In [137]: eqs                                                                                                                                  
+Out[137]: 
+⎡d                d               ⎤
+⎢──(x(t)) = y(t), ──(y(t)) = -x(t)⎥
+⎣dt               dt              ⎦
+
+In [138]: dsolve(eqs)                                                                                                                          
+Out[138]: [x(t) = C₁⋅cos(t) + C₂⋅sin(t), y(t) = -C₁⋅sin(t) + C₂⋅cos(t)]
+```
+Computing the matrix exponential directly from the Jordan normal form gives
+```julia
+In [147]: (M*t).exp()                                                                                                                          
+Out[147]: 
+⎡   ⅈ⋅t    -ⅈ⋅t         ⅈ⋅t      -ⅈ⋅t⎤
+⎢  ℯ      ℯ          ⅈ⋅ℯ      ⅈ⋅ℯ    ⎥
+⎢  ──── + ─────    - ────── + ───────⎥
+⎢   2       2          2         2   ⎥
+⎢                                    ⎥
+⎢   ⅈ⋅t      -ⅈ⋅t      ⅈ⋅t    -ⅈ⋅t   ⎥
+⎢ⅈ⋅ℯ      ⅈ⋅ℯ         ℯ      ℯ       ⎥
+⎢────── - ───────     ──── + ─────   ⎥
+⎣  2         2         2       2     ⎦
+
+In [148]: P * (J*t).exp() * P.inv()                                                                                                            
+Out[148]: 
+⎡   ⅈ⋅t    -ⅈ⋅t         ⅈ⋅t      -ⅈ⋅t⎤
+⎢  ℯ      ℯ          ⅈ⋅ℯ      ⅈ⋅ℯ    ⎥
+⎢  ──── + ─────    - ────── + ───────⎥
+⎢   2       2          2         2   ⎥
+⎢                                    ⎥
+⎢   ⅈ⋅t      -ⅈ⋅t      ⅈ⋅t    -ⅈ⋅t   ⎥
+⎢ⅈ⋅ℯ      ⅈ⋅ℯ         ℯ      ℯ       ⎥
+⎢────── - ───────     ──── + ─────   ⎥
+⎣  2         2         2       2     ⎦
+```
+There are ways to take care of this and produce real-valued results when desired e.g. https://en.wikipedia.org/wiki/Jordan_normal_form#Real_matrices which is implemented in https://github.com/sympy/sympy/pull/15449
+
+So the idea here is that we want to find the general solution of `X' = A X` and we know that is given by `X = exp(A t) C` where `C` is a vector arbitrary constants. In order to compute `exp(A t)` we compute it as `P * (J*t).exp() * P.inv()` where `P, J` is the Jordan decomposition of `A`. That means our solution is
+```
+X = P * (J*t).exp() * P.inv() * C
+```
+Remembering that `C` is just a vector of arbitrary constants we can define a new vector `D := P.inv() * C` which is also a vector of arbitrary constants which means that our general solution becomes
+```
+X = P * (J*t).exp() * D
+```
+This amounts to a redefinition of the arbitrary constants but is still equally correct as a solution of the system. The advantage though is that we no longer need to compute the inverse of `P` which takes time and also can introduce significant algebraic complexity into the solution.
+
