@@ -40,6 +40,26 @@ Combining all of these points I would argue that *none* of the existing code for
 
 For an example of what I mean by refactoring the solving code see #18403 which does a similar refactor. That is for the single ODE case but we should do something similar for the systems code as well.
 
+Currently dsolve for systems of ODEs consists mostly of solvers that handle systems of 2 or 3 equations. There is only one `n`-equation solver that can handle an arbitrary number of equations. It is for systems with constant coefficients and does not correctly handle defective matrices (see below). We should try to do everything in dsolve for systems using `n`-equation solvers. I will describe below a number of methods that can work for `n`-equations that should be implemented in `dsolve`.
+
+Suggested reading
+-----------------
+
+I don't know if there are good textbooks for this but the following wikipedia articles would be useful for anyone looking to work on this:
+
+https://en.wikipedia.org/wiki/Matrix_exponential
+
+https://en.wikipedia.org/wiki/Matrix_differential_equation
+
+https://en.wikipedia.org/wiki/Diagonalizable_matrix
+
+https://en.wikipedia.org/wiki/Defective_matrix
+
+https://en.wikipedia.org/wiki/Jordan_normal_form
+
+https://en.wikipedia.org/wiki/Generalized_eigenvector
+
+
 Constant coefficients - eigenvectors and eigenvalues
 ----------------------------------------------------
 
@@ -437,3 +457,22 @@ https://github.com/sympy/sympy/pull/15449
 https://github.com/sympy/sympy/pull/14445
 
 If a single n-equations solver was made to work for this then the other solvers could all be removed and sympy would have its first *actually working* n-equations solver for ODE systems.
+
+I suggest the following:
+
+1) Implement a fully working `n`-equations solver for constant coefficient homogeneous systems.
+2) Implement this as a class similar to the refactored classes for single ODEs.
+3) Add the matching code for this right at the start of `classify_sysode` so that it takes priority over all other solvers.
+4) At this point the special case solvers mentioned above will no longer be needed and could be deleted.
+
+Other classes of systems - todo...
+----------------------------------
+
+I intend to write about the following:
+
+- Constant coefficient non-homogeneous first order systems.
+- Non-constant coefficient systems where `A(t)` commutes with its antiderivative
+- Reducing higher and mixed order systems to 1st order.
+- Rearranging to solve for the derivatives
+- Separating uncoupled equations (strongly connected components)
+- Separating feed-forward relationships in the system (weakly connected components)
