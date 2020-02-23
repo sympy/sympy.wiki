@@ -78,6 +78,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * `__getnewargs__()` added to  `Zero`,  `One`,  `NegativeOne`, `Half`. ([#18675](https://github.com/sympy/sympy/pull/18675) by [@mohitacecode](https://github.com/mohitacecode))
+
   * simplification of powers with numerical products in the base is improved ([#18650](https://github.com/sympy/sympy/pull/18650) by [@sachin-4099](https://github.com/sachin-4099))
 
   * `sqrt(x).is_negative` is False when `x` is real ([#18597](https://github.com/sympy/sympy/pull/18597) by [@Smit-create](https://github.com/Smit-create))
@@ -125,6 +127,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  * `__getnewargs__()` and `args()` added to `IdentityFunction`. ([#18675](https://github.com/sympy/sympy/pull/18675) by [@mohitacecode](https://github.com/mohitacecode))
+
   * Added _eval_nseries() functionality to hyper ([#18630](https://github.com/sympy/sympy/pull/18630) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
 
   - Fix number of terms in exp._eval_nseries. ([#18598](https://github.com/sympy/sympy/pull/18598) by [@mohitacecode](https://github.com/mohitacecode))
