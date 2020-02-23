@@ -581,6 +581,74 @@ https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-t
 
 That solver could be removed once a general `n`-equations solver using the matrix exponential is implemented.
 
+Higher and mixed order systems of ODEs
+--------------------------------------
+
+For systems of higher order ODEs `dsolve` is currently limited to a few cases where there are two 2nd order ODEs. In particular what `dsolve` can *not* do is:
+
+- Handle *any* system of 3 or more 2nd order ODEs.
+- Handle *any* system involving ODEs of 3rd or higher order.
+- Handle *any* system involving ODEs of mixed order.
+
+However all of these cases can be reduced to 1st order and we have seen above that we can solve all 1st order ODEs with *constant coefficients* both homogeneous and non-homogeneous for any number of equations. Simply being able to recast higher-order systems in first order would enormously expand the class of ODE systems that can be solved.
+
+An example:
+```julia
+In [40]: x, y, z = symbols('x, y, z', cls=Function)                                                                                            
+
+In [41]: t = Symbol('t')                                                                                                                       
+
+In [42]: eqs = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t, 2), x(t))]                                                                             
+
+In [43]: eqs                                                                                                                                   
+Out[43]: 
+⎡                   2             ⎤
+⎢d                 d              ⎥
+⎢──(x(t)) = y(t), ───(y(t)) = x(t)⎥
+⎢dt                 2             ⎥
+⎣                 dt              ⎦
+
+In [44]: dsolve(eqs)                                                                                                                           
+---------------------------------------------------------------------------
+ValueError
+```
+Introducing a new variable `z = y'` we can recast this as a system of 1st order ODEs that `dsolve` can solve:
+```julia
+In [52]: eqs2 = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t), z(t)), Eq(z(t).diff(t), x(t))]                                                       
+
+In [53]: dsolve(eqs2)                                                                                                                          
+Out[53]: 
+⎡                  ⎛        ⎛√3⋅t⎞      ⎛√3⋅t⎞⎞  -t       ⎛     ⎛√3⋅t⎞         ⎛√3⋅t⎞⎞  -t                     ⎛      ⎛√3⋅t⎞      ⎛√3⋅t⎞⎞  -t
+⎢                  ⎜  √3⋅sin⎜────⎟   cos⎜────⎟⎟  ───      ⎜  sin⎜────⎟   √3⋅cos⎜────⎟⎟  ───                    ⎜√3⋅sin⎜────⎟   cos⎜────⎟⎟  ──
+⎢           t      ⎜        ⎝ 2  ⎠      ⎝ 2  ⎠⎟   2       ⎜     ⎝ 2  ⎠         ⎝ 2  ⎠⎟   2              t      ⎜      ⎝ 2  ⎠      ⎝ 2  ⎠⎟   2
+⎢x(t) = C₁⋅ℯ  + C₂⋅⎜- ──────────── - ─────────⎟⋅ℯ    + C₃⋅⎜- ───────── + ────────────⎟⋅ℯ   , y(t) = C₁⋅ℯ  + C₂⋅⎜──────────── - ─────────⎟⋅ℯ  
+⎣                  ⎝       2             2    ⎠           ⎝      2            2      ⎠                         ⎝     2             2    ⎠    
+
+       ⎛     ⎛√3⋅t⎞         ⎛√3⋅t⎞⎞  -t                      -t                  -t           ⎤
+─      ⎜  sin⎜────⎟   √3⋅cos⎜────⎟⎟  ───                     ───                 ───          ⎥
+       ⎜     ⎝ 2  ⎠         ⎝ 2  ⎠⎟   2              t        2     ⎛√3⋅t⎞        2     ⎛√3⋅t⎞⎥
+  + C₃⋅⎜- ───────── - ────────────⎟⋅ℯ   , z(t) = C₁⋅ℯ  + C₂⋅ℯ   ⋅cos⎜────⎟ + C₃⋅ℯ   ⋅sin⎜────⎟⎥
+       ⎝      2            2      ⎠                                 ⎝ 2  ⎠              ⎝ 2  ⎠⎦
+
+In [54]: xs, ys, zs = dsolve(eqs2)                                                                                                             
+
+In [55]: checksysodesol(eqs, [xs, ys])                                                                                                         
+Out[55]: (True, [0, 0])
+```
+
+Implementing a solver that recasts constant coefficient systems in 1st order would generalise some of the existing special case solvers that could potentially be removed after e.g.:
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-1
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-2
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-3
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-4
+
+Some of those solvers might still be useful as it may be more efficient to get the solution for e.g. a 2nd order matrix ODE
+```
+X'' = A X         (2)
+```
+without recasting to 1st order form. Certainly on pen and paper `(2)` is easier to solve in 2nd order form because if `A` is a 2x2 matrix then converting to 1st order makes it 4x4 which increases the amount of algebra needed. For a CAS though it might still be better to handle the 4x4 matrix than have special code for this case.
+
+If dsolve for systems could recast systems in 1st order form then it would be possible (using also the results above) to solve any system of constant coefficient ODEs, both homogeneous and non-homogeneous of any number of equations of any order including of mixed order. That would be a substantial improvement over the current situation.
 
 Other classes of systems - todo...
 ----------------------------------
@@ -588,7 +656,6 @@ Other classes of systems - todo...
 I intend to write about the following:
 
 - Non-constant coefficient systems where `A(t)` commutes with its antiderivative
-- Reducing higher and mixed order systems to 1st order.
 - Rearranging to solve for the derivatives
 - Separating uncoupled equations (strongly connected components)
 - Separating feed-forward relationships in the system (weakly connected components)
