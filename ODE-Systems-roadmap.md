@@ -439,6 +439,7 @@ Constant coefficients - current status
 --------------------------------------
 
 The current situation is that SymPy's ODE systems code can solve a number of classes of constant coefficient ODEs using special case solvers e.g.:
+
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-1
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-3-equations-order-1-type-1
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-3-equations-order-1-type-2
@@ -577,6 +578,7 @@ Current state - nonhomogeneous, first order
 -------------------------------------------
 
 Above we see a solver that can express the solution for any first-order system of non-homogeneous ODEs with constant coefficients. This is a substantial generalisation of the current capability for handling non-homogeneous systems which can only handle a system of 2 first order ODEs where the function `f(t)` is constant:
+
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-2
 
 That solver could be removed once a general `n`-equations solver using the matrix exponential is implemented.
@@ -637,6 +639,7 @@ Out[55]: (True, [0, 0])
 ```
 
 Implementing a solver that recasts constant coefficient systems in 1st order would generalise some of the existing special case solvers that could potentially be removed after e.g.:
+
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-1
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-2
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-3
@@ -650,12 +653,193 @@ without recasting to 1st order form. Certainly on pen and paper `(2)` is easier 
 
 If dsolve for systems could recast systems in 1st order form then it would be possible (using also the results above) to solve any system of constant coefficient ODEs, both homogeneous and non-homogeneous of any number of equations of any order including of mixed order. That would be a substantial improvement over the current situation.
 
+Non-constant coefficients
+-------------------------
+
+The above describes a complete solution for the case of systems of ODEs with constant coefficients. Constant coefficients is an important special case for which a complete solution is possible and it is important for sympy to have a complete implementation of solvers for that case. There are however important cases involving non-constant coefficients that can be solved as well.
+
+Here is an example of a system that does not have constant coefficients:
+```julia
+In [56]: eqs = [Eq(x(t).diff(t), t*y(t)), Eq(y(t).diff(t), t*x(t))]                                                                            
+
+In [57]: eqs                                                                                                                                   
+Out[57]: 
+⎡d                  d                ⎤
+⎢──(x(t)) = t⋅y(t), ──(y(t)) = t⋅x(t)⎥
+⎣dt                 dt               ⎦
+
+In [58]: dsolve(eqs)                                                                                                                           
+Out[58]: 
+⎡           ⌠             ⌠                  ⌠             ⌠     ⎤
+⎢           ⎮ t dt       -⎮ t dt             ⎮ t dt       -⎮ t dt⎥
+⎢           ⌡             ⌡                  ⌡             ⌡     ⎥
+⎣x(t) = C₁⋅ℯ       + C₂⋅ℯ       , y(t) = C₁⋅ℯ       - C₂⋅ℯ       ⎦
+```
+Since the coefficients of `x(t)` and `y(t)` on the rhs of the ODEs includes `t` this system does not have constant coefficients. The coefficient matrix is
+```julia
+In [63]: M = Matrix([[0, t], [t, 0]])                                                                                                          
+
+In [64]: M                                                                                                                                     
+Out[64]: 
+⎡0  t⎤
+⎢    ⎥
+⎣t  0⎦
+
+In [65]: M.is_symmetric()                                                                                                                      
+Out[65]: True
+```
+and is symmetric. This is another important class that can be solved. We have a system of ODEs represented as a matrix ODE as
+```
+X' = A(t) X    (3)
+```
+where `A(t)` is symmetric is a function of the independent variable `t` but not any of the dependent variables.
+
+An important property of the matrix exponential is that if `A` and `B` commute then `A` and `exp(B)` commute. This is easily verified from the power series definition of the matrix exponential. What this means is that if `A(t)` is symmetric and has symmetric antiderivative `B(t)` (i.e. `B' = A`) then `A(t)` commutes with `exp(B(t))` and we have
+```
+d/dt{ exp(B(t)) } = d/dt{ I + B + B^2/2 + B^3/6 + ...
+                  = 0 + A + AB/2 + BA/2 + AB^2/6 + BAB/6 + B^2A/6 ...
+                  = A + 2AB/2 + 3AB^2/6 + ...
+                  = A + AB + AB^2/2 + ...
+                  = A(I + B + B^2/2 + ...)
+                  = A exp(B)
+```
+The key result here is that if `B` is an antiderivative of `A` and `A` and `B` commute then
+```
+d/dt{ exp(B(t)) } = A(t) exp(B(t))
+```
+The condition that `A` and `B` commute is easily satisfied if `A` is symmetric but is in fact more general than that. If we can find a `B` satisfying this then the system `(3)` has solution
+```
+X = exp(B(t)) C
+```
+where `C` is a vector of constants.
+
+Let's use this to solve the example above:
+```julia
+In [73]: C1, C2 = symbols('C1, C2')                                                                                                            
+
+In [74]: C = Matrix([[C1], [C2]])                                                                                                              
+
+In [75]: gensol = B.exp() * C                                                                                                                  
+
+In [76]: gensol                                                                                                                                
+Out[76]: 
+⎡   ⎛  2      2 ⎞      ⎛  2      2 ⎞⎤
+⎢   ⎜ t     -t  ⎟      ⎜ t     -t  ⎟⎥
+⎢   ⎜ ──    ────⎟      ⎜ ──    ────⎟⎥
+⎢   ⎜ 2      2  ⎟      ⎜ 2      2  ⎟⎥
+⎢   ⎜ℯ     ℯ    ⎟      ⎜ℯ     ℯ    ⎟⎥
+⎢C₁⋅⎜─── + ─────⎟ + C₂⋅⎜─── - ─────⎟⎥
+⎢   ⎝ 2      2  ⎠      ⎝ 2      2  ⎠⎥
+⎢                                   ⎥
+⎢   ⎛  2      2 ⎞      ⎛  2      2 ⎞⎥
+⎢   ⎜ t     -t  ⎟      ⎜ t     -t  ⎟⎥
+⎢   ⎜ ──    ────⎟      ⎜ ──    ────⎟⎥
+⎢   ⎜ 2      2  ⎟      ⎜ 2      2  ⎟⎥
+⎢   ⎜ℯ     ℯ    ⎟      ⎜ℯ     ℯ    ⎟⎥
+⎢C₁⋅⎜─── - ─────⎟ + C₂⋅⎜─── + ─────⎟⎥
+⎣   ⎝ 2      2  ⎠      ⎝ 2      2  ⎠⎦
+
+In [77]: gensol = simplify(gensol.rewrite(sin))                                                                                                
+
+In [78]: gensol                                                                                                                                
+Out[78]: 
+⎡       ⎛ 2⎞          ⎛ 2⎞⎤
+⎢       ⎜t ⎟          ⎜t ⎟⎥
+⎢C₁⋅cosh⎜──⎟ + C₂⋅sinh⎜──⎟⎥
+⎢       ⎝2 ⎠          ⎝2 ⎠⎥
+⎢                         ⎥
+⎢       ⎛ 2⎞          ⎛ 2⎞⎥
+⎢       ⎜t ⎟          ⎜t ⎟⎥
+⎢C₁⋅sinh⎜──⎟ + C₂⋅cosh⎜──⎟⎥
+⎣       ⎝2 ⎠          ⎝2 ⎠⎦
+
+In [79]: sol = [Eq(x(t), gensol[0]), Eq(y(t), gensol[1])]                                                                                      
+
+In [80]: sol                                                                                                                                   
+Out[80]: 
+⎡              ⎛ 2⎞          ⎛ 2⎞                ⎛ 2⎞          ⎛ 2⎞⎤
+⎢              ⎜t ⎟          ⎜t ⎟                ⎜t ⎟          ⎜t ⎟⎥
+⎢x(t) = C₁⋅cosh⎜──⎟ + C₂⋅sinh⎜──⎟, y(t) = C₁⋅sinh⎜──⎟ + C₂⋅cosh⎜──⎟⎥
+⎣              ⎝2 ⎠          ⎝2 ⎠                ⎝2 ⎠          ⎝2 ⎠⎦
+```
+We can verify this solution:
+```
+In [89]: xs, ys = gensol                                                                                                                       
+
+In [90]: eqs[0].subs({x(t): xs, y(t): ys}).doit().expand()                                                                                     
+Out[90]: True
+
+In [91]: eqs[1].subs({x(t): xs, y(t): ys}).doit().expand()                                                                                     
+Out[91]: True
+```
+For some reason though `checksysodesol` fails here:
+```
+In [81]: checksysodesol(eqs, [xs, ys])                                                                                                         
+Out[81]: 
+(False,
+ [-C1*t*exp(t) + C1*exp(t) + C2*t*exp(-t/2)*cos(sqrt(3)*t/2 + pi/3) - C2*exp(-t/2)*cos(sqrt(3)*t/2 + pi/3) + C3*t*exp(-t/2)*sin(sqrt(3)*t/2 + pi/3) - C3*exp(-t/2)*sin(sqrt(3)*t/2 + pi/3),
+  -C1*t*exp(t) + C1*exp(t) + C2*t*exp(-t/2)*sin(sqrt(3)*t/2 + pi/6) + C2*exp(-t/2)*cos(sqrt(3)*t/2) - C3*t*exp(-t/2)*cos(sqrt(3)*t/2 + pi/6) + C3*exp(-t/2)*sin(sqrt(3)*t/2)])
+```
+(That's probably a bug in `checksysodesol`).
+
+The above provides a method for solving equations of the form of `(3)` where `A` is symmetric or more generally commutes with some antiderivative. This provides a method that can work for any number of equations. Since higher-order systems can be recast as 1st order the method can also work for those as well.
+
+There are a number of special case solvers that can be generalised using this method (I haven't fully checked all of these but I think they can):
+
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-3
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-4
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-5
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-5
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-6
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-7
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-8
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-9
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-10
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-3-equations-order-1-type-4
+
+If an `n`-equation solver that handles this case was implemented then these special case solvers could be removed. 
+
+Summary so far
+--------------
+
+In combination with the above this would mean that there are 3 n-equation solvers for these 3 types of system:
+```
+X' = A X
+X' = A X + f(t)
+X' = A(t) X    (where A commutes with antiderivative)
+```
+These would encompass 20 out of the 23 solvers for linear systems of ODEs in 3 n-equation solvers. This would significantly simplify the code as well as greatly expanding the capability of dsolve for systems.
+
+The 3 remaining linear solvers that are not included are:
+
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-7
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-6
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-11
+
+Non-constant coefficient non homogeneous
+----------------------------------------
+
+The natural next step is to consider
+```
+X' = A(t) X + f(t)
+```
+which is indeed possible using the same techniques as above for the constant coefficient case. Given an antiderivative B (`B' = A`) we have:
+```
+X' - A(t) X = f(t)
+exp(-B(t)) X' - A(t) exp(-B(t)) X = exp(-B(t)) f(t)
+d/dt{ exp(-B(t)) X } = exp(-B(t)) f(t)
+exp(-B(t)) X = int_x { exp(-B(t)) f(t) } + C
+X = exp(B(t)) int_x { exp(-B(t)) f(t) } + exp(B(t)) C
+```
+where `C` is a vector of constants.
+
+Currently sympy can not solve any non-homogeneous systems with non-constant coefficients so this is a new n-equations solver for capability that sympy does not have at all right now.
+
 Other classes of systems - todo...
 ----------------------------------
 
 I intend to write about the following:
 
-- Non-constant coefficient systems where `A(t)` commutes with its antiderivative
 - Rearranging to solve for the derivatives
 - Separating uncoupled equations (strongly connected components)
 - Separating feed-forward relationships in the system (weakly connected components)
