@@ -1,7 +1,7 @@
 Context
 -------
 
-This is written by Oscar Benjamin in Feb 2020 and represents my opinion of the state of SymPy at that time with a view to improvements that could be made in a 2020 GSOC project.
+This is written by Oscar Benjamin in Feb 2020 and represents my opinion of the state of SymPy at that time with a view to improvements that should be made. These would be suitable for a 2020 GSOC project but are also useful as a roadmap for the ode module in any case.
 
 Background
 ----------
@@ -153,7 +153,7 @@ Out[61]:
 ⎣dt                      dt             ⎦
 ```
 Here the associated defective matrix is
-```
+```julia
 In [62]: M = Matrix([[1, 1], [0, 1]])                                                                                                          
 
 In [63]: M                                                                                                                                     
@@ -358,7 +358,7 @@ Out[148]:
 ```
 There are ways to take care of this and produce real-valued results when desired e.g. https://en.wikipedia.org/wiki/Jordan_normal_form#Real_matrices which is implemented in https://github.com/sympy/sympy/pull/15449
 
-So the idea here is that we want to find the general solution of `X' = A X` and we know that is given by `X = exp(A t) C` where `C` is a vector arbitrary constants. In order to compute `exp(A t)` we compute it as `P * (J*t).exp() * P.inv()` where `P, J` is the Jordan decomposition of `A`. That means our solution is
+So the idea here is that we want to find the general solution of `X' = A X` and we know that is given by `X = exp(A t) C` where `C` is a vector of arbitrary constants. In order to compute `exp(A t)` we compute it as `P * (J*t).exp() * P.inv()` where `P, J` is the Jordan decomposition of `A`. That means our solution is
 ```
 X = P * (J*t).exp() * P.inv() * C
 ```
@@ -367,4 +367,49 @@ Remembering that `C` is just a vector of arbitrary constants we can define a new
 X = P * (J*t).exp() * D
 ```
 This amounts to a redefinition of the arbitrary constants but is still equally correct as a solution of the system. The advantage though is that we no longer need to compute the inverse of `P` which takes time and also can introduce significant algebraic complexity into the solution.
+
+Let's try this out for a particular system of ODEs. We take
+```julia
+In [156]: eqs = [Eq(x(t).diff(t), x(t) + y(t)), Eq(y(t).diff(t), y(t))]                                                                        
+
+In [157]: eqs                                                                                                                                  
+Out[157]: 
+⎡d                       d              ⎤
+⎢──(x(t)) = x(t) + y(t), ──(y(t)) = y(t)⎥
+⎣dt                      dt             ⎦
+
+In [158]: M = Matrix([[1, 1], [0, 1]])                                                                                                         
+
+In [159]: M                                                                                                                                    
+Out[159]: 
+⎡1  1⎤
+⎢    ⎥
+⎣0  1⎦
+
+In [160]: P, J = M.jordan_form()                                                                                                               
+
+In [161]: C = Matrix([[C1], [C2]])                                                                                                             
+
+In [162]: P * (J*t).exp() * P.inv() * C                                                                                                        
+Out[162]: 
+⎡    t         t⎤
+⎢C₁⋅ℯ  + C₂⋅t⋅ℯ ⎥
+⎢               ⎥
+⎢         t     ⎥
+⎣     C₂⋅ℯ      ⎦
+
+In [163]: P * (J*t).exp() * C                                                                                                                  
+Out[163]: 
+⎡    t         t⎤
+⎢C₁⋅ℯ  + C₂⋅t⋅ℯ ⎥
+⎢               ⎥
+⎢         t     ⎥
+⎣     C₂⋅ℯ      ⎦
+
+In [164]: dsolve(eqs)                                                                                                                          
+Out[164]: 
+⎡                    t             t⎤
+⎣x(t) = (C₁ + C₂⋅t)⋅ℯ , y(t) = C₂⋅ℯ ⎦
+```
+In this example using `P.inv()` or not makes no difference as it is the identity matrix but where there are symbolic coefficients it can make a significant difference.
 
