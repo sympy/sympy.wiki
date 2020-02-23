@@ -59,6 +59,8 @@ https://en.wikipedia.org/wiki/Jordan_normal_form
 
 https://en.wikipedia.org/wiki/Generalized_eigenvector
 
+https://en.wikipedia.org/wiki/Integrating_factor
+
 
 Constant coefficients - eigenvectors and eigenvalues
 ----------------------------------------------------
@@ -465,12 +467,126 @@ I suggest the following:
 3) Add the matching code for this right at the start of `classify_sysode` so that it takes priority over all other solvers.
 4) At this point the special case solvers mentioned above will no longer be needed and could be deleted.
 
+Constant coefficient non-homogeneous
+------------------------------------
+
+The above deals with ODE systems of the form
+```
+X' = A X
+```
+where `A` is a matrix of constant coefficients. Such systems are called homogeneous. The corresponding class of non-homogeneous systems is written as
+```
+X' = A X + f(t)
+```
+where the rhs is a vector that depends only on the independent variable `t`. For this we can use a generalisation of the method of integrating factor for single linear 1st order ODEs first rearrange
+```
+X' - A X = f(t)
+```
+Now we multiply through by `exp(-A t)` to get
+```
+exp(-A t) X' - A exp(-A t) X = exp(-A t) * f(t)
+```
+(Note that `A` commutes with `exp(-A t)`.) We can now see that the lhs can be written as a derivative of a product
+```
+d/dt{ exp(-A t) X } = exp(-A t) X' - A exp(-A t) X
+```
+so the ODE becomes
+```
+d/dt{ exp(-A t) X } = exp(- A t) f(t)
+```
+Now the rhs depends only on `t` so we can integrate both sides
+```
+exp(-A t) X = int_x { exp(- A t) f(t) } + C
+```
+where `C` is a vector of constants. Finally we multiply through by `exp(A t)` to find
+```
+X = exp(A t) int_x { exp(- A t) f(t) } + exp(A t) C
+```
+We can see that this is consistent with the homogeneous case since there `f(t)` is zero and we would just have `X = exp(A t) C` as before.
+
+Let's work through an example. Here is a system that `dsolve` can not currently solve:
+```julia
+In [286]: eqs = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t), x(t) + t)]                                                                           
+
+In [287]: eqs                                                                                                                                  
+Out[287]: 
+⎡d                d                  ⎤
+⎢──(x(t)) = y(t), ──(y(t)) = t + x(t)⎥
+⎣dt               dt                 ⎦
+
+In [288]: dsolve(eqs)                                                                                                                          
+---------------------------------------------------------------------------
+NotImplementedError 
+```
+We can construct the matrix and build the general solution:
+```julia
+In [297]: A = Matrix([[0, 1], [1, 0]])                                                                                                         
+
+In [298]: f = Matrix([[0], [t]])                                                                                                               
+
+In [299]: X = Matrix([[x(t)], [y(t)]])                                                                                                         
+
+In [300]: Eq(Derivative(X, t), MatAdd(MatMul(A, X, evaluate=False), f, evaluate=False), evaluate=False)                                        
+Out[300]: 
+d ⎛⎡x(t)⎤⎞   ⎡0  1⎤ ⎡x(t)⎤   ⎡0⎤
+──⎜⎢    ⎥⎟ = ⎢    ⎥⋅⎢    ⎥ + ⎢ ⎥
+dt⎝⎣y(t)⎦⎠   ⎣1  0⎦ ⎣y(t)⎦   ⎣t⎦
+```
+Introducing the constants we can build the general solution and verify that it is a solution
+```julia
+In [22]: C1, C2 = symbols('C1, C2')                                                                                                            
+
+In [23]: C = Matrix([[C1], [C2]])                                                                                                              
+
+In [24]: gensol = (A*t).exp() * (integrate((-A*t).exp() * f) + C)                                                                              
+
+In [25]: gensol                                                                                                                                
+Out[25]: 
+⎡⎛ t    -t⎞ ⎛                 -t              t⎞   ⎛ t    -t⎞ ⎛                t               -t⎞⎤
+⎢⎜ℯ    ℯ  ⎟ ⎜     (-2⋅t - 2)⋅ℯ     (2⋅t - 2)⋅ℯ ⎟   ⎜ℯ    ℯ  ⎟ ⎜     (2 - 2⋅t)⋅ℯ    (-2⋅t - 2)⋅ℯ  ⎟⎥
+⎢⎜── - ───⎟⋅⎜C₂ + ────────────── + ────────────⎟ + ⎜── + ───⎟⋅⎜C₁ + ──────────── + ──────────────⎟⎥
+⎢⎝2     2 ⎠ ⎝           4               4      ⎠   ⎝2     2 ⎠ ⎝          4               4       ⎠⎥
+⎢                                                                                                 ⎥
+⎢⎛ t    -t⎞ ⎛                t               -t⎞   ⎛ t    -t⎞ ⎛                 -t              t⎞⎥
+⎢⎜ℯ    ℯ  ⎟ ⎜     (2 - 2⋅t)⋅ℯ    (-2⋅t - 2)⋅ℯ  ⎟   ⎜ℯ    ℯ  ⎟ ⎜     (-2⋅t - 2)⋅ℯ     (2⋅t - 2)⋅ℯ ⎟⎥
+⎢⎜── - ───⎟⋅⎜C₁ + ──────────── + ──────────────⎟ + ⎜── + ───⎟⋅⎜C₂ + ────────────── + ────────────⎟⎥
+⎣⎝2     2 ⎠ ⎝          4               4       ⎠   ⎝2     2 ⎠ ⎝           4               4      ⎠⎦
+
+In [26]: gensol = simplify(gensol.rewrite(sin))                                                                                                
+
+In [27]: gensol                                                                                                                                
+Out[27]: 
+⎡C₁⋅cosh(t) + C₂⋅sinh(t) - t⎤
+⎢                           ⎥
+⎣C₁⋅sinh(t) + C₂⋅cosh(t) - 1⎦
+
+In [28]: sol = [Eq(x(t), gensol[0]), Eq(y(t), gensol[1])]                                                                                      
+
+In [29]: sol                                                                                                                                   
+Out[29]: [x(t) = C₁⋅cosh(t) + C₂⋅sinh(t) - t, y(t) = C₁⋅sinh(t) + C₂⋅cosh(t) - 1]
+
+In [30]: from sympy.solvers.ode.subscheck import checksysodesol                                                                                
+
+In [31]: checksysodesol(eqs, sol)                                                                                                              
+Out[31]: (True, [0, 0])
+```
+
+This means that we can express the solution of any first-order constant coefficient non-homogeneous ODE system using integrals. It might not be possible to evaluate the resulting integrals but we can at least express the solution in terms of integrals. Combined with the above results for homogeneous ODEs this means we can solve all constant coefficient first order systems both homogeneous and non-homogeneous and for any number of equations.
+
+Current state - nonhomogeneous, first order
+-------------------------------------------
+
+Above we see a solver that can express the solution for any first-order system of non-homogeneous ODEs with constant coefficients. This is a substantial generalisation of the current capability for handling non-homogeneous systems which can only handle a system of 2 first order ODEs where the function `f(t)` is constant:
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-2
+
+That solver could be removed once a general `n`-equations solver using the matrix exponential is implemented.
+
+
 Other classes of systems - todo...
 ----------------------------------
 
 I intend to write about the following:
 
-- Constant coefficient non-homogeneous first order systems.
 - Non-constant coefficient systems where `A(t)` commutes with its antiderivative
 - Reducing higher and mixed order systems to 1st order.
 - Rearranging to solve for the derivatives
