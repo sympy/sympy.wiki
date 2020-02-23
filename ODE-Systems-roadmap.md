@@ -413,3 +413,27 @@ Out[164]:
 ```
 In this example using `P.inv()` or not makes no difference as it is the identity matrix but where there are symbolic coefficients it can make a significant difference.
 
+Constant coefficients - current status
+--------------------------------------
+
+The current situation is that SymPy's ODE systems code can solve a number of classes of constant coefficient ODEs using special case solvers e.g.:
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-1
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-3-equations-order-1-type-1
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-3-equations-order-1-type-2
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-3-equations-order-1-type-3
+https://docs.sympy.org/dev/modules/solvers/ode.html#linear-n-equations-order-1-type-1
+
+The most commonly used of these is the 2-equation solver which has problems with equations involving symbols e.g.
+```
+eqs = [Eq(x(t).diff(t), z*x(t)), Eq(y(t).diff(t), y(t))] 
+```
+(`dsolve(eqs)` produces a complicated `Piecewise` result.)
+
+The n-eq solver in this class is the only n-equations solver that dsolve has and is broken for defective systems:
+https://github.com/sympy/sympy/issues/14312
+
+There are two stalled PRs attempting to fix this:
+https://github.com/sympy/sympy/pull/15449
+https://github.com/sympy/sympy/pull/14445
+
+If a single n-equations solver was made to work for this then the other solvers could all be removed and sympy would have its first *actually working* n-equations solver for ODE systems.
