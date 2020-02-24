@@ -1253,6 +1253,8 @@ Another idea for codegen is to add more support for directly working with matric
 We have support for a number of backends and basic code gen classes in place.
 There is work on updating the system ongoing. Please ask on the mailing list.
 
+You can check out the work done by Ankit Pandey to extend codegen to support matrix operations at [Extending Codegen GSoC 2019](https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Ankit-Pandey:-Extending-Codegen)
+
 **Involved Software**
 
 Fortran, C, C++, Julia, Rust, Python, LLVM, Javascript, Octave, Matlab, etc.
@@ -1267,13 +1269,13 @@ Intermediate to Advanced
 
 **Idea**
 
-Currently SymPy has the ability to generate Python, C, and Fortran code from
+SymPy has the ability to generate Python, C, and Fortran code from
 SymPy expressions.
 
-It would be very interesting to go the other way. Can we parse Python, C, and
-Fortran code and produce SymPy expressions? This would allow SymPy to easily
-read in, alter, and write out computational code. This project would enable
-many other projects in the future. Ideally this project would create a general
+It would be very interesting to go the other way, to be able to parse Python, 
+C, and Fortran code and produce SymPy expressions. This would allow SymPy to 
+easily read in, alter, and write out computational code. This project would enable
+many other projects in the future. Ideally, this project would create a general
 framework for parsers and then use this system to implement parsers for a few
 of the languages listed above. See the other parsing ideas on this page, as
 well as [[Parsing]].
@@ -1281,16 +1283,22 @@ well as [[Parsing]].
 **Status**
 
 SymPy currently has a parsing module that supports parsing LaTeX and
-[autolev](GSoC-2018:-Autolev-Parser-(using-ANTLRv4):-Final-Report) which use
-ANTLR, as well as a Python parser with special extensions to support things
-like implicit multiplication (`2a` -> `2*a`) and implicit function application
-(`sin x` -> `sin(x)`), which uses the Python `tokenize` module.  These
-existing parsers could be improved, or new parsers could be added for other
-languages.
+[autolev](GSoC-2018:-Autolev-Parser-(using-ANTLRv4):-Final-Report) using 
+ANTLR, C, and Fortran. The parsing module also supports a Python parser, 
+with special extensions to support things like implicit multiplication (`2a` -> `2*a`) 
+and implicit function application (`sin x` -> `sin(x)`), which uses the Python `tokenize` module.  
+
+You can check out the work done on the C and Fortran parsers at [Creating a C and Fortran Parser GSoC 2019](https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Nikhil-Maan:-Creating-a-C-and-Fortran-parser-for-SymPy)
+
+The existing parsers could be improved by adding support for more features of the programming languages, or new parsers could be added for other languages like Julia, Octave, MATLAB, etc. 
 
 **Involved Software**
 
+Fortran, C, C++, Julia, Rust, Python, LLVM, Octave, Matlab, etc.
+
 **Difficulty**
+
+Intermediate to Advanced
 
 **Prerequisite Knowledge**
 
