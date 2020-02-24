@@ -1163,8 +1163,175 @@ Using this approach there can be many cases of a linear system of ODEs coupled t
 
 There is one situation where we might not want to use this approach which is if the original system is constant coefficient homogeneous then it can be solved without integrals. Breaking into strongly connected components makes subsequent systems become non-homogeneous requiring the use of integrals to find a solution. Such a system (being constant coefficient) would necessarily have manageable integrals but it might still be preferable to keep it as a whole system rather than partition in this way. Leaving aside this caveat breaking into strongly connected components should always be the next step after breaking into connected components so this should probably be done before any attempt to match or solve the system of ODEs.
 
+Nonlinear solvers - eliminating the independent variable
+--------------------------------------------------------
 
-Other classes of systems - todo...
-----------------------------------
+There are 10 nonlinear solvers in `dsolve` for systems. The first 4 of these are:
 
-- Think about how to generalise the remaining nonlinear solvers.
+Each of these boils down to the same thing so I'll explain how to generalise that here.
+
+In general a system of two ODEs in two dependent variables looks like:
+```
+dx/dt = f(x, y, t)
+dy/dt = g(x, y, t)
+```
+If the RHSs do not explicitly depend on `t` then we have an autonomous system which looks like
+```
+dx/dt = f(x, y)
+dy/dt = g(x, y)
+```
+In any such autonomous system of two ODEs we can divide one ODE by the other to obtain a single ODE in which one or other of the original dependent variables becomes the independent variable. This gives two possibilities:
+```
+dx/dy = f(x, y)/g(x, y) := h(x, y)
+```
+or
+```
+dy/dx = g(x, y)/f(x, y) := p(x, y)
+```
+Either way that gives a single ODE that can be solved on its own. The solution gives x in terms of y or vice-versa and we can use that to eliminate x or y from the original ODEs to obtain a single ODE for x over t or for y over t. That means that the whole autonomous system of 2 coupled ODEs can be solved by solving 2 separate single ODEs one after the other.
+
+More generally we don't need the ODEs to be autonomous provided the dependence on `t` cancels out during division e.g.:
+```
+dx/dt = f(x, y)*h(t)
+dy/dt = g(x, y)*h(t)
+```
+
+The examples from the tests are:
+```
+    eq1 = (Eq(diff(x(t),t),x(t)*y(t)**3), Eq(diff(y(t),t),y(t)**5))
+    eq2 = (Eq(diff(x(t),t), exp(3*x(t))*y(t)**3),Eq(diff(y(t),t), y(t)**5))
+    eq3 = (Eq(diff(x(t),t), y(t)*x(t)), Eq(diff(y(t),t), x(t)**3))
+    eq4 = (Eq(diff(x(t),t),x(t)*y(t)*sin(t)**2), Eq(diff(y(t),t),y(t)**2*sin(t)**2))
+    eq6 = (Eq(diff(x(t),t),x(t)**2*y(t)**3), Eq(diff(y(t),t),y(t)**5))
+```
+Note firstly that eq1, eq2, and eq6 can all be solved in stages (see strongly connected components above). Secondly the solutions currently given by `dsolve` for eq3 and eq4 fail the checksysodesol test and do not appear to be correct.
+
+Let's take a simple example that works to demonstrate the method:
+```julia
+In [132]: x, y = symbols('x, y', cls=Function)                                                                                                 
+
+In [133]: z, t = symbols('z, t')                                                                                                               
+
+In [134]: eqs = (Eq(diff(x(t),t), y(t)*x(t)), Eq(diff(y(t),t), x(t)*y(t)))                                                                     
+
+In [135]: eqs                                                                                                                                  
+Out[135]: 
+⎛d                     d                   ⎞
+⎜──(x(t)) = x(t)⋅y(t), ──(y(t)) = x(t)⋅y(t)⎟
+⎝dt                    dt                  ⎠
+
+In [136]: neweq_yz = Eq(y(z).diff(z), (eqs[1].rhs/eqs[0].rhs).subs(y(t), y(z)).subs(x(t), z))                                                  
+
+In [138]: neweq_yz                                                                                                                             
+Out[138]: 
+d           
+──(y(z)) = 1
+dz          
+
+In [139]: yz = dsolve(neweq_yz, y(z))                                                                                                          
+
+In [140]: yz                                                                                                                                   
+Out[140]: y(z) = C₁ + z
+
+In [141]: yt = yz.subs(y(z), y(t)).subs(z, x(t))                                                                                               
+
+In [142]: yt                                                                                                                                   
+Out[142]: y(t) = C₁ + x(t)
+
+In [143]: neweq_x = eqs[0].subs(yt.lhs, yt.rhs)                                                                                                
+
+In [144]: neweq_x                                                                                                                              
+Out[144]: 
+d                          
+──(x(t)) = (C₁ + x(t))⋅x(t)
+dt                         
+
+In [145]: solx = dsolve(neweq_x, x(t))                                                                                                         
+
+In [146]: solx                                                                                                                                 
+Out[146]: 
+           C₁⋅(C₂ + t) 
+       C₁⋅ℯ            
+x(t) = ────────────────
+            C₁⋅(C₂ + t)
+       1 - ℯ           
+
+In [147]: soly = yt.subs(solx.lhs, solx.rhs)                                                                                                   
+
+In [148]: soly                                                                                                                                 
+Out[148]: 
+                C₁⋅(C₂ + t) 
+            C₁⋅ℯ            
+y(t) = C₁ + ────────────────
+                 C₁⋅(C₂ + t)
+            1 - ℯ  
+```
+Now checksysodesol hits a bug trying to evaluate this:
+```julia
+In [149]: checkodesol(eqs, [solx, soly])                                                                                                       
+---------------------------------------------------------------------------
+AttributeError                            Traceback (most recent call last)
+<ipython-input-149-81af13207458> in <module>
+----> 1 checkodesol(eqs, [solx, soly])
+
+~/current/sympy/sympy/sympy/solvers/ode/subscheck.py in checkodesol(ode, sol, func, order, solve_for_func)
+    107     if func is None:
+    108         try:
+--> 109             _, func = _preprocess(ode.lhs)
+    110         except ValueError:
+    111             funcs = [s.atoms(AppliedUndef) for s in (
+
+AttributeError: 'BooleanFalse' object has no attribute 'lhs'
+```
+We can however verify the solution manually:
+```julia
+In [150]: eqs[0].subs(solx.lhs, solx.rhs).subs(soly.lhs, soly.rhs).doit().simplify()                                                           
+Out[150]: True
+
+In [151]: eqs[1].subs(solx.lhs, solx.rhs).subs(soly.lhs, soly.rhs).doit().simplify()                                                           
+Out[151]: True
+```
+Currently `dsolve` hits a bug for this example (in the type3 solver):
+```julia
+In [3]: dsolve(eqs)                                                                                                                            
+---------------------------------------------------------------------------
+TypeError: 'Equality' object is not iterable
+ ```
+
+These 4 nonlinear 2 equation solvers could all be replaced by a single more general solver along the lines above. This method can also be generalised to 3 or more ODEs. The way it works is if we have
+```
+dx/dt = f(x, y, z) p(t)
+dy/dt = g(x, y, z) p(t)
+dz/dt = h(x, y, z) p(t)
+```
+Then we can eliminate t from any pair e.g.
+```
+dx/dy = f/g
+```
+This is only useful though if we end up with a rhs that depends only on `x` and `y` so that we can solve a single ODE for x and y. Otherwise we can in general at least reduce the system of 3 ODEs to 2 ODEs e.g.:
+```
+dx/dy = f(x, y, z)/g(x, y, z)
+dz/dy = h(x, y, z)/g(x, y, z)
+```
+This system would then potentially be solvable. There are 3 ways to reduce this system since we can choose any of x, y, or z to become the independent variable.
+
+We could use this method to also handle some of the 3-eq nonlinear solvers. Altogether this amounts to replacing the following nonlinear solvers with a single method:
+
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-2-equations-order-1-type-1
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-2-equations-order-1-type-2
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-2-equations-order-1-type-3
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-2-equations-order-1-type-4
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-1
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-2
+
+These 3 methods work along similar lines but require first identifying an invariant:
+
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-3
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-4
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-5
+
+The only remaining nonlinear solver is this one:
+
+- https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-2-equations-order-1-type-5
+
+It is worth noting that many of these nonlinear solvers are untested and don't work. Most also represent relatively obscure classes of ODE system that are unlikely to come up in practical problems.
