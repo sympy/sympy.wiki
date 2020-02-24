@@ -78,6 +78,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  *  sympify no longer converts numpy arrays with size to scalars ([#18651](https://github.com/sympy/sympy/pull/18651) by [@mijo2](https://github.com/mijo2) and [@NeilGirdhar](https://github.com/NeilGirdhar))
+
   * `__getnewargs__()` added to  `Zero`,  `One`,  `NegativeOne`, `Half`. ([#18675](https://github.com/sympy/sympy/pull/18675) by [@mohitacecode](https://github.com/mohitacecode))
 
   * simplification of powers with numerical products in the base is improved ([#18650](https://github.com/sympy/sympy/pull/18650) by [@sachin-4099](https://github.com/sachin-4099))
