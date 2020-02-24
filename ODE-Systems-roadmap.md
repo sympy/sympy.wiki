@@ -820,6 +820,33 @@ https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-t
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-1-type-6
 https://docs.sympy.org/dev/modules/solvers/ode.html#linear-2-equations-order-2-type-11
 
+Remaining linear solvers
+------------------------
+
+The `_linear_2eq_order1_type7` solver does not make any sense to me. I don't understand what the docstring means as an explanation for the method. The only test for it returns an answer in terms of so called "particular solutions":
+```
+In [1]: x, y = symbols('x, y', cls=Function)                                                                                                   
+
+In [2]: eq10 = (Eq(diff(x(t),t), 5*t*x(t) + t**2*y(t)), Eq(diff(y(t),t), (1-t**2)*x(t) + (5*t+9*t**2)*y(t)))                                   
+
+In [3]: eq10                                                                                                                                   
+Out[3]: 
+⎛d           2                  d          ⎛     2⎞        ⎛   2      ⎞     ⎞
+⎜──(x(t)) = t ⋅y(t) + 5⋅t⋅x(t), ──(y(t)) = ⎝1 - t ⎠⋅x(t) + ⎝9⋅t  + 5⋅t⎠⋅y(t)⎟
+⎝dt                             dt                                          ⎠
+
+In [5]: repr(dsolve(eq10))                                                                                                                     
+Out[5]: '[Eq(x(t), C1*x0(t) + C2*x0(t)*Integral(t**2*exp(Integral(5*t, t))*exp(Integral(9*t**2 + 5*t, t))/x0(t)**2, t)), Eq(y(t), C1*y0(t) + C2*(y0(t)*Integral(t**2*exp(Integral(5*t, t))*exp(Integral(9*t**2 + 5*t, t))/x0(t)**2, t) + exp(Integral(5*t, t))*exp(Integral(9*t**2 + 5*t, t))/x0(t)))]'
+```
+so the method does not appear to solve any systems properly. Unless this can be found to solve anything I suggest to remove this method.
+
+The `_linear_2eq_order1_type6` method is only tested by `XFAIL` tests showing that it returns incorrect results. The method can probably be generalised. Essentially it amounts to this: Given a linear non-constant coefficient homogeneous system for `x` and `y` try to find a linear combination `z=ax+by` so that we get an equation `z'=f(z)` that eliminates both `x` and `y` on the rhs and can be solved as a single ODE. The solution for `z` gives a linear relationship between `x` and `y` that can be used to eliminate one or the other from the original ODEs to obtain either `x' = g(x)` or `y' = h(y)` which can then be solved as a single ODE. A generalised solver along these lines could be useful but the current solver is not generalised and does not work. I suggest to remove this method.
+
+The `_linear_2eq_order2_type11` method is untested. If it worked then it would do so by reducing a particular kind of 2nd order to system to a 1st order system in the form used by `_linear_2eq_order1_type7`. This method seems obscure and I am not convinced that it works. I suggest to remove this method.
+
+If we remove these 3 questionable methods then it seems that all of the currently working linear solvers are special cases of the three general case solvers mentioned above.
+
+
 Non-constant coefficient non homogeneous
 ----------------------------------------
 
@@ -1129,4 +1156,4 @@ There is one situation where we might not want to use this approach which is if 
 Other classes of systems - todo...
 ----------------------------------
 
-- Think about how to generalise the remaining linear and nonlinear solvers.
+- Think about how to generalise the remaining nonlinear solvers.
