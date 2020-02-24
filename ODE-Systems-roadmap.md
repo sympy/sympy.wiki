@@ -884,6 +884,51 @@ Out[50]: (True, [0, 0])
 
 Currently sympy can not solve any non-homogeneous systems with non-constant coefficients so this is a new n-equations solver for capability that sympy does not have at all right now.
 
+Rearranging systems not in canonical form
+-----------------------------------------
+
+The current `dsolve` for systems code makes no attempt to rearrange the ODEs to see if they can be put in a form that it will recognise. All solvers match ODEs in the form `x' = ..., y' = ...` so even this will confuse `dsolve`:
+```
+In [52]: eqs = [Eq(x(t).diff(t) + y(t).diff(t), x(t)), Eq(x(t).diff(t) - y(t).diff(t), y(t))]                                                  
+
+In [53]: eqs                                                                                                                                   
+Out[53]: 
+⎡d          d                d          d              ⎤
+⎢──(x(t)) + ──(y(t)) = x(t), ──(x(t)) - ──(y(t)) = y(t)⎥
+⎣dt         dt               dt         dt             ⎦
+
+In [54]: dsolve(eqs)                                                                                                                           
+---------------------------------------------------------------------------
+AttributeError 
+```
+It is trivial though to add and subtract these equations to get two equations that in standard form. I think that `dsolve` should at minimum attempt linear rearrangements to get the system into canonical form. The first step in `dsolve` should be to solve algebraically for the derivatives:
+```julia
+In [55]: solve(eqs, [x(t).diff(t), y(t).diff(t)])                                                                                              
+Out[55]: 
+⎧d         x(t)   y(t)  d         x(t)   y(t)⎫
+⎨──(x(t)): ──── + ────, ──(y(t)): ──── - ────⎬
+⎩dt         2      2    dt         2      2  ⎭
+
+In [56]: dsol = solve(eqs, [x(t).diff(t), y(t).diff(t)])                                                                                       
+
+In [57]: eqs2 = [Eq(x(t).diff(t), dsol[x(t).diff(t)]), Eq(y(t).diff(t), dsol[y(t).diff(t)])]                                                   
+
+In [58]: eqs2                                                                                                                                  
+Out[58]: 
+⎡d          x(t)   y(t)  d          x(t)   y(t)⎤
+⎢──(x(t)) = ──── + ────, ──(y(t)) = ──── - ────⎥
+⎣dt          2      2    dt          2      2  ⎦
+
+In [59]: dsolve(eqs2)                                                                                                                          
+Out[59]: 
+⎡           √2⋅t       -√2⋅t                                                     ⎤
+⎢           ────       ──────                        √2⋅t                  -√2⋅t ⎥
+⎢            2           2                           ────                  ──────⎥
+⎢       C₁⋅ℯ       C₂⋅ℯ                  ⎛  1   √2⎞   2        ⎛  √2   1⎞    2   ⎥
+⎢x(t) = ──────── + ──────────, y(t) = C₁⋅⎜- ─ + ──⎟⋅ℯ     + C₂⋅⎜- ── - ─⎟⋅ℯ      ⎥
+⎣          2           2                 ⎝  2   2 ⎠            ⎝  2    2⎠        ⎦
+```
+
 
 Other classes of systems - todo...
 ----------------------------------
