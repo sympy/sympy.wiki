@@ -1265,31 +1265,9 @@ Out[148]:
 y(t) = C₁ + ────────────────
                  C₁⋅(C₂ + t)
             1 - ℯ  
-```
-Now checksysodesol hits a bug trying to evaluate this:
-```julia
-In [149]: checkodesol(eqs, [solx, soly])                                                                                                       
----------------------------------------------------------------------------
-AttributeError                            Traceback (most recent call last)
-<ipython-input-149-81af13207458> in <module>
-----> 1 checkodesol(eqs, [solx, soly])
 
-~/current/sympy/sympy/sympy/solvers/ode/subscheck.py in checkodesol(ode, sol, func, order, solve_for_func)
-    107     if func is None:
-    108         try:
---> 109             _, func = _preprocess(ode.lhs)
-    110         except ValueError:
-    111             funcs = [s.atoms(AppliedUndef) for s in (
-
-AttributeError: 'BooleanFalse' object has no attribute 'lhs'
-```
-We can however verify the solution manually:
-```julia
-In [150]: eqs[0].subs(solx.lhs, solx.rhs).subs(soly.lhs, soly.rhs).doit().simplify()                                                           
-Out[150]: True
-
-In [151]: eqs[1].subs(solx.lhs, solx.rhs).subs(soly.lhs, soly.rhs).doit().simplify()                                                           
-Out[151]: True
+In [24]: checksysodesol(eqs, [solx, soly])                                                                                                     
+Out[24]: (True, [0, 0])
 ```
 Currently `dsolve` hits a bug for this example (in the type3 solver):
 ```julia
@@ -1333,5 +1311,11 @@ These 3 methods work along similar lines but require first identifying an invari
 The only remaining nonlinear solver is this one:
 
 - https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-2-equations-order-1-type-5
+
+That has a single test:
+```
+eq5 = (Eq(x(t),t*diff(x(t),t)+diff(x(t),t)*diff(y(t),t)), Eq(y(t),t*diff(y(t),t)+diff(y(t),t)**2))
+```
+which could in principle be solved in stages (strongly connected components).
 
 It is worth noting that many of these nonlinear solvers are untested and don't work. Most also represent relatively obscure classes of ODE system that are unlikely to come up in practical problems.
