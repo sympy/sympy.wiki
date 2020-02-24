@@ -385,6 +385,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  * `fu` routine `TR11` has a helper that allows double angle reduction in fractions ([#18635](https://github.com/sympy/sympy/pull/18635) by [@smichr](https://github.com/smichr) and [@V1krant](https://github.com/V1krant))
+
   *  Fixing bug in cancel function ([#18107](https://github.com/sympy/sympy/pull/18107) by [@namannimmo10](https://github.com/namannimmo10))
 
   *  Fixed IndexError using cse with RootOf ([#18273](https://github.com/sympy/sympy/pull/18273) by [@sachin-4099](https://github.com/sachin-4099))
