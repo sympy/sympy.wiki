@@ -61,6 +61,10 @@ https://en.wikipedia.org/wiki/Generalized_eigenvector
 
 https://en.wikipedia.org/wiki/Integrating_factor
 
+https://en.wikipedia.org/wiki/Connectivity_(graph_theory)
+
+https://en.wikipedia.org/wiki/Strongly_connected_component
+
 
 Constant coefficients - eigenvectors and eigenvalues
 ----------------------------------------------------
@@ -888,7 +892,7 @@ Rearranging systems not in canonical form
 -----------------------------------------
 
 The current `dsolve` for systems code makes no attempt to rearrange the ODEs to see if they can be put in a form that it will recognise. All solvers match ODEs in the form `x' = ..., y' = ...` so even this will confuse `dsolve`:
-```
+```julia
 In [52]: eqs = [Eq(x(t).diff(t) + y(t).diff(t), x(t)), Eq(x(t).diff(t) - y(t).diff(t), y(t))]                                                  
 
 In [53]: eqs                                                                                                                                   
@@ -928,6 +932,109 @@ Out[59]:
 ⎢x(t) = ──────── + ──────────, y(t) = C₁⋅⎜- ─ + ──⎟⋅ℯ     + C₂⋅⎜- ── - ─⎟⋅ℯ      ⎥
 ⎣          2           2                 ⎝  2   2 ⎠            ⎝  2    2⎠        ⎦
 ```
+
+Connected components: partitioning the system
+---------------------------------------------
+
+Some systems of ODEs can be partitioned into independent systems e.g.:
+```julia
+In [14]: x, y = symbols('x, y', cls=Function)                                                                                                  
+
+In [15]: t = Symbol('t')                                                                                                                       
+
+In [16]: eqs = [Eq(x(t).diff(t, 2), x(t)), Eq(y(t).diff(t), y(t)**2)]                                                                          
+
+In [17]: eqs                                                                                                                                   
+Out[17]: 
+⎡  2                               ⎤
+⎢ d                d           2   ⎥
+⎢───(x(t)) = x(t), ──(y(t)) = y (t)⎥
+⎢  2               dt              ⎥
+⎣dt                                ⎦
+
+In [18]: dsolve(eqs)                                                                                                                           
+---------------------------------------------------------------------------
+ValueError
+```
+This system is trivially solvable since we can solve it as two independent ODEs:
+```julia
+In [19]: sol1 = dsolve(eqs[0])                                                                                                                 
+
+In [20]: sol2 = dsolve(eqs[1])                                                                                                                 
+
+In [21]: sol1                                                                                                                                  
+Out[21]: 
+           -t       t
+x(t) = C₁⋅ℯ   + C₂⋅ℯ 
+
+In [22]: sol2                                                                                                                                  
+Out[22]: 
+        -1   
+y(t) = ──────
+       C₁ + t
+```
+Putting these together for the general solution of the system requires renumbering the constants. The solution from `dsolve` should be
+```julia
+In [23]: C1, C2, C3 = symbols('C1, C2, C3')                                                                                                    
+
+In [24]: sol = [sol1, sol2.subs(C1, C3)]                                                                                                       
+
+In [25]: sol                                                                                                                                   
+Out[25]: 
+⎡           -t       t          -1   ⎤
+⎢x(t) = C₁⋅ℯ   + C₂⋅ℯ , y(t) = ──────⎥
+⎣                              C₃ + t⎦
+
+In [26]: from sympy.solvers.ode.subscheck import checksysodesol                                                                                
+
+In [27]: checksysodesol(eqs, sol)                                                                                                              
+Out[27]: (True, [0, 0])
+```
+In this example it is easy to see that the equations can be separated since we have one ODE that only involves `x` and another that only involves `y`. More generally though we might have something like:
+```julia
+In [38]: x, y, z, w = symbols('x, y, z, w', cls=Function)                                                                                      
+
+In [39]: eqs = [Eq(x(t).diff(t), y(t)), Eq(y(t).diff(t), x(t)), Eq(z(t).diff(t), w(t)), Eq(w(t).diff(t), z(t))]                                
+
+In [40]: eqs                                                                                                                                   
+Out[40]: 
+⎡d                d                d                d              ⎤
+⎢──(x(t)) = y(t), ──(y(t)) = x(t), ──(z(t)) = w(t), ──(w(t)) = z(t)⎥
+⎣dt               dt               dt               dt             ⎦
+```
+In this example we can solve the first two ODEs for `x` and `y` separately from solving the other two for `z` and `w`. The question is how to spot that the system can be partitioned in this way.
+
+We define the idea of a directed graph between the dependent variables. We assume that the system is in canonical form `x' = f(x, y, ...), y' = g(x, y, ...), ...`. Now if variable `y` appears in the rhs of the equation for `x'` we say that there is an edge from `x` to `y`. In this way we can represent the system above as (using dot notation):
+```
+digraph G{
+    x -> y
+    y -> x
+    z -> w
+    w -> z
+}
+```
+Having done this we can partition the graph into its (weakly) connected components. There is already a function `connected_components` in sympy for partitioning the graph. We just need to write the code that constructs the graph in the right form:
+```python
+def ode_graph(eqs):
+    funcs = [eq.lhs.args[0] for eq in eqs]
+    rhss = [eq.rhs for eq in eqs]
+
+    edges = []
+    for func, rhs in zip(funcs, rhss):
+        for other in funcs:
+            if other != func and rhs.has(other):
+                edges.append((func, other))
+    return funcs, edges
+```
+With that we can easily partition the system into connected components:
+```julia
+In [56]: nodes, edges = ode_graph(eqs)                                                                                                         
+
+In [57]: connected_components((nodes, edges))                                                                                                  
+Out[57]: [[x(t), y(t)], [z(t), w(t)]]
+```
+Partitioning the system in this way is always beneficial. Even if the original system (like this example) is solvable as a whole system it is still much faster to solve the smaller systems having smaller matrices than to solve the whole system with its larger matrix. This should be the first thing that `dsolve` does with *any* ODE system before attempting *any* kind of solving or matching against known ODE patterns.
+
 
 
 Other classes of systems - todo...
