@@ -833,7 +833,57 @@ X = exp(B(t)) int_x { exp(-B(t)) f(t) } + exp(B(t)) C
 ```
 where `C` is a vector of constants.
 
+Let's follow through an example:
+```julia
+In [20]: x, y = symbols('x, y', cls=Function)                                                                                                  
+
+In [21]: t = Symbol('t')                                                                                                                       
+
+In [22]: eqs = [Eq(x(t).diff(t), t*y(t) + t), Eq(y(t).diff(t), t*x(t))]                                                                        
+
+In [23]: eqs                                                                                                                                   
+Out[23]: 
+⎡d                      d                ⎤
+⎢──(x(t)) = t⋅y(t) + t, ──(y(t)) = t⋅x(t)⎥
+⎣dt                     dt               ⎦
+
+In [24]: dsolve(eqs)                                                                                                                           
+---------------------------------------------------------------------------
+NotImplementedError
+```
+So `dsolve` can not currently solve this. However using the method above we can:
+```julia
+In [40]: A = Matrix([[0, t], [t, 0]])                                                                                                          
+
+In [41]: f = Matrix([[t], [0]])                                                                                                                
+
+In [42]: B = integrate(A, t)                                                                                                                   
+
+In [43]: C1, C2 = symbols('C1, C2')                                                                                                            
+
+In [44]: C = Matrix([[C1], [C2]])                                                                                                              
+
+In [45]: gensol = B.exp() * integrate((-B).exp() * f, t) + B.exp() * C                                                                         
+
+In [46]: gensol = simplify(gensol.rewrite(sin))                                                                                                
+
+In [47]: sol = [Eq(x(t), gensol[0]), Eq(y(t), gensol[1])]                                                                                      
+
+In [48]: sol                                                                                                                                   
+Out[48]: 
+⎡              ⎛ 2⎞          ⎛ 2⎞                ⎛ 2⎞          ⎛ 2⎞    ⎤
+⎢              ⎜t ⎟          ⎜t ⎟                ⎜t ⎟          ⎜t ⎟    ⎥
+⎢x(t) = C₁⋅cosh⎜──⎟ + C₂⋅sinh⎜──⎟, y(t) = C₁⋅sinh⎜──⎟ + C₂⋅cosh⎜──⎟ - 1⎥
+⎣              ⎝2 ⎠          ⎝2 ⎠                ⎝2 ⎠          ⎝2 ⎠    ⎦
+
+In [49]: from sympy.solvers.ode.subscheck import checksysodesol                                                                                
+
+In [50]: checksysodesol(eqs, sol)                                                                                                              
+Out[50]: (True, [0, 0])
+```
+
 Currently sympy can not solve any non-homogeneous systems with non-constant coefficients so this is a new n-equations solver for capability that sympy does not have at all right now.
+
 
 Other classes of systems - todo...
 ----------------------------------
