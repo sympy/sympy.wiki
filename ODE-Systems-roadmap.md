@@ -1035,13 +1035,98 @@ Out[57]: [[x(t), y(t)], [z(t), w(t)]]
 ```
 Partitioning the system in this way is always beneficial. Even if the original system (like this example) is solvable as a whole system it is still much faster to solve the smaller systems having smaller matrices than to solve the whole system with its larger matrix. This should be the first thing that `dsolve` does with *any* ODE system before attempting *any* kind of solving or matching against known ODE patterns.
 
+Strongly connected components: solving sequentially
+---------------------------------------------------
+
+Having split the system into connected components we know that we are working with equations where each variable appears in an ODE with each of the others. Further separation is still possible though. Consider this:
+```julia
+In [58]: eqs = [Eq(x(t).diff(t), x(t)**2), Eq(y(t).diff(t), x(t))]                                                                             
+
+In [59]: eqs                                                                                                                                   
+Out[59]: 
+⎡d           2     d              ⎤
+⎢──(x(t)) = x (t), ──(y(t)) = x(t)⎥
+⎣dt                dt             ⎦
+
+In [60]: dsolve(eqs)                                                                                                                           
+---------------------------------------------------------------------------
+TypeError
+```
+This system can be solved by first solving for `x` substituting that into the ODE for `y` and then solving for `y`. In this case `x` and `y` are in the same connected component:
+```julia
+In [61]: nodes, edges = ode_graph(eqs)                                                                                                         
+
+In [62]: connected_components((nodes, edges))                                                                                                  
+Out[62]: [[x(t), y(t)]]
+```
+This is because the ODE for `y` involves `x` so they are "connected". We can identify this sort of case by partitioning the connected components further into "strongly connected" components and sympy has a function for this as well:
+```julia
+In [63]: from sympy.utilities.iterables import strongly_connected_components                                                                   
+
+In [64]: strongly_connected_components((nodes, edges))                                                                                         
+Out[64]: [[x(t)], [y(t)]]
+```
+The `strongly_connected_components` function returns results in reverse topological order which represents the order in which we should attempt to solve the subsystems:
+```julia
+In [65]: solx = dsolve(eqs[0], x(t))                                                                                                           
+
+In [66]: solx                                                                                                                                  
+Out[66]: 
+        -1   
+x(t) = ──────
+       C₁ + t
+
+In [67]: eqy = eqs[1].subs(x(t), solx.rhs)                                                                                                     
+
+In [68]: eqy                                                                                                                                   
+Out[68]: 
+d           -1   
+──(y(t)) = ──────
+dt         C₁ + t
+
+In [69]: soly = dsolve(eqy)                                                                                                                    
+
+In [70]: soly                                                                                                                                  
+Out[70]: y(t) = C₂ - log(C₁ + t)
+
+In [71]: sol = [solx, soly]                                                                                                                    
+
+In [72]: checksysodesol(eqs, sol)                                                                                                              
+Out[72]: (True, [0, 0])
+
+In [73]: sol                                                                                                                                   
+Out[73]: 
+⎡        -1                            ⎤
+⎢x(t) = ──────, y(t) = C₂ - log(C₁ + t)⎥
+⎣       C₁ + t                         ⎦
+```
+We can use this in more complex examples:
+```julia
+In [74]: eqs = [Eq(x(t).diff(t), x(t)**2), Eq(y(t).diff(t), x(t)+z(t)), Eq(z(t).diff(t), y(t)), Eq(w(t).diff(t), z(t))]                        
+
+In [75]: eqs                                                                                                                                   
+Out[75]: 
+⎡d           2     d                       d                d              ⎤
+⎢──(x(t)) = x (t), ──(y(t)) = x(t) + z(t), ──(z(t)) = y(t), ──(w(t)) = z(t)⎥
+⎣dt                dt                      dt               dt             ⎦
+
+In [76]: nodes, edges = ode_graph(eqs)                                                                                                         
+
+In [77]: strongly_connected_components((nodes, edges))                                                                                         
+Out[77]: [[x(t)], [y(t), z(t)], [w(t)]]
+```
+This shows that we can solve this system by:
+
+1. solving the ODE for `x` and substituting that into the remaining equations
+2. solving the ODEs for `y` and `z` and substituting
+3. solving the ODE for `w`.
+
+Using this approach there can be many cases of a linear system of ODEs coupled to a nonlinear ODE that we can solve separately as a single ODE. Also a large linear system with a sparse matrix can often be solved efficiently in stages.
+
+There is one situation where we might not want to use this approach which is if the original system is constant coefficient homogeneous then it can be solved without integrals. Breaking into strongly connected components makes subsequent systems become non-homogeneous requiring the use of integrals to find a solution. Such a system (being constant coefficient) would necessarily have manageable integrals but it might still be preferable to keep it as a whole system rather than partition in this way. Leaving aside this caveat breaking into strongly connected components should always be the next step after breaking into connected components so this should probably be done before any attempt to match or solve the system of ODEs.
 
 
 Other classes of systems - todo...
 ----------------------------------
 
-I intend to write about the following:
-
-- Rearranging to solve for the derivatives
-- Separating uncoupled equations (strongly connected components)
-- Separating feed-forward relationships in the system (weakly connected components)
+- Think about how to generalise the remaining linear and nonlinear solvers.
