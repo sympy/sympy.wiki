@@ -1324,7 +1324,7 @@ We could use this method to also handle some of the 3-eq nonlinear solvers. Alto
 - https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-1
 - https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-2
 
-These 3 methods work along similar lines but require first identifying an invariant:
+These 3 methods work along similar lines but require first identifying an invariant (all 3 of these solvers are untested and broken):
 
 - https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-3
 - https://docs.sympy.org/dev/modules/solvers/ode.html#nonlinear-3-equations-order-1-type-4
