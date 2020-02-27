@@ -78,6 +78,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Pow.is_zero is fixed for some cases involving infinite (or possibly infinite) expressions. ([#18728](https://github.com/sympy/sympy/pull/18728) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Now finite and infinite are logical opposites in the old assumptions system so e.g. a Symbol declared with finite=False will have infinite=True. ([#18726](https://github.com/sympy/sympy/pull/18726) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   *  sympify no longer converts numpy arrays with size to scalars ([#18651](https://github.com/sympy/sympy/pull/18651) by [@mijo2](https://github.com/mijo2) and [@NeilGirdhar](https://github.com/NeilGirdhar))
