@@ -56,6 +56,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * calculus
+  * periodicity of exponential functions with a non-zero phase component is now calculated. ([#18746](https://github.com/sympy/sympy/pull/18746) by [@mohitacecode](https://github.com/mohitacecode))
+
   * Correct the solution of ``differentiate_finite`` for expressions that contain embedded derivatives. ([#17881](https://github.com/sympy/sympy/pull/17881) by [@vezeli](https://github.com/vezeli))
 
   * Deprecated ``evaluate`` argument in ``differentiate_finite`` for making non-conservative finite differences. ([#17881](https://github.com/sympy/sympy/pull/17881) by [@vezeli](https://github.com/vezeli))
@@ -133,6 +135,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  * periodicity of trigonometric functions with a non-zero phase component is now calculated. ([#18746](https://github.com/sympy/sympy/pull/18746) by [@mohitacecode](https://github.com/mohitacecode))
+
   * `__getnewargs__()` and `args()` added to `IdentityFunction`. ([#18675](https://github.com/sympy/sympy/pull/18675) by [@mohitacecode](https://github.com/mohitacecode))
 
   * Added _eval_nseries() functionality to hyper ([#18630](https://github.com/sympy/sympy/pull/18630) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
