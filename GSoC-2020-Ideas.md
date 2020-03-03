@@ -112,7 +112,8 @@ projects below that you would be willing to mentor.
 * Divyanshu Thakur - divyanshut120@gmail.com
 * Jason K. Moore - moorepants@gmail.com
 * Nikhil Maan - nikhilmaan22@gmail.com
-* Yathartha Joshi - yathartha32@gmail.com 
+* Yathartha Joshi - yathartha32@gmail.com
+* Gagandeep Singh - singh.23@iitj.ac.in 
 
 # Table of Contents
 
@@ -758,6 +759,7 @@ There are other possible ideas along with their current status:
 - Stochastic processes: Markov chains, random walks. These can be viewed as joint distributions of infinite dimension - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1)
 - Support integration and equation solving for common probability tasks (e.g. deriving the CDF, the quantile function often leads to equations or integrals that SymPy is unable to solve, even if the solutions exist) - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1) , [Phase 2](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-2)
 - Circular Ensembles -[Future Work](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#future-work)
+- Mixture models and Mixture distributions - [https://github.com/sympy/sympy/issues/18730](https://github.com/sympy/sympy/issues/18730). In addition, see implementations of Wolfram Alpha.
 In addition, feel free to contact @czgdp1807 for further improvements.
 
 **References**
@@ -775,10 +777,11 @@ Medium
 
 **Prerequisite Knowledge**
 
-Probability theory
+Probability theory, Ability to write new algorithms(may be needed to test current implementations)
 
-**Potential mentor** - Co-mentor: Shekhar (@Shekharrajak)
-@czgdp1807 will be able to unofficially mentor.
+**Potential mentor** - Gagandeep Singh(@czgdp1807) 
+                       Co-mentor: Shekhar (@Shekharrajak)
+
 
 ## Cylindrical algebraic decomposition
 
