@@ -277,6 +277,9 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
 
+* physics.continuum_mechanics
+  * `draw` method follows sign convention of positive moment/counterclockwise application ([#18766](https://github.com/sympy/sympy/pull/18766) by [@amartinhernan](https://github.com/amartinhernan))
+
 * physics.mechanics
   * KanesMethod.forcing no longer contains time derivatives of generalized coordinates if kinematical differential equations are supplied. ([#18078](https://github.com/sympy/sympy/pull/18078) by [@moorepants](https://github.com/moorepants))
 
