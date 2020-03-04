@@ -338,6 +338,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * fixes incorrect parenthesizes in latex print of integral ([#18772](https://github.com/sympy/sympy/pull/18772) by [@Ryand1234](https://github.com/Ryand1234))
+
   * fixes nested differentiation problem in latex format ([#18740](https://github.com/sympy/sympy/pull/18740) by [@Ryand1234](https://github.com/Ryand1234))
 
   * added Python printer for KroneckerDelta ([#18185](https://github.com/sympy/sympy/pull/18185) by [@m93a](https://github.com/m93a))
