@@ -32,9 +32,6 @@ There are no known backward compatibility breaks or deprecations in this release
 * core
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18063](https://github.com/sympy/sympy/pull/18063) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
-* printing
-  * Makes latex substitution printing clearer by adding parenthesis. ([#18763](https://github.com/sympy/sympy/pull/18763) by [@jgulian](https://github.com/jgulian))
-
 * utilities
   - lambdify: avoid using scipy versions of numpy functions, which are deprecated, in lambdify. ([#18084](https://github.com/sympy/sympy/pull/18084) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sylee957](https://github.com/sylee957))
 
