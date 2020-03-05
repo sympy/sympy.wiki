@@ -191,6 +191,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  - Added `evaluate` option to ``MatAdd`` and ``MatMul`` ([#18765](https://github.com/sympy/sympy/pull/18765) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
   *  non-square matrices now raise NonSquareMatrixError if inversion is attempted ([#18647](https://github.com/sympy/sympy/pull/18647) by [@abhinav28071999](https://github.com/abhinav28071999))
 
   *  Added `test_subspaces.py` file which contain all the reductions-related tests. ([#18713](https://github.com/sympy/sympy/pull/18713) by [@mohitacecode](https://github.com/mohitacecode))
