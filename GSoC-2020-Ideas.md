@@ -114,6 +114,7 @@ projects below that you would be willing to mentor.
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Yathartha Joshi - yathartha32@gmail.com
 * Gagandeep Singh - singh.23@iitj.ac.in 
+* Ishan Joshi - ishanaj98@gmail.com
 
 # Table of Contents
 
