@@ -340,6 +340,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  - Fix lambdify with `Min` for arrays of more than one dimension ([#18774](https://github.com/sympy/sympy/pull/18774) by [@sbt4104](https://github.com/sbt4104))
+
   - Fixed `MatMul` with complex coefficients raising error when printed. ([#18744](https://github.com/sympy/sympy/pull/18744) by [@sylee957](https://github.com/sylee957))
 
   * fixes incorrect parenthesizes in latex print of integral ([#18772](https://github.com/sympy/sympy/pull/18772) by [@Ryand1234](https://github.com/Ryand1234))
