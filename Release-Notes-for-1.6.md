@@ -80,6 +80,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Reduces sensitivity of computation of order terms in `Pow._eval_nseries` ([#18785](https://github.com/sympy/sympy/pull/18785) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Pow.is_zero is fixed for some cases involving infinite (or possibly infinite) expressions. ([#18728](https://github.com/sympy/sympy/pull/18728) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Now finite and infinite are logical opposites in the old assumptions system so e.g. a Symbol declared with finite=False will have infinite=True. ([#18726](https://github.com/sympy/sympy/pull/18726) by [@oscarbenjamin](https://github.com/oscarbenjamin))
