@@ -506,6 +506,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
 * utilities
+  * iterables: `generate_derangements` now handles unsorted input correctly ([#18810](https://github.com/sympy/sympy/pull/18810) by [@smichr](https://github.com/smichr))
+
   * Code for the test runner is moved to a new `sympy.testing` package. ([#18095](https://github.com/sympy/sympy/pull/18095) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - lambdify: avoid using scipy versions of numpy functions, which are deprecated, in lambdify. ([#18080](https://github.com/sympy/sympy/pull/18080) by [@sylee957](https://github.com/sylee957))
