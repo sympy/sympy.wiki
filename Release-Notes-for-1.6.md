@@ -160,6 +160,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * geometry
+  * Added explicit optional parameters to Polygon and convex_hull ([#15757](https://github.com/sympy/sympy/pull/15757) by [@oscargus](https://github.com/oscargus))
+
   *  Added `bisectors` method for `Polygon` class. ([#18335](https://github.com/sympy/sympy/pull/18335) by [@namannimmo10](https://github.com/namannimmo10))
 
   *  Add `__call__ `method in `Class Curve`. ([#18250](https://github.com/sympy/sympy/pull/18250) by [@namannimmo10](https://github.com/namannimmo10))
