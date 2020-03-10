@@ -56,6 +56,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed bug in ask function: In case of user-defined Predicates it generated KeyError while checking for local_facts. Now falls back to Handlers and satask. ([#18204](https://github.com/sympy/sympy/pull/18204) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * calculus
+  * fixes operations of AccumBounds ([#18803](https://github.com/sympy/sympy/pull/18803) by [@Ryand1234](https://github.com/Ryand1234))
+
   * periodicity of exponential functions with a non-zero phase component is now calculated. ([#18746](https://github.com/sympy/sympy/pull/18746) by [@mohitacecode](https://github.com/mohitacecode))
 
   * Correct the solution of ``differentiate_finite`` for expressions that contain embedded derivatives. ([#17881](https://github.com/sympy/sympy/pull/17881) by [@vezeli](https://github.com/vezeli))
