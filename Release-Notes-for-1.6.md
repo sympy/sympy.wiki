@@ -246,6 +246,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  * `count_digits` works only with numbers (not strings) ([#18807](https://github.com/sympy/sympy/pull/18807) by [@smichr](https://github.com/smichr))
+
+  * `digits` is now located in `digits` instead of `factor_` ([#18807](https://github.com/sympy/sympy/pull/18807) by [@smichr](https://github.com/smichr))
+
   * implemented  elliptic curve ([#18682](https://github.com/sympy/sympy/pull/18682) by [@abhinav28071999](https://github.com/abhinav28071999) and [@shikil](https://github.com/shikil))
 
   * added new `ntheory` module `digits.py` containing methods related to arithmetic properties of integers (currently, frequency counters for digits of integers, palindromic numbers) ([#18659](https://github.com/sympy/sympy/pull/18659) by [@sr-murthy](https://github.com/sr-murthy))
@@ -510,6 +514,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
 * utilities
+  * `iterables` now includes `is_palindromic` to check if a sequence (or slice thereof) is palindromic ([#18807](https://github.com/sympy/sympy/pull/18807) by [@smichr](https://github.com/smichr))
+
   * iterables: `generate_derangements` now handles unsorted input correctly ([#18810](https://github.com/sympy/sympy/pull/18810) by [@smichr](https://github.com/smichr))
 
   * Code for the test runner is moved to a new `sympy.testing` package. ([#18095](https://github.com/sympy/sympy/pull/18095) by [@oscarbenjamin](https://github.com/oscarbenjamin))
