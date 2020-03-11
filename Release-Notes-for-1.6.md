@@ -139,6 +139,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  - Update expand function for binomials. ([#18802](https://github.com/sympy/sympy/pull/18802) by [@sbt4104](https://github.com/sbt4104))
+
   * periodicity of trigonometric functions with a non-zero phase component is now calculated. ([#18746](https://github.com/sympy/sympy/pull/18746) by [@mohitacecode](https://github.com/mohitacecode))
 
   * `__getnewargs__()` and `args()` added to `IdentityFunction`. ([#18675](https://github.com/sympy/sympy/pull/18675) by [@mohitacecode](https://github.com/mohitacecode))
@@ -439,6 +441,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  - Fix solvers to handle binomials ([#18802](https://github.com/sympy/sympy/pull/18802) by [@sbt4104](https://github.com/sbt4104))
+
   - Rewrite equation as expression in `solveset`. ([#18670](https://github.com/sympy/sympy/pull/18670) by [@mohitacecode](https://github.com/mohitacecode))
 
   * Updated docstring of public functions in polysys ([#18641](https://github.com/sympy/sympy/pull/18641) by [@mijo2](https://github.com/mijo2))
