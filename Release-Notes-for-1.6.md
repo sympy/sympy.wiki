@@ -82,6 +82,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  - `doit(deep=False)` now evaluates `Add` and `Mul`. ([#18829](https://github.com/sympy/sympy/pull/18829) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
   * Reduces sensitivity of computation of order terms in `Pow._eval_nseries` ([#18785](https://github.com/sympy/sympy/pull/18785) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Pow.is_zero is fixed for some cases involving infinite (or possibly infinite) expressions. ([#18728](https://github.com/sympy/sympy/pull/18728) by [@oscarbenjamin](https://github.com/oscarbenjamin))
