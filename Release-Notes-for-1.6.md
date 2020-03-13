@@ -528,6 +528,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
 * utilities
+  * iterables - `uniq` will now raise a RuntimeError if a size change of the sequence is detected ([#18835](https://github.com/sympy/sympy/pull/18835) by [@smichr](https://github.com/smichr))
+
   * `iterables` now includes `is_palindromic` to check if a sequence (or slice thereof) is palindromic ([#18807](https://github.com/sympy/sympy/pull/18807) by [@smichr](https://github.com/smichr))
 
   * iterables: `generate_derangements` now handles unsorted input correctly ([#18810](https://github.com/sympy/sympy/pull/18810) by [@smichr](https://github.com/smichr))
