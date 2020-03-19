@@ -141,6 +141,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix a regression in 1.5 that allowed expressions to compare equal to strings, and caused `==` to call `str()` on the other object. ([#18057](https://github.com/sympy/sympy/pull/18057) by [@asmeurer](https://github.com/asmeurer))
 
 * functions
+  - Evaluate nested floor/ceiling. ([#18903](https://github.com/sympy/sympy/pull/18903) by [@sbt4104](https://github.com/sbt4104))
+
   - Update expand function for binomials. ([#18802](https://github.com/sympy/sympy/pull/18802) by [@sbt4104](https://github.com/sbt4104))
 
   * periodicity of trigonometric functions with a non-zero phase component is now calculated. ([#18746](https://github.com/sympy/sympy/pull/18746) by [@mohitacecode](https://github.com/mohitacecode))
