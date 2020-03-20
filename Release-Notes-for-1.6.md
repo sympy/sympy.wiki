@@ -362,6 +362,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * Added support for airy functions in the SciPyPrinter class. ([#18908](https://github.com/sympy/sympy/pull/18908) by [@OmarWagih1](https://github.com/OmarWagih1))
+
   * allowed ReprPrinter to maintain original expr order via turning ordering off ([#18777](https://github.com/sympy/sympy/pull/18777) by [@leerobert](https://github.com/leerobert))
 
   - Fix lambdify with `Min` for arrays of more than one dimension ([#18774](https://github.com/sympy/sympy/pull/18774) by [@sbt4104](https://github.com/sbt4104))
