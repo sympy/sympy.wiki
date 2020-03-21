@@ -478,7 +478,7 @@ accuracy (the same is possible for other finite ranges, e.g., [1.5, 1.7]).
 
 One mode is to concentrate on accuracy (possibly with larger/slower
 expression). Another mode is to concentrate on speed, and this mode can have a
-user prescribed accuracy, say 1e-16 for machine precicison, or 1e-3 for lower
+user prescribed accuracy, say 1e-16 for machine precision, or 1e-3 for lower
 accuracy. For lower accuracies one can replace functions like sin(x) with a
 much faster polynomial approximation.
 
