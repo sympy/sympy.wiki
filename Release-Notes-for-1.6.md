@@ -186,6 +186,14 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Catch ValueError from meijerg() in _inverse_mellin_transform(). ([#18141](https://github.com/sympy/sympy/pull/18141) by [@Smit-create](https://github.com/Smit-create))
 
 * logic
+  * boolalg ([#18912](https://github.com/sympy/sympy/pull/18912) by [@smichr](https://github.com/smichr))
+
+  * `to_cnf`/`to_dnf` (when `simplify=True) require `force=True` if there are more than 8 variables ([#18912](https://github.com/sympy/sympy/pull/18912) by [@smichr](https://github.com/smichr))
+
+  * `simplify_logic` recognizes trivial simplified cases ([#18912](https://github.com/sympy/sympy/pull/18912) by [@smichr](https://github.com/smichr))
+
+  * `is_literal` can treat `Not` as literal or not by using the `literal_Not` flag ([#18912](https://github.com/sympy/sympy/pull/18912) by [@smichr](https://github.com/smichr))
+
   * Opposing Relationals are now detected correctly in nested Ands allowing evaluation to False in more cases. ([#18811](https://github.com/sympy/sympy/pull/18811) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added a new normal form - `ANFform`. Function `ANFform` converts a list of truth values to an expression in Algebraic Normal Form (ANF). ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
