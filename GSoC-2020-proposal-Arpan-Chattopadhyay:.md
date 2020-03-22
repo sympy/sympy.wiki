@@ -1,1 +1,0 @@
-[Proposal](https://github.com/sympy/sympy/wiki/GSoC-2020-proposal-Improve-SymEngine---Sympy-Integration-by-working-on-SymPy-Modules)
