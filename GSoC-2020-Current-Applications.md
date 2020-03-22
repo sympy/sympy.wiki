@@ -2,6 +2,8 @@
 
 Add a link to your application on the wiki here.
 
+GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](https://drive.google.com/file/d/10wDA5yDA0eSuDHcONFzlEKSvSlj8mSyf/view?usp=sharing)
+
 GSoC 2020 Application Mohit Balwani: [Refactor the ODE module and make it fast](https://docs.google.com/document/d/1slfj2CJRgKpmf0zOW93YkxYUDUvutTmkDX6BmsFfmIs/edit?usp=sharing)
 
 GSoC 2020 Application Naman Gera:  [Control theory](https://docs.google.com/document/d/1Sifc2injFLrdsSfG7FCN0PN3ZRrwRXCaKVFUcjME2Kg/edit?usp=sharing) (draft shared in the mailing list)
