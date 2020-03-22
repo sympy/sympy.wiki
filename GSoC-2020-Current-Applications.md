@@ -2,6 +2,8 @@
 
 Add a link to your application on the wiki here.
 
+GSoC 2020 Application Mohit Balwani: [Refactor the ODE module and make it fast](https://docs.google.com/document/d/1slfj2CJRgKpmf0zOW93YkxYUDUvutTmkDX6BmsFfmIs/edit?usp=sharing)
+
 GSoC 2020 Application Naman Gera:  [Control theory](https://docs.google.com/document/d/1Sifc2injFLrdsSfG7FCN0PN3ZRrwRXCaKVFUcjME2Kg/edit?usp=sharing) (draft shared in the mailing list)
 
 GSoC 2020 Application Mohit Gupta: [Group Theory](https://docs.google.com/document/d/1qFXjinWnO1NBQAeuHm_-ARVnlGM7Lx2XzZ3n2AXtc0Y/edit?usp=sharing)
