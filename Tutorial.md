@@ -187,7 +187,7 @@ Higher derivatives can be calculated using the `diff(func, var, n)` method:
 
 ## Series expansion
 
-Use `.series(var, order)`:
+Use `.series(var, point, order)`:
 
 ```py
 >>> from sympy import *
@@ -196,6 +196,9 @@ Use `.series(var, order)`:
 1 - x**2/2 + x**4/24 - x**6/720 + x**8/40320 + O(x**10)
 >>> (1/cos(x)).series(x, 0, 10)
 1 + x**2/2 + 5*x**4/24 + 61*x**6/720 + 277*x**8/8064 + O(x**10)
+>>> sin(x).series(x, 2, 8)
+sin(2) + (x - 2)*cos(2) - (x - 2)**2*sin(2)/2 - (x - 2)**3*cos(2)/6 + (x - 2)**4*sin(2)/24 + (x - 2)**5*cos(2)/120 - (x - 2)**6*sin(2)/720 - (x - 2)**7*cos(2)/5040 + O((x - 2)**8, (x, 2))
+
 ```
 
 ## Integration
