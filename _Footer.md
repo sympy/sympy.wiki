@@ -1,1 +1,0 @@
-GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](https://drive.google.com/file/d/10wDA5yDA0eSuDHcONFzlEKSvSlj8mSyf/view?usp=sharing)
