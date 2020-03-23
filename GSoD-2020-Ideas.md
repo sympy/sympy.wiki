@@ -59,7 +59,9 @@ https://github.com/symengine/symengine points to sympy.org). There is https://sy
 
 - **Consistency across docstrings.** Lauren Glattly's GSoD project created a
   style guide for SymPy docstrings, which can be found at
-  https://docs.sympy.org/latest/documentation-style-guide.html.
+  https://docs.sympy.org/latest/documentation-style-guide.html. The report for
+  that project can be found
+  [here](https://github.com/sympy/sympy/wiki/GSoD-2019-Report-Lauren-Glattly:-SymPy-Documentation-Style-Guide).
 
   However, most docstrings in SymPy still do not follow this guide. The goal
   of this project would be to update the docstrings throughout SymPy to adhere
