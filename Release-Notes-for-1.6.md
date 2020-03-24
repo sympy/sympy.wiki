@@ -307,6 +307,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
+  - Added the assignment case where character is assigned to an integer in C parser ([#18925](https://github.com/sympy/sympy/pull/18925) by [@smitgajjar](https://github.com/smitgajjar))
+
   - `parse_expr` can now be imported directly from sympy (`from sympy import parse_expr`). The various parsing transformers should still be imported from `sympy.parsing.sympy_parser`. ([#18074](https://github.com/sympy/sympy/pull/18074) by [@asmeurer](https://github.com/asmeurer))
 
   * updated use of Call() to work in Python >=3.5 by reformatting arguments ([#17875](https://github.com/sympy/sympy/pull/17875) by [@czgdp1807](https://github.com/czgdp1807) and [@gregmedlock](https://github.com/gregmedlock))
