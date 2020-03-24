@@ -215,6 +215,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  * sparsetools - `_doktocsr` now returns a MutableSparseMatrix ([#18940](https://github.com/sympy/sympy/pull/18940) by [@smichr](https://github.com/smichr))
+
   * Added Golub Kahan Bidiagonalization with Householder Reflections ([#18797](https://github.com/sympy/sympy/pull/18797) by [@sudoWin](https://github.com/sudoWin))
 
   -  Added test_solvers.py file which contains all the solvers-related tests. ([#18793](https://github.com/sympy/sympy/pull/18793) by [@guptabhaskar](https://github.com/guptabhaskar))
