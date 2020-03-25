@@ -16,3 +16,5 @@ GSoC 2020 Application Mohit Gupta: [Group Theory](https://docs.google.com/docume
 GSoC 2020 Application Omar Wagih: [Benchmarks and Performance](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Omar-Wagih:-Benchmarks-and-performance)
 
 GSoC 2020 Application Arpan Chattopadhyay: [SymEngine SymPy integration](https://github.com/sympy/sympy/wiki/GSoC-2020-proposal-Improve-SymEngine---Sympy-Integration-by-working-on-SymPy-Modules)
+
+GSoC 2020 Application Moses Paul R: [Advancing SymPy Live and SymPy Gamma](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Moses-Paul-R:-Advancing-SymPy-Live-and-SymPy-Gamma)
