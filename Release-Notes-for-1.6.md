@@ -41,6 +41,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 ## Changes
 
 * assumptions
+  * Added a `refine_matrixelement` function ([#18681](https://github.com/sympy/sympy/pull/18681) by [@Saanidhyavats](https://github.com/Saanidhyavats))
+
   *  Updated `Mul.is_imaginary` to support infinite values. ([#18192](https://github.com/sympy/sympy/pull/18192) by [@namannimmo10](https://github.com/namannimmo10))
 
   *  Removed deprecated `Q.bounded` (use `Q.finite` instead). Deprecated since version `1.0` (issue: #9425) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
