@@ -26,7 +26,7 @@ To allow Tex to be interpreted by SymPy Gamma.
 
 - **Email Id :** iammosespaulr@gmail.com
 
-- **University :** Physics Undergraduate @ [Madras Christian College](mcc.edu.in)
+- **University :** Physics Undergraduate @ [Madras Christian College](https://mcc.edu.in)
 
 - **Resumé :** [@iammosespaulr](https://zety.com/mycv/moseycv)
 
