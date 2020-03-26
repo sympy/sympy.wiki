@@ -97,6 +97,8 @@ The specific modules are up for discussion with the mentor and other members of 
 
 The following is a list of pull requests i created in Sympy, more to be added until the end of the application period.
 
+[#18954](https://github.com/sympy/sympy/pull/18954) Testing: Adding Tests for Geometry module. (Open)
+
 [#18908](https://github.com/sympy/sympy/pull/18908) Printing: Added Airy functions to the SciPyPrinter class. (Merged)
 
 [#18883](https://github.com/sympy/sympy/pull/18883) Benchmarking: Added benchmarks for the Polygon class in the geometry module. (Closed)
