@@ -18,3 +18,5 @@ GSoC 2020 Application Omar Wagih: [Benchmarks and Performance](https://github.co
 GSoC 2020 Application Arpan Chattopadhyay: [SymEngine SymPy integration](https://github.com/sympy/sympy/wiki/GSoC-2020-proposal-Improve-SymEngine---Sympy-Integration-by-working-on-SymPy-Modules)
 
 GSoC 2020 Application Moses Paul R: [Advancing SymPy Live and SymPy Gamma](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Moses-Paul-R:-Advancing-SymPy-Live-and-SymPy-Gamma)
+
+GSoC 2020 Application Prakhar Saxena: [Continuum mechanics: Create a Rich Beam Solver](https://docs.google.com/document/d/1hGJKekaSqNnQ5c2dxSg5zGYsRVYf3DYt8-MT1FBq2kk/edit?usp=sharing)
