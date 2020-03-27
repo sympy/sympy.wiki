@@ -124,11 +124,10 @@ The following are the contributions I made to SymPy repository.
 
 **Merged PRs**
 
-* [#]() :   
+* [#18953](https://github.com/sympy/sympy/pull/18953) : Implemented a function called rot90 that rotates the matrix by 90 degrees.   
 
 **Open PRs**
 
-* [#18953](https://github.com/sympy/sympy/pull/18953) : Implemented a function called rot90 that rotates the matrix by 90 degrees.  
 * [#18960](https://github.com/sympy/sympy/pull/18960) : Added a Class called multinomial, a generalisation of the binomial.  
 
 **Issues raised** 
