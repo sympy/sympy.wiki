@@ -274,6 +274,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
 * ntheory
+  *  the number of digits (like bit length) can now be specified for `digits` ([#18961](https://github.com/sympy/sympy/pull/18961) by [@Arpan612](https://github.com/Arpan612) and [@smichr](https://github.com/smichr))
+
   * Corrects the condition for "Extra strong" Lucas pseudoprime ([#18946](https://github.com/sympy/sympy/pull/18946) by [@Arpan612](https://github.com/Arpan612) and [@sylee957](https://github.com/sylee957))
 
   * `count_digits` works only with numbers (not strings) ([#18807](https://github.com/sympy/sympy/pull/18807) by [@smichr](https://github.com/smichr))
