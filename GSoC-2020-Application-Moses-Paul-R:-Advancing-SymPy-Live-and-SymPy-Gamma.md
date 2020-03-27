@@ -163,7 +163,7 @@ To allow Tex to be interpreted by SymPy Gamma. Say you input `\frac{1}{2}` to th
 
 #### <u>Task 1</u> : 
 
-I plan to use resources such as [Text2Math](http://www.statnlp.org/wp-content/uploads/2019/08/Seq2Math.pdf), [Deep Learning for Symbolic Math](https://arxiv.org/pdf/1912.01412.pdf), [Querying using NLP](https://arxiv.org/ftp/arxiv/papers/1909/1909.01822.pdf)
+I plan to use resources such as [Text2Math](http://www.statnlp.org/wp-content/uploads/2019/08/Seq2Math.pdf), [Deep Learning for Symbolic Math](https://arxiv.org/pdf/1912.01412.pdf), [Querying using NLP](https://arxiv.org/ftp/arxiv/papers/1909/1909.01822.pdf) and [MathParse](https://github.com/gunthercox/mathparse)
 and so on to accomplish this. I’d have to do a lot of reading up and refreshing my knowledge base and I am willing to do so.
 
 #### <u>Task 2</u> : 
@@ -225,5 +225,5 @@ I choose these priorities because NLP when implemented successfully could create
 [1]. []()  
 
 ---  
-03.26.2020  
+03.27.2020  
 Moses Paul R  
