@@ -285,8 +285,7 @@ The correct answer should be:
 `r*sin(theta)*cos(phi) + r*sin(theta)*sin(phi) + r*cos(theta)`
 
 A [pull request](https://github.com/sympy/sympy/pull/13191) was made by Szymon to adapt `express` for transformation equations. Unfortunately, it is still unmerged. 
-
-I would like to start from the work done by Szymon and complete .   
+There is an umerged [PR](https://github.com/sympy/sympy/pull/17507) which I would like to work up and get it merged. 
 ## How I fit in?
 I have been contributing to Sympy for past 4-5 months and i am passionate about the project.
 
