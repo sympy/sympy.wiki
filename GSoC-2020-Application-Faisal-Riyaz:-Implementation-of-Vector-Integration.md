@@ -252,10 +252,7 @@ Volume integrals are simpler and has one form as volume element is a scalar.
 
 To integrate over a volume,user will have to first create an object of `Volume` class representing required Volume. This object of Volume class will be passed as parameter to `volumeIntegrate` function. volumeIntegrate function will return an object of `volumeIntegral` class representing unevaluated line integral.
  
-#### Volume
-This method will return volume bounded by the Surface.
-
-
+### Special Shapes
 Apart from the classes list above, classes to represent commonly used curves,surfaces and regions can be very helpful. 
 I plan to add following classes:
 * Circle
