@@ -9,11 +9,11 @@ The following should be done for any new Pull Request(PR) made to this repositor
 
 #### When to create a new PR?
 
-A contributor can only create a new PR for an open issue, not closed ones. However, if an issue is having more than one open PRs, then the best one is kept opened and the rest are closed in its favour. The following are the criteria for determining the best PR,
+A contributor should create a new pull request for an open issue, not closed ones. However, if an issue has more than one associated open pull request, then the best one is kept opened and the rest are closed in its favor. The following are the criteria for determining the best PR:
 
 - Activity - If the author of the PR is active in maintaining the PR then it will be kept above other PRs.
-- Test Status - If the tests are passing for a PR then that PR will be considered better.
-- Coding Style - If the coding style is along the lines of the current master, then that PR will have higher chances of being kept opened.
+- Test Status - If the tests are passing for a PR then that PR will be considered better. This includes appropriate new tests.
+- Coding Style - If the coding style follows that of the associated modules, then that PR will have higher chances of being kept opened.
 - Recency - The more recent the PR is, the better it is.
 
 #### When to add `Could Close` to a PR?
