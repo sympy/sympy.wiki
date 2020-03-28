@@ -99,6 +99,7 @@ Each of theses classes are explained in more detail below.
 This class represents a curve defined parametrically in space.
 #### Method
 curveLength
+
 **Example**
 ```python
 >>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2) )
@@ -108,6 +109,7 @@ curveLength
 This class represents a surface defined parametrically in space. To define a surface, we need two paramters 
 #### Method
 surfaceArea
+
 **Example**
 ```python
 >>> Surface(C.x=r*cos(theta), C.y=r*sin(theta), C.z=r, (r, 0, 2), (theta, 0, 2*pi)) 
