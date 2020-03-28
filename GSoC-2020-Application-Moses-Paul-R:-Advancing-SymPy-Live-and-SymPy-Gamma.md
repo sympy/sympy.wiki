@@ -132,7 +132,7 @@ The following are the contributions I made to SymPy repository.
 
 **Issues raised** 
 
-* [#18986](https://github.com/sympy/sympy/issues/18986) :   
+* [#18986](https://github.com/sympy/sympy/issues/18986) :  Inconsistencies for expand_func and .expand for binomial  
 
 ---
 ### Why Me
