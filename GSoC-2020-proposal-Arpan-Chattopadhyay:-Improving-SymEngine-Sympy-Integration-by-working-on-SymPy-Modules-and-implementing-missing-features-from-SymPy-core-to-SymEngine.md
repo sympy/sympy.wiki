@@ -57,16 +57,22 @@ This is a Laboratory and Study Project on Application of Machine and Deep Learni
  
  
 The simplicity and ease of handling complex mathematics is an awesome feature I feel SymPy has.
+
 Contributions in SymPy:
+
 Merged PRs:
+
 #18946: Issue 18921: “Extra Strong” Lucas Pseudoprimes
 #18945: Issue 18666: Move Matrix out of test_matrices.py
 #18961: Issue 18959: Give ‘digits’ a ‘bits’ argument
 #18928: Issue 18891: Improper docstring in codegen.array_utils recognize_matrix_expression
  
 Open PRs:
+
 #18973: Issue 18963: `ibin` should raise OverflowError if too few bits are requested; negative arg
+
 Closed PRs:
+
 #18944: Issue 18666: Move Matrix out of test_matrices.py
 #18943 : Issue 18666: Move Matrix out of test_matrices.py
 Reviews and Discussion:
@@ -116,9 +122,11 @@ Communication:
 
 I will be in regular contact with mentors using email. In case I am stuck somewhere, I would reach out to them via Gitter Chat and Mailing List.
 If selected, I also plan to make a blog where I will be giving regular updates about the work completed. I believe that the problems faced by me and their solutions would certainly help other fellow developers later just like I have received great help from various blogs on the internet. 
+
 Importance of Benchmarking:
-Benchmarking is an integral part of any project. This project gives special emphasis on benchmarking, mostly ASV benchmarking as we need to identify the parts of the code which make our code slow. This problem arises especially when heavy computational power is used for multivariable problems. Along with other tasks, this project will work on adding benchmarks to modules of SymPy and also set up a benchmarking environment.
-Modules I intend to work with:
+
+In any project benchmarking is essential. This project along with other goals works on ASV benchmarking as there is a need to identify the parts of the code which make our code slow. This problem arises especially when heavy computational power is used for multivariable problems. Along with other tasks, this project will work on adding benchmarks to modules of SymPy and also set up a benchmarking environment.
+
 
 Phase 2 Modules:
 
