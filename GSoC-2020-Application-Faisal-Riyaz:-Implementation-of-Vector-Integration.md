@@ -102,7 +102,7 @@ curveLength
 
 **Example**
 ```python
->>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2) )
+>>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2))
 >>> Curve(S.r=4, S.theta=t, (t, 0, pi))
 ``` 
 ### Surface
@@ -122,7 +122,9 @@ This class represents a volume defined parametrically in space.
 volume
 
 **Example**
+```python
 >> Volume(S.r=2)
+```
 ## Integration over Curve
 Line integrals may appear in any one of these forms:
 
