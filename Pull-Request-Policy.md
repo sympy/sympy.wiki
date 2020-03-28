@@ -5,7 +5,7 @@ The following should be done for any new Pull Request(PR) made to this repositor
 1. The PR should be labelled with appropriate labels, for those with appropriate access(for example people with triage permissions).
 2. Provide reviews - Make sure that the PR doesn't break any existing tests, coding style.
 3. Wait period - Wait for the author to respond to the reviews. If they don't respond for within two weeks of the last review comments then attach a `Please take over` label to that PR.
-4.If the PR is passing tests, there are no pending reviews and the commit history looks good then merge the PR, again only for those who have push access.
+4. If the PR is passing tests, there are no pending reviews and the commit history looks good then merge the PR, again only for those who have push access.
 
 #### When to create a new PR?
 
