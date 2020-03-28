@@ -8,18 +8,17 @@
 | **Github Handle**  | [FrackeR011](https://github.com/FrackeR011)  |
 | **Time zone**  |  IST (UTC +5:30) |
 ## Personal Background
-I am Faisal Riyaz, a second year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
+I am Faisal Riyaz, a third year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
 </font>
 I am interested in computer science and math. 
 
 I enjoy watching video lectures on MIT OCW particularly related to Computer Science.
 ## Programming Background
-I started programming about 5 years ago when i was introduced to C++ in high school. 
+I started programming about 5 years ago when I was introduced to C++ in high school. 
 I code on Ubuntu 16.04 and use gedit as my text editor. I use gedit because it is simple and fast. 
 
-I have been programming in python since last year. Python help me focus more on the algorithms than its implementation.  
+I have been programming in python since last year. Python helps me focus more on the algorithms than its implementation.  
 
-I have been contributing to Sympy from past 4-5 months. 
 Sympy has many wonderful features. My favourite feature in Sympy is its ability to solve indefinte integrals. Some integrals are very difficult to solve manually but can be easily solved using Sympy.
 For example:
 ```
@@ -296,7 +295,7 @@ Some relevant courses which i have opted at university are mentioned below:
 * Numerical Analysis
        
 # Proposed Timeline
-**May 6 - 27, 2019: Community Bonding Period**
+**May 4 - 31, 2020: Community Bonding Period**
 *The goal of community bonding period is to get acquainted with SymPy, my mentors and other students of the program. I will read more in detail on this topic and rectify any left out loopholes. I will discuss the proposed project with my mentors and will act further according to their advices.
 
 *I will create a blog and start writing short summaries of conversations happening with the mentors and progress of the project every week.
@@ -345,11 +344,8 @@ I am looking to contribute to some other open source projects
 
 ## Time commitment
 
-I will be able to devote 40 hours for Sympy per week on an average.
-I plan to devote around 5-6 hours on weekdays and 7-8 hours on weekends.
-
-I will be doing a research internship at [RISE-lab](https://www.cse.iitm.ac.in/lab_details.php?arg=OQ==), IIT madras under Professor [V. Kamakoti](https://scholar.google.co.in/citations?user=pfG0_pEAAAAJ&hl=en). 
-The internship will last between June 8, 2019 to July 31, 2019. Although a large portion of GSoC coding period will overlap with research internship, I assure the community that it will not affect my work and commitment toward GSoC project. In fact, working in a research labratory might help me better appreciate Sympy. I have been contributing to Sympy from November. 
+I will be able to devote 50 hours for Sympy per week on an average.
+I plan to devote around 7-9 hours on weekdays and 9 hours on weekends.
 
 I plan to start early and complete important and difficult part of project before first evaluation. 
 ## References
