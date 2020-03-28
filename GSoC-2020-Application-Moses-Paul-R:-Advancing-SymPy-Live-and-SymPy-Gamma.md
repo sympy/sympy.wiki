@@ -132,7 +132,7 @@ The following are the contributions I made to SymPy repository.
 
 **Issues raised** 
 
-* [#]() :   
+* [#18986](https://github.com/sympy/sympy/issues/18986) :   
 
 ---
 ### Why Me
@@ -185,9 +185,13 @@ I don’t plan to take any major vacations during the course of the GSoC, so I w
 
 #### Community Bonding Period
 
-I plan to use this time to get to know my mentors and go through the CodeBase intending to get a clearer picture of how my proposal might be implemented in the smoothest way possible.
+I plan to use this time to get to know my mentors and go through the Codebase intending to get a clearer picture of how my proposal might be implemented in the smoothest way possible.
 
 #### Week 1, 2
+
+* Read existing work done on NLP for parsing mathematical expressions.  
+* Go through the existing codebase to figure out what technologies are most likely to help in the realization of this proposal's goals. 
+* Finalise the timeline for writing code and submitting PR's.  
 
 #### Week 3, 4
 
