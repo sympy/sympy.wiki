@@ -21,7 +21,7 @@ I have been programming in python since last year. Python helps me focus more on
 
 Sympy has many wonderful features. My favourite feature in Sympy is its ability to solve indefinte integrals. Some integrals are very difficult to solve manually but can be easily solved using Sympy.
 For example:
-```
+```python
 >>> x = Symbol('x')
 
 >>> integrate(x**5*log(x)**2, x)
@@ -57,8 +57,9 @@ Prasoon Shukla had done a Google Summer of Code project on writing a vector calc
 The development of `vector` module began during Prasoon's GSoC. In his GSoC [proposal](https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Prasoon-Shukla:-Vector-Calculus-Module),.
 
 Currently sympy.vector package supports basic integration of vectors like we integrate expressions.
-**Example``
-``` 
+
+**Example**
+```python 
 >>> C = CoordSys3D('C')
 
 >>> x = Symbol('x')
@@ -86,7 +87,7 @@ The major components which i plan to implement will be the following classes:
 
 To integrate over a curve, surface or volume, user will have to first initialise an object representing that region. This object will be passed as a parameter to methods responsible for integration over region. 
 I will be explaining the workflow using examples. For these examples, we will assume the following code has been executed:
-```
+```python
 >>> from sympy import *
 >>> from sympy.vector import *
 >>> C = CoordSys3D('C')
@@ -99,7 +100,7 @@ This class represents a curve defined parametrically in space.
 #### Method
 curveLength
 **Example**
-```
+```python
 >>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2) )
 >>> Curve(S.r=4, S.theta=t, (t, 0, pi))
 ``` 
@@ -108,7 +109,7 @@ This class represents a surface defined parametrically in space. To define a sur
 #### Method
 surfaceArea
 **Example**
-```
+```python
 >>> Surface(C.x=r*cos(theta), C.y=r*sin(theta), C.z=r, (r, 0, 2), (theta, 0, 2*pi)) 
 
 >>> Surface(S.r=4)
@@ -142,7 +143,7 @@ To use integral of type 3, cross parameter has to bet set true.
 To evaluate the integral, `evalf()` method must be used.
  
 **Example**
-```
+```python
 >>> vectorField = C.x**2*C.i + C.y**3*C.j + C.k 
 
 >>> lineIntegrate(vectorField, Cur)
@@ -193,7 +194,7 @@ To evaluate the integral, `evalf()` method must be used.
 cross: cross will identify the type of integral which needs to be performed
 
 **Example**
-```
+```python
 >>> vectorField = C.x**2*C.i + C.y**3*C.j + C.k  
 
 >>> surfaceIntegrate(vectorField, Cur)
@@ -229,7 +230,7 @@ Differential area in general orthogonal curvilinear system is defined as
 `d\tau = h_{1}h_{2}h_{3}dq_{1}dq_{2}dq_{3}`
 
 **Example**
-```
+```python
 >>> vectorField =  
 
 >>> volumeIntegrate(vectorField, Cur)
@@ -257,7 +258,7 @@ I plan to add following classes:
 These classes will inherit from `Surface` and `Volume` class.
 
 **Example**
-```
+```python
 >>> d = Disk(center_x=0, center_y=0, radius=4)
 >>> field = 10
 >>> surfaceIntegrate(field, d)
@@ -269,7 +270,7 @@ These classes will inherit from `Surface` and `Volume` class.
 ### Make express function work for different co-ordinate systems
 Currently, express only works for conversion between cartesion coordinate systems. 
 It gives wrong result when used to express a scalar field into different curvilinear system. 
-```
+```python
 >>> field = C.x + C.y + C.z
 >>> express(field, S, variables=True)
 S.phi + S.r + S.theta
@@ -281,11 +282,11 @@ The correct answer should be:
 A [pull request](https://github.com/sympy/sympy/pull/13191) was made by Szymon to adapt `express` for transformation equations. Unfortunately, it is still unmerged. 
 
 I would like to start from the work done by Szymon and complete .   
-## How i fit in?
+## How I fit in?
 I have been contributing to Sympy for past 4-5 months and i am passionate about the project.
 
 I have had a course on **vector calculus**. The implementation is within limits of my mathematical knowledge.
-Among the many projects listed in ideas page, i found this project most interesting and within my capability.
+Among the many projects listed in ideas page, I found this project most interesting and within my capability.
 Some relevant courses which i have opted at university are mentioned below:
 * Introduction to Data Structures and Algorithms
 * Design and Analysis of Algorithms
