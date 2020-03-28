@@ -9,7 +9,7 @@ The following should be done for any new Pull Request(PR) made to this repositor
 
 #### When to create a new PR?
 
-A contributor should create a new pull request for an open issue, not closed ones. However, if an issue has more than one associated open pull request, then the best one is kept opened and the rest are closed in its favor. The following are the criteria for determining the best PR:
+A contributor should create a new pull request for open issues, not closed ones. However, if an issue has more than one associated open pull request, then the best one is kept opened and the rest are closed in its favor. The following are the criteria for determining the best PR:
 
 - Activity - If the author of the PR is active in maintaining the PR then it will be kept above other PRs.
 - Test Status - If the tests are passing for a PR then that PR will be considered better. This includes appropriate new tests.
