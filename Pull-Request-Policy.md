@@ -18,8 +18,7 @@ A contributor should create a new pull request for open issues, not closed ones.
 
 #### When to add `Could Close` to a PR?
 
-If the reviewers feel that a PR doesn't has any scope of improvements and couldn't be merged even after providing reviews then they can either ask the maintainers to add a Could Close label to the PR or they can do so by themselves if they have the access.
-For closing PRs, the policy at https://github.com/sympy/sympy/wiki/Closing-pull-requests should be followed.
+If the reviewers determine that a pull request should not be merged in its current state, then they can either ask the maintainers to add a "Could Close" label to the PR or they can do so by themselves if they have the access. For closing PRs, the policy at https://github.com/sympy/sympy/wiki/Closing-pull-requests should be followed.
 
 Some examples of the PRs that can be closed,
 
