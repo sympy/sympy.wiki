@@ -8,6 +8,8 @@ GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](ht
 
 GSoC 2020 Application Mohit Balwani: [Refactor the ODE module and make it fast](https://docs.google.com/document/d/1slfj2CJRgKpmf0zOW93YkxYUDUvutTmkDX6BmsFfmIs/edit?usp=sharing)
 
+GSoC 2020 Application Arpan Chattopadhyay: [SymEngine SymPy integration and SymPy core](https://github.com/sympy/sympy/wiki/GSoC-2020-proposal-Arpan-Chattopadhyay:-Improving-SymEngine-Sympy-Integration-by-working-on-SymPy-Modules-and-implementing-missing-features-from-SymPy-core-to-SymEngine)
+
 GSoC 2020 Application Naman Gera:  [Control theory: Implement a control systems package](https://docs.google.com/document/d/1Sifc2injFLrdsSfG7FCN0PN3ZRrwRXCaKVFUcjME2Kg/edit?usp=sharing)
 
 GSoC 2020 Application Mohit Gupta: [Group Theory](https://docs.google.com/document/d/1qFXjinWnO1NBQAeuHm_-ARVnlGM7Lx2XzZ3n2AXtc0Y/edit?usp=sharing)
@@ -15,7 +17,6 @@ GSoC 2020 Application Mohit Gupta: [Group Theory](https://docs.google.com/docume
 
 GSoC 2020 Application Omar Wagih: [Benchmarks and Performance](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Omar-Wagih:-Benchmarks-and-performance)
 
-GSoC 2020 Application Arpan Chattopadhyay: [SymEngine SymPy integration and SymPy core](https://github.com/sympy/sympy/wiki/GSoC-2020-proposal-Arpan-Chattopadhyay:-Improving-SymEngine-Sympy-Integration-by-working-on-SymPy-Modules-and-implementing-missing-features-from-SymPy-core-to-SymEngine)
 
 GSoC 2020 Application Moses Paul R: [Advancing SymPy Live and SymPy Gamma](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Moses-Paul-R:-Advancing-SymPy-Live-and-SymPy-Gamma)
 
