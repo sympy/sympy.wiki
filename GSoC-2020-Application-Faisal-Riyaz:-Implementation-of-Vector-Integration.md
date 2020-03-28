@@ -233,11 +233,11 @@ Differential area in general orthogonal curvilinear system is defined as
 
 **Example**
 ```python
->>> vectorField =  
+>>> vectorField = C.x**2*C.i + C.y**3*C.j + C.k 
 
 >>> volumeIntegrate(vectorField, Cur)
 
->>> scalarField = 
+>>> scalarField = C.x**2*C.y*C.z
 
 >>> volumeIntegrate(scalarField, Cur) 
 
