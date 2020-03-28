@@ -118,8 +118,12 @@ surfaceArea
 ```
 ### Volume
 This class represents a volume defined parametrically in space.
-### Parameters
-### Integration over Curve
+### Method
+volume
+
+**Example**
+>> Volume(S.r=2)
+## Integration over Curve
 Line integrals may appear in any one of these forms:
 
 1.    ![equation](https://latex.codecogs.com/gif.latex?%5Cint%20_%7BC%7D%20%5Cboldsymbol%7BV%7D.d%5Cboldsymbol%7Br%7D)
