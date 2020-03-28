@@ -102,8 +102,8 @@ curveLength
 
 **Example**
 ```python
->>> Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2))
->>> Curve(S.r=4, S.theta=t, (t, 0, pi))
+>>> curve1 = Curve(C.x=2*t**2, C.y=4*t, (t, 0, pi/2))
+>>> curve2 = Curve(S.r=4, S.theta=t, (t, 0, pi))
 ``` 
 ### Surface
 This class represents a surface defined parametrically in space. To define a surface, we need two paramters 
@@ -112,9 +112,9 @@ surfaceArea
 
 **Example**
 ```python
->>> Surface(C.x=r*cos(theta), C.y=r*sin(theta), C.z=r, (r, 0, 2), (theta, 0, 2*pi)) 
+>>> surface1 = Surface(C.x=r*cos(theta), C.y=r*sin(theta), C.z=r, (r, 0, 2), (theta, 0, 2*pi)) 
 
->>> Surface(S.r=4)
+>>> surface2 = Surface(S.r=4)
 ```
 ### Volume
 This class represents a volume defined parametrically in space.
@@ -123,7 +123,7 @@ volume
 
 **Example**
 ```python
->> Volume(S.r=2)
+>>> vol = Volume(S.r=2)
 ```
 ## Integration over Curve
 Line integrals may appear in any one of these forms:
