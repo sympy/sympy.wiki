@@ -219,6 +219,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  * Indexing BlockMatrix now more often produces correct results and remains unevaluated if a correct simplification is not possible. ([#19007](https://github.com/sympy/sympy/pull/19007) by [@jlherren](https://github.com/jlherren))
+
   * Added a function that rotates matrices by 90 degrees ([#18953](https://github.com/sympy/sympy/pull/18953) by [@iammosespaulr](https://github.com/iammosespaulr) and [@sylee957](https://github.com/sylee957))
 
   * sparsetools - `_doktocsr` now returns a MutableSparseMatrix ([#18940](https://github.com/sympy/sympy/pull/18940) by [@smichr](https://github.com/smichr))
