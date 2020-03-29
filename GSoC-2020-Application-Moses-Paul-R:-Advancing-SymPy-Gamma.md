@@ -263,10 +263,5 @@ I choose these priorities because NLP when implemented successfully could create
 
 ---
 
-### References  
-
-[1]. []()  
-
----  
-03.27.2020  
+03.30.2020  
 Moses Paul R  
