@@ -105,9 +105,13 @@ Some work has been done in pull request #17303. I will further continue this wor
 
 JUNE 30- JULY 2 : BUFFER TIME
 ### PHASE-2 :
+
 JULY 3- JULY 27:
+
 WEEK 1 : Week 1 is devoted in extending asymptotic series to various functions (continuing the previous work). 
+
 WEEK 2 : In 2nd week the work will be shifted to issue #14068, in this issue a lot of change needs to be done in  _eval_nseries of Mul . Kalevi Suominen has provided the path to work on the issue in  #14068, I will follow the path. This can simultaneously solve the issue #18008. 
+
 WEEK 3-4 : In 3rd week my target will be to make all the X-FAIL tests pass in series.limitseq. This may require some changes in the module which can take a time of 3-4 days. In the remaining 3rd week, the focus will be shifted in extending the support of rs_series to Puiseux series, as this may require additional week I have devoted 4th week to it as well.
 
 
@@ -115,9 +119,13 @@ WEEK 3-4 : In 3rd week my target will be to make all the X-FAIL tests pass in se
 
 
 ### PHASE-3:
+
 AUGUST 1- AUGUST 24:
+
 WEEK 1 : This week will be devoted in solving bugs related to ringseries. Issues like #10191, #10190, #9843 are open for quite a long time, I will work on these. Along with this I will work on  operations in FormalPowerSeries like reversion, or coefficient sequence of power of fps .
+
 WEEK 2 :  In this week, the focus will be on extension of asymptotic series with several variants of expansion for the same function .
+
 WEEK 3 : BUFFER WEEK
 
 
