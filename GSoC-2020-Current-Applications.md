@@ -25,3 +25,5 @@ GSoC 2020 Application Prakhar Saxena: [Continuum mechanics: Create a Rich Beam S
 GSoC 2020 Application Smit Gajjar: [Creating a Java Parser and Extending the C Parser for SymPy](https://docs.google.com/document/d/1HFWvBV-NjQVd2Tvv4-_tlNrGG52WWxJUlUlByLxfOog/edit?usp=sharing)
 
 GSoC 2020 Application Vatsal Srivastava: [Extending the categories module](https://docs.google.com/document/d/1jHe-sGRU24HvCRkkbY2NQGg3Se5u_WU3slnstm9_9LQ/edit?usp=sharing)
+
+GSoC 2020 Application Faisal Riyaz: [Implementation of Vector Integration](https://docs.google.com/document/d/1hfacSxzCB7znpgTMFet5DA9ETG-_RO2VC6ci3Wsn-Ws/edit?usp=sharing)
