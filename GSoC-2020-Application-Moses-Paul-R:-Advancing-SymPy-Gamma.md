@@ -1,4 +1,4 @@
-## Advancing SymPy Live and SymPy Gamma
+## Advancing SymPy Gamma
 
 To introduce Natural Language Processing to these projects to help them better translate expressions and queries to mathematical symbols.  
 To extend the parsing support for SymPy Gamma by including support for syntaxes from languages such as Julia, Matlab, Lua etc, which would improve the way SymPy Gamma queries are interpreted.  
@@ -12,7 +12,6 @@ To allow Tex to be interpreted by SymPy Gamma.
 * [Background and programming experience](#background-and-programming-experience)
 * [Contributions to SymPy](#contributions-to-sympy)
 * [Why Me?](#why-me)
-* [Abstract](#abstract)
 * [The Project](#the-project)
 * [Timeline](#timeline)
 * [Notes](#notes)
@@ -149,7 +148,7 @@ I’ve used the Google App Engine and am very comfortable with building web appl
 There seems to be no work done on NLP for understanding queries, I’ve seen lots of issues like these that would greatly benefit from a system of parsing queries using NLP.
 
 
-### Abstract
+### The Project
 
 SymPy Gamma is a simple web application based on Google App Engine that executes and displays the results of SymPy expressions as well as additional related computations, in a fashion similar to that of Wolfram|Alpha.
 I'd like to implement an nlp that converts textual queries such as `square root of 2` to `Sqrt(2) || 2**(1/2)` and so on.  
@@ -158,23 +157,40 @@ I intend to use the work of [Nikhil Mann](https://github.com/sympy/sympy/wiki/GS
 
 To allow Tex to be interpreted by SymPy Gamma. Say you input `\frac{1}{2}` to the SymPy Gamma, you get an error, I'd like to have it output `1/2`
 
-### The Project
+There are packages like mathparse which parse sentences like `one hundred times fifty four` and so on.
+There is another package that sympy already uses called [latex2sympy](https://github.com/augustt198/latex2sympy) that is based on [ANTLR](https://github.com/antlr/antlr4). This can already parse latex into sympy expressions.
 
+The idea is not to implement an NLP package from scratch as that would be a huge undertaking, but make use of existing technologies such as BERT , ANTLR4 and so on to help expedite the process.
+
+After the successful implementation of an NLP, the next step would be to integrate it into SymPy.
+That can be done either as a separate function or a class of functions.
+
+So SymPy Gamma can access it, so that the input provided via it, is converted into sympy expressions via the implemented functions.
 
 #### <u>Task 1</u> : 
 
 I plan to use resources such as [Text2Math](http://www.statnlp.org/wp-content/uploads/2019/08/Seq2Math.pdf), [Deep Learning for Symbolic Math](https://arxiv.org/pdf/1912.01412.pdf), [Querying using NLP](https://arxiv.org/ftp/arxiv/papers/1909/1909.01822.pdf) and [MathParse](https://github.com/gunthercox/mathparse)
-and so on to accomplish this. I’d have to do a lot of reading up and refreshing my knowledge base and I am willing to do so.
+and so on to accomplish this. I’d have to do a lot of reading up and refreshing my knowledge base.
 
 #### <u>Task 2</u> : 
 
+Start working on an appropriate class of functions to handle the parsing of queries.
+Try varying approaches to solve this problem.
+Implement a couple of approaches and benchmark them.
+Choose the most efficient approach.
+
 #### <u>Task 3</u> : 
 
+Upgrading the web framework that SymPy Gamma uses.
+The current one i.e Django is not the latest implementation.
+It also doesn't have support for python3, without which it would be improbable to use the latest distribution of SymPy because of python2.7 deprecation.
+ 
 #### <u>Task 4</u> : 
 
-#### <u>Task 5</u> : 
-
-#### <u>Task 6</u> : 
+Write tests for the parsing functions and rigorously test them.
+Putting them all together.
+Configuring the upgraded framework of SymPy Gamma to work with the newly created parsing functions.
+Bug Fixes, finding out the limits of usage and optimize for best user interaction.
 
 ___
 
@@ -190,14 +206,37 @@ I plan to use this time to get to know my mentors and go through the Codebase in
 #### Week 1, 2
 
 * Read existing work done on NLP for parsing mathematical expressions.  
+
 * Go through the existing codebase to figure out what technologies are most likely to help in the realization of this proposal's goals. 
+
 * Finalise the timeline for writing code and submitting PR's.  
+(#task-1)
 
 #### Week 3, 4
 
+* Start working on the parsing framework and functions.  
+
+* Look at more suitable web frameworks for SymPy Gamma since the current one is outdated and start upgrading it.
+(#task-2)
+(#task-3)
+
 #### Week 5, 6, 7
 
+* Finish upgrading the web framework and make the UI optimal for end users.  
+
+* Present a workable rough solution for the parsing functions.  
+
+* Start writing tests for said parsing framework.  
+(#task-3)
+
 #### Week 8, 9, 10
+
+* Integrate the parsing framework into SymPy, run tests and check compatibility issues.  
+
+* Integrate the upgraded SymPy framework with the parsing framework, run tests and check compatibility issues.    
+
+* Deploy to App-Engine and test it extensively.  
+(#task-3)
 
 #### Week 11, 12
 
@@ -205,11 +244,11 @@ I plan to use this time to get to know my mentors and go through the Codebase in
 
 * Complete Documentation and Testing.
 
-* Finalize Commits for Merging.
-
+* Finalize Commits for Merging.  
+(#task-4)
 #### Post GSoC period
 
-
+I do plan to continue contributing to SymPy after GSoC is complete, maybe even become a member in the future.
 
 ---
 
