@@ -18,7 +18,7 @@ GSoC 2020 Application Mohit Gupta: [Group Theory](https://docs.google.com/docume
 GSoC 2020 Application Omar Wagih: [Benchmarks and Performance](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Omar-Wagih:-Benchmarks-and-performance)
 
 
-GSoC 2020 Application Moses Paul R: [Advancing SymPy Live and SymPy Gamma](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Moses-Paul-R:-Advancing-SymPy-Live-and-SymPy-Gamma)
+GSoC 2020 Application Moses Paul R: [Advancing SymPy Gamma](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Moses-Paul-R:-Advancing-SymPy-Gamma)
 
 GSoC 2020 Application Prakhar Saxena: [Continuum mechanics: Create a Rich Beam Solver](https://docs.google.com/document/d/1hGJKekaSqNnQ5c2dxSg5zGYsRVYf3DYt8-MT1FBq2kk/edit?usp=sharing)
 
