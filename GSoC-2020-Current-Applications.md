@@ -27,3 +27,6 @@ GSoC 2020 Application Smit Gajjar: [Creating a Java Parser and Extending the C P
 GSoC 2020 Application Vatsal Srivastava: [Extending the categories module](https://docs.google.com/document/d/1jHe-sGRU24HvCRkkbY2NQGg3Se5u_WU3slnstm9_9LQ/edit?usp=sharing)
 
 GSoC 2020 Application Faisal Riyaz: [Implementation of Vector Integration](https://docs.google.com/document/d/1hfacSxzCB7znpgTMFet5DA9ETG-_RO2VC6ci3Wsn-Ws/edit?usp=sharing)
+
+GSoC 2020 Application Tieming Sun: [Classical Mechanics: Efficient Equation of Motion Generation with C++]
+(https://docs.google.com/document/d/13bsWvbPqdK9w6E-H2QpIhdxiL8Ym5P0yaZE-COIx6k0/edit?usp=sharing)
