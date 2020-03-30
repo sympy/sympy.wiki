@@ -84,6 +84,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  - Support `mpmath.matrix` in `sympify`. ([#18911](https://github.com/sympy/sympy/pull/18911) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
   * Adds simplification to `Pow._eval_nseries` resolving incorrect limit evaluation ([#18962](https://github.com/sympy/sympy/pull/18962) by [@sachin-4099](https://github.com/sachin-4099))
 
   - `doit(deep=False)` now evaluates `Add` and `Mul`. ([#18829](https://github.com/sympy/sympy/pull/18829) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
@@ -219,6 +221,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  - Fixed bug of `mpmath.matrix` transforming into wrong shape if used to create `Matrix`. ([#18911](https://github.com/sympy/sympy/pull/18911) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
+  - Improved `eigenvals` and `eigenvects` for floating point matrices using `mpmath`. ([#18911](https://github.com/sympy/sympy/pull/18911) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
+
   * Some expressions involving OneMatrix are now simplified. ([#19009](https://github.com/sympy/sympy/pull/19009) by [@jlherren](https://github.com/jlherren))
 
   * Indexing BlockMatrix now more often produces correct results and remains unevaluated if a correct simplification is not possible. ([#19007](https://github.com/sympy/sympy/pull/19007) by [@jlherren](https://github.com/jlherren))
