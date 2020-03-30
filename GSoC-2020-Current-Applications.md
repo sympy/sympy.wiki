@@ -22,7 +22,7 @@ GSoC 2020 Application Moses Paul R: [Advancing SymPy Gamma](https://github.com/s
 
 GSoC 2020 Application Prakhar Saxena: [Continuum mechanics: Create a Rich Beam Solver](https://docs.google.com/document/d/1hGJKekaSqNnQ5c2dxSg5zGYsRVYf3DYt8-MT1FBq2kk/edit?usp=sharing)
 
-GSoC 2020 Application Smit Gajjar: [Creating a Java Parser and Extending the C Parser for SymPy](https://docs.google.com/document/d/1HFWvBV-NjQVd2Tvv4-_tlNrGG52WWxJUlUlByLxfOog/edit?usp=sharing)
+GSoC 2020 Application Smit Gajjar: [Creating a Java Parser and Extending the C and Fortran Parsers](https://docs.google.com/document/d/1HFWvBV-NjQVd2Tvv4-_tlNrGG52WWxJUlUlByLxfOog/edit?usp=sharing)
 
 GSoC 2020 Application Vatsal Srivastava: [Extending the categories module](https://docs.google.com/document/d/1jHe-sGRU24HvCRkkbY2NQGg3Se5u_WU3slnstm9_9LQ/edit?usp=sharing)
 
