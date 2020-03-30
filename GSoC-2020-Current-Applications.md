@@ -32,3 +32,5 @@ GSoC 2020 Application Tieming Sun: [Classical Mechanics: Efficient Equation of M
 
 GSoC 2020 Application Jackson Morris:  [Generalizing Integration and Improving Transforms
 ](https://docs.google.com/document/d/1cYyk2beU8d4XLtBV_Z-j7XLUpF4JOgROv1mHEcB1_rc/edit?usp=sharing)
+
+GSoC 2020 Application Arpan Chattopadhyay: [SymEngine SymPy integration and SymPy core](https://github.com/sympy/sympy/wiki/GSoC-2020-proposal-Arpan-Chattopadhyay:-Improving-Assumptions-Module)
