@@ -29,3 +29,6 @@ GSoC 2020 Application Vatsal Srivastava: [Extending the categories module](https
 GSoC 2020 Application Faisal Riyaz: [Implementation of Vector Integration](https://docs.google.com/document/d/1hfacSxzCB7znpgTMFet5DA9ETG-_RO2VC6ci3Wsn-Ws/edit?usp=sharing)
 
 GSoC 2020 Application Tieming Sun: [Classical Mechanics: Efficient Equation of Motion Generation with C++](https://docs.google.com/document/d/13bsWvbPqdK9w6E-H2QpIhdxiL8Ym5P0yaZE-COIx6k0/edit?usp=sharing)
+
+GSoC 2020 Application Jackson Morris:  [Generalizing Integration and Improving Transforms
+](https://docs.google.com/document/d/1cYyk2beU8d4XLtBV_Z-j7XLUpF4JOgROv1mHEcB1_rc/edit?usp=sharing)
