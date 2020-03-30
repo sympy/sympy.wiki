@@ -112,7 +112,7 @@ a.simplify()
 ```
 ![Code Output](https://user-images.githubusercontent.com/28682735/77650109-da68c980-6f62-11ea-8ab2-8fecfecdddc8.png)  
 
-I am also quite familiar with version control softwares such as `git` and `GitHub`.
+I am also quite familiar with version control softwares such as  `git`  and  `GitHub`.
 
 
 ---
@@ -132,6 +132,8 @@ The following are the contributions I made to SymPy repository.
 **Issues raised** 
 
 * [#18986](https://github.com/sympy/sympy/issues/18986) :  Inconsistencies for expand_func and .expand for binomial  
+* [#19000](https://github.com/sympy/sympy/issues/19000) : Binomial for -ve values  
+* [#19030](https://github.com/sympy/sympy/issues/19030) : values passed to binomial().rewrite(gamma) || (factorial) don't agree with binomial()  
 
 ---
 ### Why Me
@@ -155,7 +157,7 @@ I'd like to implement an nlp that converts textual queries such as `square root 
 Extend SymPy Gamma such that it is able to map mathematical expressions from one programming language to SymPy expressions `f(x) = exp(-x) * cos(x); q = quadgk(f, 0, pi);` to `integrate(E**(-x), (x, 0, pi))`.  
 I intend to use the work of [Nikhil Mann](https://github.com/sympy/sympy/wiki/GSoC-2019-Report-Nikhil-Maan:-Creating-a-C-and-Fortran-parser-for-SymPy) and the work of others who have written parsers for various languages.  
 
-To allow Tex to be interpreted by SymPy Gamma. Say you input `\frac{1}{2}` to the SymPy Gamma, you get an error, I'd like to have it output `1/2`
+To allow Tex to be interpreted by SymPy Gamma. Say you input `\frac{1}{2}` to SymPy Gamma, you get an error, I'd like to have it output `1/2`
 
 There are packages like mathparse which parse sentences like `one hundred times fifty four` and so on.
 There is another package that sympy already uses called [latex2sympy](https://github.com/augustt198/latex2sympy) that is based on [ANTLR](https://github.com/antlr/antlr4). This can already parse latex into sympy expressions.
@@ -263,5 +265,5 @@ I choose these priorities because NLP when implemented successfully could create
 
 ---
 
-03.30.2020  
+03.31.2020  
 Moses Paul R  
