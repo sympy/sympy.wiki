@@ -2,6 +2,8 @@
 
 Add a link to your application on the wiki here.
 
+GSoC 2020 Application Vasileios Kalos: [Probability and Statistics](https://docs.google.com/document/d/1yn6LcXUE70FnSpQ7KQ3KbAwzuzLVtlSHF1sJO0E54tg/edit?usp=sharing)
+
 GSoC 2020 Application Praveen Kumar Sahu: [Improving Plotting Module](https://docs.google.com/document/d/1-1NZ4Q75Zy0Y6oIJMpvgOZda61UpBRQlI1gtEzitdpo/edit?usp=sharing)
 
 GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](https://drive.google.com/file/d/1kbgIRrrXABMxk-hXSW9ysHDx4RgG-k69/view?usp=sharing)
@@ -37,5 +39,4 @@ GSoC 2020 Application Jackson Morris:  [Generalizing Integration and Improving T
 
 GSoC 2020 Application Abhinav Anand:  [ENHANCEMENT OF NUMBER THEORY MODULE
 ](https://docs.google.com/document/d/1y_kLou7NwodV75puX88Lihdkx63sw5aQEc1zVuh8_NM/edit?usp=sharing)
-
 
