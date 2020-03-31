@@ -447,6 +447,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Order(0) now returns an object of Order Type ([#18629](https://github.com/sympy/sympy/pull/18629) by [@iamabhishek0](https://github.com/iamabhishek0))
 
 * sets
+  -  Added a new `DisjointUnion` class to compute the disjoint union of instances of `sympy.sets.sets.Set` ([#18861](https://github.com/sympy/sympy/pull/18861) by [@sava-1729](https://github.com/sava-1729))
+
   *  Added is_finite_set property in class Range ([#19016](https://github.com/sympy/sympy/pull/19016) by [@sava-1729](https://github.com/sava-1729))
 
   *    Added test case for sets with | operation ([#18576](https://github.com/sympy/sympy/pull/18576) by [@rashmi123456789](https://github.com/rashmi123456789))
