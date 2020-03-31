@@ -584,6 +584,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - `TensorIndexType.dim` is now a symbol and not `None` ([#17518](https://github.com/sympy/sympy/pull/17518) by [@drybalka](https://github.com/drybalka))
 
 * utilities
+  * Overflow condition and negative argument for 'ibin' added ([#18973](https://github.com/sympy/sympy/pull/18973) by [@Arpan612](https://github.com/Arpan612))
+
   * iterables - `uniq` will now raise a RuntimeError if a size change of the sequence is detected ([#18835](https://github.com/sympy/sympy/pull/18835) by [@smichr](https://github.com/smichr))
 
   * `iterables` now includes `is_palindromic` to check if a sequence (or slice thereof) is palindromic ([#18807](https://github.com/sympy/sympy/pull/18807) by [@smichr](https://github.com/smichr))
