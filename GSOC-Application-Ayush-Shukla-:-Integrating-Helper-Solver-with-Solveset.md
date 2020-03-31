@@ -5,15 +5,15 @@
 ## **You the person**
 Please put this information at the top of your proposal.
 
-Name:      Ayush Shukla
-Institute: Sardar Vallabhbhai National Institute of Technology (NIT) Surat, India
-Gmail:     ayu.svnit@gmail.com 
-           ayush.shukla2999@gmail.com 
-           u18ee078@eed.svnit.ac.in
-Github:    AyushGit123
-Gitter:    AyushGit123 (@AyushGit123)
-Timezone:  Indian Standard Time  (GMT+05:30 )
-Country:   India
+Name:      Ayush Shukla  
+Institute: Sardar Vallabhbhai National Institute of Technology (NIT) Surat, India    
+Gmail:     ayu.svnit@gmail.com     
+           ayush.shukla2999@gmail.com     
+           u18ee078@eed.svnit.ac.in    
+Github:    AyushGit123    
+Gitter:    AyushGit123 (@AyushGit123)    
+Timezone:  Indian Standard Time  (GMT+05:30 )    
+Country:   India    
 
 
 ## You the programmer
