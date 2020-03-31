@@ -398,6 +398,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  - Fixed IdentityFunction printing for LaTeX. ([#19032](https://github.com/sympy/sympy/pull/19032) by [@sylee957](https://github.com/sylee957))
+
   * Added `parenthesize_super` option to `LatexPrinter`. ([#18256](https://github.com/sympy/sympy/pull/18256) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
   * Removing python2 support from PythonCodePrinter ([#18381](https://github.com/sympy/sympy/pull/18381) by [@Smit-create](https://github.com/Smit-create))
