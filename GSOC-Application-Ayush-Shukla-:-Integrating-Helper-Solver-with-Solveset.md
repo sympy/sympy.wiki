@@ -1,8 +1,8 @@
-#**SymPy : Integrating helper solver with solveset**
+**S# ymPy : Integrating helper solver with solveset**
 
 ***
 
-##**You the person**
+## **You the person**
 Please put this information at the top of your proposal.
 
 Name:      Ayush Shukla
