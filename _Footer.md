@@ -1,1 +1,0 @@
-GSoC 2020 Application Vasileios Kalos: [Probability and Statistics](https://docs.google.com/document/d/1yn6LcXUE70FnSpQ7KQ3KbAwzuzLVtlSHF1sJO0E54tg/edit?usp=sharing)
