@@ -359,6 +359,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed aspect_ratio in plot ([#18537](https://github.com/sympy/sympy/pull/18537) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * Fixed an issue when calling factor() with an extension ([#19040](https://github.com/sympy/sympy/pull/19040) by [@iammosespaulr](https://github.com/iammosespaulr))
+
   * Combine factors of same multiplicity ([#18698](https://github.com/sympy/sympy/pull/18698) by [@Smit-create](https://github.com/Smit-create))
 
   *  Fixed initialization of `orig_ext` and added `from_AlgebraicField()` to `AlgebraicField`. ([#18669](https://github.com/sympy/sympy/pull/18669) by [@mohitacecode](https://github.com/mohitacecode))
