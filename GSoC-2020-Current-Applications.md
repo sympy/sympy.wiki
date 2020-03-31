@@ -20,7 +20,7 @@ GSoC 2020 Application Omar Wagih: [Benchmarks and Performance](https://github.co
 
 GSoC 2020 Application Moses Paul R: [Advancing SymPy Gamma](https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Moses-Paul-R:-Advancing-SymPy-Gamma)
 
-GSoC 2020 Application Prakhar Saxena: [Continuum mechanics: Create a Rich Beam Solver](https://docs.google.com/document/d/1hGJKekaSqNnQ5c2dxSg5zGYsRVYf3DYt8-MT1FBq2kk/edit?usp=sharing)
+GSoC 2020 Application Prakhar Saxena: [Continuum mechanics: Create a Rich Beam Solver](https://docs.google.com/document/d/1sYoj5F6A9tZEROYa7el6D6gqgqwRsX2qf6zX0Ejlu7Q/edit?usp=sharing)
 
 GSoC 2020 Application Smit Gajjar: [Creating a Java Parser and Extending the C and Fortran Parsers](https://docs.google.com/document/d/1HFWvBV-NjQVd2Tvv4-_tlNrGG52WWxJUlUlByLxfOog/edit?usp=sharing)
 
