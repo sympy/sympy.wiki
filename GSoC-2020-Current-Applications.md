@@ -6,7 +6,7 @@ GSoC 2020 Application Vasileios Kalos: [Probability and Statistics](https://docs
 
 GSoC 2020 Application Praveen Kumar Sahu: [Improving Plotting Module](https://docs.google.com/document/d/1-1NZ4Q75Zy0Y6oIJMpvgOZda61UpBRQlI1gtEzitdpo/edit?usp=sharing)
 
-GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](https://drive.google.com/file/d/1kbgIRrrXABMxk-hXSW9ysHDx4RgG-k69/view?usp=sharing)
+GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](https://drive.google.com/file/d/1rlmkMPaFhSO3l3X4lkgUBVNWdNNd1WJY/view?usp=sharing)
 
 GSoC 2020 Application Mohit Balwani: [Refactor the ODE module and make it fast](https://docs.google.com/document/d/1slfj2CJRgKpmf0zOW93YkxYUDUvutTmkDX6BmsFfmIs/edit?usp=sharing)
 
