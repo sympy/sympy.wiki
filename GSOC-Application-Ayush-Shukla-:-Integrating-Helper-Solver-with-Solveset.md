@@ -1,4 +1,4 @@
-**SymPy : Integrating helper solver with solveset**
+# **SymPy : Integrating helper solver with solveset**
 
 ***
 
