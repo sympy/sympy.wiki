@@ -124,6 +124,7 @@ The following are the contributions I made to SymPy repository.
 **Merged PRs**
 
 * [#18953](https://github.com/sympy/sympy/pull/18953) : Implemented a function called rot90 that rotates the matrix by 90 degrees.   
+* [#19040](https://github.com/sympy/sympy/pull/19040) :  Fixes Typo in factortools and removes XFail for test_issue_5786   
 
 **Open PRs**
 
