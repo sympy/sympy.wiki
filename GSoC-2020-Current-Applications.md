@@ -4,6 +4,8 @@ Add a link to your application on the wiki here.
 
 GSoC 2020 Application Vasileios Kalos: [Probability and Statistics](https://docs.google.com/document/d/1yn6LcXUE70FnSpQ7KQ3KbAwzuzLVtlSHF1sJO0E54tg/edit?usp=sharing)
 
+GSoC 2020 Application Prashant Rawat: [SymPy Live and SymPy Gamma](https://docs.google.com/document/d/1G3AOxwI-Kz6q1DFiQ1t9usI-AOXjAaSEdskuLonqhlg/edit?usp=sharing)
+
 GSoC 2020 Application Praveen Kumar Sahu: [Improving Plotting Module](https://docs.google.com/document/d/1-1NZ4Q75Zy0Y6oIJMpvgOZda61UpBRQlI1gtEzitdpo/edit?usp=sharing)
 
 GSoC 2020 Application Smit Lunagariya: [Improving and Extending stats module](https://drive.google.com/file/d/1rlmkMPaFhSO3l3X4lkgUBVNWdNNd1WJY/view?usp=sharing)
