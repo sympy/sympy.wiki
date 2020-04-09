@@ -90,6 +90,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * when `strict=True`, `as_int` will not convert True to 1 ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
+
   - Support `mpmath.matrix` in `sympify`. ([#18911](https://github.com/sympy/sympy/pull/18911) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
   * Adds simplification to `Pow._eval_nseries` resolving incorrect limit evaluation ([#18962](https://github.com/sympy/sympy/pull/18962) by [@sachin-4099](https://github.com/sachin-4099))
@@ -517,6 +519,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * no longer interpret 0./1. as bool when the other arg is not a Boolean ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
+
   - Fix solvers to handle binomials ([#18802](https://github.com/sympy/sympy/pull/18802) by [@sbt4104](https://github.com/sbt4104))
 
   - Rewrite equation as expression in `solveset`. ([#18670](https://github.com/sympy/sympy/pull/18670) by [@mohitacecode](https://github.com/mohitacecode))
