@@ -184,6 +184,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Copy edited the Special submodule to reflect the style guide for Google Season of Docs. ([#17844](https://github.com/sympy/sympy/pull/17844) by [@lglattly](https://github.com/lglattly))
 
 * geometry
+  * Line.bisectors will return the two perpendicular lines, bisecting the angles at the intersection of two linear entities and laying in the same plane as them ([#19094](https://github.com/sympy/sympy/pull/19094) by [@Jaime02](https://github.com/Jaime02) and [@smichr](https://github.com/smichr))
+
   * Added explicit optional parameters to Polygon and convex_hull ([#15757](https://github.com/sympy/sympy/pull/15757) by [@oscargus](https://github.com/oscargus))
 
   *  Added `bisectors` method for `Polygon` class. ([#18335](https://github.com/sympy/sympy/pull/18335) by [@namannimmo10](https://github.com/namannimmo10))
