@@ -90,6 +90,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  - Deprecated sympify automatically converting custom objects with `__str__` or `__repr__` implemented. ([#19006](https://github.com/sympy/sympy/pull/19006) by [@sylee957](https://github.com/sylee957))
+
   * when `strict=True`, `as_int` will not convert True to 1 ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
 
   - Support `mpmath.matrix` in `sympify`. ([#18911](https://github.com/sympy/sympy/pull/18911) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
