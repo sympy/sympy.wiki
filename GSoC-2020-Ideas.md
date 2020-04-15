@@ -1142,6 +1142,10 @@ Beginner
 
 There are no prequisites to this project.
 
+**Previous Work**
+
+https://github.com/sympy/sympy/pull/9835
+
 ## Classical Mechanics: Efficient Equation of Motion Generation with C++
 
 **Idea**
