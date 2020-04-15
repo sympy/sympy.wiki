@@ -75,6 +75,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixes Recursion Error in `AccumulationBounds.__pow__` by adding a check on denominator ([#18450](https://github.com/sympy/sympy/pull/18450) by [@Smit-create](https://github.com/Smit-create))
 
 * combinatorics
+  - Added Coset Class. ([#19077](https://github.com/sympy/sympy/pull/19077) by [@mohitacecode](https://github.com/mohitacecode) and [@sylee957](https://github.com/sylee957))
+
+  - Added SymmetricPermutationGroup Class. ([#19077](https://github.com/sympy/sympy/pull/19077) by [@mohitacecode](https://github.com/mohitacecode) and [@sylee957](https://github.com/sylee957))
+
   * Added schur number utilities in combinatorics ([#18667](https://github.com/sympy/sympy/pull/18667) by [@mijo2](https://github.com/mijo2) and [@slacker404](https://github.com/slacker404))
 
   * Raise exception with wrong size in Permutation. ([#18587](https://github.com/sympy/sympy/pull/18587) by [@Smit-create](https://github.com/Smit-create))
