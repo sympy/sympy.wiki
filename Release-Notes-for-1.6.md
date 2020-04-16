@@ -239,6 +239,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  * Powers of non-square matrices now always raise an error, even when constructed using `MatPow(...)`. ([#19104](https://github.com/sympy/sympy/pull/19104) by [@jlherren](https://github.com/jlherren))
+
   - ZeroMatrix will not be logically `False`. ([#19110](https://github.com/sympy/sympy/pull/19110) by [@sbt4104](https://github.com/sbt4104))
 
   - Added `connected_components` and `connected_components_decomposition` for matrix which decomposes a matrix into a block diagonal form. ([#19045](https://github.com/sympy/sympy/pull/19045) by [@sylee957](https://github.com/sylee957))
