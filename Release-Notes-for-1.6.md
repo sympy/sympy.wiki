@@ -357,6 +357,12 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
+  - added support for parsing binary operators `+`, `-`, `*`, `/`, `%`, `=`, `==`, `!=`, `<`, `<=`, ` >`, `>=`, `&&` and `||` in C parser ([#19029](https://github.com/sympy/sympy/pull/19029) by [@smitgajjar](https://github.com/smitgajjar))
+
+  - added support for parsing variable declarations and assignments, where one variable or a literal or any combination of them using binary operators is assigned to another variable in C parser ([#19029](https://github.com/sympy/sympy/pull/19029) by [@smitgajjar](https://github.com/smitgajjar))
+
+  - added support for variable declaration and assignment of boolean literal (`true` and `false`) as well as declaration of boolean data type in C parser ([#19029](https://github.com/sympy/sympy/pull/19029) by [@smitgajjar](https://github.com/smitgajjar))
+
   - Added the assignment case where character is assigned to an integer in C parser ([#18925](https://github.com/sympy/sympy/pull/18925) by [@smitgajjar](https://github.com/smitgajjar))
 
   - `parse_expr` can now be imported directly from sympy (`from sympy import parse_expr`). The various parsing transformers should still be imported from `sympy.parsing.sympy_parser`. ([#18074](https://github.com/sympy/sympy/pull/18074) by [@asmeurer](https://github.com/asmeurer))
