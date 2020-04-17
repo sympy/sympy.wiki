@@ -1,1 +1,0 @@
-GSoC 2020 Application Vikrant Malik: [Refactor ODE Solvers to Classes](https://drive.google.com/file/d/1zCzwawU0g528GglYLohv9laBQtDgjF-5/view?usp=sharing)
