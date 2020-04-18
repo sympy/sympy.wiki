@@ -359,6 +359,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
+  * Added 2 new rules for mathematica parser. ([#19135](https://github.com/sympy/sympy/pull/19135) by [@wuyudi](https://github.com/wuyudi))
+
   - added support for parsing binary operators `+`, `-`, `*`, `/`, `%`, `=`, `==`, `!=`, `<`, `<=`, ` >`, `>=`, `&&` and `||` in C parser ([#19029](https://github.com/sympy/sympy/pull/19029) by [@smitgajjar](https://github.com/smitgajjar))
 
   - added support for parsing variable declarations and assignments, where one variable or a literal or any combination of them using binary operators is assigned to another variable in C parser ([#19029](https://github.com/sympy/sympy/pull/19029) by [@smitgajjar](https://github.com/smitgajjar))
