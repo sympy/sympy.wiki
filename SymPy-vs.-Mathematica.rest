@@ -23,7 +23,7 @@ SymPy
 **Sympy** is a Python library for symbolic computation that aims to become a full-featured computer algebra system and to keep the code simple to promote extensibility and comprehensibility.
 
 SymPy was started by Ondřej Čertík in 2005 and he wrote some code in 2006 as well. In 11 March 2007, SymPy was released to the public.
-The latest stable release of SymPy is 1.5.1 (5 January 2020). As of beginning of December 2011 there have been over 848 people who contributed at least one commit to SymPy.
+The latest stable release of SymPy is 1.5.1 (5 January 2020). As of 20th of April 2020 there have been over 848 people who contributed at least one commit to SymPy.
 
 SymPy can be used:
 
