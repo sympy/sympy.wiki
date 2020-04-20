@@ -41,6 +41,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 ## Changes
 
 * assumptions
+  * `assumptions` will give the T/F assumptions of a symbol or expression ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
+  * `common_assumptions` returns the T/F assumptions in common amongst the given expressions ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
   * Added a `refine_matrixelement` function ([#18681](https://github.com/sympy/sympy/pull/18681) by [@Saanidhyavats](https://github.com/Saanidhyavats))
 
   *  Updated `Mul.is_imaginary` to support infinite values. ([#18192](https://github.com/sympy/sympy/pull/18192) by [@namannimmo10](https://github.com/namannimmo10))
@@ -96,6 +100,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Add with 2 args can evaluate as integer in more cases ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
+  * Mul with odd numerator and even denominator is recognized as rational but not integer ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
   - Deprecated sympify automatically converting custom objects with `__str__` or `__repr__` implemented. ([#19006](https://github.com/sympy/sympy/pull/19006) by [@sylee957](https://github.com/sylee957))
 
   * when `strict=True`, `as_int` will not convert True to 1 ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
