@@ -413,6 +413,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed aspect_ratio in plot ([#18537](https://github.com/sympy/sympy/pull/18537) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * `roots_quintic` now recognizes when there is no analytical solution ([#19165](https://github.com/sympy/sympy/pull/19165) by [@smichr](https://github.com/smichr))
+
   * any Expr with non-symbol generators will be refused by root-related public functions to minimize confusion (since roots of `cos(x) - 1` and `x - 1` are the same). ([#19117](https://github.com/sympy/sympy/pull/19117) by [@smichr](https://github.com/smichr))
 
   * RootOf results that are returned in root request will have a canonical `x` as their generator ([#19117](https://github.com/sympy/sympy/pull/19117) by [@smichr](https://github.com/smichr))
@@ -552,6 +554,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  * `collect` is more careful not to make invalid collection (e.g. factoring Rational out of a power's exponent) ([#19165](https://github.com/sympy/sympy/pull/19165) by [@smichr](https://github.com/smichr))
+
   * `fu` routine `TR11` has a helper that allows double angle reduction in fractions ([#18635](https://github.com/sympy/sympy/pull/18635) by [@smichr](https://github.com/smichr) and [@V1krant](https://github.com/V1krant))
 
   *  Fixing bug in cancel function ([#18107](https://github.com/sympy/sympy/pull/18107) by [@namannimmo10](https://github.com/namannimmo10))
