@@ -567,6 +567,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Use matrix exponential to solve homogeneous systems of first order ODEs with constant coefficients. ([#18720](https://github.com/sympy/sympy/pull/18720) by [@mijo2](https://github.com/mijo2) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - add a new reduced_separable method ([#19122](https://github.com/sympy/sympy/pull/19122) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * no longer interpret 0./1. as bool when the other arg is not a Boolean ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
