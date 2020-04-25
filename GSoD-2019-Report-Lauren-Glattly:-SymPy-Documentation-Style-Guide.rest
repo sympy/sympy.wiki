@@ -1,4 +1,4 @@
-This page summarizes the work carried out during the inaugural Google Season of Docs program for the SymPy project: `Consistency Across Docstrings <https://developers.google.com/season-of-docs/docs/participants/project-sympy>`_.
+This page summarizes the work carried out during the inaugural Google Season of Docs program for the SymPy project: `Consistency Across Docstrings <https://developers.google.com/season-of-docs/docs/2019/participants/project-sympy>`_.
 
 About Me
 ========
