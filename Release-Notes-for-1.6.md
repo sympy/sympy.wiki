@@ -606,6 +606,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Allowing the user to define custom distributions ([#19123](https://github.com/sympy/sympy/pull/19123) by [@Smit-create](https://github.com/Smit-create))
+
   * Added coskewness ([#18935](https://github.com/sympy/sympy/pull/18935) by [@Smit-create](https://github.com/Smit-create))
 
   * Added sampling methods for discrete random variables ([#18289](https://github.com/sympy/sympy/pull/18289) by [@Smit-create](https://github.com/Smit-create))
