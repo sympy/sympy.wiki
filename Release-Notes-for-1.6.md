@@ -371,6 +371,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
+  - added support for unary operators: unary plus(`+`), unary minus(`-`), pre/post increment(`++`), pre/post decrement(`--`) and logical NOT(`!`) in C parser ([#19140](https://github.com/sympy/sympy/pull/19140) by [@smitgajjar](https://github.com/smitgajjar))
+
+  - added support for parenthesized expression in C parser ([#19140](https://github.com/sympy/sympy/pull/19140) by [@smitgajjar](https://github.com/smitgajjar))
+
   * added support for `binom` ([#19147](https://github.com/sympy/sympy/pull/19147) by [@iammosespaulr](https://github.com/iammosespaulr))
 
   * Added 2 new rules for mathematica parser. ([#19135](https://github.com/sympy/sympy/pull/19135) by [@wuyudi](https://github.com/wuyudi))
