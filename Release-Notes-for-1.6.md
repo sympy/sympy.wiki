@@ -253,6 +253,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  - Fixed matrix creation from the list containg numpy ndarray. (e.g. `Matrix([np.array([1, 2]), np.array([1, 2])])`) ([#19229](https://github.com/sympy/sympy/pull/19229) by [@sylee957](https://github.com/sylee957))
+
   - Added `is_strongly_diagonally_dominant` and `is_weakly_diagonally_dominant` properties for `Matrix`. ([#19205](https://github.com/sympy/sympy/pull/19205) by [@sylee957](https://github.com/sylee957))
 
   * Powers of non-square matrices now always raise an error, even when constructed using `MatPow(...)`. ([#19104](https://github.com/sympy/sympy/pull/19104) by [@jlherren](https://github.com/jlherren))
