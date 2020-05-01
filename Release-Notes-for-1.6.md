@@ -41,6 +41,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 ## Changes
 
 * assumptions
+  * `assumptions` will give the T/F assumptions of a symbol or expression ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
+  * `common_assumptions` returns the T/F assumptions in common amongst the given expressions ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
   * Added a `refine_matrixelement` function ([#18681](https://github.com/sympy/sympy/pull/18681) by [@Saanidhyavats](https://github.com/Saanidhyavats))
 
   *  Updated `Mul.is_imaginary` to support infinite values. ([#18192](https://github.com/sympy/sympy/pull/18192) by [@namannimmo10](https://github.com/namannimmo10))
@@ -96,6 +100,12 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Mul.is_integer no longer rebuilds arguments into Mul ([#19182](https://github.com/sympy/sympy/pull/19182) by [@iammosespaulr](https://github.com/iammosespaulr))
+
+  * Add with 2 args can evaluate as integer in more cases ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
+  * Mul with odd numerator and even denominator is recognized as rational but not integer ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
+
   - Deprecated sympify automatically converting custom objects with `__str__` or `__repr__` implemented. ([#19006](https://github.com/sympy/sympy/pull/19006) by [@sylee957](https://github.com/sylee957))
 
   * when `strict=True`, `as_int` will not convert True to 1 ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
@@ -243,6 +253,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added a new function `bool_monomial` that returns the k-th monomial of a fixed ordered set of binary variables. ([#13686](https://github.com/sympy/sympy/pull/13686) by [@KonstantinTogoi](https://github.com/KonstantinTogoi))
 
 * matrices
+  - Fixed matrix creation from the list containg numpy ndarray. (e.g. `Matrix([np.array([1, 2]), np.array([1, 2])])`) ([#19229](https://github.com/sympy/sympy/pull/19229) by [@sylee957](https://github.com/sylee957))
+
+  - Added `is_strongly_diagonally_dominant` and `is_weakly_diagonally_dominant` properties for `Matrix`. ([#19205](https://github.com/sympy/sympy/pull/19205) by [@sylee957](https://github.com/sylee957))
+
   * Powers of non-square matrices now always raise an error, even when constructed using `MatPow(...)`. ([#19104](https://github.com/sympy/sympy/pull/19104) by [@jlherren](https://github.com/jlherren))
 
   - ZeroMatrix will not be logically `False`. ([#19110](https://github.com/sympy/sympy/pull/19110) by [@sbt4104](https://github.com/sbt4104))
@@ -361,6 +375,10 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
+  - added support for unary operators: unary plus(`+`), unary minus(`-`), pre/post increment(`++`), pre/post decrement(`--`) and logical NOT(`!`) in C parser ([#19140](https://github.com/sympy/sympy/pull/19140) by [@smitgajjar](https://github.com/smitgajjar))
+
+  - added support for parenthesized expression in C parser ([#19140](https://github.com/sympy/sympy/pull/19140) by [@smitgajjar](https://github.com/smitgajjar))
+
   * added support for `binom` ([#19147](https://github.com/sympy/sympy/pull/19147) by [@iammosespaulr](https://github.com/iammosespaulr))
 
   * Added 2 new rules for mathematica parser. ([#19135](https://github.com/sympy/sympy/pull/19135) by [@wuyudi](https://github.com/wuyudi))
@@ -405,6 +423,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Fixed aspect_ratio in plot ([#18537](https://github.com/sympy/sympy/pull/18537) by [@Smit-create](https://github.com/Smit-create))
 
 * polys
+  * `roots_quintic` now recognizes when there is no analytical solution ([#19165](https://github.com/sympy/sympy/pull/19165) by [@smichr](https://github.com/smichr))
+
   * any Expr with non-symbol generators will be refused by root-related public functions to minimize confusion (since roots of `cos(x) - 1` and `x - 1` are the same). ([#19117](https://github.com/sympy/sympy/pull/19117) by [@smichr](https://github.com/smichr))
 
   * RootOf results that are returned in root request will have a canonical `x` as their generator ([#19117](https://github.com/sympy/sympy/pull/19117) by [@smichr](https://github.com/smichr))
@@ -454,6 +474,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  - Fixed numpy printer raising error for unevaluated numeric power. ([#19170](https://github.com/sympy/sympy/pull/19170) by [@sylee957](https://github.com/sylee957))
+
   - Fixed IdentityFunction printing for LaTeX. ([#19032](https://github.com/sympy/sympy/pull/19032) by [@sylee957](https://github.com/sylee957))
 
   * Added `parenthesize_super` option to `LatexPrinter`. ([#18256](https://github.com/sympy/sympy/pull/18256) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
@@ -544,6 +566,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * There is a new `is_finiteset` property for sets which is a fuzzy bool indicating whether a set has a finite number of elements. ([#17848](https://github.com/sympy/sympy/pull/17848) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  * `collect` is more careful not to make invalid collection (e.g. factoring Rational out of a power's exponent) ([#19165](https://github.com/sympy/sympy/pull/19165) by [@smichr](https://github.com/smichr))
+
   * `fu` routine `TR11` has a helper that allows double angle reduction in fractions ([#18635](https://github.com/sympy/sympy/pull/18635) by [@smichr](https://github.com/smichr) and [@V1krant](https://github.com/V1krant))
 
   *  Fixing bug in cancel function ([#18107](https://github.com/sympy/sympy/pull/18107) by [@namannimmo10](https://github.com/namannimmo10))
@@ -553,6 +577,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Fix wrong results from `sqrtdenest()` with expressions containing `I`. ([#18042](https://github.com/sympy/sympy/pull/18042) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * solvers
+  * Use matrix exponential to solve homogeneous systems of first order ODEs with constant coefficients. ([#18720](https://github.com/sympy/sympy/pull/18720) by [@mijo2](https://github.com/mijo2) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - add a new reduced_separable method ([#19122](https://github.com/sympy/sympy/pull/19122) by [@RituRajSingh878](https://github.com/RituRajSingh878))
 
   * no longer interpret 0./1. as bool when the other arg is not a Boolean ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
@@ -590,6 +616,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   - Copy edited solvers.py to reflect the style guide for Google Season of Docs. ([#17921](https://github.com/sympy/sympy/pull/17921) by [@lglattly](https://github.com/lglattly))
 
 * stats
+  * Allowing the user to define custom distributions ([#19123](https://github.com/sympy/sympy/pull/19123) by [@Smit-create](https://github.com/Smit-create))
+
   * Added coskewness ([#18935](https://github.com/sympy/sympy/pull/18935) by [@Smit-create](https://github.com/Smit-create))
 
   * Added sampling methods for discrete random variables ([#18289](https://github.com/sympy/sympy/pull/18289) by [@Smit-create](https://github.com/Smit-create))
