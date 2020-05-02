@@ -474,6 +474,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added `get_KSY_Dixon_resultant()` and auxiliary methods for computing the KSY approach to Dixon's Resultant ([#17974](https://github.com/sympy/sympy/pull/17974) by [@ctsiagkalis](https://github.com/ctsiagkalis))
 
 * printing
+  * the inverse hyperbolic functions now respect the `inv_trig_style` printer setting ([#19235](https://github.com/sympy/sympy/pull/19235) by [@eric-wieser](https://github.com/eric-wieser))
+
   - Fixed numpy printer raising error for unevaluated numeric power. ([#19170](https://github.com/sympy/sympy/pull/19170) by [@sylee957](https://github.com/sylee957))
 
   - Fixed IdentityFunction printing for LaTeX. ([#19032](https://github.com/sympy/sympy/pull/19032) by [@sylee957](https://github.com/sylee957))
