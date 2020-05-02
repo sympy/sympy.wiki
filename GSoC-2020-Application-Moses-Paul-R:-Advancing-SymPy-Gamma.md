@@ -124,17 +124,25 @@ The following are the contributions I made to SymPy repository.
 **Merged PRs**
 
 * [#18953](https://github.com/sympy/sympy/pull/18953) : Implemented a function called rot90 that rotates the matrix by 90 degrees.   
-* [#19040](https://github.com/sympy/sympy/pull/19040) :  Fixes Typo in factortools and removes XFail for test_issue_5786   
+* [#19040](https://github.com/sympy/sympy/pull/19040) :  Fixes Typo in factortools and removes XFail for test_issue_5786 
+* [#19182](https://github.com/sympy/sympy/pull/19182) :  Fix Mul.is_integer  
+* [#19147](https://github.com/sympy/sympy/pull/19147) :  Add support for binom in latex  
+* [#19137](https://github.com/sympy/sympy/pull/19137) : Update cse_opts.py 
 
 **Open PRs**
 
 * [#18960](https://github.com/sympy/sympy/pull/18960) : Added a Class called multinomial, a generalisation of the binomial.  
+* [#19236](https://github.com/sympy/sympy/pull/19236) : fix holonomic caching error  
+* [#19223](https://github.com/sympy/sympy/pull/19223) : Fix Travis build config warnings  
 
 **Issues raised** 
 
 * [#18986](https://github.com/sympy/sympy/issues/18986) :  Inconsistencies for expand_func and .expand for binomial  
 * [#19000](https://github.com/sympy/sympy/issues/19000) : Binomial for -ve values  
 * [#19030](https://github.com/sympy/sympy/issues/19030) : values passed to binomial().rewrite(gamma) || (factorial) don't agree with binomial()  
+* [#19174](https://github.com/sympy/sympy/issues/19174) : test('sympy/integrals/tests/test_integrals.py') fails on master ?  
+* [#19222](https://github.com/sympy/sympy/issues/19222) : 'sympy/holonomic/tests/test_holonomic.py' fails on master ? 
+* [#19067](https://github.com/sympy/sympy/issues/19067) : unable to get a limiting value of gamma     
 
 ---
 ### Why Me
