@@ -103,13 +103,11 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 * core
   * Mul.is_integer no longer rebuilds arguments into Mul ([#19182](https://github.com/sympy/sympy/pull/19182) by [@iammosespaulr](https://github.com/iammosespaulr))
 
-  * Add with 2 args can evaluate as integer in more cases ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
-
   * Mul with odd numerator and even denominator is recognized as rational but not integer ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
 
   - Deprecated sympify automatically converting custom objects with `__str__` or `__repr__` implemented. ([#19006](https://github.com/sympy/sympy/pull/19006) by [@sylee957](https://github.com/sylee957))
 
-  * when `strict=True`, `as_int` will not convert True to 1 ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
+  * when `strict=True`, `as_int` will not convert `True` to `1` ([#19054](https://github.com/sympy/sympy/pull/19054) by [@smichr](https://github.com/smichr))
 
   - Support `mpmath.matrix` in `sympify`. ([#18911](https://github.com/sympy/sympy/pull/18911) by [@smichr](https://github.com/smichr) and [@sylee957](https://github.com/sylee957))
 
