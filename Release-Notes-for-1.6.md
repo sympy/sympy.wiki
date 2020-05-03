@@ -1,13 +1,14 @@
 These are the release notes for SymPy 1.6. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-
 SymPy 1.6 has not been released yet.
 
-This version of SymPy has been tested on Python 2.7, 3.5, 3.6, 3.7, 3.8 and
+This version of SymPy has been tested on Python 3.5, 3.6, 3.7, 3.8 and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
+
+Note in particular that SymPy 1.5.1 was the last release to support Python 2.7. SymPy 1.6 will not work on Python 2.7. Python 2.7 users should install SymPy 1.5.1 and will not be able to install any further SymPy updates without updating to Python 3.
 
 Install SymPy with
 
