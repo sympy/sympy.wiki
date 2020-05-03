@@ -213,7 +213,7 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   *  Add `__call__ `method in `Class Curve`. ([#18250](https://github.com/sympy/sympy/pull/18250) by [@namannimmo10](https://github.com/namannimmo10))
 
-  * Added new property for getting point's coordinates ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
+  * Point.coordinates was added as a meaningful alias for Point.args ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
 
 * integrals
   * Handling Float Integrals ([#18434](https://github.com/sympy/sympy/pull/18434) by [@Smit-create](https://github.com/Smit-create))
@@ -369,9 +369,9 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   * Added check for zero in is_nthpow_residue. ([#18129](https://github.com/sympy/sympy/pull/18129) by [@erdOne](https://github.com/erdOne))
 
-  - Added proper_divisor and proper_divisor_count functions ([#18085](https://github.com/sympy/sympy/pull/18085) by [@adhoc-king](https://github.com/adhoc-king) and [@czgdp1807](https://github.com/czgdp1807))
+  - Added `proper_divisor` and `proper_divisor_count` functions ([#18085](https://github.com/sympy/sympy/pull/18085) by [@adhoc-king](https://github.com/adhoc-king) and [@czgdp1807](https://github.com/czgdp1807))
 
-  * Proper exception when index 0 of sieve is accessed. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
+  * Proper exception when accessing index 0 of `sieve`. ([#18013](https://github.com/sympy/sympy/pull/18013) by [@JulienPalard](https://github.com/JulienPalard))
 
 * parsing
   - added support for unary operators: unary plus(`+`), unary minus(`-`), pre/post increment(`++`), pre/post decrement(`--`) and logical NOT(`!`) in C parser ([#19140](https://github.com/sympy/sympy/pull/19140) by [@smitgajjar](https://github.com/smitgajjar))
@@ -446,7 +446,7 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   * DEPRECATION: Passing Poly as the integrand to the `integrate` function or `Integral` class is now deprecated. Use the integrate method instead e.g. `Poly(x, x).integrate(x)` ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
-  * add condition for f == 0 to Piecewise solution for symbolic quartic polynomials ([#18571](https://github.com/sympy/sympy/pull/18571) by [@harsh9200](https://github.com/harsh9200))
+  * add condition for `f == 0` to Piecewise solution for symbolic quartic polynomials ([#18571](https://github.com/sympy/sympy/pull/18571) by [@harsh9200](https://github.com/harsh9200))
 
   * Fixed polynomial gcd bug ([#18566](https://github.com/sympy/sympy/pull/18566) by [@Smit-create](https://github.com/Smit-create))
 
