@@ -101,6 +101,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Cycle class is no longer mutable and can be regarded as a sparse representation of a permutation ([#17973](https://github.com/sympy/sympy/pull/17973) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * BREAKING CHANGE: Basic.has no longer accepts strings as input. For example in SymPy 1.5 you could do `Symbol('x').has('x')` and the string `'x'` passed to `has` would be sympified to a symbol so that the result would be `True`. In SymPy 1.6 this will raise an error because the string `'x'` can not be sympified using strict sympification. ([#19251](https://github.com/sympy/sympy/pull/19251) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Mul.is_integer no longer rebuilds arguments into Mul ([#19182](https://github.com/sympy/sympy/pull/19182) by [@iammosespaulr](https://github.com/iammosespaulr))
 
   * Mul with odd numerator and even denominator is recognized as rational but not integer ([#19155](https://github.com/sympy/sympy/pull/19155) by [@smichr](https://github.com/smichr))
