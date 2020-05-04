@@ -328,6 +328,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   - Fixed `MatPow(Inverse(A), 3)` and `Inverse(MatPow(A, 3))` canonicalized into different objects. ([#17872](https://github.com/sympy/sympy/pull/17872) by [@sylee957](https://github.com/sylee957))
 
+  * Improved inversion of block matrices by selecting an appropriate formula. ([#19215](https://github.com/sympy/sympy/pull/19215) by [@jlherren](https://github.com/jlherren))
+
 * ntheory
   *  the number of digits (like bit length) can now be specified for `digits` ([#18961](https://github.com/sympy/sympy/pull/18961) by [@Arpan612](https://github.com/Arpan612) and [@smichr](https://github.com/smichr))
 
