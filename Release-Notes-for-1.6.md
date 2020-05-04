@@ -217,6 +217,9 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
 
   * Point.coordinates was added as a meaningful alias for Point.args ([#18213](https://github.com/sympy/sympy/pull/18213) by [@Jaime02](https://github.com/Jaime02))
 
+* holonomic
+  * A cache mismatch error was fixed. ([#19248](https://github.com/sympy/sympy/pull/19248) by [@iammosespaulr](https://github.com/iammosespaulr) and [@smichr](https://github.com/smichr))
+
 * integrals
   * Handling Float Integrals ([#18434](https://github.com/sympy/sympy/pull/18434) by [@Smit-create](https://github.com/Smit-create))
 
