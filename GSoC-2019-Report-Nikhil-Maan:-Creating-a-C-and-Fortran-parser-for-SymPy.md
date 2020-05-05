@@ -97,7 +97,6 @@ Both the parsers have been merged into SymPy and are usable in the current devel
 - [Fortran Parser using Codegen AST](https://github.com/sympy/sympy/pull/17356)	**(Merged)**
 - [Creating a C Parser](https://github.com/sympy/sympy/pull/16974)	**(Merged)**
 
-The source code for the parsers can also be found at my [GSoC 2019 Repository](https://github.com/Sc0rpi0n101/GSoC-2019).
 
 ## The Meetings:
 
