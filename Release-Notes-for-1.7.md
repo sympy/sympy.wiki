@@ -32,4 +32,11 @@ There are no known backward compatibility breaks or deprecations in this release
 
 ## Changes
 
+* stats
+  * Added sampling methods for continuous variables ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
+
+  * Added `library` option in `sample` ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
+
+  *  `sample` returns an iterator object since version 1.7 ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
+
 ## Authors
