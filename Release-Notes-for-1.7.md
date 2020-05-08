@@ -32,6 +32,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
 ## Changes
 
+* polys
+  * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
+
 * stats
   * Added sampling methods for continuous variables ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
 
