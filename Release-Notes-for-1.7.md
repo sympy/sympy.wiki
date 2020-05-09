@@ -36,6 +36,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * stats
+  * Added Lomax and Bounded pareto distribution ([#19273](https://github.com/sympy/sympy/pull/19273) by [@Smit-create](https://github.com/Smit-create))
+
   * Added sampling methods for continuous variables ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
 
   * Added `library` option in `sample` ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
