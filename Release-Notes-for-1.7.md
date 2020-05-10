@@ -32,6 +32,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
 ## Changes
 
+* functions
+  * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
+
 * plotting
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
