@@ -418,6 +418,8 @@ To get the old behavior of `M.is_zero` in both old and new versions of sympy use
   * Added test for dynamicsymbols ([#18061](https://github.com/sympy/sympy/pull/18061) by [@Smit-create](https://github.com/Smit-create))
 
 * plotting
+  - Fixed plot3d_parametric_line plotting curves out of the box. ([#19284](https://github.com/sympy/sympy/pull/19284) by [@sylee957](https://github.com/sylee957))
+
   * Accept user passed `label` of the plots ([#19079](https://github.com/sympy/sympy/pull/19079) by [@Smit-create](https://github.com/Smit-create))
 
   * Removed all set_smart_bounds methods. ([#18870](https://github.com/sympy/sympy/pull/18870) by [@kamimura](https://github.com/kamimura))
