@@ -35,6 +35,13 @@ There are no known backward compatibility breaks or deprecations in this release
 * functions
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
+* parsing
+  - Added support for more data types in C parser: `signed char`, `unsigned char`, `short`, `short int`, `signed short`, `signed short int`, `unsigned short`, `unsigned short int`, `unsigned int`, `long`, `long int`, `signed long`, `signed long int`, `unsigned long`, `unsigned long int`, `double`, `long double`. Also, modified the data type for `int` and `float` to `intc` and `float32` respectively, replacing `integer` and `real` ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
+
+  - Added support for shorthand operators in C parser: `+=`, `-=`, `*=`, `/=` and `%=` ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
+
+  - Removed the assumption of value of a variable, if it is not initialized while variable declaration(e.g.; in case of `int a;`, the value of `a` was assumed to be `Integer(0)`, in case of `float b;`, the value of `b` was assumed to be `Float(0.0)` and in case of `bool c;`, the value of `c` was assumed to be `S.false`). Also, removed the assumption of default value of formal parameters while parameter declaration in function definition or function prototype (e.g.; in case of function definition `void func(int a, float b) { //some code }`, default value of formal parameters`a` and `b` were assumed to be `Integer(0)` and `Float(0.0)` respectively) ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
+
 * plotting
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
