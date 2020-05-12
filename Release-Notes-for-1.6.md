@@ -80,6 +80,10 @@ in addition to the automatic listing below.**
 
   *  Removed deprecated `StringIO` viewer option in `preview`. Deprecated since version `0.7.2`(Issue: #7083) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
 
+* sets
+
+  * Set now uses cooperative dispatch for binary operations so it is possible for non-Set Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Set. This also means that any non-Set Basic subclasses can not depend on e.g. `Set.__add__` to create `Union(a, b)`: if a class is not a subclass of Set and wants to define binary operations with Set it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 
 ## Changes
 
