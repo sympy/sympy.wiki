@@ -31,6 +31,28 @@ addition to the automatic change listed below.**
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
+* assumptions
+
+  *  Removed deprecated `Q.bounded` (use `Q.finite` instead). Deprecated since version `1.0` (issue: #9425) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+  *  Removed deprecated `Q.infinitesimal` (use `Q.zero` instead). Deprecated since version `1.0` (issue: #9675) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+  *  Removed deprecated `Q.infinity` (use `Q.infinte` instead). Deprecated since version  `1.0` (issue: #9426) ([#18390](https://github.com/sympy/sympy/pull/18390) by [@Smit-create](https://github.com/Smit-create))
+
+* calculus
+
+  * Deprecated ``evaluate`` argument in ``differentiate_finite`` for making non-conservative finite differences. ([#17881](https://github.com/sympy/sympy/pull/17881) by [@vezeli](https://github.com/vezeli))
+
+* combinatorics
+
+  - Using `Permutation.print_cyclic` will raise deprecation warnings ([#18033](https://github.com/sympy/sympy/pull/18033) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@souravgl0](https://github.com/souravgl0), and [@sylee957](https://github.com/sylee957))
+
+*core
+
+  * Deprecated sympify automatically converting custom objects with `__str__` or `__repr__` implemented. ([#19006](https://github.com/sympy/sympy/pull/19006) by [@sylee957](https://github.com/sylee957))
+
+  * Remove deprecated `bounded`, `unbounded` and `infinitesimal`. Deprecated since version `0.7.6` (issue #8071) ([#18503](https://github.com/sympy/sympy/pull/18503) by [@Smit-create](https://github.com/Smit-create))
+
 * matrices
   *  The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`.
   *  `Matrix.is_zero` is now always `False`.
@@ -38,6 +60,23 @@ in addition to the automatic listing below.**
 This is because in general `is_zero` means the number `zero` so a matrix can never be `zero`.
 
 To get the old behavior of `M.is_zero` in both old and new versions of sympy use `from sympy.core.logic import fuzzy_and; fuzzy_and(m.is_zero for m in M)`. (#18464 by @sylee957)
+
+* polys
+
+  * BREAKING CHANGE: Poly instances with different domains now always compare unequal with `p1 == p2` and `p1.eq(p2)`. Previously Poly instances that had the same expression and generators would compare equal even if the domains were different. In some cases it might be necessary to specify the domain when comparing e.g. `if p == Poly(x, x, domain='QQ')`. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * DEPRECATION: Mixing Poly with non-polynomial Expr in binary operations is now deprecated. For example `Poly(x, x) * exp(x)` will give a deprecation warning but still return the Expr `x*exp(x)` as before. If the Expr can be converted to Poly (e.g. `Poly(x, x) * x`) then a Poly will be returned. To get an Expr always use the `as_expr` method first to convert the Poly to an Expr. To get a Poly always use `as_poly` to convert the `Expr` to a `Poly`. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * DEPRECATION: Passing Poly as the integrand to the `integrate` function or `Integral` class is now deprecated. Use the integrate method instead e.g. `Poly(x, x).integrate(x)` ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* printing
+
+  * Removed deprecated `Ccodeprinter` (Use `C89Printer` or `C99Printer` instead). Deprecated since version `1.1` (Issue : #12220). ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  * Removed deprecated `file` viewer option in `preview`. Deprecated since version `0.7.3`(Issue: #7018) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
+  *  Removed deprecated `StringIO` viewer option in `preview`. Deprecated since version `0.7.2`(Issue: #7083) ([#18392](https://github.com/sympy/sympy/pull/18392) by [@risubaba](https://github.com/risubaba))
+
 
 ## Changes
 
