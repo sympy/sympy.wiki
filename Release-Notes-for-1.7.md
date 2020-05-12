@@ -48,6 +48,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * polys
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
+* printing
+  * `mat_symbol_style='bold'` no longer applies to subscripts of matrix symbols ([#19301](https://github.com/sympy/sympy/pull/19301) by [@eric-wieser](https://github.com/eric-wieser))
+
 * series
   * Replaces `xreplace()` with `subs()` in `rewrite() function of gruntz.py` resolving incorrect limit evaluations ([#19297](https://github.com/sympy/sympy/pull/19297) by [@sachin-4099](https://github.com/sachin-4099))
 
