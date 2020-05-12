@@ -51,6 +51,8 @@ in addition to the automatic listing below.**
 
   * Deprecated sympify automatically converting custom objects with `__str__` or `__repr__` implemented. ([#19006](https://github.com/sympy/sympy/pull/19006) by [@sylee957](https://github.com/sylee957))
 
+  * BREAKING CHANGE: Basic.has no longer accepts strings as input. For example in SymPy 1.5 you could do `Symbol('x').has('x')` and the string `'x'` passed to `has` would be sympified to a symbol so that the result would be `True`. In SymPy 1.6 this will raise an error because the string `'x'` can not be sympified using strict sympification. ([#19251](https://github.com/sympy/sympy/pull/19251) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Remove deprecated `bounded`, `unbounded` and `infinitesimal`. Deprecated since version `0.7.6` (issue #8071) ([#18503](https://github.com/sympy/sympy/pull/18503) by [@Smit-create](https://github.com/Smit-create))
 
   * Relational is no longer a subclass of Expr and does not produce nonsensical results in arithmetic operations. This affects all Relational subclasses (Eq, Ne, Gt, Ge, Lt, Le). It is no longer possible to call meaningless `Expr` methods like `as_coeff_Mul` on `Relational` instances. ([#18053](https://github.com/sympy/sympy/pull/18053) by [@oscarbenjamin](https://github.com/oscarbenjamin))
