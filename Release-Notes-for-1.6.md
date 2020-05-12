@@ -53,6 +53,10 @@ in addition to the automatic listing below.**
 
   * Remove deprecated `bounded`, `unbounded` and `infinitesimal`. Deprecated since version `0.7.6` (issue #8071) ([#18503](https://github.com/sympy/sympy/pull/18503) by [@Smit-create](https://github.com/Smit-create))
 
+  * Relational is no longer a subclass of Expr and does not produce nonsensical results in arithmetic operations. This affects all Relational subclasses (Eq, Ne, Gt, Ge, Lt, Le). It is no longer possible to call meaningless `Expr` methods like `as_coeff_Mul` on `Relational` instances. ([#18053](https://github.com/sympy/sympy/pull/18053) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Expr now uses cooperative dispatch for binary operations so it is possible for non-Expr Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Expr. This also means that any non-Expr Basic subclasses can not depend on `Expr.__add__` to create `Add(a, b)`: if a class is not a subclass of Expr and wants to define binary operations with Expr it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * matrices
   *  The `Matrix.is_zero` property has been renamed to `Matrix.is_zero_matrix`.
   *  `Matrix.is_zero` is now always `False`.
