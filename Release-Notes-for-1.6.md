@@ -68,6 +68,8 @@ in addition to the automatic listing below.**
 
 * polys
 
+  * BREAKING CHANGE: Poly and PurePoly now subclass Basic rather than Expr. This means that they no longer have various Expr methods such as `expand` that do not make sense for Poly. Use `as_expr` to convert the Poly to an Expr before using Expr methods. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * BREAKING CHANGE: Poly instances with different domains now always compare unequal with `p1 == p2` and `p1.eq(p2)`. Previously Poly instances that had the same expression and generators would compare equal even if the domains were different. In some cases it might be necessary to specify the domain when comparing e.g. `if p == Poly(x, x, domain='QQ')`. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * DEPRECATION: Mixing Poly with non-polynomial Expr in binary operations is now deprecated. For example `Poly(x, x) * exp(x)` will give a deprecation warning but still return the Expr `x*exp(x)` as before. If the Expr can be converted to Poly (e.g. `Poly(x, x) * x`) then a Poly will be returned. To get an Expr always use the `as_expr` method first to convert the Poly to an Expr. To get a Poly always use `as_poly` to convert the `Expr` to a `Poly`. ([#18613](https://github.com/sympy/sympy/pull/18613) by [@oscarbenjamin](https://github.com/oscarbenjamin))
