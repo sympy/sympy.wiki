@@ -88,6 +88,9 @@ in addition to the automatic listing below.**
 
   * Set now uses cooperative dispatch for binary operations so it is possible for non-Set Basic subclasses to override the behaviour of e.g. `a + b` where one of `a` or `b` is an instance of Set. This also means that any non-Set Basic subclasses can not depend on e.g. `Set.__add__` to create `Union(a, b)`: if a class is not a subclass of Set and wants to define binary operations with Set it must do so explicitly in its own `__add__` method. For classes depending on this this is not a backward compatible change. ([#18116](https://github.com/sympy/sympy/pull/18116) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* other
+
+  * Submodule names are no longer imported with `from sympy import *`. They can still be imported directly like `from sympy import core` or accessed like `sympy.core`, or like `sys.modules['sympy.simplify']` for modules that share names with SymPy functions. ([#18245](https://github.com/sympy/sympy/pull/18245) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Changes
 
@@ -753,11 +756,11 @@ in addition to the automatic listing below.**
 
   * Corrected an inconsistency in the "Advanced Expression Manipulation" section of the tutorial. ([#18287](https://github.com/sympy/sympy/pull/18287) by [@Smit-create](https://github.com/Smit-create))
 
-  - Submodule names are no longer imported with `from sympy import *`. They can still be imported directly like `from sympy import core` or accessed like `sympy.core`, or like `sys.modules['sympy.simplify']` for modules that share names with SymPy functions. ([#18245](https://github.com/sympy/sympy/pull/18245) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+  * Submodule names are no longer imported with `from sympy import *`. They can still be imported directly like `from sympy import core` or accessed like `sympy.core`, or like `sys.modules['sympy.simplify']` for modules that share names with SymPy functions. ([#18245](https://github.com/sympy/sympy/pull/18245) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * README.rst - Added the codecov Badge in readme.rst ([#18266](https://github.com/sympy/sympy/pull/18266) by [@Mohitbalwani26](https://github.com/Mohitbalwani26))
 
-  - updated the README.rst and doc/README.rst with links to the SymPy Documentation Style
+  * updated the README.rst and doc/README.rst with links to the SymPy Documentation Style
     Guide. ([#17922](https://github.com/sympy/sympy/pull/17922) by [@lglattly](https://github.com/lglattly))
 
 ## Authors
