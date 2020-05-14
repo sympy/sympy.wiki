@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.6. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.6 has not been released yet.
+SymPy 1.6rc1 can be installed for testing with pip. Please install it and report any issues you find. SymPy 1.6 final has not been released yet.
 
 This version of SymPy has been tested on Python 3.5, 3.6, 3.7, 3.8 and
 PyPy. See our [Python version support
