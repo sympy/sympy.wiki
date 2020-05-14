@@ -32,6 +32,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
 ## Changes
 
+* diffgeom
+  - Now, `Manifold`, `Patch` and `CoordSystem` are atomic object. Their `args` attribute will return an empty tuple. ([#19307](https://github.com/sympy/sympy/pull/19307) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
 * functions
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
