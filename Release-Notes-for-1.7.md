@@ -59,6 +59,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * Adds a condition to `limitinf() function of gruntz.py` resolving incorrect limit evaluations ([#19292](https://github.com/sympy/sympy/pull/19292) by [@sachin-4099](https://github.com/sachin-4099))
 
+* solvers
+  * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
+
 * stats
   * Added Lomax and Bounded pareto distribution ([#19273](https://github.com/sympy/sympy/pull/19273) by [@Smit-create](https://github.com/Smit-create))
 
