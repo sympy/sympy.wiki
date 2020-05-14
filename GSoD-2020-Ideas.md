@@ -5,6 +5,9 @@
 student, you are looking for [Google Summer of Code
 (GSoC)](https://summerofcode.withgoogle.com/). See [[GSoC-2020-Ideas]].**
 
+If you find an idea here interesting and want to discuss it with us, 
+you can contact us on the [mailing list](http://groups.google.com/group/sympy).
+
 SymPy has four main sources of technical writing.
 
 - The SymPy website: https://sympy.org. The sources for this are at
