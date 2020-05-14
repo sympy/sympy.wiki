@@ -39,6 +39,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
 * parsing
+  - Add more parsing rules and test examples. ([#19177](https://github.com/sympy/sympy/pull/19177) by [@wuyudi](https://github.com/wuyudi))
+
   - Added support for more data types in C parser: `signed char`, `unsigned char`, `short`, `short int`, `signed short`, `signed short int`, `unsigned short`, `unsigned short int`, `unsigned int`, `long`, `long int`, `signed long`, `signed long int`, `unsigned long`, `unsigned long int`, `double`, `long double`. Also, modified the data type for `int` and `float` to `intc` and `float32` respectively, replacing `integer` and `real` ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
 
   - Added support for shorthand operators in C parser: `+=`, `-=`, `*=`, `/=` and `%=` ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
