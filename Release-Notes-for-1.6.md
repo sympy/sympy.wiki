@@ -524,7 +524,7 @@ in addition to the automatic listing below.**
 
   * `interpolate` will no longer return nan when `x` is a supplied coordinate ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
 
-  * `interpolating_poly` will raise an error if either `x` is not a symbol ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
+  * `interpolating_poly` will raise an error if `x` is not symbolic ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
 
   * `interpolating_poly` will raise an error if `X` or `Y` depend on `x` ([#18030](https://github.com/sympy/sympy/pull/18030) by [@smichr](https://github.com/smichr))
 
