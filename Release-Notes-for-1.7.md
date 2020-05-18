@@ -41,6 +41,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * functions
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
+* matrices
+  * `Determinant` is now considered commutative. ([#19354](https://github.com/sympy/sympy/pull/19354) by [@eric-wieser](https://github.com/eric-wieser))
+
 * parsing
   - Add more parsing rules and test examples. ([#19177](https://github.com/sympy/sympy/pull/19177) by [@wuyudi](https://github.com/wuyudi))
 
