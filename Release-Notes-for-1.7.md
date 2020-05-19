@@ -42,6 +42,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - Added `Matrix.companion` for creating dense companion matrix. ([#19339](https://github.com/sympy/sympy/pull/19339) by [@sylee957](https://github.com/sylee957))
+
+  - Added `CompanionMatrix` for creating a symbolic companion matrix. ([#19339](https://github.com/sympy/sympy/pull/19339) by [@sylee957](https://github.com/sylee957))
+
   - `Matrix([]).eigenvals(multiple=True)` will give an empty list instead of an empty dict. ([#19355](https://github.com/sympy/sympy/pull/19355) by [@sylee957](https://github.com/sylee957))
 
   * `Determinant` is now considered commutative. ([#19354](https://github.com/sympy/sympy/pull/19354) by [@eric-wieser](https://github.com/eric-wieser))
