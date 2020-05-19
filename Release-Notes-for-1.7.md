@@ -42,6 +42,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - `QRdecomposition` will return matrices with zero rows and columns for zero rank matrices. e.g. `Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])` will be decomposed with `Matrix(3, 0, [])` and `Matrix(0, 3, [])` ([#19319](https://github.com/sympy/sympy/pull/19319) by [@sylee957](https://github.com/sylee957))
+
   - Added `Matrix.companion` for creating dense companion matrix. ([#19339](https://github.com/sympy/sympy/pull/19339) by [@sylee957](https://github.com/sylee957))
 
   - Added `CompanionMatrix` for creating a symbolic companion matrix. ([#19339](https://github.com/sympy/sympy/pull/19339) by [@sylee957](https://github.com/sylee957))
