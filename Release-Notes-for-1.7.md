@@ -62,6 +62,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * tuples of one element now include the usual trailing comma ([#19348](https://github.com/sympy/sympy/pull/19348) by [@eric-wieser](https://github.com/eric-wieser))
+
   * `mat_symbol_style='bold'` no longer applies to subscripts of matrix symbols ([#19301](https://github.com/sympy/sympy/pull/19301) by [@eric-wieser](https://github.com/eric-wieser))
 
 * series
