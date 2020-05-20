@@ -98,6 +98,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * Added `is_random` in `sympy.stats.rv` to check if expression contains random variables ([#19304](https://github.com/sympy/sympy/pull/19304) by [@Smit-create](https://github.com/Smit-create))
+
   * `expand` added in `sympy.stats.symbolic_rv` API. ([#19295](https://github.com/sympy/sympy/pull/19295) by [@Smit-create](https://github.com/Smit-create))
 
   * Added Lomax and Bounded pareto distribution ([#19273](https://github.com/sympy/sympy/pull/19273) by [@Smit-create](https://github.com/Smit-create))
