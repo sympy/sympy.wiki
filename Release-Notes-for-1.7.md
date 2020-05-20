@@ -33,6 +33,18 @@ There are no known backward compatibility breaks or deprecations in this release
 ## Changes
 
 * core
+  * `Sum` is now included in `count_ops` results ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
+
+  * `match` has been optimized to improve term-matching in Add ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
+
+  * `match` will automatically ignore bound symbols when matching ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
+
+  * `match` results will no longer contain extraneous symbols (only those requested) ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
+
+  * `as_dummy` should give a canonical result for expressions having bound symbols ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
+
+  * Lambdas written in terms of different symbols will no longer compare equal; this was an abuse of the Python `==` operator ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
+
   * expr: A new method `is_meromorphic` is added. ([#19306](https://github.com/sympy/sympy/pull/19306) by [@jksuom](https://github.com/jksuom))
 
 * diffgeom
@@ -78,6 +90,9 @@ There are no known backward compatibility breaks or deprecations in this release
   * Replaces `xreplace()` with `subs()` in `rewrite() function of gruntz.py` resolving incorrect limit evaluations ([#19297](https://github.com/sympy/sympy/pull/19297) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Adds a condition to `limitinf() function of gruntz.py` resolving incorrect limit evaluations ([#19292](https://github.com/sympy/sympy/pull/19292) by [@sachin-4099](https://github.com/sachin-4099))
+
+* sets
+  * ImageSets with Lambdas having different symbols will no longer compare equal and should be compared like `a.dummy_eq(b)` ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
 * solvers
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
