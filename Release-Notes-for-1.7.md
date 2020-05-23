@@ -32,6 +32,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
 ## Changes
 
+* algebras
+  * Added DocString for integrate function of quaternion class. ([#19410](https://github.com/sympy/sympy/pull/19410) by [@mohitshah3111999](https://github.com/mohitshah3111999))
+
 * core
   * `Sum` is now included in `count_ops` results ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
