@@ -886,7 +886,9 @@ Thanks to everyone who contributed to this release!
 
 ## Release files and SHA256 hashes
 
+```
 7af1e11e9fcb72362c47a481dc010e518cfcb60a594d1ee8bd268f86ea7d6cbf	sympy-1.6-py3-none-any.whl
 9769e3d2952e211b1245f1d0dfdbfbdde1f7779a3953832b7dd2b88a21ca6cc6	sympy-1.6.tar.gz
 036dcd3d69ffcb5b257491ee727b30139b49340af8a56fac96243607179d21d5	sympy-docs-html-1.6.zip
 a1e35cdfc62a30d912b172c0bcc2f5630c79d43052a864a3267386a892ac483a	sympy-docs-pdf-1.6.pdf
+```
