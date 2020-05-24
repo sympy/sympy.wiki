@@ -36,6 +36,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added DocString for integrate function of quaternion class. ([#19410](https://github.com/sympy/sympy/pull/19410) by [@mohitshah3111999](https://github.com/mohitshah3111999))
 
 * core
+  * Fixes `_eval_nseries()` function of `mul.py` ([#19369](https://github.com/sympy/sympy/pull/19369) by [@sachin-4099](https://github.com/sachin-4099))
+
   * `Sum` is now included in `count_ops` results ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
   * `match` has been optimized to improve term-matching in Add ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
