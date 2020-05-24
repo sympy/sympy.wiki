@@ -18,13 +18,6 @@ or if you use Anaconda
 
     conda install sympy
 
-## Highlights
-
-There are many changes in 1.6 (see below). Some of the highlights are
-
-**Please feel free to manually add any major changes for this release here, in
-addition to the automatic change listed below.**
-
 ## Backwards compatibility breaks and deprecations
 
 **Please manually add any backwards compatibility breaks or
