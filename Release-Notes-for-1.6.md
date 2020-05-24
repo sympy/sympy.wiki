@@ -757,3 +757,136 @@ in addition to the automatic listing below.**
     Guide. ([#17922](https://github.com/sympy/sympy/pull/17922) by [@lglattly](https://github.com/lglattly))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 117 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 73 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- abhinav28071999*
+- Abhishek*
+- adhoc-king
+- aditisingh2362*
+- Harsh Agarwal
+- Sachin Agarwal
+- Akash Agrawall*
+- alejandro*
+- Abhinav Anand
+- Mohit Balwani
+- BasileiosKal*
+- Oscar Benjamin
+- Francesco Bonazzi
+- Ebrahim Byagowi*
+- Thomas A Caswell*
+- Ondřej Čertík
+- Chanakya-Ekbote*
+- Arpan Chattopadhyay*
+- Riyan Dhiman*
+- Bradley Dowling*
+- erdOne*
+- faizan2700*
+- Smit Gajjar*
+- Tim Gates*
+- Naman Gera*
+- Gina*
+- Lauren Glattly
+- Sourav Goyal*
+- gregmedlock*
+- Michal Grňo*
+- Bhaskar Gupta*
+- Anubhav Gupta*
+- Mohit Gupta*
+- Oscar Gustafsson
+- Johan Guzman*
+- Johannes Hartung*
+- Ashutosh Hathidara*
+- Jean-Luc Herren*
+- Thomas Hickman
+- Jerry James*
+- Shubham Kumar Jha
+- Milan Jolly*
+- Lucas Jones
+- Jonty16117*
+- Ishan Joshi
+- Vasileios Kalos*
+- kamimura*
+- Hugo van Kemenade
+- Dhruv Kothari*
+- Amit Kumar
+- Akira Kyle*
+- Steven Lee
+- S.Y. Lee
+- Stephen Loo
+- Smit Lunagariya*
+- Nikhil Maan
+- Colin B. Macdonald
+- Vikrant Malik*
+- Maria Marginean*
+- Alex Meiburg*
+- Dhruv Mendiratta*
+- Aaron Meurer
+- mohit*
+- Jason Moore
+- Sandeep Murthy*
+- Namannimmo*
+- Neil*
+- Julien Palard*
+- ILLIA PCHALINTSAU*
+- prshnt19*
+- Psycho-Pirate*
+- Tomasz Pytel
+- Moses Paul R*
+- Jaime R*
+- rbl*
+- Jaime Resano*
+- risubaba*
+- Riyan*
+- Faisal Riyaz
+- Matthew Rocklin
+- Calvin Jay Ross*
+- Denys Rybalka
+- Hardik Saini*
+- sbt4104*
+- Gilles Schintgen
+- Nico Schlömer
+- Rashmi Shehana*
+- Vighnesh Shenoy
+- Jason Siefken
+- Ritu Raj Singh
+- Gagandeep Singh
+- Rajiv Ranjan Singh
+- slacker404*
+- Chris Smith
+- Jisoo Song*
+- Vatsal Srivastava*
+- Kalevi Suominen
+- Divyanshu Thakur
+- Martin Thoma*
+- Shubham Thorat*
+- TitanSnow
+- tnzl*
+- Konstantin Togoi
+- Seth Troisi*
+- Charalampos Tsiagkalis
+- Georgios Giapitzakis Tzintanos*
+- V1krant*
+- Akash Vaish
+- Zlatan Vasović*
+- Saanidhya vats*
+- vezeli*
+- Omar Wagih*
+- Ethan Ward
+- Eric Wieser*
+- wuyudi*
+- Srinivasa Arun Yeragudipati
+- Velibor Zeli
+
+## Release files and SHA256 hashes
+
+7af1e11e9fcb72362c47a481dc010e518cfcb60a594d1ee8bd268f86ea7d6cbf	sympy-1.6-py3-none-any.whl
+9769e3d2952e211b1245f1d0dfdbfbdde1f7779a3953832b7dd2b88a21ca6cc6	sympy-1.6.tar.gz
+036dcd3d69ffcb5b257491ee727b30139b49340af8a56fac96243607179d21d5	sympy-docs-html-1.6.zip
+a1e35cdfc62a30d912b172c0bcc2f5630c79d43052a864a3267386a892ac483a	sympy-docs-pdf-1.6.pdf
