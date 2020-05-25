@@ -92,6 +92,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `mat_symbol_style='bold'` no longer applies to subscripts of matrix symbols ([#19301](https://github.com/sympy/sympy/pull/19301) by [@eric-wieser](https://github.com/eric-wieser))
 
 * series
+  - Fixed wrong computations of `fourier_series` for even or odd functions with `limits` that are specified non-central. ([#19382](https://github.com/sympy/sympy/pull/19382) by [@sylee957](https://github.com/sylee957))
+
   * Replaces `xreplace()` with `subs()` in `rewrite() function of gruntz.py` resolving incorrect limit evaluations ([#19297](https://github.com/sympy/sympy/pull/19297) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Adds a condition to `limitinf() function of gruntz.py` resolving incorrect limit evaluations ([#19292](https://github.com/sympy/sympy/pull/19292) by [@sachin-4099](https://github.com/sachin-4099))
