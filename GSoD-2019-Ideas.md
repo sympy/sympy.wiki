@@ -131,6 +131,8 @@ https://github.com/symengine/symengine points to sympy.org). There is https://sy
 
 - **SymEngine.** Create a webpage with documentation. The documentation should be generated from the source code, probably using Doxygen, and probably converted to Sphinx. Improve the documentation in the source code to look nice.
 
+- **Modernizing the SymPy website.** https://sympy.org is the main "face" of the SymPy project. It could use some attention and modernization to give it a more professional look and organize the information in an optimal fashion. NumPy recently improved their website (see https://numpy.org) with a modern theme and showcases of downstream projects that highlight NumPy's importance to science and other domains. Some of the ideas they implemented may be useful to implement on SymPy's website. This project would assess the current state and usefulness of the SymPy website, gather user and developer opinion on what could be improved, and update the website with a fresh look, layout, and information.
+
 - **Other.** If you have an idea that isn't listed on this page, please
   let us know. We are not technical writers, so we do not necessarily even know in
   what ways our technical documentation should be improved.
