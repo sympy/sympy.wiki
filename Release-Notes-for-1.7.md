@@ -109,6 +109,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * sets
   * ImageSets with Lambdas having different symbols will no longer compare equal and should be compared like `a.dummy_eq(b)` ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
+* simplify
+  * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
+
 * solvers
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
