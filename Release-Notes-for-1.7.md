@@ -35,6 +35,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * algebras
   * Added DocString for integrate function of quaternion class. ([#19410](https://github.com/sympy/sympy/pull/19410) by [@mohitshah3111999](https://github.com/mohitshah3111999))
 
+* codegen
+  * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
+
 * core
   * Fixes `_eval_nseries()` function of `mul.py` ([#19369](https://github.com/sympy/sympy/pull/19369) by [@sachin-4099](https://github.com/sachin-4099))
 
