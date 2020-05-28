@@ -118,6 +118,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * Added Sampling from external libraries for all the random variables of sympy ([#19342](https://github.com/sympy/sympy/pull/19342) by [@Smit-create](https://github.com/Smit-create))
+
   * Added `doit` method in `Expectation` and made `E` to call `Expectation` ([#19290](https://github.com/sympy/sympy/pull/19290) by [@Smit-create](https://github.com/Smit-create))
 
   * Added `is_random` in `sympy.stats.rv` to check if expression contains random variables ([#19304](https://github.com/sympy/sympy/pull/19304) by [@Smit-create](https://github.com/Smit-create))
