@@ -39,6 +39,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
 
 * core
+  * When creating an Add or Mul with evaluate=False identities (0 or 1) are no longer removed. ([#19450](https://github.com/sympy/sympy/pull/19450) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixes `_eval_nseries()` function of `mul.py` ([#19369](https://github.com/sympy/sympy/pull/19369) by [@sachin-4099](https://github.com/sachin-4099))
 
   * `Sum` is now included in `count_ops` results ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
@@ -95,6 +97,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * Printing unevaluated Muls with multiple Number factors will show all factors strictly in order. Identities will also be shown explicitly. ([#19450](https://github.com/sympy/sympy/pull/19450) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * user types that implement `_latex` are now printed as LaTeX when embedded within builtin collections like ``list`` or ``dict``. ([#19389](https://github.com/sympy/sympy/pull/19389) by [@eric-wieser](https://github.com/eric-wieser))
 
   * fixed a bug where `srepr` function would not print dictionary and set properly ([#19346](https://github.com/sympy/sympy/pull/19346) by [@rational-kunal](https://github.com/rational-kunal))
