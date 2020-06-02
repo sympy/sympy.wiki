@@ -39,6 +39,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
 
 * core
+  * **DEPRECATION**: Using non-Expr args in Add, Mul or Pow is now deprecated ([#19445](https://github.com/sympy/sympy/pull/19445) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * When creating an Add or Mul with evaluate=False identities (0 or 1) are no longer removed. ([#19450](https://github.com/sympy/sympy/pull/19450) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixes `_eval_nseries()` function of `mul.py` ([#19369](https://github.com/sympy/sympy/pull/19369) by [@sachin-4099](https://github.com/sachin-4099))
