@@ -79,6 +79,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `Determinant` is now considered commutative. ([#19354](https://github.com/sympy/sympy/pull/19354) by [@eric-wieser](https://github.com/eric-wieser))
 
 * parsing
+  - `parse_latex` can parse expressions with amsmath spacing ([#19475](https://github.com/sympy/sympy/pull/19475) by [@sylee957](https://github.com/sylee957))
+
   - Added parsing of `\exp` in `parse_latex`. ([#19395](https://github.com/sympy/sympy/pull/19395) by [@sylee957](https://github.com/sylee957))
 
   - Add more parsing rules and test examples. ([#19177](https://github.com/sympy/sympy/pull/19177) by [@wuyudi](https://github.com/wuyudi))
