@@ -127,6 +127,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Adds a condition to `limitinf() function of gruntz.py` resolving incorrect limit evaluations ([#19292](https://github.com/sympy/sympy/pull/19292) by [@sachin-4099](https://github.com/sachin-4099))
 
 * sets
+  * Fixed `ConditionSet.dummy_eq()` and `ConditionSet.as_dummy()`. ([#19502](https://github.com/sympy/sympy/pull/19502) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixed `ConditionSet.subs()` in the case where the substitution targets a free symbol. ([#19495](https://github.com/sympy/sympy/pull/19495) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed `_infimum_key` sorting key. ([#19437](https://github.com/sympy/sympy/pull/19437) by [@gschintgen](https://github.com/gschintgen))
