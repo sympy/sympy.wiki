@@ -65,6 +65,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Now, `Manifold`, `Patch` and `CoordSystem` are atomic object. Their `args` attribute will return an empty tuple. ([#19307](https://github.com/sympy/sympy/pull/19307) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
+  * Adds `_eval_rewrite_as_factorial()` and `_eval_rewrite_as_gamma()`  functionalities for `subfactorial` ([#19515](https://github.com/sympy/sympy/pull/19515) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Fixed `cot.as_real_imag` (sign error in imaginary part) ([#19468](https://github.com/sympy/sympy/pull/19468) by [@DaveWitteMorris](https://github.com/DaveWitteMorris) and [@gschintgen](https://github.com/gschintgen))
 
   * Corrects the `_eval_as_leading_term()` method of `tan` and `sec` functions ([#19461](https://github.com/sympy/sympy/pull/19461) by [@sachin-4099](https://github.com/sachin-4099))
