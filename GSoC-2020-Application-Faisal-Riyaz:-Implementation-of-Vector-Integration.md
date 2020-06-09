@@ -5,7 +5,7 @@
 | **Name**  | Faisal Riyaz  |
 |  **University** |  [Aligarh Muslim University](https://www.amu.ac.in/) |
 | **Email**  | [faisalriyaz011@gmail.com](mailto:faisalriyaz011@gmail.com) |
-| **Github Handle**  | [FrackeR011](https://github.com/FrackeR011)  |
+| **Github Handle**  | [friyaz](https://github.com/friyaz)  |
 | **Time zone**  |  IST (UTC +5:30) |
 ## Personal Background
 I am Faisal Riyaz, a third year undergraduate student at Aligarh Muslim University, Aligarh. I am pursuing a degree in Computer Engineering.
