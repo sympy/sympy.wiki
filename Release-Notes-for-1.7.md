@@ -166,6 +166,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   *  `sample` returns an iterator object since version 1.7 ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
 
+* vector
+  * Added class to represent a parametric region in space. ([#19472](https://github.com/sympy/sympy/pull/19472) by [@friyaz](https://github.com/friyaz))
+
 * other
   * Improve code quality by cleaning the doctests up ([#19406](https://github.com/sympy/sympy/pull/19406) by [@InCogNiTo124](https://github.com/InCogNiTo124) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
