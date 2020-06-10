@@ -44,6 +44,8 @@ FixIntRules[]; Export[outputFiles[[i]], ToString@FullForm@DownValues@Int];
 (Note that you can change the items in inputFiles according to the files present in rubi).
 Now there are new files as in `outputFiles` containing the `DownValues`.
 
+You should get something similar to [this output](https://github.com/Upabjojr/RUBI_integration_rules)
+
 #### Step 2
 
 Second step is to generate sympy code from `DownValues`. For this there is a function written in `generate_rules.py`.
@@ -57,6 +59,13 @@ Run the following code in python terminal:
 You can find the parsed rules. Also a file `constraints.py` containing all constraints.
 
 (Note : Be careful with the name of files. The output files name from step1 is exactly same as input files name in step2)
+
+
+## Alternative: generate the decision tree
+
+You can have a look at the [generated decision tree](https://github.com/Upabjojr/rubi_generated) if you are aiming to generate a huge nesting of if-statements from the decision rules.
+
+NOTE: this part is experimental.
 
 -------------------------------------------------
 
