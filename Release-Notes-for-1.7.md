@@ -141,6 +141,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Improved `solveset` capabilities for solving trigonometric equations, notably rational and symbolic coefficients are now supported. ([#19507](https://github.com/sympy/sympy/pull/19507) by [@gschintgen](https://github.com/gschintgen))
+
   * solve_linear_system is now a thin wrapper for linsolve. It is recommended to use linsolve in new code. solve_linear_system maybe deprecated or removed in future. ([#18814](https://github.com/sympy/sympy/pull/18814) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
