@@ -39,6 +39,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
 
 * core
+  * Fixes `_eval_nseries()` function of `power.py` ([#19508](https://github.com/sympy/sympy/pull/19508) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Remove optional dependency on fastcache ([#19492](https://github.com/sympy/sympy/pull/19492) by [@pbrady](https://github.com/pbrady))
 
   * **DEPRECATION**: Using non-Expr args in Add, Mul or Pow is now deprecated ([#19445](https://github.com/sympy/sympy/pull/19445) by [@oscarbenjamin](https://github.com/oscarbenjamin))
