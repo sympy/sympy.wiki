@@ -152,6 +152,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * Added `sample_stochastic` for sampling from stochastic processes. ([#19500](https://github.com/sympy/sympy/pull/19500) by [@Smit-create](https://github.com/Smit-create))
+
   * FIxes free_symbols method of RandomIndexedSymbol ([#19459](https://github.com/sympy/sympy/pull/19459) by [@Smit-create](https://github.com/Smit-create))
 
   * Added Sampling from external libraries for all the random variables of sympy ([#19342](https://github.com/sympy/sympy/pull/19342) by [@Smit-create](https://github.com/Smit-create))
