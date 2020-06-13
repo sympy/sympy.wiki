@@ -144,6 +144,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * ImageSets with Lambdas having different symbols will no longer compare equal and should be compared like `a.dummy_eq(b)` ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
 * simplify
+  * Improved `trigsimp` for hyperbolic functions nested in non-trig functions. ([#19548](https://github.com/sympy/sympy/pull/19548) by [@gschintgen](https://github.com/gschintgen))
+
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
