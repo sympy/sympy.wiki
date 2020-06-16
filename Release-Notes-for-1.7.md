@@ -151,6 +151,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Fixed exception handling in `solveset`'s secondary trigonometric solver. ([#19566](https://github.com/sympy/sympy/pull/19566) by [@gschintgen](https://github.com/gschintgen))
+
   * equations with an additive generator are now solved more quickly ([#19524](https://github.com/sympy/sympy/pull/19524) by [@smichr](https://github.com/smichr))
 
   * Improved `solveset` capabilities for solving trigonometric equations, notably rational and symbolic coefficients are now supported. ([#19507](https://github.com/sympy/sympy/pull/19507) by [@gschintgen](https://github.com/gschintgen))
