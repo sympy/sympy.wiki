@@ -76,6 +76,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
 * matrices
+  - `row_del` and `col_del` will raise `IndexError` rather than `ValueError` when the index is out of bounds. ([#19571](https://github.com/sympy/sympy/pull/19571) by [@sylee957](https://github.com/sylee957))
+
   * Fixed a bug in the implementation of Sylvester's criterion for determining if a matrix is positive semidefinite. ([#19556](https://github.com/sympy/sympy/pull/19556) by [@galbwe](https://github.com/galbwe))
 
   * Explicit non-matrix are treated as scalar ([#19533](https://github.com/sympy/sympy/pull/19533) by [@mloubout](https://github.com/mloubout))
