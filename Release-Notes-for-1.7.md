@@ -191,6 +191,8 @@ There are no known backward compatibility breaks or deprecations in this release
   *  `sample` returns an iterator object since version 1.7 ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
 
 * vector
+  * Modified API of ParametricIntegral class ([#19580](https://github.com/sympy/sympy/pull/19580) by [@friyaz](https://github.com/friyaz))
+
   * Added class to represent a parametric region in space. ([#19472](https://github.com/sympy/sympy/pull/19472) by [@friyaz](https://github.com/friyaz))
 
 * other
