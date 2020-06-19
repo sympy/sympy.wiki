@@ -120,6 +120,8 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * added new domains for Gaussian integers and rationals ([#15396](https://github.com/sympy/sympy/pull/15396) by [@jksuom](https://github.com/jksuom) and [@smichr](https://github.com/smichr))
 
+  * Add the Gaussian domains `ZZ_I` and `QQ_I` to `Poly`. Make `Poly` use the Gaussian domains automatically when `I` is present in the input. Add factorisation over the Gaussian integers (`ZZ_I`). The `polys` keyword argument `gaussian=True` now results in the domain `QQ_I` rather than the extension field `QQ<I>`. ([#15396](https://github.com/sympy/sympy/pull/19485) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
