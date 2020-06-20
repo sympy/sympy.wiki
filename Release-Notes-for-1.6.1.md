@@ -36,6 +36,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * simplify
   * Fixes a bug in collect when collected symbols appear in the factorized expression. ([#19601](https://github.com/sympy/sympy/pull/19601) by [@mloubout](https://github.com/mloubout) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* solvers
+  * Fixed exception handling in `solveset`'s secondary trigonometric solver. ([#19602](https://github.com/sympy/sympy/pull/19602) by [@gschintgen](https://github.com/gschintgen) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * other
   * Fix the sphinx docs build for sphinx 3.1.1 ([#19598](https://github.com/sympy/sympy/pull/19598) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
