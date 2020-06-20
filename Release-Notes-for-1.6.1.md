@@ -30,4 +30,7 @@ There are no known backward compatibility breaks or deprecations in this release
 
 
 
+* other
+  * Fix the sphinx docs build for sphinx 3.1.1 ([#19598](https://github.com/sympy/sympy/pull/19598) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 ## Authors
