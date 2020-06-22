@@ -76,6 +76,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Disabled default matrix intermediate product simplification and changed it to enable via context manager. ([#19588](https://github.com/sympy/sympy/pull/19588) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@Pristine-Cat](https://github.com/Pristine-Cat))
+
   * Use more efficient Cholesky factorization method to check if matrices are positive semidefinite. ([#19573](https://github.com/sympy/sympy/pull/19573) by [@galbwe](https://github.com/galbwe))
 
   - `row_del` and `col_del` will raise `IndexError` rather than `ValueError` when the index is out of bounds. ([#19571](https://github.com/sympy/sympy/pull/19571) by [@sylee957](https://github.com/sylee957))
