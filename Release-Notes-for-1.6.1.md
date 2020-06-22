@@ -33,6 +33,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * functions
   * Fixes `AttributeError` in limit evaluation ([#19604](https://github.com/sympy/sympy/pull/19604) by [@sachin-4099](https://github.com/sachin-4099))
 
+* matrices
+  * Disabled default matrix intermediate product simplification and changed it to enable via context manager. ([#19612](https://github.com/sympy/sympy/pull/19612) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@Pristine-Cat](https://github.com/Pristine-Cat))
+
 * simplify
   * Fixes a bug in collect when collected symbols appear in the factorized expression. ([#19601](https://github.com/sympy/sympy/pull/19601) by [@mloubout](https://github.com/mloubout) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
