@@ -127,6 +127,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * `LatexPrinter._print` is no longer called on strings which have already been converted to Latex. ([#19614](https://github.com/sympy/sympy/pull/19614) by [@eric-wieser](https://github.com/eric-wieser))
+
   * A new `sympy.printing.defaults.Printable` base class was added, which is a mixin providing `_repr_latex_` in terms of `LatexPrinter().doprint()`. Any user type which subclasses this will opt into `init_printing`. ([#19425](https://github.com/sympy/sympy/pull/19425) by [@eric-wieser](https://github.com/eric-wieser))
 
   * Printing unevaluated Muls with multiple Number factors will show all factors strictly in order. Identities will also be shown explicitly. ([#19450](https://github.com/sympy/sympy/pull/19450) by [@oscarbenjamin](https://github.com/oscarbenjamin))
