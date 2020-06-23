@@ -43,6 +43,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed exception handling in `solveset`'s secondary trigonometric solver. ([#19602](https://github.com/sympy/sympy/pull/19602) by [@gschintgen](https://github.com/gschintgen) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * other
+  * SymPy is importable again in Python 3.5.1 (imports of typing.Type are removed) ([#19620](https://github.com/sympy/sympy/pull/19620) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fix the sphinx docs build for sphinx 3.1.1 ([#19598](https://github.com/sympy/sympy/pull/19598) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
