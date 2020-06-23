@@ -156,6 +156,14 @@ There are no known backward compatibility breaks or deprecations in this release
   * Adds a condition to `limitinf() function of gruntz.py` resolving incorrect limit evaluations ([#19292](https://github.com/sympy/sympy/pull/19292) by [@sachin-4099](https://github.com/sachin-4099))
 
 * sets
+  * nested multi-symbol first arg for ConditionSet now handled with subs/as_dummy ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
+
+  * the bound symbols cannot be replaced with `subs` ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
+
+  * the error checking for mismatched signatures for sym and the base set has been improved ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
+
+  * ConditionSet still tries to unify symbols and denest a base set that is given as a ConditionSet but will no longer introduce new symbols (and will leave the base set a a ConditionSet) when this cannot be done ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
+
   * Fixed `ConditionSet.dummy_eq()` and `ConditionSet.as_dummy()`. ([#19502](https://github.com/sympy/sympy/pull/19502) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixed `ConditionSet.subs()` in the case where the substitution targets a free symbol. ([#19495](https://github.com/sympy/sympy/pull/19495) by [@gschintgen](https://github.com/gschintgen))
@@ -170,6 +178,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * solveset will always use a symbol that has only either the real or complex attribute and no other attribute; when a ConditionSet is returned, the original symbol for which the solution is being sought will be used if it does not cause evaluation of the result. ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
+
   * In `dsolve` there is no a general solver that can solve systems of constant coefficient non-homogeneous first order ODEs of any size in terms of integrals. ([#19341](https://github.com/sympy/sympy/pull/19341) by [@mijo2](https://github.com/mijo2))
 
   * Fixed exception handling in `solveset`'s secondary trigonometric solver. ([#19566](https://github.com/sympy/sympy/pull/19566) by [@gschintgen](https://github.com/gschintgen))
