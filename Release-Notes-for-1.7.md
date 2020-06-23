@@ -96,6 +96,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * `Determinant` is now considered commutative. ([#19354](https://github.com/sympy/sympy/pull/19354) by [@eric-wieser](https://github.com/eric-wieser))
 
+* ntheory
+  * Implemented  Lenstra's Elliptic curve factorization and Elliptic curve primality test ([#19436](https://github.com/sympy/sympy/pull/19436) by [@abhinav28071999](https://github.com/abhinav28071999))
+
 * parsing
   - `parse_latex` supports `\left` and `\right` parenthesis notation. ([#19466](https://github.com/sympy/sympy/pull/19466) by [@sylee957](https://github.com/sylee957))
 
