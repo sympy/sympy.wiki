@@ -132,6 +132,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * `preview(..., output='pdf')` now uses `dvipdfmx` instead of `dvipdf` if available. As a result, it now works with a MiKTeX installation on windows. ([#19635](https://github.com/sympy/sympy/pull/19635) by [@eric-wieser](https://github.com/eric-wieser))
+
   * `LatexPrinter._print` is no longer called on strings which have already been converted to Latex. ([#19614](https://github.com/sympy/sympy/pull/19614) by [@eric-wieser](https://github.com/eric-wieser))
 
   * A new `sympy.printing.defaults.Printable` base class was added, which is a mixin providing `_repr_latex_` in terms of `LatexPrinter().doprint()`. Any user type which subclasses this will opt into `init_printing`. ([#19425](https://github.com/sympy/sympy/pull/19425) by [@eric-wieser](https://github.com/eric-wieser))
