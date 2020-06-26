@@ -184,6 +184,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Added the new n equations linear first-order non-constant coefficient non-homogeneous solver where the coefficient matrix of the system of ODEs is commutative with its antiderivative. ([#19594](https://github.com/sympy/sympy/pull/19594) by [@mijo2](https://github.com/mijo2))
+
   * solveset will always use a symbol that has only either the real or complex attribute and no other attribute; when a ConditionSet is returned, the original symbol for which the solution is being sought will be used if it does not cause evaluation of the result. ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
 
   * In `dsolve` there is no a general solver that can solve systems of constant coefficient non-homogeneous first order ODEs of any size in terms of integrals. ([#19341](https://github.com/sympy/sympy/pull/19341) by [@mijo2](https://github.com/mijo2))
