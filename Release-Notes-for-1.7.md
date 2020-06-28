@@ -203,6 +203,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * Added `MutlivariateNormal` and `MutlivariateLaplace` function ([#19631](https://github.com/sympy/sympy/pull/19631) by [@Smit-create](https://github.com/Smit-create))
+
   * Added Poisson, Wiener and Gamma Processes ([#19387](https://github.com/sympy/sympy/pull/19387) by [@Smit-create](https://github.com/Smit-create))
 
   * Added Expectation Matrix, Variance Matrix and CrossCovariance Matrix ([#19529](https://github.com/sympy/sympy/pull/19529) by [@Smit-create](https://github.com/Smit-create))
