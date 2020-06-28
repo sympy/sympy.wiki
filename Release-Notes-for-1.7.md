@@ -184,6 +184,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Solving linear systems particularly involving polynomial coefficients is much faster ([#18844](https://github.com/sympy/sympy/pull/18844) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added the new n equations linear first-order non-constant coefficient non-homogeneous solver where the coefficient matrix of the system of ODEs is commutative with its antiderivative. ([#19594](https://github.com/sympy/sympy/pull/19594) by [@mijo2](https://github.com/mijo2))
 
   * solveset will always use a symbol that has only either the real or complex attribute and no other attribute; when a ConditionSet is returned, the original symbol for which the solution is being sought will be used if it does not cause evaluation of the result. ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
