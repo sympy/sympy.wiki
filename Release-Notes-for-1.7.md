@@ -123,6 +123,12 @@ There are no known backward compatibility breaks or deprecations in this release
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  - Fixed `Poly` initialized with `PolyElement` mutating the generator of the coefficient in the form of polynomial.
+  (e.g. `Poly(ZZ[x](x+1), y, domain=ZZ[x])` becomes `Poly(y+1, y, domain=ZZ[x])`) ([#19659](https://github.com/sympy/sympy/pull/19659) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed `Poly` initialized with `FracElement` raising `SympifyError`.
+  (e.g. `dom = ZZ.frac_field(x); Poly(dom(x+2), y, domain=dom)`) ([#19659](https://github.com/sympy/sympy/pull/19659) by [@sylee957](https://github.com/sylee957))
+
   * Add division to finite extensions. ([#19593](https://github.com/sympy/sympy/pull/19593) by [@gschintgen](https://github.com/gschintgen) and [@jksuom](https://github.com/jksuom))
 
   * Fixed GCD to always return a non-negative constant. ([#19569](https://github.com/sympy/sympy/pull/19569) by [@KaustubhDamania](https://github.com/KaustubhDamania))
