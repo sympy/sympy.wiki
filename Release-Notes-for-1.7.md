@@ -120,6 +120,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * When printing, `Commutator`, `Anticommutator`, `InnerProduct`, `TensorProduct`, and `OuterProduct` now respect keyword-arguments to `sstr`. ([#19424](https://github.com/sympy/sympy/pull/19424) by [@eric-wieser](https://github.com/eric-wieser))
 
 * physics.vector
+  * `VectorLatexPrinter` now respects the `symbol_names` setting when printing `dynamicsymbols` ([#19684](https://github.com/sympy/sympy/pull/19684) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * `VectorLatexPrinter` now know about the same trig functions as the regular printer ([#19684](https://github.com/sympy/sympy/pull/19684) by [@eric-wieser](https://github.com/eric-wieser))
+
   * When printing, `Vector` and `Dyadic` now respect keyword-arguments to `sstr` and `latex`. As a result, these no longer use vector printing customizations unless `init_vprinting` has been called. ([#19640](https://github.com/sympy/sympy/pull/19640) by [@eric-wieser](https://github.com/eric-wieser))
 
 * plotting
