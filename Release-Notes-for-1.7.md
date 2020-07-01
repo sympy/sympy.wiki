@@ -119,6 +119,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * physics.quantum
   * When printing, `Commutator`, `Anticommutator`, `InnerProduct`, `TensorProduct`, and `OuterProduct` now respect keyword-arguments to `sstr`. ([#19424](https://github.com/sympy/sympy/pull/19424) by [@eric-wieser](https://github.com/eric-wieser))
 
+* physics.vector
+  * When printing, `Vector` and `Dyadic` now respect keyword-arguments to `sstr` and `latex`. As a result, these no longer use vector printing customizations unless `init_vprinting` has been called. ([#19640](https://github.com/sympy/sympy/pull/19640) by [@eric-wieser](https://github.com/eric-wieser))
+
 * plotting
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
