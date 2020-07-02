@@ -201,6 +201,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * API for the _linear_neq_order1_type1-4 was changed to make it easier for anyone to access the solver ([#19653](https://github.com/sympy/sympy/pull/19653) by [@mijo2](https://github.com/mijo2))
+
   * Solving linear systems particularly involving polynomial coefficients is much faster ([#18844](https://github.com/sympy/sympy/pull/18844) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added the new n equations linear first-order non-constant coefficient non-homogeneous solver where the coefficient matrix of the system of ODEs is commutative with its antiderivative. ([#19594](https://github.com/sympy/sympy/pull/19594) by [@mijo2](https://github.com/mijo2))
