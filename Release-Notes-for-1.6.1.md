@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.6.1. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.6.1 has not been released yet.
+SymPy 1.6.1 was released on 2nd July 2020.
 
 This version of SymPy has been tested on Python 3.5, 3.6, 3.7, 3.8 and
 PyPy. See our [Python version support
@@ -20,15 +20,13 @@ or if you use Anaconda
 
 ## Highlights
 
-There are not many changes in 1.5.1 (see below).
+There are not many changes in 1.6.1 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
 There are no known backward compatibility breaks or deprecations in this release.
 
 ## Changes
-
-
 
 * functions
   * Fixes `AttributeError` in limit evaluation ([#19604](https://github.com/sympy/sympy/pull/19604) by [@sachin-4099](https://github.com/sachin-4099))
@@ -48,3 +46,19 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fix the sphinx docs build for sphinx 3.1.1 ([#19598](https://github.com/sympy/sympy/pull/19598) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 7 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 2 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+
+- Sachin Agarwal
+- Oscar Benjamin
+- mloubout*
+- Tomasz Pytel
+- Gilles Schintgen
+- Kalevi Suominen
+- w495*
