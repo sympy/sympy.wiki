@@ -67,6 +67,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Now, `Manifold`, `Patch` and `CoordSystem` are atomic object. Their `args` attribute will return an empty tuple. ([#19307](https://github.com/sympy/sympy/pull/19307) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
+  * Improved condition checking in `piecewise_simplify()` ([#19596](https://github.com/sympy/sympy/pull/19596) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6) and [@smichr](https://github.com/smichr))
+
   * Implemented _eval_rewrite_as_Abs() for sign ([#19487](https://github.com/sympy/sympy/pull/19487) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
 
   * Adds `cdir` parameter to handle `series expansions` on `branch cuts` ([#19555](https://github.com/sympy/sympy/pull/19555) by [@sachin-4099](https://github.com/sachin-4099))
@@ -196,6 +198,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * ImageSets with Lambdas having different symbols will no longer compare equal and should be compared like `a.dummy_eq(b)` ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
 * simplify
+  * Improved simplification for sign() ([#19596](https://github.com/sympy/sympy/pull/19596) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6) and [@smichr](https://github.com/smichr))
+
   * Improved `trigsimp` for hyperbolic functions nested in non-trig functions. ([#19548](https://github.com/sympy/sympy/pull/19548) by [@gschintgen](https://github.com/gschintgen))
 
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
