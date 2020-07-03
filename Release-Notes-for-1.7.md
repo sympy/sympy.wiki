@@ -168,6 +168,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `mat_symbol_style='bold'` no longer applies to subscripts of matrix symbols ([#19301](https://github.com/sympy/sympy/pull/19301) by [@eric-wieser](https://github.com/eric-wieser))
 
 * series
+  * Adds `e.is_Pow` heuristic to `limits.py` to improve the limit evaluations of `Pow` objects ([#19680](https://github.com/sympy/sympy/pull/19680) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Changes in `mrv()` function of `gruntz.py` and `cancel()` function of `polytools.py` resolves `RecursionError` and `Timeout` in limit evaluations ([#19646](https://github.com/sympy/sympy/pull/19646) by [@sachin-4099](https://github.com/sachin-4099))
 
   - modified order.py to better work with Add objects. ([#19546](https://github.com/sympy/sympy/pull/19546) by [@maurogaravello](https://github.com/maurogaravello))
