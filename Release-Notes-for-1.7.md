@@ -258,6 +258,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `find_executable` is deprecated in favor of the builtin `shutil.which`. ([#19634](https://github.com/sympy/sympy/pull/19634) by [@eric-wieser](https://github.com/eric-wieser))
 
 * vector
+  * Added support to integrate scalar/vector fields over objects of geometry module. ([#19650](https://github.com/sympy/sympy/pull/19650) by [@friyaz](https://github.com/friyaz))
+
   * added class to represent integral of scalar/vector field over a parametric surface. ([#19539](https://github.com/sympy/sympy/pull/19539) by [@friyaz](https://github.com/friyaz))
 
   * Modified API of ParametricIntegral class ([#19580](https://github.com/sympy/sympy/pull/19580) by [@friyaz](https://github.com/friyaz))
