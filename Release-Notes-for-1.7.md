@@ -67,6 +67,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Now, `Manifold`, `Patch` and `CoordSystem` are atomic object. Their `args` attribute will return an empty tuple. ([#19307](https://github.com/sympy/sympy/pull/19307) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
+  * Rectifies `_eval_rewrite_as_tractable` method of `class erf` ([#19697](https://github.com/sympy/sympy/pull/19697) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Improved condition checking in `piecewise_simplify()` ([#19596](https://github.com/sympy/sympy/pull/19596) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6) and [@smichr](https://github.com/smichr))
 
   * Implemented _eval_rewrite_as_Abs() for sign ([#19487](https://github.com/sympy/sympy/pull/19487) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
