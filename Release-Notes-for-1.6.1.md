@@ -57,7 +57,7 @@ Thanks to everyone who contributed to this release!
 
 - Sachin Agarwal
 - Oscar Benjamin
-- mloubout*
+- Mathias Louboutin*
 - Tomasz Pytel
 - Gilles Schintgen
 - Kalevi Suominen
