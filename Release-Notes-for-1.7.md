@@ -134,6 +134,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   - Removed the assumption of value of a variable, if it is not initialized while variable declaration(e.g.; in case of `int a;`, the value of `a` was assumed to be `Integer(0)`, in case of `float b;`, the value of `b` was assumed to be `Float(0.0)` and in case of `bool c;`, the value of `c` was assumed to be `S.false`). Also, removed the assumption of default value of formal parameters while parameter declaration in function definition or function prototype (e.g.; in case of function definition `void func(int a, float b) { //some code }`, default value of formal parameters`a` and `b` were assumed to be `Integer(0)` and `Float(0.0)` respectively) ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
 
+* physics.control
+  *  Add `TransferFunction`, `Series`, `Parallel`, and `Feedback` class for physics.control submodule ([#19390](https://github.com/sympy/sympy/pull/19390) by [@benepla](https://github.com/benepla) and [@namannimmo10](https://github.com/namannimmo10))
+
 * physics.quantum
   * When printing, `Commutator`, `Anticommutator`, `InnerProduct`, `TensorProduct`, and `OuterProduct` now respect keyword-arguments to `sstr`. ([#19424](https://github.com/sympy/sympy/pull/19424) by [@eric-wieser](https://github.com/eric-wieser))
 
