@@ -64,6 +64,16 @@ There are no known backward compatibility breaks or deprecations in this release
   * expr: A new method `is_meromorphic` is added. ([#19306](https://github.com/sympy/sympy/pull/19306) by [@jksuom](https://github.com/jksuom))
 
 * diffgeom
+  - `Manifold.patches` attribute is deprecated. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - `Patch.coord_systems` attribute is deprecated. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - Class signature *names* of `CoordSystem` is deprecated. `CoordinateSymbol` class and `CoordSystem.symbols` attribute are introduced instead. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - `CoordSystem.transforms`,  `CoordSystem.connect_to`, and `CoordSystem.coord_tuple_transform_to` are deprecated.  Class signature *relations*, `CoordSystem.transformation` and `CoordSystem.transform` are introduced instead. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - `CoordSystem.jacobian_determinant` method is introduced. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
   - Now, `Manifold`, `Patch` and `CoordSystem` are atomic object. Their `args` attribute will return an empty tuple. ([#19307](https://github.com/sympy/sympy/pull/19307) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
