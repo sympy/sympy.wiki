@@ -25,7 +25,9 @@ To allow Tex to be interpreted by SymPy Gamma.
 
 - **Email Id :** iammosespaulr@gmail.com
 
-- **University :** Physics Undergraduate @ [Madras Christian College](https://mcc.edu.in)
+- **University :** 2nd Year Physics Undergraduate
+
+- **LinkedIn :** [@iammosespaulr](https://www.linkedin.com/in/iammosespaulr/)
 
 - **Resumé :** [@iammosespaulr](https://zety.com/mycv/moseycv)
 
@@ -33,7 +35,7 @@ To allow Tex to be interpreted by SymPy Gamma.
 
 - **Website :** [iammosespaulr.github.io](https://iammosespaulr.github.io)
 
-- **Location :** Tamil Nadu, India.
+- **Location :** Chennai, Tamil Nadu, India.
 
 - **Time-zone :**  IST ([GMT/UTC +5:30](https://www.timeanddate.com/time/zones/ist))
 
