@@ -253,6 +253,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  *  Added symbolic classes of `Moment` and `CentralMoment` ([#19724](https://github.com/sympy/sympy/pull/19724) by [@Smit-create](https://github.com/Smit-create))
+
   * Added support for Compound Distributions ([#19648](https://github.com/sympy/sympy/pull/19648) by [@Smit-create](https://github.com/Smit-create))
 
   * Added `doit` in class `Probability` ([#19696](https://github.com/sympy/sympy/pull/19696) by [@Smit-create](https://github.com/Smit-create))
