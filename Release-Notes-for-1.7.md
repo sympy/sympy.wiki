@@ -74,8 +74,6 @@ There are no known backward compatibility breaks or deprecations in this release
 
   - `CoordSystem.jacobian_determinant` method is introduced. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
-  - Now, `Manifold`, `Patch` and `CoordSystem` are atomic object. Their `args` attribute will return an empty tuple. ([#19307](https://github.com/sympy/sympy/pull/19307) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
-
 * functions
   * reduced symbolic multiples of pi in trigonometric functions ([#19741](https://github.com/sympy/sympy/pull/19741) by [@sachin-4099](https://github.com/sachin-4099))
 
