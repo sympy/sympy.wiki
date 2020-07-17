@@ -144,6 +144,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * physics.quantum
   * When printing, `Commutator`, `Anticommutator`, `InnerProduct`, `TensorProduct`, and `OuterProduct` now respect keyword-arguments to `sstr`. ([#19424](https://github.com/sympy/sympy/pull/19424) by [@eric-wieser](https://github.com/eric-wieser))
 
+* physics.units
+  * Fixed some dimensional analysis bugs with the addition and multiplication operators. ([#19705](https://github.com/sympy/sympy/pull/19705) by [@mgreminger](https://github.com/mgreminger))
+
 * physics.vector
   * `VectorLatexPrinter` now respects the `symbol_names` setting when printing `dynamicsymbols` ([#19684](https://github.com/sympy/sympy/pull/19684) by [@eric-wieser](https://github.com/eric-wieser))
 
