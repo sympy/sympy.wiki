@@ -142,6 +142,8 @@ There are no known backward compatibility breaks or deprecations in this release
   *  Add `TransferFunction`, `Series`, `Parallel`, and `Feedback` class for physics.control submodule ([#19390](https://github.com/sympy/sympy/pull/19390) by [@benepla](https://github.com/benepla) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.quantum
+  * Simplification of Dagger() * IdentityOperator() ([#19783](https://github.com/sympy/sympy/pull/19783) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6))
+
   * When printing, `Commutator`, `Anticommutator`, `InnerProduct`, `TensorProduct`, and `OuterProduct` now respect keyword-arguments to `sstr`. ([#19424](https://github.com/sympy/sympy/pull/19424) by [@eric-wieser](https://github.com/eric-wieser))
 
 * physics.units
