@@ -29,6 +29,9 @@ There are no known backward compatibility breaks or deprecations in this release
 ## Changes
 
 
+* matrices
+  * Fixed a bug that made matrix operations fail in a multithreaded application. ([#19812](https://github.com/sympy/sympy/pull/19812) by [@pd0wm](https://github.com/pd0wm))
+
 ## Authors
 
 The following people contributed at least one patch to this release (names are
