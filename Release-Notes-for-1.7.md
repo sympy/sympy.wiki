@@ -177,6 +177,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * `preview` now throws `OSError` instead of `SystemError` if viewers cannot be found. ([#19818](https://github.com/sympy/sympy/pull/19818) by [@eric-wieser](https://github.com/eric-wieser))
+
   * Fixed the SciPy printer for sparse matrices ([#19633](https://github.com/sympy/sympy/pull/19633) by [@benjaminwolba](https://github.com/benjaminwolba) and [@sylee957](https://github.com/sylee957))
 
   * `preview(..., output='pdf')` now uses `dvipdfmx` instead of `dvipdf` if available. As a result, it now works with a MiKTeX installation on windows. ([#19635](https://github.com/sympy/sympy/pull/19635) by [@eric-wieser](https://github.com/eric-wieser))
