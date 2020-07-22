@@ -160,6 +160,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  - Fixed `GeneratorsError` for creating some elements of `FractionField` when its ground domain is `FractionField` or `PolynomialRing`. ([#19713](https://github.com/sympy/sympy/pull/19713) by [@sylee957](https://github.com/sylee957))
+
   - Fixed `Poly` initialized with `PolyElement` mutating the generator of the coefficient in the form of polynomial.
   (e.g. `Poly(ZZ[x](x+1), y, domain=ZZ[x])` becomes `Poly(y+1, y, domain=ZZ[x])`) ([#19659](https://github.com/sympy/sympy/pull/19659) by [@sylee957](https://github.com/sylee957))
 
