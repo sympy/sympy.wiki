@@ -241,6 +241,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Added component division technique to divide the system of ODEs into logical sub-systems and solving each of these separately. ([#19762](https://github.com/sympy/sympy/pull/19762) by [@mijo2](https://github.com/mijo2))
+
   * Extending `checkodesol` and `constants_renumber` to handle system of ODEs ([#19733](https://github.com/sympy/sympy/pull/19733) by [@mijo2](https://github.com/mijo2))
 
   * Added `dsolve_system` that can solve a system of ODEs ([#19695](https://github.com/sympy/sympy/pull/19695) by [@mijo2](https://github.com/mijo2))
