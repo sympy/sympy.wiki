@@ -98,6 +98,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Added class `MatrixSet` to represent the set of matrices ([#19826](https://github.com/sympy/sympy/pull/19826) by [@Smit-create](https://github.com/Smit-create))
+
   * Disabled default matrix intermediate product simplification and changed it to enable via context manager. ([#19588](https://github.com/sympy/sympy/pull/19588) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@Pristine-Cat](https://github.com/Pristine-Cat))
 
   * Use more efficient Cholesky factorization method to check if matrices are positive semidefinite. ([#19573](https://github.com/sympy/sympy/pull/19573) by [@galbwe](https://github.com/galbwe))
