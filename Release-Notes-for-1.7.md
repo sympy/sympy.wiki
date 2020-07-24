@@ -179,6 +179,25 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * Types which are not recognized by the LaTeX printer no longer have their `__str__` interpreted as LaTeX, and have their `str(...)` printed as pre-formatted text as if they were printed normally. This includes the builtin ``str`` type: `latex("hello")` now results in the latex `\mathtt{\text{hello}}`.
+
+    If a custom type intends to be interpreted as latex, it should define the `_latex` hook [as described in the docs](https://docs.sympy.org/dev/modules/printing.html#example-of-custom-printing-method):
+    ```python
+    def _latex(self, printer):
+        return str(self)  # indicate that the result of __str__ is LaTeX-compatible
+    ```
+
+    To print a string containing LaTeX math using MathJax, use
+  
+    ```python
+    import IPython
+    IPython.display.Math(string)
+    ```
+
+    ([#19611](https://github.com/sympy/sympy/pull/19611) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * The latex printer now shows builtin `float`s using `...x10^...` notation instead of `...e...` notation. ([#19611](https://github.com/sympy/sympy/pull/19611) by [@eric-wieser](https://github.com/eric-wieser))
+
   * `preview` now throws `OSError` instead of `SystemError` if viewers cannot be found. ([#19818](https://github.com/sympy/sympy/pull/19818) by [@eric-wieser](https://github.com/eric-wieser))
 
   * Fixed the SciPy printer for sparse matrices ([#19633](https://github.com/sympy/sympy/pull/19633) by [@benjaminwolba](https://github.com/benjaminwolba) and [@sylee957](https://github.com/sylee957))
