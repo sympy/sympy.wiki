@@ -289,6 +289,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * Allowing `CompoundDistribution` to handle more than one random variables ([#19808](https://github.com/sympy/sympy/pull/19808) by [@Smit-create](https://github.com/Smit-create))
+
   * Added `Wishart` and `MatrixNormal` Distributions ([#19795](https://github.com/sympy/sympy/pull/19795) by [@Smit-create](https://github.com/Smit-create))
 
   * Change in return type of `P` and `E` with `evaluate=False`. With `evaluate=False`, `P` and `E` are made to return `Probability` and `Expectation` object respectively. ([#19819](https://github.com/sympy/sympy/pull/19819) by [@Smit-create](https://github.com/Smit-create))
