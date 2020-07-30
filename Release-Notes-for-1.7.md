@@ -333,6 +333,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `find_executable` is deprecated in favor of the builtin `shutil.which`. ([#19634](https://github.com/sympy/sympy/pull/19634) by [@eric-wieser](https://github.com/eric-wieser))
 
 * vector
+  * Added a function to find a rational point on conic ([#19807](https://github.com/sympy/sympy/pull/19807) by [@friyaz](https://github.com/friyaz) and [@Upabjojr](https://github.com/Upabjojr))
+
   * Added support to create implictly defined regions. ([#19681](https://github.com/sympy/sympy/pull/19681) by [@friyaz](https://github.com/friyaz))
 
   * Added support to integrate scalar/vector fields over objects of geometry module. ([#19650](https://github.com/sympy/sympy/pull/19650) by [@friyaz](https://github.com/friyaz))
