@@ -293,6 +293,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * Added sampling of Joint RVs from external libraries ([#19848](https://github.com/sympy/sympy/pull/19848) by [@Smit-create](https://github.com/Smit-create))
+
   * Added sampling for Matrix Distributions ([#19857](https://github.com/sympy/sympy/pull/19857) by [@Smit-create](https://github.com/Smit-create))
 
   * Allowing `CompoundDistribution` to handle more than one random variables ([#19808](https://github.com/sympy/sympy/pull/19808) by [@Smit-create](https://github.com/Smit-create))
