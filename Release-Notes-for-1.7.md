@@ -36,6 +36,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added DocString for integrate function of quaternion class. ([#19410](https://github.com/sympy/sympy/pull/19410) by [@mohitshah3111999](https://github.com/mohitshah3111999))
 
 * codegen
+  * Added support for generating calls to `numpy.logaddexp` & `numpy.logaddexp2`. ([#19880](https://github.com/sympy/sympy/pull/19880) by [@bjodah](https://github.com/bjodah))
+
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
 
 * core
