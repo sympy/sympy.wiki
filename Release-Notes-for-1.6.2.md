@@ -35,6 +35,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * polys
   * Using factor with the extension argument no longer hangs in some cases. ([#19847](https://github.com/sympy/sympy/pull/19847) by [@jksuom](https://github.com/jksuom) and [@rainwoodman](https://github.com/rainwoodman))
 
+* other
+  * intersphinx links to `` :mod:`sympy` `` no longer point to the documentation for Immutable Matrices ([#19881](https://github.com/sympy/sympy/pull/19881) by [@eric-wieser](https://github.com/eric-wieser) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 ## Authors
 
 The following people contributed at least one patch to this release (names are
