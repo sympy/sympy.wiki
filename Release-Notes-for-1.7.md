@@ -41,6 +41,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
 
 * core
+  - `Dict` operations no longer automatically converts strings into SymPy types. ([#19911](https://github.com/sympy/sympy/pull/19911) by [@asmeurer](https://github.com/asmeurer))
+
+  - `Dict` operations no longer raise SympifyError. ([#19911](https://github.com/sympy/sympy/pull/19911) by [@asmeurer](https://github.com/asmeurer))
+
   * Fixes `_eval_nseries()` function of `power.py` ([#19508](https://github.com/sympy/sympy/pull/19508) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Remove optional dependency on fastcache ([#19492](https://github.com/sympy/sympy/pull/19492) by [@pbrady](https://github.com/pbrady))
