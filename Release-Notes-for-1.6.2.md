@@ -35,6 +35,11 @@ There are no known backward compatibility breaks or deprecations in this release
 * polys
   * Using factor with the extension argument no longer hangs in some cases. ([#19847](https://github.com/sympy/sympy/pull/19847) by [@jksuom](https://github.com/jksuom) and [@rainwoodman](https://github.com/rainwoodman))
 
+* printing
+  - Calling `preview` with `viewer="file"` no longer looks for a `file` executable (a regression in 1.6.0) ([#19904](https://github.com/sympy/sympy/pull/19904) by [@eric-wieser](https://github.com/eric-wieser))
+
+  - The deprecation of calling `preview` with `viewer="StringIO"` is now expired instead of forgotten  (a regression in 1.6.0) ([#19904](https://github.com/sympy/sympy/pull/19904) by [@eric-wieser](https://github.com/eric-wieser))
+
 * other
   * intersphinx links to `` :mod:`sympy` `` no longer point to the documentation for Immutable Matrices ([#19881](https://github.com/sympy/sympy/pull/19881) by [@eric-wieser](https://github.com/eric-wieser) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
