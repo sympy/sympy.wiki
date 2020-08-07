@@ -185,6 +185,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * When printing, `NDimArray` now respects keyword-arguments to `sstr` ([#19903](https://github.com/sympy/sympy/pull/19903) by [@eric-wieser](https://github.com/eric-wieser))
+
   * `preview` no longer fails with `ValueError` if the preamble contains a `%` character. ([#19858](https://github.com/sympy/sympy/pull/19858) by [@eric-wieser](https://github.com/eric-wieser))
 
   * Types which are not recognized by the LaTeX printer no longer have their `__str__` interpreted as LaTeX, and have their `str(...)` printed as pre-formatted text as if they were printed normally. This includes the builtin ``str`` type: `latex("hello")` now results in the latex `\mathtt{\text{hello}}`.
