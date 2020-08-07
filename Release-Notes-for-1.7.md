@@ -189,6 +189,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  - Calling `preview` with `viewer="file"` no longer looks for a `file` executable (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
+
+  - The deprecation of calling `preview` with `viewer="StringIO"` is now expired instead of forgotten  (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
+
   * When printing, `NDimArray` now respects keyword-arguments to `sstr` ([#19903](https://github.com/sympy/sympy/pull/19903) by [@eric-wieser](https://github.com/eric-wieser))
 
   * `preview` no longer fails with `ValueError` if the preamble contains a `%` character. ([#19858](https://github.com/sympy/sympy/pull/19858) by [@eric-wieser](https://github.com/eric-wieser))
