@@ -81,6 +81,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - `CoordSystem.jacobian_determinant` method is introduced. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
+  * Adds `_eval_nseries` function to `sin` and `cos`. ([#19916](https://github.com/sympy/sympy/pull/19916) by [@sachin-4099](https://github.com/sachin-4099))
+
   * reduced symbolic multiples of pi in trigonometric functions ([#19741](https://github.com/sympy/sympy/pull/19741) by [@sachin-4099](https://github.com/sachin-4099))
 
   * fixed errors in assumptions when rewriting `RisingFactorial` / `FallingFactorial` as `gamma` or `factorial` ([#18696](https://github.com/sympy/sympy/pull/18696) by [@sachin-4099](https://github.com/sachin-4099))
