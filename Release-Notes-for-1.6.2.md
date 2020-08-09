@@ -1,14 +1,14 @@
 These are the release notes for SymPy 1.6.2. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.6.2 has not been released yet.
+SymPy 1.6.2 was released on the 9th August 2020.
 
 This version of SymPy has been tested on Python 3.5, 3.6, 3.7, 3.8 and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
 
-Note in particular that SymPy 1.5.1 was the last release to support Python 2.7. SymPy 1.6.1 will not work on Python 2.7. Python 2.7 users should install SymPy 1.5.1 and will not be able to install any further SymPy updates without updating to Python 3.
+Note in particular that SymPy 1.5.1 was the last release to support Python 2.7. SymPy 1.6.2 will not work on Python 2.7. Python 2.7 users should install SymPy 1.5.1 and will not be able to install any further SymPy updates without updating to Python 3.
 
 Install SymPy with
 
@@ -52,3 +52,8 @@ patch for the first time for this release; 2 people contributed
 for the first time for this release.
 
 Thanks to everyone who contributed to this release!
+
+- Oscar Benjamin
+- Willem Melching*
+- Kalevi Suominen
+- Eric Wieser
