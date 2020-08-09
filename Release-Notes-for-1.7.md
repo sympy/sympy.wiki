@@ -271,6 +271,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * ImageSets with Lambdas having different symbols will no longer compare equal and should be compared like `a.dummy_eq(b)` ([#19261](https://github.com/sympy/sympy/pull/19261) by [@smichr](https://github.com/smichr))
 
 * simplify
+  - Fixed `sqrtdenest` giving wrong results for some forms of `sqrt(a + b*sqrt(r))` ([#19932](https://github.com/sympy/sympy/pull/19932) by [@sylee957](https://github.com/sylee957))
+
   * Fixes a bug in collect when collection keys are not independent. ([#19720](https://github.com/sympy/sympy/pull/19720) by [@mloubout](https://github.com/mloubout))
 
   * Improved simplification for sign() ([#19596](https://github.com/sympy/sympy/pull/19596) by [@dhruvmendiratta6](https://github.com/dhruvmendiratta6) and [@smichr](https://github.com/smichr))
