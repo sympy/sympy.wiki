@@ -172,6 +172,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
 * polys
+  * Fixed a bug in minimal_polynomial when using Groebner bases (compose=False) ([#19799](https://github.com/sympy/sympy/pull/19799) by [@coproc](https://github.com/coproc))
+
   - Fixed `GeneratorsError` for creating some elements of `FractionField` when its ground domain is `FractionField` or `PolynomialRing`. ([#19713](https://github.com/sympy/sympy/pull/19713) by [@sylee957](https://github.com/sylee957))
 
   - Fixed `Poly` initialized with `PolyElement` mutating the generator of the coefficient in the form of polynomial.
