@@ -107,6 +107,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
+* interactive
+  * The `_repr_latex_`, `_repr_svg_`, and `_repr_png_` methods of subclasses of sympy objects are no longer discarded when `init_printing()` is called. ([#19944](https://github.com/sympy/sympy/pull/19944) by [@eric-wieser](https://github.com/eric-wieser))
+
 * matrices
   * Prevents infinite recursion with rmul ([#19860](https://github.com/sympy/sympy/pull/19860) by [@mloubout](https://github.com/mloubout))
 
