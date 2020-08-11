@@ -36,6 +36,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added DocString for integrate function of quaternion class. ([#19410](https://github.com/sympy/sympy/pull/19410) by [@mohitshah3111999](https://github.com/mohitshah3111999))
 
 * codegen
+  - `sympy.codegen` and `sympy.combinatorics` are no longer imported as part of `from sympy import *`. The codegen and combinatorics modules do not have any names that are included in the top-level namespace, so their being imported with the top-level SymPy was a mistake. This improves the import time of `from sympy import *`. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
+
   * Added support for generating calls to `numpy.logaddexp` & `numpy.logaddexp2`. ([#19880](https://github.com/sympy/sympy/pull/19880) by [@bjodah](https://github.com/bjodah))
 
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
@@ -193,6 +195,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  - **BACKWARDS COMPATIBILITY BREAK:** The modules `sympy.printing.ccode`, `sympy.printing.fcode`, and `sympy.printing.cxxcode` have been renamed to `sympy.printing.c`, `sympy.printing.fortran`, and `sympy.printing.cxx`, respectively. This was done to avoid conflicts that occur when a module name is the same as a function name. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
+
+  - `from sympy.printing.codeprinter import Assignment` no longer works. You should use `from sympy.codegen import Assignment`, which is where `Assignment` has lived since SymPy 1.1. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
+
   - Calling `preview` with `viewer="file"` no longer looks for a `file` executable (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
 
   - The deprecation of calling `preview` with `viewer="StringIO"` is now expired instead of forgotten  (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
