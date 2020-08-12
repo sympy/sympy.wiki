@@ -42,6 +42,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * Fix bugs to the parser of matrix expressions in order to build CodegenArray objects correctly. ([#19197](https://github.com/sympy/sympy/pull/19197) by [@Upabjojr](https://github.com/Upabjojr))
 
+* combinatorics
+  - Fixed a bug in PermutationGroup.minimal_blocks caused by modifying a list while iterating over its indices. ([#19954](https://github.com/sympy/sympy/pull/19954) by [@ilya-pchelintsev](https://github.com/ilya-pchelintsev))
+
 * core
   - `Dict` operations no longer automatically converts strings into SymPy types. ([#19911](https://github.com/sympy/sympy/pull/19911) by [@asmeurer](https://github.com/asmeurer))
 
