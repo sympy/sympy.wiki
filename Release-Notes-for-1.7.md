@@ -201,6 +201,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * Use literal suffix for 1.0 in C89CodePrinter's printing of pow when the exponent is -1 ([#19956](https://github.com/sympy/sympy/pull/19956) by [@bjodah](https://github.com/bjodah) and [@mmohrhard](https://github.com/mmohrhard))
+
   - **BACKWARDS COMPATIBILITY BREAK:** The modules `sympy.printing.ccode`, `sympy.printing.fcode`, and `sympy.printing.cxxcode` have been renamed to `sympy.printing.c`, `sympy.printing.fortran`, and `sympy.printing.cxx`, respectively. This was done to avoid conflicts that occur when a module name is the same as a function name. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
 
   - `from sympy.printing.codeprinter import Assignment` no longer works. You should use `from sympy.codegen import Assignment`, which is where `Assignment` has lived since SymPy 1.1. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
