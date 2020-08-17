@@ -45,6 +45,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * combinatorics
   - Fixed a bug in PermutationGroup.minimal_blocks caused by modifying a list while iterating over its indices. ([#19954](https://github.com/sympy/sympy/pull/19954) by [@ilya-pchelintsev](https://github.com/ilya-pchelintsev))
 
+* concrete
+  * Implemented Raabe's Test ([#18656](https://github.com/sympy/sympy/pull/18656) by [@sachin-4099](https://github.com/sachin-4099))
+
 * core
   - `Dict` operations no longer automatically converts strings into SymPy types. ([#19911](https://github.com/sympy/sympy/pull/19911) by [@asmeurer](https://github.com/asmeurer))
 
