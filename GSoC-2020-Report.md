@@ -9,3 +9,13 @@ Weekly Meetings: link to where your meetings took place (like a gitter chat room
 Blog: link to your blog
 
 Report: link to your final report on the wiki
+
+### Abhinav Anand (ENHANCEMENT OF NUMBER THEORY MODULE): Sartaj Singh, Yathartha Joshi, Jogi Miglani
+
+Application: https://docs.google.com/document/d/1y_kLou7NwodV75puX88Lihdkx63sw5aQEc1zVuh8_NM/edit?usp=sharing
+
+Weekly Meetings: https://gitter.im/sympy/numerical-enhancement
+
+Blog: https://abh2k.github.io/
+
+Report: https://gist.github.com/abh2k/bae97b40af1abff42a8a17db14ff7bc6
