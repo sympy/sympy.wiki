@@ -144,6 +144,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `Determinant` is now considered commutative. ([#19354](https://github.com/sympy/sympy/pull/19354) by [@eric-wieser](https://github.com/eric-wieser))
 
 * ntheory
+  * Integrated Lenstra's Elliptic Curve factorization into factorint ([#19937](https://github.com/sympy/sympy/pull/19937) by [@abh2k](https://github.com/abh2k))
+
   * Added quadratic sieve ([#19657](https://github.com/sympy/sympy/pull/19657) by [@abh2k](https://github.com/abh2k))
 
   * Implemented  Lenstra's Elliptic curve factorization and Elliptic curve primality test ([#19436](https://github.com/sympy/sympy/pull/19436) by [@abhinav28071999](https://github.com/abhinav28071999))
