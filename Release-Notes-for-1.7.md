@@ -89,6 +89,12 @@ There are no known backward compatibility breaks or deprecations in this release
   - `CoordSystem.jacobian_determinant` method is introduced. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
+  * Adds `_eval_is_meromorphic` method and  `_eval_aseries` to `class lowergamma` ([#19990](https://github.com/sympy/sympy/pull/19990) by [@sachin-4099](https://github.com/sachin-4099))
+
+  * Adds  `_eval_is_meromorphic` method and `_eval_rewrite_as_tractable` method to `class uppergamma` ([#19990](https://github.com/sympy/sympy/pull/19990) by [@sachin-4099](https://github.com/sachin-4099))
+
+  * Rectifies `eval` method of `class besselk` ([#19990](https://github.com/sympy/sympy/pull/19990) by [@sachin-4099](https://github.com/sachin-4099))
+
   * Adds `_eval_is_meromorphic` to `bessel` function. ([#19963](https://github.com/sympy/sympy/pull/19963) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Adds `_eval_nseries` function to `sin` and `cos`. ([#19916](https://github.com/sympy/sympy/pull/19916) by [@sachin-4099](https://github.com/sachin-4099))
