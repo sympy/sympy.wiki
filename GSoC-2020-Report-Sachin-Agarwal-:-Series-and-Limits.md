@@ -1,5 +1,4 @@
-This report summarizes the work done in my GSoC 2020 project, **Amendments to Limit Evaluation and Series Expansion** with SymPy. 
-A step by step development of the project is available at [sachin-4099.github.io](https://sachin-4099.github.io/).
+This report summarises the work I have done during GSoC 2020 for SymPy. The links to the PRs are in chronological order. For following the progress made during GSoC, see my [blog](https://sachin-4099.github.io/) for the weekly posts.
 
 ## About Me
 
