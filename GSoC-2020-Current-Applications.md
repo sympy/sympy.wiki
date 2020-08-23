@@ -41,5 +41,5 @@ GSoC 2020 Application Jackson Morris:  [Generalizing Integration and Improving T
 GSoC 2020 Application Abhinav Anand:  [ENHANCEMENT OF NUMBER THEORY MODULE
 ](https://docs.google.com/document/d/1y_kLou7NwodV75puX88Lihdkx63sw5aQEc1zVuh8_NM/edit?usp=sharing)
 
-GSoC 2020 Application Sachin Agarwal:  [Amendments to Limit Evaluation And Series Expansion
+GSoC 2020 Application Sachin Agarwal:  [Amendments to Limit Evaluation and Series Expansion
 ](https://drive.google.com/file/d/1OgbnWLzQzaLfmmSM-fK09TCJmUzJ6tq4/view)
