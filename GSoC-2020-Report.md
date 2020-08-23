@@ -28,4 +28,4 @@ Weekly Meetings: https://gitter.im/sympy/Series-Limits
 
 Blog: https://sachin-4099.github.io/
 
-Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Sachin-Agarwal-:-Series-and-Limits
+Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Sachin-Agarwal:-Series-and-Limits
