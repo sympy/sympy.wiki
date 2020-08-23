@@ -19,3 +19,13 @@ Weekly Meetings: https://gitter.im/sympy/numerical-enhancement
 Blog: https://abh2k.github.io/
 
 Report: https://gist.github.com/abh2k/bae97b40af1abff42a8a17db14ff7bc6
+
+### Sachin Agarwal (AMENDMENTS TO LIMIT EVALUATION AND SERIES EXPANSION): Kalevi Suominen, Sartaj Singh
+
+Application: https://drive.google.com/file/d/1OgbnWLzQzaLfmmSM-fK09TCJmUzJ6tq4/view
+
+Weekly Meetings: https://gitter.im/sympy/Series-Limits
+
+Blog: https://sachin-4099.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Sachin-Agarwal-:-Series-and-Limits
