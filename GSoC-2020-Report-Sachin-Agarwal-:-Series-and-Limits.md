@@ -1,15 +1,15 @@
 This report summarizes the work done in my GSoC 2020 project, **Amendments to Limit Evaluation and Series Expansion** with SymPy. 
 A step by step development of the project is available at [sachin-4099.github.io](https://sachin-4099.github.io/).
 
-### About Me
+## About Me
 
 I am, Sachin Agarwal, a third-year Bachelor of Technology student at Indian Institute of Information Technology, Guwahati in the department of Computer Science and Engineering.
 
-### Project Synopsis
+## Project Synopsis
 
 My project involved fixing and amending functions related to series expansions and limit evaluation. For further information, my [proposal](https://drive.google.com/file/d/1OgbnWLzQzaLfmmSM-fK09TCJmUzJ6tq4/view) for the project can be referred. 
 
-### Pull Requests
+## Pull Requests
 
 This section describes the actual work done during the coding period in terms of **merged PRs**.
 
@@ -59,7 +59,7 @@ This section describes the actual work done during the coding period in terms of
   `_eval_is_meromorphic` and `_eval_rewrite_as_tractable` methods to `class uppergamma` and rectified the `eval` method of `class besselk`.
 
 
-### Miscellaneous Work
+## Miscellaneous Work
 
 This section contains some of my PRs related to miscellaneous issues.
 
@@ -70,7 +70,7 @@ This section contains some of my PRs related to miscellaneous issues.
 - [#19604](https://github.com/sympy/sympy/pull/19604) : This PR fixed `AttributeError` in limit evaluation.
 
 
-### Reviewed Work
+## Reviewed Work
 
 This section contains some of the PRs which were reviewed by me.
 
@@ -86,7 +86,7 @@ This section contains some of the PRs which were reviewed by me.
 - [#19922](https://github.com/sympy/sympy/pull/19922)
 - [#19974](https://github.com/sympy/sympy/pull/19974)
 
-### Issues Opened
+## Issues Opened
 
 This section contains some of the issues which were opened by me.
 
