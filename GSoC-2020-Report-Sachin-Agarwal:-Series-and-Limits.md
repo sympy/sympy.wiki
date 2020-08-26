@@ -12,7 +12,7 @@ My project involved fixing and amending functions related to series expansions a
 
 This section describes the actual work done during the coding period in terms of **merged PRs**.
 
-**I) Phase 1**
+#### Phase 1
 
 - [#19292](https://github.com/sympy/sympy/pull/19292) : This PR added a condition to `limitinf` method of `gruntz.py` resolving incorrect limit evaluations.
 
@@ -29,7 +29,7 @@ This section describes the actual work done during the coding period in terms of
 - [#19515](https://github.com/sympy/sympy/pull/19515) : This PR added `_eval_rewrite_as_factorial` and `_eval_rewrite_as_gamma` methods to `class subfactorial`.
 
 
-**II) Phase 2**
+#### Phase 2
 
 - [#19555](https://github.com/sympy/sympy/pull/19555) : This PR added `cdir` parameter to handle `series expansions` on `branch cuts`.
 
@@ -44,7 +44,7 @@ This section describes the actual work done during the coding period in terms of
 - [#18696](https://github.com/sympy/sympy/pull/18696) : This PR fixed errors in assumptions when rewriting `RisingFactorial` / `FallingFactorial` as `gamma` or `factorial`.
 
 
-**III) Phase 3**
+#### Phase 3
 
 - [#19741](https://github.com/sympy/sympy/pull/19741) : This PR reduced `symbolic multiples of pi` in `trigonometric functions`.
 
