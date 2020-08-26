@@ -57,6 +57,8 @@ This section describes the actual work done during the coding period in terms of
 - [#19990](https://github.com/sympy/sympy/pull/19990) : This PR added `_eval_is_meromorphic` and `_eval_aseries` methods to `class lowergamma`, 
   `_eval_is_meromorphic` and `_eval_rewrite_as_tractable` methods to `class uppergamma` and rectified the `eval` method of `class besselk`.
 
+- [#20002](https://github.com/sympy/sympy/pull/20002) : This PR fixed `_eval_nseries` method of `log`.
+
 
 ## Miscellaneous Work
 
