@@ -94,6 +94,115 @@ This section contains some of the issues which were opened by me.
 - [#19670](https://github.com/sympy/sympy/issues/19670) : `Poly(E**100000000)` is slow to create.
 - [#19752](https://github.com/sympy/sympy/issues/19752) : `gammasimp` can be improved for `integer` variables.
 
+## Examples
+
+This section describes the bugs fixed and the new features added during GSoC.
+
+### Bugs Fixed
+
+#### Limits
+
+```py
+>>> from sympy import limit, limit_seq
+
+>>> n = Symbol('n', positive=True, integer=True)
+>>> limit(factorial(n + 1)**(1/(n + 1)) - factorial(n)**(1/n), n, oo)
+exp(-1)  # Correctly evaluates to exp(-1), previously produced 0
+
+>>> n = Symbol('n', positive=True, integer=True)
+>>> limit(factorial(n)/sqrt(n)*(exp(1)/n)**n, n, oo)
+sqrt(2)*sqrt(pi)  # Correctly evaluates to sqrt(2)*sqrt(pi), previously produced 0 
+
+>>> n = Symbol('n', positive=True, integer=True)
+>>> limit(n/(factorial(n)**(1/n)), n, oo)
+exp(1)  # Correctly evaluates to exp(1), previously produced oo 
+
+>>> limit(log(exp(3*x) + x)/log(exp(x) + x**100), x, oo)
+3  # Correctly evaluates to 3, previously produced 9
+
+>>> limit((2*exp(3*x)/(exp(2*x) + 1))**(1/x), x, oo)
+exp(1)  # Correctly evaluates to exp(1), previously produced exp(7/3)
+
+>>> limit(sin(x)**15, x, 0, '-')
+0  # Correctly evaluates to 0, previously it hanged
+
+>>> limit(1/x, x, 0, dir="+-")
+zoo  # Correctly evaluates to zoo, previously raised ValueError
+
+>>> limit(gamma(x)/(gamma(x - 1)*gamma(x + 2)), x, 0)
+-1  # Correctly evaluates to -1, previously it was returned unevaluated
+
+>>> e = (x/2) * (-2*x**3 - 2*(x**3 - 1) * x**2 * digamma(x**3 + 1) + 2*(x**3 - 1) * x**2 * digamma(x**3 + x + 1) + x + 3)
+>>> limit(e, x, oo)
+1/3  # Correctly evalutes to 1/3, previously produced 5/6
+
+>>> a, b, c, x = symbols('a b c x', positive=True)
+>>> limit((a + 1)*x - sqrt((a + 1)**2*x**2 + b*x + c), x, oo)
+-b/(2*a + 2)  # Correctly evaluates to -b/(2*a + 2), previously produced nan
+
+>>> limit_seq(subfactorial(n)/factorial(n), n)
+1/e  # Correctly evaluates to 1/e, previously produced 0
+
+>>> limit(x**(2**x*3**(-x)), x, oo)
+1  # Correctly evaluates to 1, previously raised AttributeError
+
+>>> limit(n**(Rational(1, 1e9) - 1), n, oo)
+0  # Correctly evaluates to 0, previously it hanged
+
+>>> limit((1/(log(x)**log(x)))**(1/x), x, oo)
+1  # Correctly evaluates to 1, previously raised RecursionError
+
+>>> e = (2**x*(2 + 2**(-x)*(-2*2**x + x + 2))/(x + 1))**(x + 1)
+>>> limit(e, x, oo)
+exp(1)  # Correctly evaluates to exp(1), previously raised RecursionError
+
+>>> e = (log(x, 2)**7 + 10*x*factorial(x) + 5**x) / (factorial(x + 1) + 3*factorial(x) + 10**x)
+>>> limit(e, x, oo)
+10  # Correctly evaluates to 10, previously raised RecursionError
+
+>>> limit((x**2000 - (x + 1)**2000) / x**1999, x, oo)
+-2000  # Correctly evaluates to -2000, previously it hanged 
+
+>>> limit(((x**(x + 1) + (x + 1)**x) / x**(x + 1))**x, x, oo)
+exp(exp(1))  # Correctly evaluates to exp(exp(1)), previously raised RecursionError
+
+>>> limit(Abs(log(x)/x**3), x, oo)
+0  # Correctly evaluates to 0, previously it was returned unevaluted
+
+>>> limit(x*(Abs(log(x)/x**3)/Abs(log(x + 1)/(x + 1)**3) - 1), x, oo)
+3  # Correctly evaluates to 3, previously raised RecursionError 
+
+>>> limit((1 - S(1)/2*x)**(3*x), x, oo)
+zoo  # Correctly evaluates to zoo, previously produced 0
+
+>>> d, t = symbols('d t', positive=True)
+>>> limit(erf(1 - t/d), t, oo)
+-1  # Correctly evaluates to -1, previously produced 1
+
+>>> s, x = symbols('s x', real=True)
+>>> limit(erf(s*x)/erf(s), s, 0)
+x  # Correctly evaluates to x, previously produced 1
+
+>>> limit(erfc(log(1/x)), x, oo)
+2  # Correctly evaluates to 2, previously produced 0
+
+>>> limit(erf(sqrt(x)-x), x, oo)
+-1  # Correctly evaluates to -1, previously produced 1
+
+>>> a, b = symbols('a b', positive=True)
+>>> limit(LambertW(a), a, b) 
+LambertW(b)  # Correctly evaluates to LambertW(b), previously produced b
+
+>>> limit(uppergamma(n, 1) / gamma(n), n, oo)
+1  # Correctly evaluates to 1, previously produced 0
+
+>>> limit(besselk(0, x), x, oo)
+0  # Correctly evaluates to 0, previously produced besselk(0, oo)
+```
+
+
+
+
 ## Conclusion
 
 This summer has been a great learning experience and has helped me get a good exposure of test-driven development. I plan to continue contributing to SymPy and will also try to help the new contributors. I am grateful to my mentors, [Kalevi Suominen](https://github.com/jksuom) and [Sartaj Singh](https://github.com/leosartaj) for reviewing my work, giving me valuable suggestions, and being readily available for discussions.
