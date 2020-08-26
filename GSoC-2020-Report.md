@@ -29,3 +29,13 @@ Weekly Meetings: https://gitter.im/sympy/Series-Limits
 Blog: https://sachin-4099.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Sachin-Agarwal:-Series-and-Limits
+
+### Smit Lunagariya (IMPROVING AND EXTENDING STATS MODULE): Gagandeep Singh, Francesco Bonazzi, Jogi Miglani
+
+Application: https://drive.google.com/file/d/1rlmkMPaFhSO3l3X4lkgUBVNWdNNd1WJY/view?usp=sharing
+
+Weekly Meetings: https://gitter.im/sympy/stats
+
+Blog: https://smit-create.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Smit-Lunagariya:-Improving-and-Extending-stats-module
