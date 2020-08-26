@@ -2,7 +2,7 @@ This report summarises the work I have done during GSoC 2020 for SymPy. The link
 
 ## About Me
 
-I am, Sachin Agarwal, a third-year Bachelor of Technology student at Indian Institute of Information Technology, Guwahati in the department of Computer Science and Engineering.
+I am Sachin Agarwal, a third-year undergraduate student majoring in Computer Science and Engineering from the Indian Institute of Information Technology, Guwahati.
 
 ## Project Synopsis
 
