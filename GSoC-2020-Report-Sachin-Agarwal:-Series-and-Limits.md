@@ -98,8 +98,6 @@ This section contains some of the issues which were opened by me.
 
 This section describes the bugs fixed and the new features added during GSoC.
 
-### Bugs Fixed
-
 #### Limits
 
 ```py
