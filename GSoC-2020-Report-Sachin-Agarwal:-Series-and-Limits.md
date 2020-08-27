@@ -265,7 +265,7 @@ True  # Previously raised NotImplementedError
 
 ## Future Work
 
-- Refactoring high level functions like `series`, `nseries`, `lseries`, `aseries`.
+- Refactoring high level functions like `series`, `nseries`, `lseries` and `aseries`.
 - Add `_eval_is_meromorphic` method or `_singularities` to as many special functions as possible.
 - Work can be done to resolve the issues opened by me (listed above).
 
