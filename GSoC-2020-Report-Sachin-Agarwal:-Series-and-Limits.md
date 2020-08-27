@@ -230,8 +230,8 @@ x**(-5) - 1/x**4 + x**(-3) + 1/x + O(x**(-6), (x, oo))
 >>> asin(I*x + I*x**3 + 2)._eval_nseries(x, 3, None, 1)
 -asin(2) + pi - sqrt(3)*x/3 + sqrt(3)*I*x**2/9 + O(x**3)
 
->>> limit(log(I*x - 1), x, 0)
-I*pi
+>>> limit(log(I*x - 1), x, 0, '-')
+-I*pi
 ```
 
 #### Rectified ff._eval_rewrite_as_gamma() and rf._eval_rewrite_as_gamma()
