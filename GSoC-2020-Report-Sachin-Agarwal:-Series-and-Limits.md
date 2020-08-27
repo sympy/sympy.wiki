@@ -263,6 +263,12 @@ True  # Previously raised NotImplementedError
 -0.0360038887560022  # Previously raised ValueError
 ```
 
+## Future Work
+
+- Rewrite and clean-up `series` method, `_eval_lseries` method and `function._eval_nseries` method.
+- Add `_eval_is_meromorphic` method or `_singularities` to as many special functions as possible.
+- Work can be done to resolve the issues opened by me (listed above).
+
 
 ## Conclusion
 
