@@ -174,6 +174,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Removed the assumption of value of a variable, if it is not initialized while variable declaration(e.g.; in case of `int a;`, the value of `a` was assumed to be `Integer(0)`, in case of `float b;`, the value of `b` was assumed to be `Float(0.0)` and in case of `bool c;`, the value of `c` was assumed to be `S.false`). Also, removed the assumption of default value of formal parameters while parameter declaration in function definition or function prototype (e.g.; in case of function definition `void func(int a, float b) { //some code }`, default value of formal parameters`a` and `b` were assumed to be `Integer(0)` and `Float(0.0)` respectively) ([#19230](https://github.com/sympy/sympy/pull/19230) by [@smitgajjar](https://github.com/smitgajjar))
 
 * physics.control
+  *  Added `dc_gain`, `poles`, `zeros`, and `is_stable` in `TransferFunction` class. ([#19896](https://github.com/sympy/sympy/pull/19896) by [@namannimmo10](https://github.com/namannimmo10))
+
   *  Adding a new control systems toolbox as `physics.control`. ([#18436](https://github.com/sympy/sympy/pull/18436) by [@benepla](https://github.com/benepla) and [@namannimmo10](https://github.com/namannimmo10))
 
   *  Add `TransferFunction`, `Series`, `Parallel`, and `Feedback` class for physics.control submodule ([#19390](https://github.com/sympy/sympy/pull/19390) by [@benepla](https://github.com/benepla) and [@namannimmo10](https://github.com/namannimmo10))
