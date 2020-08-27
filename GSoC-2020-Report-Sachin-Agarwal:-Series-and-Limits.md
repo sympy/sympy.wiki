@@ -107,100 +107,163 @@ This section describes the bugs fixed and the new features added during GSoC.
 
 >>> n = Symbol('n', positive=True, integer=True)
 >>> limit(factorial(n + 1)**(1/(n + 1)) - factorial(n)**(1/n), n, oo)
-exp(-1)  # Correctly evaluates to exp(-1), previously produced 0
+exp(-1)  # Previously produced 0
 
 >>> n = Symbol('n', positive=True, integer=True)
 >>> limit(factorial(n)/sqrt(n)*(exp(1)/n)**n, n, oo)
-sqrt(2)*sqrt(pi)  # Correctly evaluates to sqrt(2)*sqrt(pi), previously produced 0 
+sqrt(2)*sqrt(pi)  # Previously produced 0 
 
 >>> n = Symbol('n', positive=True, integer=True)
 >>> limit(n/(factorial(n)**(1/n)), n, oo)
-exp(1)  # Correctly evaluates to exp(1), previously produced oo 
+exp(1)  # Previously produced oo 
 
 >>> limit(log(exp(3*x) + x)/log(exp(x) + x**100), x, oo)
-3  # Correctly evaluates to 3, previously produced 9
+3  # Previously produced 9
 
 >>> limit((2*exp(3*x)/(exp(2*x) + 1))**(1/x), x, oo)
-exp(1)  # Correctly evaluates to exp(1), previously produced exp(7/3)
+exp(1)  # Previously produced exp(7/3)
 
 >>> limit(sin(x)**15, x, 0, '-')
-0  # Correctly evaluates to 0, previously it hanged
+0  # Previously it hanged
 
 >>> limit(1/x, x, 0, dir="+-")
-zoo  # Correctly evaluates to zoo, previously raised ValueError
+zoo  # Previously raised ValueError
 
 >>> limit(gamma(x)/(gamma(x - 1)*gamma(x + 2)), x, 0)
--1  # Correctly evaluates to -1, previously it was returned unevaluated
+-1  # Previously it was returned unevaluated
 
 >>> e = (x/2) * (-2*x**3 - 2*(x**3 - 1) * x**2 * digamma(x**3 + 1) + 2*(x**3 - 1) * x**2 * digamma(x**3 + x + 1) + x + 3)
 >>> limit(e, x, oo)
-1/3  # Correctly evalutes to 1/3, previously produced 5/6
+1/3  # Previously produced 5/6
 
 >>> a, b, c, x = symbols('a b c x', positive=True)
 >>> limit((a + 1)*x - sqrt((a + 1)**2*x**2 + b*x + c), x, oo)
--b/(2*a + 2)  # Correctly evaluates to -b/(2*a + 2), previously produced nan
+-b/(2*a + 2)  # Previously produced nan
 
 >>> limit_seq(subfactorial(n)/factorial(n), n)
-1/e  # Correctly evaluates to 1/e, previously produced 0
+1/e  # Previously produced 0
 
 >>> limit(x**(2**x*3**(-x)), x, oo)
-1  # Correctly evaluates to 1, previously raised AttributeError
+1  # Previously raised AttributeError
 
 >>> limit(n**(Rational(1, 1e9) - 1), n, oo)
-0  # Correctly evaluates to 0, previously it hanged
+0  # Previously it hanged
 
 >>> limit((1/(log(x)**log(x)))**(1/x), x, oo)
-1  # Correctly evaluates to 1, previously raised RecursionError
+1  # Previously raised RecursionError
 
 >>> e = (2**x*(2 + 2**(-x)*(-2*2**x + x + 2))/(x + 1))**(x + 1)
 >>> limit(e, x, oo)
-exp(1)  # Correctly evaluates to exp(1), previously raised RecursionError
+exp(1)  # Previously raised RecursionError
 
 >>> e = (log(x, 2)**7 + 10*x*factorial(x) + 5**x) / (factorial(x + 1) + 3*factorial(x) + 10**x)
 >>> limit(e, x, oo)
-10  # Correctly evaluates to 10, previously raised RecursionError
+10  # Previously raised RecursionError
 
 >>> limit((x**2000 - (x + 1)**2000) / x**1999, x, oo)
--2000  # Correctly evaluates to -2000, previously it hanged 
+-2000  # Previously it hanged 
 
 >>> limit(((x**(x + 1) + (x + 1)**x) / x**(x + 1))**x, x, oo)
-exp(exp(1))  # Correctly evaluates to exp(exp(1)), previously raised RecursionError
+exp(exp(1))  # Previously raised RecursionError
 
 >>> limit(Abs(log(x)/x**3), x, oo)
-0  # Correctly evaluates to 0, previously it was returned unevaluted
+0  # Previously it was returned unevaluted
 
 >>> limit(x*(Abs(log(x)/x**3)/Abs(log(x + 1)/(x + 1)**3) - 1), x, oo)
-3  # Correctly evaluates to 3, previously raised RecursionError 
+3  # Previously raised RecursionError 
 
 >>> limit((1 - S(1)/2*x)**(3*x), x, oo)
-zoo  # Correctly evaluates to zoo, previously produced 0
+zoo  # Previously produced 0
 
 >>> d, t = symbols('d t', positive=True)
 >>> limit(erf(1 - t/d), t, oo)
--1  # Correctly evaluates to -1, previously produced 1
+-1  # Previously produced 1
 
 >>> s, x = symbols('s x', real=True)
 >>> limit(erf(s*x)/erf(s), s, 0)
-x  # Correctly evaluates to x, previously produced 1
+x  # Previously produced 1
 
 >>> limit(erfc(log(1/x)), x, oo)
-2  # Correctly evaluates to 2, previously produced 0
+2  # Previously produced 0
 
 >>> limit(erf(sqrt(x)-x), x, oo)
--1  # Correctly evaluates to -1, previously produced 1
+-1  # Previously produced 1
 
 >>> a, b = symbols('a b', positive=True)
 >>> limit(LambertW(a), a, b) 
-LambertW(b)  # Correctly evaluates to LambertW(b), previously produced b
+LambertW(b)  # Previously produced b
 
 >>> limit(uppergamma(n, 1) / gamma(n), n, oo)
-1  # Correctly evaluates to 1, previously produced 0
+1  # Previously produced 0
 
 >>> limit(besselk(0, x), x, oo)
-0  # Correctly evaluates to 0, previously produced besselk(0, oo)
+0  # Previously produced besselk(0, oo)
 ```
 
+#### Rewrote Mul._eval_nseries()
 
+```py
+>>> e = (exp(x) - 1)/x
+>>> e.nseries(x, 0, 3)
+1 + x/2 + x**2/6 + O(x**3)  # Previously produced 1 + x/2 + O(x**2, x)
+
+>>> e = (2/x + 3/x**2)/(1/x + 1/x**2)
+>>> e.nseries(x, n=3)
+3 - x + x**2 + O(x**3)  # Previously produced 3 + O(x)
+```
+
+#### Rewrote Pow._eval_nseries()
+
+```py
+>>> e = (x**2 + x + 1) / (x**3 + x**2)
+>>> series(e, x, oo)
+x**(-5) - 1/x**4 + x**(-3) + 1/x + O(x**(-6), (x, oo))  
+# Previously produced x**(-5) + x**(-3) + 1/x + O(x**(-6), (x, oo))
+
+>>> e = (1 - 1/(x/2 - 1/(2*x))**4)**(S(1)/8)
+>>> y.series(x, 0, n=17)
+1 - 2*x**4 - 8*x**6 - 34*x**8 - 152*x**10 - 714*x**12 - 3472*x**14 - 17318*x**16 + O(x**17)  
+# Previously produced 1 - 2*x**4 - 8*x**6 - 34*x**8 - 24*x**10 + 118*x**12 - 672*x**14 - 686*x**16 + O(x**17) 
+```
+
+#### Added Series Expansions and Limit evaluations on Branch-Cuts
+
+```py
+>>> asin(I*x + I*x**3 + 2)._eval_nseries(x, 3, None, 1)
+-asin(2) + pi - sqrt(3)*x/3 + sqrt(3)*I*x**2/9 + O(x**3)
+
+>>> limit(log(I*x - 1), x, 0)
+I*pi
+```
+
+#### Rectified ff._eval_rewrite_as_gamma() and rf._eval_rewrite_as_gamma()
+
+```py
+>>> n = symbols('n', integer=True)
+>>> combsimp(RisingFactorial(-10, n))
+3628800*(-1)**n/factorial(10 - n)  # Previously produced 0
+
+>>> ff(5, y).rewrite(gamma)
+120/Gamma(6 - y)  # Previously produced 0
+```
+
+#### Added Raabe's Test
+
+```py
+>>> Sum(factorial(n)/factorial(n + 2), (n, 1, oo)).is_convergent()
+True  # Previously raised NotImplementedError
+
+>>> Sum((-n + (n**3 + 1)**(S(1)/3))/log(n), (n, 1, oo)).is_convergent()
+True  # Previously raised NotImplementedError
+```
+
+#### Rewrote log._eval_nseries()
+
+```py
+>>> f = log(x/(1 - x))
+>>> f.series(x, 0.491, n=1).removeO()
+-0.0360038887560022  # Previously raised ValueError
+```
 
 
 ## Conclusion
