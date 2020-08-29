@@ -49,3 +49,13 @@ Weekly Meetings:
 Blog: https://mijo2.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Milan-Jolly:-Improving-and-Extending-ODE-Module
+
+### Naman Gera (Control Theory: Implement a control systems package): Jason K. Moore, Nikhil Maan, Ishan Joshi
+
+Application: https://docs.google.com/document/d/1Sifc2injFLrdsSfG7FCN0PN3ZRrwRXCaKVFUcjME2Kg/edit?usp=sharing
+
+Weekly Meetings: https://gitter.im/sympy/ControlSystems
+
+Blog: https://namannimmo10.github.io/emerald/
+
+Report: https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy
