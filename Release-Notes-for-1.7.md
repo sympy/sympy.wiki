@@ -89,6 +89,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - `CoordSystem.jacobian_determinant` method is introduced. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
 * functions
+  *  `lambdify` added a warning when args is a `set`. ([#19792](https://github.com/sympy/sympy/pull/19792) by [@foice](https://github.com/foice), [@RobertoFranceschini](https://github.com/RobertoFranceschini), and [@sylee957](https://github.com/sylee957))
+
   * Fixes `_eval_nseries` method of `log` ([#20002](https://github.com/sympy/sympy/pull/20002) by [@sachin-4099](https://github.com/sachin-4099))
 
   * Adds `_eval_is_meromorphic` method and  `_eval_aseries` to `class lowergamma` ([#19990](https://github.com/sympy/sympy/pull/19990) by [@sachin-4099](https://github.com/sachin-4099))
