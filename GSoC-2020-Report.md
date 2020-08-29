@@ -39,3 +39,13 @@ Weekly Meetings: https://gitter.im/sympy/stats
 Blog: https://smit-create.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Smit-Lunagariya:-Improving-and-Extending-stats-module
+
+### Milan Jolly (IMPROVING AND EXTENDING ODE MODULE): Ritu Raj Singh, Oscar Benjamin
+
+Application: https://docs.google.com/document/d/1L7WgLGU_4oKfOivEEFk93MKbueNEZj2_IWFqUsEJmgQ/edit?usp=sharing
+
+Weekly Meetings: 
+
+Blog: https://mijo2.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Milan-Jolly:-Improving-and-Extending-ODE-Module
