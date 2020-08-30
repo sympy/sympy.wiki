@@ -62,7 +62,7 @@ Report: https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy
 
 ### Faisal Riyaz (Implementation of Vector Integration): Francesco Bonazzi, Divyanshu Thakur
 
-Application: https://docs.google.com/document/d/1hfacSxzCB7znpgTMFet5DA9ETG-_RO2VC6ci3Wsn-Ws/edit#
+Application: https://docs.google.com/document/d/1hfacSxzCB7znpgTMFet5DA9ETG-_RO2VC6ci3Wsn-Ws/edit?usp=sharing
 
 Weekly Meetings: https://gitter.im/sympy/vector
 
