@@ -161,6 +161,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Implemented  Lenstra's Elliptic curve factorization and Elliptic curve primality test ([#19436](https://github.com/sympy/sympy/pull/19436) by [@abhinav28071999](https://github.com/abhinav28071999))
 
 * parsing
+  * added Latex support for "not equal" and expanded support for less than, greater than symbols ([#19970](https://github.com/sympy/sympy/pull/19970) by [@bhpayne](https://github.com/bhpayne))
+
   - `parse_latex` supports `\left` and `\right` parenthesis notation. ([#19466](https://github.com/sympy/sympy/pull/19466) by [@sylee957](https://github.com/sylee957))
 
   - `parse_latex` can parse expressions with amsmath spacing ([#19475](https://github.com/sympy/sympy/pull/19475) by [@sylee957](https://github.com/sylee957))
