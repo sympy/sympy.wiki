@@ -24,6 +24,8 @@ Here is a list of PRs which were opened during the span of GSoC:
 
 * (Open) [#19883](https://github.com/sympy/sympy/pull/19883): Allow `vector_integrate` to handle `ImplicitRegion` objects.
 
+* (Open) [#20021](https://github.com/sympy/sympy/pull/20021): Add usage examples.
+
 We had an important discussion regarding our initial approach and possible problems on issue [#19320](https://github.com/sympy/sympy/issues/19320) 
 ### Defining Regions with their parametric equations
 The `ParametricRegion` class is used to represent a parametric region in space. 
