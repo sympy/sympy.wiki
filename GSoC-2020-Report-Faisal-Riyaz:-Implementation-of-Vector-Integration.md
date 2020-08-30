@@ -26,8 +26,7 @@ Here is a list of PRs which were opened during the span of GSoC:
 
 * (Open) [#19883](https://github.com/sympy/sympy/pull/19883): Allow `vector_integrate` to handle `ImplicitRegion` objects.
 
-Issue [#19320](https://github.com/sympy/sympy/issues/19320)
-
+We had an important discussion regarding our initial approach and possible problems on Issue [#19320](https://github.com/sympy/sympy./issues/19320) 
 ### Defining Regions with their parametric equations 
 ```python
 >>> from sympy.vector import CoordSys3D, ParametricRegion
@@ -61,3 +60,14 @@ Issue [#19320](https://github.com/sympy/sympy/issues/19320)
 >>> rect_hyperbola = ImplicitRegion((x, y), x*y - 1)
 >>> sphere = ImplicitRegion((x, y, z), Eq(x**2 + y**2 + z**2, 2*x))
 ```
+
+## Conclusion
+This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. Personally, I hoped I could have done better. I could not work much on the project during the last phase due to the start of the academic year.
+
+I would like to thank Francesco for his valuable suggestions and being readily available for discussions. He was always very friendly and helpful. I would love to work more with him.
+
+Special thanks to Johann Mitteramskogler, Professor Sonia Perez Diaz, and Professor Sonia L.Rueda. They personally helped me in finding the algorithm for determining the rational parametrization of conics.
+
+SymPy is an amazing project with a great community. I would mostly stick around after the GSoC period as well and continue contributing to SymPy, hopefully, exploring the other modules as well.
+
+
