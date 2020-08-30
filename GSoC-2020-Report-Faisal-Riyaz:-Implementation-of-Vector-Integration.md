@@ -1,9 +1,9 @@
-This report summarizes the work done in my GSoC 2020 project, **Implementation of Vector Integration** with SymPy.
+This report summarizes the work done in my GSoC 2020 project, **Implementation of Vector Integration** with SymPy. My mentors were [Francesco Bonazzi](https://github.com/Upabjojr) and [Divyanshu Thakur](https://github.com/divyanshu132). Blog posts with step by step development of the project are available at [friyaz.github.io](https://friyaz.github.io).
 
 ### About Me
 I am Faisal Riyaz and I have completed my third year of B.Tech in Computer Engineering student from Aligarh Muslim University.
 
-Pull Requests
+### Pull Requests
 
 [#19472](https://github.com/sympy/sympy/pull/19472)
 
