@@ -100,7 +100,7 @@ After PR [#19883](https://github.com/sympy/sympy/pull/19883) gets merged, `vecto
 ## Conclusion
 This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. I think I realized many of the goals that I described in my proposal, though there were some major differences in the plan and actual implementation. Personally, I hoped I could have done better. I could not work much on the project during the last phase due to the start of the academic year.
 
-I would like to thank Francesco for his valuable suggestions and being readily available for discussions. He was always very friendly and helpful. I would love to work more with him.
+I would like to thank [Francesco](https://github.com/Upabjojr) for his valuable suggestions and being readily available for discussions. He was always very friendly and helpful. I would love to work more with him. [S.Y Lee](https://github.com/sylee957) also provided useful suggestions.
 
 Special thanks to [Johann Mitteramskogler](https://risc.jku.at/m/johann-mitteramskogler/), Professor [Sonia Perez Diaz](https://scholar.google.at/citations?user=IAz1bNgAAAAJ&hl=es), and Professor [Sonia L.Rueda](https://dblp.org/pid/87/7718.html). They personally helped me in finding the algorithm for determining the rational parametrization of conics.
 
