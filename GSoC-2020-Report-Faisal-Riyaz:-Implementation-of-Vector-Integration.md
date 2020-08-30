@@ -1,0 +1,1 @@
+This report summarizes the work done in my GSoC 2019 project, **Implementation of Vector Integration** with SymPy.
