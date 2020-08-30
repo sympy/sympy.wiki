@@ -10,21 +10,21 @@ I think I realized many of the goals that I described in my proposal, though the
 
 ## Work Completed
 Here is a list of PRs which were opened during the span of GSoC:
-* [#19472](https://github.com/sympy/sympy/pull/19472)
+* (Merged) [#19472](https://github.com/sympy/sympy/pull/19472): Adds `ParamRegion` class to represent parametrically defined regions.
 
-* [#19539](https://github.com/sympy/sympy/pull/19539)
+* (Merged) [#19539](https://github.com/sympy/sympy/pull/19539): Adds `ParamIntegral` class to represent integral of scalar or vector field over a parametrically defined region. 
 
-* [#19580](https://github.com/sympy/sympy/pull/19580)
+* (Merged) [#19580](https://github.com/sympy/sympy/pull/19580): Modified API of `ParamRegion`.
 
-* [#19650](https://github.com/sympy/sympy/pull/19650)
+* (Merged) [#19650](https://github.com/sympy/sympy/pull/19650): Added support to integrate over objects of geometry module.
 
-* [#19681](https://github.com/sympy/sympy/pull/19681)
+* (Merged) [#19681](https://github.com/sympy/sympy/pull/19681): Added `ImplicitRegion` class to represent implicitly defined regions.
 
-* [#19807](https://github.com/sympy/sympy/pull/19807)
+* (Megred) [#19807](https://github.com/sympy/sympy/pull/19807): Implemented the algorithm for rational parametrization of conics.
 
-* [#20000](https://github.com/sympy/sympy/pull/20000)
+* (Merged) [#20000](https://github.com/sympy/sympy/pull/20000): Added API of newly added classes to sympy's documentation.
 
-* [#19883](https://github.com/sympy/sympy/pull/19883)
+* (Open) [#19883](https://github.com/sympy/sympy/pull/19883): Allow `vector_integrate` to handle `ImplicitRegion` objects.
 
 Issue [#19320](https://github.com/sympy/sympy/issues/19320)
 
@@ -57,6 +57,7 @@ Issue [#19320](https://github.com/sympy/sympy/issues/19320)
 >>> circle1 = ImplicitRegion((x, y), (x-2)**2 + (y+3)**2 - 4)
 >>> parabola = ImplicitRegion((x, y), (y - 3)**2 - 4*(x + 6))
 >>> ellipse = ImplicitRegion((x, y), (x**2/4 + y**2/16 - 1))
+>>> parabola = ImplicitRegion((x, y), (y - 3)**2 - 4*(x + 6))
 >>> rect_hyperbola = ImplicitRegion((x, y), x*y - 1)
 >>> sphere = ImplicitRegion((x, y, z), Eq(x**2 + y**2 + z**2, 2*x))
 ```
