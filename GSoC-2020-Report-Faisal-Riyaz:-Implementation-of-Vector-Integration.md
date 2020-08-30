@@ -8,11 +8,11 @@ The goal of the project is to add functions and class structure to support the i
 
 ## Work Completed
 Here is a list of PRs which were opened during the span of GSoC:
-* (Merged) [#19472](https://github.com/sympy/sympy/pull/19472): Adds `ParamRegion` class to represent parametrically defined regions.
+* (Merged) [#19472](https://github.com/sympy/sympy/pull/19472): Adds `ParametricRegion` class to represent parametrically defined regions.
 
-* (Merged) [#19539](https://github.com/sympy/sympy/pull/19539): Adds `ParamIntegral` class to represent integral of scalar or vector field over a parametrically defined region. 
+* (Merged) [#19539](https://github.com/sympy/sympy/pull/19539): Adds `ParametricIntegral` class to represent integral of scalar or vector field over a parametrically defined region. 
 
-* (Merged) [#19580](https://github.com/sympy/sympy/pull/19580): Modified API of `ParamRegion`.
+* (Merged) [#19580](https://github.com/sympy/sympy/pull/19580): Modified API of `ParametricRegion`.
 
 * (Merged) [#19650](https://github.com/sympy/sympy/pull/19650): Added support to integrate over objects of geometry module.
 
@@ -26,53 +26,75 @@ Here is a list of PRs which were opened during the span of GSoC:
 
 We had an important discussion regarding our initial approach and possible problems on issue [#19320](https://github.com/sympy/sympy/issues/19320) 
 ### Defining Regions with their parametric equations
- 
+The `ParametricRegion` class is used to represent a parametric region in space. 
 ```python
->>> from sympy.vector import CoordSys3D, ParametricRegion
+>>> from sympy.vector import CoordSys3D, ParametricRegion, vector_integrate
 >>> from sympy.abc import r, theta, phi, t, x, y, z
->>> from sympy import pi, sin, cos
+>>> from sympy import pi, sin, cos, Eq
+
+>>> C = CoordSys3D('C')
 
 >>> circle = ParametricRegion((4*cos(theta), 4*sin(theta)), (theta, 0, 2*pi))
 >>> disc = ParametricRegion((r*cos(theta), r*sin(theta)), (r, 0, 4), (theta, 0, 2*pi))
-
 >>> box = ParametricRegion((x, y, z), (x, 0, 1), (y, -1, 1), (z, 0, 2))
->>> vector_integrate(1, box)
-4
+>>> cone = ParametricRegion((r*cos(theta), r*sin(theta), r), (theta, 0, 2*pi), (r, 0, 3))
+
 >>> vector_integrate(1, circle)
 8*pi
->>> vector_integrate(1, disc)
-16*pi
+>>> vector_integrate(C.x*C.x - 8*C.y*C.x, disc)
+64*pi
+>>> vector_integrate(C.i + C.j, box)
+(Integral(1, (x, 0, 1), (y, -1, 1), (z, 0, 2)))*C.i + (Integral(1, (x, 0, 1), (y, -1, 1), (z, 0, 2)))*C.j
+>>> _.doit()
+4*C.i + 4*C.j
+>>> vector_integrate(C.x*C.i - C.z*C.j, cone)
+-9*pi
 ```
 ### Integration over objects of `geometry` module
 Many regions like circle are commonly encountered in problems of vector calculus. the geometry module of SymPy already had classes for some of these regions. The function`parametric_region_list` was added to determine the parametric representation of such classes. `vector_integrate` can directly integrate objects of Point, Curve, Ellipse, Segment and Polygon class of `geometry` module. 
 ```python 
->>> from sympy.geometry import Segment, Polygon
+>>> from sympy.geometry import Point, Segment, Polygon, Segment
+>>> s = Segment(Point(4, -1, 9), Point(1, 5, 7))
 >>> triangle = Polygon((0, 0), (1, 0), (1, 1))
->>> circle2 = Circle(Point(2, 3), 6)
->>> s = Segment(Point(4, 3, 9), Point(1, 1, 7))
+>>> circle2 = Circle(Point(-2, 3), 6)
+>>> vector_integrate(-6, s)
+-42
+>>> vector_integrate(C.x*C.y, circle2)
+-72*pi
+>>> vector_integrate(C.y*C.z*C.i + C.x*C.x*C.k, triangle)
+-C.z/2
 ```
 ### Implictly defined Regions
 In many cases, it is difficult to determine the parametric representation of a region. Instead, the region is defined using its implicit equation. To represent implicitly defined regions, we implemented the `ImplicitRegion` class.
 
 But to integrate over a region, we need to determine its parametric representation. the `rationl_parametrization`  method was added to `ImplicitRegion`. 
 ```python
->>> circle1 = ImplicitRegion((x, y), (x-2)**2 + (y+3)**2 - 4)
->>> parabola = ImplicitRegion((x, y), (y - 3)**2 - 4*(x + 6))
+>>> from sympy.vector import ImplicitRegion
+>>> circle3 = ImplicitRegion((x, y), (x-4)**2 + (y+3)**2 - 16)
+>>> parabola = ImplicitRegion((x, y), (y - 1)**2 - 4*(x + 6))
 >>> ellipse = ImplicitRegion((x, y), (x**2/4 + y**2/16 - 1))
->>> parabola = ImplicitRegion((x, y), (y - 3)**2 - 4*(x + 6))
 >>> rect_hyperbola = ImplicitRegion((x, y), x*y - 1)
 >>> sphere = ImplicitRegion((x, y, z), Eq(x**2 + y**2 + z**2, 2*x))
+
+>>> circle3.rational_parametrization()
+(8*t/(t**2 + 1) + 4, 8*t**2/(t**2 + 1) - 7)
+>>> parabola.rational_parametrization()
+(-6 + 4/t**2, 1 + 4/t)
+>>> rect_hyperbola.rational_parametrization(t)
+(-1 + (t + 1)/t, t)
+>>> ellipse.rational_parametrization()
+(t/(2*(t**2/16 + 1/4)), t**2/(2*(t**2/16 + 1/4)) - 4)
+>>> sphere.rational_parametrization()
+(2/(s**2 + t**2 + 1), 2*s/(s**2 + t**2 + 1), 2*t/(s**2 + t**2 + 1))
 ```
 
 After PR [#19883](https://github.com/sympy/sympy/pull/19883) gets merged, `vector_integrate` can directly work upon `ImplicitRegion` objects.
 
 ## Future Work
-* In vector calculus, many regions cannot be defined using a single implicit equation. Instead, inequality or a combination of the implicit equation and conditional equations is required. 
+* In vector calculus, many regions cannot be defined using a single implicit equation. Instead, inequality or a combination of the implicit equation and conditional equations is required. For Example, a disc can only be represented using an inequality `ImplicitRegion(x**2 + y**2 < 9)` and a semicircle can be represented as `ImplicitRegion(x**2 + y**2 -4) & (y < 0))`. Support for such implicit regions needs to be added.
 
-For Example,
+* The parametrization obtained using the `rational_parametrization` method in most cases is a large expression. SymPy's `Integral` is unable to work over such expressions. It takes too long and often does not returns a result. We need to either simplify the parametric equations obtained or fix Integral to handle them.
 
-A semicircle can be represented as `ImplicitRegion(x**2 /4 + y**2 / 9, 1) & (y < 0))`. 
-* Implementation f
 * Adding the support to plot objects of `ParamRegion` and `ImplicitRegion`
 
 ## Conclusion
