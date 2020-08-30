@@ -59,3 +59,13 @@ Weekly Meetings: https://gitter.im/sympy/ControlSystems
 Blog: https://namannimmo10.github.io/emerald/
 
 Report: https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy
+
+### Faisal Riyaz (Implementation of Vector Integration): Francesco Bonazzi, Divyanshu Thakur
+
+Application: https://docs.google.com/document/d/1hfacSxzCB7znpgTMFet5DA9ETG-_RO2VC6ci3Wsn-Ws/edit#
+
+Weekly Meetings: https://gitter.im/sympy/vector
+
+Blog: https://friyaz.github.io/blog/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Faisal-Riyaz:-Implementation-of-Vector-Integration
