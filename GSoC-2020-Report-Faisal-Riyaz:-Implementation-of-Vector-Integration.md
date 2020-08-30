@@ -6,8 +6,6 @@ I am Faisal Riyaz and I have completed my third year of B.Tech in Computer Engin
 ## Overview
 The goal of the project is to add functions and class structure to support the integration of scalar and vector fields over curves, surfaces, and volumes. My mentors were [Francesco Bonazzi](https://github.com/Upabjojr) (Primary) and [Divyanshu Thakur](https://github.com/divyanshu132).
 
-I think I realized many of the goals that I described in my proposal, though there were some major differences in the plan and actual implementation.
-
 ## Work Completed
 Here is a list of PRs which were opened during the span of GSoC:
 * (Merged) [#19472](https://github.com/sympy/sympy/pull/19472): Adds `ParamRegion` class to represent parametrically defined regions.
@@ -45,6 +43,7 @@ We had an important discussion regarding our initial approach and possible probl
 16*pi
 ```
 ### Integration over objects of `geometry` module
+Many regions like circle are commonly encountered in problems of vector calculus. the geometry module of SymPy already had classes for some of these regions. The function`parametric_region_list` was added to determine the parametric representation of such classes. `vector_integrate` can directly integrate objects of Point, Curve, Ellipse, Segment and Polygon class of `geometry` module. 
 ```python 
 >>> from sympy.geometry import Segment, Polygon
 >>> triangle = Polygon((0, 0), (1, 0), (1, 1))
@@ -61,8 +60,11 @@ We had an important discussion regarding our initial approach and possible probl
 >>> sphere = ImplicitRegion((x, y, z), Eq(x**2 + y**2 + z**2, 2*x))
 ```
 
+## Future Work
+
+
 ## Conclusion
-This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. Personally, I hoped I could have done better. I could not work much on the project during the last phase due to the start of the academic year.
+This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. I think I realized many of the goals that I described in my proposal, though there were some major differences in the plan and actual implementation. Personally, I hoped I could have done better. I could not work much on the project during the last phase due to the start of the academic year.
 
 I would like to thank Francesco for his valuable suggestions and being readily available for discussions. He was always very friendly and helpful. I would love to work more with him.
 
