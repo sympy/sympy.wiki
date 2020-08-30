@@ -66,7 +66,7 @@ This summer has been a great learning experience. Writing a functionality, testi
 
 I would like to thank Francesco for his valuable suggestions and being readily available for discussions. He was always very friendly and helpful. I would love to work more with him.
 
-Special thanks to Johann Mitteramskogler, Professor Sonia Perez Diaz, and Professor Sonia L.Rueda. They personally helped me in finding the algorithm for determining the rational parametrization of conics.
+Special thanks to [Johann Mitteramskogler](https://risc.jku.at/m/johann-mitteramskogler/), Professor [Sonia Perez Diaz](https://scholar.google.at/citations?user=IAz1bNgAAAAJ&hl=es), and Professor [Sonia L.Rueda](https://dblp.org/pid/87/7718.html). They personally helped me in finding the algorithm for determining the rational parametrization of conics.
 
 SymPy is an amazing project with a great community. I would mostly stick around after the GSoC period as well and continue contributing to SymPy, hopefully, exploring the other modules as well.
 
