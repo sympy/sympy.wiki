@@ -24,8 +24,9 @@ Here is a list of PRs which were opened during the span of GSoC:
 
 * (Open) [#19883](https://github.com/sympy/sympy/pull/19883): Allow `vector_integrate` to handle `ImplicitRegion` objects.
 
-We had an important discussion regarding our initial approach and possible problems on Issue [#19320](https://github.com/sympy/sympy./issues/19320) 
-### Defining Regions with their parametric equations 
+We had an important discussion regarding our initial approach and possible problems on issue [#19320](https://github.com/sympy/sympy/issues/19320) 
+### Defining Regions with their parametric equations
+ 
 ```python
 >>> from sympy.vector import CoordSys3D, ParametricRegion
 >>> from sympy.abc import r, theta, phi, t, x, y, z
@@ -51,6 +52,9 @@ Many regions like circle are commonly encountered in problems of vector calculus
 >>> s = Segment(Point(4, 3, 9), Point(1, 1, 7))
 ```
 ### Implictly defined Regions
+In many cases, it is difficult to determine the parametric representation of a region. Instead, the region is defined using its implicit equation. To represent implicitly defined regions, we implemented the `ImplicitRegion` class.
+
+But to integrate over a region, we need to determine its parametric representation. the `rationl_parametrization`  method was added to `ImplicitRegion`. 
 ```python
 >>> circle1 = ImplicitRegion((x, y), (x-2)**2 + (y+3)**2 - 4)
 >>> parabola = ImplicitRegion((x, y), (y - 3)**2 - 4*(x + 6))
@@ -60,8 +64,16 @@ Many regions like circle are commonly encountered in problems of vector calculus
 >>> sphere = ImplicitRegion((x, y, z), Eq(x**2 + y**2 + z**2, 2*x))
 ```
 
-## Future Work
+After PR [#19883](https://github.com/sympy/sympy/pull/19883) gets merged, `vector_integrate` can directly work upon `ImplicitRegion` objects.
 
+## Future Work
+* In vector calculus, many regions cannot be defined using a single implicit equation. Instead, inequality or a combination of the implicit equation and conditional equations is required. 
+
+For Example,
+
+A semicircle can be represented as `ImplicitRegion(x**2 /4 + y**2 / 9, 1) & (y < 0))`. 
+* Implementation f
+* Adding the support to plot objects of `ParamRegion` and `ImplicitRegion`
 
 ## Conclusion
 This summer has been a great learning experience. Writing a functionality, testing, debugging it has given me good experience in test-driven development. I think I realized many of the goals that I described in my proposal, though there were some major differences in the plan and actual implementation. Personally, I hoped I could have done better. I could not work much on the project during the last phase due to the start of the academic year.
