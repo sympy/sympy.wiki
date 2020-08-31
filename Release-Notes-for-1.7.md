@@ -350,6 +350,11 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  - Fixed `xreplace` infinitely expanding random matrix ensemble classes. ([#20018](https://github.com/sympy/sympy/pull/20018) by [@sylee957](https://github.com/sylee957))
+
+  - All the ensemble classes (`RandomMatrixEnsemble`, `GaussianEnsemble`, `GaussianOrthogonalEnsemble`, ...) now becomes stub function constructors.
+  If you want to use them as classes, you should import them as `RandomMatrixEnsembleModel`, `GaussianEnsembleModel`, ... ([#20018](https://github.com/sympy/sympy/pull/20018) by [@sylee957](https://github.com/sylee957))
+
   * Added sampling of Joint RVs from external libraries ([#19848](https://github.com/sympy/sympy/pull/19848) by [@Smit-create](https://github.com/Smit-create))
 
   * Added sampling for Matrix Distributions ([#19857](https://github.com/sympy/sympy/pull/19857) by [@Smit-create](https://github.com/Smit-create))
