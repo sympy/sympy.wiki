@@ -131,6 +131,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * The `_repr_latex_`, `_repr_svg_`, and `_repr_png_` methods of subclasses of sympy objects are no longer discarded when `init_printing()` is called. ([#19944](https://github.com/sympy/sympy/pull/19944) by [@eric-wieser](https://github.com/eric-wieser))
 
 * matrices
+  * The ordering of parameters in a parametrised solution from `gauss_jordan_solve` was fixed. Previously incorrect results were returned for some underdetermined systems. ([#19885](https://github.com/sympy/sympy/pull/19885) by [@1124816](https://github.com/1124816))
+
   * Prevents infinite recursion with rmul ([#19860](https://github.com/sympy/sympy/pull/19860) by [@mloubout](https://github.com/mloubout))
 
   * Added class `MatrixSet` to represent the set of matrices ([#19826](https://github.com/sympy/sympy/pull/19826) by [@Smit-create](https://github.com/Smit-create))
