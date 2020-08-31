@@ -228,6 +228,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * The mpmath code printer now correctly prints the `loggamma` function. ([#19913](https://github.com/sympy/sympy/pull/19913) by [@abhaydhiman](https://github.com/abhaydhiman))
+
   * Use literal suffix for 1.0 in C89CodePrinter's printing of pow when the exponent is -1 ([#19956](https://github.com/sympy/sympy/pull/19956) by [@bjodah](https://github.com/bjodah) and [@mmohrhard](https://github.com/mmohrhard))
 
   - **BACKWARDS COMPATIBILITY BREAK:** The modules `sympy.printing.ccode`, `sympy.printing.fcode`, and `sympy.printing.cxxcode` have been renamed to `sympy.printing.c`, `sympy.printing.fortran`, and `sympy.printing.cxx`, respectively. This was done to avoid conflicts that occur when a module name is the same as a function name. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
@@ -406,6 +408,8 @@ There are no known backward compatibility breaks or deprecations in this release
   *  `sample` returns an iterator object since version 1.7 ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
 
 * utilities
+  * Lambdifying an expression with `loggamma` using mpmath no longer raises `ImportError`. ([#19913](https://github.com/sympy/sympy/pull/19913) by [@abhaydhiman](https://github.com/abhaydhiman))
+
   * `find_executable` is deprecated in favor of the builtin `shutil.which`. ([#19634](https://github.com/sympy/sympy/pull/19634) by [@eric-wieser](https://github.com/eric-wieser))
 
 * vector
