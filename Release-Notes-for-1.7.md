@@ -36,6 +36,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added DocString for integrate function of quaternion class. ([#19410](https://github.com/sympy/sympy/pull/19410) by [@mohitshah3111999](https://github.com/mohitshah3111999))
 
 * codegen
+  * Added support for generating calls to `scipy.special.cosm1`. ([#20011](https://github.com/sympy/sympy/pull/20011) by [@bjodah](https://github.com/bjodah))
+
   - `sympy.codegen` and `sympy.combinatorics` are no longer imported as part of `from sympy import *`. The codegen and combinatorics modules do not have any names that are included in the top-level namespace, so their being imported with the top-level SymPy was a mistake. This improves the import time of `from sympy import *`. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
 
   * Added support for generating calls to `numpy.logaddexp` & `numpy.logaddexp2`. ([#19880](https://github.com/sympy/sympy/pull/19880) by [@bjodah](https://github.com/bjodah))
