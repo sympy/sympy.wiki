@@ -325,6 +325,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  - Handling of inequalities involving Piecewise is improved in solveset. ([#19986](https://github.com/sympy/sympy/pull/19986) by [@maurogaravello](https://github.com/maurogaravello))
+
   * Solving higher-order system of ODEs by reducing/transforming it into the first-order system of ODEs by numerous methods. ([#19838](https://github.com/sympy/sympy/pull/19838) by [@mijo2](https://github.com/mijo2))
 
   * Added component division technique to divide the system of ODEs into logical sub-systems and solving each of these separately. ([#19762](https://github.com/sympy/sympy/pull/19762) by [@mijo2](https://github.com/mijo2))
