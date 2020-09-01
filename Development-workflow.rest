@@ -131,32 +131,7 @@ For information on writing and formatting docstrings, please see the `SymPy Docu
 Python 3
 --------
 
-SymPy uses a single codebase for Python 2 and Python 3 (the currently supported
-versions are Python 2.7, 3.3, 3.4, and 3.5). This means that your code needs
-to run in both Python 2 and Python 3.
-
-To make this easier, there are many functions in ``sympy.core.compatibility``
-that should be used when there are differences between the two Python
-versions.  To see what things you can import from that file, look at `its
-source
-<https://github.com/sympy/sympy/blob/master/sympy/core/compatibility.py>`_.
-
-If you need to use additional functions or methods that change names
-from Python 2 to Python 3, it is far better to add to
-``sympy.core.compatibility`` and import from there than to bloat
-individual source files with version-specific logic.
-In general, the Python 3 names are to be preferred, but this is not an
-absolute requirement.
-
-You should also make sure that you have::
-
-    from __future__ import print_function, division
-
-at the top of each file. This will make sure that ``print`` is a function, and
-that ``1/2`` does floating point division and not integer division. You should
-also be aware that all imports are absolute, so ``import module`` will not
-work if ``module`` is a module in the same directory as your file.  You will
-need to use ``import .module``.
+SymPy only supports Python 3. If you are using Python 2, SymPy will not work, and you will need to install Python 3 first in order to use it. 
 
 Create your environment
 =======================
@@ -164,22 +139,15 @@ Create your environment
 The first step to contributing to the code base is creating your development environment.
 This is done only once.
 
-Install Python (for Windows users)
-----------------------------------
+Install Anaconda
+----------------
 
-In Windows systems, install Python from::
-
-    http://python.org/download/
-
-by downloading the "Python 2.7 Windows installer" (or Python 2.6) and running it. Then do not
-forget to add Python to the $PATH environment.
-
-Python comes pre-installed on Mac OS X and most Linux-like systems.
+The easiest way to install Python is to install Anaconda. https://www.anaconda.com/products/individual. This will also install most of the dependencies you need to use SymPy. 
 
 Install mpmath
 --------------
 
-SymPy has a hard dependency on the `mpmath <http://mpmath.org/>`_ library (version >= 0.19). You should install it first, please refer to the mpmath `installation guide <https://github.com/fredrik-johansson/mpmath#1-download--installation>`_.
+SymPy has a hard dependency on the `mpmath <http://mpmath.org/>`_ library (version >= 0.19). You should install it first, please refer to the mpmath `installation guide <https://github.com/fredrik-johansson/mpmath#1-download--installation>`_. If you installed Anaconda, it already comes with mpmath, so you do not need to worry about this step.
 
 Set up git
 ----------
@@ -329,40 +297,32 @@ SymPy development uses a few tools that are not included in a basic Python distr
 Set up virtual environments
 ---------------------------
 
-You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda has the advantage that all software installs are binary and that you can easily switch between python versions. Here is an example of using conda to create two development virtual environments, one for python 2.7 and one for python 3.5::
+You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda comes with Anaconda, which is what we recommended to install above. Here is an example of using conda to create a virtual environment.
 
-  $ conda create -n sympy-dev-py27 python=2.7 mpmath flake8
-  $ conda create -n sympy-dev-py35 python=3.5 mpmath flake8
+  $ conda create -n sympy-dev python=3 mpmath flake8
 
-You now have two environments that you can use for testing your development copy of SymPy. For example, clone your SymPy fork from Github::
+You now have a environment that you can use for testing your development copy of SymPy. For example, clone your SymPy fork from Github::
 
   $ git clone git@github.com:<your-github-username>/sympy.git
   $ cd sympy
 
-Now activate the Python 2.7 environment::
+Now activate the environment::
 
-  $ source activate sympy-dev-py27
+  $ conda activate sympy-dev
 
-Note that on Windows ``source`` is not required in the command. And run the SymPy tests::
+And run the SymPy tests::
 
-  (sympy-dev-py27)$ bin/test 
-
-After the tests run, then try the tests in the Python 3.5 environment::
-
-  (sympy-dev-py27)$ source deactivate
-  $ source activate sympy-dev-py35
-  (sympy-dev-py35)$ bin/test
+  (sympy-dev)$ bin/test 
 
 You may also want to try out the Flake8 style enforcement tool. If everything works fine, there should be no output from ``flake8``. This command may take a few minutes to complete::
 
-  (sympy-dev-py35)$ flake8 sympy
+  (sympy-dev)$ flake8 sympy
 
 You can also install SymPy into the environment if you wish (so you can use the development version from any location on your filesystem)::
 
-  (sympy-dev-py35)$ python setup.py install
+  (sympy-dev)$ pip install -e .
 
-If you prefer virtualenv, the process is similar, except the switch between Python 2 and 3 isn't as simple.
-
+If you prefer virtualenv, the process is similar.
 
 Workflow process
 ================
