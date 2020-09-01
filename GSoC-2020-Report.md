@@ -44,7 +44,7 @@ Report: https://github.com/sympy/sympy/wiki/GSoC-2020-Report-Smit-Lunagariya:-Im
 
 Application: https://docs.google.com/document/d/1L7WgLGU_4oKfOivEEFk93MKbueNEZj2_IWFqUsEJmgQ/edit?usp=sharing
 
-Weekly Meetings: 
+Weekly Meetings: MS teams video chat.
 
 Blog: https://mijo2.github.io/
 
