@@ -431,6 +431,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added class to represent a parametric region in space. ([#19472](https://github.com/sympy/sympy/pull/19472) by [@friyaz](https://github.com/friyaz))
 
 * other
+  * `assert sympy.testing.pytest.raises(Exception, func)` no longer always asserts when pytest is not present ([#20012](https://github.com/sympy/sympy/pull/20012) by [@eric-wieser](https://github.com/eric-wieser))
+
   - Make SymPy do less at import time so that `import sympy` is faster. ([#19910](https://github.com/sympy/sympy/pull/19910) by [@asmeurer](https://github.com/asmeurer))
 
   * Improve code quality by cleaning the doctests up ([#19406](https://github.com/sympy/sympy/pull/19406) by [@InCogNiTo124](https://github.com/InCogNiTo124) and [@oscarbenjamin](https://github.com/oscarbenjamin))
