@@ -418,6 +418,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * `find_executable` is deprecated in favor of the builtin `shutil.which`. ([#19634](https://github.com/sympy/sympy/pull/19634) by [@eric-wieser](https://github.com/eric-wieser))
 
 * vector
+  * integral of parametric region depends on the order of limits at the time of initialization. ([#20044](https://github.com/sympy/sympy/pull/20044) by [@friyaz](https://github.com/friyaz))
+
   * `vector_integrate` can integrate over `ImplicitRegion` objects. ([#19883](https://github.com/sympy/sympy/pull/19883) by [@friyaz](https://github.com/friyaz))
 
   * Added a function to find a rational point on conic ([#19807](https://github.com/sympy/sympy/pull/19807) by [@friyaz](https://github.com/friyaz) and [@Upabjojr](https://github.com/Upabjojr))
