@@ -330,6 +330,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Fix bug in nonlinsolve leading to key-error ([#19189](https://github.com/sympy/sympy/pull/19189) by [@nsfinkelstein](https://github.com/nsfinkelstein) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - improved functionality for solveset in case of inequalities ([#19978](https://github.com/sympy/sympy/pull/19978) by [@maurogaravello](https://github.com/maurogaravello))
 
   - Handling of inequalities involving Piecewise is improved in solveset. ([#19986](https://github.com/sympy/sympy/pull/19986) by [@maurogaravello](https://github.com/maurogaravello))
