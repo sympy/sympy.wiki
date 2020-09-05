@@ -134,6 +134,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * The `_repr_latex_`, `_repr_svg_`, and `_repr_png_` methods of subclasses of sympy objects are no longer discarded when `init_printing()` is called. ([#19944](https://github.com/sympy/sympy/pull/19944) by [@eric-wieser](https://github.com/eric-wieser))
 
 * matrices
+  * changed subs function to check if input is zip ([#19159](https://github.com/sympy/sympy/pull/19159) by [@czgdp1807](https://github.com/czgdp1807) and [@gfolbe318](https://github.com/gfolbe318))
+
+  * added tests in test_commonmatrix.py ([#19159](https://github.com/sympy/sympy/pull/19159) by [@czgdp1807](https://github.com/czgdp1807) and [@gfolbe318](https://github.com/gfolbe318))
+
   * The ordering of parameters in a parametrised solution from `gauss_jordan_solve` was fixed. Previously incorrect results were returned for some underdetermined systems. ([#19885](https://github.com/sympy/sympy/pull/19885) by [@1124816](https://github.com/1124816))
 
   * Prevents infinite recursion with rmul ([#19860](https://github.com/sympy/sympy/pull/19860) by [@mloubout](https://github.com/mloubout))
