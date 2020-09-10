@@ -127,6 +127,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * bsplines are more robust in terms of handling symbolic knots ([#19272](https://github.com/sympy/sympy/pull/19272) by [@smichr](https://github.com/smichr))
 
+* geometry
+  * Ellipses with `eccentricity >=1` and for `eccentricity < 0` will be handled as trivial cases ([#20045](https://github.com/sympy/sympy/pull/20045) by [@agrawalshubham01](https://github.com/agrawalshubham01))
+
 * integrals
   * upgrades to manualintegrate to support inverse trig functions! ([#19993](https://github.com/sympy/sympy/pull/19993) by [@iammosespaulr](https://github.com/iammosespaulr))
 
