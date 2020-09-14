@@ -183,7 +183,7 @@ To express a matrix-vector product in terms of Indexed objects:
     In [24]: M[i, j]*x[j]
     Out[24]: M[i, j]⋅x[j]
 
-If an IndexedBase object has no shape information, it is assumed that the array is as large as the ranges of it's indices:
+If an IndexedBase object has no shape information, it is assumed that the array is as large as the ranges of its indices:
 
 ::
 
