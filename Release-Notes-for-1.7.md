@@ -238,6 +238,12 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * `sympy.printing.pretty.pretty_symbology.xstr` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * The `unicode` argument to `sympy.printing.stringpict.prettyForm` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * The `unicode` attribute of `sympy.printing.stringpict.prettyForm` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
+
   * The mpmath code printer now correctly prints the `loggamma` function. ([#19913](https://github.com/sympy/sympy/pull/19913) by [@abhaydhiman](https://github.com/abhaydhiman))
 
   * Use literal suffix for 1.0 in C89CodePrinter's printing of pow when the exponent is -1 ([#19956](https://github.com/sympy/sympy/pull/19956) by [@bjodah](https://github.com/bjodah) and [@mmohrhard](https://github.com/mmohrhard))
