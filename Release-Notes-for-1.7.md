@@ -429,6 +429,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   *  `sample` returns an iterator object since version 1.7 ([#18754](https://github.com/sympy/sympy/pull/18754) by [@Smit-create](https://github.com/Smit-create))
 
+* tensor
+  * Adding ArrayDerivative class as subclass of Derivative. This new handles derivatives involving non-scalar expressions. ([#20072](https://github.com/sympy/sympy/pull/20072) by [@Upabjojr](https://github.com/Upabjojr))
+
 * utilities
   * Lambdifying an expression with `loggamma` using mpmath no longer raises `ImportError`. ([#19913](https://github.com/sympy/sympy/pull/19913) by [@abhaydhiman](https://github.com/abhaydhiman))
 
