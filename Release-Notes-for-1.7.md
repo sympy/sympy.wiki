@@ -51,6 +51,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Implemented Raabe's Test ([#18656](https://github.com/sympy/sympy/pull/18656) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * divmod on sympy.Float with 0 numerator now results in (0, 0). ([#20109](https://github.com/sympy/sympy/pull/20109) by [@eriknw](https://github.com/eriknw))
+
   - `Dict` operations no longer automatically converts strings into SymPy types. ([#19911](https://github.com/sympy/sympy/pull/19911) by [@asmeurer](https://github.com/asmeurer))
 
   - `Dict` operations no longer raise SympifyError. ([#19911](https://github.com/sympy/sympy/pull/19911) by [@asmeurer](https://github.com/asmeurer))
