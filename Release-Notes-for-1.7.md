@@ -214,6 +214,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed some dimensional analysis bugs with the addition and multiplication operators. ([#19705](https://github.com/sympy/sympy/pull/19705) by [@mgreminger](https://github.com/mgreminger))
 
 * physics.vector
+  - Point.vel() now attempts to calculate the velocity using the relative position from other points if it has not been already set by the user. This behavior mimics the existing behavior in ReferenceFrame.ang_vel_in(). ([#20049](https://github.com/sympy/sympy/pull/20049) by [@moorepants](https://github.com/moorepants) and [@sidhu1012](https://github.com/sidhu1012))
+
   * `VectorLatexPrinter` now respects the `symbol_names` setting when printing `dynamicsymbols` ([#19684](https://github.com/sympy/sympy/pull/19684) by [@eric-wieser](https://github.com/eric-wieser))
 
   * `VectorLatexPrinter` now know about the same trig functions as the regular printer ([#19684](https://github.com/sympy/sympy/pull/19684) by [@eric-wieser](https://github.com/eric-wieser))
