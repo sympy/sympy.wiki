@@ -450,6 +450,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Adding ArrayDerivative class as subclass of Derivative. This new handles derivatives involving non-scalar expressions. ([#20072](https://github.com/sympy/sympy/pull/20072) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * Add support for Integral with lambdify (using scipy or mpmath) ([#20134](https://github.com/sympy/sympy/pull/20134) by [@ehren](https://github.com/ehren))
+
   * Lambdifying an expression with `loggamma` using mpmath no longer raises `ImportError`. ([#19913](https://github.com/sympy/sympy/pull/19913) by [@abhaydhiman](https://github.com/abhaydhiman))
 
   * `find_executable` is deprecated in favor of the builtin `shutil.which`. ([#19634](https://github.com/sympy/sympy/pull/19634) by [@eric-wieser](https://github.com/eric-wieser))
