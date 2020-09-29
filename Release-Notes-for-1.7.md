@@ -450,6 +450,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Adding ArrayDerivative class as subclass of Derivative. This new handles derivatives involving non-scalar expressions. ([#20072](https://github.com/sympy/sympy/pull/20072) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  - sympy.utilities.iterables.partitions() no longer reuses the same dictionary for each yielded output. ([#20154](https://github.com/sympy/sympy/pull/20154) by [@asmeurer](https://github.com/asmeurer))
+
   * Add support for Integral with lambdify (using scipy or mpmath) ([#20134](https://github.com/sympy/sympy/pull/20134) by [@ehren](https://github.com/ehren))
 
   * Lambdifying an expression with `loggamma` using mpmath no longer raises `ImportError`. ([#19913](https://github.com/sympy/sympy/pull/19913) by [@abhaydhiman](https://github.com/abhaydhiman))
