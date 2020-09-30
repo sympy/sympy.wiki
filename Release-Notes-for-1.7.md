@@ -476,6 +476,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added class to represent a parametric region in space. ([#19472](https://github.com/sympy/sympy/pull/19472) by [@friyaz](https://github.com/friyaz))
 
 * other
+  - Support for Python 3.5 has been dropped. SymPy now requires Python 3.6 or newer. ([#20145](https://github.com/sympy/sympy/pull/20145) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - more function raise `TypeError` when passed invalid keyword-arguments, rather than ignoring them silently ([#20086](https://github.com/sympy/sympy/pull/20086) by [@eric-wieser](https://github.com/eric-wieser))
 
   * `assert sympy.testing.pytest.raises(Exception, func)` no longer always asserts when pytest is not present ([#20012](https://github.com/sympy/sympy/pull/20012) by [@eric-wieser](https://github.com/eric-wieser))
