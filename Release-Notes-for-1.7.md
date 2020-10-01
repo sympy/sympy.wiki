@@ -251,6 +251,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * improvement of `dup_zz_mignotte_bound(f, K)` by Knuth-Cohen bound ([#19254](https://github.com/sympy/sympy/pull/19254) by [@lagamura](https://github.com/lagamura))
 
 * printing
+  * Round-trip printing of `floats` (double-precision) to content MathML. ([#19958](https://github.com/sympy/sympy/pull/19958) by [@lcontento](https://github.com/lcontento))
+
   * `latex` now once again requires settings to be passed as keyword and not positional arguments, and respects printer settings changed with `set_global_settings`; restoring the behavior from sympy 1.2 and earlier. ([#20067](https://github.com/sympy/sympy/pull/20067) by [@eric-wieser](https://github.com/eric-wieser))
 
   * `sympy.printing.pretty.pretty_symbology.xstr` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
