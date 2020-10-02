@@ -360,6 +360,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixes a bug in collect when collected symbols appear in the facorized expression. ([#19431](https://github.com/sympy/sympy/pull/19431) by [@mloubout](https://github.com/mloubout))
 
 * solvers
+  * Added simplification strategies for simplifying the solutions of systems of ODEs ([#19998](https://github.com/sympy/sympy/pull/19998) by [@mijo2](https://github.com/mijo2) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fix bug in nonlinsolve leading to key-error ([#19189](https://github.com/sympy/sympy/pull/19189) by [@nsfinkelstein](https://github.com/nsfinkelstein) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - improved functionality for solveset in case of inequalities ([#19978](https://github.com/sympy/sympy/pull/19978) by [@maurogaravello](https://github.com/maurogaravello))
