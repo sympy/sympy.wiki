@@ -397,6 +397,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Addition of a solver that handles a subclass of linear first order non-constant coefficient homogeneous systems of ODEs with any number of equations. ([#19185](https://github.com/sympy/sympy/pull/19185) by [@mijo2](https://github.com/mijo2))
 
 * stats
+  * The state space of `ContinuousMarkovChain` is now by default a `Range` object instead of `S.Reals`. ([#20150](https://github.com/sympy/sympy/pull/20150) by [@czgdp1807](https://github.com/czgdp1807) and [@naveensaigit](https://github.com/naveensaigit))
+
+  * The generator matrix of `ContinuousMarkovChain` is now by default a `MatrixSymbol` object instead of `None`. ([#20150](https://github.com/sympy/sympy/pull/20150) by [@czgdp1807](https://github.com/czgdp1807) and [@naveensaigit](https://github.com/naveensaigit))
+
   - `RandomMatrixSymbol.doit` will be invariant upon call. ([#20136](https://github.com/sympy/sympy/pull/20136) by [@sylee957](https://github.com/sylee957))
 
   * BREAKING CHANGE: `DiscreteMarkovChain.state_space` now returns a `Tuple` or a `Range` instead of a `FiniteSet`. ([#20042](https://github.com/sympy/sympy/pull/20042) by [@Maelstrom6](https://github.com/Maelstrom6))
