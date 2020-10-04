@@ -144,6 +144,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Binary boolean operators on `Boolean` objects no longer coerce strings ([#20093](https://github.com/sympy/sympy/pull/20093) by [@eric-wieser](https://github.com/eric-wieser))
 
 * matrices
+  * Adding an array and a matrix now consistently gives TypeError. ([#20159](https://github.com/sympy/sympy/pull/20159) by [@sidhu1012](https://github.com/sidhu1012))
+
   * changed subs function to check if input is zip ([#19159](https://github.com/sympy/sympy/pull/19159) by [@czgdp1807](https://github.com/czgdp1807) and [@gfolbe318](https://github.com/gfolbe318))
 
   * added tests in test_commonmatrix.py ([#19159](https://github.com/sympy/sympy/pull/19159) by [@czgdp1807](https://github.com/czgdp1807) and [@gfolbe318](https://github.com/gfolbe318))
