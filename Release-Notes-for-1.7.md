@@ -344,6 +344,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Adds a condition to `limitinf() function of gruntz.py` resolving incorrect limit evaluations ([#19292](https://github.com/sympy/sympy/pull/19292) by [@sachin-4099](https://github.com/sachin-4099))
 
 * sets
+  - Earlier expr and sets were treated equal which gave incorrect output for some set functions(mainly : - in, is_subset), made sets and expr not to be equal ([#20208](https://github.com/sympy/sympy/pull/20208) by [@sidhu1012](https://github.com/sidhu1012))
+
   * nested multi-symbol first arg for ConditionSet now handled with subs/as_dummy ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
 
   * the bound symbols cannot be replaced with `subs` ([#19512](https://github.com/sympy/sympy/pull/19512) by [@smichr](https://github.com/smichr))
