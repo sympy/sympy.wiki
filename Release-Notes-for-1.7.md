@@ -51,6 +51,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Implemented Raabe's Test ([#18656](https://github.com/sympy/sympy/pull/18656) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  - Zero raised to power Negative Infinity gives ComplexInfinity(zoo) instead of zero ([#20212](https://github.com/sympy/sympy/pull/20212) by [@sidhu1012](https://github.com/sidhu1012))
+
   - Extensible `add`, `mul` and `power` functions are introduced to allow sympy objects to define what classes should be used for them in place of `Add`, `Mul` and `Pow` (e.g. matrices use `MatAdd`). This is an experimental approach aimed at enabling the behaviour of core routines (expand, collect, etc) to be customised by user-defined types (e.g. `MatAdd` rather than `Add`). This mechanism is still experimental, is not fully implemented across the core and might be changed or removed in a future release of sympy. ([#19463](https://github.com/sympy/sympy/pull/19463) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
 
   * divmod on sympy.Float with 0 numerator now results in (0, 0). ([#20109](https://github.com/sympy/sympy/pull/20109) by [@eriknw](https://github.com/eriknw))
