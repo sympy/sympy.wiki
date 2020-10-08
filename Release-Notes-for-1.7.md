@@ -51,6 +51,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Implemented Raabe's Test ([#18656](https://github.com/sympy/sympy/pull/18656) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Modules and names that were accidentally importable from sympy are no longer importable. In sympy 1.6 importing and using these names would give a deprecation warning. In sympy 1.7 these names are removed. As an example `from sympy import add` would need to be `from sympy.core import add` or `import sympy.core.add` as `add`. ([#19554](https://github.com/sympy/sympy/pull/19554) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Zero raised to power Negative Infinity gives ComplexInfinity(zoo) instead of zero ([#20212](https://github.com/sympy/sympy/pull/20212) by [@sidhu1012](https://github.com/sidhu1012))
 
   - Extensible `add`, `mul` and `power` functions are introduced to allow sympy objects to define what classes should be used for them in place of `Add`, `Mul` and `Pow` (e.g. matrices use `MatAdd`). This is an experimental approach aimed at enabling the behaviour of core routines (expand, collect, etc) to be customised by user-defined types (e.g. `MatAdd` rather than `Add`). This mechanism is still experimental, is not fully implemented across the core and might be changed or removed in a future release of sympy. ([#19463](https://github.com/sympy/sympy/pull/19463) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
