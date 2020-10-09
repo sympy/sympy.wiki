@@ -3,7 +3,7 @@ These are the release notes for SymPy 1.7. You can also find release notes for
 
 SymPy 1.7 has not been released yet.
 
-This version of SymPy has been tested on Python 3.5, 3.6, 3.7, 3.8, 3.9, and
+This version of SymPy has been tested on Python 3.5, 3.6, 3.7, 3.8 and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
@@ -28,7 +28,42 @@ There are many changes in 1.7 (see below).
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
-There are no known backward compatibility breaks or deprecations in this release.
+* core
+  * Modules and names that were accidentally importable from sympy are no longer importable. In sympy 1.6 importing and using these names would give a deprecation warning. In sympy 1.7 these names are removed. As an example `from sympy import add` would need to be `from sympy.core import add` or `import sympy.core.add` as `add`. ([#19554](https://github.com/sympy/sympy/pull/19554) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * **DEPRECATION**: Using non-Expr args in Add, Mul or Pow is now deprecated ([#19445](https://github.com/sympy/sympy/pull/19445) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* diffgeom
+  - `Manifold.patches` attribute is deprecated. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - `Patch.coord_systems` attribute is deprecated. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - Class signature *names* of `CoordSystem` is deprecated. `CoordinateSymbol` class and `CoordSystem.symbols` attribute are introduced instead. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+  - `CoordSystem.transforms`,  `CoordSystem.connect_to`, and `CoordSystem.coord_tuple_transform_to` are deprecated.  Class signature *relations*, `CoordSystem.transformation` and `CoordSystem.transform` are introduced instead. ([#19368](https://github.com/sympy/sympy/pull/19368) by [@JSS95](https://github.com/JSS95) and [@mcpl-sympy](https://github.com/mcpl-sympy))
+
+* printing
+  * `sympy.printing.pretty.pretty_symbology.xstr` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * The `unicode` argument to `sympy.printing.stringpict.prettyForm` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * The `unicode` attribute of `sympy.printing.stringpict.prettyForm` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * The deprecation of calling `preview` with `viewer="StringIO"` is now expired instead of forgotten  (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
+
+  * **BACKWARDS COMPATIBILITY BREAK:** The modules `sympy.printing.ccode`, `sympy.printing.fcode`, and `sympy.printing.cxxcode` have been renamed to `sympy.printing.c`, `sympy.printing.fortran`, and `sympy.printing.cxx`, respectively. This was done to avoid conflicts that occur when a module name is the same as a function name. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
+
+  * `from sympy.printing.codeprinter import Assignment` no longer works. You should use `from sympy.codegen import Assignment`, which is where `Assignment` has lived since SymPy 1.1. ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
+
+  * Calling `preview` with `viewer="file"` no longer looks for a `file` executable (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
+
+
+* solvers
+  * solve_linear_system is now a thin wrapper for linsolve. It is recommended to use linsolve in new code. solve_linear_system maybe deprecated or removed in future. ([#18814](https://github.com/sympy/sympy/pull/18814) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* utilities
+  * `find_executable` is deprecated in favor of the builtin `shutil.which`. ([#19634](https://github.com/sympy/sympy/pull/19634) by [@eric-wieser](https://github.com/eric-wieser))
+
 
 ## Changes
 
