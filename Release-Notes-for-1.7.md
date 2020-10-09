@@ -24,10 +24,6 @@ There are many changes in 1.7 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
-**Please manually add any backwards compatibility breaks or
-[deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
-in addition to the automatic listing below.**
-
 * core
   * Modules and names that were accidentally importable from sympy are no longer importable. In sympy 1.6 importing and using these names would give a deprecation warning. In sympy 1.7 these names are removed. As an example `from sympy import add` would need to be `from sympy.core import add` or `import sympy.core.add` as `add`. ([#19554](https://github.com/sympy/sympy/pull/19554) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
