@@ -188,6 +188,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Implemented  Lenstra's Elliptic curve factorization and Elliptic curve primality test ([#19436](https://github.com/sympy/sympy/pull/19436) by [@abhinav28071999](https://github.com/abhinav28071999))
 
 * parsing
+  - Added support for while loop in C Parser ([#20188](https://github.com/sympy/sympy/pull/20188) by [@smitgajjar](https://github.com/smitgajjar))
+
   * Upgraded Relational Operator support ([#19982](https://github.com/sympy/sympy/pull/19982) by [@iammosespaulr](https://github.com/iammosespaulr))
 
   * Bra-Ket Notation support ([#19982](https://github.com/sympy/sympy/pull/19982) by [@iammosespaulr](https://github.com/iammosespaulr))
