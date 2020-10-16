@@ -33,6 +33,9 @@ There are no known backward compatibility breaks or deprecations in this release
 ## Changes
 
 
+* codegen
+  * parse_matrix_expression( ) is now able to parse traces of matrices. ([#20193](https://github.com/sympy/sympy/pull/20193) by [@Upabjojr](https://github.com/Upabjojr))
+
 * stats
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
