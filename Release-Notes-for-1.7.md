@@ -537,6 +537,8 @@ There are many changes in 1.7 (see below).
   * Added class to represent a parametric region in space. ([#19472](https://github.com/sympy/sympy/pull/19472) by [@friyaz](https://github.com/friyaz))
 
 * other
+  * The LaTeX docs now need to built with xelatex rather than pdflatex. ([#20309](https://github.com/sympy/sympy/pull/20309) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Support for Python 3.5 has been dropped. SymPy now requires Python 3.6 or newer. ([#20145](https://github.com/sympy/sympy/pull/20145) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - more function raise `TypeError` when passed invalid keyword-arguments, rather than ignoring them silently ([#20086](https://github.com/sympy/sympy/pull/20086) by [@eric-wieser](https://github.com/eric-wieser))
