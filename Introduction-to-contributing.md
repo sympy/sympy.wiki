@@ -20,7 +20,7 @@ https://peerj.com/articles/cs-103/
 Peruse the documentation
 ========================
 
-Besides the tutorial, there is a lot more information in the [documentation](http://docs.sympy.org/latest/index.html). It's probably a good idea to at least browse through the different topics to get an idea of what else is available. For example, the [architecture](http://docs.sympy.org/latest/guide.html#sympy-s-architecture) section gives an overview of how the SymPy code is organized and is useful for a contributor to know about.
+Besides the tutorial, there is a lot more information in the [documentation](http://docs.sympy.org/latest/index.html). It's probably a good idea to at least browse through the different topics to get an idea of what else is available. For example, the [architecture](https://web.archive.org/web/20200403130424/https://docs.sympy.org/latest/guide.html) section gives an overview of how the SymPy code is organized and is useful for a contributor to know about.
 
 Review the Code of Conduct
 ==========================
