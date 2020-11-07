@@ -37,6 +37,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * parse_matrix_expression( ) is now able to parse traces of matrices. ([#20193](https://github.com/sympy/sympy/pull/20193) by [@Upabjojr](https://github.com/Upabjojr))
 
 * matrices
+  * Added a function to compute the permanent of a matrix ([#20377](https://github.com/sympy/sympy/pull/20377) by [@naveensaigit](https://github.com/naveensaigit))
+
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
 * stats
