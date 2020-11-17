@@ -41,6 +41,11 @@ There are no known backward compatibility breaks or deprecations in this release
 
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
+* physics.vector
+  - Added .evalf() to Vector class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
+
+  - Added .evalf() to Dyadic class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
+
 * polys
   * Use assumption system instead of structural equality check in `__bool__` method of `Expression` domain element (fixing cases where `Poly(...).is_zero` would incorrectly return `False`) ([#20428](https://github.com/sympy/sympy/pull/20428) by [@ehren](https://github.com/ehren))
 
