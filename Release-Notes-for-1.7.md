@@ -82,6 +82,8 @@ There are many changes in 1.7 (see below).
   * Implemented Raabe's Test ([#18656](https://github.com/sympy/sympy/pull/18656) by [@sachin-4099](https://github.com/sachin-4099))
 
 * core
+  * Fixed a few broken cases of expr.is_integer ([#20450](https://github.com/sympy/sympy/pull/20450) by [@coproc](https://github.com/coproc) and [@tbennun](https://github.com/tbennun))
+
   * Modules and names that were accidentally importable from sympy are no longer importable. In sympy 1.6 importing and using these names would give a deprecation warning. In sympy 1.7 these names are removed. As an example `from sympy import add` would need to be `from sympy.core import add` or `import sympy.core.add` as `add`. ([#19554](https://github.com/sympy/sympy/pull/19554) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - Zero raised to power Negative Infinity gives ComplexInfinity(zoo) instead of zero ([#20212](https://github.com/sympy/sympy/pull/20212) by [@sidhu1012](https://github.com/sidhu1012))
