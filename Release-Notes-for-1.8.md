@@ -40,6 +40,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * matrices
+  - Fixed issues with dot product for `Matrix.orthogonalize` with complex vectors. ([#20342](https://github.com/sympy/sympy/pull/20342) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed zero division issues for `Matrix.QRdecomposition` with zero columns coming first than nonzero columns. ([#20342](https://github.com/sympy/sympy/pull/20342) by [@sylee957](https://github.com/sylee957))
+
   * Added a function to compute the permanent of a matrix ([#20377](https://github.com/sympy/sympy/pull/20377) by [@naveensaigit](https://github.com/naveensaigit))
 
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
