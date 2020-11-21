@@ -274,6 +274,8 @@ There are many changes in 1.7 (see below).
   * When printing, `Vector` and `Dyadic` now respect keyword-arguments to `sstr` and `latex`. As a result, these no longer use vector printing customizations unless `init_vprinting` has been called. ([#19640](https://github.com/sympy/sympy/pull/19640) by [@eric-wieser](https://github.com/eric-wieser))
 
 * plotting
+  * capability to subclass Basebackend and specify it to the plotting functions, thus creating plots with other plotting libraries ([#20463](https://github.com/sympy/sympy/pull/20463) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Fixed `plot3d_parametric_line` plotting curves out of the box. ([#19252](https://github.com/sympy/sympy/pull/19252) by [@sylee957](https://github.com/sylee957))
 
 * polys
