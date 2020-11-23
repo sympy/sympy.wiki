@@ -67,6 +67,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
 * tensor
+  * Added tensordiagonal( ) function to perform diagonalization of array expressions. ([#20465](https://github.com/sympy/sympy/pull/20465) by [@Upabjojr](https://github.com/Upabjojr))
+
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
 ## Authors
