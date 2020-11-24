@@ -556,3 +556,114 @@ There are many changes in 1.7 (see below).
   * intersphinx links to `` :mod:`sympy` `` no longer point to the documentation for Immutable Matrices ([#19430](https://github.com/sympy/sympy/pull/19430) by [@eric-wieser](https://github.com/eric-wieser))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 94 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 56 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+- 彭于斌*
+- Abhay_Dhiman*
+- Sachin Agarwal
+- Shubham Agrawal*
+- Sakirul Alam*
+- Abhinav Anand
+- Mohit Balwani
+- Elias Basler*
+- Nijso Beishuizen*
+- Oscar Benjamin
+- Mohammed Bilal*
+- Francesco Bonazzi
+- Peter Brady
+- Ondřej Čertík
+- Peter Cock*
+- Coder-RG*
+- Lorenzo Contento*
+- Björn Dahlgren
+- Vaishnav Damani*
+- Brandon David*
+- Aaryan Dewan*
+- Amanda Dsouza*
+- Shivang Dubey*
+- noam simcha finkelstein*
+- foice*
+- Garrett Folbe*
+- Smit Gajjar
+- Wes Galbraith*
+- Mauro Garavello
+- Naman Gera
+- Sneha Goddu*
+- goddus*
+- Michael Greminger*
+- Oscar Gustafsson
+- Sayandip Halder*
+- Jerry James
+- Milan Jolly
+- Yathartha Joshi
+- KaustubhDamania*
+- Tasha Kim*
+- Jan Kruse*
+- Muskan Kumar*
+- S.Y. Lee
+- Mathias Louboutin*
+- Smit Lunagariya
+- Nikhil Maan
+- Ayush Malik*
+- Alex Malins*
+- Islam Mansour*
+- mcpl-sympy*
+- Willem Melching*
+- Dhruv Mendiratta
+- Ehren Metcalfe
+- Aaron Meurer
+- Ansh Mishra*
+- mohit
+- Markus Mohrhard*
+- Jason Moore
+- Dave Witte Morris*
+- Shital Mule*
+- numbermaniac*
+- Ben Payne*
+- Ilya Pchelintsev
+- Benedikt Placke*
+- Chris du Plessis*
+- Tomasz Pytel
+- Moses Paul R
+- Akhil Rajput*
+- rationa-kunal
+- Faisal Riyaz
+- Naveen Sai*
+- Devesh Sawant*
+- Gilles Schintgen
+- seadavis*
+- Mohit Shah*
+- Sudeep Sidhu*
+- Gagandeep Singh
+- Marijan Smetko*
+- Chris Smith
+- Jisoo Song
+- soumi7*
+- Lagaras Stelios*
+- Wolfgang Stöcher*
+- Kalevi Suominen
+- Nathan Taylor*
+- Martin Thoma
+- Rudr Tiwari*
+- Seth Troisi
+- w495*
+- Erik Welch
+- Eric Wieser
+- Benjamin Wolba*
+- wuyudi
+- Zhongshi*
+
+## SHA256
+
+The SHA256 hashes for the release files are:
+
+aed0369213af6c975f520e4b088974d063c1e32f228195409eece342361f2ff2	sympy-1.7rc1.pdf
+7701890c1ccc6a68bb1c8028aab7c524cecb848836aeb6729b5f045c8eb5df9e	sympy-1.7rc1.tar.gz
+5998e2625764a62a55d5d6f4f80aff70781dc00e6e21092128cb603fa22d03dc	sympy-1.7rc1-py3-none-any.whl
+04fd6f9f30bb9af41adc6f184963499b4a24bfc7a600e7c8c5f264aa97a40f52	sympy-docs-html-1.7rc1.zip
