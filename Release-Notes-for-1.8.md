@@ -66,6 +66,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * sets
   * `.evalf()` precisions with `x` and `FiniteSet(x)`  is same now. ([#20451](https://github.com/sympy/sympy/pull/20451) by [@sidhu1012](https://github.com/sidhu1012))
 
+* solvers
+  * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
+
 * stats
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
