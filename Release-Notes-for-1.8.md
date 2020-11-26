@@ -66,6 +66,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * sets
   * `.evalf()` precisions with `x` and `FiniteSet(x)`  is same now. ([#20451](https://github.com/sympy/sympy/pull/20451) by [@sidhu1012](https://github.com/sidhu1012))
 
+* simplify
+  - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
+
 * solvers
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
