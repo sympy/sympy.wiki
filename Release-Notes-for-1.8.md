@@ -50,6 +50,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
+* parsing
+  * Latex parser does not evaluate `sqrt` expressions anymore. ([#20497](https://github.com/sympy/sympy/pull/20497) by [@kristianmitk](https://github.com/kristianmitk) and [@taskbase](https://github.com/taskbase))
+
 * physics.units
   * Fixed a bug with derived units and dimensions in check_dimensions. ([#20301](https://github.com/sympy/sympy/pull/20301) by [@schymans](https://github.com/schymans))
 
