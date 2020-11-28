@@ -42,6 +42,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * matrices
+  * Added function to calculate Generalized Schur Complement for Block Matrices ([#20406](https://github.com/sympy/sympy/pull/20406) by [@naveensaigit](https://github.com/naveensaigit))
+
+  * Added functions to compute LDU, UDL and LU decompositions for Block Matrices ([#20406](https://github.com/sympy/sympy/pull/20406) by [@naveensaigit](https://github.com/naveensaigit))
+
   - Fixed issues with dot product for `Matrix.orthogonalize` with complex vectors. ([#20342](https://github.com/sympy/sympy/pull/20342) by [@sylee957](https://github.com/sylee957))
 
   - Fixed zero division issues for `Matrix.QRdecomposition` with zero columns coming first than nonzero columns. ([#20342](https://github.com/sympy/sympy/pull/20342) by [@sylee957](https://github.com/sylee957))
