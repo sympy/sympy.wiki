@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.7. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.7 has not been released yet.
+SymPy 1.7 was released on 29th November 2020.
 
 This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9 and
 PyPy. See our [Python version support
