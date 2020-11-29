@@ -68,6 +68,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - Added .evalf() to Dyadic class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
 
 * polys
+  * added boilerplate index method for FracField ([#20503](https://github.com/sympy/sympy/pull/20503) by [@wsdookadr](https://github.com/wsdookadr))
+
   * Solved bug in Poly.replace ([#20387](https://github.com/sympy/sympy/pull/20387) by [@jmgc](https://github.com/jmgc))
 
   * Solve a bug in polytools.degree. ([#20390](https://github.com/sympy/sympy/pull/20390) by [@jmgc](https://github.com/jmgc))
