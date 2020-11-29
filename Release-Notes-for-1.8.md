@@ -88,6 +88,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  * added support for fundamental matrix for regular markov chains ([#20190](https://github.com/sympy/sympy/pull/20190) by [@czgdp1807](https://github.com/czgdp1807) and [@povinsahu1909](https://github.com/povinsahu1909))
+
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
 * tensor
