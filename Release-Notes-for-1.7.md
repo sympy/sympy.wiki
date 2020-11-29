@@ -663,7 +663,7 @@ Thanks to everyone who contributed to this release!
 
 The SHA256 hashes for the release files are:
 
-aed0369213af6c975f520e4b088974d063c1e32f228195409eece342361f2ff2	sympy-1.7rc1.pdf
-7701890c1ccc6a68bb1c8028aab7c524cecb848836aeb6729b5f045c8eb5df9e	sympy-1.7rc1.tar.gz
-5998e2625764a62a55d5d6f4f80aff70781dc00e6e21092128cb603fa22d03dc	sympy-1.7rc1-py3-none-any.whl
-04fd6f9f30bb9af41adc6f184963499b4a24bfc7a600e7c8c5f264aa97a40f52	sympy-docs-html-1.7rc1.zip
+f66c72f835823740140f6c2f229ae669385b7768cacb7197fbc8a81fe1ad3c31 sympy-docs-pdf-1.7.pdf
+9104004669cda847f38cfd8cd16dd174952c537349dbae740fea5331d2b3a51b sympy-1.7.tar.gz
+09aa4b3075e505108cb84785ba358e58a53d9596c8c71f07b613958b9150c481 sympy-1.7-py3-none-any.whl
+6f77c64ca90d26ff70e513e60e42eac3a79dafff8e649edc0bab6340720ba694 sympy-docs-html-1.7.zip
