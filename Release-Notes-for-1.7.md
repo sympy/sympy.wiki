@@ -43,8 +43,6 @@ There are many changes in 1.7 (see below).
 
   * The `unicode` argument to `sympy.printing.stringpict.prettyForm` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
 
-  * The `unicode` attribute of `sympy.printing.stringpict.prettyForm` has been deprecated ([#20081](https://github.com/sympy/sympy/pull/20081) by [@eric-wieser](https://github.com/eric-wieser))
-
   * The deprecation of calling `preview` with `viewer="StringIO"` is now expired instead of forgotten  (a regression in 1.6.0) ([#19905](https://github.com/sympy/sympy/pull/19905) by [@eric-wieser](https://github.com/eric-wieser))
 
   * The modules `sympy.printing.ccode`, `sympy.printing.fcode`, and `sympy.printing.cxxcode` have been renamed to `sympy.printing.c`, `sympy.printing.fortran`, and `sympy.printing.cxx`, respectively. This was done to avoid conflicts that occur when a module name is the same as a function name. The modules are still importable under their old names but doing so is deprecated and a warning will be given ([#19908](https://github.com/sympy/sympy/pull/19908) by [@asmeurer](https://github.com/asmeurer))
