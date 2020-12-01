@@ -97,4 +97,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
+* utilities
+  * minlex no longer accepts is_set or small arguments ([#20433](https://github.com/sympy/sympy/pull/20433) by [@MarkCBell](https://github.com/MarkCBell))
+
+  * minlex and least_rotation now accept `key=` arguments similar to `sorted`. ([#20433](https://github.com/sympy/sympy/pull/20433) by [@MarkCBell](https://github.com/MarkCBell))
+
 ## Authors
