@@ -40,6 +40,10 @@ Here are the links to all my PRs :
 
 https://github.com/sympy/sympy/pulls?q=is%3Apr+author%3ASoumi7+is%3Aclosed
 
+All the PRs are referenced on this issue:
+
+https://github.com/sympy/sympy/issues/19591
+
 Results
 =======
 
