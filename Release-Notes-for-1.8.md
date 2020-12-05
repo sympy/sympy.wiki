@@ -88,6 +88,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  * Fixes `cdf` computation of Discrete random variables by using integer limits ([#20055](https://github.com/sympy/sympy/pull/20055) by [@abhaydhiman](https://github.com/abhaydhiman) and [@czgdp1807](https://github.com/czgdp1807))
+
   * Added 2 new distributions in frv_types. ([#20514](https://github.com/sympy/sympy/pull/20514) by [@naveensaigit](https://github.com/naveensaigit))
 
   * added support for fundamental matrix for regular markov chains ([#20190](https://github.com/sympy/sympy/pull/20190) by [@czgdp1807](https://github.com/czgdp1807) and [@povinsahu1909](https://github.com/povinsahu1909))
