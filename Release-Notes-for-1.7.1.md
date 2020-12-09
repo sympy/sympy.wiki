@@ -29,5 +29,6 @@ There are no known backward compatibility breaks or deprecations in this release
 
 * stats
   * `sympy.stats.sample` now has an optional `seed` argument. ([#20528](https://github.com/sympy/sympy/pull/20528) by [@czgdp1807](https://github.com/czgdp1807))
+  * Random failures with `sympy.stats.sample` have now been fixed. ([#20527](https://github.com/sympy/sympy/pull/20527) by [@czgdp1807](https://github.com/czgdp1807))
 
 ## Authors
