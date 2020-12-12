@@ -80,6 +80,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * make cxxcode correctly print the first argument of Min/Max functions ([#20558](https://github.com/sympy/sympy/pull/20558) by [@FFroehlich](https://github.com/FFroehlich))
 
 * sets
+  * changed behavior of Rationals.contains(float) to indeterminate ([#20565](https://github.com/sympy/sympy/pull/20565) by [@gopalamn](https://github.com/gopalamn))
+
+  * tests modified to include new behavior ([#20565](https://github.com/sympy/sympy/pull/20565) by [@gopalamn](https://github.com/gopalamn))
+
   * `.evalf()` precisions with `x` and `FiniteSet(x)`  is same now. ([#20451](https://github.com/sympy/sympy/pull/20451) by [@sidhu1012](https://github.com/sidhu1012))
 
 * simplify
