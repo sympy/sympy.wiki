@@ -27,6 +27,9 @@ There are no known backward compatibility breaks or deprecations in this release
 ## Changes
 
 
+* series
+  * Fixed lazy iteration of series with `expr.series(x, n=None)` which was broken in the 1.7 release. ([#20589](https://github.com/sympy/sympy/pull/20589) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sachin-4099](https://github.com/sachin-4099))
+
 * stats
   * Updated documentation for `sympy.stats.sample` for `seed` argument. ([#20555](https://github.com/sympy/sympy/pull/20555) by [@czgdp1807](https://github.com/czgdp1807))
 
