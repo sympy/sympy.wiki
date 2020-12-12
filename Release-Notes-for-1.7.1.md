@@ -27,6 +27,9 @@ There are no known backward compatibility breaks or deprecations in this release
 ## Changes
 
 
+* core
+  * There was a regression in 1.7 that meant that `__slots__` would not work correctly for Basic instances and they would end up having `__dict__`. This also made it possible to set arbitrary attributes on `Basic` instances such as symbols which breaks immutability. This was fixed in 1.7.1 to ensure that `Basic` instances do not have `__dict__` and it is not possible to set attributes on them. ([#20590](https://github.com/sympy/sympy/pull/20590) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * series
   * Fixed lazy iteration of series with `expr.series(x, n=None)` which was broken in the 1.7 release. ([#20589](https://github.com/sympy/sympy/pull/20589) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sachin-4099](https://github.com/sachin-4099))
 
