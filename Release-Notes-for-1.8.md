@@ -38,6 +38,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   * parse_matrix_expression( ) is now able to parse traces of matrices. ([#20193](https://github.com/sympy/sympy/pull/20193) by [@Upabjojr](https://github.com/Upabjojr))
 
+* combinatorics
+  * Added a section to the permutation docs about containment in permutation groups. ([#20480](https://github.com/sympy/sympy/pull/20480) by [@wsdookadr](https://github.com/wsdookadr))
+
 * core
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
