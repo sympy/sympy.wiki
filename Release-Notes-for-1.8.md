@@ -44,6 +44,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * core
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
+* functions
+  - Fixed assumption `is_algebraic` for exponentials with rational multiples of `I*pi` to be `True`. ([#20618](https://github.com/sympy/sympy/pull/20618) by [@sylee957](https://github.com/sylee957))
+
 * geometry
   - Geometric entities with symbolic coordinates will not be printed in SVG. ([#20601](https://github.com/sympy/sympy/pull/20601) by [@sylee957](https://github.com/sylee957))
 
