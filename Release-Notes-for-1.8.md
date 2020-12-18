@@ -54,6 +54,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * A bug leading to incorrect results when integrating Piecewise expressions where a condition simplifies to True was fixed. ([#20518](https://github.com/sympy/sympy/pull/20518) by [@kc611](https://github.com/kc611))
 
 * matrices
+  - `eigenvals, eigenvects` without radical solution will be returned as `CRootOf` ([#20614](https://github.com/sympy/sympy/pull/20614) by [@sylee957](https://github.com/sylee957))
+
   * Added function to calculate Generalized Schur Complement for Block Matrices ([#20406](https://github.com/sympy/sympy/pull/20406) by [@naveensaigit](https://github.com/naveensaigit))
 
   * Added functions to compute LDU, UDL and LU decompositions for Block Matrices ([#20406](https://github.com/sympy/sympy/pull/20406) by [@naveensaigit](https://github.com/naveensaigit))
