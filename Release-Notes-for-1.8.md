@@ -125,6 +125,8 @@ There are no known backward compatibility breaks or deprecations in this release
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
 * utilities
+  * Added WildDot, WildPlus and WildStar classes to MatchPy connector. These classes correspond to the dot, dot-plut and dot-star expressions in regular expression, but operate on SymPy expression trees and are aware of associative and commutative properties, features supported through the MatchPy library. ([#20612](https://github.com/sympy/sympy/pull/20612) by [@Upabjojr](https://github.com/Upabjojr))
+
   * minlex no longer accepts is_set or small arguments ([#20433](https://github.com/sympy/sympy/pull/20433) by [@MarkCBell](https://github.com/MarkCBell))
 
   * minlex and least_rotation now accept `key=` arguments similar to `sorted`. ([#20433](https://github.com/sympy/sympy/pull/20433) by [@MarkCBell](https://github.com/MarkCBell))
