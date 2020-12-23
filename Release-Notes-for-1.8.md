@@ -113,6 +113,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  * Implemented Logit-Normal probability distribution ([#20607](https://github.com/sympy/sympy/pull/20607) by [@ks147](https://github.com/ks147))
+
   * Fixes `cdf` computation of Discrete random variables by using integer limits ([#20055](https://github.com/sympy/sympy/pull/20055) by [@abhaydhiman](https://github.com/abhaydhiman) and [@czgdp1807](https://github.com/czgdp1807))
 
   * Added 2 new distributions in frv_types. ([#20514](https://github.com/sympy/sympy/pull/20514) by [@naveensaigit](https://github.com/naveensaigit))
