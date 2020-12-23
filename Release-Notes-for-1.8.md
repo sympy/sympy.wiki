@@ -44,6 +44,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added a section to the permutation docs about containment in permutation groups. ([#20480](https://github.com/sympy/sympy/pull/20480) by [@wsdookadr](https://github.com/wsdookadr))
 
 * core
+  * Make class Eq with sets as arguments work with simplify(). ([#20438](https://github.com/sympy/sympy/pull/20438) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sidhu1012](https://github.com/sidhu1012))
+
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * functions
@@ -98,6 +100,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * make cxxcode correctly print the first argument of Min/Max functions ([#20558](https://github.com/sympy/sympy/pull/20558) by [@FFroehlich](https://github.com/FFroehlich))
 
 * sets
+  * Make 'is_subset' work for ProductSet ([#20438](https://github.com/sympy/sympy/pull/20438) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sidhu1012](https://github.com/sidhu1012))
+
   * changed behavior of Rationals.contains(float) to indeterminate ([#20565](https://github.com/sympy/sympy/pull/20565) by [@gopalamn](https://github.com/gopalamn))
 
   * tests modified to include new behavior ([#20565](https://github.com/sympy/sympy/pull/20565) by [@gopalamn](https://github.com/gopalamn))
