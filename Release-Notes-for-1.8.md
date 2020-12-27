@@ -44,6 +44,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added a section to the permutation docs about containment in permutation groups. ([#20480](https://github.com/sympy/sympy/pull/20480) by [@wsdookadr](https://github.com/wsdookadr))
 
 * core
+  * Fixed `_eval_is_zero()` functionality when imaginary numbers are involved. ([#20663](https://github.com/sympy/sympy/pull/20663) by [@prince776](https://github.com/prince776))
+
   - Kind classification of objects is introduced. This feature is experimental, and can be replaced or deleted in the future. ([#20549](https://github.com/sympy/sympy/pull/20549) by [@JSS95](https://github.com/JSS95))
 
   * Make class Eq with sets as arguments work with simplify(). ([#20438](https://github.com/sympy/sympy/pull/20438) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sidhu1012](https://github.com/sidhu1012))
