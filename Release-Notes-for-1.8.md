@@ -118,8 +118,6 @@ There are no known backward compatibility breaks or deprecations in this release
   - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
 
 * solvers
-  * added 14 test cases ([#20679](https://github.com/sympy/sympy/pull/20679) by [@kunalsingh2002](https://github.com/kunalsingh2002))
-
   * speed improvement in a substep of rsolve_hyper (when computing constant solutions to constant coefficient recurrences). ([#20426](https://github.com/sympy/sympy/pull/20426) by [@ehren](https://github.com/ehren))
 
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
