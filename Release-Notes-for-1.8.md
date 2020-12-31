@@ -131,6 +131,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  * Implemented FlorySchulz Distribution ([#20619](https://github.com/sympy/sympy/pull/20619) by [@mayankray2020](https://github.com/mayankray2020))
+
   * implemented LogCauchy Distribution ([#20632](https://github.com/sympy/sympy/pull/20632) by [@mayankray2020](https://github.com/mayankray2020))
 
   * Implemented Logit-Normal probability distribution ([#20607](https://github.com/sympy/sympy/pull/20607) by [@ks147](https://github.com/ks147))
