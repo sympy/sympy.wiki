@@ -101,6 +101,14 @@ There are no known backward compatibility breaks or deprecations in this release
   * Use assumption system instead of structural equality check in `__bool__` method of `Expression` domain element (fixing cases where `Poly(...).is_zero` would incorrectly return `False`) ([#20428](https://github.com/sympy/sympy/pull/20428) by [@ehren](https://github.com/ehren))
 
 * printing
+  * Allow spreading assignments across multiple symbols when printing multi-member objects. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
+
+  * Support various array constructor types when printing arrays to GLSL. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
+
+  * Fixes a bug when printing negative expressions to GLSL with operators printed as functions. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
+
+  * Support a custom `0` substitution for printing expressions representing various GLSL types. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
+
   * make cxxcode correctly print the first argument of Min/Max functions ([#20558](https://github.com/sympy/sympy/pull/20558) by [@FFroehlich](https://github.com/FFroehlich))
 
 * sets
