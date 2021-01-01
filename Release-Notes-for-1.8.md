@@ -85,6 +85,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fix bug in convert_to returning wrong units in some cases where the linear equation system between canonical units is unsolvable. ([#20442](https://github.com/sympy/sympy/pull/20442) by [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.vector
+  * Added .xreplace() to Vector Class. ([#20446](https://github.com/sympy/sympy/pull/20446) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * Added .xreplace() to Dyadic Class. ([#20446](https://github.com/sympy/sympy/pull/20446) by [@sidhu1012](https://github.com/sidhu1012))
+
   - Added .evalf() to Vector class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
 
   - Added .evalf() to Dyadic class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
