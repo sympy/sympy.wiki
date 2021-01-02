@@ -34,11 +34,11 @@ There are no known backward compatibility breaks or deprecations in this release
 
 
 * assumptions
-  - `Predicate` now uses a single handler which is multipledispatch instance. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95))
+  - `Predicate` now uses a single handler which is multipledispatch instance. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
-  - `Predicate` can now take multiple arguments. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95))
+  - `Predicate` can now take multiple arguments. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
-  - `Predicate("...")` now returns `UndefinedPredicate` instance. To define a predicate, you must make a subclass of `Predicate`. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95))
+  - `Predicate("...")` now returns `UndefinedPredicate` instance. To define a predicate, you must make a subclass of `Predicate`. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
 * codegen
   * Add normalization of CodegenArrayDiagonal when it's nested with CodegenArrayPermuteDims and CodegenArrayContraction. ([#20627](https://github.com/sympy/sympy/pull/20627) by [@Upabjojr](https://github.com/Upabjojr))
