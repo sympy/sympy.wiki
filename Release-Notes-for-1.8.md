@@ -168,6 +168,8 @@ There are no known backward compatibility breaks or deprecations in this release
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
 * utilities
+  * Added tests for optional parameter in MatchPy patterns. ([#20751](https://github.com/sympy/sympy/pull/20751) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added string printers for MatchPy-compatible wildcards in sympy.utilities.matchpy_connector ([#20649](https://github.com/sympy/sympy/pull/20649) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added WildDot, WildPlus and WildStar classes to MatchPy connector. These classes correspond to the dot, dot-plut and dot-star expressions in regular expression, but operate on SymPy expression trees and are aware of associative and commutative properties, features supported through the MatchPy library. ([#20612](https://github.com/sympy/sympy/pull/20612) by [@Upabjojr](https://github.com/Upabjojr))
