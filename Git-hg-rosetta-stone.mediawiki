@@ -189,6 +189,9 @@ When editing this wiki page, please only add an exact equivalent to some hg comm
 |-
 | hg backout
 | git revert
+|-
+| hg serve
+| git daemon --reuseaddr --export-all --base-path=. .
 |}
 
 == Setup ==
