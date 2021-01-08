@@ -88,6 +88,9 @@ There are no known backward compatibility breaks or deprecations in this release
 * parsing
   * Latex parser does not evaluate `sqrt` expressions anymore. ([#20497](https://github.com/sympy/sympy/pull/20497) by [@kristianmitk](https://github.com/kristianmitk) and [@taskbase](https://github.com/taskbase))
 
+* physics.continuum_mechanics
+  * make beam module compute correctly internal forces ([#20431](https://github.com/sympy/sympy/pull/20431) by [@nopria](https://github.com/nopria))
+
 * physics.units
   * Fixed a bug with derived units and dimensions in check_dimensions. ([#20301](https://github.com/sympy/sympy/pull/20301) by [@schymans](https://github.com/schymans))
 
