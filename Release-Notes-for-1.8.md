@@ -146,6 +146,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  * Fixed simplification bug in Stochastic Processes by introducing abstract Distribution class ([#20626](https://github.com/sympy/sympy/pull/20626) by [@0sidharth](https://github.com/0sidharth) and [@czgdp1807](https://github.com/czgdp1807))
+
+  * API changed for `StochasticProcess.distribution` which now expects a timestamp argument instead of `RandomIndexedSymbol` object. ([#20626](https://github.com/sympy/sympy/pull/20626) by [@0sidharth](https://github.com/0sidharth) and [@czgdp1807](https://github.com/czgdp1807))
+
   * Implemented FlorySchulz Distribution ([#20619](https://github.com/sympy/sympy/pull/20619) by [@mayankray2020](https://github.com/mayankray2020))
 
   * implemented LogCauchy Distribution ([#20632](https://github.com/sympy/sympy/pull/20632) by [@mayankray2020](https://github.com/mayankray2020))
