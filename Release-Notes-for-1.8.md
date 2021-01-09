@@ -51,6 +51,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added a section to the permutation docs about containment in permutation groups. ([#20480](https://github.com/sympy/sympy/pull/20480) by [@wsdookadr](https://github.com/wsdookadr))
 
 * core
+  * gcd correctly handles unevaluated Mul ([#20700](https://github.com/sympy/sympy/pull/20700) by [@AaronStiff](https://github.com/AaronStiff))
+
   * Fixed a bug leading to infinite recursion in the old assumptions under `evaluate(False)`. ([#20721](https://github.com/sympy/sympy/pull/20721) by [@0sidharth](https://github.com/0sidharth))
 
   * Fixed `_eval_is_zero()` functionality when imaginary numbers are involved. ([#20663](https://github.com/sympy/sympy/pull/20663) by [@prince776](https://github.com/prince776))
