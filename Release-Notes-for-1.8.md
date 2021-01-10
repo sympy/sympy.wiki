@@ -153,6 +153,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  * Implemented Matrix Student's t-distribution ([#20651](https://github.com/sympy/sympy/pull/20651) by [@ks147](https://github.com/ks147))
+
   * Fixed simplification bug in Stochastic Processes by introducing abstract Distribution class ([#20626](https://github.com/sympy/sympy/pull/20626) by [@0sidharth](https://github.com/0sidharth) and [@czgdp1807](https://github.com/czgdp1807))
 
   * API changed for `StochasticProcess.distribution` which now expects a timestamp argument instead of `RandomIndexedSymbol` object. ([#20626](https://github.com/sympy/sympy/pull/20626) by [@0sidharth](https://github.com/0sidharth) and [@czgdp1807](https://github.com/czgdp1807))
