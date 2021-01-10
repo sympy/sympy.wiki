@@ -121,6 +121,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Use assumption system instead of structural equality check in `__bool__` method of `Expression` domain element (fixing cases where `Poly(...).is_zero` would incorrectly return `False`) ([#20428](https://github.com/sympy/sympy/pull/20428) by [@ehren](https://github.com/ehren))
 
 * printing
+  * irrational powers are no longer printed with square root sign, they are printed as fractional powers ([#20639](https://github.com/sympy/sympy/pull/20639) by [@0sidharth](https://github.com/0sidharth))
+
   * Allow spreading assignments across multiple symbols when printing multi-member objects. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
 
   * Support various array constructor types when printing arrays to GLSL. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
