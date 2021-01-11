@@ -64,6 +64,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * functions
+  * Added `_eval_nseries` support to `sign` ([#20775](https://github.com/sympy/sympy/pull/20775) by [@0sidharth](https://github.com/0sidharth))
+
   - Fixed assumption `is_algebraic` for exponentials with rational multiples of `I*pi` to be `True`. ([#20618](https://github.com/sympy/sympy/pull/20618) by [@sylee957](https://github.com/sylee957))
 
 * geometry
