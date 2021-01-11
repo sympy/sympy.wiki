@@ -121,6 +121,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Use assumption system instead of structural equality check in `__bool__` method of `Expression` domain element (fixing cases where `Poly(...).is_zero` would incorrectly return `False`) ([#20428](https://github.com/sympy/sympy/pull/20428) by [@ehren](https://github.com/ehren))
 
 * printing
+  - Fix the tag for the degree of a root with a rational base in MathML output. ([#18699](https://github.com/sympy/sympy/pull/18699) by [@czgdp1807](https://github.com/czgdp1807) and [@wyattpeak](https://github.com/wyattpeak))
+
   * irrational powers are no longer printed with square root sign, they are printed as fractional powers ([#20639](https://github.com/sympy/sympy/pull/20639) by [@0sidharth](https://github.com/0sidharth))
 
   * Allow spreading assignments across multiple symbols when printing multi-member objects. ([#19973](https://github.com/sympy/sympy/pull/19973) by [@micahscopes](https://github.com/micahscopes))
