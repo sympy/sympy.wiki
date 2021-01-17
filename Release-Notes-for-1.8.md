@@ -189,6 +189,8 @@ There are no known backward compatibility breaks or deprecations in this release
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
 * utilities
+  * Added Replacer class to simplify the creation of replacement expressions with MatchPy. ([#20794](https://github.com/sympy/sympy/pull/20794) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added tests for optional parameter in MatchPy patterns. ([#20751](https://github.com/sympy/sympy/pull/20751) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added string printers for MatchPy-compatible wildcards in sympy.utilities.matchpy_connector ([#20649](https://github.com/sympy/sympy/pull/20649) by [@Upabjojr](https://github.com/Upabjojr))
