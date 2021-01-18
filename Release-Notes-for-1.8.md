@@ -82,7 +82,7 @@ There are no known backward compatibility breaks or deprecations in this release
   * A bug leading to incorrect results when integrating Piecewise expressions where a condition simplifies to True was fixed. ([#20518](https://github.com/sympy/sympy/pull/20518) by [@kc611](https://github.com/kc611))
 
 * logic
-  - `Boolean._eval_refine()` method is defined. This makes every Boolean object, including `Predicate`, show consistent behavior. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
+  - `Boolean` objects now follow the `refine` behavior of `Relational`. If the truth value can be determined, they are reduced to boolean value. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
   - `eigenvals, eigenvects` without radical solution will be returned as `CRootOf` ([#20614](https://github.com/sympy/sympy/pull/20614) by [@sylee957](https://github.com/sylee957))
