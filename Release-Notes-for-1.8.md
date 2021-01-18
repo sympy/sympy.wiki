@@ -171,6 +171,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  - Refactory and simplification of sampling backends for random variables. ([#20494](https://github.com/sympy/sympy/pull/20494) by [@czgdp1807](https://github.com/czgdp1807) and [@Upabjojr](https://github.com/Upabjojr))
+
   - Expectation can now be calculated across multiple Uniform RVs evaluating to zero ([#20771](https://github.com/sympy/sympy/pull/20771) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Implemented Matrix Student's t-distribution ([#20651](https://github.com/sympy/sympy/pull/20651) by [@ks147](https://github.com/ks147))
