@@ -54,6 +54,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
+  * Make S(0.0) == S.false return False ([#20801](https://github.com/sympy/sympy/pull/20801) by [@AaronStiff](https://github.com/AaronStiff))
+
   - `.refine()` method is moved from `Expr` to `Basic`. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
   * gcd correctly handles unevaluated Mul ([#20700](https://github.com/sympy/sympy/pull/20700) by [@AaronStiff](https://github.com/AaronStiff))
