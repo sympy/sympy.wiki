@@ -54,6 +54,8 @@ There are no known backward compatibility breaks or deprecations in this release
   * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
+  - `.refine()` method is moved from `Expr` to `Basic`. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
+
   * gcd correctly handles unevaluated Mul ([#20700](https://github.com/sympy/sympy/pull/20700) by [@AaronStiff](https://github.com/AaronStiff))
 
   * Fixed a bug leading to infinite recursion in the old assumptions under `evaluate(False)`. ([#20721](https://github.com/sympy/sympy/pull/20721) by [@0sidharth](https://github.com/0sidharth))
@@ -76,6 +78,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
 * integrals
   * A bug leading to incorrect results when integrating Piecewise expressions where a condition simplifies to True was fixed. ([#20518](https://github.com/sympy/sympy/pull/20518) by [@kc611](https://github.com/kc611))
+
+* logic
+  - `Boolean._eval_refine()` method is defined. This makes every Boolean object, including `Predicate`, show consistent behavior. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
   - `eigenvals, eigenvects` without radical solution will be returned as `CRootOf` ([#20614](https://github.com/sympy/sympy/pull/20614) by [@sylee957](https://github.com/sylee957))
