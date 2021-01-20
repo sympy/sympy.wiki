@@ -99,6 +99,9 @@ There are no known backward compatibility breaks or deprecations in this release
 
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
+* ntheory
+  * Added motzkin numbers ([#20670](https://github.com/sympy/sympy/pull/20670) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
+
 * parsing
   * Latex parser does not evaluate `sqrt` expressions anymore. ([#20497](https://github.com/sympy/sympy/pull/20497) by [@kristianmitk](https://github.com/kristianmitk) and [@taskbase](https://github.com/taskbase))
 
