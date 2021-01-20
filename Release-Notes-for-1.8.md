@@ -41,6 +41,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - `Predicate("...")` now returns `UndefinedPredicate` instance. To define a predicate, you must make a subclass of `Predicate`. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
 * codegen
+  * Minor fixes to the way the AST of array expressions is built ([#20826](https://github.com/sympy/sympy/pull/20826) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Add normalization of CodegenArrayDiagonal when it's nested with CodegenArrayPermuteDims and CodegenArrayContraction. ([#20627](https://github.com/sympy/sympy/pull/20627) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Increased support for the normalization of array expressions and permutations of indices. ([#20203](https://github.com/sympy/sympy/pull/20203) by [@Upabjojr](https://github.com/Upabjojr))
