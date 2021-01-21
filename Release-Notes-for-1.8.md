@@ -41,6 +41,8 @@ There are no known backward compatibility breaks or deprecations in this release
   - `Predicate("...")` now returns `UndefinedPredicate` instance. To define a predicate, you must make a subclass of `Predicate`. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
 * codegen
+  * Support flattening of elementwise additions of array expressions. ([#20841](https://github.com/sympy/sympy/pull/20841) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Fixes to array-expressions in order to properly work with ZeroArray and ZeroMatrix. ([#20834](https://github.com/sympy/sympy/pull/20834) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fixing matrix expression recognition from array-expressions. ([#20834](https://github.com/sympy/sympy/pull/20834) by [@Upabjojr](https://github.com/Upabjojr))
