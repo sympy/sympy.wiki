@@ -28,7 +28,8 @@ There are many changes in 1.8 (see below).
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
-There are no known backward compatibility breaks or deprecations in this release.
+* assumptions
+  - `AskHandler()`, `register_handler()` and `remove_handler()` are deprecated. Handler now must be multipledispatch instance. ([#20835](https://github.com/sympy/sympy/pull/20835) by [@JSS95](https://github.com/JSS95))
 
 ## Changes
 
