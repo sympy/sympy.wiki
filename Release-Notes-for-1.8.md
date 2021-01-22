@@ -65,6 +65,8 @@ in addition to the automatic listing below.**
   * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
+  * A bug causing `match` to fail for expressions with different signs was fixed. Previously this resulted in `solve` raising an exception for some inputs. ([#20842](https://github.com/sympy/sympy/pull/20842) by [@hailcpy](https://github.com/hailcpy))
+
   * Make S(0.0) == S.false return False ([#20801](https://github.com/sympy/sympy/pull/20801) by [@AaronStiff](https://github.com/AaronStiff))
 
   - `.refine()` method is moved from `Expr` to `Basic`. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
