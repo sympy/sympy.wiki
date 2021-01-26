@@ -98,6 +98,8 @@ in addition to the automatic listing below.**
   - `Boolean` objects now follow the `refine` behavior of `Relational`. If the truth value can be determined, they are reduced to boolean value. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
+  * Implemented Singular Value decomposition for matrices ([#20761](https://github.com/sympy/sympy/pull/20761) by [@ks147](https://github.com/ks147))
+
   * Implemented Upper Hessenberg Decomposition for a matrix ([#20829](https://github.com/sympy/sympy/pull/20829) by [@ks147](https://github.com/ks147))
 
   - `eigenvals, eigenvects` without radical solution will be returned as `CRootOf` ([#20614](https://github.com/sympy/sympy/pull/20614) by [@sylee957](https://github.com/sylee957))
