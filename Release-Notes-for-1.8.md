@@ -43,6 +43,9 @@ in addition to the automatic listing below.**
 
   - `Predicate("...")` now returns `UndefinedPredicate` instance. To define a predicate, you must make a subclass of `Predicate`. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
+* calculus
+  * Using `maximum` with a piecewise expression over a domain no longer fails due to a bug fix in `Piecewise.as_expr_set_pairs`. ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
+
 * codegen
   * Support flattening of elementwise additions of array expressions. ([#20841](https://github.com/sympy/sympy/pull/20841) by [@Upabjojr](https://github.com/Upabjojr))
 
@@ -172,6 +175,10 @@ in addition to the automatic listing below.**
   * make cxxcode correctly print the first argument of Min/Max functions ([#20558](https://github.com/sympy/sympy/pull/20558) by [@FFroehlich](https://github.com/FFroehlich))
 
 * sets
+  * Added basic denesting functionaility for sets of the form `ConditionSet(x, Contains(x, ...))`. ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
+
+  * `ConditionSet.contains(x)` now returns `False` if `x` is not in the base set (even if its substitution into the condition will cause an error). ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
+
   * `FiniteSet.evalf` with a subs argument now does the substitution. Previously, the argument was ignored. ([#20321](https://github.com/sympy/sympy/pull/20321) by [@Maelstrom6](https://github.com/Maelstrom6))
 
   * Add `.simplify` to `FiniteSet`. ([#20666](https://github.com/sympy/sympy/pull/20666) by [@sidhu1012](https://github.com/sidhu1012))
