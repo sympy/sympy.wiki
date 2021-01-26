@@ -172,6 +172,8 @@ in addition to the automatic listing below.**
   * make cxxcode correctly print the first argument of Min/Max functions ([#20558](https://github.com/sympy/sympy/pull/20558) by [@FFroehlich](https://github.com/FFroehlich))
 
 * sets
+  * `FiniteSet.evalf` with a subs argument now does the substitution. Previously, the argument was ignored. ([#20321](https://github.com/sympy/sympy/pull/20321) by [@Maelstrom6](https://github.com/Maelstrom6))
+
   * Add `.simplify` to `FiniteSet`. ([#20666](https://github.com/sympy/sympy/pull/20666) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Make 'is_subset' work for ProductSet ([#20438](https://github.com/sympy/sympy/pull/20438) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sidhu1012](https://github.com/sidhu1012))
