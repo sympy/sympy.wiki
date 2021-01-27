@@ -227,6 +227,8 @@ in addition to the automatic listing below.**
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
 * tensor
+  - `shape()` function is introduced in array module. ([#20791](https://github.com/sympy/sympy/pull/20791) by [@JSS95](https://github.com/JSS95))
+
   * Add class ZeroArray for array expressions of zero-valued elements. ([#20827](https://github.com/sympy/sympy/pull/20827) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Make Array differentiation(`derive_by_array`) work with non sympy expressions. ([#20676](https://github.com/sympy/sympy/pull/20676) by [@sidhu1012](https://github.com/sidhu1012))
