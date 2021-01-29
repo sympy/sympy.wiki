@@ -130,6 +130,9 @@ in addition to the automatic listing below.**
 * physics.continuum_mechanics
   * make beam module compute correctly internal forces ([#20431](https://github.com/sympy/sympy/pull/20431) by [@nopria](https://github.com/nopria))
 
+* physics.quantum
+  * WignerD now evaluates to KroneckerDelta in some cases. ([#20844](https://github.com/sympy/sympy/pull/20844) by [@VBhat97](https://github.com/VBhat97))
+
 * physics.units
   * Fixed a bug with derived units and dimensions in check_dimensions. ([#20301](https://github.com/sympy/sympy/pull/20301) by [@schymans](https://github.com/schymans))
 
