@@ -414,6 +414,10 @@ If you want to test only one set of tests try::
 
     $ ./bin/test sympy/concrete/tests/test_products.py
 
+If you want to test only one specific test try::
+
+    $ ./bin/test sympy/concrete/tests/test_products.py -k test_one
+
 But remember that all tests should pass before committing.
 
 This includes the style checks done by the Flake8 tool. You can run these additional tests using the following command::

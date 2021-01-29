@@ -28,19 +28,35 @@ There are many changes in 1.8 (see below).
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
-There are no known backward compatibility breaks or deprecations in this release.
+* assumptions
+  - `AskHandler()`, `register_handler()` and `remove_handler()` are deprecated. Handler now must be multipledispatch instance. ([#20835](https://github.com/sympy/sympy/pull/20835) by [@JSS95](https://github.com/JSS95))
 
 ## Changes
 
 
 * assumptions
+  - `AskHandler()`, `register_handler()` and `remove_handler()` are deprecated. Handler now must be multipledispatch instance. ([#20835](https://github.com/sympy/sympy/pull/20835) by [@JSS95](https://github.com/JSS95))
+
   - `Predicate` now uses a single handler which is multipledispatch instance. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
   - `Predicate` can now take multiple arguments. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
   - `Predicate("...")` now returns `UndefinedPredicate` instance. To define a predicate, you must make a subclass of `Predicate`. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
 
+* calculus
+  * Using `maximum` with a piecewise expression over a domain no longer fails due to a bug fix in `Piecewise.as_expr_set_pairs`. ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
+
 * codegen
+  * create_expand_pow_optimization is now customizable with respect to requirement on base. ([#20788](https://github.com/sympy/sympy/pull/20788) by [@bjodah](https://github.com/bjodah))
+
+  * Support flattening of elementwise additions of array expressions. ([#20841](https://github.com/sympy/sympy/pull/20841) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Fixes to array-expressions in order to properly work with ZeroArray and ZeroMatrix. ([#20834](https://github.com/sympy/sympy/pull/20834) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Fixing matrix expression recognition from array-expressions. ([#20834](https://github.com/sympy/sympy/pull/20834) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Minor fixes to the way the AST of array expressions is built ([#20826](https://github.com/sympy/sympy/pull/20826) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Add normalization of CodegenArrayDiagonal when it's nested with CodegenArrayPermuteDims and CodegenArrayContraction. ([#20627](https://github.com/sympy/sympy/pull/20627) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Increased support for the normalization of array expressions and permutations of indices. ([#20203](https://github.com/sympy/sympy/pull/20203) by [@Upabjojr](https://github.com/Upabjojr))
@@ -50,7 +66,16 @@ There are no known backward compatibility breaks or deprecations in this release
 * combinatorics
   * Added a section to the permutation docs about containment in permutation groups. ([#20480](https://github.com/sympy/sympy/pull/20480) by [@wsdookadr](https://github.com/wsdookadr))
 
+* concrete
+  * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * core
+  * A bug causing `match` to fail for expressions with different signs was fixed. Previously this resulted in `solve` raising an exception for some inputs. ([#20842](https://github.com/sympy/sympy/pull/20842) by [@hailcpy](https://github.com/hailcpy))
+
+  * Make S(0.0) == S.false return False ([#20801](https://github.com/sympy/sympy/pull/20801) by [@AaronStiff](https://github.com/AaronStiff))
+
+  - `.refine()` method is moved from `Expr` to `Basic`. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
+
   * gcd correctly handles unevaluated Mul ([#20700](https://github.com/sympy/sympy/pull/20700) by [@AaronStiff](https://github.com/AaronStiff))
 
   * Fixed a bug leading to infinite recursion in the old assumptions under `evaluate(False)`. ([#20721](https://github.com/sympy/sympy/pull/20721) by [@0sidharth](https://github.com/0sidharth))
@@ -74,7 +99,14 @@ There are no known backward compatibility breaks or deprecations in this release
 * integrals
   * A bug leading to incorrect results when integrating Piecewise expressions where a condition simplifies to True was fixed. ([#20518](https://github.com/sympy/sympy/pull/20518) by [@kc611](https://github.com/kc611))
 
+* logic
+  - `Boolean` objects now follow the `refine` behavior of `Relational`. If the truth value can be determined, they are reduced to boolean value. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
+
 * matrices
+  * Implemented Singular Value decomposition for matrices ([#20761](https://github.com/sympy/sympy/pull/20761) by [@ks147](https://github.com/ks147))
+
+  * Implemented Upper Hessenberg Decomposition for a matrix ([#20829](https://github.com/sympy/sympy/pull/20829) by [@ks147](https://github.com/ks147))
+
   - `eigenvals, eigenvects` without radical solution will be returned as `CRootOf` ([#20614](https://github.com/sympy/sympy/pull/20614) by [@sylee957](https://github.com/sylee957))
 
   * Added function to calculate Generalized Schur Complement for Block Matrices ([#20406](https://github.com/sympy/sympy/pull/20406) by [@naveensaigit](https://github.com/naveensaigit))
@@ -89,11 +121,19 @@ There are no known backward compatibility breaks or deprecations in this release
 
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
+* ntheory
+  * `primerange` now accepts a single argument i.e., `primerange(input_arg)` is valid and is same as `primerange(2, input_arg)`. ([#20807](https://github.com/sympy/sympy/pull/20807) by [@mayankray2020](https://github.com/mayankray2020))
+
+  * Added motzkin numbers ([#20670](https://github.com/sympy/sympy/pull/20670) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
+
 * parsing
   * Latex parser does not evaluate `sqrt` expressions anymore. ([#20497](https://github.com/sympy/sympy/pull/20497) by [@kristianmitk](https://github.com/kristianmitk) and [@taskbase](https://github.com/taskbase))
 
 * physics.continuum_mechanics
   * make beam module compute correctly internal forces ([#20431](https://github.com/sympy/sympy/pull/20431) by [@nopria](https://github.com/nopria))
+
+* physics.quantum
+  * WignerD now evaluates to KroneckerDelta in some cases. ([#20844](https://github.com/sympy/sympy/pull/20844) by [@VBhat97](https://github.com/VBhat97))
 
 * physics.units
   * Fixed a bug with derived units and dimensions in check_dimensions. ([#20301](https://github.com/sympy/sympy/pull/20301) by [@schymans](https://github.com/schymans))
@@ -140,6 +180,12 @@ There are no known backward compatibility breaks or deprecations in this release
   * make cxxcode correctly print the first argument of Min/Max functions ([#20558](https://github.com/sympy/sympy/pull/20558) by [@FFroehlich](https://github.com/FFroehlich))
 
 * sets
+  * Added basic denesting functionaility for sets of the form `ConditionSet(x, Contains(x, ...))`. ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
+
+  * `ConditionSet.contains(x)` now returns `False` if `x` is not in the base set (even if its substitution into the condition will cause an error). ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
+
+  * `FiniteSet.evalf` with a subs argument now does the substitution. Previously, the argument was ignored. ([#20321](https://github.com/sympy/sympy/pull/20321) by [@Maelstrom6](https://github.com/Maelstrom6))
+
   * Add `.simplify` to `FiniteSet`. ([#20666](https://github.com/sympy/sympy/pull/20666) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Make 'is_subset' work for ProductSet ([#20438](https://github.com/sympy/sympy/pull/20438) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sidhu1012](https://github.com/sidhu1012))
@@ -161,6 +207,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Fixed incorrect solutions from rsolve for higher order recurrences ([#20440](https://github.com/sympy/sympy/pull/20440) by [@naveensaigit](https://github.com/naveensaigit))
 
 * stats
+  - Refactory and simplification of sampling backends for random variables. ([#20494](https://github.com/sympy/sympy/pull/20494) by [@czgdp1807](https://github.com/czgdp1807) and [@Upabjojr](https://github.com/Upabjojr))
+
+  - Expectation can now be calculated across multiple Uniform RVs evaluating to zero ([#20771](https://github.com/sympy/sympy/pull/20771) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Implemented Matrix Student's t-distribution ([#20651](https://github.com/sympy/sympy/pull/20651) by [@ks147](https://github.com/ks147))
 
   * Fixed simplification bug in Stochastic Processes by introducing abstract Distribution class ([#20626](https://github.com/sympy/sympy/pull/20626) by [@0sidharth](https://github.com/0sidharth) and [@czgdp1807](https://github.com/czgdp1807))
@@ -182,6 +232,10 @@ There are no known backward compatibility breaks or deprecations in this release
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
 * tensor
+  - `shape()` function is introduced in array module. ([#20791](https://github.com/sympy/sympy/pull/20791) by [@JSS95](https://github.com/JSS95))
+
+  * Add class ZeroArray for array expressions of zero-valued elements. ([#20827](https://github.com/sympy/sympy/pull/20827) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Make Array differentiation(`derive_by_array`) work with non sympy expressions. ([#20676](https://github.com/sympy/sympy/pull/20676) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Added tensordiagonal( ) function to perform diagonalization of array expressions. ([#20465](https://github.com/sympy/sympy/pull/20465) by [@Upabjojr](https://github.com/Upabjojr))
@@ -189,6 +243,8 @@ There are no known backward compatibility breaks or deprecations in this release
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
 * utilities
+  * Added Replacer class to simplify the creation of replacement expressions with MatchPy. ([#20794](https://github.com/sympy/sympy/pull/20794) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added tests for optional parameter in MatchPy patterns. ([#20751](https://github.com/sympy/sympy/pull/20751) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added string printers for MatchPy-compatible wildcards in sympy.utilities.matchpy_connector ([#20649](https://github.com/sympy/sympy/pull/20649) by [@Upabjojr](https://github.com/Upabjojr))
