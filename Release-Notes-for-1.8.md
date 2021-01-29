@@ -47,6 +47,8 @@ in addition to the automatic listing below.**
   * Using `maximum` with a piecewise expression over a domain no longer fails due to a bug fix in `Piecewise.as_expr_set_pairs`. ([#20121](https://github.com/sympy/sympy/pull/20121) by [@Maelstrom6](https://github.com/Maelstrom6))
 
 * codegen
+  * create_expand_pow_optimization is now customizable with respect to requirement on base. ([#20788](https://github.com/sympy/sympy/pull/20788) by [@bjodah](https://github.com/bjodah))
+
   * Support flattening of elementwise additions of array expressions. ([#20841](https://github.com/sympy/sympy/pull/20841) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fixes to array-expressions in order to properly work with ZeroArray and ZeroMatrix. ([#20834](https://github.com/sympy/sympy/pull/20834) by [@Upabjojr](https://github.com/Upabjojr))
