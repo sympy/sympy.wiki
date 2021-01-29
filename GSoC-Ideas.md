@@ -276,10 +276,8 @@ Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
 ## SymPy Live and SymPy Gamma
 
-This is high priority because the current infrastructure does not support
-Python 3, and we have dropped Python 2 support. See
-[below](#sympy-live-and-sympy-gamma-on-google-app-engine) for more information
-on this project idea.
+See [below](#sympy-live-and-sympy-gamma-on-google-app-engine) for more
+information on this project idea.
 
 # Mathematics Projects
 
@@ -322,7 +320,7 @@ At the moment, MatchPy generates Python 3 code which has several dependencies on
 **Program proposal**
 
 * RUBI keeps evolving, we need to update the utility functions of RUBI to the latest version of RUBI and update the rules.
-* Make sure that MatchPy is able to generate the Python code for a decision tree out of the RUBI rules. The generated code will require Python version 3.6 or newer, so it should not be merged into SymPy until autumn of 2020 (SymPy still supports Python 2.7).
+* Make sure that MatchPy is able to generate the Python code for a decision tree out of the RUBI rules.
 * Translate the utility functions into C++ with the support of SymEngine, and try the experimental `matchpycpp` module in order to generate the decision tree in C++.
 
 **Involved Software**
@@ -1384,12 +1382,10 @@ with pickling, which could be fixed or eliminated by converting Live to use dill
 instead of pickle and/or by improving the pickling support in SymPy itself.
 
 Both of these projects are currently running on the App Engine. It may be
-appropiate to move these to a more modern platform. One issue with the App
+appropriate to move these to a more modern platform. One issue with the App
 Engine is that it puts a 60 second time limit on any execution. This means
 there are some hacks required to make the live shell work. The App Engine also
-restricts which packages you can install. Finally, there is a lot of work
-needed to migrate the App Engine to Python 3 (SymPy will [drop Python 2
-support](python-version-support-policy) in 2020).
+restricts which packages you can install.
 
 Another improvement that could be made is to make SymPy Live more generic, so
 that other projects can use it in their documentation as well.
