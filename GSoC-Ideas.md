@@ -129,7 +129,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Optimize floating point expressions](#optimize-floating-point-expressions)
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
-  - [Systems of Ordinary Differential Equations](#systems-of-ordinary-differential-equations)
   - [Refactor the ODE module and make it fast](#refactor-the-ode-module-and-make-it-fast)
   - [Other ODE ideas](#other-ode-ideas)
   - [Series expansions](#series-expansions)
