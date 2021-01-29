@@ -100,21 +100,6 @@ with. Finally, list your name with any
 projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
-* Francesco Bonazzi - franz.bonazzi@gmail.com
-* Jogi Miglani - jmig5776@gmail.com
-* Oscar Benjamin - oscar.j.benjamin@gmail.com
-* Kalevi Suominen - jksuom@gmail.com
-* Ritu Raj Singh - RituRajSingh878@gmail.com
-* Sartaj Singh - singhsartaj94@gmail.com
-* Isuru Fernando - isuruf@gmail.com
-* Ondřej Čertík - ondrej@certik.us
-* Amit Kumar - dtu.amit@gmail.com
-* Divyanshu Thakur - divyanshut120@gmail.com
-* Jason K. Moore - moorepants@gmail.com
-* Nikhil Maan - nikhilmaan22@gmail.com
-* Yathartha Joshi - yathartha32@gmail.com
-* Gagandeep Singh - singh.23@iitj.ac.in
-* Ishan Joshi - ishanaj98@gmail.com
 
 # Table of Contents
 
