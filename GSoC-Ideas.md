@@ -139,7 +139,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Univariate polynomials over algebraic domains](#univariate-polynomials-over-algebraic-domains)
   - [Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation](#concrete-module-implement-karr-algorithm-a-decision-procedure-for-symbolic-summation)
   - [Linear Algebra: Tensor core](#linear-algebra-tensor-core)
-  - [Implementation of vector integration](#implementation-of-vector-integration)
 - [Physics Projects](#physics-projects)
   - [Symbolic quantum mechanics (`sympy.physics.quantum`)](#symbolic-quantum-mechanics-sympyphysicsquantum)
   - [Continuum Mechanics: Create a Rich 2D Beam Solving System](#continuum-mechanics-create-a-rich-2d-beam-solving-system)
@@ -906,30 +905,6 @@ and various projects in Physics.
 **Involved Software**
 
 **Difficulty**
-
-**Prerequisite Knowledge**
-
-## Implementation of vector integration
-
-**Idea**
-
-The idea is to build proper helper functions and class structure to support
-vector integration over lines, surfaces and volumes.
-
-**Status**
-
-sympy.vector supports vector derivatives, but not proper functionality for
-vector integration - over lines, surfaces etc. For help, Prasoon's
-[PR](https://github.com/sympy/sympy/pull/2208) with his work in GSoC 2013 can
-be taken as a starting point.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Intermediate
 
 **Prerequisite Knowledge**
 
