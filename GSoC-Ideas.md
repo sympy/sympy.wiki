@@ -101,6 +101,7 @@ projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
+* Gagandeep Singh - gdp.1807@gmail.com (for `sympy.stats`)
 
 # Table of Contents
 
