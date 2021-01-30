@@ -35,7 +35,7 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 8 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-2020-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Most of the mentors show have signed up have either mentored in the past or were students in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project will have one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
+We currently have 8 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-ideas#potential-mentors) and we select mentors from experienced contributors to SymPy who have push access to the repository so that they are familiar with both the code and the math. Most of the mentors show have signed up have either mentored in the past or were students in the past. We encourage and expect students and mentors to interact and communicate with the whole community on a public mailing list and a chat room (Gitter). We require mentors to meet weekly with their students on Gitter and discuss the progress on the project. Each project will have one or more backup mentors, that can also help to step in in case the primary mentor is busy for a week or so.
 
 If, given the above, there is still some problem, both of the admins, Aaron Meurer (the current project leader) and Ondřej Čertík (the former project leader) are ready to step up and become a mentor or co-mentor for any project if needed.
 
@@ -70,6 +70,8 @@ Yes
 
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
+
+2020
 
 2019
 
@@ -125,6 +127,8 @@ successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
 2018: 7/7.
 
 2019: 9/9
+
+2020: 6/6
 
 (The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
 
@@ -230,7 +234,7 @@ Mathematics, Symbolic mathematics, Physics
 **Ideas list. Enter the URL of your Ideas List page. This will be linked from
 your organization page.**
 
-https://github.com/sympy/sympy/wiki/GSoC-2020-Ideas
+https://github.com/sympy/sympy/wiki/GSoC-Ideas
 
 ## Descriptions
 
@@ -248,18 +252,18 @@ SymPy is a Python library for symbolic mathematics. It is a full-featured comput
 
 SymPy is a Python library for symbolic mathematics. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. SymPy is written entirely in Python.
 
-Students who are interested in applying should start with the application instructions https://github.com/sympy/sympy/wiki/GSoC-2020-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+Students who are interested in applying should start with the application instructions https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
 
-Our ideas list is at https://github.com/sympy/sympy/wiki/GSoC-2020-Ideas. Please discuss your idea with us on our mailing list.
+Our ideas list is at https://github.com/sympy/sympy/wiki/GSoC-Ideas. Please discuss your idea with us on our mailing list.
 
-All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Template.
+All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-Application-Template.
 
 **Application Instructions. Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).**
 *[1500 characters]*
 
-Make sure you have read the application instructions https://github.com/sympy/sympy/wiki/GSoC-2020-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+Make sure you have read the application instructions https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
 
-All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-2020-Application-Template.
+All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-Application-Template.
 
 **Tags. Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization. You can also use these to designate "sub-organizations" if you are an umbrella organization.**
 *[Up to 10. Comma separated]*
@@ -302,10 +306,10 @@ https://planet.sympy.org/
 
 
 # Links (This is not part of the application)
-- [[GSoC-2020-Ideas]] -- Ideas for Google Summer of Code projects
-- [[GSoC-2020-Application-Template]] -- The template for student applications
+- [[GSoC-Ideas]] -- Ideas for Google Summer of Code projects
+- [[GSoC-Application-Template]] -- The template for student applications
   for Google Summer of Code.
-- [[GSoC-2020-Current-Applications]] -- A list of active proposals.
-- [[GSoC-2019-Report]] -- Report for GSoC 2018
+- [[GSoC-2021-Current-Applications]] -- A list of active proposals.
+- [[GSoC-2020-Report]] -- Report for GSoC 2020
 - [[GSoC-Previous-Applications]] -- Some examples of successful Google Summer
   of Code applications from the past.
