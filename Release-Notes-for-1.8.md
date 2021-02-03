@@ -131,6 +131,8 @@ in addition to the automatic listing below.**
   * Added motzkin numbers ([#20670](https://github.com/sympy/sympy/pull/20670) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
 
 * parsing
+  * Extended the LaTeX parser with support for complex conjugates (via `\overline{...}`). ([#20900](https://github.com/sympy/sympy/pull/20900) by [@costika1234](https://github.com/costika1234))
+
   * Latex parser does not evaluate `sqrt` expressions anymore. ([#20497](https://github.com/sympy/sympy/pull/20497) by [@kristianmitk](https://github.com/kristianmitk) and [@taskbase](https://github.com/taskbase))
 
 * physics.continuum_mechanics
