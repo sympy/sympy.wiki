@@ -103,6 +103,7 @@ projects below that you would be willing to mentor.
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
 * Gagandeep Singh - gdp.1807@gmail.com (for `sympy.stats`)
 * Nikhil Maan - nikhilmaan22@gmail.com
+* Kalevi Suominen - jksuom@gmail.com
 
 # Table of Contents
 
