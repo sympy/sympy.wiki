@@ -1585,11 +1585,11 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
   * Refactor the ``MatrixBase`` class.
   * Add more special matrices to the matrix expressions module, and migrate some special matrices from the quantum physics
     module.
-  * Add more matrix decomposition methods: Singular Value Decomposition, Schur Decomposition, Polar Decomposition,
-    Hermite Decomposition, Principal Component Decomposition, ...
-  * Make the matrices use the specialized numeric data types (Modular integers, gaussian rationals, ...) from the
+  * Add more matrix decomposition methods: Schur Decomposition, Polar Decomposition,
+    Hermite Decomposition, ...
+  * Make the matrices use the specialized data types (Modular Integers, Gaussian Rationals, Polynomial Ring, ...) from the
     ``polys`` module.
-  * Separate the internal data (sparse vs. dense) from the Matrix interface.
+
 * improve the integration algorithm
   * integration of functions on domains of maximum extent, etc.
   * Interesting idea: "SYMBOLIC COMPUTATION OF INTEGRALS BY RECURRENCE" by
