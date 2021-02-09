@@ -109,6 +109,8 @@ in addition to the automatic listing below.**
   - `Boolean` objects now follow the `refine` behavior of `Relational`. If the truth value can be determined, they are reduced to boolean value. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
+  * Added function returning Wilkinson matrix ([#20922](https://github.com/sympy/sympy/pull/20922) by [@ks147](https://github.com/ks147))
+
   * Implemented Singular Value decomposition for matrices ([#20761](https://github.com/sympy/sympy/pull/20761) by [@ks147](https://github.com/ks147))
 
   * Implemented Upper Hessenberg Decomposition for a matrix ([#20829](https://github.com/sympy/sympy/pull/20829) by [@ks147](https://github.com/ks147))
