@@ -111,6 +111,8 @@ in addition to the automatic listing below.**
   - `Boolean` objects now follow the `refine` behavior of `Relational`. If the truth value can be determined, they are reduced to boolean value. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
+  * Added two new functions upper_triangular and lower_triangular, that return upper and lower triangular parts of a matrix. ([#20911](https://github.com/sympy/sympy/pull/20911) by [@ks147](https://github.com/ks147))
+
   * Minus one, integers, rational numbers multiplied with MatAdd is automatically distributed. ([#20741](https://github.com/sympy/sympy/pull/20741) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Added function returning Wilkinson matrix ([#20922](https://github.com/sympy/sympy/pull/20922) by [@ks147](https://github.com/ks147))
