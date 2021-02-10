@@ -168,6 +168,8 @@ in addition to the automatic listing below.**
   - Added .evalf() to Dyadic class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
 
 * polys
+  * make is_disjoint strict so that inequalities evaluated with solve() return consistent results ([#20906](https://github.com/sympy/sympy/pull/20906) by [@AaronStiff](https://github.com/AaronStiff))
+
   * The DomainMatrix class has moved from `sympy.polys.domainmatrix` to `sympy.polys.matrices` and should now be imported as `from sympy.polys.matrices import DomainMatrix`. ([#20759](https://github.com/sympy/sympy/pull/20759) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A new polys FiniteExtension domain is added. ([#20631](https://github.com/sympy/sympy/pull/20631) by [@oscarbenjamin](https://github.com/oscarbenjamin))
