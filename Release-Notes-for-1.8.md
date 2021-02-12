@@ -93,6 +93,8 @@ in addition to the automatic listing below.**
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * functions
+  * Modified `_eval_nseries` to handle infinity and added `_eval_as_leading_term` in `floor` and `ceiling` ([#20803](https://github.com/sympy/sympy/pull/20803) by [@0sidharth](https://github.com/0sidharth))
+
   * Added Generalized Incomplete, Generalized Regularized and Central Beta functions ([#20569](https://github.com/sympy/sympy/pull/20569) by [@naveensaigit](https://github.com/naveensaigit))
 
   * Added `_eval_nseries` support to `sign` ([#20775](https://github.com/sympy/sympy/pull/20775) by [@0sidharth](https://github.com/0sidharth))
