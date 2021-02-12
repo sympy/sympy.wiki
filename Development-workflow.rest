@@ -260,13 +260,13 @@ Create your own *fork* of the SymPy project (if you have not yet). Go to the Sym
 
 and click the “Fork” button.
 
-    [[img/dev-guide-forking.png]]
+    !https://drive.google.com/uc?export=view&id=12YA2RWfZiqbzbpmgF_MvcjRG8eFhVJhn!
 
-Now you have your own repository for the SymPy project. If your username in GitHub is `mynick` then the address of the forked project will look something like:
+Now you have your own repository for the SymPy project. If your username in GitHub is `Uttam-Singhh` then the address of the forked project will look something like:
 
-    - https://github.com/mynick/sympy
+    - https://github.com/Uttam-Singhh/sympy
 
-    [[img/dev-guide-forking-result.png]]
+    !https://drive.google.com/uc?export=view&id=1sr3leiTuUF2nV2VWXmkdW6U2ziITgE-O!
 
 Clone SymPy
 ~~~~~~~~~~~
@@ -279,7 +279,7 @@ code from SymPy's original repository (about 77 MiB)::
 
 Then assign your read-and-write repo to a remote called "github"::
 
-    $ git remote add github git@github.com:mynick/sympy.git
+    $ git remote add github git@github.com:Uttam-Singhh/sympy.git
 
 For more information about GitHub forking and tuning see: [8]_, [9]_ and [11]_.
 
