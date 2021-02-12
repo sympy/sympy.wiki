@@ -258,6 +258,8 @@ in addition to the automatic listing below.**
   * Added support for multiple RandomIndexedSymbols in DiscreteMarkovChain ([#20213](https://github.com/sympy/sympy/pull/20213) by [@naveensaigit](https://github.com/naveensaigit))
 
 * tensor
+  * Introduced objects ArraySymbol and ArrayElement for array expressions equivalent to MatrixSymbol and MatrixElement in the matrix expression module. ([#20943](https://github.com/sympy/sympy/pull/20943) by [@Upabjojr](https://github.com/Upabjojr))
+
   - `shape()` function is introduced in array module. ([#20791](https://github.com/sympy/sympy/pull/20791) by [@JSS95](https://github.com/JSS95))
 
   * Add class ZeroArray for array expressions of zero-valued elements. ([#20827](https://github.com/sympy/sympy/pull/20827) by [@Upabjojr](https://github.com/Upabjojr))
