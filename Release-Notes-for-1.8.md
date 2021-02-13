@@ -172,6 +172,8 @@ in addition to the automatic listing below.**
   - Added .evalf() to Dyadic class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
 
 * polys
+  * A new sparse implementation of DomainMatrix is added. ([#20780](https://github.com/sympy/sympy/pull/20780) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * make is_disjoint strict so that inequalities evaluated with solve() return consistent results ([#20906](https://github.com/sympy/sympy/pull/20906) by [@AaronStiff](https://github.com/AaronStiff))
 
   * The DomainMatrix class has moved from `sympy.polys.domainmatrix` to `sympy.polys.matrices` and should now be imported as `from sympy.polys.matrices import DomainMatrix`. ([#20759](https://github.com/sympy/sympy/pull/20759) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -226,6 +228,8 @@ in addition to the automatic listing below.**
   - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
 
 * solvers
+  * The new sparse DomainMatrix implementation is used in linsolve to make it much faster when solving large sparse systems of linear equations. ([#20780](https://github.com/sympy/sympy/pull/20780) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Modified symbols sorting in solvers._solve_system to ensure solve and linsolve solve the same way ([#20928](https://github.com/sympy/sympy/pull/20928) by [@AaronStiff](https://github.com/AaronStiff))
 
   * Added solver for 2nd order nonlinear autonomous ODE. ([#20696](https://github.com/sympy/sympy/pull/20696) by [@naveensaigit](https://github.com/naveensaigit))
