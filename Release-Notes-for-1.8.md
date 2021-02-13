@@ -226,6 +226,8 @@ in addition to the automatic listing below.**
   - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
 
 * solvers
+  * Modified symbols sorting in solvers._solve_system to ensure solve and linsolve solve the same way ([#20928](https://github.com/sympy/sympy/pull/20928) by [@AaronStiff](https://github.com/AaronStiff))
+
   * Added solver for 2nd order nonlinear autonomous ODE. ([#20696](https://github.com/sympy/sympy/pull/20696) by [@naveensaigit](https://github.com/naveensaigit))
 
   * speed improvement in a substep of rsolve_hyper (when computing constant solutions to constant coefficient recurrences). ([#20426](https://github.com/sympy/sympy/pull/20426) by [@ehren](https://github.com/ehren))
