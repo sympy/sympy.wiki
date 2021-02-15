@@ -104,6 +104,7 @@ projects below that you would be willing to mentor.
 * Gagandeep Singh - gdp.1807@gmail.com (for `sympy.stats`)
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
+* Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
 
 # Table of Contents
 
