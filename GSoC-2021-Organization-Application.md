@@ -1,5 +1,5 @@
 This is based on the
-[Google Summer of Code 2019 application](GSoC-2019-Organization-Application)
+[Google Summer of Code 2020 application](GSoC-2020-Organization-Application)
 for SymPy to be an organization.
 
 NOTE: Do not use any markup in this document. We have to copy-paste the text
@@ -18,6 +18,11 @@ Each answer can be no more than 1000 characters long.
 SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 79 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
 
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
+
+**What would your org consider to be a successful summer?**
+*New contributors, new features completed, more code written, better being
+able to guide new developers into open source world, etc.*
+*[No more than 500 characters]*
 
 **How many potential mentors have agreed to mentor this year?**
 *[Popup]*
@@ -46,7 +51,6 @@ Our primary goal here will be to notice when a student is falling behind as soon
 
 Ultimately, if their mentor is not able to help the student, then the SymPy admins (Aaron Meurer and Ondřej Čertík) will step in. We usually give a student a reasonable, mutually agreed, set of goals to achieve in a week or two, and if the student starts making sufficient progress (with our help) then we will pass the student. Otherwise we fail the student.
 
-
 **How will you get your students involved in your community during GSoC?**
 *[No more than 1000 characters]*
 
@@ -67,70 +71,11 @@ before?**
 
 Yes
 
-
-**Which years did your org participate in GSoC?**
-*[Checkboxes]*
-
-2020
-
-2019
-
-2018
-
-2017
-
-2016
-
-2015
-
-2014
-
-2013
-
-2012
-
-2011
-
-2010
-
-2009
-
-2008
-
-2007
-
-**For each year your organization has participated, provide the counts of
-successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
-
-2007: PSF, PSU, and Space Telescope Institute umbrellas. 5/5.
-
-2008: PSF umbrella. 1/1.
-
-2009: PSF and PSU umbrellas. 4/5.
-
-2010: PSF and PSU umbrellas. 5/5.
-
-2011: 9/9.
-
-2012: 6/6.
-
-2013: 7/7.
-
-2014: 10/10.
-
-2015: PSF and SciRuby unbrellas. 7/7.
-
-2016: 8/8.
-
-2017: 8/9.
-
-2018: 7/7.
-
-2019: 9/9
-
-2020: 6/6
-
-(The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
+**Refer an organization (optional**
+*Is there an organization new to GSoC that you would like to refer to the
+program for 2021? Feel free to add a few words about why they'd be a good
+fit.*
+*[No more than 500 characters]*
 
 **If your org has applied for GSoC before but not been accepted, select the
 years:** *[Checkboxes]*
@@ -264,6 +209,11 @@ All applications should follow our application template https://github.com/sympy
 Make sure you have read the application instructions https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
 
 All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-Application-Template.
+
+## Proposals
+
+**Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include limited Markdown.**
+*[Up to 1500 characters]*
 
 **Tags. Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization. You can also use these to designate "sub-organizations" if you are an umbrella organization.**
 *[Up to 10. Comma separated]*
