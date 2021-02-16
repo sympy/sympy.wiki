@@ -933,13 +933,52 @@ and various projects in Physics.
 
 # Physics Projects
 
+## Symbolic Control Systems (`sympy.physics.control`)
+
+**Idea**
+
+A Control Systems subpackage ([`sympy.physics.control`](https://github.com/sympy/sympy/tree/master/sympy/physics/control)) was added to
+SymPy in the summer of 2020, by Naman Gera.
+It would be great to continue its development and make it more accessible to the public. Since the users are mostly students and researchers
+in the field of Control theory, a set of problems from a textbook can be solved in the documentation, as the development proceeds.
+
+http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition can be used as a reference.
+
+**Status**
+
+2020 GSoC project implemented the functionality shown here:
+
+https://docs.sympy.org/latest/modules/physics/control/lti.html#module-sympy.physics.control.lti
+
+Till now, a robust transfer function object is available for SISO block diagram algebra. Four classes were added, namely: `TransferFunction`, `Series`, `Parallel`, and `Feedback`. [PR-19761](https://github.com/sympy/sympy/pull/19761) for introducing a MIMO transfer function object (`TransferFunctionMatrix`) is very close to merging, so that task should be done first. As a result, we would be able to do some MIMO block diagram algebra.
+
+Future Work (can be modified after discussion):
+* Add `StateSpace` class for creating State space models
+* Further improve the documentation of control package. Add a couple more examples to show the users how to use the implemented functionality as they tend to use any software more if the docs are top-notch
+* Graphical analyses: `root_locus`, `pole_zero`, `bode`, and `nyquist` plots will be introduced
+
+It is best to follow the [final report](https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy) and [blog](https://namannimmo10.github.io/emerald/) to know more about the status. 
+
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+ 
+Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_ complete the project if they self-learn required topics and then contribute voraciously.  
+
 ## Symbolic quantum mechanics (`sympy.physics.quantum`)
 
 **Idea**
 
 In the past, Brian Granger was the maintainer of the `sympy.physics.quantum`
 subpackage. He has stepped down from this position. Until someone takes over
-maintenance of this subpackage, we will not be able to mentor any GSoC projects
+the maintenance of this subpackage, we will not be able to mentor any GSoC projects
 in this area. If you have questions about this, please contact Ondřej Čertík.
 
 **Status**
