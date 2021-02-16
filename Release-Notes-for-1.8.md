@@ -138,6 +138,8 @@ in addition to the automatic listing below.**
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
 * ntheory
+  * Added documentation of ecm and qs functions ([#20820](https://github.com/sympy/sympy/pull/20820) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
+
   * Fixed a bug in the `is_gaussian_prime` function for python complex numbers (e.g. `1+1j`). ([#20912](https://github.com/sympy/sympy/pull/20912) by [@techiepriyansh](https://github.com/techiepriyansh))
 
   * `primerange` now accepts a single argument i.e., `primerange(input_arg)` is valid and is same as `primerange(2, input_arg)`. ([#20807](https://github.com/sympy/sympy/pull/20807) by [@mayankray2020](https://github.com/mayankray2020))
