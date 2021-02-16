@@ -136,7 +136,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Refactor the ODE module and make it fast](#refactor-the-ode-module-and-make-it-fast)
   - [Other ODE ideas](#other-ode-ideas)
   - [Series expansions](#series-expansions)
-  - [Probability](#probability)
+  - [Probability and Statistics](#probability)
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
   - [Efficient Groebner bases and their applications](#efficient-groebner-bases-and-their-applications)
   - [Multivariate polynomials and factorization](#multivariate-polynomials-and-factorization)
@@ -670,41 +670,59 @@ Calculus
 
 ## Probability
 
-The [Probability/Statistics module](http://docs.sympy.org/dev/modules/stats)
-supports many univariate and some multivariate distributions and basic operations such as computing
-probabilities and expected values. Support for multivariate distribution was added in GSoC 2018.
-There are other possible ideas along with their current status:
-- More robust multivariate distributions - [Community Bonding](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#community-bonding)
-- Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
-- More examples and testing for conjugate distributions (probably related to compound distributions introduced in GSoC 2018).
-- Ability to export expressions of random variables to external libraries (e.g. to PyMC3, PyStan),
-- Support assumptions of dependence between random variables -
-- Stochastic processes: Markov chains, random walks. These can be viewed as joint distributions of infinite dimension - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1)
-- Support integration and equation solving for common probability tasks (e.g. deriving the CDF, the quantile function often leads to equations or integrals that SymPy is unable to solve, even if the solutions exist) - [Phase 1](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-1) , [Phase 2](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-2)
+Following are the various project ideas for different phases of the program,
+
+**Community Bonding**
+
+- Redesign/Revamp `sympy.stats` module while keeping the public APIs unchanged - (Discussion Thread)[https://github.com/sympy/sympy/issues/20643]. During the program you can submit draft PRs trying out different designs. While doing so, you should document the challenges, the positive and negatives of various designs. This will strengthen your understanding of the module for the upcoming phases.
+- Testing APIs - Thoroughly test different APIs such as `sample`, subclasses of `StochasticProcess`, `CompoundDistribution`. Document the failures by opening issues. More robust multivariate distributions (test for symbolic sizes and parameters).
+
+**Coding Period**
+
+Polishing APIs
+
+A nice list is available at https://github.com/sympy/sympy/issues/20111 and https://github.com/sympy/sympy/issues/19979 and some of the specific ideas and issues are listed below,
+
+- Reproducibility of Sampling Outputs of Stochastic Processes - Currently, `stats.rv.sample_stochastic_process` doesn't accept seed argument, hence reproducing the outputs of sampling of `StochasticProcess` isn't possible. This feature should be added.
+- Allowing different types of matrices in MarkovChains - https://github.com/sympy/sympy/issues/20448
+- JointDistributions - [Expectation Issues](https://github.com/sympy/sympy/pull/19957), Indexing Issues - [sympy.stats](https://github.com/sympy/sympy/issues/20540), [Specifically for sampeling](https://github.com/sympy/sympy/issues/20541)
+- JointPSpace - https://github.com/sympy/sympy/issues/20634
+- Distribution specific optimisations for sampling - https://github.com/sympy/sympy/issues/20534
+- Symbolic sized statespace for `FiniteRV` - [Discussion Thread](https://github.com/sympy/sympy/issues/20447).
+- E and variance fail for Matrix distributions - [Issue](https://github.com/sympy/sympy/issues/20739). Might be hard.
+- WienerProcess - https://github.com/sympy/sympy/issues/19931
+
+New Features
+
+- Complete Random Walks Protorype and get it merged. - https://github.com/sympy/sympy/pull/19482
+- Hidden Markov Model - [Discussion Thread](https://github.com/sympy/sympy/issues/20534). Make sure to support your ideas on this with strong use cases, such as examples from research papers, academic lectures, etc.
+- Order and Range statistics - [Discussion Thread](https://github.com/sympy/sympy/issues/19729).
+- Bayesian networks support - [Discussion Thread](https://github.com/sympy/sympy/issues/19728).
+- Mixture models and Mixture Distributions - [Discussion Thread](https://github.com/sympy/sympy/issues/18730). [Previous Pull Request](https://github.com/sympy/sympy/pull/19886).
+- Support assumptions of dependence between random variables - [Pull Request](https://github.com/sympy/sympy/pull/19949), [Older Pull Request](https://github.com/sympy/sympy/pull/17387).
 - Circular Ensembles -[Future Work](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#future-work)
-- Mixture models and Mixture distributions - [https://github.com/sympy/sympy/issues/18730](https://github.com/sympy/sympy/issues/18730). In addition, see implementations of Wolfram Alpha.
-In addition, feel free to contact @czgdp1807 for further improvements.
+- Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
+- Support for sampling using CuPy. See `sampling` submodule to have an idea of how libraries are used for sampling RVs.
+
+Feel free to comment on the links provided above for discussions or suggestions. You are not required to work on all of these ideas during your project for getting a pass in the evaluations. However pick at least 3 ideas from Polishing APIs section and at least 2 from New Features. The work should be sufficient to satisfy the minimum requirements of the program.
 
 **References**
 
-1. "An Introduction to Probability Theorem and its Applications" by William Feller
-2. "Principles of Random Walk" by Frank Spitzer
+You may refer Wikipedia, University Lecture Notes, Books relevant to the ideas in which you are interested.
 
 **Involved Software**
 
-SymPy
+SymPy. You may need to use sampling APIs of PyMC3, SciPy, NumPy and Tensorflow.
 
 **Difficulty**
 
-Medium
+Medium - Hard
 
 **Prerequisite Knowledge**
 
-Probability theory, Ability to write new algorithms(may be needed to test current implementations)
+Probability theory, Ability to write new algorithms (may be needed to test current implementations). Knowledge of designing good software help, however you will learn most of this part while working on the project, so do not worry much. 
 
 **Potential mentor** - Gagandeep Singh(@czgdp1807)
-                       Co-mentor: Shekhar (@Shekharrajak)
-
 
 ## Cylindrical algebraic decomposition
 
