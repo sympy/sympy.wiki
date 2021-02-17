@@ -269,15 +269,20 @@ page (Short Description) and on your organization's page (Long Description).
 SymPy is a Python library for symbolic mathematics. It is a full-featured computer algebra system (CAS). SymPy is written entirely in Python.
 
 **Long Description**
+*The Long Description may include limited Markdown.*
 *[2000 characters]*
 
+<!-- In code so the wiki doesn't try to render it -->
+
+```
 SymPy is a Python library for symbolic mathematics. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. SymPy is written entirely in Python.
 
-Students who are interested in applying should start with the application instructions https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+Students who are interested in applying should start with the [application instructions](https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions). Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
 
-Our ideas list is at https://github.com/sympy/sympy/wiki/GSoC-Ideas. Please discuss your idea with us on our mailing list.
+See our [ideas list](https://github.com/sympy/sympy/wiki/GSoC-Ideas). Please discuss your idea with us on our mailing list.
 
-All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-Application-Template.
+All applications should follow our [application template](https://github.com/sympy/sympy/wiki/GSoC-Application-Template).
+```
 
 **Application Instructions. Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).**
 *[1500 characters]*
