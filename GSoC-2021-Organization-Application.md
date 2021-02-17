@@ -104,6 +104,16 @@ Yes
 
 2007
 
+**How many students did your org accept for 2020?**
+*[Number]*
+6
+
+**How many of your org's 2020 students have been active in your community in the past 60 days?**
+*[Number]*
+3
+
+*[NB: Smit Lunagariya, Naman Gera, Faisal Riyaz]*
+
 **For each year your organization has participated, provide the counts of
 successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
 
