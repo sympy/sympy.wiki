@@ -285,6 +285,8 @@ See our [ideas list](https://github.com/sympy/sympy/wiki/GSoC-Ideas). Please dis
 All applications should follow our [application template](https://github.com/sympy/sympy/wiki/GSoC-Application-Template).
 ```
 
+## Proposals
+
 **Application Instructions. Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).**
 *[1500 characters]*
 
@@ -295,11 +297,6 @@ Make sure you have read the [application instructions](https://github.com/sympy/
 
 All applications should follow our [application template](https://github.com/sympy/sympy/wiki/GSoC-Application-Template).
 ```
-
-## Proposals
-
-**Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include limited Markdown.**
-*[Up to 1500 characters]*
 
 **Tags. Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization. You can also use these to designate "sub-organizations" if you are an umbrella organization.**
 *[Up to 10. Comma separated]*
