@@ -3,7 +3,8 @@ This is based on the
 for SymPy to be an organization.
 
 NOTE: Do not use any markup in this document. We have to copy-paste the text
-to the application. All URLs should be in plain text.
+to the application. All URLs should be formatted as `code` so the wiki doesn't
+format them.
 
 If you want to add a comment or a TODO, use an html comment (`<!-- like this -->`) so
 that it doesn't accidentally end up in the final application.
@@ -42,7 +43,7 @@ First, we would like to see students take on projects that are important to SymP
 **How will you keep mentors engaged with their students?**
 *[No more than 1000 characters]*
 
-We currently have 6 mentors signed up (https://github.com/sympy/sympy/wiki/gsoc-ideas#potential-mentors). Mentors must have push access to the repository and be familiar with both the code and the math. Most of the mentors have either mentored or were students in the past. We require students and mentors to interact and communicate publicly, so the whole community can be involved. We require mentors and students to meet at least once a week on Gitter and discuss the progress on the project. Each project will have one or more backup or co-mentors, and no one will be allowed to be a primary mentor on more than one project, or a backup or co-mentor on more than two projects. This may require taking fewer slots than we would like, but we have found that it is better to do this than to stretch our mentoring capacity too thin.
+We currently have 6 mentors signed up (`https://github.com/sympy/sympy/wiki/gsoc-ideas#potential-mentors`). Mentors must have push access to the repository and be familiar with both the code and the math. Most of the mentors have either mentored or were students in the past. We require students and mentors to interact and communicate publicly, so the whole community can be involved. We require mentors and students to meet at least once a week on Gitter and discuss the progress on the project. Each project will have one or more backup or co-mentors, and no one will be allowed to be a primary mentor on more than one project, or a backup or co-mentor on more than two projects. This may require taking fewer slots than we would like, but we have found that it is better to do this than to stretch our mentoring capacity too thin.
 
 If there is still some problem, both of the admins, Aaron Meurer and Oscar Benjamin, are ready to step up and help mentor or co-mentor any project if needed.
 
@@ -58,7 +59,7 @@ Ultimately, if their mentor is not able to help the student, then the SymPy admi
 
 We will require that all student-mentor interactions happen on a public channel, such as the mailing list, GitHub, or our public Gitter chatroom. In the past, we have found that students who communicate with their mentors privately are more likely to fail GSoC and are more likely to stop participating in the community after the summer ends. By participating publicly, other members of the community get a chance to take part in student discussions. In many cases, other students will answer questions. This also teaches them the habits of open communication, which are vital for open source participation.
 
-Students will be required to blog at least once every other week on their progress (reduced from weekly in previous years due to the new 175 hour rule). These blogs are aggregated on https://planet.sympy.org. This enables the wider community to get involved with the students. We also encourage students to review other pull requests, which is a great way to get involved in our community.
+Students will be required to blog at least once every other week on their progress (reduced from weekly in previous years due to the new 175 hour rule). These blogs are aggregated on `https://planet.sympy.org`. This enables the wider community to get involved with the students. We also encourage students to review other pull requests, which is a great way to get involved in our community.
 
 **How will you keep students involved with your community after GSoC?**
 *[No more than 1000 characters]*
@@ -183,7 +184,7 @@ organization. (optional)**
 repositories, GitHub organizations, or a web page that describes how to get
 your source code.**
 
-http://github.com/sympy/sympy
+`http://github.com/sympy/sympy`
 
 **Is your organization part of any government? This will not affect your selection into the program. However, as stated in the Program Rules, we can not issue org stipends to orgs that are part of any government. This includes public universities, government research institutions, etc..**
 *[Yes or No]*
@@ -205,7 +206,7 @@ application
 
 SymPy
 
-**Website URL. http://www.yourproject.org/**
+**Website URL. `http://www.yourproject.org/`**
 
 <!-- URL in code so the wiki doesn't try to reformat it -->
 `https://www.sympy.org/`
@@ -314,13 +315,13 @@ contact options.**
 other realtime communication system.**
 *[Must be a valid URL]*
 
-https://gitter.im/sympy/sympy
+`https://gitter.im/sympy/sympy`
 
 **Mailing list. Link to a page describing how to join your organization's
 mailing list.**
 *[Must be a valid URL]*
 
-https://groups.google.com/forum/#!forum/sympy
+`https://groups.google.com/forum/#!forum/sympy`
 
 **General Email. A general purpose contact email for your organization.**
 *[Must be a valid email]*
@@ -332,12 +333,12 @@ https://groups.google.com/forum/#!forum/sympy
 **Twitter URL (optional)**
 *[Must be a valid URL]*
 
-https://twitter.com/sympy
+`https://twitter.com/sympy`
 
 **Blog URL (optional)**
 *[Must be a valid URL]*
 
-https://planet.sympy.org/
+`https://planet.sympy.org/`
 
 
 # Links (This is not part of the application)
