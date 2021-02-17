@@ -15,7 +15,7 @@ Each answer can be no more than 1000 characters long.
 **Why does your org want to participate in Google Summer of Code?**
 *[No more than 1000 characters]*
 
-SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 79 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise required.
+SymPy has participated in GSoC since 2007, both through umbrella orgs, and as an independent mentoring org. We have had 85 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives a student an opportunity to work on SymPy full time, something that most project core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise or the time commitment required.
 
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
 
@@ -23,6 +23,8 @@ Second, GSoC gives SymPy an opportunity to grow its community. While we realize 
 *New contributors, new features completed, more code written, better being
 able to guide new developers into open source world, etc.*
 *[No more than 500 characters]*
+
+First, we would like to see students take on projects that are important to SymPy and to implement them successfully, so that SymPy itself is improved. Secondly, we want to introduce new members into the community. We don't see GSoC as a work for hire contract program. Rather, we want to use GSoC as an opportunity to grow our community. We want to see students interacting with the community outside of their project, and to continue to contribute after the program is over.
 
 **How many potential mentors have agreed to mentor this year?**
 *[Popup]*
@@ -76,6 +78,8 @@ Yes
 program for 2021? Feel free to add a few words about why they'd be a good
 fit.*
 *[No more than 500 characters]*
+
+Fortran-lang.
 
 **If your org has applied for GSoC before but not been accepted, select the
 years:** *[Checkboxes]*
