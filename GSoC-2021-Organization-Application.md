@@ -282,9 +282,13 @@ All applications should follow our application template https://github.com/sympy
 **Application Instructions. Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).**
 *[1500 characters]*
 
-Make sure you have read the application instructions https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions. Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+<!-- This is in code so the wiki shows the raw Markdown -->
 
-All applications should follow our application template https://github.com/sympy/sympy/wiki/GSoC-Application-Template.
+```
+Make sure you have read the [application instructions](https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions). Make special note of the patch requirement. Applications that are submitted without a pull request will be ignored.
+
+All applications should follow our [application template](https://github.com/sympy/sympy/wiki/GSoC-Application-Template).
+```
 
 ## Proposals
 
