@@ -73,19 +73,6 @@ before?**
 
 Yes
 
-**If your org has applied for GSoC before but not been accepted, select the
-years:** *[Checkboxes]*
-
-2015
-
-2010
-
-2009
-
-2008
-
-2007
-
 **Which years did your org participate in GSoC?**
 *[Checkboxes]*
 
@@ -157,6 +144,19 @@ fit.*
 *[No more than 500 characters]*
 
 Fortran-lang.
+
+**If your org has applied for GSoC before but not been accepted, select the
+years:** *[Checkboxes]*
+
+2015
+
+2010
+
+2009
+
+2008
+
+2007
 
 **If you are a new organization to GSoC, is there a Google employee or
 previously participating organization who will vouch for you? If so, please
