@@ -73,14 +73,6 @@ before?**
 
 Yes
 
-**Refer an organization (optional**
-*Is there an organization new to GSoC that you would like to refer to the
-program for 2021? Feel free to add a few words about why they'd be a good
-fit.*
-*[No more than 500 characters]*
-
-Fortran-lang.
-
 **If your org has applied for GSoC before but not been accepted, select the
 years:** *[Checkboxes]*
 
@@ -94,18 +86,88 @@ years:** *[Checkboxes]*
 
 2007
 
+**Which years did your org participate in GSoC?**
+*[Checkboxes]*
+
+2020
+
+2019
+
+2018
+
+2017
+
+2016
+
+2015
+
+2014
+
+2013
+
+2012
+
+2011
+
+2010
+
+2009
+
+2008
+
+2007
+
+**For each year your organization has participated, provide the counts of
+successful and total students. (e.g. 2016: 3/4)** *[500 characters]*
+
+2007: PSF, PSU, and Space Telescope Institute umbrellas. 5/5.
+
+2008: PSF umbrella. 1/1.
+
+2009: PSF and PSU umbrellas. 4/5.
+
+2010: PSF and PSU umbrellas. 5/5.
+
+2011: 9/9.
+
+2012: 6/6.
+
+2013: 7/7.
+
+2014: 10/10.
+
+2015: PSF and SciRuby unbrellas. 7/7.
+
+2016: 8/8.
+
+2017: 8/9.
+
+2018: 7/7.
+
+2019: 9/9
+
+2020: 6/6
+
+(The reason for the low fail rate is that we have a patch requirement and we only select students that we think are very good, returning slots to the pool if appropriate.)
+
+**Refer an organization (optional**
+*Is there an organization new to GSoC that you would like to refer to the
+program for 2021? Feel free to add a few words about why they'd be a good
+fit.*
+*[No more than 500 characters]*
+
+Fortran-lang.
+
 **If you are a new organization to GSoC, is there a Google employee or
 previously participating organization who will vouch for you? If so, please
 enter their name, contact email, and relationship to your
 organization. (optional)**
 *[No more than 500 characters]*
 
-
 **What year was your project started?**
 *[Number only]*
 
 2005
-
 
 **Where does your source code live? Please provide URLs that point to
 repositories, GitHub organizations, or a web page that describes how to get
