@@ -207,7 +207,8 @@ SymPy
 
 **Website URL. http://www.yourproject.org/**
 
-https://www.sympy.org/
+<!-- URL in code so the wiki doesn't try to reformat it -->
+`https://www.sympy.org/`
 
 **Tagline. A very short description of your organization.**
 *[80 characters]*
@@ -226,8 +227,7 @@ Use `make logo` in the `doc` directory of the sympy repo and upload
 
 *(This is the same as the background on the website)*
 
-**Primary open source license. The open source license that your organization uses.
-**
+**Primary open source license. The open source license that your organization uses.**
 *[Popdown menu]*
 
 BSD 3-clause "New" or "Revised" License (BSD-3-Clause)
@@ -254,7 +254,8 @@ Mathematics, Symbolic mathematics, Physics
 **Ideas list. Enter the URL of your Ideas List page. This will be linked from
 your organization page.**
 
-https://github.com/sympy/sympy/wiki/GSoC-Ideas
+<!-- URL in code so the wiki doesn't try to reformat it -->
+`https://github.com/sympy/sympy/wiki/GSoC-Ideas`
 
 ## Descriptions
 
