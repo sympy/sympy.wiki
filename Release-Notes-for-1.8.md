@@ -293,4 +293,7 @@ in addition to the automatic listing below.**
 
   * minlex and least_rotation now accept `key=` arguments similar to `sorted`. ([#20433](https://github.com/sympy/sympy/pull/20433) by [@MarkCBell](https://github.com/MarkCBell))
 
+* vector
+  - Fixed a bug with integral over ImplicitRegion objects ([#20867](https://github.com/sympy/sympy/pull/20867) by [@almighty123789](https://github.com/almighty123789))
+
 ## Authors
