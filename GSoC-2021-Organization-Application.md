@@ -154,7 +154,7 @@ program for 2021? Feel free to add a few words about why they'd be a good
 fit.*
 *[No more than 500 characters]*
 
-Fortran-lang.
+Fortran-lang (https://github.com/fortran-lang) is a young open source community, whose goal is to develop modern infrastructure and a friendly, inclusive online platform for the Fortran community, which now includes over 100 active people. Fortran-lang mentors are established academics, book authors, and open source developers. Ondřej Čertík, one of the administrators and co-founders of Fortran-lang, has been an admin and a mentor before in Google Summer of Code for many years for SymPy.
 
 **If your org has applied for GSoC before but not been accepted, select the
 years:** *[Checkboxes]*
