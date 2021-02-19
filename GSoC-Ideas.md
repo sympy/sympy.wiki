@@ -105,7 +105,6 @@ projects below that you would be willing to mentor.
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
-* Subarna Lamsal - subarna.lamsal1@gmail.com (for `sympy.stats`)
 * Smit Lunagariya - smitplunagariya@gmail.com
 
 # Table of Contents
