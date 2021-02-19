@@ -175,6 +175,9 @@ in addition to the automatic listing below.**
 
   - Added .evalf() to Dyadic class ([#20396](https://github.com/sympy/sympy/pull/20396) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@Saanidhyavats](https://github.com/Saanidhyavats), and [@sidhu1012](https://github.com/sidhu1012))
 
+* plotting
+  * Added handling for `OverflowError` (when plotting functions like `exp(1/x)`). ([#20939](https://github.com/sympy/sympy/pull/20939) by [@techiepriyansh](https://github.com/techiepriyansh))
+
 * polys
   * A new sparse implementation of DomainMatrix is added. ([#20780](https://github.com/sympy/sympy/pull/20780) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
