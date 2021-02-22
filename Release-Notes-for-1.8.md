@@ -107,6 +107,8 @@ in addition to the automatic listing below.**
   - Geometric entities with symbolic coordinates will not be printed in SVG. ([#20601](https://github.com/sympy/sympy/pull/20601) by [@sylee957](https://github.com/sylee957))
 
 * integrals
+  * The heurisch integration method was made faster by improvements in the sparse linear systems solver. ([#20989](https://github.com/sympy/sympy/pull/20989) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug leading to incorrect results when integrating Piecewise expressions where a condition simplifies to True was fixed. ([#20518](https://github.com/sympy/sympy/pull/20518) by [@kc611](https://github.com/kc611))
 
 * logic
