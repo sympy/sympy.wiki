@@ -93,6 +93,8 @@ in addition to the automatic listing below.**
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * functions
+  * Added `aseries` expansion to error functions ([#20888](https://github.com/sympy/sympy/pull/20888) by [@0sidharth](https://github.com/0sidharth))
+
   * Changes `_eval_nseries` of `Abs` to no longer return a `Piecewise` ([#20754](https://github.com/sympy/sympy/pull/20754) by [@0sidharth](https://github.com/0sidharth))
 
   * Modified `_eval_nseries` to handle infinity and added `_eval_as_leading_term` in `floor` and `ceiling` ([#20803](https://github.com/sympy/sympy/pull/20803) by [@0sidharth](https://github.com/0sidharth))
