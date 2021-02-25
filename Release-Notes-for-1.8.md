@@ -35,6 +35,8 @@ in addition to the automatic listing below.**
 
 
 * assumptions
+  - `assumptions/relation` module is introduced. This module implements binary relation as predicate. ([#20965](https://github.com/sympy/sympy/pull/20965) by [@JSS95](https://github.com/JSS95))
+
   - `AskHandler()`, `register_handler()` and `remove_handler()` are deprecated. Handler now must be multipledispatch instance. ([#20835](https://github.com/sympy/sympy/pull/20835) by [@JSS95](https://github.com/JSS95))
 
   - `Predicate` now uses a single handler which is multipledispatch instance. ([#20656](https://github.com/sympy/sympy/pull/20656) by [@JSS95](https://github.com/JSS95) and [@YounghyeonKim](https://github.com/YounghyeonKim))
