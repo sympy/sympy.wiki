@@ -106,6 +106,7 @@ projects below that you would be willing to mentor.
 * Kalevi Suominen - jksuom@gmail.com
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
 * Smit Lunagariya - smitplunagariya@gmail.com
+* Francesco Bonazzi - franz.bonazzi@gmail.com
 
 # Table of Contents
 
