@@ -107,6 +107,7 @@ projects below that you would be willing to mentor.
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
+* Amit Kumar - dtu.amit@gmail.com (for SymPy Live & Gamma and `sympy.solvers`)
 
 # Table of Contents
 
