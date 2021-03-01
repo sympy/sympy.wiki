@@ -185,6 +185,8 @@ in addition to the automatic listing below.**
   * Added handling for `OverflowError` (when plotting functions like `exp(1/x)`). ([#20939](https://github.com/sympy/sympy/pull/20939) by [@techiepriyansh](https://github.com/techiepriyansh))
 
 * polys
+  * Add zeros method to DomainMatrix ([#21015](https://github.com/sympy/sympy/pull/21015) by [@ks147](https://github.com/ks147))
+
   * A new sparse implementation of DomainMatrix is added. ([#20780](https://github.com/sympy/sympy/pull/20780) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * make is_disjoint strict so that inequalities evaluated with solve() return consistent results ([#20906](https://github.com/sympy/sympy/pull/20906) by [@AaronStiff](https://github.com/AaronStiff))
