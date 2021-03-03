@@ -240,6 +240,8 @@ in addition to the automatic listing below.**
   * `.evalf()` precisions with `x` and `FiniteSet(x)`  is same now. ([#20451](https://github.com/sympy/sympy/pull/20451) by [@sidhu1012](https://github.com/sidhu1012))
 
 * simplify
+  * Fix simplify calls sympify without rational parameter ([#21019](https://github.com/sympy/sympy/pull/21019) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
 
 * solvers
