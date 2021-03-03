@@ -245,6 +245,8 @@ in addition to the automatic listing below.**
   - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
 
 * solvers
+  * Fixed a bug in solveset, which led to infinite recursion for solving some expressions involving radicals. ([#21032](https://github.com/sympy/sympy/pull/21032) by [@almighty123789](https://github.com/almighty123789))
+
   * The new sparse DomainMatrix implementation is used in linsolve to make it much faster when solving large sparse systems of linear equations. ([#20780](https://github.com/sympy/sympy/pull/20780) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Modified symbols sorting in solvers._solve_system to ensure solve and linsolve solve the same way ([#20928](https://github.com/sympy/sympy/pull/20928) by [@AaronStiff](https://github.com/AaronStiff))
