@@ -14,7 +14,7 @@ Like any other applied predicate, `Q.eq(x, y)` is never evaluated by constructio
 
 After relation predicates replace relational classes (so that `x > 1` returns `Q.gt(x, 1)`), using infix relational operator will return evaluated result. This is to follow the evaluation logic of matrix module where `A + A` returns `2*A`.
 
-### Symbolic manipulation of relation predicates
+# Symbolic manipulation of relation predicates
 
 Since `Q.eq(x, y)` is never automatically evaluated, we can safely introduce symbolic manipulation of the relation.
 
@@ -26,16 +26,10 @@ Also, `Q.eq(x, y)` will be able to support algebra between the relational as @sy
 
 This way, `Q.eq` can make `Equation` no longer be required to be implemented. However this idea can be discarded if it does not get approved.
 
-### Compatibility with Eq around codebase
+# Compatibility with Eq around codebase
 
 Every codebase will be modified so that `Q.eq` can be used instead of `Eq` everywhere. For example `Piecewise((1, Q.eq(x, 0)), (0, True))` will be supported, and `solveset(Q.eq(x**2, 1))` will return `{-1, 1}`.
 
-### Assumption
-
-Unlike `Eq` which needs to be wrapped by `Q.is_true`, `Q.eq(x, y)` itself can be valid proposition and assumption.
-
-Relational predicates will be compatible with inference and SAT algorithms. For example, `Q.gt(x, y)` will imply that `x` and `y` are both comparable so that `ask(Q.extended_real(x), Q.gt(x, y))` returns `True`.
-
-### Migration from `Eq` to `Q.eq`
+# Migration from `Eq` to `Q.eq`
 
 `Eq` and other relational will be retained only for backwards compatibility. Documentation for `Q.eq` will be thoroughly made and users will be informed to use `Q.eq` instead of `Eq`. After a few release, `Q.eq` will be renamed to `Eq`.
