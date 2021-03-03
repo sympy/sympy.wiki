@@ -30,6 +30,6 @@ This way, `Q.eq` can make `Equation` no longer be required to be implemented. Ho
 
 Every codebase will be modified so that `Q.eq` can be used instead of `Eq` everywhere. For example `Piecewise((1, Q.eq(x, 0)), (0, True))` will be supported, and `solveset(Q.eq(x**2, 1))` will return `{-1, 1}`.
 
-# Migration from `Eq` to `Q.eq`
+# Migration from Eq to Q.eq
 
 `Eq` and other relational will be retained only for backwards compatibility. Documentation for `Q.eq` will be thoroughly made and users will be informed to use `Q.eq` instead of `Eq`. After a few release, `Q.eq` will be renamed to `Eq`.
