@@ -95,6 +95,8 @@ in addition to the automatic listing below.**
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * functions
+  *  Fixed leading term calculation of `sin` functions to handle angles outside `(-pi, pi)` ([#21042](https://github.com/sympy/sympy/pull/21042) by [@0sidharth](https://github.com/0sidharth))
+
   * Added `aseries` expansion to error functions ([#20888](https://github.com/sympy/sympy/pull/20888) by [@0sidharth](https://github.com/0sidharth))
 
   * Changes `_eval_nseries` of `Abs` to no longer return a `Piecewise` ([#20754](https://github.com/sympy/sympy/pull/20754) by [@0sidharth](https://github.com/0sidharth))
