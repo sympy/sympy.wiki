@@ -173,6 +173,8 @@ in addition to the automatic listing below.**
   * Fix bug in convert_to returning wrong units in some cases where the linear equation system between canonical units is unsolvable. ([#20442](https://github.com/sympy/sympy/pull/20442) by [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.vector
+  * Fix documentation for v1pt_theory ([#21050](https://github.com/sympy/sympy/pull/21050) by [@oliverlee](https://github.com/oliverlee))
+
   - Introduced new methods on ReferenceFrame: `.orient_axis()`, `.orient_explicit()`, `.orient_body_fixed()`, `.orient_space_fixed()`, and `.orient_quaternion()`. `.orient()` calls out to each new method and it is recommended to use the new methods. ([#20318](https://github.com/sympy/sympy/pull/20318) by [@moorepants](https://github.com/moorepants), [@sidhu1012](https://github.com/sidhu1012), and [@sksingh1202](https://github.com/sksingh1202))
 
   * Added .xreplace() to Vector Class. ([#20446](https://github.com/sympy/sympy/pull/20446) by [@sidhu1012](https://github.com/sidhu1012))
