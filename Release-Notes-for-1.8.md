@@ -315,4 +315,7 @@ in addition to the automatic listing below.**
 * vector
   - Fixed a bug with integral over ImplicitRegion objects ([#20867](https://github.com/sympy/sympy/pull/20867) by [@almighty123789](https://github.com/almighty123789))
 
+* other
+  * Expanding documentation to include all class members with docstrings ([#20984](https://github.com/sympy/sympy/pull/20984) by [@paulmand3l](https://github.com/paulmand3l))
+
 ## Authors
