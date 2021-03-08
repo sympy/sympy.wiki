@@ -72,6 +72,8 @@ in addition to the automatic listing below.**
   * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
+  * Fixed a bug in `Expr.round` that could lead to infinite recursion in `integrate`. ([#21053](https://github.com/sympy/sympy/pull/21053) by [@Nisarg-Chaudhari](https://github.com/Nisarg-Chaudhari))
+
   * Removed deprecated `ClassRegistry` ([#20896](https://github.com/sympy/sympy/pull/20896) by [@0sidharth](https://github.com/0sidharth))
 
   * `get_integer_part` no longer has a threshold on the approximation to closest integer based on difference, allowing `floor` to give more accurate results for smaller `evalf` precisions also ([#20863](https://github.com/sympy/sympy/pull/20863) by [@0sidharth](https://github.com/0sidharth))
