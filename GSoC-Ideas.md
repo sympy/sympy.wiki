@@ -108,6 +108,7 @@ projects below that you would be willing to mentor.
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
 * Amit Kumar - dtu.amit@gmail.com (for SymPy Live & Gamma and `sympy.solvers`)
+* Jason Moore - moorepants@gmail.com (physics.vector/mechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
 
 # Table of Contents
 
