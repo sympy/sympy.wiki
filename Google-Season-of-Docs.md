@@ -15,9 +15,10 @@ organized poorly. This lack of organization, along with the sheer amount of
 documentation, can make it difficult for users to find the information they
 are looking for. We are looking for a technical writer who can develop and
 implement a new organization scheme for SymPy's documentation. We would
-suggest using the Divio documentation system
-(https://documentation.divio.com/) as a starting point for the organization,
-although we are open to other organization ideas if you wish to suggest one.
+suggest using the [Divio documentation
+system](https://documentation.divio.com/) as a starting point for the
+organization, although we are open to other organization ideas if you wish to
+suggest one.
 
 Our [Google Season of Docs 2021 Organization
 Application](GSoD-2021-Organization-Application.md) contains more details on
