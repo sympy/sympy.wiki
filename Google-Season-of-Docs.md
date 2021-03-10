@@ -1,0 +1,1 @@
+Information about SymPy's participation in Google Season of Docs (GSoD).
