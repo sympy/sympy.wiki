@@ -101,7 +101,6 @@ projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
-* Gagandeep Singh - gdp.1807@gmail.com (for `sympy.stats`)
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Kalevi Suominen - jksuom@gmail.com
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
@@ -726,7 +725,7 @@ Medium - Hard
 
 Probability theory, Ability to write new algorithms (may be needed to test current implementations). Knowledge of designing good software help, however you will learn most of this part while working on the project, so do not worry much. 
 
-**Potential mentor** - Gagandeep Singh(@czgdp1807)
+**Potential mentor** - Unofficial - Gagandeep Singh(@czgdp1807) 
 
 ## Cylindrical algebraic decomposition
 
