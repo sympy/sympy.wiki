@@ -107,9 +107,9 @@ TOTAL: 5000.00
 SymPy has participated in Google Season of Docs in 2019 and 2020. For a total
 of three projects. The reports for these projects can be found at
 
-[[GSoD 2019 Report Lauren Glattly: SymPy Documentation Style Guide]]
-[[GSoD 2020 Report Soumi Bardhan: Consistency across docstrings SymPy Documentation]]
-[[GSoD 2020 Report Rohit Goswami: SymEngine]]
+- [[GSoD 2019 Report Lauren Glattly: SymPy Documentation Style Guide]]
+- [[GSoD 2020 Report Soumi Bardhan: Consistency across docstrings - SymPy Documentation]]
+- [[GSoD 2020 Report Rohit Goswami: SymEngine]]
 
 Additionally, the mentor Aaron Meurer has worked with technical writers in a
 professional setting as part of his work as a software engineer.
