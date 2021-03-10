@@ -92,13 +92,11 @@ usability compared to the pre-project survey.
 
 ## Project budget
 
-General guidelines
-
 | Budget item | Amount | Running Total | Notes/justifications |
 |-------------|--------|---------------|----------------------|
-| Technical writer develop and implement new documentation organization for SymPy documentation. | 5000.00 | 5000.00 | |
+| Technical writer develop and implement new documentation organization for SymPy documentation. | 10000.00 | 10000.00 | |
 
-TOTAL: 5000.00
+TOTAL: 10000.00
 
 ## Additional information
 
