@@ -151,6 +151,8 @@ in addition to the automatic listing below.**
 
   -  Changed behaviour of __eq__() of class DenseMatrix ([#20175](https://github.com/sympy/sympy/pull/20175) by [@sidhu1012](https://github.com/sidhu1012))
 
+  - `det` has a new option `'gauss-ge'` which is much faster in many cases ([#21052](https://github.com/sympy/sympy/pull/21052) by [@hyadav2k](https://github.com/hyadav2k))
+
 * ntheory
   * Added documentation of ecm and qs functions ([#20820](https://github.com/sympy/sympy/pull/20820) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
 
