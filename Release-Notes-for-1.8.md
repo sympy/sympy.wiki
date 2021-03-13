@@ -97,6 +97,8 @@ in addition to the automatic listing below.**
   * Fixed a few broken cases of expr.is_integer ([#20322](https://github.com/sympy/sympy/pull/20322) by [@coproc](https://github.com/coproc))
 
 * functions
+  * riemaan xi function ([#20901](https://github.com/sympy/sympy/pull/20901) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
+
   * Added `nseries` expansion for besselj and bessely ([#20886](https://github.com/sympy/sympy/pull/20886) by [@0sidharth](https://github.com/0sidharth))
 
   *  Fixed leading term calculation of `sin` functions to handle angles outside `(-pi, pi)` ([#21042](https://github.com/sympy/sympy/pull/21042) by [@0sidharth](https://github.com/0sidharth))
