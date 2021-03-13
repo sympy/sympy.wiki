@@ -163,6 +163,10 @@ in addition to the automatic listing below.**
   * Added motzkin numbers ([#20670](https://github.com/sympy/sympy/pull/20670) by [@abh2k](https://github.com/abh2k) and [@mayankray2020](https://github.com/mayankray2020))
 
 * parsing
+  - Fix `parse_expr` parsing of expressions with methods when using the `implicit_multiplications` transformation. ([#21021](https://github.com/sympy/sympy/pull/21021) by [@asmeurer](https://github.com/asmeurer))
+
+  - Include the transformed code in the error message when the evaluation in `parse_expr` fails. ([#21021](https://github.com/sympy/sympy/pull/21021) by [@asmeurer](https://github.com/asmeurer))
+
   * Extended the LaTeX parser with support for complex conjugates (via `\overline{...}`). ([#20900](https://github.com/sympy/sympy/pull/20900) by [@costika1234](https://github.com/costika1234))
 
   * Latex parser does not evaluate `sqrt` expressions anymore. ([#20497](https://github.com/sympy/sympy/pull/20497) by [@kristianmitk](https://github.com/kristianmitk) and [@taskbase](https://github.com/taskbase))
