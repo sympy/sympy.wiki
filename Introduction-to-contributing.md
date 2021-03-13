@@ -27,12 +27,12 @@ Review the Code of Conduct
 
 Participants in the SymPy community are expected to abide by our [Code of Conduct](https://github.com/sympy/sympy/blob/master/CODE_OF_CONDUCT.md). Please review this before getting started.
 
-Join our mailing list and introduce yourself
-============================================
+Join our mailing list
+=====================
 
 The [SymPy email mailing list](https://groups.google.com/forum/#!forum/sympy) is one place where discussions about SymPy happen. You can ask questions about how to use SymPy, discuss feature requests, discuss software bugs, or share how you are using SymPy. Request to join the list on the Google Groups page. Please read http://shakthimaan.com/downloads/book/chapter1.pdf before posting to get familiar with mailing list etiquette.
 
-To introduce yourself please send us an informative first email so that we can get to know you. Here are some example pieces of information that would be useful for you to include in your introductory email:
+If posting for the first time then it is good to send an informative first email so that we can get to know you. Here are some example pieces of information that would be useful for you to include in an introductory email:
 
 - level of familiarity with python (years of programming, previous projects)
 - mathematical education level (high school / ... / PhD?)
