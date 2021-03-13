@@ -1,7 +1,7 @@
 These are the steps to follow for applying to GSoC with SymPy:
 
-1. Join the [SymPy mailing list](https://groups.google.com/group/sympy) and
-   introduce yourself. Not only do we get to know you, but you can use the
+1. Join the [SymPy mailing list](https://groups.google.com/group/sympy).
+   Not only do we get to know you, but you can use the
    mailing list to get feedback on project ideas and get help as you start
    working with the code base. Keep in mind that the more specific and clear
    your questions are on the mailing list the more likely you are to get a
@@ -9,8 +9,10 @@ These are the steps to follow for applying to GSoC with SymPy:
    [FAQ](https://wiki.python.org/moin/SummerOfCode/FrequentlyAskedQuestions)
    from the PSF and [Shakthi Kannan's book "i want 2 do project. tell me wat 2
    do"](http://shakthimaan.com/downloads/book/chapter1.pdf) before posting
-   questions to the mailing list or Gitter. To introduce yourself please send
-   us an informative first email so that we can get to know you. Here are some
+   questions to the mailing list or Gitter.
+
+2. When posting for the first time to the mailing list please
+   use an informative first email so that we can get to know you. Here are some
    example pieces of information that would be useful for you to include in
    your introductory email:
    - level of familiarity with python (years of programming, previous projects)
@@ -27,6 +29,7 @@ These are the steps to follow for applying to GSoC with SymPy:
    measure. After you are moderated your posts will appear immediately. If you
    do not see your post after 24 hours of submitting it ask someone to
    moderate your post on the Gitter channel.
+
 2. Go through our [[Introduction to Contributing]] page to see how to get started developing SymPy.
 3. Review our [[ideas page|GSoC Ideas]] to see if you find a project that is interesting to you.
 4. You will need to create an account on GitHub and submit at least one patch to SymPy along with your application. See the [instructions](GSoC-Application-Template#patch-requirement) on the application template.
