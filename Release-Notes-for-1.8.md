@@ -174,6 +174,9 @@ in addition to the automatic listing below.**
 * physics.continuum_mechanics
   * make beam module compute correctly internal forces ([#20431](https://github.com/sympy/sympy/pull/20431) by [@nopria](https://github.com/nopria))
 
+* physics.optics
+  * Fixed bugs related to basic operations on `TWave` ([#20967](https://github.com/sympy/sympy/pull/20967) by [@0sidharth](https://github.com/0sidharth))
+
 * physics.quantum
   * WignerD now evaluates to KroneckerDelta in some cases. ([#20844](https://github.com/sympy/sympy/pull/20844) by [@VBhat97](https://github.com/VBhat97))
 
