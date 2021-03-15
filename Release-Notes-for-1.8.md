@@ -72,6 +72,8 @@ in addition to the automatic listing below.**
   * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
+  * Fixed a bug in `Pow._eval_nseries` that added `Order` terms to exact expansions ([#21078](https://github.com/sympy/sympy/pull/21078) by [@0sidharth](https://github.com/0sidharth))
+
   * Fixed a bug in `Expr.round` that could lead to infinite recursion in `integrate`. ([#21053](https://github.com/sympy/sympy/pull/21053) by [@Nisarg-Chaudhari](https://github.com/Nisarg-Chaudhari))
 
   * Removed deprecated `ClassRegistry` ([#20896](https://github.com/sympy/sympy/pull/20896) by [@0sidharth](https://github.com/0sidharth))
