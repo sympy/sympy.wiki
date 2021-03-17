@@ -7,7 +7,7 @@ Below is a roadmap for developing a robust and general first order ODE solver fo
 Some ODE solver methods are more fundamental than others, in the sense that they can be considered specializations of a more general method. 
 Some ODEs do not need any solving, as they can be integrated immediately, like separable ODEs of the form $\frac{dy}{dx}=\frac{f(x)}{g(y)}$. However, it can be difficult sometimes to see if an ODE is separable, for instance the ODE 
 
-<img src="https://render.githubusercontent.com/render/math?math={$$ \frac{dy}{dx} = e^{x^2+y^2}\cdot \cos(x+y) + \cos(x-y) $$}">
+<img src="https://render.githubusercontent.com/render/math?math={ \frac{dy}{dx} = e^{x^2+y^2}\cdot \cos(x+y) + \cos(x-y) }">
 
 is separable. One could try to manipulate the expression until it has the form $f(x) \cdot g(y)$ but structured methods of finding out when an ODE is separable or not exist, see e.g. the paper of J.A. Cid [A simple method to find out if an ordinary differential equation is separable](http://angelcid.webs.uvigo.es/Archivos/Papers/IJMEST.pdf)
 
