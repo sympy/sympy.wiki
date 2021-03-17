@@ -45,6 +45,10 @@ Also, second order Linear ODEs with Liouvillian solutions can be solved by solvi
 # Nonliouvillian solutions
 A number of 1-ODEs have Nonliouvillian solutions, and their solution can be written in terms of e.g. Bessel functions or hypergeometric functions. We have seen previously that a symmetry method is basically the search for a transformation that makes the ODE exact. Sometimes it is easier to search for a transformation into another equation that has a known solution. We could for instance transform the 1-ODE into a linear second order ODE and see if it is actually a Bessel ODE in disguise. For this we would then need a solver for second order ODEs that can deal with Nonliouvillian solutions, like [Chan, Cheb-Terrab, Non-Liouvillian solution for second order linear ODEs](https://dl.acm.org/doi/10.1145/1005285.1005299).
 
+# higher degree ODEs
+A naive strategy for solving first order ODEs of higher degree of the form f(y',y,x) is to solve the ODE for the independent variable y' and then solve each of the ODEs individually. However, there are many cases where this strategy either leads to unattractive solutions or to no solution at all when the solver fails to find explicit solutions in terms of y'.   
+
+
 # How to continue
 
 Here are some first steps:
