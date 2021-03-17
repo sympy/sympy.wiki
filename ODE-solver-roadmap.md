@@ -5,7 +5,7 @@ Below is a roadmap for developing a robust and general first order ODE solver fo
 # Fundamental solvers for first order ODEs (1-ODEs)
 
 Some ODE solver methods are more fundamental than others, in the sense that they can be considered specializations of a more general method. 
-Some ODEs do not need any solving, as they can be integrated immediately, like separable ODEs of the form $\frac{dy}{dx}=\frac{f(x)}{g(y)}$. However, it can be difficult sometimes to see if an ODE is separable, for instance the ODE 
+Some ODEs do not need any solving, as they can be integrated immediately, like separable ODEs of the form <img src="https://render.githubusercontent.com/render/math?math={\frac{dy}{dx}=\frac{f(x)}{g(y)}}">. However, it can be difficult sometimes to see if an ODE is separable, for instance the ODE 
 
 <img src="https://render.githubusercontent.com/render/math?math={ \frac{dy}{dx} = e^{x^2+y^2}\cdot \cos(x+y) + \cos(x-y) }">
 
