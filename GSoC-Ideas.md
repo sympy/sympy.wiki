@@ -112,6 +112,7 @@ projects below that you would be willing to mentor.
 * Naman Gera - namangera15@gmail.com
 (for `sympy.physics`)
 * Ishan Joshi - ishanaj98@gmail.com
+* Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
 
 # Table of Contents
 
