@@ -11,7 +11,9 @@ Some ODEs do not need any solving, as they can be integrated immediately, like s
 
 is separable. One could try to manipulate the expression on the right-hand side until it has the form <img src="https://render.githubusercontent.com/render/math?math={f(x) \cdot g(y)}"> but structured methods of finding out when an ODE (or a function F(x,y)) is separable or not exist, see e.g. the paper of J.A. Cid [A simple method to find out if an ordinary differential equation is separable](http://angelcid.webs.uvigo.es/Archivos/Papers/IJMEST.pdf)
 
-As for the separable ODE, also exact 1-ODEs and linear 1-ODEs can be solved almost directly by integration. Many well-known 1-ODEs have their own special solution methods, and a natural way to extend capabilities of the ODE solver is by simply adding more and more specialized solution methods for specific ODEs. But woudldn't it be better if there was one general method that can solve all first order ODEs, or at least very large classes of ODEs, so we do not need all these dedicated solvers? So which solution methods exist that can solve the largest class of 1-ODEs? 
+As for the separable ODE, also exact 1-ODEs and linear 1-ODEs can be solved almost directly by integration. Because in the end, the solution of the ODE is obtained by integration, the performance of an ODE solver depends on the performance of the integration routines. 
+
+Many well-known 1-ODEs have their own special solution methods, and a natural way to extend capabilities of the ODE solver is by simply adding more and more specialized solution methods for specific ODEs. But woudldn't it be better if there was one general method that can solve all first order ODEs, or at least very large classes of ODEs, so we do not need all these dedicated solvers? So which solution methods exist that can solve the largest class of 1-ODEs? 
 
 # Symmetry methods
 
