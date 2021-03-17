@@ -111,6 +111,7 @@ projects below that you would be willing to mentor.
 * Yathartha Joshi - yathartha32@gmail.com
 * Naman Gera - namangera15@gmail.com
 (for `sympy.physics`)
+* Ishan Joshi - ishanaj98@gmail.com
 
 # Table of Contents
 
