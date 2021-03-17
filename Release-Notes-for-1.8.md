@@ -189,6 +189,18 @@ in addition to the automatic listing below.**
   * WignerD now evaluates to KroneckerDelta in some cases. ([#20844](https://github.com/sympy/sympy/pull/20844) by [@VBhat97](https://github.com/VBhat97))
 
 * physics.units
+  * Fix bug when input argument to a function is an integer ([#21089](https://github.com/sympy/sympy/pull/21089) by [@mgreminger](https://github.com/mgreminger))
+
+  * Change default behavior for functions (all function arguments must be dimensionless by default) ([#21089](https://github.com/sympy/sympy/pull/21089) by [@mgreminger](https://github.com/mgreminger))
+
+  * sin, cos, tan, cot, sec, and csc functions may have a dimensionless or angle input argument ([#21089](https://github.com/sympy/sympy/pull/21089) by [@mgreminger](https://github.com/mgreminger))
+
+  * Exponents must now be dimensionless ([#21089](https://github.com/sympy/sympy/pull/21089) by [@mgreminger](https://github.com/mgreminger))
+
+  * Constants such as pi and E are now treated as dimensionless (raised exception previously) ([#21089](https://github.com/sympy/sympy/pull/21089) by [@mgreminger](https://github.com/mgreminger))
+
+  * Numbers with an imaginary component are now treated as dimensionless (raised exception previously) ([#21089](https://github.com/sympy/sympy/pull/21089) by [@mgreminger](https://github.com/mgreminger))
+
   * Fixed a bug with derived units and dimensions in check_dimensions. ([#20301](https://github.com/sympy/sympy/pull/20301) by [@schymans](https://github.com/schymans))
 
   * Fix bug in convert_to returning wrong units in some cases where the linear equation system between canonical units is unsolvable. ([#20442](https://github.com/sympy/sympy/pull/20442) by [@Upabjojr](https://github.com/Upabjojr))
