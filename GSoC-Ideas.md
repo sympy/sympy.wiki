@@ -1660,6 +1660,8 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
   * integration of functions on domains of maximum extent, etc.
   * Interesting idea: "SYMBOLIC COMPUTATION OF INTEGRALS BY RECURRENCE" by
     MICHAEL P. BARNETT
+  * A Simple Method for Computing Some Pseudo-Elliptic Integrals in Terms of Elementary Functions, 
+    https://arxiv.org/pdf/2004.04910.pdf
 * definite integration & integration on complex plane using residues.  Note
   that we already have a strong algorithm that uses Meijer G-Functions
   implemented.  So we need to first determine if such an algorithm would be
