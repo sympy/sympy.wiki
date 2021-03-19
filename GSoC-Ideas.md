@@ -1662,6 +1662,7 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
     MICHAEL P. BARNETT
   * A Simple Method for Computing Some Pseudo-Elliptic Integrals in Terms of Elementary Functions, 
     https://arxiv.org/pdf/2004.04910.pdf
+
 * definite integration & integration on complex plane using residues.  Note
   that we already have a strong algorithm that uses Meijer G-Functions
   implemented.  So we need to first determine if such an algorithm would be
@@ -1670,6 +1671,12 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
   cannot be computed by the current engine.  Other possibilities:  the ability
   to closed path integrals in the complex plane, which is not possible with
   the Meijer G algorithm.
+  * https://www.researchgate.net/publication/312366307_Contour_Integration_or_what_is_still_missing_in_Mathematica_Part_1_Residues_and_Contour_Integration
+  * https://www.researchgate.net/publication/312343785_Contour_Integration_or_what_is_still_missing_in_Mathematica_Part_2_Construction_of_sophisticated_Contour_Paths_Location_of_Poles_insideoutside_Closed_Contours_Special_Functions_Representations_by_Cont
+  * https://www.researchgate.net/publication/319554309_Contour_Integration_or_what_is_still_missing_in_Mathematica_Part_3_Contour_Integrals_of_Functions_with_Branch_Cuts
+  * http://www.cs.kent.edu/~pwang/Paul-phd-dissertation.pdf
+  * 
+
 * Groebner bases and their applications in geometry, simplification and
   integration
   * improve Buchberger's algorithm and implement Faugere F4 (compare their
