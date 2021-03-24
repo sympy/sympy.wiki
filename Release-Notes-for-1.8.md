@@ -132,7 +132,7 @@ in addition to the automatic listing below.**
 * logic
   * `simplify_logic` faster in most cases, especially for larger expressions. ([#20245](https://github.com/sympy/sympy/pull/20245) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
 
-  - `Boolean` objects now follow the `refine` behavior of `Relational`. If the truth value can be determined, they are reduced to boolean value. ([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
+  - `refine()` on `Boolean` objects reduces them to `true` or `false` if the truth value can be determined.([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
   * The eye and zero functions have been made much faster for large matrices. ([#21006](https://github.com/sympy/sympy/pull/21006) by [@hyadav2k](https://github.com/hyadav2k))
