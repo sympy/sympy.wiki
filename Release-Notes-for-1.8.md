@@ -35,7 +35,7 @@ in addition to the automatic listing below.**
 
 
 * assumptions
-  * refine arg(x) when x is real and nonzero ([#21055](https://github.com/sympy/sympy/pull/21055) by [@invalid-email-address](https://github.com/invalid-email-address) and [@zanzibar7](https://github.com/zanzibar7))
+  * refine arg(x) when x is real and nonzero ([#21055](https://github.com/sympy/sympy/pull/21055) by [@zanzibar7](https://github.com/zanzibar7))
 
   - `assumptions/relation` module is introduced. This module implements binary relation as predicate. ([#20965](https://github.com/sympy/sympy/pull/20965) by [@JSS95](https://github.com/JSS95))
 
