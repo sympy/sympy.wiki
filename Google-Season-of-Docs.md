@@ -21,7 +21,7 @@ organization, although we are open to other organization ideas if you wish to
 suggest one.
 
 Our [Google Season of Docs 2021 Organization
-Application](GSoD-2021-Organization-Application.md) contains more details on
+Application](GSoD-2021-Organization-Application) contains more details on
 the project.
 
 Interested technical writers should reach out to us on our [mailing
