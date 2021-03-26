@@ -33,8 +33,6 @@ tutorials, API documentation, and user guides are sometimes intermixed.
 
 ### Your project’s scope
 
-Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project.
-
 The project will consist of developing and implementing a new organization for
 the SymPy documentation, as well as developing any guides or processes
 necessary to ensure the documentation stays organized in the future. We would
