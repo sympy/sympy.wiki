@@ -71,6 +71,8 @@ in addition to the automatic listing below.**
   * Added a section to the permutation docs about containment in permutation groups. ([#20480](https://github.com/sympy/sympy/pull/20480) by [@wsdookadr](https://github.com/wsdookadr))
 
 * concrete
+  - Improved infinite summation capability by adding residue formula. ([#21178](https://github.com/sympy/sympy/pull/21178) by [@sylee957](https://github.com/sylee957))
+
   * A bug leading to incorrect evaluation of a summation of an exponential function was fixed. ([#20531](https://github.com/sympy/sympy/pull/20531) by [@BhaskarJoshi-01](https://github.com/BhaskarJoshi-01) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
