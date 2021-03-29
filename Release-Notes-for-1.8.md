@@ -251,6 +251,8 @@ in addition to the automatic listing below.**
   * Use assumption system instead of structural equality check in `__bool__` method of `Expression` domain element (fixing cases where `Poly(...).is_zero` would incorrectly return `False`) ([#20428](https://github.com/sympy/sympy/pull/20428) by [@ehren](https://github.com/ehren))
 
 * printing
+  * Replaced the Theano printer with an Aesara printer ([#21087](https://github.com/sympy/sympy/pull/21087) by [@brandonwillard](https://github.com/brandonwillard))
+
   - Symbols with Unicode character names and no underscores, like `ω0` now properly pretty print subscripts. ([#20916](https://github.com/sympy/sympy/pull/20916) by [@costika1234](https://github.com/costika1234))
 
   - Fix the printing of the vertical bar in `ImageSet`, `ConditionSet`, and `ComplexRegion` so that it is the full height in the pretty and LaTeX printers. ([#20868](https://github.com/sympy/sympy/pull/20868) by [@asmeurer](https://github.com/asmeurer))
