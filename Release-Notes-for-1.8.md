@@ -35,6 +35,8 @@ in addition to the automatic listing below.**
 
 
 * assumptions
+  * `Q.is_true` wrapping over `AppliedPredicate` now just return the argument. ([#21152](https://github.com/sympy/sympy/pull/21152) by [@JSS95](https://github.com/JSS95))
+
   * refine arg(x) when x is real and nonzero ([#21055](https://github.com/sympy/sympy/pull/21055) by [@zanzibar7](https://github.com/zanzibar7))
 
   - `assumptions/relation` module is introduced. This module implements binary relation as predicate. ([#20965](https://github.com/sympy/sympy/pull/20965) by [@JSS95](https://github.com/JSS95))
