@@ -113,7 +113,7 @@ projects below that you would be willing to mentor.
 (for `sympy.physics`)
 * Ishan Joshi - ishanaj98@gmail.com
 * Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
-* Faisal Riyaz - faisalriyaz011@gmailcom
+* Faisal Riyaz - faisalriyaz011@gmail.com
 
 # Table of Contents
 
