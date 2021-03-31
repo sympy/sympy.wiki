@@ -347,6 +347,8 @@ in addition to the automatic listing below.**
   -  Adding an array with any other type now consistently gives NotImplemented. ([#20223](https://github.com/sympy/sympy/pull/20223) by [@sidhu1012](https://github.com/sidhu1012))
 
 * utilities
+  * Added official support for using CuPy to GPU accelerate lambdify functions. ([#21155](https://github.com/sympy/sympy/pull/21155) by [@thomasaarholt](https://github.com/thomasaarholt))
+
   * Added Replacer class to simplify the creation of replacement expressions with MatchPy. ([#20794](https://github.com/sympy/sympy/pull/20794) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Added tests for optional parameter in MatchPy patterns. ([#20751](https://github.com/sympy/sympy/pull/20751) by [@Upabjojr](https://github.com/Upabjojr))
