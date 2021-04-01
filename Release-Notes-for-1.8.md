@@ -126,6 +126,8 @@ in addition to the automatic listing below.**
   - Fixed assumption `is_algebraic` for exponentials with rational multiples of `I*pi` to be `True`. ([#20618](https://github.com/sympy/sympy/pull/20618) by [@sylee957](https://github.com/sylee957))
 
 * geometry
+  * Fix `AssertError` for vertical tangent ([#21221](https://github.com/sympy/sympy/pull/21221) by [@hirenchalodiya1](https://github.com/hirenchalodiya1))
+
   - Geometric entities with symbolic coordinates will not be printed in SVG. ([#20601](https://github.com/sympy/sympy/pull/20601) by [@sylee957](https://github.com/sylee957))
 
 * integrals
