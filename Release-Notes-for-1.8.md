@@ -139,6 +139,8 @@ in addition to the automatic listing below.**
   - `refine()` on `Boolean` objects reduces them to `true` or `false` if the truth value can be determined.([#20763](https://github.com/sympy/sympy/pull/20763) by [@JSS95](https://github.com/JSS95))
 
 * matrices
+  * Fixed a bug that led to the wrong derivative result in matrix expressions. ([#21208](https://github.com/sympy/sympy/pull/21208) by [@akshanshbhatt](https://github.com/akshanshbhatt))
+
   * The eye and zero functions have been made much faster for large matrices. ([#21006](https://github.com/sympy/sympy/pull/21006) by [@hyadav2k](https://github.com/hyadav2k))
 
   * Added two new functions upper_triangular and lower_triangular, that return upper and lower triangular parts of a matrix. ([#20911](https://github.com/sympy/sympy/pull/20911) by [@ks147](https://github.com/ks147))
