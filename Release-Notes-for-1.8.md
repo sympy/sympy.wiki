@@ -253,6 +253,8 @@ in addition to the automatic listing below.**
   * Use assumption system instead of structural equality check in `__bool__` method of `Expression` domain element (fixing cases where `Poly(...).is_zero` would incorrectly return `False`) ([#20428](https://github.com/sympy/sympy/pull/20428) by [@ehren](https://github.com/ehren))
 
 * printing
+  * Fixed a bug which led to latex printing error in singularity function expressions. ([#21171](https://github.com/sympy/sympy/pull/21171) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@moorepants](https://github.com/moorepants))
+
   * Replaced the Theano printer with an Aesara printer ([#21087](https://github.com/sympy/sympy/pull/21087) by [@brandonwillard](https://github.com/brandonwillard))
 
   - Symbols with Unicode character names and no underscores, like `ω0` now properly pretty print subscripts. ([#20916](https://github.com/sympy/sympy/pull/20916) by [@costika1234](https://github.com/costika1234))
