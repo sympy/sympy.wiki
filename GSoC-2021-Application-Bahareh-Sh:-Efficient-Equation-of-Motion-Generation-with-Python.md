@@ -1,8 +1,8 @@
 Bahareh Sh...
 
-Freie Univeristy, Physics Master Student
+Freie Univeristy, Physics master Student
 
-Physics Master student, Physics B.Sc., Software Testing as job 2.5 years, Programmed with python, java, haskell.(and html, css, js)
+Physics master student, Physics B.Sc., Software Testing as job 2.5 years, Programmed with Python, Java, Haskell.(and Html, Css, js)
 
 Email: ....@yahoo.com 
 
