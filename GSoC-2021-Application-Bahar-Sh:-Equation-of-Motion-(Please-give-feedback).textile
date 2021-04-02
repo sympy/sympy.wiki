@@ -6,13 +6,13 @@ April 2021
 
 About Me
 
-* Bahareh Shidrang
+* Bahar Sh
 * Student of Physics M.Sc at Freie university of Berlin 
 * Job experience in Software Testing for 2.5 years, worked with Python, Git, pytest, selenium, Java, manual testing, unit-test, api-testing. 
 * Job experience in Quality control job in laboratory of automotive safety glass factory for 1.5 year.
 * Physics B.Sc. 
 * Contact:
-# bshidrang@yahoo.com
+# ....@yahoo.com
 # GitHub and GitLab username: bsh90
 
 
