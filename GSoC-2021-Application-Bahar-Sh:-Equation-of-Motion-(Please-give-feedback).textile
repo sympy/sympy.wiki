@@ -1,7 +1,7 @@
 Written in Latex
 
 SymPy: Classical Mechanics: Efficient Equation of Motion Generation with Python
-Bahareh Shidrang
+Bahar Sh
 April 2021
 
 About Me
