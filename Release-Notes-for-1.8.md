@@ -234,6 +234,8 @@ in addition to the automatic listing below.**
   * Added handling for `OverflowError` (when plotting functions like `exp(1/x)`). ([#20939](https://github.com/sympy/sympy/pull/20939) by [@techiepriyansh](https://github.com/techiepriyansh))
 
 * polys
+  * Added internal representation as both dense and sparse matrix ([#21146](https://github.com/sympy/sympy/pull/21146) by [@ks147](https://github.com/ks147) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added docstrings for Domain Matrix class ([#20992](https://github.com/sympy/sympy/pull/20992) by [@ks147](https://github.com/ks147))
 
   * Add zeros method to DomainMatrix ([#21015](https://github.com/sympy/sympy/pull/21015) by [@ks147](https://github.com/ks147))
