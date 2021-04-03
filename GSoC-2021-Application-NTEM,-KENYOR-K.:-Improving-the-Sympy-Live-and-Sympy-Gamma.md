@@ -2,25 +2,25 @@ Improving the Sympy Live and Sympy Gamma
 
 to View the entire document: https://docs.google.com/document/d/1gf_YqM-vpz_troXhbxANky0iAFJ2JU4LdqRwOy16bho/edit?usp=sharing
 
-Content
-Title: Improving the live sympy online editor and sympygamma.com
-About Me
-Personal Background
-Programming Background
-Proposal
-Sympy Live
-Side Examples
-Interactive Code
-Help and Introductive Examples
-Themes (dark theme, light theme, user specified theme)
-Automatic Suggestion
-Gamma Sympy
-Mathematical Input Board
-Time and Milestone
-After Google Summer of Code
-Further Suggestions
-Conclusion
-Reference
+Content-
+* Title: Improving the live sympy online editor and sympygamma.com
+* About Me
+* Personal Background
+* Programming Background
+* Proposal
+* Sympy Live
+_* Side Examples_
+_* Interactive Code_
+_* Help and Introductive Examples_
+_* Themes (dark theme, light theme, user specified theme)_
+_* Automatic Suggestion_
+* Gamma Sympy
+_* Mathematical Input Board_
+* Time and Milestone
+* After Google Summer of Code
+* Further Suggestions
+* Conclusion
+* Reference
 
 
 
