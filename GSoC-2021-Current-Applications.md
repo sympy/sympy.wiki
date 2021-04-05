@@ -9,3 +9,5 @@ GSoC 2021 Application Sudeep Sidhu: [Implement JointsMethod](https://docs.google
 GSoC 2021 Application Sidharth Mundhra: [Improving Series Expansions](https://docs.google.com/document/d/12ZVImXHYmAtgKReBKNS5Ihkich9lwvPXv5nxr4Fe-FA/edit?usp=sharing)
 
 GSoC 2021 Application Anh Nguyen Phung: [Improving Series Expansions](https://docs.google.com/document/d/10QvAApRp-dwRumhDFAX5tHpP_ZPnUAObEOu5OM8uS18/edit?usp=sharing)
+
+GSoC 2021 Application Naveen Sai: [Rational Solutions of Riccati ODEs](https://drive.google.com/file/d/14GyTe_bJJQMxlOqr_3ITSspGDxZNm8ip/view)
