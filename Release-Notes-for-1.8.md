@@ -35,6 +35,8 @@ in addition to the automatic listing below.**
 
 
 * assumptions
+  * Relational objects do not need to be wrapped by `Q.is_true` to be asked or refined anymore ([#21198](https://github.com/sympy/sympy/pull/21198) by [@JSS95](https://github.com/JSS95))
+
   * `Q.is_true` wrapping over `AppliedPredicate` now just return the argument. ([#21152](https://github.com/sympy/sympy/pull/21152) by [@JSS95](https://github.com/JSS95))
 
   * refine arg(x) when x is real and nonzero ([#21055](https://github.com/sympy/sympy/pull/21055) by [@zanzibar7](https://github.com/zanzibar7))
