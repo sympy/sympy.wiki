@@ -35,6 +35,10 @@ in addition to the automatic listing below.**
 
 
 * assumptions
+  - `Q.infinite` now correctly evaluates to `True` for `oo`, `-oo`, and `zoo`. ([#21242](https://github.com/sympy/sympy/pull/21242) by [@JSS95](https://github.com/JSS95))
+
+  - Assumption predicates now correctly evaluates to `None` for `S.NaN`. ([#21242](https://github.com/sympy/sympy/pull/21242) by [@JSS95](https://github.com/JSS95))
+
   * Relational objects do not need to be wrapped by `Q.is_true` to be asked or refined anymore ([#21198](https://github.com/sympy/sympy/pull/21198) by [@JSS95](https://github.com/JSS95))
 
   * `Q.is_true` wrapping over `AppliedPredicate` now just return the argument. ([#21152](https://github.com/sympy/sympy/pull/21152) by [@JSS95](https://github.com/JSS95))
