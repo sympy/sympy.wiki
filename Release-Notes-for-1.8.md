@@ -137,6 +137,8 @@ in addition to the automatic listing below.**
   - Geometric entities with symbolic coordinates will not be printed in SVG. ([#20601](https://github.com/sympy/sympy/pull/20601) by [@sylee957](https://github.com/sylee957))
 
 * integrals
+  * Fixed a bug that led to `RecursionError` in integrals involving hyperbolic functions. ([#21250](https://github.com/sympy/sympy/pull/21250) by [@akshanshbhatt](https://github.com/akshanshbhatt))
+
   * The heurisch integration method was made faster by improvements in the sparse linear systems solver. ([#20989](https://github.com/sympy/sympy/pull/20989) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A bug leading to incorrect results when integrating Piecewise expressions where a condition simplifies to True was fixed. ([#20518](https://github.com/sympy/sympy/pull/20518) by [@kc611](https://github.com/kc611))
@@ -312,6 +314,8 @@ in addition to the automatic listing below.**
   - TRmorrie now takes powers of cos terms into account ([#20476](https://github.com/sympy/sympy/pull/20476) by [@kc611](https://github.com/kc611))
 
 * solvers
+  * Fixed a bug in `solve` that expanded hyperbolic function constants to equivalent `exp` form. ([#21250](https://github.com/sympy/sympy/pull/21250) by [@akshanshbhatt](https://github.com/akshanshbhatt))
+
   * Handle x**r=0 case in invert_complex ([#21071](https://github.com/sympy/sympy/pull/21071) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Fixed a bug in solveset, which led to infinite recursion for solving some expressions involving radicals. ([#21032](https://github.com/sympy/sympy/pull/21032) by [@almighty123789](https://github.com/almighty123789))
