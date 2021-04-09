@@ -32,3 +32,5 @@ in addition to the automatic listing below.**
 
 * core
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
+
+## Authors
