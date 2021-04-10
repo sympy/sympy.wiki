@@ -1,14 +1,14 @@
 These are the release notes for SymPy 1.8. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.8 has not been released yet.
+SymPy 1.8 was released on 9th April 2021.
 
 This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9, and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
 
-Note in particular that SymPy 1.5.1 was the last release to support Python 2.7. SymPy 1.7 will not work on Python 2.7. Python 2.7 users should install SymPy 1.5.1 and will not be able to install any further SymPy updates without updating to Python 3.
+Note in particular that SymPy 1.5.1 was the last release to support Python 2.7. SymPy 1.8 will not work on Python 2.7. Python 2.7 users should install SymPy 1.5.1 and will not be able to install any further SymPy updates without updating to Python 3.
 
 Install SymPy with
 
