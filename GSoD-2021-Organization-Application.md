@@ -36,8 +36,8 @@ tutorials, API documentation, and user guides are sometimes intermixed.
 The project will consist of developing and implementing a new organization for
 the SymPy documentation, as well as developing any guides or processes
 necessary to ensure the documentation stays organized in the future. We would
-suggest using the Divio documentation system
-(https://documentation.divio.com/) as a starting point for the organization,
+suggest using the Diátaxis documentation system
+(https://diataxis.fr/) as a starting point for the organization,
 although we are open to other organization ideas if a technical writer wishes
 to propose one.
 
