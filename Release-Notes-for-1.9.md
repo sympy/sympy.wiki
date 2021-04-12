@@ -30,7 +30,32 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* calculus
+  * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
 * core
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
+
+* polys
+  * `roots_quintic` better detects non-rational coefficients ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * `roots_cubic` results are simpler for cubics that can be written (or rewritten) as `x**3 + y = 0` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * corner-case bugs fixed in `to_rational_coeffs` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+* solvers
+  * `unrad` better detects radicals to be removed even when they are hidden as bases of rational powers ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * `unrad` no longer makes the highest order term positive when making sign canonical ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * `_has_rational_power` (a private function) is no longer used and is removed ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * `_solve_as_rational` now fully expands the expression to be solved ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * the signature of `_solve_radical` was changed to accept the unrad form of f ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * `_solveset` will now use `unrad` to see if an equation needs to use `_solve_radical` before doing so ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
+
+  * `solveset` now uses `factor` as a last-resort ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 ## Authors
