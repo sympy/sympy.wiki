@@ -48,13 +48,13 @@ Today, I use a Linux PC with an Elementary OS. I use different kinds of code edi
 3) Advanced Setting Page: You can change items in your settings page to debug a new programming language and you can even set auto save based on seconds as while as change the theme.
 
 
-Proposal
+### **Proposal**
 Aim: The Aim of this proposal is to improve the functionality as well as the design of the Live sympy Editor. This proposal also looks for better input methods for the Gamma Sympy.
 Motivation: My love for VS-Code is a great inspiration for choosing this idea. I feel that The Live Sympy Editor can be improved to a level where all sympy programmers enjoy and prefer using it over other code editors.
 The Programming Languages used in this proposal include: HTML5, CSS3, PHP, JavaScript, JQuery, Ajax and Python.
 
 
-Sympy Live:
+**Sympy Live:**
 Themes (dark theme, light theme, user specified theme)
 People love different colors and people interpret colors differently. Some parts of the world believe that red is a divine color while others believe that red means danger. Most programmers like a dark development interface like sublime text. Others like a bright, shining environment like notepad++. Let’s make them select between themes in Sympy Live. Just a button to switch the Editor Theme and Colors. 
 However on the sympy Editor Setting’s page, there would be more details about setting a user specified theme by choosing two colors. This would make our users much more comfortable and they can have fun.
@@ -78,7 +78,7 @@ Automatic Suggestion and Completion
 Many people program in different languages (e.g. C++, C, FORTRAN, PHP, Python and lots more) and the syntax are all different. The most complicated part is that most libraries and frameworks have their own methods, classes and in some cases new syntax.
 The “automatic suggestion and completion” feature is very important. My idea is to use JavaScript to read from a Json file containing all sympy methods making the sympy editor capable of suggesting methods to the user even if the user is offline.
 
-Gamma Sympy
+**Gamma Sympy**
 Mathematical Input Board
 Many People do not know the names of equations or the topics the equations fall under.
 For Instance, many people do not know that x2 + 2x + 5 is a quadratic equation. So it would be a great task asking them to choose from a list of mathematical topics (Logarithms, Trigonometric, Polynomials, Sets …)
