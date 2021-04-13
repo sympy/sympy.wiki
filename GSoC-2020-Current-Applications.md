@@ -1,4 +1,4 @@
-# GSoC 2020 Current Applications
+# GSoC 2020 Applications and Current Applications
 
 Add a link to your application on the wiki here.
 
@@ -43,3 +43,6 @@ GSoC 2020 Application Abhinav Anand:  [ENHANCEMENT OF NUMBER THEORY MODULE
 
 GSoC 2020 Application Sachin Agarwal:  [Amendments to Limit Evaluation and Series Expansion
 ](https://drive.google.com/file/d/1OgbnWLzQzaLfmmSM-fK09TCJmUzJ6tq4/view)
+
+GSoC 2021 Application Sagar Saini:  [Classical Mechanics: Efficient Equation of Motion Generation with Python
+](https://docs.google.com/document/d/1zeAzeYWVBMW0HgUWP4kF6ZtIMGgYdwBFasAELPG-F1Q/edit?usp=sharing)
