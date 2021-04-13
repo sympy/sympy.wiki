@@ -61,6 +61,9 @@ in addition to the automatic listing below.**
 
   * corner-case bugs fixed in `to_rational_coeffs` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
+* sets
+  * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
+
 * solvers
   * `unrad` better detects radicals to be removed even when they are hidden as bases of rational powers ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
