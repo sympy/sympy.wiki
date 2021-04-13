@@ -31,6 +31,10 @@ in addition to the automatic listing below.**
 ## Changes
 
 * assumptions
+  - `func` property of `AppliedPredicate` returns `AppliedPredicate` class instead of unapplied predicate object. User must use `function` property to get the predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `args` property of `AppliedPredicate` returns unapplied predicate object and arguments. User must use `arguments` property to get the arguments without unapplied predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `Q.positive_infinite()` and `Q.negative_infinite()` predicates are introduced. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
 
   * `Q.extended_positive()`, `Q.extended_negative()`, `Q.extended_nonzero()`, `Q.extended_nonpositive()`, and `Q.extended_nonnegative()` predicates are introduced. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
