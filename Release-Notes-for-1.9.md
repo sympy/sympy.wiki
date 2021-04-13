@@ -30,6 +30,15 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* assumptions
+  * `Q.positive_infinite()` and `Q.negative_infinite()` predicates are introduced. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
+
+  * `Q.extended_positive()`, `Q.extended_negative()`, `Q.extended_nonzero()`, `Q.extended_nonpositive()`, and `Q.extended_nonnegative()` predicates are introduced. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
+
+  * `Q.positive()` and `Q.negative()` now correctly implies the argument being finite. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
+
+  * Incorrect results from `Q.hermitian()` and `Q.antihermitian()` are fixed. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
+
 * calculus
   * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
