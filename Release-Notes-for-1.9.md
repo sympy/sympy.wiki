@@ -77,6 +77,8 @@ in addition to the automatic listing below.**
   * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
 
 * solvers
+  * Fixed a bug where solving Liouville ODE with multiple terms fails. ([#21327](https://github.com/sympy/sympy/pull/21327) by [@YaserAlOsh](https://github.com/YaserAlOsh))
+
   * `unrad` better detects radicals to be removed even when they are hidden as bases of rational powers ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
   * `unrad` no longer makes the highest order term positive when making sign canonical ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
