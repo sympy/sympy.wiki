@@ -442,13 +442,13 @@ You can check what files are changed::
 
     $ git status
 
-Add new files to the index if necessary::
-
-    $ git add new_file.py
-
 Check total changes::
 
     $ git diff
+
+Add new files to the index if necessary::
+
+    $ git add new_file.py
 
 You are ready to commit changes locally. A commit also contains a `commit
 message` which describes it.  See the next section for guidelines on writing
