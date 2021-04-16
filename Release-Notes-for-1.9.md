@@ -65,6 +65,8 @@ in addition to the automatic listing below.**
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
 * polys
+  * The polynomials module now only supports using gmpy2 as an accelerator for the `ZZ` and `QQ` domains (gmpy 1.x is no longer supported). ([#21016](https://github.com/sympy/sympy/pull/21016) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `roots_quintic` better detects non-rational coefficients ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
   * `roots_cubic` results are simpler for cubics that can be written (or rewritten) as `x**3 + y = 0` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
