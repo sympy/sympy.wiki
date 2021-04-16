@@ -29,3 +29,5 @@ list](https://groups.google.com/g/sympy). You should also read the [guide for
 technical
 writers](https://developers.google.com/season-of-docs/docs/tech-writer-guide)
 on Google's website.
+
+If you want to apply, please email asmeurer@gmail.com with a resume/CV, a writing sample, and a paragraph describing how you will implement the documentation organization project for SymPy.
