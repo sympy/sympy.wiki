@@ -80,6 +80,9 @@ in addition to the automatic listing below.**
 
   * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
 
+* simplify
+  * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
+
 * solvers
   * Fixed a bug where solving Liouville ODE with multiple terms fails. ([#21327](https://github.com/sympy/sympy/pull/21327) by [@YaserAlOsh](https://github.com/YaserAlOsh))
 
