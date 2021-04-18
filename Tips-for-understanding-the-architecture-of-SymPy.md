@@ -11,5 +11,6 @@ How can a new SymPy contributor gain a better understanding of SymPy's architect
 Here are a few resources that may be helpful:
 * [the architecture section of the SymPy paper](https://peerj.com/articles/cs-103/#architecture)
 * [Ondřej’s approach to learning SymPy](https://web.archive.org/web/20200403130424/https://docs.sympy.org/latest/guide.html)
+  * To understand how any function, class, or algorithm works in SymPy, use a debugger tool, such as [pdb](https://docs.python.org/3/library/pdb.html), to trace through the code as it runs. (highly recommended!) 
 * [the documentation for the Basic class](https://github.com/sympy/sympy/blob/master/sympy/core/basic.py)
 * [an article on classification in SymPy](https://docs.sympy.org/latest/special_topics/classification.html)
