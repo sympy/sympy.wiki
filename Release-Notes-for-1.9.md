@@ -73,6 +73,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * gcd over the Gaussian integers (`ZZ_I`) is now canonicalised with respect to multiplication by `I`. ([#21353](https://github.com/sympy/sympy/pull/21353) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The polynomials module now only supports using gmpy2 as an accelerator for the `ZZ` and `QQ` domains (gmpy 1.x is no longer supported). ([#21016](https://github.com/sympy/sympy/pull/21016) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `roots_quintic` better detects non-rational coefficients ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
