@@ -52,6 +52,8 @@ in addition to the automatic listing below.**
   * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * core
+  * `is_ge`, `is_le`, `is_gt`, `is_lt` now takes assumptions ([#21309](https://github.com/sympy/sympy/pull/21309) by [@JSS95](https://github.com/JSS95))
+
   - ordered() made faster for large expressions ([#20635](https://github.com/sympy/sympy/pull/20635) by [@kc611](https://github.com/kc611))
 
   * `is_neq` now takes assumptions ([#21203](https://github.com/sympy/sympy/pull/21203) by [@JSS95](https://github.com/JSS95))
