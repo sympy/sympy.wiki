@@ -60,6 +60,9 @@ in addition to the automatic listing below.**
 
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
 
+* integrals
+  * The heurisch integration routine was made faster. ([#21354](https://github.com/sympy/sympy/pull/21354) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * ntheory
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
