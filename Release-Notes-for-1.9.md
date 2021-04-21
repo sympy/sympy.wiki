@@ -94,6 +94,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * Fixed bug in solveset ([#21326](https://github.com/sympy/sympy/pull/21326) by [@l-johnston](https://github.com/l-johnston) and [@smichr](https://github.com/smichr))
+
   * Fixed a bug where solving Liouville ODE with multiple terms fails. ([#21327](https://github.com/sympy/sympy/pull/21327) by [@YaserAlOsh](https://github.com/YaserAlOsh))
 
   * `unrad` better detects radicals to be removed even when they are hidden as bases of rational powers ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
