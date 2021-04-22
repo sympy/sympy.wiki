@@ -71,6 +71,9 @@ in addition to the automatic listing below.**
 * physics.continuum_mechanics
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
+* physics.vector
+  * Reference frames can be oriented in arbitrary order. ([#21271](https://github.com/sympy/sympy/pull/21271) by [@sidhu1012](https://github.com/sidhu1012))
+
 * plotting
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
