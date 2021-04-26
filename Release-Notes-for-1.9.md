@@ -82,6 +82,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * from_Matrix choose internal representation automatically from DDM and SDM ([#21322](https://github.com/sympy/sympy/pull/21322) by [@ks147](https://github.com/ks147))
+
   * added a function ones to DomainMatrix and DDM class ([#21106](https://github.com/sympy/sympy/pull/21106) by [@ks147](https://github.com/ks147))
 
   * gcd over the Gaussian integers (`ZZ_I`) is now canonicalised with respect to multiplication by `I`. ([#21353](https://github.com/sympy/sympy/pull/21353) by [@oscarbenjamin](https://github.com/oscarbenjamin))
