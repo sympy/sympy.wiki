@@ -96,6 +96,9 @@ in addition to the automatic listing below.**
 
   * corner-case bugs fixed in `to_rational_coeffs` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
+* printing
+  * Amended a test case of `TheanoPrinter` constant and complex functions ([#20500](https://github.com/sympy/sympy/pull/20500) by [@craymichael](https://github.com/craymichael))
+
 * sets
   * Range involving symbols will be made more canonical (correcting a bug in calculation of `sup`) and errors will be raised when trying to compute attributes that are not known due to limitations of assumptions on the arguments. ([#21286](https://github.com/sympy/sympy/pull/21286) by [@smichr](https://github.com/smichr))
 
