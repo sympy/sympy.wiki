@@ -82,6 +82,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * The accuracy of the `minpoly` algorithm was improved to handle complicated algebraic expressions more reliably. ([#21370](https://github.com/sympy/sympy/pull/21370) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * from_Matrix choose internal representation automatically from DDM and SDM ([#21322](https://github.com/sympy/sympy/pull/21322) by [@ks147](https://github.com/ks147))
 
   * added a function ones to DomainMatrix and DDM class ([#21106](https://github.com/sympy/sympy/pull/21106) by [@ks147](https://github.com/ks147))
