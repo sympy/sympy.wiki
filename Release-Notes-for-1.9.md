@@ -52,6 +52,8 @@ in addition to the automatic listing below.**
   * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * core
+  * Rational exponents of I are now less than 2 ([#21400](https://github.com/sympy/sympy/pull/21400) by [@smichr](https://github.com/smichr))
+
   * Catch `PolynomialError` for `Piecewise` expressions in `Mod` ([#21379](https://github.com/sympy/sympy/pull/21379) by [@craymichael](https://github.com/craymichael))
 
   * Fixed pickling for a number of Basic subclasses (such as a Symbol with assumptions) for protocol 2 or higher. Removed support for pickling with protocol 0 or 1. ([#21260](https://github.com/sympy/sympy/pull/21260) by [@oscarbenjamin](https://github.com/oscarbenjamin))
