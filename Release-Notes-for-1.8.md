@@ -31,6 +31,9 @@ in addition to the automatic listing below.**
 * assumptions
   - `AskHandler()`, `register_handler()` and `remove_handler()` are deprecated. Handler now must be multipledispatch instance. ([#20835](https://github.com/sympy/sympy/pull/20835) by [@JSS95](https://github.com/JSS95))
 
+* parsing
+  - Parsing of "Q" returns `AssumptionKeys` instance in `assumptions` module. This means that `sympify("Q")` will no longer return a symbol. ([#21152](https://github.com/sympy/sympy/pull/21152) by [@JSS95](https://github.com/JSS95))
+
 ## Changes
 
 
