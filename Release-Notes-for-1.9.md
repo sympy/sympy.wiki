@@ -71,6 +71,9 @@ in addition to the automatic listing below.**
 * integrals
   * The heurisch integration routine was made faster. ([#21354](https://github.com/sympy/sympy/pull/21354) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* matrices
+  * The `smith_normal_form` function now expects in ordinary `Matrix` as input rather than a `RawMatrix` ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * ntheory
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
@@ -84,6 +87,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * The `RawMatrix` class has been removed. Use `Matrix`, `DomainMatrix` or `PolyMatrix` instead depending on the application. ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The accuracy of the `minpoly` algorithm was improved to handle complicated algebraic expressions more reliably. ([#21370](https://github.com/sympy/sympy/pull/21370) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * from_Matrix choose internal representation automatically from DDM and SDM ([#21322](https://github.com/sympy/sympy/pull/21322) by [@ks147](https://github.com/ks147))
