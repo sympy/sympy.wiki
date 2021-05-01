@@ -106,6 +106,12 @@ in addition to the automatic listing below.**
   * corner-case bugs fixed in `to_rational_coeffs` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * printing
+  * fixed bug that caused factors in unevaluated expressions to be swapped ([#21390](https://github.com/sympy/sympy/pull/21390) by [@dsaw](https://github.com/dsaw) and [@smichr](https://github.com/smichr))
+
+  * powers with negative signs in the exponent are now printed in the denominator ([#21390](https://github.com/sympy/sympy/pull/21390) by [@dsaw](https://github.com/dsaw) and [@smichr](https://github.com/smichr))
+
+  * parentheses no longer appear on first factors in unevaluated Mul that have a negative sign ([#21390](https://github.com/sympy/sympy/pull/21390) by [@dsaw](https://github.com/dsaw) and [@smichr](https://github.com/smichr))
+
   * Amended a test case of `TheanoPrinter` constant and complex functions ([#20500](https://github.com/sympy/sympy/pull/20500) by [@craymichael](https://github.com/craymichael))
 
 * sets
