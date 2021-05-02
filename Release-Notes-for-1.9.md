@@ -87,6 +87,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  - Fixed `KeyError` raised while computing powers of `PolyElement`. ([#21412](https://github.com/sympy/sympy/pull/21412) by [@sylee957](https://github.com/sylee957))
+
   * Added Documentation for SDM class ([#21163](https://github.com/sympy/sympy/pull/21163) by [@ks147](https://github.com/ks147))
 
   * The `RawMatrix` class has been removed. Use `Matrix`, `DomainMatrix` or `PolyMatrix` instead depending on the application. ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
