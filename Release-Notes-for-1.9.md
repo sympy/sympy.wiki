@@ -90,6 +90,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * `_minpoly_tan` method is added for calculating minimal polynomial for tan(n*pi), if n is rational. ([#21442](https://github.com/sympy/sympy/pull/21442) by [@hyadav2k](https://github.com/hyadav2k))
+
   - Fixed `KeyError` raised while computing powers of `PolyElement`. ([#21412](https://github.com/sympy/sympy/pull/21412) by [@sylee957](https://github.com/sylee957))
 
   * Added Documentation for SDM class ([#21163](https://github.com/sympy/sympy/pull/21163) by [@ks147](https://github.com/ks147))
