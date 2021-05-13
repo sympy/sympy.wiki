@@ -68,6 +68,9 @@ in addition to the automatic listing below.**
 
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
 
+* functions
+  * Heaviside(0) now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
+
 * holonomic
   * The holonomic module now uses `DomainMatrix` instead of `NewMatrix`. The `NewMatrix` class is removed. ([#21427](https://github.com/sympy/sympy/pull/21427) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
