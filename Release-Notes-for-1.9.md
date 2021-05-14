@@ -33,6 +33,9 @@ in addition to the automatic listing below.**
 
   - `args` property of `AppliedPredicate` returns unapplied predicate object and arguments. User must use `arguments` property to get the arguments without unapplied predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* functions
+  * Heaviside(0) now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
+
 ## Changes
 
 * assumptions
