@@ -145,6 +145,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * Refactor exact EDO solving into the FirstExact class. ([#21124](https://github.com/sympy/sympy/pull/21124) by [@habitzreuter](https://github.com/habitzreuter) and [@invalid-email-address](https://github.com/invalid-email-address))
+
   * Fixed bug in solveset ([#21326](https://github.com/sympy/sympy/pull/21326) by [@l-johnston](https://github.com/l-johnston) and [@smichr](https://github.com/smichr))
 
   * Fixed a bug where solving Liouville ODE with multiple terms fails. ([#21327](https://github.com/sympy/sympy/pull/21327) by [@YaserAlOsh](https://github.com/YaserAlOsh))
