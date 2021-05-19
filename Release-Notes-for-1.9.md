@@ -88,6 +88,8 @@ in addition to the automatic listing below.**
   * The heurisch integration routine was made faster. ([#21354](https://github.com/sympy/sympy/pull/21354) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * matrices
+  - Added `Matrix.strongly_connected_components` and `Matrix.strongly_connected_components_decomposition` for computing block triangulation of the matrix. ([#21474](https://github.com/sympy/sympy/pull/21474) by [@sylee957](https://github.com/sylee957))
+
   * The `smith_normal_form` function now expects in ordinary `Matrix` as input rather than a `RawMatrix` ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * ntheory
