@@ -83,6 +83,8 @@ in addition to the automatic listing below.**
   * The holonomic module now uses `DomainMatrix` instead of `NewMatrix`. The `NewMatrix` class is removed. ([#21427](https://github.com/sympy/sympy/pull/21427) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * integrals
+  * Fixed a bug in the heurisch module ([#21404](https://github.com/sympy/sympy/pull/21404) by [@jainachal03](https://github.com/jainachal03))
+
   * The heurisch integration routine was made faster. ([#21354](https://github.com/sympy/sympy/pull/21354) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * matrices
