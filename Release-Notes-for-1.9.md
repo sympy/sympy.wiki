@@ -74,6 +74,10 @@ in addition to the automatic listing below.**
 * diffgeom
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
+* equation
+  * `equation` module and `Equation` class is introduced. ([#21325](https://github.com/sympy/sympy/pull/21325) by [@gutow](https://github.com/gutow) and [@JSS95](https://github.com/JSS95))
+
+
 * functions
   * Add _eval_expand_trig method for tanh. ([#21380](https://github.com/sympy/sympy/pull/21380) by [@oostben](https://github.com/oostben) and [@smichr](https://github.com/smichr))
 
