@@ -87,11 +87,15 @@ in addition to the automatic listing below.**
   * The holonomic module now uses `DomainMatrix` instead of `NewMatrix`. The `NewMatrix` class is removed. ([#21427](https://github.com/sympy/sympy/pull/21427) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * integrals
+  * DEPRECATION: Using `laplace_transform` with a `Matrix` and without passing `noconds=True` is now deprecated. The behaviour of this function will change in future to return the conditions separately from the Matrix. The new behaviour can be obtained by passing the keyword argument `legacy_matrix=False`. ([#21496](https://github.com/sympy/sympy/pull/21496) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed a bug in the heurisch module ([#21404](https://github.com/sympy/sympy/pull/21404) by [@jainachal03](https://github.com/jainachal03))
 
   * The heurisch integration routine was made faster. ([#21354](https://github.com/sympy/sympy/pull/21354) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * matrices
+  * DEPRECATION: Using non-Expr elements in a Matrix is now deprecated. ([#21496](https://github.com/sympy/sympy/pull/21496) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Added `Matrix.strongly_connected_components` and `Matrix.strongly_connected_components_decomposition` for computing block triangulation of the matrix. ([#21474](https://github.com/sympy/sympy/pull/21474) by [@sylee957](https://github.com/sylee957))
 
   * The `smith_normal_form` function now expects in ordinary `Matrix` as input rather than a `RawMatrix` ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
