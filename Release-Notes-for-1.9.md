@@ -55,6 +55,8 @@ in addition to the automatic listing below.**
   * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * core
+  * replace uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
+
   * Rational exponents of I are now less than 2 ([#21400](https://github.com/sympy/sympy/pull/21400) by [@smichr](https://github.com/smichr))
 
   * Catch `PolynomialError` for `Piecewise` expressions in `Mod` ([#21379](https://github.com/sympy/sympy/pull/21379) by [@craymichael](https://github.com/craymichael))
@@ -154,6 +156,8 @@ in addition to the automatic listing below.**
   * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
 
 * simplify
+  * bottom_up uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
+
   * use of `force=True` with `powdenest` is more effective ([#21432](https://github.com/sympy/sympy/pull/21432) by [@smichr](https://github.com/smichr))
 
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
