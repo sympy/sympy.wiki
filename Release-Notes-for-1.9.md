@@ -107,6 +107,9 @@ in addition to the automatic listing below.**
 * ntheory
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
+* parsing
+  * Fixed a bug in `parse_latex` function for rendering of `-1` Mul to not evaluate in Add operation ([#21499](https://github.com/sympy/sympy/pull/21499) by [@gxyd](https://github.com/gxyd))
+
 * physics.continuum_mechanics
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
