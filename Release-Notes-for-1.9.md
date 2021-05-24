@@ -74,6 +74,10 @@ in addition to the automatic listing below.**
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
 
 * diffgeom
+  * Bug in indirect transformation between coordinate systems is fixed. ([#21476](https://github.com/sympy/sympy/pull/21476) by [@JSS95](https://github.com/JSS95))
+
+  * Transform relation between coordinate systems now consists of two tuples instead of `Lambda`. ([#21476](https://github.com/sympy/sympy/pull/21476) by [@JSS95](https://github.com/JSS95))
+
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
