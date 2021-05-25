@@ -114,6 +114,8 @@ in addition to the automatic listing below.**
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
 * physics.vector
+  * Warning is raised if orientation of frames is looped. ([#21436](https://github.com/sympy/sympy/pull/21436) by [@sidhu1012](https://github.com/sidhu1012))
+
   * Reference frames can be oriented in arbitrary order. ([#21271](https://github.com/sympy/sympy/pull/21271) by [@sidhu1012](https://github.com/sidhu1012))
 
 * plotting
