@@ -57,7 +57,7 @@ True
 
 
 ## I did the same calculation twice and got different results. What's going on?
-This problem is probably due to erroneous caching of assumptions. Please report the bug to the [[mailing list|http://groups.google.com/group/sympy]] or the [[issue tracker|http://code.google.com/p/sympy/issues/list]].
+This problem is probably due to erroneous caching of assumptions. Please report the bug to the [[mailing list|http://groups.google.com/group/sympy]] or the [[issue tracker|https://github.com/sympy/sympy/issues]].
 
 ## What is the best way to create symbols?
 
