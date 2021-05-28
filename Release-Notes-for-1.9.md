@@ -60,6 +60,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * `_keep_coeff` will distribute coeff on non-rational if doing so does not produce a rational ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
+
   * replace uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
 
   * Rational exponents of I are now less than 2 ([#21400](https://github.com/sympy/sympy/pull/21400) by [@smichr](https://github.com/smichr))
@@ -113,6 +115,8 @@ in addition to the automatic listing below.**
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
 * parsing
+  *  `parse_latex` does not introduce a factor of -1 on numbers ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
+
   * Fixed a bug in `parse_latex` function for rendering of `-1` Mul to not evaluate in Add operation ([#21499](https://github.com/sympy/sympy/pull/21499) by [@gxyd](https://github.com/gxyd))
 
 * physics.continuum_mechanics
@@ -170,6 +174,8 @@ in addition to the automatic listing below.**
   * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
 
 * simplify
+  * `cse` will no longer generate an error when passed an unevaluated 2-arg Mul with a Rational arg ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
+
   * bottom_up uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
 
   * use of `force=True` with `powdenest` is more effective ([#21432](https://github.com/sympy/sympy/pull/21432) by [@smichr](https://github.com/smichr))
