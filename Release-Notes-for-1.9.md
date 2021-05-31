@@ -60,6 +60,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * removed expr_free_symbols property ([#21485](https://github.com/sympy/sympy/pull/21485) by [@smichr](https://github.com/smichr))
+
   * `_keep_coeff` will distribute coeff on non-rational if doing so does not produce a rational ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
 
   * replace uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
