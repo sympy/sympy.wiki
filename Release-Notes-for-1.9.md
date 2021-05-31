@@ -88,6 +88,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * Fixed a bug in MaxMin of elementary functions ([#21547](https://github.com/sympy/sympy/pull/21547) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
+
   * `expand_trig` no longer expands functions with integer args, e.g. cos(2) is unchanged ([#21507](https://github.com/sympy/sympy/pull/21507) by [@oostben](https://github.com/oostben) and [@smichr](https://github.com/smichr))
 
   * Add _eval_expand_trig method for tanh. ([#21380](https://github.com/sympy/sympy/pull/21380) by [@oostben](https://github.com/oostben) and [@smichr](https://github.com/smichr))
