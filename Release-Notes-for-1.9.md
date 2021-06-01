@@ -60,6 +60,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * Leading term methods of `Add` and `Pow` now simplify irrational and imaginary expressions ([#21253](https://github.com/sympy/sympy/pull/21253) by [@0sidharth](https://github.com/0sidharth))
+
   * removed expr_free_symbols property ([#21485](https://github.com/sympy/sympy/pull/21485) by [@smichr](https://github.com/smichr))
 
   * `_keep_coeff` will distribute coeff on non-rational if doing so does not produce a rational ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
@@ -90,6 +92,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * Leading term methods of `tan` and `cot` now work for angles outside their principle domain ([#21253](https://github.com/sympy/sympy/pull/21253) by [@0sidharth](https://github.com/0sidharth))
+
   * Fixed a bug in MaxMin of elementary functions ([#21547](https://github.com/sympy/sympy/pull/21547) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
 
   * `expand_trig` no longer expands functions with integer args, e.g. cos(2) is unchanged ([#21507](https://github.com/sympy/sympy/pull/21507) by [@oostben](https://github.com/oostben) and [@smichr](https://github.com/smichr))
