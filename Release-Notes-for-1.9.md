@@ -52,6 +52,8 @@ in addition to the automatic listing below.**
   * Incorrect results from `Q.hermitian()` and `Q.antihermitian()` are fixed. ([#21279](https://github.com/sympy/sympy/pull/21279) by [@JSS95](https://github.com/JSS95))
 
 * calculus
+  * AccumBounds will be handled if possible as exponents ([#21516](https://github.com/sympy/sympy/pull/21516) by [@smichr](https://github.com/smichr))
+
   * fix bug in AccumBounds.__mul__ ([#21523](https://github.com/sympy/sympy/pull/21523) by [@smichr](https://github.com/smichr))
 
   * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
