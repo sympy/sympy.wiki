@@ -108,6 +108,8 @@ in addition to the automatic listing below.**
   * The holonomic module now uses `DomainMatrix` instead of `NewMatrix`. The `NewMatrix` class is removed. ([#21427](https://github.com/sympy/sympy/pull/21427) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * integrals
+  * `laplace_transform(DiracDelta(t),t,s)` now gives 1 as expected. ([#21469](https://github.com/sympy/sympy/pull/21469) by [@hanspi42](https://github.com/hanspi42))
+
   * DEPRECATION: Using `laplace_transform` with a `Matrix` and without passing `noconds=True` is now deprecated. The behaviour of this function will change in future to return the conditions separately from the Matrix. The new behaviour can be obtained by passing the keyword argument `legacy_matrix=False`. ([#21496](https://github.com/sympy/sympy/pull/21496) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed a bug in the heurisch module ([#21404](https://github.com/sympy/sympy/pull/21404) by [@jainachal03](https://github.com/jainachal03))
