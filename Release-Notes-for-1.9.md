@@ -92,6 +92,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * doit/simplify should no longer be needed to evaluate limits after Piecewise integration in some cases ([#21554](https://github.com/sympy/sympy/pull/21554) by [@smichr](https://github.com/smichr))
+
   * Leading term methods of `tan` and `cot` now work for angles outside their principle domain ([#21253](https://github.com/sympy/sympy/pull/21253) by [@0sidharth](https://github.com/0sidharth))
 
   * Fixed a bug in MaxMin of elementary functions ([#21547](https://github.com/sympy/sympy/pull/21547) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
