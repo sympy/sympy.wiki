@@ -225,4 +225,7 @@ in addition to the automatic listing below.**
 
   * `solveset` now uses `factor` as a last-resort ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
+* utilities
+  * `lambdify` now works with `Heaviside` ([#21573](https://github.com/sympy/sympy/pull/21573) by [@hanspi42](https://github.com/hanspi42))
+
 ## Authors
