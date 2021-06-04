@@ -82,6 +82,8 @@ in addition to the automatic listing below.**
 
   * `is_neq` now takes assumptions ([#21203](https://github.com/sympy/sympy/pull/21203) by [@JSS95](https://github.com/JSS95))
 
+  * `sympify()` now obeys evaluate flag in case of iterable inputs. ([#21553](https://github.com/sympy/sympy/pull/21553) by [@mostlyaman](https://github.com/mostlyaman))
+
   * `Eq` and `Ne` can be refined by predicates such as `Q.positive`, `Q.zero`, etc. ([#21203](https://github.com/sympy/sympy/pull/21203) by [@JSS95](https://github.com/JSS95))
 
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
