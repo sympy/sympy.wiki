@@ -96,6 +96,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * Implemented expand_trig for csch, sech and coth ([#21567](https://github.com/sympy/sympy/pull/21567) by [@LucyMountain](https://github.com/LucyMountain) and [@smichr](https://github.com/smichr))
+
   - The derivatives of sinc(x) no longer return Piecewise results, which were previously incorrect at x=0. The value of the derivatives at x=0 can be computed with `limit`. ([#21568](https://github.com/sympy/sympy/pull/21568) by [@asmeurer](https://github.com/asmeurer))
 
   * doit/simplify should no longer be needed to evaluate limits after Piecewise integration in some cases ([#21554](https://github.com/sympy/sympy/pull/21554) by [@smichr](https://github.com/smichr))
