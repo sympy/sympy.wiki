@@ -62,6 +62,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * `check_assumptions` now properly tests against 0 ([#21586](https://github.com/sympy/sympy/pull/21586) by [@smichr](https://github.com/smichr))
+
   * Leading term methods of `Add` and `Pow` now simplify irrational and imaginary expressions ([#21253](https://github.com/sympy/sympy/pull/21253) by [@0sidharth](https://github.com/0sidharth))
 
   * removed expr_free_symbols property ([#21485](https://github.com/sympy/sympy/pull/21485) by [@smichr](https://github.com/smichr))
@@ -137,6 +139,8 @@ in addition to the automatic listing below.**
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
 * parsing
+  * `parse_expr` will no longer cast Symbols in `local_dict` to Function ([#21586](https://github.com/sympy/sympy/pull/21586) by [@smichr](https://github.com/smichr))
+
   *  `parse_latex` does not introduce a factor of -1 on numbers ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
 
   * Fixed a bug in `parse_latex` function for rendering of `-1` Mul to not evaluate in Add operation ([#21499](https://github.com/sympy/sympy/pull/21499) by [@gxyd](https://github.com/gxyd))
