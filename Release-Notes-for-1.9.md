@@ -191,6 +191,8 @@ in addition to the automatic listing below.**
   * Amended a test case of `TheanoPrinter` constant and complex functions ([#20500](https://github.com/sympy/sympy/pull/20500) by [@craymichael](https://github.com/craymichael))
 
 * sets
+  * Fixed a bug in is_subset() ([#21580](https://github.com/sympy/sympy/pull/21580) by [@shashankks0987](https://github.com/shashankks0987))
+
   * Range involving symbols will be made more canonical (correcting a bug in calculation of `sup`) and errors will be raised when trying to compute attributes that are not known due to limitations of assumptions on the arguments. ([#21286](https://github.com/sympy/sympy/pull/21286) by [@smichr](https://github.com/smichr))
 
   * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
