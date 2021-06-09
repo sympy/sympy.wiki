@@ -211,6 +211,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * Added a new solver, Minisat22, for the satisfiability problem ([#21510](https://github.com/sympy/sympy/pull/21510) by [@migueltorrescosta](https://github.com/migueltorrescosta))
+
   * Some bugs in the new implementation of linsolve are fixed by the dense RREF implementation instead of the sparse implemention. These bugs previously led to incorrect results being returned linsolve. ([#21527](https://github.com/sympy/sympy/pull/21527) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Refactor exact EDO solving into the FirstExact class. ([#21124](https://github.com/sympy/sympy/pull/21124) by [@habitzreuter](https://github.com/habitzreuter) and [@invalid-email-address](https://github.com/invalid-email-address))
