@@ -188,6 +188,8 @@ in addition to the automatic listing below.**
   * corner-case bugs fixed in `to_rational_coeffs` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * printing
+  * fixed parenthesizing issue of denominators that are powers ([#21612](https://github.com/sympy/sympy/pull/21612) by [@ArunSanganal](https://github.com/ArunSanganal))
+
   * `NumExprPrinter` now properly supports expressions containing `ITE` ([#21386](https://github.com/sympy/sympy/pull/21386) by [@craymichael](https://github.com/craymichael))
 
   * fixed bug that caused factors in unevaluated expressions to be swapped ([#21390](https://github.com/sympy/sympy/pull/21390) by [@dsaw](https://github.com/dsaw) and [@smichr](https://github.com/smichr))
