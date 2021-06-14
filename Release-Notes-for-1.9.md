@@ -62,6 +62,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * kind attribute of Derivative class now returns the kind of its argument ([#21614](https://github.com/sympy/sympy/pull/21614) by [@Davide-sd](https://github.com/Davide-sd))
+
   * `check_assumptions` now properly tests against 0 ([#21586](https://github.com/sympy/sympy/pull/21586) by [@smichr](https://github.com/smichr))
 
   * Leading term methods of `Add` and `Pow` now simplify irrational and imaginary expressions ([#21253](https://github.com/sympy/sympy/pull/21253) by [@0sidharth](https://github.com/0sidharth))
