@@ -59,6 +59,8 @@ in addition to the automatic listing below.**
   * `continuous_domain` returns results for any power with even denominator, not just 2 ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * codegen
+  * More capable rewriting of terms such as `2*exp(x) + 3*exp(y) - 5` into `2*expm1(x) + 3*expm1(y)`. ([#21608](https://github.com/sympy/sympy/pull/21608) by [@ArunSanganal](https://github.com/ArunSanganal), [@bjodah](https://github.com/bjodah), and [@smichr](https://github.com/smichr))
+
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
