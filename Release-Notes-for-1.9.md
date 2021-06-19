@@ -150,6 +150,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in `parse_latex` function for rendering of `-1` Mul to not evaluate in Add operation ([#21499](https://github.com/sympy/sympy/pull/21499) by [@gxyd](https://github.com/gxyd))
 
 * physics.continuum_mechanics
+  * Added ability to plot slope in Beam3D class ([#21583](https://github.com/sympy/sympy/pull/21583) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
+
   * Added ability to plot bending moment in Beam3D class ([#21582](https://github.com/sympy/sympy/pull/21582) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
 
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
