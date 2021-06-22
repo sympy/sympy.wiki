@@ -158,6 +158,11 @@ in addition to the automatic listing below.**
 
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
+* physics.control
+  * `to_expr` method added in `TransferFunction` for converting `TransferFunction` to sympy expr. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
+
+  * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
+
 * physics.vector
   * Added a new function, `angle_between` to Vector class to calculate angle between two vectors. ([#21600](https://github.com/sympy/sympy/pull/21600) by [@sidhu1012](https://github.com/sidhu1012))
 
