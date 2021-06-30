@@ -164,6 +164,8 @@ in addition to the automatic listing below.**
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.vector
+  * The `orient_axis()` checks the order of it's arguments(axis and angle) and raises `TypeError` if order is incorrect. ([#21662](https://github.com/sympy/sympy/pull/21662) by [@sidhu1012](https://github.com/sidhu1012))
+
   * Added a new function, `angle_between` to Vector class to calculate angle between two vectors. ([#21600](https://github.com/sympy/sympy/pull/21600) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Warning is raised if orientation of frames is looped. ([#21436](https://github.com/sympy/sympy/pull/21436) by [@sidhu1012](https://github.com/sidhu1012))
