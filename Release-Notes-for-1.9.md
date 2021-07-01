@@ -163,6 +163,13 @@ in addition to the automatic listing below.**
 
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
+* physics.mechanics
+  * Add `masscenter_vel()` to class `Body` to calculate velocity of one body's masscenter wrt other body's frame. ([#21689](https://github.com/sympy/sympy/pull/21689) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * Add `ang_vel_in()` to class `Body` to calculate angular velocity of one body's frame wrt other body's frame. ([#21689](https://github.com/sympy/sympy/pull/21689) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * Add `dcm()` to class Body to calculate dcm of one body's frame wrt other body's frame. ([#21689](https://github.com/sympy/sympy/pull/21689) by [@sidhu1012](https://github.com/sidhu1012))
+
 * physics.vector
   * The `orient_axis()` checks the order of it's arguments(axis and angle) and raises `TypeError` if order is incorrect. ([#21662](https://github.com/sympy/sympy/pull/21662) by [@sidhu1012](https://github.com/sidhu1012))
 
