@@ -159,6 +159,8 @@ in addition to the automatic listing below.**
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
 * physics.control
+  * Added `TransferFunctionMatrix` class in physics.control ([#19761](https://github.com/sympy/sympy/pull/19761) by [@namannimmo10](https://github.com/namannimmo10))
+
   * Added `TransferFunctionMatrix` class, enabling support for MIMO systems. ([#21653](https://github.com/sympy/sympy/pull/21653) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
   * `to_expr` method added in `TransferFunction` for converting `TransferFunction` to sympy expr. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
