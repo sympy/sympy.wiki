@@ -64,6 +64,10 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * `Pow._eval_as_leading_term` now raises `PoleError` when the argument is unbounded ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
+
+  * `leadterm` now takes `logx` argument ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
+
   * kind attribute of Derivative class now returns the kind of its argument ([#21614](https://github.com/sympy/sympy/pull/21614) by [@Davide-sd](https://github.com/Davide-sd))
 
   * `check_assumptions` now properly tests against 0 ([#21586](https://github.com/sympy/sympy/pull/21586) by [@smichr](https://github.com/smichr))
@@ -102,6 +106,14 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * `exp`, `factorial` and `gamma` `._eval_as_leading_term` now raises `PoleError` when the argument is unbounded ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
+
+  * Add `LambertW`, `erfi`, `fresnels`, `fresnelc` and `SingularityFunction` leading term methods ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
+
+  * Add `SingularityFunction` power series expansion ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
+
+  * Fixed `besselj` and `bessely` leading term methods ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
+
   * Implemented expand_trig for csch, sech and coth ([#21567](https://github.com/sympy/sympy/pull/21567) by [@LucyMountain](https://github.com/LucyMountain) and [@smichr](https://github.com/smichr))
 
   - The derivatives of sinc(x) no longer return Piecewise results, which were previously incorrect at x=0. The value of the derivatives at x=0 can be computed with `limit`. ([#21568](https://github.com/sympy/sympy/pull/21568) by [@asmeurer](https://github.com/asmeurer))
@@ -233,6 +245,9 @@ in addition to the automatic listing below.**
   * parentheses no longer appear on first factors in unevaluated Mul that have a negative sign ([#21390](https://github.com/sympy/sympy/pull/21390) by [@dsaw](https://github.com/dsaw) and [@smichr](https://github.com/smichr))
 
   * Amended a test case of `TheanoPrinter` constant and complex functions ([#20500](https://github.com/sympy/sympy/pull/20500) by [@craymichael](https://github.com/craymichael))
+
+* series
+  * Limit code has better handling of `sign` ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
 
 * sets
   * Fixed a bug in is_subset() ([#21596](https://github.com/sympy/sympy/pull/21596) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
