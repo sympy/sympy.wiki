@@ -170,6 +170,10 @@ in addition to the automatic listing below.**
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.mechanics
+  * Joint class is implemented which could be inherited to create custom joints. ([#21564](https://github.com/sympy/sympy/pull/21564) by [@moorepants](https://github.com/moorepants), [@sahilshekhawat](https://github.com/sahilshekhawat), and [@sidhu1012](https://github.com/sidhu1012))
+
+  * PinJoint has been implemented which can form KDEs, orient frames, set linear and angular velocities all by itself. ([#21564](https://github.com/sympy/sympy/pull/21564) by [@moorepants](https://github.com/moorepants), [@sahilshekhawat](https://github.com/sahilshekhawat), and [@sidhu1012](https://github.com/sidhu1012))
+
   * Add basis vectors to `Body`. ([#21700](https://github.com/sympy/sympy/pull/21700) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Add `masscenter_vel()` to class `Body` to calculate velocity of one body's masscenter wrt other body's frame. ([#21689](https://github.com/sympy/sympy/pull/21689) by [@sidhu1012](https://github.com/sidhu1012))
