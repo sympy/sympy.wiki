@@ -146,6 +146,9 @@ in addition to the automatic listing below.**
 
   * The heurisch integration routine was made faster. ([#21354](https://github.com/sympy/sympy/pull/21354) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* interactive
+  - Enable tab completion with `isympy -c python`. ([#21719](https://github.com/sympy/sympy/pull/21719) by [@stevenleeS0ht](https://github.com/stevenleeS0ht))
+
 * matrices
   * DEPRECATION: Using non-Expr elements in a Matrix is now deprecated. ([#21496](https://github.com/sympy/sympy/pull/21496) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
