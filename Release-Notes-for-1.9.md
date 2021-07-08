@@ -64,6 +64,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * Add missing bitwise operator implementations to sympy.core.numbers.Integer and register with numbers.Integral ([#21699](https://github.com/sympy/sympy/pull/21699) by [@posita](https://github.com/posita))
+
   * `Pow._eval_as_leading_term` now raises `PoleError` when the argument is unbounded ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
 
   * `leadterm` now takes `logx` argument ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
