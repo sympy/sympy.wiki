@@ -299,6 +299,13 @@ in addition to the automatic listing below.**
 
   * `solveset` now uses `factor` as a last-resort ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
+* stats
+  * BACKWARDS COMPATIBILITY: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+
+  * DEPRECATION: `numsamples` parameter in `sample` function is now deprecated. The parameter was added in SymPy 1.7 and continues to work but will emit a DeprecationWarning. The parameter will be removed in a future release. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+
+  * PyMC3 library implementation in `sample` function has been fixed. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+
 * utilities
   * `lambdify` now works with `Heaviside` ([#21573](https://github.com/sympy/sympy/pull/21573) by [@hanspi42](https://github.com/hanspi42))
 
