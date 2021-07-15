@@ -226,6 +226,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  - Made `DDM.hstack` and `DDM.vstack` work with n-ary arguments ([#21745](https://github.com/sympy/sympy/pull/21745) by [@sylee957](https://github.com/sylee957))
+
   * The (internal) PolyMatrix class has been changed and now requires generators to be provided on construction. ([#21441](https://github.com/sympy/sympy/pull/21441) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `_minpoly_tan` method is added for calculating minimal polynomial for tan(n*pi), if n is rational. ([#21442](https://github.com/sympy/sympy/pull/21442) by [@hyadav2k](https://github.com/hyadav2k))
