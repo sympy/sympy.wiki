@@ -200,6 +200,10 @@ in addition to the automatic listing below.**
   * Add `dcm()` to class Body to calculate dcm of one body's frame wrt other body's frame. ([#21689](https://github.com/sympy/sympy/pull/21689) by [@sidhu1012](https://github.com/sidhu1012))
 
 * physics.vector
+  * `Vector.angle_between()` has a new section `Warnings`. ([#21749](https://github.com/sympy/sympy/pull/21749) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * `Vector.magnitude()` has a new section `Warnings`. ([#21749](https://github.com/sympy/sympy/pull/21749) by [@sidhu1012](https://github.com/sidhu1012))
+
   * `Point.vel()` checks velocity in intermediate frames before taking derivative of position vector. ([#21730](https://github.com/sympy/sympy/pull/21730) by [@sidhu1012](https://github.com/sidhu1012))
 
   * The `orient_axis()` works if the order of axis and angle is swapped. ([#21662](https://github.com/sympy/sympy/pull/21662) by [@sidhu1012](https://github.com/sidhu1012))
