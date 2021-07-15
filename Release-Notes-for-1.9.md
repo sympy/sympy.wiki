@@ -108,6 +108,14 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * Fixed bugs related to direction in `floor` and `ceiling` leading terms ([#21731](https://github.com/sympy/sympy/pull/21731) by [@0sidharth](https://github.com/0sidharth))
+
+  * Fixed bugs in `sinh` and `cosh` leading terms ([#21731](https://github.com/sympy/sympy/pull/21731) by [@0sidharth](https://github.com/0sidharth))
+
+  * Added `Ei`, `Ci`, `Shi`, `Chi` leading term methods ([#21731](https://github.com/sympy/sympy/pull/21731) by [@0sidharth](https://github.com/0sidharth))
+
+  * `sin` and `cos` now return `AccumBounds(-1, 1)` as the leading term at real infinities ([#21731](https://github.com/sympy/sympy/pull/21731) by [@0sidharth](https://github.com/0sidharth))
+
   * `exp`, `factorial` and `gamma` `._eval_as_leading_term` now raises `PoleError` when the argument is unbounded ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
 
   * Add `LambertW`, `erfi`, `fresnels`, `fresnelc` and `SingularityFunction` leading term methods ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
