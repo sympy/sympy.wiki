@@ -165,6 +165,8 @@ in addition to the automatic listing below.**
   * The `smith_normal_form` function now expects in ordinary `Matrix` as input rather than a `RawMatrix` ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * ntheory
+  * Updated wiki link for describing deterministic Miller-Rabin test ([#21765](https://github.com/sympy/sympy/pull/21765) by [@jeffro256](https://github.com/jeffro256))
+
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
 * parsing
