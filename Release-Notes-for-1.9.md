@@ -195,6 +195,8 @@ in addition to the automatic listing below.**
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.mechanics
+  * Implemented a PrismaticJoint class that generate the kinematics of a prismatic joint. ([#21674](https://github.com/sympy/sympy/pull/21674) by [@sidhu1012](https://github.com/sidhu1012))
+
   * Joint class is implemented which could be inherited to create custom joints. ([#21564](https://github.com/sympy/sympy/pull/21564) by [@moorepants](https://github.com/moorepants), [@sahilshekhawat](https://github.com/sahilshekhawat), and [@sidhu1012](https://github.com/sidhu1012))
 
   * PinJoint has been implemented which can form KDEs, orient frames, set linear and angular velocities all by itself. ([#21564](https://github.com/sympy/sympy/pull/21564) by [@moorepants](https://github.com/moorepants), [@sahilshekhawat](https://github.com/sahilshekhawat), and [@sidhu1012](https://github.com/sidhu1012))
