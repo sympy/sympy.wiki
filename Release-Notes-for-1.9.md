@@ -195,6 +195,16 @@ in addition to the automatic listing below.**
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.mechanics
+  * Update `apply_force` function of class `Body` to apply force on one body, or equal and opposite forces on two bodies. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * Update `apply_torque` function of class `Body` to apply torque on one body, or equal and opposite torques on two bodies. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * `Body.loads` is now an immutable attribute. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * Add `clear_loads` function to class `Body` to clear Body's load list. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * Add `remove_load` function to `Body` to remove a load from Body's load list. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
+
   * Implemented a PrismaticJoint class that generate the kinematics of a prismatic joint. ([#21674](https://github.com/sympy/sympy/pull/21674) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Joint class is implemented which could be inherited to create custom joints. ([#21564](https://github.com/sympy/sympy/pull/21564) by [@moorepants](https://github.com/moorepants), [@sahilshekhawat](https://github.com/sahilshekhawat), and [@sidhu1012](https://github.com/sidhu1012))
