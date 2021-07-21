@@ -303,6 +303,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * ode:  Added a new solver for Riccati equation ([#21459](https://github.com/sympy/sympy/pull/21459) by [@naveensaigit](https://github.com/naveensaigit))
+
   * `nonlinsolve` now recognizes Equalities that may already be true or false ([#21602](https://github.com/sympy/sympy/pull/21602) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
 
   * Added a new solver, Minisat22, for the satisfiability problem ([#21510](https://github.com/sympy/sympy/pull/21510) by [@migueltorrescosta](https://github.com/migueltorrescosta))
