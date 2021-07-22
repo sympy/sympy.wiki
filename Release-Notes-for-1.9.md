@@ -303,7 +303,7 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
-  * ode:  Added a new solver for Riccati equation ([#21459](https://github.com/sympy/sympy/pull/21459) by [@naveensaigit](https://github.com/naveensaigit))
+  * `dsolve`: A new solver for Riccati ODEs has been added. Riccati ODEs which have atleast one rational particular solution can now be solved. This solver is a step towards Kovacic's algorithm for second order linear homogeneous ODEs. ([#21459](https://github.com/sympy/sympy/pull/21459) by [@naveensaigit](https://github.com/naveensaigit))
 
   * `nonlinsolve` now recognizes Equalities that may already be true or false ([#21602](https://github.com/sympy/sympy/pull/21602) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
 
