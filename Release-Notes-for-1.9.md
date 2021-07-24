@@ -36,6 +36,11 @@ in addition to the automatic listing below.**
 * functions
   * `Heaviside(0)` now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
 
+* stats
+  * BACKWARDS COMPATIBILITY: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+
+  * DEPRECATION: `numsamples` parameter in `sample` function is now deprecated. The parameter was added in SymPy 1.7 and continues to work but will emit a DeprecationWarning. The parameter will be removed in a future release. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+
 ## Changes
 
 * assumptions
