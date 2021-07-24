@@ -69,6 +69,10 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * `rewrite()` method is redesigned. It is now encouraged to define `_eval_rewrite()` method instead of `_eval_rewrite_as_[...]()` method. If user code had overridden `_eval_rewrite()` method, this change may raise backwards incompatibility issue. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
+
+  * `_rewrite()` method is defined for `Basic`. If user code had defined `_rewrite()` method, this change may raise backwards incompatibility issue. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
+
   * Add missing bitwise operator implementations to sympy.core.numbers.Integer and register with numbers.Integral ([#21699](https://github.com/sympy/sympy/pull/21699) by [@posita](https://github.com/posita))
 
   * `Pow._eval_as_leading_term` now raises `PoleError` when the argument is unbounded ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
@@ -337,6 +341,10 @@ in addition to the automatic listing below.**
   * `solveset` now uses `factor` as a last-resort ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * stats
+  * `Moment` no more has `None` in `args`. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
+
+  * `CentralMoment` no more has `None` in `args`. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
+
   * Fixed a bug regarding symbolic arguments to the multivariate normal distribution. ([#21650](https://github.com/sympy/sympy/pull/21650) by [@InfProbSciX](https://github.com/InfProbSciX))
 
   * BACKWARDS COMPATIBILITY: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
