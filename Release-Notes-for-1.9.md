@@ -124,6 +124,14 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * Added `polylog` nseries expansion ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
+
+  * Fixes bug in `erf` nseries expansion leading to wrong number of terms ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
+
+  * `log` leading term method handles `zoo` better, thus raises more often ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
+
+  * `binomial` leading term method added ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
+
   * Fixed bugs related to direction in `floor` and `ceiling` leading terms ([#21731](https://github.com/sympy/sympy/pull/21731) by [@0sidharth](https://github.com/0sidharth))
 
   * Fixed bugs in `sinh` and `cosh` leading terms ([#21731](https://github.com/sympy/sympy/pull/21731) by [@0sidharth](https://github.com/0sidharth))
@@ -300,6 +308,8 @@ in addition to the automatic listing below.**
   * Amended a test case of `TheanoPrinter` constant and complex functions ([#20500](https://github.com/sympy/sympy/pull/20500) by [@craymichael](https://github.com/craymichael))
 
 * series
+  * `Limit` now throws `NotImplementedError` if the point contains the variable wrt which limit is being found ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
+
   * Limit code has better handling of `sign` ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
 
 * sets
