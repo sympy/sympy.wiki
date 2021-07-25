@@ -33,6 +33,10 @@ in addition to the automatic listing below.**
 
   - `args` property of `AppliedPredicate` returns unapplied predicate object and arguments. User must use `arguments` property to get the arguments without unapplied predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* core
+    * `rewrite()` method is redesigned. It is now encouraged to define `_eval_rewrite()` method instead of `_eval_rewrite_as_[...]()` method. If user code had overridden `_eval_rewrite()` method, this change may raise backwards incompatibility issue.
+    * `_rewrite()` method is defined for `Basic`. If user code had defined `_rewrite()` method, this change may raise backwards incompatibility issue.
+
 * functions
   * `Heaviside(0)` now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
 
@@ -40,6 +44,9 @@ in addition to the automatic listing below.**
   * BACKWARDS COMPATIBILITY: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
 
   * DEPRECATION: `numsamples` parameter in `sample` function is now deprecated. The parameter was added in SymPy 1.7 and continues to work but will emit a DeprecationWarning. The parameter will be removed in a future release. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+
+    * `Moment` no more has `None` in `args`.
+    * `CentralMoment` no more has `None` in `args`.
 
 ## Changes
 
