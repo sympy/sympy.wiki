@@ -45,8 +45,8 @@ in addition to the automatic listing below.**
 
   * DEPRECATION: `numsamples` parameter in `sample` function is now deprecated. The parameter was added in SymPy 1.7 and continues to work but will emit a DeprecationWarning. The parameter will be removed in a future release. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
 
-    * `Moment` no more has `None` in `args`.
-    * `CentralMoment` no more has `None` in `args`.
+  * `Moment` no more has `None` in `args`.
+  * `CentralMoment` no more has `None` in `args`.
 
 ## Changes
 
