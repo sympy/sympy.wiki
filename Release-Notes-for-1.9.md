@@ -256,6 +256,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  - Made `DomainMatrix.hstack`, `DomainMatrix.vstack` and `DomainMatrix.unify` work with N-ary arguments. ([#21755](https://github.com/sympy/sympy/pull/21755) by [@sylee957](https://github.com/sylee957))
+
   - Made `DDM.hstack` and `DDM.vstack` work with n-ary arguments ([#21745](https://github.com/sympy/sympy/pull/21745) by [@sylee957](https://github.com/sylee957))
 
   * The (internal) PolyMatrix class has been changed and now requires generators to be provided on construction. ([#21441](https://github.com/sympy/sympy/pull/21441) by [@oscarbenjamin](https://github.com/oscarbenjamin))
