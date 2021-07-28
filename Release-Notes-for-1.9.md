@@ -221,6 +221,12 @@ in addition to the automatic listing below.**
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.mechanics
+  * `KanesMethod`  can now take body list and force list in object instantiation. ([#21778](https://github.com/sympy/sympy/pull/21778) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * `KanesMethod.kanes_equations` both parameters are optional and can be taken automaticaly if they are passed at object instantiation. ([#21778](https://github.com/sympy/sympy/pull/21778) by [@sidhu1012](https://github.com/sidhu1012))
+
+  * `.bodies` attribute is added to `KanesMethod` which is advised to use instead of `.bodylist` attribute. ([#21778](https://github.com/sympy/sympy/pull/21778) by [@sidhu1012](https://github.com/sidhu1012))
+
   * Update `apply_force` function of class `Body` to apply force on one body, or equal and opposite forces on two bodies. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
 
   * Update `apply_torque` function of class `Body` to apply torque on one body, or equal and opposite torques on two bodies. ([#21712](https://github.com/sympy/sympy/pull/21712) by [@sidhu1012](https://github.com/sidhu1012))
