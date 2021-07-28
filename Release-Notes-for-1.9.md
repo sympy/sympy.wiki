@@ -124,6 +124,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the `CoordSystem._inverse_transformation` method. ([#21366](https://github.com/sympy/sympy/pull/21366) by [@Halfogerty](https://github.com/Halfogerty))
 
 * functions
+  * "change of variables" instead of calculate each redundant patterns ([#21546](https://github.com/sympy/sympy/pull/21546) by [@bjodah](https://github.com/bjodah), [@Nornort](https://github.com/Nornort), [@robinechuca](https://github.com/robinechuca), and [@smichr](https://github.com/smichr))
+
   * Added `polylog` nseries expansion ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
 
   * Fixes bug in `erf` nseries expansion leading to wrong number of terms ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
