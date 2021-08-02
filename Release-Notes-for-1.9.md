@@ -76,6 +76,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  - Fix the internal caching code to not run a cached function twice if it raises a TypeError. ([#21799](https://github.com/sympy/sympy/pull/21799) by [@asmeurer](https://github.com/asmeurer))
+
   * `rewrite()` method is redesigned. It is now encouraged to define `_eval_rewrite()` method instead of `_eval_rewrite_as_[...]()` method. If user code had overridden `_eval_rewrite()` method, this change may raise backwards incompatibility issue. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
 
   * `_rewrite()` method is defined for `Basic`. If user code had defined `_rewrite()` method, this change may raise backwards incompatibility issue. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
