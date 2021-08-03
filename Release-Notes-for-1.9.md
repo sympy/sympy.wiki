@@ -50,6 +50,9 @@ in addition to the automatic listing below.**
 
 ## Changes
 
+* algebras
+  * Added evalf method for Quaternion Class ([#21806](https://github.com/sympy/sympy/pull/21806) by [@praneethratna](https://github.com/praneethratna))
+
 * assumptions
   - `func` property of `AppliedPredicate` returns `AppliedPredicate` class instead of unapplied predicate object. User must use `function` property to get the predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
