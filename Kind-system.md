@@ -14,6 +14,6 @@ One major obstacle in this approach is that we cannot use kind-dependent attribu
 
 One more important point for kind system is that we need to support the operations between different kinds. Currently, a single `MatMul` class deals with matrix-matrix multiplication and scalar-matrix multiplication altogether. (Perhaps this is an design error and we need two separate `ScalarMul` and `BilinearProduct` classes.) In order to make `Mul` do this, we need to define the `NumberKind x MatrixKind -> MatrixKind` rule. This can be done by kind dispatching system, which is already supported.
 
-Finally, it must be stressed that `Kind` instance must be singleton, and we should not implement complicated set theory logic here. This is to facilitate the determination of the kind of associative operation with very large number of arguments.
+Finally, it must be stressed that `Kind` should not be combined with complicated set theory logic. This is to facilitate the determination of the kind of associative operation with very large number of arguments. For example, integer, irrational number and complex number should have just `NumberKind`.
 
 Please refer to the [mailing list](https://groups.google.com/g/sympy/c/46SDQsvYeFI) for further discussion on this topic.
