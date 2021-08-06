@@ -122,6 +122,8 @@ in addition to the automatic listing below.**
   - `is_eq()` can now take assumptions. ([#21235](https://github.com/sympy/sympy/pull/21235) by [@JSS95](https://github.com/JSS95))
 
 * diffgeom
+  * `CoordinateSymbol` now can be rewritten to the expression containing the coordinate symbols of other coordinate system. ([#21781](https://github.com/sympy/sympy/pull/21781) by [@JSS95](https://github.com/JSS95))
+
   * Bug in indirect transformation between coordinate systems is fixed. ([#21476](https://github.com/sympy/sympy/pull/21476) by [@JSS95](https://github.com/JSS95))
 
   * Transform relation between coordinate systems now consists of two tuples instead of `Lambda`. ([#21476](https://github.com/sympy/sympy/pull/21476) by [@JSS95](https://github.com/JSS95))
