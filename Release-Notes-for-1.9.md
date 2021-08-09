@@ -266,6 +266,11 @@ in addition to the automatic listing below.**
 
   * Add `dcm()` to class Body to calculate dcm of one body's frame wrt other body's frame. ([#21689](https://github.com/sympy/sympy/pull/21689) by [@sidhu1012](https://github.com/sidhu1012))
 
+* physics.quantum
+  * Added a precedence attribute to `CG` to fix latex rendering ([#21769](https://github.com/sympy/sympy/pull/21769) by [@redeboer](https://github.com/redeboer))
+
+  * Fixed argument order of the math in the `CG` documentation ([#21769](https://github.com/sympy/sympy/pull/21769) by [@redeboer](https://github.com/redeboer))
+
 * physics.vector
   * `Vector.angle_between()` has a new section `Warnings`. ([#21749](https://github.com/sympy/sympy/pull/21749) by [@sidhu1012](https://github.com/sidhu1012))
 
