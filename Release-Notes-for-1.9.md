@@ -292,6 +292,8 @@ in addition to the automatic listing below.**
   * Automatic line coloring ([#21256](https://github.com/sympy/sympy/pull/21256) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * Fixed a bug in itermonomials when using min_degrees argument ([#21847](https://github.com/sympy/sympy/pull/21847) by [@sebastian-east](https://github.com/sebastian-east))
+
   * Polynomial rings involving `E` can now recognise functions like `exp(3)` as being the power `E**3`. ([#21835](https://github.com/sympy/sympy/pull/21835) by [@gautammenghani](https://github.com/gautammenghani) and [@gum3ng](https://github.com/gum3ng))
 
   - Made `DomainMatrix.hstack`, `DomainMatrix.vstack` and `DomainMatrix.unify` work with N-ary arguments. ([#21755](https://github.com/sympy/sympy/pull/21755) by [@sylee957](https://github.com/sylee957))
