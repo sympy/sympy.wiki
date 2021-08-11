@@ -333,6 +333,8 @@ in addition to the automatic listing below.**
   * corner-case bugs fixed in `to_rational_coeffs` ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * printing
+  * Fixed a bug in _print_LambertW when LambertW function is raised to some power ([#21849](https://github.com/sympy/sympy/pull/21849) by [@BalasubramanyamEvani](https://github.com/BalasubramanyamEvani))
+
   * Fixed issue with generating latex for some unevaluated negative powers of rational numbers. ([#20264](https://github.com/sympy/sympy/pull/20264) by [@theanshm](https://github.com/theanshm))
 
   * fixed parenthesizing issue of denominators that are powers ([#21612](https://github.com/sympy/sympy/pull/21612) by [@ArunSanganal](https://github.com/ArunSanganal))
