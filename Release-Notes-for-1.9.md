@@ -238,6 +238,12 @@ in addition to the automatic listing below.**
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
 * physics.mechanics
+  * `JointsMethod` is implemented to formulate equations of motion using Body and Joint objects. ([#21759](https://github.com/sympy/sympy/pull/21759) by [@sahilshekhawat](https://github.com/sahilshekhawat) and [@sidhu1012](https://github.com/sidhu1012))
+
+  * Add `.loads` and `bodies` property to `KanesMethod` and `LagrangesMethod`. ([#21759](https://github.com/sympy/sympy/pull/21759) by [@sahilshekhawat](https://github.com/sahilshekhawat) and [@sidhu1012](https://github.com/sidhu1012))
+
+  * `is_rigidbody` property is added to class `Body`. ([#21759](https://github.com/sympy/sympy/pull/21759) by [@sahilshekhawat](https://github.com/sahilshekhawat) and [@sidhu1012](https://github.com/sidhu1012))
+
   * `KanesMethod`  can now take body list and force list in object instantiation. ([#21778](https://github.com/sympy/sympy/pull/21778) by [@sidhu1012](https://github.com/sidhu1012))
 
   * `KanesMethod.kanes_equations` both parameters are optional and can be taken automaticaly if they are passed at object instantiation. ([#21778](https://github.com/sympy/sympy/pull/21778) by [@sidhu1012](https://github.com/sidhu1012))
