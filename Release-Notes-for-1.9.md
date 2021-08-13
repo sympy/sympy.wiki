@@ -417,6 +417,8 @@ in addition to the automatic listing below.**
   * PyMC3 library implementation in `sample` function has been fixed. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
 
 * utilities
+  * Fixed bug in iterables.py and now multiset_permutations can handle [] ([#21864](https://github.com/sympy/sympy/pull/21864) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
+
   * `lambdify` now works with `Heaviside` ([#21573](https://github.com/sympy/sympy/pull/21573) by [@hanspi42](https://github.com/hanspi42))
 
 ## Authors
