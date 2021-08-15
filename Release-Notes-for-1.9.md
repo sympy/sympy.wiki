@@ -190,6 +190,9 @@ in addition to the automatic listing below.**
 * interactive
   - Enable tab completion with `isympy -c python`. ([#21719](https://github.com/sympy/sympy/pull/21719) by [@stevenleeS0ht](https://github.com/stevenleeS0ht))
 
+* logic
+  * Fixed simplification bug when equalities contained certain non-linear expressions. ([#21873](https://github.com/sympy/sympy/pull/21873) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
 * matrices
   * The internal implementation of Matrix and other matrix classes (SparseMatrix etc) is now DomainMatrix. The ZZ and QQ domains are used for matrices with only integer or rational elements. Otherwise the new EXRAW domain is used. This should be backwards compatible although many internal methods and attributes are changed. At the time of this change the DomainMatrix routines are only used for addition and multiplication of matrices and some other simple low-level operations. Further changes will use DomainMatrix routines for operations like `rref`, `det`, `lu` etc and are expected to lead to big speedups for these computations. At this stage those big speedups are not realised but some basic operations such as indexing a matrix like `M[0, 0]` could potentially be slower. The new implementation can be much faster for most operations and is expected to lead to significant speed ups over the next few SymPy releases. ([#21626](https://github.com/sympy/sympy/pull/21626) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
