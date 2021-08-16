@@ -409,6 +409,8 @@ in addition to the automatic listing below.**
   * `solveset` now uses `factor` as a last-resort ([#21276](https://github.com/sympy/sympy/pull/21276) by [@smichr](https://github.com/smichr))
 
 * stats
+  * Added support for positive semi-definite covariance matrix in joint Multivariate normal distribution. ([#21817](https://github.com/sympy/sympy/pull/21817) by [@praneethratna](https://github.com/praneethratna))
+
   * `Moment` no more has `None` in `args`. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
 
   * `CentralMoment` no more has `None` in `args`. ([#21472](https://github.com/sympy/sympy/pull/21472) by [@JSS95](https://github.com/JSS95))
