@@ -12,6 +12,7 @@ My project was to implement various `Joints` and a `JointsMethod` using which on
 
 * [Implement PinJoint and Joint class](https://github.com/sympy/sympy/pull/21564)
 * [Adds angle_between to Physics.vector](https://github.com/sympy/sympy/pull/21600)
+* [Check order of arguments in orient_axis](https://github.com/sympy/sympy/pull/21662)
 * [Implement Sliding Joint](https://github.com/sympy/sympy/pull/21674)
 * [Add new features to class body](https://github.com/sympy/sympy/pull/21689)
 * [Add basis vector to Body](https://github.com/sympy/sympy/pull/21700)
