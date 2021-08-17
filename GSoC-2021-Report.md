@@ -29,3 +29,13 @@ Weekly Meetings: Google Meet
 Blog: https://naveensaigit.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report:-Naveen-Sai---Rational-Solutions-of-Riccati-ODEs
+
+### Mohit Balwani (Refactor the ODE module and make it fast): Aaron Meurer, Oscar Benjamin
+
+Application: https://docs.google.com/document/d/1slfj2CJRgKpmf0zOW93YkxYUDUvutTmkDX6BmsFfmIs/edit?usp=sharing
+
+Weekly Meetings: Google Meet
+
+Blog: https://medium.com/@mohitbalwani.ict17/google-summer-of-code-2021-sympy-week-1-b964a31e31ad
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report:-Mohit-Balwani-Refactor-the-ODE-module-and-make-it-fast
