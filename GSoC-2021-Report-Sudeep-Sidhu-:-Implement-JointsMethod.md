@@ -32,4 +32,4 @@ My project was to implement various `Joints` and a `JointsMethod` using which on
 
 ## Conclusion
 
-This summer has been a great learning experience and has helped me get a good exposure of test-driven development. I plan to continue contributing to SymPy and will also try to help the new contributors. I am grateful to my mentors, [Jason K. Moore](https://github.com/moorepants) and [Nikhil Mann](https://github.com/Sc0rpi0n101) for reviewing my work, giving me valuable suggestions, and being readily available for discussions.
+This summer has been a great learning experience and has helped me get a good exposure of test-driven development. I plan to continue contributing to SymPy and will also try to help the new contributors. I am grateful to my mentors, [Jason K. Moore](https://github.com/moorepants) and [Nikhil Maan](https://github.com/Sc0rpi0n101) for reviewing my work, giving me valuable suggestions, and being readily available for discussions.
