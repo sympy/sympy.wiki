@@ -6,9 +6,11 @@ I'm [Sudeep Sidhu](https://github.com/sidhu1012), a third year undergraduate stu
 
 ## Project Synopsis
 
-My project was to implement various `Joints` and a `JointsMethod` using which one can formulate systems kinetic differential equations and do all the kinematics by itself.
+My project was to implement various `Joints` and a `JointsMethod` using which one can formulate systems kinetic differential equations and do all the kinematics by itself. Weekly progress can be tracked on my [blog](https://sidhu1012.github.io).
 
 ## Pull Requests
+
+### Major
 
 * [Implement PinJoint and Joint class](https://github.com/sympy/sympy/pull/21564)
 * [Adds angle_between to Physics.vector](https://github.com/sympy/sympy/pull/21600)
