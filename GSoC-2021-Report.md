@@ -14,7 +14,7 @@ Report: link to your final report on the wiki
 
 Application: https://docs.google.com/document/d/1dRPdFcJqk0BDDjNcaCvOSDaCo6BCkZV1c8HJYMIogKw/edit?usp=sharing
 
-Weekly Meetings: meet.google.com/ngp-snhc-snk
+Weekly Meetings: https://meet.google.com/ngp-snhc-snk
 
 Blog: https://sidhu1012.github.io/
 
