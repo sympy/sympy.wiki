@@ -20,3 +20,12 @@ Blog: https://sidhu1012.github.io/
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report-Sudeep-Sidhu-:-Implement-JointsMethod
 
+### Naveen Sai (Rational Solutions of Riccati ODEs): Oscar Benjamin, Aaron Meurer, Nijso
+
+Application: https://drive.google.com/file/d/14GyTe_bJJQMxlOqr_3ITSspGDxZNm8ip/view?usp=sharing
+
+Weekly Meetings: Google Meet
+
+Blog: https://naveensaigit.github.io/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report:-Naveen-Sai---Rational-Solutions-of-Riccati-ODEs
