@@ -4,7 +4,7 @@ This report summarizes the work done in my GSoC 2021 project, **Refactor the ODE
 I am Mohit Balwani and I have completed my undergraduate course in Information and Communication Technology from Adani Institute of Infrastructure Engineering.
 
 ## Overview
-The goal of the project is to organise each of the solvers into a class with a consistent interface. Then the main part of `dsolve` can loop over these classes rather than having a monolothic matching function. This will make the code easier to maintain and understand and eliminate the need for global variables.
+The goal of the project is to organise each of the solvers into a class with a consistent interface. Then the main part of `dsolve` can loop over these classes rather than having a monolothic matching function. This will make the code easier to maintain, understand and eliminate the need for global variables.
 My mentors were [Aaron Meurer](https://github.com/asmeurer) (Primary) and [Oscar Benjamin](https://github.com/oscarbenjamin).
 
 ## Work Completed
