@@ -234,6 +234,8 @@ in addition to the automatic listing below.**
   * Created the `handle_end` function to remove redundant duplicate code in the `apply_load` and `remove_load` functions. ([#21248](https://github.com/sympy/sympy/pull/21248) by [@angadsinghsandhu](https://github.com/angadsinghsandhu))
 
 * physics.control
+  * Added `MIMOFeedback` class to support closed-loop MIMO systems. ([#21833](https://github.com/sympy/sympy/pull/21833) by [@akshanshbhatt](https://github.com/akshanshbhatt))
+
   * Added common plots related to control theory. ([#21763](https://github.com/sympy/sympy/pull/21763) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
   * Added Series and Parallel configuration's support for MIMO systems (`MIMOSeries` and `MIMOParallel` classes). ([#21703](https://github.com/sympy/sympy/pull/21703) by [@akshanshbhatt](https://github.com/akshanshbhatt))
