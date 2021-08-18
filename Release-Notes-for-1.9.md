@@ -215,6 +215,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in `parse_latex` function for rendering of `-1` Mul to not evaluate in Add operation ([#21499](https://github.com/sympy/sympy/pull/21499) by [@gxyd](https://github.com/gxyd))
 
 * physics.continuum_mechanics
+  * Added ability to plot shear stress in Beam class and Beam3D class ([#21877](https://github.com/sympy/sympy/pull/21877) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
+
   * Added ability to calculate and plot I.L.D. Moment Equations ([#21871](https://github.com/sympy/sympy/pull/21871) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
 
   * Added ability to calculate and plot I.L.D. Shear Equations ([#21810](https://github.com/sympy/sympy/pull/21810) by [@Psycho-Pirate](https://github.com/Psycho-Pirate))
