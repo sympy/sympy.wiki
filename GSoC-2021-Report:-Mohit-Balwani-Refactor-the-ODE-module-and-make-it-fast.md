@@ -1,7 +1,7 @@
 This report summarizes the work done in my GSoC 2021 project, **Refactor the ODE module and make it fast** with SymPy.  Blog posts with step by step development of the project are available at my medium [profile](https://medium.com/@mohitbalwani.ict17/google-summer-of-code-2021-sympy-week-1-b964a31e31ad).
 
 ## About Me
-I am Mohit Balwani and I have completed my final year of B.Tech in Information and Communication Technology from Adani Institute of Infrastructure Engineering.
+I am Mohit Balwani and I have completed my undergraduate course in Information and Communication Technology from Adani Institute of Infrastructure Engineering.
 
 ## Overview
 The goal of the project is to organise each of the solvers into a class with a consistent interface. Then the main part of `dsolve` can loop over these classes rather than having a monolothic matching function. This will make the code easier to maintain and understand and eliminate the need for global variables.
