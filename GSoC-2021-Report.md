@@ -39,3 +39,13 @@ Weekly Meetings: Google Meet
 Blog: https://medium.com/@mohitbalwani.ict17/google-summer-of-code-2021-sympy-week-1-b964a31e31ad
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report:-Mohit-Balwani-Refactor-the-ODE-module-and-make-it-fast
+
+### Sidharth Mundhra (Improving Series Expansions): Kalevi Suominen, Sachin Agarwal
+
+Application: https://drive.google.com/file/d/1Ce7PGHu-9YRRf06aHHqcaPPJQU_N5Sp4/view?usp=sharing
+
+Weekly Meetings: https://gitter.im/sympy/Series-Limits
+
+Blog: https://0sidharth.github.io
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report:-Improving-Series-Expansion-(Sidharth-Mundhra)
