@@ -380,6 +380,8 @@ in addition to the automatic listing below.**
   * imageset involving Integers will not make linear expressions canonical when they contain Floats ([#21313](https://github.com/sympy/sympy/pull/21313) by [@smichr](https://github.com/smichr))
 
 * simplify
+  * fixed bug in radsimp. ([#21887](https://github.com/sympy/sympy/pull/21887) by [@praneethratna](https://github.com/praneethratna))
+
   * `cse` will no longer generate an error when passed an unevaluated 2-arg Mul with a Rational arg ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
 
   * bottom_up uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
