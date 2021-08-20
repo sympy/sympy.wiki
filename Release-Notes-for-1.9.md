@@ -248,6 +248,9 @@ in addition to the automatic listing below.**
 
   * `from_rational_expression` classmethod added for creating `TransferFunction` objects directly from rational expressions. ([#21634](https://github.com/sympy/sympy/pull/21634) by [@akshanshbhatt](https://github.com/akshanshbhatt) and [@namannimmo10](https://github.com/namannimmo10))
 
+* physics.matrices
+  * Deprecated `mdft`, use `DFT` from `matrices.fourier` instead. ([#20247](https://github.com/sympy/sympy/pull/20247) by [@oscargus](https://github.com/oscargus))
+
 * physics.mechanics
   * `JointsMethod` is implemented to formulate equations of motion using Body and Joint objects. ([#21759](https://github.com/sympy/sympy/pull/21759) by [@sahilshekhawat](https://github.com/sahilshekhawat) and [@sidhu1012](https://github.com/sidhu1012))
 
