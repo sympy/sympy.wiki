@@ -50,7 +50,7 @@ Blog: https://0sidharth.github.io
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report:-Improving-Series-Expansion-(Sidharth-Mundhra)
 
-### Akshansh Bhatt (Improve and Expand Functionalities in Control Module): Naman Gera, Jason K. Moore
+### Akshansh Bhatt (Improve Control Module): Naman Gera, Jason K. Moore
 
 Application: https://docs.google.com/document/d/15p67UKOMBjFUKPzwOQwuj5k_lSwlFHerOVIzK0Jiusk/edit?usp=sharing
 
