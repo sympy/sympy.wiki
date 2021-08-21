@@ -1,5 +1,5 @@
 
-This report summarizes the work done in my GSoC 2021 project under Sympy titled as Creating a Rich Beam Solver and Extending Continuum Mechanics Module. My mentors were [Ishan Joshi](https://github.com/ishanaj) and [Nikhil Maan](https://github.com/Sc0rpi0n101). A step by step development of the project is available at [prakharsaxena.tech](prakharsaxena.tech). 
+This report summarizes the work done in my GSoC 2021 project under Sympy titled as Creating a Rich Beam Solver and Extending Continuum Mechanics Module. My mentors were [Ishan Joshi](https://github.com/ishanaj) and [Nikhil Maan](https://github.com/Sc0rpi0n101). A step by step development of the project is available at [prakharsaxena.tech](https://prakharsaxena.tech/). 
 
 ## About Me
 I am Prakhar Saxena, a fourth-year undergraduate majoring in Civil Engineering from the Indian Institute of Technology (BHU) Varanasi.
