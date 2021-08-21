@@ -391,6 +391,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * Better handling of `Piecewise` of `Piecewise` in `solveset`. ([#21924](https://github.com/sympy/sympy/pull/21924) by [@oscargus](https://github.com/oscargus))
+
   * fixed bug in solvers.solve_linear ([#21862](https://github.com/sympy/sympy/pull/21862) by [@praneethratna](https://github.com/praneethratna))
 
   * `dsolve`: A new solver for Riccati ODEs has been added. Riccati ODEs which have atleast one rational particular solution can now be solved. This solver is a step towards Kovacic's algorithm for second order linear homogeneous ODEs. ([#21459](https://github.com/sympy/sympy/pull/21459) by [@naveensaigit](https://github.com/naveensaigit))
