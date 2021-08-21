@@ -59,3 +59,13 @@ Weekly Meetings: Google Meet
 Blog: https://gsoc-blog.akshansh.me/
 
 Report: https://github.com/akshanshbhatt/GSoC-2021-Final-Report
+
+### Prakhar Saxena (Creating a Rich Beam Solver and Extending Continuum Mechanics Module): Ishan Joshi, Nikhil Maan
+
+Application: https://docs.google.com/document/d/1JHokCL1q06luKb0lKMnGsoYTR7neVEkN_jfsDoyXuak/edit?usp=sharing
+
+Weekly Meetings: https://gitter.im/sympy/RichBeamSolvingSystem
+
+Blog: https://prakharsaxena.tech/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2021-Report-Prakhar-Saxena-:-Creating-a-Rich-Beam-Solver-and-Extending-Continuum-Mechanics-Module
