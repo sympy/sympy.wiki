@@ -375,6 +375,8 @@ in addition to the automatic listing below.**
   * Limit code has better handling of `sign` ([#21589](https://github.com/sympy/sympy/pull/21589) by [@0sidharth](https://github.com/0sidharth))
 
 * sets
+  * Better support for symbolic `Range`. ([#21932](https://github.com/sympy/sympy/pull/21932) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * Fixed a bug in is_subset() ([#21596](https://github.com/sympy/sympy/pull/21596) by [@shashankks0987](https://github.com/shashankks0987) and [@smichr](https://github.com/smichr))
 
   * Fixed a bug in is_subset() ([#21580](https://github.com/sympy/sympy/pull/21580) by [@shashankks0987](https://github.com/shashankks0987))
