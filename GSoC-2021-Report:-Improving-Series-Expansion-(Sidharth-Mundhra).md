@@ -31,6 +31,13 @@ The primary goal of my project was to improve the series expansions capability o
 
 * Improving documentation of `series` related functions
 
+## Issues Opened
+* [#21758: Printing of Piecewise FourierSeries does not terminate on isympy](https://github.com/sympy/sympy/issues/21758)
+* [#21836: Wrong number of terms by nseries](https://github.com/sympy/sympy/issues/21836)
+* [#21838: Deprecation of calculate_series of gruntz](https://github.com/sympy/sympy/issues/21838)
+* [#21843: Deprecation of compute_leading_term](https://github.com/sympy/sympy/issues/21843)
+* [#21938: Series raises an error at infinity for an example which can be solved by aseries](https://github.com/sympy/sympy/issues/21938)
+
 ## Future Work
 
 * A lot of special functions now have an `_eval_as_leading_term` method, but a few remain. It should also be added for them, along with `_eval_nseries` and `_eval_aseries`
