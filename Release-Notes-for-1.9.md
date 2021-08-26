@@ -79,6 +79,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * Fixes `PoleError` by invoking `aseries()` when `series()` fails ([#21948](https://github.com/sympy/sympy/pull/21948) by [@P-Kshitij](https://github.com/P-Kshitij))
+
   * Fixed issue where `is_integer` returned incorrectly for multiplications. ([#21928](https://github.com/sympy/sympy/pull/21928) by [@oscargus](https://github.com/oscargus))
 
   * `Rational**Rational` works better for large numbers. ([#21900](https://github.com/sympy/sympy/pull/21900) by [@oscargus](https://github.com/oscargus))
