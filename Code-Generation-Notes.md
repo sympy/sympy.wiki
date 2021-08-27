@@ -178,6 +178,10 @@ autowrap is also annoying in that f2py itself tends to have issues.
 
 # Other
 
+## SymPyGR
+
+https://github.com/paralab/SymPyGR
+
 ## sympy.utilities.compilef
 
 This is a weird little submodule. It seems to date back to 2008. It isn't
