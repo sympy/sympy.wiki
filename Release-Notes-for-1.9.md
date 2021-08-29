@@ -199,6 +199,12 @@ in addition to the automatic listing below.**
   - Enable tab completion with `isympy -c python`. ([#21719](https://github.com/sympy/sympy/pull/21719) by [@stevenleeS0ht](https://github.com/stevenleeS0ht))
 
 * logic
+  * Pattern based logic simplification is actually used when doing `simplify` with relations. ([#21854](https://github.com/sympy/sympy/pull/21854) by [@oscargus](https://github.com/oscargus))
+
+  * Improved logic simplification, dealing better with some symmetric cases and always producing consistent results. ([#21854](https://github.com/sympy/sympy/pull/21854) by [@oscargus](https://github.com/oscargus))
+
+  * The relational simplification no longer results in symbolic `Min`/`Max`. ([#21854](https://github.com/sympy/sympy/pull/21854) by [@oscargus](https://github.com/oscargus))
+
   * Fixed simplification bug when equalities contained certain non-linear expressions. ([#21873](https://github.com/sympy/sympy/pull/21873) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * matrices
