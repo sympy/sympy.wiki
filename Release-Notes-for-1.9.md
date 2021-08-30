@@ -40,6 +40,9 @@ in addition to the automatic listing below.**
 * functions
   * `Heaviside(0)` now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
 
+* physics.matrices
+  * DEPRECATION: `mdft` was deprecated, use `DFT` from `matrices.fourier` instead. See [#20246](https://github.com/sympy/sympy/pull/20246).
+
 * stats
   * BACKWARDS COMPATIBILITY: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
 
