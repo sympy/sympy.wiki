@@ -416,6 +416,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * A bug when splitting separable systems of equations in solve was fixed. ([#21883](https://github.com/sympy/sympy/pull/21883) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
+
   * Better handling of `Piecewise` of `Piecewise` in `solveset`. ([#21924](https://github.com/sympy/sympy/pull/21924) by [@oscargus](https://github.com/oscargus))
 
   * fixed bug in solvers.solve_linear ([#21862](https://github.com/sympy/sympy/pull/21862) by [@praneethratna](https://github.com/praneethratna))
