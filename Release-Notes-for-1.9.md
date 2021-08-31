@@ -82,6 +82,8 @@ in addition to the automatic listing below.**
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  * The `_sage_` SymPy/Sage interface methods are no longer included with SymPy, but are now initialized on the first use of a `_sage_` method from within Sage. ([#21958](https://github.com/sympy/sympy/pull/21958) by [@mkoeppe](https://github.com/mkoeppe) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * better detection of odd/even/integer for expressions with symbolic powers of even bases ([#21952](https://github.com/sympy/sympy/pull/21952) by [@smichr](https://github.com/smichr))
 
   * Fixes `PoleError` by invoking `aseries()` when `series()` fails ([#21948](https://github.com/sympy/sympy/pull/21948) by [@P-Kshitij](https://github.com/P-Kshitij))
