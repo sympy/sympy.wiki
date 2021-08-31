@@ -202,6 +202,8 @@ in addition to the automatic listing below.**
   - Enable tab completion with `isympy -c python`. ([#21719](https://github.com/sympy/sympy/pull/21719) by [@stevenleeS0ht](https://github.com/stevenleeS0ht))
 
 * logic
+  * `subs` works better when replacing parts of a Boolean expression. ([#21976](https://github.com/sympy/sympy/pull/21976) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * Pattern based logic simplification is actually used when doing `simplify` with relations. ([#21854](https://github.com/sympy/sympy/pull/21854) by [@oscargus](https://github.com/oscargus))
 
   * Improved logic simplification, dealing better with some symmetric cases and always producing consistent results. ([#21854](https://github.com/sympy/sympy/pull/21854) by [@oscargus](https://github.com/oscargus))
