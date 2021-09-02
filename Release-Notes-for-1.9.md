@@ -424,6 +424,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * fixed a bug in nonlinsolve() method in solveset. ([#21929](https://github.com/sympy/sympy/pull/21929) by [@praneethratna](https://github.com/praneethratna))
+
   * fixed bug in solvers.polysys ([#22005](https://github.com/sympy/sympy/pull/22005) by [@praneethratna](https://github.com/praneethratna))
 
   * A bug when splitting separable systems of equations in solve was fixed. ([#21883](https://github.com/sympy/sympy/pull/21883) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
