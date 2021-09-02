@@ -424,6 +424,8 @@ in addition to the automatic listing below.**
   * Modified the Fu transformation `_TR56` to handle odd powers ([#21332](https://github.com/sympy/sympy/pull/21332) by [@meganly](https://github.com/meganly))
 
 * solvers
+  * nonlinsolve properly handles instances of Eq in systems of equations ([#21989](https://github.com/sympy/sympy/pull/21989) by [@alijosephine](https://github.com/alijosephine) and [@smichr](https://github.com/smichr))
+
   * fixed a bug in nonlinsolve() method in solveset. ([#21929](https://github.com/sympy/sympy/pull/21929) by [@praneethratna](https://github.com/praneethratna))
 
   * fixed bug in solvers.polysys ([#22005](https://github.com/sympy/sympy/pull/22005) by [@praneethratna](https://github.com/praneethratna))
