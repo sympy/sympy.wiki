@@ -28,4 +28,7 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* printing
+  * `preview`'s use of `pyglet` now works on Fedora Linux ([#20600](https://github.com/sympy/sympy/pull/20600) by [@jamesjer](https://github.com/jamesjer))
+
 ## Authors
