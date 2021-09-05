@@ -28,6 +28,11 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* polys
+  * Fixed issue with solving quartic polynomial with complex coefficients. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
+  * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
 * printing
   * Fixed a bug where `TheanoPrinter` fails to print Euler's number _e_ (`sympy.core.numbers.Exp1`) ([#20335](https://github.com/sympy/sympy/pull/20335) by [@craymichael](https://github.com/craymichael))
 
