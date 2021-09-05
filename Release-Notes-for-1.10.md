@@ -29,6 +29,8 @@ There are many changes in 1.10 (see below).
 
 
 * printing
+  * Fixed a bug where `TheanoPrinter` fails to print Euler's number _e_ (`sympy.core.numbers.Exp1`) ([#20335](https://github.com/sympy/sympy/pull/20335) by [@craymichael](https://github.com/craymichael))
+
   * `preview`'s use of `pyglet` now works on Fedora Linux ([#20600](https://github.com/sympy/sympy/pull/20600) by [@jamesjer](https://github.com/jamesjer))
 
 ## Authors
