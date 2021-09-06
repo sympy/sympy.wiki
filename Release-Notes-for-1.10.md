@@ -28,6 +28,9 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* core
+  * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
+
 * polys
   * Fixed issue with solving quartic polynomial with complex coefficients. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
