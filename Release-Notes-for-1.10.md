@@ -34,6 +34,8 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * Remove curly braces from subscripted variables in python() and pycode() ([#20806](https://github.com/sympy/sympy/pull/20806) by [@AaronStiff](https://github.com/AaronStiff) and [@oscargus](https://github.com/oscargus))
+
   * Fixed a bug where `TheanoPrinter` fails to print Euler's number _e_ (`sympy.core.numbers.Exp1`) ([#20335](https://github.com/sympy/sympy/pull/20335) by [@craymichael](https://github.com/craymichael))
 
   * `preview`'s use of `pyglet` now works on Fedora Linux ([#20600](https://github.com/sympy/sympy/pull/20600) by [@jamesjer](https://github.com/jamesjer))
