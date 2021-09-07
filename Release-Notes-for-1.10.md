@@ -46,4 +46,7 @@ There are many changes in 1.10 (see below).
 * simplify
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
 
+* solvers
+  * `solveset` correctly solves `arg` when the argument is complex. ([#21925](https://github.com/sympy/sympy/pull/21925) by [@oscargus](https://github.com/oscargus))
+
 ## Authors
