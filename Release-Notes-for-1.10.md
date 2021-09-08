@@ -29,6 +29,8 @@ There are many changes in 1.10 (see below).
 
 
 * core
+  * `match` no longer throws are exception for certain relationals. ([#22047](https://github.com/sympy/sympy/pull/22047) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * polys
