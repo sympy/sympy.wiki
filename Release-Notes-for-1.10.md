@@ -45,6 +45,9 @@ There are many changes in 1.10 (see below).
 
   * `preview`'s use of `pyglet` now works on Fedora Linux ([#20600](https://github.com/sympy/sympy/pull/20600) by [@jamesjer](https://github.com/jamesjer))
 
+* sets
+  * `Range` now has a working `is_empty` method for symbolic ranges. ([#22087](https://github.com/sympy/sympy/pull/22087) by [@oscargus](https://github.com/oscargus))
+
 * simplify
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
 
