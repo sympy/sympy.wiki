@@ -54,4 +54,7 @@ There are many changes in 1.10 (see below).
 * solvers
   * `solveset` correctly solves `arg` when the argument is complex. ([#21925](https://github.com/sympy/sympy/pull/21925) by [@oscargus](https://github.com/oscargus))
 
+* utilities
+  * Fixed issue with incorrect lamdifying behaviour of `Mod` when `modules = []`. ([#22080](https://github.com/sympy/sympy/pull/22080) by [@bjodah](https://github.com/bjodah))
+
 ## Authors
