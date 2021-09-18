@@ -149,6 +149,8 @@ in addition to the automatic listing below.**
   - No longer use deprecated distutils. Previously a deprecation warning was seen when importing sympy on Python 3.10. ([#22039](https://github.com/sympy/sympy/pull/22039) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  - Improve sign(..., evaluate=False).doit(). ([#22112](https://github.com/sympy/sympy/pull/22112) by [@eagleoflqj](https://github.com/eagleoflqj) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * "change of variables" instead of calculate each redundant patterns ([#21546](https://github.com/sympy/sympy/pull/21546) by [@bjodah](https://github.com/bjodah), [@Nornort](https://github.com/Nornort), [@robinechuca](https://github.com/robinechuca), and [@smichr](https://github.com/smichr))
 
   * Added `polylog` nseries expansion ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
@@ -238,6 +240,8 @@ in addition to the automatic listing below.**
   * `primerange` now accepts a single argument, a,  which gives the range [2, a) ([#21321](https://github.com/sympy/sympy/pull/21321) by [@smichr](https://github.com/smichr))
 
 * parsing
+  - Support evaluate=False for common functions in parse_expr. ([#22112](https://github.com/sympy/sympy/pull/22112) by [@eagleoflqj](https://github.com/eagleoflqj) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `parse_expr` will no longer cast Symbols in `local_dict` to Function ([#21586](https://github.com/sympy/sympy/pull/21586) by [@smichr](https://github.com/smichr))
 
   *  `parse_latex` does not introduce a factor of -1 on numbers ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
