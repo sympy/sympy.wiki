@@ -20,6 +20,8 @@ or if you use Anaconda
 
 ## Highlights
 
+  * The internal implementation of Matrix and other matrix classes (SparseMatrix etc) is now DomainMatrix. The ZZ and QQ domains are used for matrices with only integer or rational elements. Otherwise the new EXRAW domain is used. This should be backwards compatible although many internal methods and attributes are changed. At the time of this change the DomainMatrix routines are only used for addition and multiplication of matrices and some other simple low-level operations. Further changes will use DomainMatrix routines for operations like `rref`, `det`, `lu` etc and are expected to lead to big speedups for these computations. At this stage those big speedups are not realised but some basic operations such as indexing a matrix like `M[0, 0]` could potentially be slower. The new implementation can be much faster for most operations and is expected to lead to significant speed ups over the next few SymPy releases. ([#21626](https://github.com/sympy/sympy/pull/21626) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 There are many changes in 1.9 (see below).
 
 ## Backwards compatibility breaks and deprecations
@@ -28,28 +30,42 @@ There are many changes in 1.9 (see below).
 [deprecations](https://github.com/sympy/sympy/wiki/Deprecating-policy) here,
 in addition to the automatic listing below.**
 
-* assumptions
-  - `func` property of `AppliedPredicate` returns `AppliedPredicate` class instead of unapplied predicate object. User must use `function` property to get the predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+There are a number of changes and deprecations listed below. Most of these are really internal changes but they are listed here because in some cases it is hard to know if e.g. a downstream library has subclassed a SymPy class and modified its internals in an unexpected way. Few of the changes affect documented usage of SymPy.
 
-  - `args` property of `AppliedPredicate` returns unapplied predicate object and arguments. User must use `arguments` property to get the arguments without unapplied predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+* assumptions
+  - CHANGE: The `func` property of `AppliedPredicate` returns `AppliedPredicate` class instead of unapplied predicate object. User must use `function` property to get the predicate. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - CHANGE: The `args` property of `AppliedPredicate` returns unapplied predicate object and arguments. User must use `arguments` property to get the arguments without the unapplied predicate. This breaks backwards compatibility. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * core
-    * `rewrite()` method is redesigned. It is now encouraged to define `_eval_rewrite()` method instead of `_eval_rewrite_as_[...]()` method. If user code had overridden `_eval_rewrite()` method, this change may raise backwards incompatibility issue.
+    * CHANGE: `rewrite()` method is redesigned. It is now encouraged to define `_eval_rewrite()` method instead of `_eval_rewrite_as_[...]()` method. [@JSS95](https://github.com/JSS95)
+
     * `_rewrite()` method is defined for `Basic`. If user code had defined `_rewrite()` method, this change may raise backwards incompatibility issue.
 
 * functions
-  * `Heaviside(0)` now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
+  * CHANGE: `Heaviside(0)` now returns 1/2 instead of being undefined. ([#21452](https://github.com/sympy/sympy/pull/21452) by [@hanspi42](https://github.com/hanspi42))
+
+* integrals
+  * DEPRECATION: Using `laplace_transform` with a `Matrix` and without passing `noconds=True` is now deprecated. The behaviour of this function will change in future to return the conditions separately from the Matrix. The new behaviour can be obtained by passing the keyword argument `legacy_matrix=False`. ([#21496](https://github.com/sympy/sympy/pull/21496) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* matrices
+  * DEPRECATION: Using non-Expr elements in a Matrix is now deprecated. ([#21496](https://github.com/sympy/sympy/pull/21496) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * INCOMPATIBLE CHANGE: The `smith_normal_form` function now requires an ordinary `Matrix` as input rather than a `RawMatrix`. ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * INCOMPATIBLE CHANGE: The `RawMatrix` class has been removed. Use `Matrix`, `DomainMatrix` or `PolyMatrix` instead depending on the application. ([#21402](https://github.com/sympy/sympy/pull/21402) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * physics.matrices
   * DEPRECATION: `mdft` was deprecated, use `DFT` from `matrices.fourier` instead. See [#20246](https://github.com/sympy/sympy/pull/20246).
 
+* polys
+  * INCOMPATIBLE CHANGE: The (internal) PolyMatrix class has been changed and now requires generators to be provided on construction. ([#21441](https://github.com/sympy/sympy/pull/21441) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * stats
-  * BACKWARDS COMPATIBILITY: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
+  * INCOMPATIBLE CHANGE: `sample` now returns samples as float and arrays instead of an iterator. This restores and extends the behavior from SymPy 1.6 which was changed to an iterator in 1.7. Use `sample_iter` to get an iterator consistently in all versions of SymPy. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
 
   * DEPRECATION: `numsamples` parameter in `sample` function is now deprecated. The parameter was added in SymPy 1.7 and continues to work but will emit a DeprecationWarning. The parameter will be removed in a future release. ([#21590](https://github.com/sympy/sympy/pull/21590) by [@mostlyaman](https://github.com/mostlyaman))
 
-  * `Moment` no more has `None` in `args`.
-  * `CentralMoment` no more has `None` in `args`.
 
 ## Changes
 
