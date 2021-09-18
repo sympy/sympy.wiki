@@ -33,6 +33,12 @@ There are many changes in 1.10 (see below).
 
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
+* functions
+  * Improve sign(..., evaluate=False).doit(). ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
+
+* parsing
+  * Support evaluate=False for common functions in parse_expr. ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
+
 * physics.optics
   - lens_makers_formula() in sympy/physics/optics/utils.py can now calculate focal length of thick and plano lenses. ([#20169](https://github.com/sympy/sympy/pull/20169) by [@sidhu1012](https://github.com/sidhu1012))
 
