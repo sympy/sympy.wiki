@@ -48,6 +48,8 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * Fixed LaTeX printing of `ZeroMatrix` and `OneMatrix` ([#22116](https://github.com/sympy/sympy/pull/22116) by [@oscargus](https://github.com/oscargus))
+
   * Better LaTeX printing of symbolic `Range`. ([#22088](https://github.com/sympy/sympy/pull/22088) by [@oscargus](https://github.com/oscargus))
 
   * Corrected C-printing of `Mod` (for negative divisors) ([#22089](https://github.com/sympy/sympy/pull/22089) by [@oscargus](https://github.com/oscargus))
