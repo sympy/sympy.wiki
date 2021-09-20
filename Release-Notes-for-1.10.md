@@ -36,6 +36,9 @@ There are many changes in 1.10 (see below).
 * functions
   * Improve sign(..., evaluate=False).doit(). ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
+* matrices
+  * It is now possible to use `.det()` on matrix symbols and matrix expressions. ([#22114](https://github.com/sympy/sympy/pull/22114) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
 * parsing
   * Support evaluate=False for common functions in parse_expr. ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
