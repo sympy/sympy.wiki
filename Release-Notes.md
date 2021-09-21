@@ -2,7 +2,7 @@ Here are release notes for SymPy releases.
 
 [[Release Notes for 1.9 (development)|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.9]]
 
-[[Release Notes for 1.8 (development)|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.8]]
+[[Release Notes for 1.8|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.8]]
 
 [[Release Notes for 1.7.1|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.7.1]]
 
