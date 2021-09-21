@@ -87,7 +87,7 @@ If you'd like to improve the documentation you can edit in one of two places:
 
 Both of these end up displayed on the documentation website:
 
-1. Example rendered prose: http://docs.sympy.org/latest/guide.html and it's corresponding source: https://github.com/sympy/sympy/blob/master/doc/src/guide.rst
+1. Example rendered prose: https://docs.sympy.org/dev/guides/index.html and it's corresponding source: https://github.com/sympy/sympy/tree/master/doc/src/guides
 2. Example rendered docstrings: http://docs.sympy.org/latest/modules/core.html and the corresponding source: https://github.com/sympy/sympy/blob/master/sympy/core/sympify.py#L55
 
 \* Every function and class in SymPy has a string below call signature explaining the use of the object. This is what is displayed in Python when you type `help(function_name)`.
