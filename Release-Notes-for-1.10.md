@@ -28,6 +28,9 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* combinatorics
+  * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
+
 * core
   * Expr.coeff improved in handling of non-commutative sums ([#22140](https://github.com/sympy/sympy/pull/22140) by [@smichr](https://github.com/smichr) and [@t-ens](https://github.com/t-ens))
 
