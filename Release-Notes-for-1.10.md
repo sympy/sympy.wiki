@@ -50,6 +50,8 @@ There are many changes in 1.10 (see below).
   - lens_makers_formula() in sympy/physics/optics/utils.py can now calculate focal length of thick and plano lenses. ([#20169](https://github.com/sympy/sympy/pull/20169) by [@sidhu1012](https://github.com/sidhu1012))
 
 * polys
+  - nroots() now checks with extra precision by default for roots. ([#20737](https://github.com/sympy/sympy/pull/20737) by [@kc611](https://github.com/kc611))
+
   * Fixed issue with solving quartic polynomial with complex coefficients. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
