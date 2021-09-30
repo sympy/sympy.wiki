@@ -34,6 +34,8 @@ in addition to the automatic listing below.**
 
 There are a number of changes and deprecations listed below. Most of these are really internal changes but they are listed here because in some cases it is hard to know if e.g. a downstream library has subclassed a SymPy class and modified its internals in an unexpected way. Few of the changes affect documented usage of SymPy.
 
+* The next version of SymPy will be 1.10. If your code checks `sympy.__version__` be sure it will handle this version properly. 
+
 * assumptions
   - CHANGE: The `func` property of `AppliedPredicate` returns `AppliedPredicate` class instead of unapplied predicate object. User must use `function` property to get the predicate. ([#20847](https://github.com/sympy/sympy/pull/20847) by [@JSS95](https://github.com/JSS95) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
