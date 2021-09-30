@@ -169,8 +169,6 @@ There are a number of changes and deprecations listed below. Most of these are r
 * functions
   - Improve sign(..., evaluate=False).doit(). ([#22112](https://github.com/sympy/sympy/pull/22112) by [@eagleoflqj](https://github.com/eagleoflqj) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
-  * "change of variables" instead of calculate each redundant patterns ([#21546](https://github.com/sympy/sympy/pull/21546) by [@bjodah](https://github.com/bjodah), [@Nornort](https://github.com/Nornort), [@robinechuca](https://github.com/robinechuca), and [@smichr](https://github.com/smichr))
-
   * Added `polylog` nseries expansion ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
 
   * Fixes bug in `erf` nseries expansion leading to wrong number of terms ([#21775](https://github.com/sympy/sympy/pull/21775) by [@0sidharth](https://github.com/0sidharth))
@@ -515,5 +513,7 @@ There are a number of changes and deprecations listed below. Most of these are r
   * Fixed bug in iterables.py and now multiset_permutations can handle [] ([#21864](https://github.com/sympy/sympy/pull/21864) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
 
   * `lambdify` now works with `Heaviside` ([#21573](https://github.com/sympy/sympy/pull/21573) by [@hanspi42](https://github.com/hanspi42))
+
+  * Add `cse` argument to `lambdify`. ([#21546](https://github.com/sympy/sympy/pull/21546) by [@bjodah](https://github.com/bjodah), [@Nornort](https://github.com/Nornort), [@robinechuca](https://github.com/robinechuca), and [@smichr](https://github.com/smichr))
 
 ## Authors
