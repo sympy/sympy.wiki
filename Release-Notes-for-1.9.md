@@ -442,7 +442,7 @@ There are a number of changes and deprecations listed below. Most of these are r
 * simplify
   * fixed bug in radsimp. ([#21887](https://github.com/sympy/sympy/pull/21887) by [@praneethratna](https://github.com/praneethratna))
 
-  * `cse` will no longer generate an error when passed an unevaluated 2-arg Mul with a Rational arg ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr))
+  * `cse` will no longer generate an error when passed an unevaluated 2-arg Mul with a Rational arg ([#21518](https://github.com/sympy/sympy/pull/21518) by [@smichr](https://github.com/smichr)); in addition the expression can be returned as the same type of the input with keyword `list=False` ([#21546](https://github.com/sympy/sympy/pull/21546) by [@robinechuca](https://github.com/robinechuca)
 
   * bottom_up uses exact equality testing so 0.5 can be changed to 1/2 ([#21508](https://github.com/sympy/sympy/pull/21508) by [@smichr](https://github.com/smichr))
 
