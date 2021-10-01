@@ -83,6 +83,8 @@ There are many changes in 1.10 (see below).
   * `preview`'s use of `pyglet` now works on Fedora Linux ([#20600](https://github.com/sympy/sympy/pull/20600) by [@jamesjer](https://github.com/jamesjer))
 
 * series
+  * Fixed a bug due to insufficient power simplification in limits ([#22182](https://github.com/sympy/sympy/pull/22182) by [@0sidharth](https://github.com/0sidharth))
+
   * fixed bug in Order.contains ([#22170](https://github.com/sympy/sympy/pull/22170) by [@praneethratna](https://github.com/praneethratna))
 
 * sets
