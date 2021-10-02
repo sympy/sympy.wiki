@@ -39,9 +39,14 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `piecewise_fold` has the option to avoid evaluation ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
+
   - Conjugate class now has an inverse method so it should work better in the solvers. ([#20720](https://github.com/sympy/sympy/pull/20720) by [@kc611](https://github.com/kc611))
 
   * Improve sign(..., evaluate=False).doit(). ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
+
+* integrals
+  * a bug in indefinite meijerg integration was fixed ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
 
 * matrices
   * It is now possible to use `.det()` on matrix symbols and matrix expressions. ([#22114](https://github.com/sympy/sympy/pull/22114) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
