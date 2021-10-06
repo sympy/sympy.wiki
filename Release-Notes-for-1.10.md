@@ -29,6 +29,8 @@ There are many changes in 1.10 (see below).
 
 
 * combinatorics
+  *  Added fifth Schur number (160) and better lower bounds. ([#22225](https://github.com/sympy/sympy/pull/22225) by [@oscargus](https://github.com/oscargus))
+
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
 
 * core
