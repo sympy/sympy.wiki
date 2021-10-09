@@ -68,6 +68,8 @@ There are many changes in 1.10 (see below).
   * Fixed deprecation warning when pow exponent is malformed ([#22167](https://github.com/sympy/sympy/pull/22167) by [@blackyblack](https://github.com/blackyblack))
 
 * polys
+  * Faster root computation for two-term polynomials with large integer constant. ([#22243](https://github.com/sympy/sympy/pull/22243) by [@oscargus](https://github.com/oscargus))
+
   * The `sympy.polys.numberfields` module was refactored into a package with a number of submodules. ([#22234](https://github.com/sympy/sympy/pull/22234) by [@skieffer](https://github.com/skieffer))
 
   - nroots() now checks with extra precision by default for roots. ([#20737](https://github.com/sympy/sympy/pull/20737) by [@kc611](https://github.com/kc611))
