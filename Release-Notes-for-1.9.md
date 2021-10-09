@@ -1,9 +1,9 @@
 These are the release notes for SymPy 1.9. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.9 has not been released yet.
+SymPy 1.9 was released on 9th October 2021
 
-This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9, and
+This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9, 3.10 and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
