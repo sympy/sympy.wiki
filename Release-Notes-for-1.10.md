@@ -56,6 +56,8 @@ There are many changes in 1.10 (see below).
   * Improve sign(..., evaluate=False).doit(). ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
 * integrals
+  * Minor fix in case of constant gcd in Risch. ([#22283](https://github.com/sympy/sympy/pull/22283) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * a bug in indefinite meijerg integration was fixed ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
 
 * matrices
