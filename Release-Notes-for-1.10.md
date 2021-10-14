@@ -43,6 +43,8 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Better assumption support for error functions. ([#22261](https://github.com/sympy/sympy/pull/22261) by [@oscargus](https://github.com/oscargus))
+
   * `piecewise_fold` has the option to avoid evaluation ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
 
   - Conjugate class now has an inverse method so it should work better in the solvers. ([#20720](https://github.com/sympy/sympy/pull/20720) by [@kc611](https://github.com/kc611))
