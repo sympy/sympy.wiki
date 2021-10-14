@@ -34,6 +34,8 @@ There are many changes in 1.10 (see below).
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
 
 * core
+  * fixed bug in mul.py related to sign of `zoo`. ([#22281](https://github.com/sympy/sympy/pull/22281) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
+
   * added a functionality for count_ops to distinguish user-defined functions from other types of objects. ([#22229](https://github.com/sympy/sympy/pull/22229) by [@praneethratna](https://github.com/praneethratna))
 
   * Expr.coeff improved in handling of non-commutative sums ([#22140](https://github.com/sympy/sympy/pull/22140) by [@smichr](https://github.com/smichr) and [@t-ens](https://github.com/t-ens))
