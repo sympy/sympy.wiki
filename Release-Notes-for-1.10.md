@@ -45,6 +45,8 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Better zero detection for `LambertW` and some hyperbolic and trigonometric functions. ([#21979](https://github.com/sympy/sympy/pull/21979) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * Better assumption support for error functions. ([#22261](https://github.com/sympy/sympy/pull/22261) by [@oscargus](https://github.com/oscargus))
 
   * `piecewise_fold` has the option to avoid evaluation ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
