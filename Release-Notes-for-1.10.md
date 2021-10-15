@@ -34,6 +34,8 @@ There are many changes in 1.10 (see below).
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
 
 * core
+  * `Expr.could_extract_minus_sign` is strictly literal about removing a leading sign on Mul or canonically preferring `-a` over `a` based on the explicit sign of each term (not on the net sign of each factor of the term) ([#22232](https://github.com/sympy/sympy/pull/22232) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * `exp` is handled the same as `Pow` wrt `extract_multiplicatively` ([#22270](https://github.com/sympy/sympy/pull/22270) by [@smichr](https://github.com/smichr))
 
   * fixed bug in mul.py related to sign of `zoo`. ([#22281](https://github.com/sympy/sympy/pull/22281) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
@@ -118,6 +120,8 @@ There are many changes in 1.10 (see below).
   * `Range` now has a working `is_empty` method for symbolic ranges. ([#22087](https://github.com/sympy/sympy/pull/22087) by [@oscargus](https://github.com/oscargus))
 
 * simplify
+  * `signsimp` will extract a minus sign from an Add more reliably when evaluate=False ([#22232](https://github.com/sympy/sympy/pull/22232) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
 
 * solvers
