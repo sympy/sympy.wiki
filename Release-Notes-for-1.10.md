@@ -65,6 +65,8 @@ There are many changes in 1.10 (see below).
   * a bug in indefinite meijerg integration was fixed ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * Access the Hermite normal form function from polys ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
+
   * It is now possible to use `.det()` on matrix symbols and matrix expressions. ([#22114](https://github.com/sympy/sympy/pull/22114) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * parsing
@@ -80,6 +82,16 @@ There are many changes in 1.10 (see below).
   * Fixed deprecation warning when pow exponent is malformed ([#22167](https://github.com/sympy/sympy/pull/22167) by [@blackyblack](https://github.com/blackyblack))
 
 * polys
+  * Hermite normal form ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
+
+  * Utilities for non-invertible matrices ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
+
+  * Additions to DomainMatrix: columnspace, rowspace, is_upper, is_lower, is_square, rank ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
+
+  * Supply setitem method in DDM class ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
+
+  * IntegerPowerable class: supports powering for classes that define `__mul__` ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
+
   * Remove some expensive and redundant convert operations when calculating syzygies ([#22273](https://github.com/sympy/sympy/pull/22273) by [@isuruf](https://github.com/isuruf))
 
   * Faster root computation for two-term polynomials with large integer constant. ([#22243](https://github.com/sympy/sympy/pull/22243) by [@oscargus](https://github.com/oscargus))
