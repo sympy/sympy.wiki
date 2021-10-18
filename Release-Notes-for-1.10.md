@@ -149,4 +149,7 @@ There are many changes in 1.10 (see below).
 * utilities
   * Fixed issue with incorrect lamdifying behaviour of `Mod` when `modules = []`. ([#22080](https://github.com/sympy/sympy/pull/22080) by [@bjodah](https://github.com/bjodah))
 
+* other
+  * Type hints were added to silence all mypy errors in the sympy codebase. ([#22212](https://github.com/sympy/sympy/pull/22212) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 ## Authors
