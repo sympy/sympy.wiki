@@ -102,6 +102,8 @@ There are a number of changes and deprecations listed below. Most of these are r
   * Fixed a bug in the code optimization for `expm1` ([#21531](https://github.com/sympy/sympy/pull/21531) by [@lcontento](https://github.com/lcontento))
 
 * core
+  - Fixed unpickling of pickles created using older versions (<1.9) of SymPy. ([#22245](https://github.com/sympy/sympy/pull/22245) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug that preventing `Float` from being unpickled in SageMath was fixed. ([#21996](https://github.com/sympy/sympy/pull/21996) by [@mkoeppe](https://github.com/mkoeppe))
 
   * The `_sage_` SymPy/Sage interface methods are no longer included with SymPy, but are now initialized on the first use of a `_sage_` method from within Sage. ([#21958](https://github.com/sympy/sympy/pull/21958) by [@mkoeppe](https://github.com/mkoeppe) and [@oscarbenjamin](https://github.com/oscarbenjamin))
