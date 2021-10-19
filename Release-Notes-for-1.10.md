@@ -52,6 +52,10 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Piecewise will always process True/False conditions, even if `evaluate=False` ([#22319](https://github.com/sympy/sympy/pull/22319) by [@smichr](https://github.com/smichr))
+
+  * Piecewise will use global `evaluate` setting if present ([#22319](https://github.com/sympy/sympy/pull/22319) by [@smichr](https://github.com/smichr))
+
   * Better zero detection for `LambertW` and some hyperbolic and trigonometric functions. ([#21979](https://github.com/sympy/sympy/pull/21979) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * Better assumption support for error functions. ([#22261](https://github.com/sympy/sympy/pull/22261) by [@oscargus](https://github.com/oscargus))
