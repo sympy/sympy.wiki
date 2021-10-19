@@ -154,6 +154,10 @@ There are many changes in 1.10 (see below).
   * `solveset` correctly solves `arg` when the argument is complex. ([#21925](https://github.com/sympy/sympy/pull/21925) by [@oscargus](https://github.com/oscargus))
 
 * utilities
+  * `postorder_traversal` is moved from `utilities.iterables` to `core.traversal`. ([#22323](https://github.com/sympy/sympy/pull/22323) by [@oscargus](https://github.com/oscargus))
+
+  * `interactive_traversal` is moved from `utilities.iterables` to `interactive.traversal`. ([#22323](https://github.com/sympy/sympy/pull/22323) by [@oscargus](https://github.com/oscargus))
+
   * Fixed issue with incorrect lamdifying behaviour of `Mod` when `modules = []`. ([#22080](https://github.com/sympy/sympy/pull/22080) by [@bjodah](https://github.com/bjodah))
 
 * other
