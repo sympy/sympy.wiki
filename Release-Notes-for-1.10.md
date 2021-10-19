@@ -33,6 +33,9 @@ There are many changes in 1.10 (see below).
 
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
 
+* concrete
+  * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
+
 * core
   * `Expr.could_extract_minus_sign` is strictly literal about removing a leading sign on Mul or canonically preferring `-a` over `a` based on the explicit sign of each term (not on the net sign of each factor of the term) ([#22232](https://github.com/sympy/sympy/pull/22232) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
