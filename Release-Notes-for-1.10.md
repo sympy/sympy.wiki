@@ -117,6 +117,8 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * Better support for Boolean functions (`Xor`, `Implies`, etc) in code generation through rewriting. ([#22311](https://github.com/sympy/sympy/pull/22311) by [@oscargus](https://github.com/oscargus))
+
   - Fixed issue with printing latex of unevaluated `Mul` with fractions ([#21101](https://github.com/sympy/sympy/pull/21101) by [@iam-abbas](https://github.com/iam-abbas))
 
   * Fixed LaTeX printing of `ZeroMatrix` and `OneMatrix` ([#22116](https://github.com/sympy/sympy/pull/22116) by [@oscargus](https://github.com/oscargus))
