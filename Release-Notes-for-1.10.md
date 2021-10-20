@@ -37,6 +37,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * BREAKING CHANGE: `core.trace` with class `Tr` moved to `physics.quantum.trace`. ([#22297](https://github.com/sympy/sympy/pull/22297) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * `Expr.could_extract_minus_sign` is strictly literal about removing a leading sign on Mul or canonically preferring `-a` over `a` based on the explicit sign of each term (not on the net sign of each factor of the term) ([#22232](https://github.com/sympy/sympy/pull/22232) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * `exp` is handled the same as `Pow` wrt `extract_multiplicatively` ([#22270](https://github.com/sympy/sympy/pull/22270) by [@smichr](https://github.com/smichr))
