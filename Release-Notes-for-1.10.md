@@ -76,6 +76,8 @@ There are many changes in 1.10 (see below).
   * a bug in indefinite meijerg integration was fixed ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
 
 * logic
+  * Many more functions added to documentation. ([#22222](https://github.com/sympy/sympy/pull/22222) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
+
   * `integer_to_term` will now raise an error for negative args or when the requested size is too small; use of `ibin` is recommended ([#22301](https://github.com/sympy/sympy/pull/22301) by [@smichr](https://github.com/smichr))
 
 * matrices
