@@ -54,6 +54,8 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Piecewise.eval is faster: removed steps that should be in simplification ([#22286](https://github.com/sympy/sympy/pull/22286) by [@smichr](https://github.com/smichr))
+
   * Some functions were numerically evaluated at incorrect precision. ([#22325](https://github.com/sympy/sympy/pull/22325) by [@oscargus](https://github.com/oscargus))
 
   * Piecewise will always process True/False conditions, even if `evaluate=False` ([#22319](https://github.com/sympy/sympy/pull/22319) by [@smichr](https://github.com/smichr))
