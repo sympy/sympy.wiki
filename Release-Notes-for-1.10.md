@@ -34,6 +34,8 @@ There are many changes in 1.10 (see below).
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
 
 * concrete
+  * fixed an issue with the use of Range (with an argument of -oo) as s Sum/Product variable range ([#22363](https://github.com/sympy/sympy/pull/22363) by [@smichr](https://github.com/smichr))
+
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
