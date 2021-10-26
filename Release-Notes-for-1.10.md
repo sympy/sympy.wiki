@@ -85,6 +85,8 @@ There are many changes in 1.10 (see below).
   * `integer_to_term` will now raise an error for negative args or when the requested size is too small; use of `ibin` is recommended ([#22301](https://github.com/sympy/sympy/pull/22301) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * `SparseMatrix` can now be imported from `sympy.matrices.sparse` like `Matrix` can be imported from `dense`; both can still be imported from `sympy.matrices` ([#22370](https://github.com/sympy/sympy/pull/22370) by [@smichr](https://github.com/smichr))
+
   * Access the Hermite normal form function from polys ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
 
   * It is now possible to use `.det()` on matrix symbols and matrix expressions. ([#22114](https://github.com/sympy/sympy/pull/22114) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
