@@ -74,6 +74,9 @@ There are many changes in 1.10 (see below).
 
   * Improve sign(..., evaluate=False).doit(). ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
+* geometry
+  * `Line` class can now define horizontal and vertical lines using `Eq` ([#22369](https://github.com/sympy/sympy/pull/22369) by [@praneethratna](https://github.com/praneethratna))
+
 * integrals
   * Minor fix in case of constant gcd in Risch. ([#22283](https://github.com/sympy/sympy/pull/22283) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
