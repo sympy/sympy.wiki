@@ -170,6 +170,9 @@ There are many changes in 1.10 (see below).
 
   * `solveset` correctly solves `arg` when the argument is complex. ([#21925](https://github.com/sympy/sympy/pull/21925) by [@oscargus](https://github.com/oscargus))
 
+* tensor
+  - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
+
 * utilities
   * `postorder_traversal` is moved from `utilities.iterables` to `core.traversal`. ([#22323](https://github.com/sympy/sympy/pull/22323) by [@oscargus](https://github.com/oscargus))
 
