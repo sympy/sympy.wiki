@@ -56,6 +56,8 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * combinatorial numbers enumeration function for deranngements, nD, added that is similar to nP, nC and nT. ([#21903](https://github.com/sympy/sympy/pull/21903) by [@rathmann](https://github.com/rathmann) and [@smichr](https://github.com/smichr))
+
   * arg will no longer nest past 3 levels for generic arg; 2 level for real arg ([#22402](https://github.com/sympy/sympy/pull/22402) by [@smichr](https://github.com/smichr))
 
   * Piecewise.eval is faster: removed steps that should be in simplification ([#22286](https://github.com/sympy/sympy/pull/22286) by [@smichr](https://github.com/smichr))
@@ -182,6 +184,8 @@ There are many changes in 1.10 (see below).
   - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * iterables function for generating derangements of a sequence was added ([#21903](https://github.com/sympy/sympy/pull/21903) by [@rathmann](https://github.com/rathmann) and [@smichr](https://github.com/smichr))
+
   * `postorder_traversal` is moved from `utilities.iterables` to `core.traversal`. ([#22323](https://github.com/sympy/sympy/pull/22323) by [@oscargus](https://github.com/oscargus))
 
   * `interactive_traversal` is moved from `utilities.iterables` to `interactive.traversal`. ([#22323](https://github.com/sympy/sympy/pull/22323) by [@oscargus](https://github.com/oscargus))
