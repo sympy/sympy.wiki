@@ -195,6 +195,8 @@ There are many changes in 1.10 (see below).
   * Fixed issue with incorrect lamdifying behaviour of `Mod` when `modules = []`. ([#22080](https://github.com/sympy/sympy/pull/22080) by [@bjodah](https://github.com/bjodah))
 
 * other
+  * manual file-hander pitfall was removed ([#22410](https://github.com/sympy/sympy/pull/22410) by [@NaelsonDouglas](https://github.com/NaelsonDouglas) and [@python-pitfalls](https://github.com/python-pitfalls))
+
   * Type hints were added to silence all mypy errors in the sympy codebase. ([#22212](https://github.com/sympy/sympy/pull/22212) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
