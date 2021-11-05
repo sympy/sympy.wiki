@@ -29,6 +29,10 @@ There are many changes in 1.10 (see below).
 
 
 * combinatorics
+  * `Subset` is now no longer a subclass of `Basic`. ([#22421](https://github.com/sympy/sympy/pull/22421) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
+  * bug fix: comparisons between `Subset`s no longer always return `True`. ([#22421](https://github.com/sympy/sympy/pull/22421) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
   *  Added fifth Schur number (160) and better lower bounds. ([#22225](https://github.com/sympy/sympy/pull/22225) by [@oscargus](https://github.com/oscargus))
 
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
