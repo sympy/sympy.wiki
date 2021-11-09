@@ -43,6 +43,14 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * a Float(0) is retained during negation and simplification ([#22441](https://github.com/sympy/sympy/pull/22441) by [@smichr](https://github.com/smichr))
+
+  * Float(0)**-oo is now zoo instead of oo ([#22441](https://github.com/sympy/sympy/pull/22441) by [@smichr](https://github.com/smichr))
+
+  * there is better detection of small (|x| < 1) and large numbers raised to oo or -oo ([#22441](https://github.com/sympy/sympy/pull/22441) by [@smichr](https://github.com/smichr))
+
+  * subs will handle +/-oo and zoo before other replacements to help guard against evaluating indeterminate forms ([#22441](https://github.com/sympy/sympy/pull/22441) by [@smichr](https://github.com/smichr))
+
   * Evaluation of expressions involving zoo is now handled properly in evalf without raising obscure exceptions. ([#22211](https://github.com/sympy/sympy/pull/22211) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * BREAKING CHANGE: `core.trace` with class `Tr` moved to `physics.quantum.trace`. ([#22297](https://github.com/sympy/sympy/pull/22297) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
