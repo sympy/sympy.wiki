@@ -221,6 +221,8 @@ There are many changes in 1.10 (see below).
   - Always return `Derivative` instance from `_diff_conditional` in `operators.py` since the `coeffs` may be functions of the base scalars even if `expr` is not ([#20047](https://github.com/sympy/sympy/pull/20047) by [@lindsayad](https://github.com/lindsayad) and [@smichr](https://github.com/smichr))
 
 * other
+  * Use MathJax version 3 in the docs ([#22467](https://github.com/sympy/sympy/pull/22467) by [@asmeurer](https://github.com/asmeurer))
+
   * manual file-hander pitfall was removed ([#22410](https://github.com/sympy/sympy/pull/22410) by [@NaelsonDouglas](https://github.com/NaelsonDouglas) and [@python-pitfalls](https://github.com/python-pitfalls))
 
   * Type hints were added to silence all mypy errors in the sympy codebase. ([#22212](https://github.com/sympy/sympy/pull/22212) by [@oscarbenjamin](https://github.com/oscarbenjamin))
