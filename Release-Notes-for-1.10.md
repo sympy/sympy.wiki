@@ -134,6 +134,8 @@ There are many changes in 1.10 (see below).
   * Fixed deprecation warning when pow exponent is malformed ([#22167](https://github.com/sympy/sympy/pull/22167) by [@blackyblack](https://github.com/blackyblack))
 
 * polys
+  * The `poly` function and `as_poly` methods now return `None` instead of raising `GeneratorsNeeded` for constant expressions when no generators are given. ([#20773](https://github.com/sympy/sympy/pull/20773) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Hermite normal form ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
 
   * Utilities for non-invertible matrices ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
@@ -199,6 +201,8 @@ There are many changes in 1.10 (see below).
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
 
 * solvers
+  * Fixed a bug causing `solve` to raise `GeneratorsNeeded` when an equation such as `sqrt(2)` is included in a system. ([#20773](https://github.com/sympy/sympy/pull/20773) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Bug in `nonlinsolve` with `exp` leading to exception sorted out. ([#22423](https://github.com/sympy/sympy/pull/22423) by [@oscargus](https://github.com/oscargus))
 
   * use of `match` was removed to make solving more reliable ([#22097](https://github.com/sympy/sympy/pull/22097) by [@Maelstrom6](https://github.com/Maelstrom6) and [@smichr](https://github.com/smichr))
