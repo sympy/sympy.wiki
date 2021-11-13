@@ -43,6 +43,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * canonical will recurse into Relational args in Eq and Ne so `Eq(y<x,x>y).canonical -> True` ([#22483](https://github.com/sympy/sympy/pull/22483) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
+
   * a Float(0) is retained during negation and simplification ([#22441](https://github.com/sympy/sympy/pull/22441) by [@smichr](https://github.com/smichr))
 
   * Float(0)**-oo is now zoo instead of oo ([#22441](https://github.com/sympy/sympy/pull/22441) by [@smichr](https://github.com/smichr))
