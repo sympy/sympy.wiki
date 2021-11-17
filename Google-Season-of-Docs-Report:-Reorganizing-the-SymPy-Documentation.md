@@ -1,11 +1,15 @@
 ## Introduction
 
 Before this project, SymPy documentation was difficult to navigate for users since 
-the key topics were hidden in a big table of contents. After an audit of the documentation, this documentation discusses a way forward for the reorganization of the SymPy documentation. 
+the key topics were hidden in a big table of contents. 
+
+During this project I did an audit of the documentation and implemented a reorganization
+of all the documentation. The rest of this document discusses what transpired for the last five months. 
 
 ## Project Goals
 
-The main aim of the reorganization was to achieve the following goals:
+The main aim of the reorganization as communicated by me during the application 
+period was to achieve the following goals:
 
 - Reorganize the documentation following the [Diátaxis documentation structure](https://diataxis.fr/).
 - Migrate a few agreed-upon contents from the wiki pages.
@@ -60,10 +64,9 @@ The internal API reference is still WIP, see the subproject README page for more
 
 ## A New Sphinx Theme
 
-We discussed the potential of changing the documentation theme from ``classic``. I proposed 
-the ``Furo`` theme used by CPython, NumPy, and Pandas, etc., but this is still up for 
-decision and suggestions. In my view, this would give us a better layout for 
-seamless navigation of the documentation.
+I suggested the potential of changing the documentation theme from ``classic``. I propose 
+the ``Furo`` theme used by CPython, NumPy, and Pandas, etc.,. In my view, this would give 
+us a better layout for seamless navigation of the documentation.
 
 ### Linking the Internal Reference Subproject
 
