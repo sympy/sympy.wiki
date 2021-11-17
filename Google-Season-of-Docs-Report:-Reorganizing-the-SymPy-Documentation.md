@@ -65,7 +65,19 @@ the ``Furo`` theme used by CPython, NumPy, and Pandas, etc., but this is still u
 decision and suggestions. In my view, this would give us a better layout for 
 seamless navigation of the documentation.
 
+### Linking the Internal Reference Subproject
+
+- The subproject needs a way to link to the main docs project.
+- It is better to use ``intersphinx`` though using an index page 
+is easier and fine too. The later may require moving the subproject 
+to ``/src/`` instead from experience.
+
 ## Conclusion
+
+We achieved most of the planned activities. All the existing documentation is reorganized.
+I will focus on merging the remaining open pull requests but also hang around for a week
+for any feedback from the community on the work I have done. Thanks to Aaron and Oscar for
+the guidance.
 
 
 
