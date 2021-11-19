@@ -23,14 +23,14 @@ Intermediate SymPy users and developers should reference this category of docume
 This category has a detailed description of the SymPy API, it discusses what the different functions and modules do, their arguments and return values.
 ## Progress
 We broke the project down to nine core tasks, including a new task to change the theme for the documentation.
-- [x] Getting Started (#21747)
-- [x] Contributor Guide (#21894 )
-- [x] Tutorials (#22002)
-- [x] Explanation (#22001)
-- [x] How-to Guides (#22102)
-- [x] Public API reference (#22006)
-- [x] Internal API reference (#22105) (WIP)
-- [x] Elaborate on the meaning of the categories (#22504)
+- [x] Getting Started ([#21747](https://github.com/sympy/sympy/pull/21747))
+- [x] Contributor Guide ([#21894](https://github.com/sympy/sympy/pull/21894))
+- [x] Tutorials ([#22002](https://github.com/sympy/sympy/pull/22002))
+- [x] Explanation ([#22001](https://github.com/sympy/sympy/pull/22001))
+- [x] How-to Guides ([#22102](https://github.com/sympy/sympy/pull/22102))
+- [x] Public API reference ([#22009](https://github.com/sympy/sympy/pull/22209))
+- [x] Internal API reference ([#22444](https://github.com/sympy/sympy/pull/22444)) (WIP)
+- [x] Elaborate on the meaning of the categories ([#22504](https://github.com/sympy/sympy/pull/22504))
 - [ ] Change the theme
 
 The internal API reference is a new subproject to document the private API. It was agreed to be merged as is but it is still work-in-progress, see the subproject README page for more details. I did not get to work on changing the theme, the task is discussed under future work next.
