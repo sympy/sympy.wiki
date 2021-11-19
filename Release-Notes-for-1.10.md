@@ -139,6 +139,14 @@ There are many changes in 1.10 (see below).
   - Fix the rendering of some diagrams in the PDF documentation. ([#22468](https://github.com/sympy/sympy/pull/22468) by [@asmeurer](https://github.com/asmeurer))
 
 * polys
+  * Add calculation of integral bases for number fields in `polys.numberfields.basis`. ([#22316](https://github.com/sympy/sympy/pull/22316) by [@skieffer](https://github.com/skieffer))
+
+  * Add prime factorization in number fields in `polys.numberfields.primes`. ([#22316](https://github.com/sympy/sympy/pull/22316) by [@skieffer](https://github.com/skieffer))
+
+  * Add other supporting functionality and classes. ([#22316](https://github.com/sympy/sympy/pull/22316) by [@skieffer](https://github.com/skieffer))
+
+  * New functionality can be accessed through new methods in the existing `polys.domains.algebraicfield.AlgebraicField` class. ([#22316](https://github.com/sympy/sympy/pull/22316) by [@skieffer](https://github.com/skieffer))
+
   * The `poly` function and `as_poly` methods now return `None` instead of raising `GeneratorsNeeded` for constant expressions when no generators are given. ([#20773](https://github.com/sympy/sympy/pull/20773) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Hermite normal form ([#22233](https://github.com/sympy/sympy/pull/22233) by [@skieffer](https://github.com/skieffer))
