@@ -43,6 +43,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  - Handling of power substitutions like `(1/x).subs(x**2, y)` was made more robust. This indirectly fixed problems leading to incorrect evaluation of integrals. ([#22052](https://github.com/sympy/sympy/pull/22052) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
+
   * `nfloat` will no longer change args of user-defined functions to Float; solutions from solve may differ ([#22528](https://github.com/sympy/sympy/pull/22528) by [@smichr](https://github.com/smichr))
 
   * canonical will recurse into Relational args in Eq and Ne so `Eq(y<x,x>y).canonical -> True` ([#22483](https://github.com/sympy/sympy/pull/22483) by [@smichr](https://github.com/smichr) and [@sympy](https://github.com/sympy))
