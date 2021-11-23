@@ -130,6 +130,8 @@ There are many changes in 1.10 (see below).
   * Improved the performance of the `is_square(n)` function. ([#22431](https://github.com/sympy/sympy/pull/22431) by [@sweeneyde](https://github.com/sweeneyde))
 
 * parsing
+  * parse_expr converts builtin abs, max, min, pow to sympy functions ([#22169](https://github.com/sympy/sympy/pull/22169) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * strings 'all' and 'implicit' can be passed to select commonly used transformations; `T` can be sliced to give desired transformations for `parse_expr` ([#22255](https://github.com/sympy/sympy/pull/22255) by [@smichr](https://github.com/smichr))
 
   * Support evaluate=False for common functions in parse_expr. ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
