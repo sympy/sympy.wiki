@@ -80,6 +80,8 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * fixed a bug with integrating certain piecewise functions ([#22540](https://github.com/sympy/sympy/pull/22540) by [@NikhilSDate](https://github.com/NikhilSDate))
+
   * Added a function `Rem` to find remainder with same sign as the dividend (`Mod` has same sign as divisor). ([#22347](https://github.com/sympy/sympy/pull/22347) by [@gurpartap0306](https://github.com/gurpartap0306) and [@smichr](https://github.com/smichr))
 
   * combinatorial numbers enumeration function for deranngements, nD, added that is similar to nP, nC and nT. ([#21903](https://github.com/sympy/sympy/pull/21903) by [@rathmann](https://github.com/rathmann) and [@smichr](https://github.com/smichr))
