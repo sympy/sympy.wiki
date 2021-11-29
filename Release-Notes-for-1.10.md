@@ -225,6 +225,8 @@ There are many changes in 1.10 (see below).
   * `Range` now has a working `is_empty` method for symbolic ranges. ([#22087](https://github.com/sympy/sympy/pull/22087) by [@oscargus](https://github.com/oscargus))
 
 * simplify
+  - `signsimp` is used as an inexpensive first step to `cancel` ([#7708](https://github.com/sympy/sympy/pull/7708) by [@smichr](https://github.com/smichr))
+
   * `signsimp` will extract a minus sign from an Add more reliably when evaluate=False ([#22232](https://github.com/sympy/sympy/pull/22232) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
