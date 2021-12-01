@@ -227,6 +227,8 @@ There are many changes in 1.10 (see below).
   * `Range` now has a working `is_empty` method for symbolic ranges. ([#22087](https://github.com/sympy/sympy/pull/22087) by [@oscargus](https://github.com/oscargus))
 
 * simplify
+  * `powsimp` now recognizes any negated exponent that is an integer or that occurs on positive bases ([#22578](https://github.com/sympy/sympy/pull/22578) by [@smichr](https://github.com/smichr))
+
   - `signsimp` is used as an inexpensive first step to `cancel` ([#7708](https://github.com/sympy/sympy/pull/7708) by [@smichr](https://github.com/smichr))
 
   * `signsimp` will extract a minus sign from an Add more reliably when evaluate=False ([#22232](https://github.com/sympy/sympy/pull/22232) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
