@@ -117,6 +117,8 @@ There are many changes in 1.10 (see below).
   * a bug in indefinite meijerg integration was fixed ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
 
 * logic
+  * Improved simplification of Boolean expressions with relations. ([#22585](https://github.com/sympy/sympy/pull/22585) by [@oscargus](https://github.com/oscargus))
+
   * `simplify_logic` is faster. ([#22576](https://github.com/sympy/sympy/pull/22576) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * Many more functions added to documentation. ([#22222](https://github.com/sympy/sympy/pull/22222) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
