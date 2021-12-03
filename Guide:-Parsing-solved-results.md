@@ -15,7 +15,7 @@
         * >>> inequality2 = sympy.parse_expr(inequality_str2)
     * Solve:
         * >>> eq = solve([inequality1, inequality2])
-    * Extract information using .atoms()
+    * Extract information using .atoms(), which returns the set of all the atoms
     * Without any arguments, .atoms() returns all indivisible entities in the solved result:
         * >>> eq.atoms()
         * {1/2, x, 7/10}
@@ -29,3 +29,9 @@
             * >>> print(atom)
         * 1/2 <= x
         * x <= 7/10
+    * For this purpose, we want to extract the values (1/2 and 7/10), not the symbol (x). To ensure the symbol is always on the left side, we use the canonical form of each relational atom via .canonical:
+        * >>> for atom in rel:
+	        * >>> print(atom.canonical)	
+        * x >= 1/2
+        * x <= 7/10
+    * Now we can extract the values
