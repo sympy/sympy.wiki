@@ -54,3 +54,12 @@
             * \>>> print(atom.canonical.rhs)
         * 1/2
         * 7/10
+* We can also extract atoms of given types:
+    * Numbers:
+        * \>>> from sympy import Number
+        * \>>> eq.atoms(Number)
+        * {7/10, 1/2}
+    * Symbols:
+        * \>>> from sympy import Symbol
+        * \>>> eq.atoms(Symbol)
+        * {x}
