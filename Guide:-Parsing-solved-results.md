@@ -33,7 +33,7 @@
         * lhs: the left hand side of the relation, for example 1/2 (value)
         * rel_op: the relational operator, for example '<=' (string)
         * rhs: the right hand side of the relation, for example x (symbol)
-    * For this purpose, we want to extract the values (1/2 and 7/10), not the symbol (x). To ensure the symbol is always on the left side, we use the canonical form of each relational atom via .canonical:
+    * For this purpose, we want to extract the values (1/2 and 7/10), not the symbol (x). To ensure the symbol is always on the left side, we get the canonical form of each relational atom using .canonical:
         * \>>> for atom in rel:
 	        * \>>> print(atom.canonical)	
         * x >= 1/2
