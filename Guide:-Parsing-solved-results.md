@@ -1,25 +1,31 @@
 * Why: You want to programmatically extract information from solved results
 * Example: 
-    * To solve: x >=1/2, x <= 7/10
+    * To solve: 10*x >= 5, x <= 7/10
     * Solved: (1/2 <= x) & (x <= 7/10)
     * Extract bounds of x: 1/2 and 7/10
 * Structure of solved results
     * SymPy solved results contain atoms, for example (1/2 <= x) and (x <= 7/10)
     * These atoms can be programmatically accessed to extract desired values
 * How:
+    * Import SymPy modules
+    * from sympy import parse_expr, solve
     * Set up inequality strings:
-        * \>>> inequality_str1 = 'x >=1/2'
-        * \>>> inequality_str2 = 'x <= 7/10'
+        * \>>> inequality_str1 = '10*x >= 5'
+        * \>>> inequality_str2 = '10*x <= 7'
     * Parse into inequalities that SymPy understands:
-        * \>>> inequality1 = sympy.parse_expr(inequality_str1)
-        * \>>> inequality2 = sympy.parse_expr(inequality_str2)
+        * \>>> inequality1 = parse_expr(inequality_str1)
+        * \>>> inequality2 = parse_expr(inequality_str2)
     * Solve:
         * \>>> eq = solve([inequality1, inequality2])
+        * \>>> eq
+        * (1/2 <= x) & (x <= 7/10)
+        * Notice that SymPy has automatically reduced the fraction 5/10 to 1/2.
+
     * Extract information using .atoms(), which returns the set of all the atoms
-    * Without any arguments, .atoms() returns all indivisible entities in the solved result:
+    * Without any arguments, .atoms() returns all indivisible entities (once) in the solved result:
         * \>>> eq.atoms()
-        * {1/2, x, 7/10}
-    * In this case, we want to extract information about the relations, so we use the Relations argument for .atoms():
+        * {x, 7/10, 1/2}
+    * In this case, we want to extract information about the relations, so we use the Relations argument for .atoms() to preserve the relations:
         * \>>> from sympy.core.relational import Relational
         * \>>> rel = eq.atoms(Relational)
         * \>>> rel
