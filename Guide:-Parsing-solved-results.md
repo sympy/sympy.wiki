@@ -34,4 +34,8 @@
 	        * >>> print(atom.canonical)	
         * x >= 1/2
         * x <= 7/10
-    * Now we can extract the values
+    * Now we can extract the values:
+        * >>> for atom in rel:
+            * >>> print(atom.canonical.rhs)
+        * 1/2
+        * 7/10
