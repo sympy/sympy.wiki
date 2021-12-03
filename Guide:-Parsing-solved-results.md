@@ -8,25 +8,25 @@
     * These atoms can be programmatically accessed to extract desired values
 * How:
     * Set up inequality strings:
-        * >>> inequality_str1 = 'x >=1/2'
-        * >>> inequality_str2 = 'x <= 7/10'
+        * \>>> inequality_str1 = 'x >=1/2'
+        * \>>> inequality_str2 = 'x <= 7/10'
     * Parse into inequalities that SymPy understands:
-        * >>> inequality1 = sympy.parse_expr(inequality_str1)
-        * >>> inequality2 = sympy.parse_expr(inequality_str2)
+        * \>>> inequality1 = sympy.parse_expr(inequality_str1)
+        * \>>> inequality2 = sympy.parse_expr(inequality_str2)
     * Solve:
-        * >>> eq = solve([inequality1, inequality2])
+        * \>>> eq = solve([inequality1, inequality2])
     * Extract information using .atoms(), which returns the set of all the atoms
     * Without any arguments, .atoms() returns all indivisible entities in the solved result:
-        * >>> eq.atoms()
+        * \>>> eq.atoms()
         * {1/2, x, 7/10}
     * In this case, we want to extract information about the relations, so we use the Relations argument for .atoms():
-        * >>> from sympy.core.relational import Relational
-        * >>> rel = eq.atoms(Relational)
-        * >>> rel
+        * \>>> from sympy.core.relational import Relational
+        * \>>> rel = eq.atoms(Relational)
+        * \>>> rel
         * {1/2 <= x, x <= 7/10}
     * Now we can extract information about the atoms:
-        * >>> for atom in rel:
-            * >>> print(atom)
+        * \>>> for atom in rel:
+            * \>>> print(atom)
         * 1/2 <= x
         * x <= 7/10
     * A Relational atom, for example 1/2 <= x, has three named properties of interest:
@@ -34,12 +34,12 @@
         * rel_op: the relational operator, for example '<=' (string)
         * rhs: the right hand side of the relation, for example x (symbol)
     * For this purpose, we want to extract the values (1/2 and 7/10), not the symbol (x). To ensure the symbol is always on the left side, we use the canonical form of each relational atom via .canonical:
-        * >>> for atom in rel:
-	        * >>> print(atom.canonical)	
+        * \>>> for atom in rel:
+	        * \>>> print(atom.canonical)	
         * x >= 1/2
         * x <= 7/10
     * Now we can extract the values:
-        * >>> for atom in rel:
-            * >>> print(atom.canonical.rhs)
+        * \>>> for atom in rel:
+            * \>>> print(atom.canonical.rhs)
         * 1/2
         * 7/10
