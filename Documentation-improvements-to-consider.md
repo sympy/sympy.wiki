@@ -1,0 +1,3 @@
+* [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
+    * Lists rop as a property, but seems like it's really [rel_op](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result).
+    * For rop, "Valid values can be found in the keys of Relational.ValidRelationOperator" but there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
