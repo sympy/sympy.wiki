@@ -2,7 +2,7 @@
 
 * Why: You want to programmatically extract information from solved results
 * Example: 
-    * To solve: 10*x >= 5, x <= 7/10
+    * To solve: 10*x >= 5, 10*x <= 7
     * Solved: (1/2 <= x) & (x <= 7/10)
     * Extract bounds of x: 1/2 and 7/10
 * Structure of solved results
