@@ -8,4 +8,4 @@
 
 Intermediate SymPy users and developers might want to visit the [explanation](https://docs.sympy.org/dev/explanation/index.html#explanation) section for common pitfalls and advanced topics.
 
-The [SymPy API Reference](https://docs.sympy.org/dev/reference/index.html#reference) has a detailed description of the SymPy API, it discusses what the different functions and modules do, their arguments and return values.
+The [SymPy API Reference](https://docs.sympy.org/dev/reference/index.html#reference) has a detailed description of the SymPy API.
