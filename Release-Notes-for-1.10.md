@@ -159,6 +159,8 @@ There are many changes in 1.10 (see below).
   - Fix the rendering of some diagrams in the PDF documentation. ([#22468](https://github.com/sympy/sympy/pull/22468) by [@asmeurer](https://github.com/asmeurer))
 
 * polys
+  * Fixed a bug in minpoly ([#22610](https://github.com/sympy/sympy/pull/22610) by [@Leowbattle](https://github.com/Leowbattle))
+
   * Fixed a bug in `minimal_polynomial()`. ([#22560](https://github.com/sympy/sympy/pull/22560) by [@skieffer](https://github.com/skieffer))
 
   * Add calculation of integral bases for number fields in `polys.numberfields.basis`. ([#22316](https://github.com/sympy/sympy/pull/22316) by [@skieffer](https://github.com/skieffer))
