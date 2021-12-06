@@ -75,7 +75,9 @@ You can programatically extract information from the solution using `.atoms()`, 
 ```
 
 ## Extracting relational information programmatically
-In this case, you want to extract information about the relations, so you extract the [relational atoms](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational) by using the Relations argument for `.atoms()` to :
+In this case, you want to extract information about the relations, so you extract the [relational atoms](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational) by using the Relations argument for `.atoms()`:[^footnote2]
+
+[^footnote2] We recognize that the `atoms` method is poorly named when used for a relational expression such as `1/2 <= x`.
 
 ```py
 >>> from sympy.core.relational import Relational
