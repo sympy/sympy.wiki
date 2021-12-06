@@ -1,12 +1,15 @@
 Status flags:
 * (E) = endorsed in SymPy community (on Google Group, GitHub, etc.)
 * (S) = started
-
+Improvements to consider:
 * [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
-    * Lists rop as a property, but seems like it's really [rel_op](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result).
+    * Lists rop as a property, but that seems inconsistent with rel_op for atoms.
     * For rop, "Valid values can be found in the keys of Relational.ValidRelationOperator" but there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
+    * For atoms, relational operator property is [rel_op](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result), but "rel_op" is nowhere in the documentation.
+* Tutorial to add
+    * (E) [What's Next page](https://github.com/sympy/sympy/wiki/Tutorial:-What's-Next-page) (at end of tutorial)
 * Guides to add
-    * (S) Parsing solved results
+    * (S) [Parsing solutions](https://github.com/sympy/sympy/wiki/Guide:-Parsing-solutions)solutions
     * (E) Parsing unsolved expressions
     * (E) Solvers: first explain how to solve equations and inequalities, particularly explaining the strengths of different solvers, when to use each, and giving examples of each
     * (E) Add an example to solveset() on how to solve a set of equations or inequalities in a single variable (if it does--the documentation is ambiguous on whether this is even possible)
