@@ -3,9 +3,8 @@
     * (S) = started
 # Improvements to consider:
 * [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
-    * Lists rop as a property, but that seems inconsistent with rel_op for atoms.
-    * For rop, "Valid values can be found in the keys of Relational.ValidRelationOperator" but there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
-    * For atoms, relational operator property is [rel_op](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result), but "rel_op" is nowhere in the documentation.
+    * Add table for valid values of rop: there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
+    * Describe how [rel_op can be used to get the relation type](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result).
 * Tutorial
     * (E) [What's Next page](https://github.com/sympy/sympy/wiki/Tutorial:-What's-Next-page) (at end of tutorial)
 * Guides
