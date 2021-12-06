@@ -1,54 +1,94 @@
 # Parsing Solutions
+This guide explains how to programmatically extract information from a solution produced by `sympy.solve()`. For example, you have a system of inequalities of a single variable, x. You want to solve the system of inequalities to determine the bounds of that variable.
 
-* Why: You want to programmatically extract information from the solution
-* Example:
-    * You have a system of inequalities of a single variable, x. You want to solve the system of inequalities to determine the bounds of that variable.
-    * To solve: The system of inequalities 10 * x >= 5, 10 * x <= 7
-    * Solution: (1/2 <= x) & (x <= 7/10)
-    * Extract bounds of x: 1/2 and 7/10
-* Solution: `sympy.solve(...)` returns a solution, which you can access in a couple ways depending on what you want to do with it:
-    * (1) If you simply want to view the solution, you can output them as a string, for example `(1/2 <= x) & (x <= 7/10)`
-    * (2) If you want to process the solution programmatically, use can use its atomic structure to extract information:
-        * Atoms are objects, for example `x` and `1/2`
-        * By default, only objects that are truly atomic and cannot be divided into smaller pieces are returned: symbols, numbers, and number symbols like I and pi. It is possible to request atoms of any type, however.
-        * In particular, SymPy solutions can contain relational atoms. Relational atoms express the relationship between objects, for example `(1/2 <= x)` expresses that 1/2 is less than or equal to x.
-        * These relational atoms can be programmatically accessed to extract desired values
-* First, prepare the system of inequalities to be solved
-    * `Import SymPy modules`
-    * `from sympy import parse_expr, solve`
-    * Set up inequality strings:
-        * \>>> `inequality_str1 = '10*x >= 5'`
-        * \>>> `inequality_str2 = '10*x <= 7'`
-    * Parse into inequalities that SymPy understands:
-        * \>>> `inequality1 = parse_expr(inequality_str1)`
-        * \>>> `inequality2 = parse_expr(inequality_str2)`
-    * Make a system of the inequalities by putting them into a Python list:
-        * \>>> `inequalities = [inequality1, inequality2]`
-* (1) How to view solution: Simply call `solve(...)`:
-    * \>>> `solve(inequalities)`
-    * `(1/2 <= x) & (x <= 7/10)`
-    * Notice that SymPy has automatically reduced the fraction 5/10 to 1/2.
-* (2) How to programmatically process solution:
-    * Save the solution to a variable:
-        * \>>> `solution = solve(inequalities)`
-    * If you want to manually verify the solution, simply call that variable:
-        * \>>> `solution`
-        * `(1/2 <= x) & (x <= 7/10)`
-    * Extract information using `.atoms()`, which returns the set of all the atoms
-    * Without any arguments, `.atoms()` returns all indivisible entities (once) in the solution:
-        * \>>> `solution.atoms()`
-        * `{x, 7/10, 1/2}`
-    * In this case, we want to extract information about the relations, so we use the Relations argument for .atoms() to preserve the relations:
-        * \>>> `from sympy.core.relational import Relational`
-        * \>>> `relational_atoms = solution.atoms(Relational)`
-        * \>>> `relational_atoms`
-        * `{1/2 <= x, x <= 7/10}`
-    * Now we can extract information about the atoms:
-        * \>>> `for atom in relational_atoms:`
-            * \>>> `print(atom)`
-        * `1/2 <= x`
-        * `x <= 7/10`
-    * A [Relational atom](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational), for example `1/2 <= x`, has three named properties of interest:
+Specifically, you want to solve the system of inequalities 10 * x >= 5, 10 * x <= 7. The solution will be (1/2 <= x) & (x <= 7/10), so the lower bound of x is 1/2, and the upper bound is 7/10.
+
+Solution: `sympy.solve(...)` returns a solution, which you can access in a couple ways depending on what you want to do with it.
+
+(1) If you simply want to view the solution, you can output it as a string, for example `(1/2 <= x) & (x <= 7/10)`.
+
+(2) If you want to process the solution programmatically, you can use its atomic structure to extract information. Atoms are objects, for example `x` and `1/2`. By default, the `.atoms()` method returns only objects that are truly atomic and cannot be divided into smaller pieces are returned: symbols, numbers, and number symbols like I and pi. It is possible to request atoms of any type, however.
+
+For this situation, you will use SymPy's relational atoms. Relational atoms express the relationship between objects, for example `(1/2 <= x)` expresses that 1/2 is less than or equal to x.
+
+These relational atoms can be programmatically accessed to extract desired values. Here's how to do that.
+
+First, prepare the system of inequalities to be solved:
+
+Import SymPy modules
+```py
+>>> from sympy import parse_expr, solve
+```
+
+Set up inequality strings
+
+```py
+>>> inequality_str1 = '10*x >= 5'
+>>> inequality_str2 = '10*x <= 7'
+```
+
+Parse the strings into inequalities that SymPy understands:
+
+```py
+>>> inequality1 = parse_expr(inequality_str1)
+>>> inequality2 = parse_expr(inequality_str2)
+```
+
+Make a system of the inequalities by putting them into a Python list:
+
+```py
+>>> inequalities = [inequality1, inequality2]
+```
+
+(1) If you want to view the solution, call `solve(...)`
+
+```py
+>>> solve(inequalities)
+(1/2 <= x) & (x <= 7/10)
+```
+
+Notice that SymPy has automatically reduced the fraction 5/10 to 1/2.
+
+(2) If you want to programmatically process solution:
+
+Save the solution to a variable:
+
+```py
+>>> solution = solve(inequalities)
+```
+
+If you want to manually verify the solution, call that variable:
+```py
+>>> solution
+(1/2 <= x) & (x <= 7/10)
+```
+
+You can then extract information from the solution using `.atoms()`, which returns the set of all the atoms. Without any arguments, `.atoms()` returns all indivisible entities (once) in the solution:
+
+```py
+>>> solution.atoms()
+{x, 7/10, 1/2}
+```
+
+ In this case, we want to extract information about the relations, so we use the Relations argument for `.atoms()` to extract the [relational atoms](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational):
+
+```py
+>>> from sympy.core.relational import Relational
+>>> relational_atoms = solution.atoms(Relational)
+>>> relational_atoms
+{1/2 <= x, x <= 7/10}
+```
+
+Now you can extract information about the atoms:
+
+```py
+>>> for atom in relational_atoms:
+    >>> print(atom)
+1/2 <= x
+x <= 7/10
+```
+
+A [Relational atom](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational), for example `1/2 <= x`, has three named properties of interest:
         * `lhs`: the left hand side of the relation, for example 1/2 (value)
         * `rel_op`: the relational operator, for example '<=' (string). Other options are '<', '>=', and '>'.
         * `rhs`: the right hand side of the relation, for example x (symbol)
