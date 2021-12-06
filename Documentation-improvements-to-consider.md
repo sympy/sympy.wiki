@@ -9,7 +9,7 @@
 * Tutorial to add
     * (E) [What's Next page](https://github.com/sympy/sympy/wiki/Tutorial:-What's-Next-page) (at end of tutorial)
 * Guides to add
-    * (S) [Parsing solutions](https://github.com/sympy/sympy/wiki/Guide:-Parsing-solutions)solutions
+    * (S) [Parsing solutions](https://github.com/sympy/sympy/wiki/Guide:-Parsing-solutions)
     * (E) Parsing unsolved expressions
     * (E) Solvers: first explain how to solve equations and inequalities, particularly explaining the strengths of different solvers, when to use each, and giving examples of each
     * (E) Add an example to solveset() on how to solve a set of equations or inequalities in a single variable (if it does--the documentation is ambiguous on whether this is even possible)
