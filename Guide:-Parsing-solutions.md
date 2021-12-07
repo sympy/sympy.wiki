@@ -74,7 +74,7 @@ You can programatically extract information from the solution using `.atoms()`, 
 {x, 7/10, 1/2}
 ```
 
-## Extracting relational information programmatically
+## Extracting relational information programmatically using atoms
 In this case, you want to extract information about the relations, so you extract the [relational atoms](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational) by using the Relations argument for `.atoms()`:[^footnote2]
 
 [^footnote2] We recognize that the `atoms` method is poorly named when used for a relational expression such as `1/2 <= x`.
@@ -90,31 +90,40 @@ Now you can extract information about the atoms:
 
 ```py
 >>> for atom in relational_atoms:
-    >>> print(atom)
+...     print(atom)
 1/2 <= x
 x <= 7/10
 ```
 
 ### Properties of the relational atom
-A [Relational atom](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational), for example `1/2 <= x`, has three named properties of interest:
+A [Relational atom](https://docs.sympy.org/dev/modules/core.html?highlight=lhs#sympy.core.relational.Relational), for example `1/2 <= x`, has several properties of interest:
 1. `lhs`: the left hand side of the relation, for example 1/2 (value)
 2. `rel_op`: the relational operator, for example '<=' (string). Other options are '<', '>=', and '>'.
 3. `rhs`: the right hand side of the relation, for example x (symbol)
+4. `lts`: the less-than (smaller) side of the relation, for example x in x <= 7/10
+5. `gts`: the greater-than (larger) side of the relation, for example 7/10 in x <= 7/10
 
-You can extract the three properties of each atom:
+You can extract those properties of each atom:
 
 ```py
 >>> for atom in relational_atoms:
-    >>> print([atom.lhs, atom.rel_op, atom.rhs])
+...     print([atom.lhs, atom.rel_op, atom.rhs])
 [1/2, '<=', x]
 [x, '<=', 7/10]
+```
+
+```py
+>>> for atom in relational_atoms:
+...     print([atom.lts, atom.rel_op, atom.gts])
+[x, '<=', 7/10]
+[1/2, '<=', x]
 ```
 
 For this purpose, you want to extract the values (1/2 and 7/10), not the symbol (x). To ensure the symbol is always on the left side, get the [canonical](https://docs.sympy.org/dev/modules/core.html?highlight=canonical#sympy.core.relational.Relational.canonical) form of each relational atom using .canonical:
 
 ```py
 >>> for atom in relational_atoms:
-    >>> print(atom.canonical)
+...     print(atom.canonical)
 x >= 1/2
 x <= 7/10
 ```
@@ -124,7 +133,7 @@ Now you can extract the values into a list:
 ```py
 >>> values = []
 >>> for atom in relational_atoms:
-    >>> `values.append(atom.canonical.rhs)
+...     values.append(atom.canonical.rhs)
 >>> values
 [7/10, 1/2]
 ```
@@ -157,4 +166,52 @@ Symbols:
 >>> from sympy import Symbol
 >>> solution.atoms(Symbol)
 {x}
+```
+
+## Extracting relational information programmatically using arguments
+
+Solutions can also be decomposed into arguments using `args`, which returns a tuple of arguments:
+
 ```py
+>>> solution.args
+(1/2 <= x, x <= 7/10)
+```
+
+An argument can also have left-hand side, relational operator, right-hand side, less-than side, and greater-than side properties.
+
+```py
+>>> for argument in solution.args:
+...     print([atom.lhs, atom.rel_op, atom.rhs])
+[1/2, '<=', x]
+[x, '<=', 7/10]
+```
+
+Using canonical and rhs (right-hand side) as you did with relational atoms, you can extract the bounds of x:
+
+```py
+>>> for argument in solution.args:
+>>>	print(argument.canonical.rhs)
+1/2
+7/10
+```
+
+Similarly, now you can extract the values into a list:
+
+```py
+>>> values = []
+>>> for atom in relational_atoms:
+...     values.append(atom.canonical.rhs)
+>>> values
+[7/10, 1/2]
+```
+
+To determine the lower and upper bounds, use min and max as you would on any Python list:
+
+```py
+>>> lower_bound = min(values)
+>>> lower_bound
+1/2
+>>> upper_bound = max(values)
+>>> upper_bound
+7/10
+```
