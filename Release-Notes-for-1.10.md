@@ -112,6 +112,8 @@ There are many changes in 1.10 (see below).
   * `Line` class can now define horizontal and vertical lines using `Eq` ([#22369](https://github.com/sympy/sympy/pull/22369) by [@praneethratna](https://github.com/praneethratna))
 
 * integrals
+  * The Laplace transform is now rule-based, can transform a far wider range of expressions, and works better with undefined functions, including the ability to transform differential equations. ([#22376](https://github.com/sympy/sympy/pull/22376) by [@hanspi42](https://github.com/hanspi42))
+
   * Minor fix in case of constant gcd in Risch. ([#22283](https://github.com/sympy/sympy/pull/22283) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
   * a bug in indefinite meijerg integration was fixed ([#22196](https://github.com/sympy/sympy/pull/22196) by [@smichr](https://github.com/smichr))
