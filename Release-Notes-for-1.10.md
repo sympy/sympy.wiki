@@ -198,6 +198,8 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * Support latex printing for `AlgebraicNumber` ([#22627](https://github.com/sympy/sympy/pull/22627) by [@skieffer](https://github.com/skieffer))
+
   * Meijer-G function and Bessel functions in MpmathPrinter ([#22506](https://github.com/sympy/sympy/pull/22506) by [@scimax](https://github.com/scimax))
 
   * More automatic code rewrites to use available functions. ([#22332](https://github.com/sympy/sympy/pull/22332) by [@oscargus](https://github.com/oscargus))
