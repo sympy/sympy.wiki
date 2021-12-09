@@ -9,7 +9,7 @@ Specifically, you want to solve the system of inequalities 10 * x >= 5, 10 * x <
 
 Solution: `sympy.solve()` returns a solution, which you can access in a couple ways depending on what you want to do with it.
 
-(1) If you simply want to view the solution, you can output it as a string, for example `(1/2 <= x) & (x <= 7/10)`.
+(1) If you want to view the solution, you can output it as a string, for example `(1/2 <= x) & (x <= 7/10)`.
 
 (2) If you want to process the solution programmatically, you can use its atomic structure to extract information. Atoms are objects, for example `x` and `1/2`. By default, the `.atoms()` method returns only objects that are truly atomic and cannot be divided into smaller pieces are returned: symbols, numbers, and number symbols like I and pi. It is possible to request atoms of any type, however.
 
