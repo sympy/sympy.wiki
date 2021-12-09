@@ -20,3 +20,14 @@
     * `((Poly(-x + 1), Poly(1, x)), '<=')]])`
     * `{1} `
 * Display the Diataxis category even more prominently, in addition to breadcrumbs at the top of each page.
+* [Contributing documentation](https://docs.sympy.org/dev/guides/contributing/documentation-style-guide.html)
+    * Install Sphinx extensions
+        * pip install numpydoc
+        * pip install sphinx-math-dollar
+        * pip install matplotlib
+    * Install sympy live
+        * $ git clone git://github.com/sympy/sympy-live.git
+        * $ cd sympy-live
+        * $ git submodule init
+        * $ git submodule update
+    * Copy sympy live into Sphinx?
