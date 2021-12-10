@@ -18,7 +18,7 @@
 * (E) Use simpler math for examples, or at least the first example for a function. For example, that page on [solving inequalities](https://docs.sympy.org/latest/modules/solvers/inequalities.html) has as its first example the following. I didn't know what the Poly function was (plus I couldn't find documentation for it), so I couldn't understand the solver.
     * `solve_rational_inequalities([[ ((Poly(-x + 1), Poly(1, x)), '>='),`
     * `((Poly(-x + 1), Poly(1, x)), '<=')]])`
-    * `{1} `
+    * `{1}`
 * Display the Diataxis category even more prominently, in addition to breadcrumbs at the top of each page.
 * [Contributing documentation](https://docs.sympy.org/dev/guides/contributing/documentation-style-guide.html)
     * Install Sphinx extensions
@@ -30,4 +30,4 @@
         * $ cd sympy-live
         * $ git submodule init
         * $ git submodule update
-    * Copy sympy live into Sphinx?
+    * Copy sympy live into Sphinx? Haven't figured out how to solve yet.
