@@ -30,4 +30,5 @@
         * $ cd sympy-live
         * $ git submodule init
         * $ git submodule update
-    * Copy sympy live into Sphinx? Haven't figured out how to solve yet.
+    * Rename sympy-live to sympylive (remove hyphen)
+    * Copy sympylive into site-packages folder, for example venv/lib/python3.9/site-packages/sympylive
