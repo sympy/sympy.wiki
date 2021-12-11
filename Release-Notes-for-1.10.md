@@ -45,6 +45,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * to query whether a object appears as a non-bound object, use `expr.has_free(obj)` ([#22539](https://github.com/sympy/sympy/pull/22539) by [@smichr](https://github.com/smichr))
+
   - A bug that sometimes lead to an InconstentAssumptions exception being raised in code that uses the same SymPy object in multiple threads was fixed. ([#22548](https://github.com/sympy/sympy/pull/22548) by [@ayushbisht2001](https://github.com/ayushbisht2001))
 
   * nan is returned for any power (with exponent not 0 or 1) with infinite real and imaginary portions, e.g. 1/(oo + I*oo)->nan ([#22516](https://github.com/sympy/sympy/pull/22516) by [@smichr](https://github.com/smichr))
