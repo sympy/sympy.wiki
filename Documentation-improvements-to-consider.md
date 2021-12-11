@@ -1,15 +1,17 @@
 * Status flags:
     * (E) = endorsed in SymPy community (on Google Group, GitHub, etc.)
     * (S) = started
+    * (P) = pull request
 # Improvements to consider:
 * [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
     * Add table for valid values of rop: there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
     * Describe how [rel_op can be used to get the relation type](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result).
 * Tutorial
-    * (E) [What's Next page](https://github.com/sympy/sympy/wiki/Tutorial:-What's-Next-page) (at end of tutorial)
+    * (P [22586](https://github.com/sympy/sympy/issues/22586)) [What's Next page](https://github.com/sympy/sympy/wiki/Tutorial:-What's-Next-page) (at end of tutorial)
 * Guides
-    * (S) [Parsing solutions](https://github.com/sympy/sympy/wiki/Guide:-Parsing-solutions)
+    * (S [22598](https://github.com/sympy/sympy/issues/22598)) [Parsing solutions](https://github.com/sympy/sympy/wiki/Guide:-Parsing-solutions)
     * (E) Parsing unsolved expressions
+    * (E [22629](https://github.com/sympy/sympy/issues/22629)) Reorder guides: Put _Contributing to SymPy_ last
     * (E) Solvers: first explain how to solve equations and inequalities, particularly explaining the strengths of different solvers, when to use each, and giving examples of each
     * (E) Add an example to solveset() on how to solve a set of equations or inequalities in a single variable (if it does--the documentation is ambiguous on whether this is even possible)
     * (E) Add an example to solve() on how to solve a set of equations or inequalities, in a single variable, then in multiple variables (if possible)
