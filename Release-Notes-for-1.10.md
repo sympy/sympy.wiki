@@ -252,6 +252,8 @@ There are many changes in 1.10 (see below).
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
 
 * solvers
+  * disabling lower-order solvers automatically disables higher order solvers: cubics=False automatically sets quartic and quintic to False, too ([#22642](https://github.com/sympy/sympy/pull/22642) by [@smichr](https://github.com/smichr))
+
   * Fixed a bug causing `solve` to raise `GeneratorsNeeded` when an equation such as `sqrt(2)` is included in a system. ([#20773](https://github.com/sympy/sympy/pull/20773) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Bug in `nonlinsolve` with `exp` leading to exception sorted out. ([#22423](https://github.com/sympy/sympy/pull/22423) by [@oscargus](https://github.com/oscargus))
