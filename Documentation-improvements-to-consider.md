@@ -3,9 +3,14 @@
     * (S) = started
     * (P) = pull request
 # Improvements to consider:
-* [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
-    * Add table for valid values of rop: there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
-    * Describe how [rel_op can be used to get the relation type](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result).
+* Overall
+    * Navigation
+        * Last page of Tutorial should have Next topic = Guides
+        * Last page of Guides should have Next topic = Explanation
+* Reference (API) documentation
+    * [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
+        * Add table for valid values of rop: there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
+        * Describe how [rel_op can be used to get the relation type](https://stackoverflow.com/questions/67153048/reliable-way-to-extract-values-from-parse-sympy-result).
 * Tutorial
     * (P [22586](https://github.com/sympy/sympy/issues/22586)) [What's Next page](https://github.com/sympy/sympy/wiki/Tutorial:-What's-Next-page) (at end of tutorial)
 * Guides
