@@ -45,6 +45,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * `uniquely_named_symbol` uses `compare` (default `str`) to get the string name of the passed `xname` ([#22669](https://github.com/sympy/sympy/pull/22669) by [@smichr](https://github.com/smichr))
+
   * to query whether a object appears as a non-bound object, use `expr.has_free(obj)` ([#22539](https://github.com/sympy/sympy/pull/22539) by [@smichr](https://github.com/smichr))
 
   - A bug that sometimes lead to an InconstentAssumptions exception being raised in code that uses the same SymPy object in multiple threads was fixed. ([#22548](https://github.com/sympy/sympy/pull/22548) by [@ayushbisht2001](https://github.com/ayushbisht2001))
