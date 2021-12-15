@@ -143,6 +143,8 @@ There are many changes in 1.10 (see below).
   * It is now possible to use `.det()` on matrix symbols and matrix expressions. ([#22114](https://github.com/sympy/sympy/pull/22114) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * ntheory
+  * `perfect_power` now only raises a ValueError for non-Rational input ([#22672](https://github.com/sympy/sympy/pull/22672) by [@smichr](https://github.com/smichr))
+
   * Improved the performance of the `is_square(n)` function. ([#22431](https://github.com/sympy/sympy/pull/22431) by [@sweeneyde](https://github.com/sweeneyde))
 
 * parsing
