@@ -373,7 +373,7 @@ Branch names
 Modify code
 -----------
 
-Do not forget that all new functionality should be tested, and all new methods, functions, and classes should have doctests showing how to use them.
+Do not forget that all new functionality should be tested, and all new methods, functions, and classes should have doctests_ showing how to use them.
 
 Keep in mind, doctests are *not* tests. Think of them as examples that happen to be tested. Some key differences:
 
@@ -1099,3 +1099,4 @@ by Sage guide [10]:
 .. _`gitter sympy/sympy`:        https://gitter.im/sympy/sympy
 .. _`#sympy at freenode`:                 irc://irc.freenode.net/sympy
 .. _`Easy to fix issues`: https://github.com/sympy/sympy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Easy+to+Fix%22
+.. _doctests: https://docs.python.org/3/library/doctest.html
