@@ -8,6 +8,7 @@
         * Last page of Tutorial should have Next topic = Guides
         * Last page of Guides should have Next topic = Explanation
     * Display the Diataxis category even more prominently, in addition to breadcrumbs at the top of each page.
+    * Improve explanation of how to update, build, and test documentation. Instructions are currently spread across multiple pages ([Development workflow wiki](https://github.com/sympy/sympy/wiki/Development-workflow#modify-code), [Documentation style guide](https://docs.sympy.org/latest/documentation-style-guide.html#examples-section)), and there is no example of the whole process.
 * Reference (API) documentation
     * [Core relational](https://docs.sympy.org/dev/modules/core.html?highlight=atoms%20relational#module-sympy.core.relational)
         * Add table for valid values of rop: there is no listing of those keys, at least none found from searching for ValidRelationOperator on the docs site.
