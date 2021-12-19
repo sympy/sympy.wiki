@@ -25,6 +25,7 @@
     * What kinds of things you can do with SymPy (Calculus, Linear Algebra, etc.), as the [wiki tutorial](https://github.com/sympy/sympy/wiki/Tutorial) nicely does
 * [Contributing documentation](https://docs.sympy.org/dev/guides/contributing/documentation-style-guide.html)
     * (E [22655](https://github.com/sympy/sympy/issues/22655)) Explain [how to use Docker to build HTML documentation.](https://github.com/sympy/sympy/issues/22629#issuecomment-991698653).
+    * State that venv folder needs to be named .venv because that's what's in gitignore
 * (E) At the top of each of the low-level solvers pages, put a note that you probably want to use a high-level solver instead--I reached the inequalities solvers page via a web search, and thought I had to use it instead of solve
 * (E) Use simpler math for examples, or at least the first example for a function. For example, that page on [solving inequalities](https://docs.sympy.org/latest/modules/solvers/inequalities.html) has as its first example the following. I didn't know what the Poly function was (plus I couldn't find documentation for it), so I couldn't understand the solver.
     * `solve_rational_inequalities([[ ((Poly(-x + 1), Poly(1, x)), '>='),`
