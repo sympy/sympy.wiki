@@ -208,6 +208,10 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * `S.Catalan` is now printed as `G` in LaTeX and pretty printers. ([#22663](https://github.com/sympy/sympy/pull/22663) by [@oscargus](https://github.com/oscargus))
+
+  * Improved LaTeX-printing of `DFT` and `IDFT`. ([#22663](https://github.com/sympy/sympy/pull/22663) by [@oscargus](https://github.com/oscargus))
+
   * Fixed `str`-printing of unevaluated multiplication of reciprocals. ([#22706](https://github.com/sympy/sympy/pull/22706) by [@oscargus](https://github.com/oscargus))
 
   * Dedicated LaTeX and pretty printing for `Covariance`, `Expectation`, `Probability` and `Variance`. ([#22661](https://github.com/sympy/sympy/pull/22661) by [@oscargus](https://github.com/oscargus))
@@ -287,6 +291,8 @@ There are many changes in 1.10 (see below).
   * Fixed issue with incorrect lamdifying behaviour of `Mod` when `modules = []`. ([#22080](https://github.com/sympy/sympy/pull/22080) by [@bjodah](https://github.com/bjodah))
 
 * vector
+  * Improved `srepr` for `BaseVector` and `BaseDyadic`. ([#22663](https://github.com/sympy/sympy/pull/22663) by [@oscargus](https://github.com/oscargus))
+
   - Always return `Derivative` instance from `_diff_conditional` in `operators.py` since the `coeffs` may be functions of the base scalars even if `expr` is not ([#20047](https://github.com/sympy/sympy/pull/20047) by [@lindsayad](https://github.com/lindsayad) and [@smichr](https://github.com/smichr))
 
 * other
