@@ -2,11 +2,13 @@
     * (E) = endorsed in SymPy community (on Google Group, GitHub, etc.)
     * (I) = issue created
     * (P) = pull request
+    * (M) = pull request merged
 # Improvements to consider:
 * General
-    * (I [22652](https://github.com/sympy/sympy/issues/22652)) Navigation: Last page of a sections should have Next topic = index of next section, namely
+    * (I [22652](https://github.com/sympy/sympy/issues/22652) P [22709](https://github.com/sympy/sympy/pull/22709) M) Navigation: Last page of a sections should have Next topic = index of next section, namely
         * Last page of Tutorial should have Next topic = Guides
         * Last page of Guides should have Next topic = Explanation
+    * (E I [22716](https://github.com/sympy/sympy/issues/22716)) Improve documentation formatting by changing Sphinx theme
     * Display the Diataxis category even more prominently, in addition to breadcrumbs at the top of each page.
     * Improve explanation of how to update, build, and test documentation. Instructions are currently spread across multiple pages ([Development workflow wiki](https://github.com/sympy/sympy/wiki/Development-workflow#modify-code), [Documentation style guide](https://docs.sympy.org/latest/documentation-style-guide.html#examples-section)), and there is no example of the whole process.
 * Reference (API) documentation
