@@ -45,6 +45,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * `Basic` now behaves the same as `Expr` when comparing structural equality with `==`. ([#22651](https://github.com/sympy/sympy/pull/22651) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
   * `uniquely_named_symbol` uses `compare` (default `str`) to get the string name of the passed `xname` ([#22669](https://github.com/sympy/sympy/pull/22669) by [@smichr](https://github.com/smichr))
 
   * to query whether a object appears as a non-bound object, use `expr.has_free(obj)` ([#22539](https://github.com/sympy/sympy/pull/22539) by [@smichr](https://github.com/smichr))
