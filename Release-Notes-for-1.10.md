@@ -165,6 +165,8 @@ There are many changes in 1.10 (see below).
   * Minor error fix in `period_find` ([#20506](https://github.com/sympy/sympy/pull/20506) by [@RDxR10](https://github.com/RDxR10))
 
 * physics.units
+  * Added L, dL, cL and mL as synonyms to l, dl, cl and ml. ([#22741](https://github.com/sympy/sympy/pull/22741) by [@rikardn](https://github.com/rikardn))
+
   * Fixed deprecation warning when pow exponent is malformed ([#22167](https://github.com/sympy/sympy/pull/22167) by [@blackyblack](https://github.com/blackyblack))
 
 * physics.vector
