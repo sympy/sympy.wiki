@@ -290,6 +290,8 @@ There are many changes in 1.10 (see below).
   - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * `language_level` is automatically set to 3 when compiling with cython using `utilities._compilation`, but can be overridden by providing another language_level. ([#22742](https://github.com/sympy/sympy/pull/22742) by [@oscargus](https://github.com/oscargus) and [@sympy](https://github.com/sympy))
+
   * iterables function for generating derangements of a sequence was added ([#21903](https://github.com/sympy/sympy/pull/21903) by [@rathmann](https://github.com/rathmann) and [@smichr](https://github.com/smichr))
 
   * `postorder_traversal` is moved from `utilities.iterables` to `core.traversal`. ([#22323](https://github.com/sympy/sympy/pull/22323) by [@oscargus](https://github.com/oscargus))
