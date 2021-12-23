@@ -22,7 +22,7 @@ There is also a little app called isympy (located in `bin/isympy` if you are run
 
 # Using SymPy as a calculator
 
-Sympy has two built-in numeric types: `[[Real|http://sympy.googlecode.com/svn/api/sympy.core.numbers.Real-class.html]]` and `[[Rational|http://sympy.googlecode.com/svn/api/sympy.core.numbers.Rational-class.html ]]`.
+Sympy has two built-in numeric types: [[Real|http://sympy.googlecode.com/svn/api/sympy.core.numbers.Real-class.html]] and [[Rational|http://sympy.googlecode.com/svn/api/sympy.core.numbers.Rational-class.html ]].
 
 The `Rational` class represents a rational number as a pair of two integers: the numerator and the denominator, so `Rational(1,2)` represents 1/2, `Rational(5,2)` 5/2 and so on.
 
