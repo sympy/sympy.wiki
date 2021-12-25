@@ -88,6 +88,10 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * bug fixed for simplification of Piecewise expressions ([#22751](https://github.com/sympy/sympy/pull/22751) by [@smichr](https://github.com/smichr))
+
+  * condition of Piecewise which are univariate are made more canonical (redundant conditions removed) ([#22751](https://github.com/sympy/sympy/pull/22751) by [@smichr](https://github.com/smichr))
+
   * fixed a bug with integrating certain piecewise functions ([#22540](https://github.com/sympy/sympy/pull/22540) by [@NikhilSDate](https://github.com/NikhilSDate))
 
   * Added a function `Rem` to find remainder with same sign as the dividend (`Mod` has same sign as divisor). ([#22347](https://github.com/sympy/sympy/pull/22347) by [@gurpartap0306](https://github.com/gurpartap0306) and [@smichr](https://github.com/smichr))
