@@ -163,6 +163,8 @@ There are many changes in 1.10 (see below).
   * Support evaluate=False for common functions in parse_expr. ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
 * physics.optics
+  * changed Medium to inherit from Basic instead of Symbol ([#22696](https://github.com/sympy/sympy/pull/22696) by [@NikhilSDate](https://github.com/NikhilSDate))
+
   - lens_makers_formula() in sympy/physics/optics/utils.py can now calculate focal length of thick and plano lenses. ([#20169](https://github.com/sympy/sympy/pull/20169) by [@sidhu1012](https://github.com/sidhu1012))
 
 * physics.quantum
