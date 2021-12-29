@@ -296,6 +296,10 @@ There are many changes in 1.10 (see below).
   - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * Basic lambdify support for 1-D and 2-D `NDimArray` ([#22740](https://github.com/sympy/sympy/pull/22740) by [@oscargus](https://github.com/oscargus))
+
+  * Fixed issue with lambdify of a `Piecewise` with `ITE` conditions. ([#22740](https://github.com/sympy/sympy/pull/22740) by [@oscargus](https://github.com/oscargus))
+
   * `language_level` is automatically set to 3 when compiling with cython using `utilities._compilation`, but can be overridden by providing another language_level. ([#22742](https://github.com/sympy/sympy/pull/22742) by [@oscargus](https://github.com/oscargus) and [@sympy](https://github.com/sympy))
 
   * iterables function for generating derangements of a sequence was added ([#21903](https://github.com/sympy/sympy/pull/21903) by [@rathmann](https://github.com/rathmann) and [@smichr](https://github.com/smichr))
