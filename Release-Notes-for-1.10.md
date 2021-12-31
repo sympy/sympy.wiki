@@ -222,6 +222,12 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * LaTeX and pretty printing of `FourierSeries` with zero sequence do not hang. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
+
+  * `MatrixSymbol` with ^ in name can be LaTeX-printed without errors. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
+
+  * No superfluous parenthesis for `Adjoint` and `Transpose` in LaTeX and pretty. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
+
   * LaTeX printing for `PowerSet` and ordinals. ([#22705](https://github.com/sympy/sympy/pull/22705) by [@oscargus](https://github.com/oscargus))
 
   * `S.Catalan` is now printed as `G` in LaTeX and pretty printers. ([#22663](https://github.com/sympy/sympy/pull/22663) by [@oscargus](https://github.com/oscargus))
