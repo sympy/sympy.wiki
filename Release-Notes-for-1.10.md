@@ -88,6 +88,8 @@ There are many changes in 1.10 (see below).
   * multiplying an Add by a Rational will now yield a fully evaluated expression ([#22036](https://github.com/sympy/sympy/pull/22036) by [@smichr](https://github.com/smichr))
 
 * functions
+  * Fixed a bug with the indefinite integral of trigonometric functions with respect to a different variable in `manualintegrate.py' ([#22765](https://github.com/sympy/sympy/pull/22765) by [@ddtcode](https://github.com/ddtcode))
+
   * bug fixed for simplification of Piecewise expressions ([#22751](https://github.com/sympy/sympy/pull/22751) by [@smichr](https://github.com/smichr))
 
   * condition of Piecewise which are univariate are made more canonical (redundant conditions removed) ([#22751](https://github.com/sympy/sympy/pull/22751) by [@smichr](https://github.com/smichr))
