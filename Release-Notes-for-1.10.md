@@ -45,6 +45,8 @@ There are many changes in 1.10 (see below).
   * Performing `evalf` on some `Sum` no longer leads to comparison errors. ([#22284](https://github.com/sympy/sympy/pull/22284) by [@oscargus](https://github.com/oscargus))
 
 * core
+  - a matching issue related to matching of a leading sign on products was fixed ([#22799](https://github.com/sympy/sympy/pull/22799) by [@smichr](https://github.com/smichr))
+
   * Previously, `Basic` considered arguments that evaluate equal, but do not have the same type (e.g. `1.0 == 1`), to be equal for the purposes of determining structural equality of `Basic`s. This is no longer the case and `Basic`s equality comparison now works the same as that of `Expr`. ([#22651](https://github.com/sympy/sympy/pull/22651) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
   * `uniquely_named_symbol` uses `compare` (default `str`) to get the string name of the passed `xname` ([#22669](https://github.com/sympy/sympy/pull/22669) by [@smichr](https://github.com/smichr))
@@ -290,6 +292,8 @@ There are many changes in 1.10 (see below).
   * Fixed issue with simplifying infinity plus rational imaginary. ([#22024](https://github.com/sympy/sympy/pull/22024) by [@oscargus](https://github.com/oscargus))
 
 * solvers
+  - Bernoulli differential equations are more often classified as such in `classify_ode` because of a fix to matching ([#22799](https://github.com/sympy/sympy/pull/22799) by [@smichr](https://github.com/smichr))
+
   * disabling lower-order solvers automatically disables higher order solvers: cubics=False automatically sets quartic and quintic to False, too ([#22642](https://github.com/sympy/sympy/pull/22642) by [@smichr](https://github.com/smichr))
 
   * Fixed a bug causing `solve` to raise `GeneratorsNeeded` when an equation such as `sqrt(2)` is included in a system. ([#20773](https://github.com/sympy/sympy/pull/20773) by [@kc611](https://github.com/kc611) and [@oscarbenjamin](https://github.com/oscarbenjamin))
