@@ -324,6 +324,8 @@ There are many changes in 1.10 (see below).
   - Always return `Derivative` instance from `_diff_conditional` in `operators.py` since the `coeffs` may be functions of the base scalars even if `expr` is not ([#20047](https://github.com/sympy/sympy/pull/20047) by [@lindsayad](https://github.com/lindsayad) and [@smichr](https://github.com/smichr))
 
 * other
+  * Visitors to the documentation site, docs.sympy.org, using screen readers should have the text announced in the correct language. ([#22812](https://github.com/sympy/sympy/pull/22812) by [@bertiewooster](https://github.com/bertiewooster))
+
   * bare Relational (x == 1) and binary operations (x + 1) will raise a code-quality error if they are in the test suite and not in a `with-block` ([#22485](https://github.com/sympy/sympy/pull/22485) by [@smichr](https://github.com/smichr))
 
   * Use MathJax version 3 in the docs ([#22467](https://github.com/sympy/sympy/pull/22467) by [@asmeurer](https://github.com/asmeurer))
