@@ -168,6 +168,9 @@ There are many changes in 1.10 (see below).
 
   * Support evaluate=False for common functions in parse_expr. ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
+* physics.control
+  * `pole_zero_plot` now supports complex-valued transfer functions. ([#22775](https://github.com/sympy/sympy/pull/22775) by [@oscargus](https://github.com/oscargus))
+
 * physics.optics
   * changed Medium to inherit from Basic instead of Symbol ([#22696](https://github.com/sympy/sympy/pull/22696) by [@NikhilSDate](https://github.com/NikhilSDate))
 
