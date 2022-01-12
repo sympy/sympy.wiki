@@ -288,6 +288,8 @@ There are many changes in 1.10 (see below).
   * `Range` now has a working `is_empty` method for symbolic ranges. ([#22087](https://github.com/sympy/sympy/pull/22087) by [@oscargus](https://github.com/oscargus))
 
 * simplify
+  * CSE now treats matrix symbols and subelements as atomic in cse ([#22840](https://github.com/sympy/sympy/pull/22840) by [@peabody124](https://github.com/peabody124), [@smichr](https://github.com/smichr), and [@zouhairm](https://github.com/zouhairm))
+
   * the presence of UndefinedFunction no longer affects how expressions with gamma functions are simplified ([#22618](https://github.com/sympy/sympy/pull/22618) by [@smichr](https://github.com/smichr))
 
   * `powsimp` now recognizes any negated exponent that is an integer or that occurs on positive bases ([#22578](https://github.com/sympy/sympy/pull/22578) by [@smichr](https://github.com/smichr))
