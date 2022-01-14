@@ -9,6 +9,8 @@
         * Last page of Tutorial should have Next topic = Guides
         * Last page of Guides should have Next topic = Explanation
     * (E [I-22716](https://github.com/sympy/sympy/issues/22716)) Improve documentation formatting by changing Sphinx theme
+    * Set width and height of SymPy logo:  Image elements do not have explicit width and height
+        * Set an explicit width and height on image elements to reduce layout shifts and improve CLS. "../_static/sympylogo.png" 
     * Display the Diataxis category even more prominently, in addition to breadcrumbs at the top of each page.
     * Improve explanation of how to update, build, and test documentation. Instructions are currently spread across multiple pages ([Development workflow wiki](https://github.com/sympy/sympy/wiki/Development-workflow#modify-code), [Documentation style guide](https://docs.sympy.org/latest/documentation-style-guide.html#examples-section)), and there is no example of the whole process.
 * Reference (API) documentation
