@@ -38,6 +38,8 @@ There are many changes in 1.10 (see below).
   * Corrected documentation for Disjoint Cycle notation. ([#20719](https://github.com/sympy/sympy/pull/20719) by [@lastcodestanding](https://github.com/lastcodestanding))
 
 * concrete
+  * A `Sum` can now be rewritten as a `Product`. ([#22331](https://github.com/sympy/sympy/pull/22331) by [@oscargus](https://github.com/oscargus))
+
   * free symbols appearing only in expressions of variables of integration, summation, ... no longer reported as free symbols ([#22541](https://github.com/sympy/sympy/pull/22541) by [@smichr](https://github.com/smichr))
 
   * fixed an issue with the use of Range (with an argument of -oo) as s Sum/Product variable range ([#22363](https://github.com/sympy/sympy/pull/22363) by [@smichr](https://github.com/smichr))
