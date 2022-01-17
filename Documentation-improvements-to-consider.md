@@ -9,6 +9,8 @@
         * Last page of Tutorial should have Next topic = Guides
         * Last page of Guides should have Next topic = Explanation
     * (E [I-22716](https://github.com/sympy/sympy/issues/22716)) Improve documentation formatting by changing Sphinx theme
+        * Create pull request for PyData
+        * Create pull request for Book
     * Set width and height of SymPy logo:  Image elements do not have explicit width and height
         * Set an explicit width and height on image elements to reduce layout shifts and improve CLS. "../_static/sympylogo.png" 
     * Display the Diataxis category even more prominently, in addition to breadcrumbs at the top of each page.
