@@ -235,6 +235,8 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * Less verbose LaTeX printing for `Idx` class ([#22906](https://github.com/sympy/sympy/pull/22906) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
   * LaTeX and pretty printing of `FourierSeries` with zero sequence do not hang. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
 
   * `MatrixSymbol` with ^ in name can be LaTeX-printed without errors. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
