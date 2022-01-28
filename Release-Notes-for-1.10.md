@@ -194,6 +194,8 @@ There are many changes in 1.10 (see below).
   - Fix the rendering of some diagrams in the PDF documentation. ([#22468](https://github.com/sympy/sympy/pull/22468) by [@asmeurer](https://github.com/asmeurer))
 
 * polys
+  * Speed up `field_isomorphism()`. ([#22737](https://github.com/sympy/sympy/pull/22737) by [@jksuom](https://github.com/jksuom) and [@skieffer](https://github.com/skieffer))
+
   * Add support for conversions `ANP` --> `AlgebraicNumber`. ([#22646](https://github.com/sympy/sympy/pull/22646) by [@skieffer](https://github.com/skieffer))
 
   * Fixed related issues in `minimal_polynomial()` and `field_isomorphism()`. ([#22562](https://github.com/sympy/sympy/pull/22562) by [@skieffer](https://github.com/skieffer))
