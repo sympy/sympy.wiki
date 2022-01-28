@@ -347,6 +347,8 @@ There are many changes in 1.10 (see below).
   - Always return `Derivative` instance from `_diff_conditional` in `operators.py` since the `coeffs` may be functions of the base scalars even if `expr` is not ([#20047](https://github.com/sympy/sympy/pull/20047) by [@lindsayad](https://github.com/lindsayad) and [@smichr](https://github.com/smichr))
 
 * other
+  * SymPy is now [PEP 561](https://www.python.org/dev/peps/pep-0561) compatible ([#22337](https://github.com/sympy/sympy/pull/22337) by [@ComPWA](https://github.com/ComPWA) and [@redeboer](https://github.com/redeboer))
+
   - Add a documentation guide listing SymPy's optional dependencies. ([#22693](https://github.com/sympy/sympy/pull/22693) by [@asmeurer](https://github.com/asmeurer))
 
   * Visitors to the documentation site, docs.sympy.org, using screen readers should have the text announced in the correct language. ([#22812](https://github.com/sympy/sympy/pull/22812) by [@bertiewooster](https://github.com/bertiewooster))
