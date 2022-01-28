@@ -320,6 +320,8 @@ There are many changes in 1.10 (see below).
   * `solveset` correctly solves `arg` when the argument is complex. ([#21925](https://github.com/sympy/sympy/pull/21925) by [@oscargus](https://github.com/oscargus))
 
 * tensor
+  * Array expression submodule has now reached a stable state and has been added to the documentation. ([#22936](https://github.com/sympy/sympy/pull/22936) by [@Upabjojr](https://github.com/Upabjojr))
+
   - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
