@@ -327,6 +327,12 @@ There are many changes in 1.10 (see below).
   - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * `multiset_derangements` has an optimized finishing routine ([#22904](https://github.com/sympy/sympy/pull/22904) by [@smichr](https://github.com/smichr))
+
+  * corrected a special-case derangement of a multiset where a single repeated element multiplicity is 1 less than the non-repeated elements (like 'mmabc' or 'mmmabcd') ([#22904](https://github.com/sympy/sympy/pull/22904) by [@smichr](https://github.com/smichr))
+
+  * `generate_derangements` formerly always emitted derangements from filtered permutations; now, when a multiset is involved, the much faster `multiset_derangements` is called and the ordering of derangments will be different than before. ([#22904](https://github.com/sympy/sympy/pull/22904) by [@smichr](https://github.com/smichr))
+
   * Basic lambdify support for 1-D and 2-D `NDimArray` ([#22740](https://github.com/sympy/sympy/pull/22740) by [@oscargus](https://github.com/oscargus))
 
   * Fixed issue with lambdify of a `Piecewise` with `ITE` conditions. ([#22740](https://github.com/sympy/sympy/pull/22740) by [@oscargus](https://github.com/oscargus))
