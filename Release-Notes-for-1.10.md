@@ -150,6 +150,8 @@ There are many changes in 1.10 (see below).
   * `integer_to_term` will now raise an error for negative args or when the requested size is too small; use of `ibin` is recommended ([#22301](https://github.com/sympy/sympy/pull/22301) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * BREAKING: removed the since long deprecated `densearith`, `densesolve`, and `densetools` ([#22949](https://github.com/sympy/sympy/pull/22949) by [@oscargus](https://github.com/oscargus))
+
   * Fixed bug when collapsing inverse block matrices ([#22544](https://github.com/sympy/sympy/pull/22544) by [@Franck2111](https://github.com/Franck2111))
 
   - Derivatives of matrix expressions are now computed in the array expressions module. The result is therefore able to represent higher dimensional arrays. If trivial dimensions are present, an attempt is made at converting the resulting array expression back to matrix expression. ([#22476](https://github.com/sympy/sympy/pull/22476) by [@Upabjojr](https://github.com/Upabjojr))
