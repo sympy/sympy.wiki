@@ -3,8 +3,8 @@ These are the release notes for SymPy 1.10. You can also find release notes for
 
 SymPy 1.10 has not been released yet.
 
-This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9, and
-PyPy. See our [Python version support
+This version of SymPy has been tested on Python 3.7, 3.8, 3.9, 3.10 and
+PyPy 3.8. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
 
