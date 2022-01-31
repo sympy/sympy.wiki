@@ -28,4 +28,7 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* printing
+  * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
 ## Authors
