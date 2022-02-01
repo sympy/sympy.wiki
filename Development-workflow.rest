@@ -131,7 +131,7 @@ For information on writing and formatting docstrings, please see the `SymPy Docu
 Python 3
 --------
 
-SymPy only supports Python 3. If you are using Python 2, SymPy will not work, and you will need to install Python 3 first in order to use it. 
+SymPy only supports Python 3. If you are using Python 2, SymPy will not work, and you will need to install Python 3 first in order to use it.
 
 Create your environment
 =======================
@@ -142,7 +142,7 @@ This is done only once.
 Install Anaconda
 ----------------
 
-The easiest way to install Python is to install Anaconda. https://www.anaconda.com/products/individual. This will also install most of the dependencies you need to use SymPy. 
+The easiest way to install Python is to install Anaconda. https://www.anaconda.com/products/individual. This will also install most of the dependencies you need to use SymPy.
 
 Install mpmath
 --------------
@@ -167,8 +167,8 @@ or::
 
 **Windows and Mac OS X**:
 
-The easiest way to get git is to download GitHub's software, 
-which will install git, and also provide a nice GUI (this tutorial will be based on the command line interface). 
+The easiest way to get git is to download GitHub's software,
+which will install git, and also provide a nice GUI (this tutorial will be based on the command line interface).
 Note, you may need to go into the GitHub preferences and choose the "Install Command Line Tools" option to
 get git installed into the terminal.
 
@@ -289,7 +289,7 @@ Install other software
 SymPy development uses a few tools that are not included in a basic Python distribution.  You won't really need them until you are getting ready to submit a pull request, but to save time later, you can install:
 
 * Sphinx documentation generator (package sphinx-doc on Debian-based systems)
-* Programs needed for building docs, such as rsvg-convert. An up-to-date list is is 
+* Programs needed for building docs, such as rsvg-convert. An up-to-date list is is
   maintained in doc/README.rst
 * Python coverage library (package python-coverage)
 * Flake8, a Python style checking and enforcement tool. Note that Flake8 must be installed for the exact Python version that you are using for development.
@@ -312,7 +312,7 @@ Now activate the environment::
 
 And run the SymPy tests::
 
-  (sympy-dev)$ bin/test 
+  (sympy-dev)$ bin/test
 
 You may also want to try out the Flake8 style enforcement tool. If everything works fine, there should be no output from ``flake8``. This command may take a few minutes to complete::
 
@@ -344,18 +344,18 @@ Create a new branch
 Typically, you will create a new branch to begin work on a new issue. Also pull request related with them.
 See the next section for naming branches.
 
-Remember, **never begin your work in master**. 
+Remember, **never begin your work in master**.
 While it is technically possible to make your git workflow regardless of the name of branch, it would be the best to avoid because it would be too difficult to manage your workflow.
 However, if you had only made your changes in your working directory (by modifying or creating new files in your computer), but not in your staging area or repository (by `git add` or `git commit`), you may patiently follow the process as below and your master branch will remain clean.
 
-To create and checkout (that is, make it the working branch) a new branch, say `1234_sequences` ::
+To create and checkout (that is, make it the working branch) a new branch, say `fix-solve-bug` ::
 
-    $ git branch 1234_sequences
-    $ git checkout 1234_sequences
+    $ git branch fix-solve-bug
+    $ git checkout fix-solve-bug
 
 or in one command using ::
 
-    $ git checkout -b 1234_sequences
+    $ git checkout -b fix-solve-bug
 
 To view all branches, with your current branch highlighted, type::
 
@@ -367,8 +367,7 @@ If you had made some commits to your local master by accident, you would either 
 Branch names
 ~~~~~~~~~~~~
 
-* Briefly describe the topic of the patch or pull request.
-* Include the issue number if you know it, e.g. `1234_sequences` if the branch fixes issue 1234. 
+Use a short, easy to type branch name that somehow relates to the changes, e.g., `fix-solve-bug`.
 
 Modify code
 -----------
@@ -377,7 +376,7 @@ Do not forget that all new functionality should be tested, and all new methods, 
 
 Keep in mind, doctests are *not* tests. Think of them as examples that happen to be tested. Some key differences:
 
-- write doctests to be informative; write regular tests to check for regressions and corner cases. 
+- write doctests to be informative; write regular tests to check for regressions and corner cases.
 - doctests can be changed at any time; regular tests should not be changed.
 
 In particular, we should be able to change or delete any doctest at any time if it makes the docstring better to understand.
@@ -391,7 +390,7 @@ To ensure everything stays in shape, let’s see if all tests pass::
     $ ./bin/test
     $ ./bin/doctest
 
-If you are on Windows, you may need to run the commands like ``python bin/test`` instead. 
+If you are on Windows, you may need to run the commands like ``python bin/test`` instead.
 
 Each command will show a *DO NOT COMMIT* message if any of the tests it runs does not pass.
 
@@ -502,15 +501,15 @@ Tools like ``git shortlog`` or even GitHub only show the first line of the commi
 default, so it is important to convey the most important aspects of the commit in the first line.
 
 * Keep to 71 characters or less.
-    
+
     This allows the one-line form of the log to display the summary without wrapping.
 
 * Do not end with a period (full stop).
-* Provide context for the commit if possible, 
+* Provide context for the commit if possible,
 
   e.g. ``integrals: Improved speed of heurisch()``
   instead of just ``Improved speed of heurisch()``
-  
+
     A commit won't always be seen in the context of your branch, so it is often
     helpful to give each commit some context. This is not required, though, as
     it is not hard to look at the commit metadata to see what files were
@@ -525,14 +524,14 @@ Body
 
 Commit messages are intended for human readers, both for people who will be reviewing
 your code right now, and for people who might come across your commit in the future
-while researching some change in the code. Thus, include information that helps others 
+while researching some change in the code. Thus, include information that helps others
 understand your commit here, if necessary.
 
 * **Make sure to leave a blank line after the summary**
 * Keep all lines to 78 characters or less
   (so they can be easily be read in terminals which don't automatically wrap lines.)
-* Give an overview of what the commit does if it is difficult to figure out just 
-  from looking at the diff. 
+* Give an overview of what the commit does if it is difficult to figure out just
+  from looking at the diff.
 * Include other relevant information, e.g.
 
   * Known issues
@@ -581,10 +580,10 @@ which is part of the SymPy history)::
 Co-Author
 """""""""
 
-Occasionally, there can be multiple people working as a team for one PR, 
+Occasionally, there can be multiple people working as a team for one PR,
 or you have applied some suggestions from the community.
 
-Or even you may have got some help from people, 
+Or even you may have got some help from people,
 not as a code but in some valuable ideas.
 
 For these cases, you may use co-author feature of github. [13]_
@@ -594,7 +593,7 @@ Create a patch file or pull request for GitHub
 
 Be sure that you are in your own branch, and run::
 
-    $ git push github 1234_sequences
+    $ git push github fix-solve-bug
 
 This will send your local changes to your fork of the SymPy repository.
 Then navigate to your repository with the changes you want someone else to pull:
@@ -612,8 +611,8 @@ After pressing the `Pull Request` button, you are presented with a preview page 
 
     [[img/dev-guide-pull-2.png]]
 
-The title and description may already have been pre-filled but they can be changed (see 
-`Writing pull request title and description`_). 
+The title and description may already have been pre-filled but they can be changed (see
+`Writing pull request title and description`_).
 Markdown is supported in the description, so you
 can embed images or use preformatted text blocks.
 
@@ -623,10 +622,10 @@ You can double check that you are committing the right changes by
 * switching to the `Commits` tab to see which commits are included (sometimes unintended commits can be caught this way)
 * switching to the `Files Changed` tab to review the diff of all changes
 
-When you are ready, press the `Send pull request` button. The pull request is sent immediately and 
+When you are ready, press the `Send pull request` button. The pull request is sent immediately and
 you’re taken to the main pull request discussion and review page. Additionally, all repository collaborators and followers will see an event in their dashboard.
 
-If there isn't an issue that the pull request addresses, one should be created so even if the 
+If there isn't an issue that the pull request addresses, one should be created so even if the
 pull request gets closed there is a redundant reference to it in the issues.
 
 See also `Update your pull request`_
@@ -648,7 +647,7 @@ The description (also called the OP or Opening Paragraph) is a good place to:
 * show what you have done, perhaps comparing output from master with the output after your changes
 * refer to the issue that was addressed like "#1234"; that format will automatically create a link to the corresponding issue or pull request, e.g. "This is similar to the problem in issue #1234...". This format also works in the discussion section of the pull request.
 * use phrases like "closes #1234" or "fixed #1234" (or similar that `follow the auto-close syntax <https://help.github.com/articles/closing-issues-via-commit-messages>`_ and are also `discussed here <https://github.com/blog/1506-closing-issues-via-pull-requests>`_) then those other issues or pull requests will be closed when your pull request is merged. Note: this syntax does not work in the discussion of the pull request. A `quick guide <https://github.com/sympy/sympy/wiki/Issue-PR-Autoclosing-syntax>`_ to valid and invalid syntax is available.
-* the pull request needs a release notes entry. See https://github.com/sympy/sympy/wiki/Writing-Release-Notes on how to write release notes in the pull request description. The SymPy Bot will check that your PR has release notes automatically. 
+* the pull request needs a release notes entry. See https://github.com/sympy/sympy/wiki/Writing-Release-Notes on how to write release notes in the pull request description. The SymPy Bot will check that your PR has release notes automatically.
 
 It is best to just fill out the pull request template (the text that is there when you open a pull request). If you fill out all the sections in the template, you will have a good pull request description.
 
@@ -667,7 +666,7 @@ The best way to make a change is to add a new commit in your local repository
 and simply repeat push command::
 
     $ git commit
-    $ git push github 1234_sequences
+    $ git push github fix-solve-bug
 
 Note that if you do any rebasing or in any way edit your commit history, you will have to add
 the `-f` (force) option to the push command for it to work::
@@ -705,19 +704,19 @@ local git repository::
 
     A---B---C        master
 
-Then we have divergent branch `1234_sequences`::
+Then we have divergent branch `fix-solve-bug`::
 
 
     A---B---C           master
              \
-              a---b     1234_sequences
+              a---b     fix-solve-bug
 
 In the meantime the remote `sympy/sympy` master repository was updated too::
 
     A---B---C---D       origin/master
     A---B---C           master
              \
-              a---b     1234_sequences
+              a---b     fix-solve-bug
 
 There are basically two ways to get up to date with a changed master: merging
 and rebasing. **In general, rebasing should only be used before you make a pull
@@ -735,18 +734,18 @@ branch and master together::
              \      \
               \      M     merge
                \    /
-                a--b       1234_sequences
+                a--b       fix-solve-bug
 
 
 Note that the commits ``A``, ``B``, ``C``, and ``D`` from master and the
-commits ``a`` and ``b`` from ``1234_sequences`` remain unchanged. Only the new
-commit, ``M``, is added to ``1234_sequences``, which merges in the new commit
+commits ``a`` and ``b`` from ``fix-solve-bug`` remain unchanged. Only the new
+commit, ``M``, is added to ``fix-solve-bug``, which merges in the new commit
 branch from master.
 
 Rebasing
 ~~~~~~~~
 
-Rebasing essentially takes the commits from ``1234_sequences`` and reapplies
+Rebasing essentially takes the commits from ``fix-solve-bug`` and reapplies
 them on the latest master, so that it is as if you had made them from the
 latest version of that branch instead. Since these commits have a different
 history, they are different (they will have different SHA1 hashes, and will
@@ -758,14 +757,14 @@ Rebasing is required if you want to edit your commit history (e.g., squash
 commits, edit commit messages, remove unnecessary commits).
 
 **In general, if you want to rebase you should only rebase before you submit a pull request.**
-And this applies more for working as a team, 
+And this applies more for working as a team,
 because rebasing breaks the commit log which other people have forked on.
 
-However, this may not apply much if you are not working for the PR in a team. 
+However, this may not apply much if you are not working for the PR in a team.
 Though, people from the community may fetch and checkout your PR,
 but it would usually be for testing out, or making minor suggestions.
 
-Otherwise, if your commit is too old, or contains many redundant changes, 
+Otherwise, if your commit is too old, or contains many redundant changes,
 it would be a better practice to rebase and squash before asking for merge,
 because currently, **squash-and-merge** is not enabled in SymPy project.
 
@@ -782,11 +781,11 @@ This results in::
 
     A---B---C---D       master
              \
-              a---b     1234_sequences
+              a---b     fix-solve-bug
 
-Then merge your `1234_sequences` branch from `1234_sequences`::
+Then merge your `fix-solve-bug` branch from `fix-solve-bug`::
 
-    $ git checkout 1234_sequences
+    $ git checkout fix-solve-bug
     $ git merge master
 
 If the last command tells you that conflicts must be solved for a few indicated files.
@@ -808,7 +807,7 @@ So the result will be like that (automatic merging `c`)::
 
     A---B---C-------D     master
              \       \
-              a---b---M   1234_sequences
+              a---b---M   fix-solve-bug
 
 How to rebase
 ~~~~~~~~~~~~~
@@ -819,7 +818,7 @@ The final aim, that we want to obtain is::
 
     A---B---C---D           master
                  \
-                  a---b     1234_sequences
+                  a---b     fix-solve-bug
 
 The way to do it is first of all to merge local repository with the remote `sympy/sympy`::
 
@@ -830,15 +829,15 @@ So we obtain::
 
     A---B---C---D       master
              \
-              a---b     1234_sequences
+              a---b     fix-solve-bug
 
 Then::
 
-    $ git checkout 1234_sequences
+    $ git checkout fix-solve-bug
     $ git rebase master
 
 Note that this last one will require you to fix some merge conflicts if there are changes
-to the same file in ``master`` and ``1234_sequences``. Open the file that it tells you is wrong,
+to the same file in ``master`` and ``fix-solve-bug``. Open the file that it tells you is wrong,
 fix the code with **>>>** and **<<<** around it to what it should be.
 
 Then be sure that all tests pass::
@@ -884,13 +883,13 @@ rebasing (all merge conflict resolutions when rebasing are "sifted" into the
 commits that caused them, making them invisible).
 
 However, merging is not always a better option for every cases.
-If you want to completely delete redundant changes, 
-rebasing can be the only option because you can only use squash or drop by rebasing. 
+If you want to completely delete redundant changes,
+rebasing can be the only option because you can only use squash or drop by rebasing.
 
-And if your project is not being worked on a team, 
-or your commit does not exceed a couple hundred lines, 
-the technical disadvantages of rebasing, as described above, 
-would not matter much. 
+And if your project is not being worked on a team,
+or your commit does not exceed a couple hundred lines,
+the technical disadvantages of rebasing, as described above,
+would not matter much.
 But it can rather have advantage of making the history cleaner.
 
 
@@ -906,9 +905,9 @@ the section on writing good commit messages above.
 Consider these commit messages::
 
     $ git log --oneline
-    7bbbc06 bugs fixing
-    4d6137b some additional corrections.
-    925d88fx sequences base implementation.
+    7bbbc06 More bug fixes
+    4d6137b Some additional corrections
+    925d88fx Fix a bug in solve()
 
 
 Then run *rebase* command in interactive mode::
@@ -920,8 +919,8 @@ or *`git rebase --interactive HEAD~2`*.
 
 A new editor window will appear (note that order is reversed with respect to the `git log` command)::
 
-    pick 4d6137b some additional corrections.
-    pick 7bbbc06 bugs fixing
+    pick 4d6137b Some additional corrections
+    pick 7bbbc06 More bug fixes
 
     # Rebase 925d88f..7bbbc06 onto 925d88f
     #
@@ -1045,7 +1044,7 @@ Ans : Open your terminal::
 
       $ git clone https://github.com/sympy/sympy.git
       $ cd sympy
-      $ bin/isympy 
+      $ bin/isympy
          (or)
       $ python setupegg.py develop
          (or)
