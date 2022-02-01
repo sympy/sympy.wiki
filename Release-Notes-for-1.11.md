@@ -54,6 +54,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated ability to get an item from a `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * polys
+  * Add convenience constructors for `AlgebraicField` ([#22973](https://github.com/sympy/sympy/pull/22973) by [@skieffer](https://github.com/skieffer))
+
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
