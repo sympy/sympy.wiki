@@ -28,7 +28,44 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* calculus
+  * BREAKING: removed deprecated `as_finite_diff`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+* core
+  * BREAKING: removed deprecated `prec` keyword argument to `Float`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+* functions
+  * BREAKING: removed deprecated `simplify` method of `DiracDelta`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+* geometry
+  * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+* physics.units
+  * BREAKING: removed deprecated `print_unit_base` method of `UnitSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated `desc` and `name` keyword arguments of `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated `description` and `name` keyword arguments of `DimensionSystem.extend`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated `sort_dims` method of `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated ability to call a `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated ability to get an item from a `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+* polys
+  * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
 * printing
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
+* vector
+  * BREAKING: removed deprecated `CoordSysCartesian` class. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated `delop` method of `CoordSys3D`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated `system` keyword argument of `Del`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
+
+  * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 ## Authors
