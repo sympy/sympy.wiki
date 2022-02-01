@@ -1,0 +1,34 @@
+These are the release notes for SymPy 1.11. You can also find release notes for
+[[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
+
+SymPy 1.11 has not been released yet.
+
+This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9, and
+PyPy. See our [Python version support
+policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
+more information on when we plan to drop support for older Python versions.
+
+Note in particular that SymPy 1.5.1 was the last release to support Python 2.7. SymPy 1.7 will not work on Python 2.7. Python 2.7 users should install SymPy 1.5.1 and will not be able to install any further SymPy updates without updating to Python 3.
+
+Install SymPy with
+
+    pip install -U sympy
+
+or if you use Anaconda
+
+    conda install sympy
+
+## Highlights
+
+There are many changes in 1.10 (see below).
+
+## Backwards compatibility breaks and deprecations
+
+
+## Changes
+
+
+* printing
+  * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
+## Authors

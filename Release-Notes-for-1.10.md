@@ -3,8 +3,8 @@ These are the release notes for SymPy 1.10. You can also find release notes for
 
 SymPy 1.10 has not been released yet.
 
-This version of SymPy has been tested on Python 3.6, 3.7, 3.8, 3.9, and
-PyPy. See our [Python version support
+This version of SymPy has been tested on Python 3.7, 3.8, 3.9, 3.10 and
+PyPy 3.8. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
 
@@ -150,6 +150,8 @@ There are many changes in 1.10 (see below).
   * `integer_to_term` will now raise an error for negative args or when the requested size is too small; use of `ibin` is recommended ([#22301](https://github.com/sympy/sympy/pull/22301) by [@smichr](https://github.com/smichr))
 
 * matrices
+  * BREAKING: removed the since long deprecated `densearith`, `densesolve`, and `densetools` ([#22949](https://github.com/sympy/sympy/pull/22949) by [@oscargus](https://github.com/oscargus))
+
   * Fixed bug when collapsing inverse block matrices ([#22544](https://github.com/sympy/sympy/pull/22544) by [@Franck2111](https://github.com/Franck2111))
 
   - Derivatives of matrix expressions are now computed in the array expressions module. The result is therefore able to represent higher dimensional arrays. If trivial dimensions are present, an attempt is made at converting the resulting array expression back to matrix expression. ([#22476](https://github.com/sympy/sympy/pull/22476) by [@Upabjojr](https://github.com/Upabjojr))
@@ -194,6 +196,8 @@ There are many changes in 1.10 (see below).
   - Fix the rendering of some diagrams in the PDF documentation. ([#22468](https://github.com/sympy/sympy/pull/22468) by [@asmeurer](https://github.com/asmeurer))
 
 * polys
+  * Speed up `field_isomorphism()`. ([#22737](https://github.com/sympy/sympy/pull/22737) by [@jksuom](https://github.com/jksuom) and [@skieffer](https://github.com/skieffer))
+
   * Add support for conversions `ANP` --> `AlgebraicNumber`. ([#22646](https://github.com/sympy/sympy/pull/22646) by [@skieffer](https://github.com/skieffer))
 
   * Fixed related issues in `minimal_polynomial()` and `field_isomorphism()`. ([#22562](https://github.com/sympy/sympy/pull/22562) by [@skieffer](https://github.com/skieffer))
@@ -235,6 +239,8 @@ There are many changes in 1.10 (see below).
   * Improved multiple root finding when roots are complicated expressions evaluating to zero. ([#17482](https://github.com/sympy/sympy/pull/17482) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr))
 
 * printing
+  * Less verbose LaTeX printing for `Idx` class ([#22906](https://github.com/sympy/sympy/pull/22906) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
   * LaTeX and pretty printing of `FourierSeries` with zero sequence do not hang. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
 
   * `MatrixSymbol` with ^ in name can be LaTeX-printed without errors. ([#22772](https://github.com/sympy/sympy/pull/22772) by [@oscargus](https://github.com/oscargus))
@@ -318,9 +324,17 @@ There are many changes in 1.10 (see below).
   * `solveset` correctly solves `arg` when the argument is complex. ([#21925](https://github.com/sympy/sympy/pull/21925) by [@oscargus](https://github.com/oscargus))
 
 * tensor
+  * Array expression submodule has now reached a stable state and has been added to the documentation. ([#22936](https://github.com/sympy/sympy/pull/22936) by [@Upabjojr](https://github.com/Upabjojr))
+
   - Change the signature of `ArraySymbol` from `ArraySymbol(name, *shape)` to `ArraySymbol(name, shape)`. ([#22324](https://github.com/sympy/sympy/pull/22324) by [@Upabjojr](https://github.com/Upabjojr))
 
 * utilities
+  * `multiset_derangements` has an optimized finishing routine ([#22904](https://github.com/sympy/sympy/pull/22904) by [@smichr](https://github.com/smichr))
+
+  * corrected a special-case derangement of a multiset where a single repeated element multiplicity is 1 less than the non-repeated elements (like 'mmabc' or 'mmmabcd') ([#22904](https://github.com/sympy/sympy/pull/22904) by [@smichr](https://github.com/smichr))
+
+  * `generate_derangements` formerly always emitted derangements from filtered permutations; now, when a multiset is involved, the much faster `multiset_derangements` is called and the ordering of derangments will be different than before. ([#22904](https://github.com/sympy/sympy/pull/22904) by [@smichr](https://github.com/smichr))
+
   * Basic lambdify support for 1-D and 2-D `NDimArray` ([#22740](https://github.com/sympy/sympy/pull/22740) by [@oscargus](https://github.com/oscargus))
 
   * Fixed issue with lambdify of a `Piecewise` with `ITE` conditions. ([#22740](https://github.com/sympy/sympy/pull/22740) by [@oscargus](https://github.com/oscargus))
@@ -341,6 +355,8 @@ There are many changes in 1.10 (see below).
   - Always return `Derivative` instance from `_diff_conditional` in `operators.py` since the `coeffs` may be functions of the base scalars even if `expr` is not ([#20047](https://github.com/sympy/sympy/pull/20047) by [@lindsayad](https://github.com/lindsayad) and [@smichr](https://github.com/smichr))
 
 * other
+  * SymPy is now [PEP 561](https://www.python.org/dev/peps/pep-0561) compatible ([#22337](https://github.com/sympy/sympy/pull/22337) by [@ComPWA](https://github.com/ComPWA) and [@redeboer](https://github.com/redeboer))
+
   - Add a documentation guide listing SymPy's optional dependencies. ([#22693](https://github.com/sympy/sympy/pull/22693) by [@asmeurer](https://github.com/asmeurer))
 
   * Visitors to the documentation site, docs.sympy.org, using screen readers should have the text announced in the correct language. ([#22812](https://github.com/sympy/sympy/pull/22812) by [@bertiewooster](https://github.com/bertiewooster))
