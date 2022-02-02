@@ -28,6 +28,9 @@ There are many changes in 1.10 (see below).
 ## Changes
 
 
+* algebras
+  * Added hamilton's operators in Quaternion class in quaternion.py. ([#22713](https://github.com/sympy/sympy/pull/22713) by [@mayankray2020](https://github.com/mayankray2020) and [@praneethratna](https://github.com/praneethratna))
+
 * calculus
   * BREAKING: removed deprecated `as_finite_diff`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
