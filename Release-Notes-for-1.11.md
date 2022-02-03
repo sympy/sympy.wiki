@@ -64,6 +64,9 @@ There are many changes in 1.10 (see below).
 * printing
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
+* series
+  * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
+
 * vector
   * BREAKING: removed deprecated `CoordSysCartesian` class. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
