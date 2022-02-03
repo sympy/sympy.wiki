@@ -297,7 +297,7 @@ SymPy development uses a few tools that are not included in a basic Python distr
 Set up virtual environments
 ---------------------------
 
-You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda comes with Anaconda, which is what we recommended to install above. Here is an example of using conda to create a virtual environment.
+You may want to take advantage of using virtual environments to isolate your development version of SymPy from any system wide installed versions, e.g. from ``apt-get install python-sympy``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda comes with Anaconda, which is what we recommended to install above. Here is an example of using conda to create a virtual environment::
 
   $ conda create -n sympy-dev python=3 mpmath flake8
 
