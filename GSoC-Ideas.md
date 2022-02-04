@@ -114,6 +114,7 @@ projects below that you would be willing to mentor.
 * Ishan Joshi - ishanaj98@gmail.com
 * Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
 * Faisal Riyaz - faisalriyaz011@gmail.com
+* Prakhar Saxena - prakharrsaxena@gmail.com (sympy.physics.continuum_mechanics)
 
 # Table of Contents
 
