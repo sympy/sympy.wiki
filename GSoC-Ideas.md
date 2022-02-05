@@ -715,7 +715,7 @@ New Features
 - Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
 - Support for sampling using CuPy. See `sampling` submodule to have an idea of how libraries are used for sampling RVs.
 
-Feel free to comment on the links provided above for discussions or suggestions. You are not required to work on all of these ideas during your project for getting a pass in the evaluations. However pick at least 3 ideas from Polishing APIs section and at least 2 from New Features. The work should be sufficient to satisfy the minimum requirements of the program.
+Feel free to comment on the links provided above for discussions or suggestions. You are not required to work on all of these ideas during your project for getting a pass in the evaluations. For large projects (350 hours) pick at least 3 ideas from Polishing APIs section and at least 2 from New Features. For small projects (175 hours) pick at least 2 ideas from polishing APIs section and at least 1 from New Features. Planning excess work is always better in any case.
 
 **References**
 
