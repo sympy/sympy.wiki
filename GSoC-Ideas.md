@@ -109,13 +109,13 @@ projects below that you would be willing to mentor.
 * Amit Kumar - dtu.amit@gmail.com (for SymPy Live & Gamma and `sympy.solvers`)
 * Jason Moore - moorepants@gmail.com (physics.vector/mechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
 * Yathartha Joshi - yathartha32@gmail.com
-* Naman Gera - namangera15@gmail.com
-(for `sympy.physics`)
+* Naman Gera - namangera15@gmail.com (for `sympy.physics`)
 * Ishan Joshi - ishanaj98@gmail.com
 * Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
 * Faisal Riyaz - faisalriyaz011@gmail.com
-* Prakhar Saxena - prakharrsaxena@gmail.com (sympy.physics.continuum_mechanics)
+* Prakhar Saxena - prakharrsaxena@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Gagandeep Singh - gdp.1807@gmail.com and @czgdp1807 on most social media platforms (for `sympy.stats`)
+* Naveen Sai - naveensaisreenivas@gmail.com
 
 # Table of Contents
 
