@@ -67,6 +67,9 @@ There are many changes in 1.10 (see below).
 * series
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
+* solvers
+  *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
+
 * vector
   * BREAKING: removed deprecated `CoordSysCartesian` class. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
