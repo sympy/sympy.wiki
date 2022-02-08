@@ -5,6 +5,7 @@
     * (M) = pull request merged
 # Improvements to consider:
 * General
+    * Feature @SymPy twitter account on documentation template
     * ([I-22652](https://github.com/sympy/sympy/issues/22652) [P-22709](https://github.com/sympy/sympy/pull/22709) M) Navigation: Last page of a sections should have Next topic = index of next section, namely
         * Last page of Tutorial should have Next topic = Guides
         * Last page of Guides should have Next topic = Explanation
