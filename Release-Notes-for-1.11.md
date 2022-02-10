@@ -71,6 +71,8 @@ There are many changes in 1.10 (see below).
   *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
 
 * vector
+  * Scalar condition of vectors made False ([#23033](https://github.com/sympy/sympy/pull/23033) by [@faze-geek](https://github.com/faze-geek))
+
   * BREAKING: removed deprecated `CoordSysCartesian` class. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
   * BREAKING: removed deprecated `delop` method of `CoordSys3D`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
