@@ -70,6 +70,9 @@ There are many changes in 1.10 (see below).
 * solvers
   *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
 
+* testing
+  - The `kw` flag to `test()` is now case insensitive. ([#23062](https://github.com/sympy/sympy/pull/23062) by [@asmeurer](https://github.com/asmeurer))
+
 * vector
   * Scalar condition of vectors made False ([#23033](https://github.com/sympy/sympy/pull/23033) by [@faze-geek](https://github.com/faze-geek))
 
