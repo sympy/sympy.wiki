@@ -84,4 +84,11 @@ There are many changes in 1.10 (see below).
 
   * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
+* other
+  - Update the deprecation policy, and include it in the documentation. SymPy's official deprecation policy is now that all deprecations will last at least 1 year. ([#22900](https://github.com/sympy/sympy/pull/22900) by [@asmeurer](https://github.com/asmeurer))
+
+  - All active deprecations are now included in a new "active deprecations" page in the documentation. ([#22900](https://github.com/sympy/sympy/pull/22900) by [@asmeurer](https://github.com/asmeurer))
+
+  - All deprecation warning messages have been improved to better indicate what is deprecated and how to update code that uses it. ([#22900](https://github.com/sympy/sympy/pull/22900) by [@asmeurer](https://github.com/asmeurer))
+
 ## Authors
