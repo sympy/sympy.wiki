@@ -68,6 +68,8 @@ There are many changes in 1.10 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * checksol no longer produces an error if ints or floats are passed as equations ([#22866](https://github.com/sympy/sympy/pull/22866) by [@NikhilSDate](https://github.com/NikhilSDate) and [@smichr](https://github.com/smichr))
+
   *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
 
 * testing
