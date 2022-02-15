@@ -110,6 +110,7 @@ projects below that you would be willing to mentor.
 * Jason Moore - moorepants@gmail.com (physics.vector/mechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
 * Yathartha Joshi - yathartha32@gmail.com
 * Naman Gera - namangera15@gmail.com (for `sympy.physics`)
+* Akshansh Bhatt - qaz.akshansh@gmail.com (for `sympy.physics.control`)
 * Ishan Joshi - ishanaj98@gmail.com
 * Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
 * Faisal Riyaz - faisalriyaz011@gmail.com
