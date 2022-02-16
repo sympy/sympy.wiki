@@ -734,7 +734,7 @@ Medium - Hard
 
 Probability theory, Ability to write new algorithms (may be needed to test current implementations). Knowledge of designing good software help, however you will learn most of this part while working on the project, so do not worry much. 
 
-**Potential mentor** - Unofficial - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create) 
+**Potential mentor** - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create) 
 
 ## Cylindrical algebraic decomposition
 
