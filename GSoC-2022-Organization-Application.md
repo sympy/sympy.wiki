@@ -70,7 +70,10 @@ organization, and their role (Google employee, org admin of XX org, etc.)*
 **Mentors**
 *How many Mentors does your Organization have available to participate in this
 program?*
-*[Numeric Answer]*
+*This is the number of people listed at https://github.com/sympy/sympy/wiki/GSoC-Ideas#potential-mentors*
+*[Number only]*
+
+18
 
 **Program Retention Survey**
 *The last program your organization participated in was:*
@@ -82,8 +85,12 @@ program?*
 **Number of accepted students/GSoC contributors**
 *[Number only]*
 
-**Number of participatings who are still active today**
+6
+
+**Number of participants who are still active today**
 *[Number only]*
+
+3
 
 **Is your organization part of any government? This will not affect your selection into the program. However, as stated in the Program Rules, we can not issue org stipends to orgs that are part of any government. This includes public universities, government research institutions, etc..**
 *[Yes or No]*
