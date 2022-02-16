@@ -15,7 +15,7 @@ Each answer can be no more than 1000 characters long.
 
 **Why does your org want to participate in Google Summer of Code?**
 
-SymPy has participated in GSoC since 2007, both through umbrella orgs and as an independent mentoring org. We have had 85 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives students an opportunity to be paid to work on SymPy, something that most core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise or the time commitment required.
+SymPy has participated in GSoC since 2007, both through umbrella orgs and as an independent mentoring org. We have had 91 successful projects in this time. Many of these projects have been of fundamental importance to the project. GSoC gives students an opportunity to be paid to work on SymPy, something that most core committers do not have. Furthermore, in many instances, the projects would never have been implemented without GSoC, because the existing community lacked the technical or mathematical expertise or the time commitment required.
 
 Second, GSoC gives SymPy an opportunity to grow its community. While we realize that many students will move on to other things after the summer is over, each year, some students decide to stick around and continue contributing to the project. Today, roughly half of the active contributors to SymPy with push access (i.e., core contributors) originated from GSoC. Without GSoC, it is unlikely that most of them would have ever contributed to SymPy.
 
@@ -25,7 +25,7 @@ First, we would like to see students take on projects that are important to SymP
 
 **How will you keep mentors engaged with their students?**
 
-We currently have 6 mentors signed up (`https://github.com/sympy/sympy/wiki/gsoc-ideas#potential-mentors`). Mentors must have push access to the repository and be familiar with both the code and the math. Most of the mentors have either mentored or were students in the past. We require students and mentors to interact and communicate publicly, so the whole community can be involved. We require mentors and students to meet at least once a week on Gitter and discuss the progress on the project. Each project will have one or more backup or co-mentors, and no one will be allowed to be a primary mentor on more than one project, or a backup or co-mentor on more than two projects. This may require taking fewer slots than we would like, but we have found that it is better to do this than to stretch our mentoring capacity too thin.
+Mentors must have push access to the repository and be familiar with both the code and the math. Most of the mentors have either mentored or were students in the past. We require students and mentors to interact and communicate publicly, so the whole community can be involved. We require mentors and students to meet at least once a week, either on video chat or a chat channel like Gitter and discuss the progress on the project. Each project will have one or more backup or co-mentors, and no one will be allowed to be a primary mentor on more than one project, or a backup or co-mentor on more than two projects. This may require taking fewer slots than we would like, but we have found that it is better to do this than to stretch our mentoring capacity too thin.
 
 If there is still some problem, both of the admins, Aaron Meurer and Oscar Benjamin, are ready to step up and help mentor or co-mentor any project if needed.
 
@@ -37,9 +37,9 @@ Ultimately, if their mentor is not able to help the student, then the SymPy admi
 
 **How will you get your students involved in your community during GSoC?**
 
-We will require that all student-mentor interactions happen on a public channel, such as the mailing list, GitHub, or our public Gitter chatroom. In the past, we have found that students who communicate with their mentors privately are more likely to fail GSoC and are more likely to stop participating in the community after the summer ends. By participating publicly, other members of the community get a chance to take part in student discussions. In many cases, other students will answer questions. This also teaches them the habits of open communication, which are vital for open source participation.
+We encourage all student-mentor interactions to  happen on a public channel, such as the mailing list, GitHub, or our public Gitter chatroom. For meetings that are done via video calls, we require they post minutes of the call somewhere public. In the past, we have found that students who communicate with their mentors privately are more likely to fail GSoC and are more likely to stop participating in the community after the summer ends. By participating publicly, other members of the community get a chance to take part in student discussions. In many cases, other students will answer questions. This also teaches them the habits of open communication, which are vital for open source participation.
 
-Students will be required to blog at least once every other week on their progress (reduced from weekly in previous years due to the new 175 hour rule). These blogs are aggregated on `https://planet.sympy.org`. This enables the wider community to get involved with the students. We also encourage students to review other pull requests, which is a great way to get involved in our community.
+Students will be required to blog at least once every other week on their progress. These blogs are aggregated on `https://planet.sympy.org`. This enables the wider community to get involved with the students. We also encourage students to review other pull requests, which is a great way to get involved in our community.
 
 **Anything else we should know? (Optional)**
 
