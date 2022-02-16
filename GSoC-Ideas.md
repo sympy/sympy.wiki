@@ -92,6 +92,11 @@ difficulty)
 
 (Any prerequisite knowledge or approach needed)
 
+**Project Length**
+
+Whether this project is appropriate for a medium term (175 hours) or long term
+(350 hours) GSoC project, or both.
+
 # Potential Mentors
 
 If you are willing to mentor, please add yourself here. Also please register at
@@ -263,6 +268,8 @@ Advanced
 
 Number theory, Boolean algebra, etc.
 
+**Project Length**
+
 
 ## Speed: Improve SymEngine - SymPy Integration
 
@@ -330,6 +337,8 @@ Python, C++
 **Difficulty**
 
 Easy (code generation) to Advanced (C++ implementation, fixing MatchPy).
+
+**Project Length**
 
 ## Solvers
 
@@ -458,6 +467,8 @@ Algebraic and differential equations
 
 Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
+**Project Length**
+
 
 ## Optimize floating point expressions
 
@@ -483,6 +494,8 @@ much faster polynomial approximation.
 **Difficulty**
 
 Intermediate, Advanced
+
+**Project Length**
 
 ## Group theory
 
@@ -529,6 +542,8 @@ Quite a lot of work has been done on permutation groups, but still, some things 
 
 Potential mentor - Co-mentor: Divyanshu Thakur (@divyanshu132)
 
+**Project Length**
+
 
 ## Risch algorithm for symbolic integration
 
@@ -570,6 +585,8 @@ of Bronstein's book (you should be able to read it for free via Google Books)
 and see how much of that you already know. If you are unsure, discuss this
 with Aaron Meurer (asmeurer).
 
+**Project Length**
+
 ## Refactor the ODE module and make it fast
 
 **Idea**
@@ -601,6 +618,8 @@ Differential equations
 
 Potential mentor: Oscar Benjamin
 
+**Project Length**
+
 ## Other ODE ideas
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
@@ -628,6 +647,8 @@ Medium
 **Prerequisite Knowledge**
 
 Differential equations
+
+**Project Length**
 
 ## Series expansions
 
@@ -679,6 +700,8 @@ Medium
 **Prerequisite Knowledge**
 
 Calculus
+
+**Project Length**
 
 ## Probability
 
@@ -736,6 +759,8 @@ Probability theory, Ability to write new algorithms (may be needed to test curre
 
 **Potential mentor** - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create)
 
+**Project Length**
+
 ## Cylindrical algebraic decomposition
 
 **Idea**
@@ -768,6 +793,7 @@ Probability theory, Ability to write new algorithms (may be needed to test curre
 
 **Prerequisite Knowledge**
 
+**Project Length**
 
 ## Efficient Groebner bases and their applications
 
@@ -807,6 +833,8 @@ matrices (see the ideas relating to this above).
 
 **Prerequisite Knowledge**
 
+**Project Length**
+
 ## Multivariate polynomials and factorization
 
 **Idea**
@@ -843,6 +871,8 @@ Advanced
 
 **Prerequisite Knowledge**
 
+**Project Length**
+
 ## Univariate polynomials over algebraic domains
 
 **Idea**
@@ -871,6 +901,8 @@ fields GF(p^n) is missing.
 Advanced
 
 **Prerequisite Knowledge**
+
+**Project Length**
 
 ## Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation
 
@@ -909,6 +941,8 @@ Advanced
 
 **Prerequisite Knowledge**
 
+**Project Length**
+
 ## Linear Algebra: Tensor core
 
 **Idea**
@@ -941,6 +975,8 @@ and various projects in Physics.
 **Difficulty**
 
 **Prerequisite Knowledge**
+
+**Project Length**
 
 # Physics Projects
 
@@ -982,6 +1018,8 @@ Intermediate
 **Prerequisite Knowledge**
 
 Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_ complete the project if they self-learn required topics and then contribute voraciously.
+
+**Project Length**
 
 ## Symbolic quantum mechanics (`sympy.physics.quantum`)
 
@@ -1037,6 +1075,8 @@ Intermediate
 No specific prerequisite knowledge is necessary but it would help if the
 student had some knowledge of beam stress/strain analysis methods.
 
+**Project Length**
+
 ## Classical Mechanics: Implement an O(N) Equation of Motions Method
 
 **Idea**
@@ -1078,6 +1118,8 @@ should know how to form the equations of motion of complex systems with one
 method. The ideal candidate will have experience forming the equations of
 motion with the aforementioned Featherstone or Jain methods.
 
+**Project Length**
+
 ## Classical Mechanics: Efficient Equation of Motion Generation with Python
 
 **Idea**
@@ -1113,6 +1155,8 @@ There are no prequisites to this project.
 
 https://github.com/sympy/sympy/pull/9835
 
+**Project Length**
+
 ## Classical Mechanics: Efficient Equation of Motion Generation with C++
 
 **Idea**
@@ -1145,6 +1189,8 @@ Intermediate
 
 There are no prequisites to this project.
 
+**Project Length**
+
 ## Classical Mechanics: Generalize the Equation of Motion Generation Classes
 
 **Idea**
@@ -1174,6 +1220,8 @@ Intermediate
 This project requires basic understanding of dynamical systems and at least
 understanding of one method of generating the equations of motion for a
 multi-body system.
+
+**Project Length**
 
 ## System Dynamics: Bond Graph Tools
 
@@ -1205,6 +1253,8 @@ Intermediate
 This project requires the user to either know how to use Bond Graphs (or learn
 so quickly). General system dynamic and differential equation knowledge is
 needed too.
+
+**Project Length**
 
 # Computer Science, Graphics, and Infrastructure Projects
 
@@ -1240,6 +1290,8 @@ Fortran, C, C++, Julia, Rust, Python, LLVM, Javascript, Octave, Matlab, etc.
 Intermediate to Advanced
 
 **Prerequisite Knowledge**
+
+**Project Length**
 
 ## Parsing
 
@@ -1277,6 +1329,8 @@ Fortran, C, C++, Julia, Rust, Python, LLVM, Octave, Matlab, etc.
 Intermediate to Advanced
 
 **Prerequisite Knowledge**
+
+**Project Length**
 
 ## Improve the plotting module
 
@@ -1329,6 +1383,8 @@ HTML, Javascript, CSS, Python
 
 **Prerequisite Knowledge**
 
+**Project Length**
+
 # User Application Projects
 
 ## SymPy Live and SymPy Gamma (on Google App Engine)
@@ -1379,6 +1435,8 @@ HTML, Javascript, CSS, Python, Backend software
 
 **Prerequisite Knowledge**
 
+**Project Length**
+
 # LFortran SymPy Project Ideas
 
 [LFortran](https://gitlab.com/lfortran/lfortran) is a modern open-source (BSD licensed) interactive Fortran compiler
@@ -1422,6 +1480,7 @@ created e.g. by functions in `sympy.codegen.algorithms`.
 
 Another idea for codegen is to add more support for directly working with matrices. For instance, matrix expressions (`sympy.matrices.expressions` objects) should print LAPACK calls.
 
+**Project Length**
 
 ## Parsing Fortran code to SymPy
 
@@ -1455,6 +1514,8 @@ possible if the range is say [1.5, 1.7], or any other finite range).
 
 See https://github.com/sympy/sympy/wiki/GSoC-Ideas#optimize-floating-point-expressions for the expansion of this idea, as this capability is independent of
 LFortran.
+
+**Project Length**
 
 # SymEngine Projects
 
@@ -1520,6 +1581,8 @@ One needs to go through the code of the currently existing Polynomial module in 
 * [Shivam's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application--Shivam-Vats-:-Series-expansions)
 * [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
 
+**Project Length**
+
 <!--
 ## Full fledged Calculus module for SymEngine
 
@@ -1572,6 +1635,8 @@ C++, CMake, Git
 Intermediate
 
 **Prerequisite Knowledge**
+
+**Project Length**
 -->
 
 ## Improve SymPy integration
@@ -1600,6 +1665,8 @@ Medium
 
 **Prerequisite Knowledge**
 
+**Project Length**
+
 ## Implement solvers for SymEngine
 
 **Idea**
@@ -1623,6 +1690,7 @@ Intermediate
 
 **Prerequisite Knowledge**
 
+**Project Length**
 
 ## Improve Ruby wrappers
 
@@ -1653,6 +1721,8 @@ Beginner
 **Prerequisite Knowledge**
 
 The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/symengine/wiki/Beginner-Contributor-Guide---Ruby-Extensions) and the resources mentioned there contain everything the student needs to know to get started.
+
+**Project Length**
 
 # Idea Prompts
 
