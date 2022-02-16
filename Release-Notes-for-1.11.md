@@ -46,6 +46,9 @@ There are many changes in 1.10 (see below).
 * parsing
   * New powerful Mathematica parser replacing the old one. Language support greatly improved. ([#23014](https://github.com/sympy/sympy/pull/23014) by [@Upabjojr](https://github.com/Upabjojr))
 
+* physics.quantum
+  * COMPATIBILITY BREAK: The deprecated `numpy.matrix` is replaced by `numpy.ndarray` (potentially breaking downstream code). ([#22295](https://github.com/sympy/sympy/pull/22295) by [@oscargus](https://github.com/oscargus))
+
 * physics.units
   * BREAKING: removed deprecated `print_unit_base` method of `UnitSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
