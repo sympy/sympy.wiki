@@ -732,9 +732,9 @@ Medium - Hard
 
 **Prerequisite Knowledge**
 
-Probability theory, Ability to write new algorithms (may be needed to test current implementations). Knowledge of designing good software help, however you will learn most of this part while working on the project, so do not worry much. 
+Probability theory, Ability to write new algorithms (may be needed to test current implementations). Knowledge of designing good software help, however you will learn most of this part while working on the project, so do not worry much.
 
-**Potential mentor** - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create) 
+**Potential mentor** - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create)
 
 ## Cylindrical algebraic decomposition
 
@@ -968,7 +968,7 @@ Future Work (can be modified after discussion):
 * Further improve the documentation of control package. Add a couple more examples to show the users how to use the implemented functionality as they tend to use any software more if the docs are top-notch
 * Graphical analyses: `root_locus`, `pole_zero`, `bode`, and `nyquist` plots will be introduced
 
-It is best to follow the [final report](https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy) and [blog](https://namannimmo10.github.io/emerald/) to know more about the status. 
+It is best to follow the [final report](https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy) and [blog](https://namannimmo10.github.io/emerald/) to know more about the status.
 
 
 **Involved Software**
@@ -980,8 +980,8 @@ Python, Git
 Intermediate
 
 **Prerequisite Knowledge**
- 
-Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_ complete the project if they self-learn required topics and then contribute voraciously.  
+
+Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_ complete the project if they self-learn required topics and then contribute voraciously.
 
 ## Symbolic quantum mechanics (`sympy.physics.quantum`)
 
@@ -1314,6 +1314,12 @@ A very approximate difficulty guesstimate is given.
     ASCII/Unicode characters right in the terminal (with no dependencies).
 
 **Status**
+
+A new plotting module
+[sympy-plot-backends](https://github.com/Davide-sd/sympy-plot-backends) has
+been written, which is planned to replace the existing `sympy.plot` module
+(see https://github.com/sympy/sympy/issues/23036). However, this module is not
+yet integrated into SymPy itself.
 
 **Involved Software**
 
@@ -1664,7 +1670,7 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
   * integration of functions on domains of maximum extent, etc.
   * Interesting idea: "SYMBOLIC COMPUTATION OF INTEGRALS BY RECURRENCE" by
     MICHAEL P. BARNETT
-  * A Simple Method for Computing Some Pseudo-Elliptic Integrals in Terms of Elementary Functions, 
+  * A Simple Method for Computing Some Pseudo-Elliptic Integrals in Terms of Elementary Functions,
     https://arxiv.org/pdf/2004.04910.pdf
 
 * definite integration & integration on complex plane using residues.  Note
@@ -1679,7 +1685,7 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
   * https://www.researchgate.net/publication/312343785_Contour_Integration_or_what_is_still_missing_in_Mathematica_Part_2_Construction_of_sophisticated_Contour_Paths_Location_of_Poles_insideoutside_Closed_Contours_Special_Functions_Representations_by_Cont
   * https://www.researchgate.net/publication/319554309_Contour_Integration_or_what_is_still_missing_in_Mathematica_Part_3_Contour_Integrals_of_Functions_with_Branch_Cuts
   * http://www.cs.kent.edu/~pwang/Paul-phd-dissertation.pdf
-  * 
+  *
 
 * Groebner bases and their applications in geometry, simplification and
   integration
