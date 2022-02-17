@@ -808,6 +808,8 @@ Probability theory, Ability to write new algorithms (may be needed to test curre
 
 **Project Length**
 
+Long term
+
 ## Efficient Groebner bases and their applications
 
 **Idea**
@@ -848,6 +850,8 @@ matrices (see the ideas relating to this above).
 
 **Project Length**
 
+Long term
+
 ## Multivariate polynomials and factorization
 
 **Idea**
@@ -886,6 +890,8 @@ Advanced
 
 **Project Length**
 
+Long term
+
 ## Univariate polynomials over algebraic domains
 
 **Idea**
@@ -916,6 +922,8 @@ Advanced
 **Prerequisite Knowledge**
 
 **Project Length**
+
+Long term
 
 ## Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation
 
@@ -955,6 +963,8 @@ Advanced
 **Prerequisite Knowledge**
 
 **Project Length**
+
+Long term
 
 ## Linear Algebra: Tensor core
 
