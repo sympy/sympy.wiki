@@ -244,6 +244,25 @@ Some prior art:
   support both SymPy and SymEngine benchmarks, although C++ experience is not
   a requirement for this project.
 
+**Status**
+
+We currently have a benchmarking suite and run the benchmarks on GitHub
+Actions, but this is limited and is often buggy.
+
+**Involved Software**
+
+**Difficulty**
+
+Medium to low difficulty
+
+**Prerequisite Knowledge**
+
+Python
+
+**Project Length**
+
+Medium term or long term, depending on the scope of the project.
+
 ## Assumptions
 
 **Idea**
@@ -283,6 +302,7 @@ Number theory, Boolean algebra, etc.
 
 **Project Length**
 
+Long term
 
 ## Speed: Improve SymEngine - SymPy Integration
 
