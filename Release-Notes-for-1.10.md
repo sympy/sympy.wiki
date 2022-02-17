@@ -150,13 +150,11 @@ There are many changes in 1.10 (see below).
   * `integer_to_term` will now raise an error for negative args or when the requested size is too small; use of `ibin` is recommended ([#22301](https://github.com/sympy/sympy/pull/22301) by [@smichr](https://github.com/smichr))
 
 * matrices
-  * Matrix calculus is now supported through the matrix expression derivative algorithm. The derivative of a matrix expression by another matrix expression can now be computed and the result is either an array expression (4-dimensional) or, if two of the resulting dimensions can be suppressed (i.e. there is a matrix virtually equivalent to the 4-dimensional array), a matrix expression (2-dimensional). ([#23090](https://github.com/sympy/sympy/pull/23090) by [@Upabjojr](https://github.com/Upabjojr))
-
   * BREAKING: removed the since long deprecated `densearith`, `densesolve`, and `densetools` ([#22949](https://github.com/sympy/sympy/pull/22949) by [@oscargus](https://github.com/oscargus))
 
   * Fixed bug when collapsing inverse block matrices ([#22544](https://github.com/sympy/sympy/pull/22544) by [@Franck2111](https://github.com/Franck2111))
 
-  - Derivatives of matrix expressions are now computed in the array expressions module. The result is therefore able to represent higher dimensional arrays. If trivial dimensions are present, an attempt is made at converting the resulting array expression back to matrix expression. ([#22476](https://github.com/sympy/sympy/pull/22476) by [@Upabjojr](https://github.com/Upabjojr))
+  - Matrix calculus is now supported through the matrix expression derivative algorithm. Derivatives of matrix expressions are now computed in the array expressions module. The result is therefore able to represent higher dimensional arrays. If trivial dimensions are present, an attempt is made at converting the resulting array expression back to matrix expression (that is, a matrix virtually equivalent to the 4-dimensional array, if it can be found). ([#22476](https://github.com/sympy/sympy/pull/22476) by [@Upabjojr](https://github.com/Upabjojr))
 
   * `SparseMatrix` can now be imported from `sympy.matrices.sparse` like `Matrix` can be imported from `dense`; both can still be imported from `sympy.matrices` ([#22370](https://github.com/sympy/sympy/pull/22370) by [@smichr](https://github.com/smichr))
 
