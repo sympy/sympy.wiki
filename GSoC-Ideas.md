@@ -1468,39 +1468,46 @@ compute many things about it (the derivative, a solve, a plot, etc.). It also
 has some limited support for entering things in a non-Python syntax (e.g.,
 `2x` instead of `2*x`, see the [parsing idea](#parsing) above).
 
-The GSoC project would be to improve one or both of these projects. SymPy Gamma
-could be improved a lot, by making it more intelligent about what output it
-produces for different inputs, making it parse expressions that aren't given
-in exact SymPy syntax (e.g. natural language queries like Wolfram|Alpha allows),
-making it produce plots, perhaps replacing the notebook with an IPython notebook.
-SymPy Live could use a lot of the same features. Furthermore, SymPy Live has bugs
-with pickling, which could be fixed or eliminated by converting Live to use dill
-instead of pickle and/or by improving the pickling support in SymPy itself.
+Both of these projects currently run on the App Engine, but this is costing us
+money. We would like to migrate them to use pyiodide so that they run in the
+browser and do not require hosting on a cloud platform. See https://groups.google.com/g/sympy/c/eSLpasHuNnQ
 
-Both of these projects are currently running on the App Engine. It may be
-appropriate to move these to a more modern platform. One issue with the App
-Engine is that it puts a 60 second time limit on any execution. This means
-there are some hacks required to make the live shell work. The App Engine also
-restricts which packages you can install.
+We would like to replace SymPy Live with something more generic, so
+that other projects can use it in their documentation as well. A good choice
+for this is Jupyterlite, but you may suggest other choices as well.
 
-Another improvement that could be made is to make SymPy Live more generic, so
-that other projects can use it in their documentation as well.
+SymPy Gamma also should be rewritten to use pyoidide.
 
-Many of these things should be implemented in SymPy and simply called from the
-web applications, for example, improved parsing for SymPy Gamma.
-Look at Mathics (http://www.mathics.org/) for inspiration.
+Additionally, for SymPy Gamma, it could be improved to support more types of
+inputs, have better parsing, etc.
+
+Many of these things should be implemented in SymPy itself and simply called from the
+web applications.
 
 **Status**
 
+Both SymPy Live and SymPy Gamma are still on the App Engine, but we will shut
+them down if they cannot be transferred to something that runs in the browser.
+
 **Involved Software**
 
-HTML, Javascript, CSS, Python, Backend software
+HTML, Javascript, CSS, Python, pyiodide
 
 **Difficulty**
 
+Medium
+
 **Prerequisite Knowledge**
 
+Frontend coding experience (CSS, Javascript) is required (note that most SymPy
+mentors will not be able to help you with frontend related stuff, so you
+really need to already be an expert)
+
 **Project Length**
+
+Medium term. If you want to do a long term project for this, you should
+include a number of additional ideas, for instance, for ways that Gamma can be
+extended.
 
 # LFortran SymPy Project Ideas
 
