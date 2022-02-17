@@ -50,6 +50,8 @@ There are many changes in 1.10 (see below).
   * New powerful Mathematica parser replacing the old one. Language support greatly improved. ([#23014](https://github.com/sympy/sympy/pull/23014) by [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.quantum
+  * The wrapper class `OracleGateFunction` is now provided for python functions used in `OracleGate`. ([#22887](https://github.com/sympy/sympy/pull/22887) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
   * COMPATIBILITY BREAK: The deprecated `numpy.matrix` is replaced by `numpy.ndarray` (potentially breaking downstream code). ([#22295](https://github.com/sympy/sympy/pull/22295) by [@oscargus](https://github.com/oscargus))
 
 * physics.units
