@@ -43,6 +43,9 @@ There are many changes in 1.10 (see below).
 * geometry
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
+* matrices
+  * Matrix expression derivative algorithm add support for matrix calculus. The derivative of a matrix expression by another matrix expression can now be computed and the result is either an array expression (4-dimensional) or, if two of the resulting dimensions can be suppressed, a matrix expression (2-dimensional). ([#23088](https://github.com/sympy/sympy/pull/23088) by [@Upabjojr](https://github.com/Upabjojr))
+
 * parsing
   * New powerful Mathematica parser replacing the old one. Language support greatly improved. ([#23014](https://github.com/sympy/sympy/pull/23014) by [@Upabjojr](https://github.com/Upabjojr))
 
