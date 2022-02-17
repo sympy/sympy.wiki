@@ -52,6 +52,19 @@ accepted. All of them are equally good and your chances depend on the quality
 of your application. Also do not worry if there are no mentors assigned to a given idea. If the application is good, we will find a mentor. As already said, you can very well submit your own idea
 not listed here.
 
+## Project length
+
+Starting in 2022, GSoC allows two different project lengths, medium term (175
+hours) and long term (350 hours). The ideas below specify whether they are
+better fit for medium or long term.
+
+In some cases, it may be possible to extend a medium term project into a long
+term project by extending the ideas of what can be done in the project.
+Similarly, in some cases a long term project can be shortened into a medium
+term project by only implementing part of the full idea and leaving the rest
+for a future project. In either case, if you want to do this, please discuss
+it with us first.
+
 # Submitting Your Own Idea
 
 You can apply with something completely different if you like. The best project
