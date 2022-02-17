@@ -1385,6 +1385,71 @@ HTML, Javascript, CSS, Python
 
 **Project Length**
 
+## Documentation tooling
+
+**Idea**
+
+SymPy's documentation makes use of Sphinx and several Sphinx extensions. The
+idea here is to improve the tooling around the docs by developing some Sphinx
+extensions. Some ideas here
+
+- Write a Sphinx extension that improves the way autodoc cross references work (see
+  https://github.com/sympy/sympy/issues/23081)
+- Add autosummary to our docs so that each function is on a separate page.
+  This may require writing a Sphinx extension or some other tooling. See
+  https://github.com/sympy/sympy/pull/22589 for why default autosummary does
+  not work.
+- Implement linters for various parts of markup so that people can avoid
+  common mistakes. Mistakes include:
+  - Using the wrong type of markup for math, code, and cross-references (see
+    also https://github.com/sympy/sympy/issues/13519)
+  - Common mistakes in LaTeX $math$ (see for instance https://github.com/sympy/sympy/issues/17803)
+  - Various things outlined in the [documentation style
+    guide](https://docs.sympy.org/dev/guides/contributing/docstring.html)
+- Improved tooling to make sure every docstring is included in Sphinx and
+  every docstring has a doctest (see the `bin/coverage_doctest` script in the
+  SymPy repo, which needs improvement)
+- Some way to make it so that headers in docstrings can be easily linked to
+  and cross-referenced https://github.com/sympy/sympy/issues/17599
+- Allow subheaders in docstrings https://github.com/sympy/sympy/issues/17618
+- Several other small issues, mostly relating to the way autodoc generates
+  documentation. See these issues for some additional ideas
+  https://github.com/sympy/sympy/labels/GSoD.
+
+
+**NOTE: Google requires that any GSoC project be primarily coding. This
+project is *not* primarily about writing documentation, as such a project is
+not allowed. It is instead about developing tooling to improve the SymPy
+documentation system.**
+
+**Status**
+
+Some things are already implemented, for instance, we have an extension that
+lets us use dollar signs for math in RST
+https://github.com/sympy/sphinx-math-dollar. See the above issues for the
+status of any specific item.
+
+**Involved Software**
+
+This would primarily involve working with Sphinx and building Sphinx
+extensions or modifying existing ones. If relevant, we may prefer to upstream
+changes to Sphinx itself (although the Sphinx developers will not be mentors
+on this project, so we should not rely on this happening).
+
+**Difficulty**
+
+Intermediate to advanced (working with Sphinx can often be difficult)
+
+**Prerequisite Knowledge**
+
+Prior experience with RST and using autodoc is recommended.
+
+**Project Length**
+
+A project to implement all or the majority of the above ideas would require a
+long term project, but a medium term project can also be done that only
+implements a subset of the above ideas.
+
 # User Application Projects
 
 ## SymPy Live and SymPy Gamma (on Google App Engine)
