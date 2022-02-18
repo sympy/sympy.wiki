@@ -22,8 +22,11 @@ or if you use Anaconda
 
 There are many changes in 1.10 (see below).
 
+* The SymPy [documentation](https://docs.sympy.org/latest/index.html) is now organized into helpful categories, based on the [Diátaxis Framework ](https://diataxis.fr/). This work is due to the [Joannah Nanjekye's 2021 Season of Docs project](https://github.com/sympy/sympy/wiki/GSoD-2021-Report-Joannah-Nanjekye:-Reorganizing-the-SymPy-Documentation).
+
 ## Backwards compatibility breaks and deprecations
 
+* All active deprecations in SymPy have been revamped. The deprecation warning messages are now more informative, and the [active deprecations](https://docs.sympy.org/latest/explanation/active-deprecations.html) page in the documentation lists all active deprecations and gives more details about them. Additionally, our [deprecation policy](https://docs.sympy.org/latest/guides/contributing/deprecations.html) has been moved to the documentation, and updated to formally state that all deprecations will last for **at least 1 year**.
 
 ## Changes
 
