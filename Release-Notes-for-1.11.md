@@ -47,6 +47,8 @@ There are many changes in 1.10 (see below).
   * Matrix expression derivative algorithm add support for matrix calculus. The derivative of a matrix expression by another matrix expression can now be computed and the result is either an array expression (4-dimensional) or, if two of the resulting dimensions can be suppressed, a matrix expression (2-dimensional). ([#23088](https://github.com/sympy/sympy/pull/23088) by [@Upabjojr](https://github.com/Upabjojr))
 
 * parsing
+  * Changed the name of the `visit_Num` node visitor function to `visit_Constant`, as the former is deprecated. ([#23096](https://github.com/sympy/sympy/pull/23096) by [@wermos](https://github.com/wermos))
+
   * New powerful Mathematica parser replacing the old one. Language support greatly improved. ([#23014](https://github.com/sympy/sympy/pull/23014) by [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.quantum
