@@ -86,6 +86,16 @@ There are many changes in 1.10 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * a bug fix in checking solutions now allows more complete solutions to some nonlinear systems using `solve` ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
+
+  * use of the flag `quick` wthout setting `particular=True` will raise an error ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
+
+  * an error is raised if `particular` is True but a single equation (not in a list) was passed to `solve` ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
+
+  * when using `particular=True` an error is no longer raised when a solution compatible with assumptions is not found ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
+
+  * a bug where less than complete solutions were being returned for systems of equations from `solve` was addressed ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
+
   * checksol no longer produces an error if ints or floats are passed as equations ([#22866](https://github.com/sympy/sympy/pull/22866) by [@NikhilSDate](https://github.com/NikhilSDate) and [@smichr](https://github.com/smichr))
 
   *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
