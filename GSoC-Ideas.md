@@ -150,6 +150,7 @@ doctoc --title " " GSoC-Ideas.md
 
 
 - [High Priority](#high-priority)
+  - [Polynomial GCD](#polynomial-gcd)
   - [Benchmarks and performance](#benchmarks-and-performance)
   - [Assumptions](#assumptions)
   - [Speed: Improve SymEngine - SymPy Integration](#speed-improve-symengine---sympy-integration)
@@ -204,6 +205,33 @@ doctoc --title " " GSoC-Ideas.md
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # High Priority
+
+## Polynomial GCD
+
+**Idea**
+
+Add new algorithms for computing the greatest common divisor (GCD) of polynomials in the sparse representation. This would improve the speed of many parts of sympy such as matrices, solvers, integration and so on.
+
+The issues and potential solutions along with many references are discussed in this issue:
+https://github.com/sympy/sympy/issues/23131
+
+**Status**
+
+There is plenty of work that can be done in this area so this is effectively an open-ended area for improvement in sympy.
+
+**Involved Software**
+
+**Difficulty**
+
+Medium to high difficulty
+
+**Prerequisite Knowledge**
+
+Python, some understanding of abstract algebra and of algorithms.
+
+**Project Length**
+
+Medium term or long term, depending on the scope of the project.
 
 ## Benchmarks and performance
 
