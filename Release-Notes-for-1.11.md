@@ -75,6 +75,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated ability to get an item from a `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * physics.vector
+  * Adds a new method to physics vectors that extracts the functions of time: `.free_dynamicsymbols()`. ([#23111](https://github.com/sympy/sympy/pull/23111) by [@moorepants](https://github.com/moorepants))
+
   * Physics Vector differentiation now outputs simpler expressions. ([#23082](https://github.com/sympy/sympy/pull/23082) by [@moorepants](https://github.com/moorepants))
 
 * polys
