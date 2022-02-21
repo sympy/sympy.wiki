@@ -1251,7 +1251,7 @@ the MatchPy library.
 
 The interpreter should also be able to read Mathematica language files.
 
-** Status **
+**Status**
 
 The latest development version of SymPy is able to parse Wolfram Mathematica code into its abstract syntax tree
 expressed as a "FullForm". In particular, the class **sympy.parsing.mathematica.MathematicaParser**
