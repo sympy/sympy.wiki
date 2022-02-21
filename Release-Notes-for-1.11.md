@@ -78,6 +78,8 @@ There are many changes in 1.10 (see below).
   * Physics Vector differentiation now outputs simpler expressions. ([#23082](https://github.com/sympy/sympy/pull/23082) by [@moorepants](https://github.com/moorepants))
 
 * polys
+  * fixed bug in `primitive_element` which now does not raise zero divisor error when zero is present in the input. ([#23099](https://github.com/sympy/sympy/pull/23099) by [@praneethratna](https://github.com/praneethratna))
+
   * Add convenience constructors for `AlgebraicField` ([#22973](https://github.com/sympy/sympy/pull/22973) by [@skieffer](https://github.com/skieffer))
 
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
