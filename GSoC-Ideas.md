@@ -155,7 +155,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Speed: Improve SymEngine - SymPy Integration](#speed-improve-symengine---sympy-integration)
   - [SymPy Live and SymPy Gamma](#sympy-live-and-sympy-gamma)
 - [Mathematics Projects](#mathematics-projects)
-  - [Rule-based Integration (RUBI)](#rule-based-integration-rubi)
   - [Solvers](#solvers)
           - [GSoC 2014 Project: Harsh Gupta](#gsoc-2014-project-harsh-gupta)
           - [GSoC 2015 Project: Amit Kumar](#gsoc-2015-project-amit-kumar)
@@ -347,58 +346,6 @@ See [below](#sympy-live-and-sympy-gamma-on-google-app-engine) for more
 information on this project idea.
 
 # Mathematics Projects
-
-## Rule-based Integration (RUBI)
-
-RUBI stands for Rule-Based Integration and is a collection of rules written using Wolfram Mathematica's pattern matcher to compute symbolic integrals.
-
-**Idea**
-
-Two previous GSoC have introduced experimental RUBI functionality into SymPy.
-
-The code is not up to date with the latest RUBI version.
-
-The current rules work in Python 3.6, but require a lot of time to load. This could be solved by generating the decision tree with MatchPy's code generator. There are currently unmerged drafts for the code generator of a decision tree for the RUBI set (legacy of GSoC 2018). The code generation is important as it would allow to import the code in a reasonable amount of time.
-
-As an extension, the code generator could be adapted to generate C++ code for SymEngine (this requires translating the utility functions into C++).
-
-The issue related to the GSoC 2017 is https://github.com/sympy/sympy/issues/12233
-
-**Status**
-
-The current code is located in `sympy/integrals/rubi`, it only support Python version 3.6 and newer,
-it requires the external dependency [MatchPy](https://github.com/HPAC/matchpy).
-
-Reports from the GSoC 2017:
-1. https://parsoyaarihant.github.io/blog/gsoc/2017/08/28/GSoC17-Final-Report.html
-2. https://github.com/sympy/sympy/wiki/GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator
-
-Reports from the GSoC 2018:
-1. https://github.com/sympy/sympy/wiki/GSoC-2018-Report-Ashish-Kumar-Gaurav:-Completion-of-rubi
-
-At the moment, MatchPy generates Python 3 code which has several dependencies on MatchPy itself. There is an experimental C++ code generator and some portions of MatchPy have been [translated into C++](https://github.com/symengine/symengine/pull/1497).
-
-**Prerequisite knowledge**
-
-* Some familiarity with Wolfram Mathematica can be helpful.
-* Knowledge of theoretical computer science, especially graphs and combinatorics is beneficial.
-* Knowledge of pattern matching as provided by MatchPy or Mathematica is beneficial.
-
-**Program proposal**
-
-* RUBI keeps evolving, we need to update the utility functions of RUBI to the latest version of RUBI and update the rules.
-* Make sure that MatchPy is able to generate the Python code for a decision tree out of the RUBI rules.
-* Translate the utility functions into C++ with the support of SymEngine, and try the experimental `matchpycpp` module in order to generate the decision tree in C++.
-
-**Involved Software**
-
-Python, C++
-
-**Difficulty**
-
-Easy (code generation) to Advanced (C++ implementation, fixing MatchPy).
-
-**Project Length**
 
 ## Solvers
 
@@ -1292,6 +1239,38 @@ needed too.
 **Project Length**
 
 # Computer Science, Graphics, and Infrastructure Projects
+
+## Create a Wolfram Mathematica interpreter
+
+**Idea**
+
+Create a Wolfram Mathematica language interpreter that translates Mathematica code into SymPy and
+either executes it or returns the corresponding SymPy objects. It would be nice
+to support pattern matching by delegating Mathematica's pattern matched functions to
+the MatchPy library.
+
+The interpreter should also be able to read Mathematica language files.
+
+** Status **
+
+The latest development version of SymPy is able to parse Wolfram Mathematica code into its abstract syntax tree
+expressed as a "FullForm". In particular, the class **sympy.parsing.mathematica.MathematicaParser**
+contains all needed parsing. Some translation of Mathematica into SymPy is already performed by the parser.
+
+The MatchPy connection code is already in **sympy.utilities.matchpy_connector**.
+
+Previous GSoC have created a code generator in **sympy.integrals.rubi** that creates SymPy-MatchPy code
+to interpret the code in the RUBI project (Rule-based integrator). This could be taken as an initial guideline.
+
+**Involved software**
+
+Python, MatchPy
+
+**Difficulty**
+
+Intermediate to Advanced.
+
+This project does not require a lot of mathematics skills, it is mostly addressed to software developers.
 
 ## Code Generation
 
