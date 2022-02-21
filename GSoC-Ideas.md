@@ -173,7 +173,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Multivariate polynomials and factorization](#multivariate-polynomials-and-factorization)
   - [Univariate polynomials over algebraic domains](#univariate-polynomials-over-algebraic-domains)
   - [Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation](#concrete-module-implement-karr-algorithm-a-decision-procedure-for-symbolic-summation)
-  - [Linear Algebra: Tensor core](#linear-algebra-tensor-core)
 - [Physics Projects](#physics-projects)
   - [Symbolic quantum mechanics (`sympy.physics.quantum`)](#symbolic-quantum-mechanics-sympyphysicsquantum)
   - [Continuum Mechanics: Create a Rich 2D Beam Solving System](#continuum-mechanics-create-a-rich-2d-beam-solving-system)
