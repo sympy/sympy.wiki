@@ -128,7 +128,7 @@ There are many changes in 1.10 (see below).
   * Improve sign(..., evaluate=False).doit(). ([#22098](https://github.com/sympy/sympy/pull/22098) by [@eagleoflqj](https://github.com/eagleoflqj))
 
 * geometry
-  * made changes to `line.py`. ([#22817](https://github.com/sympy/sympy/pull/22817) by [@praneethratna](https://github.com/praneethratna))
+  * `projection` method of `line.py` now returns EmptySet when there is no projection of one entity onto another. ([#22817](https://github.com/sympy/sympy/pull/22817) by [@praneethratna](https://github.com/praneethratna))
 
   * Fixed issue when `with evaluate(False)` for `Point2D`. ([#22714](https://github.com/sympy/sympy/pull/22714) by [@oscargus](https://github.com/oscargus))
 
