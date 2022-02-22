@@ -24,9 +24,13 @@ There are many changes in 1.10 (see below).
 
 * The SymPy [documentation](https://docs.sympy.org/latest/index.html) is now organized into helpful categories, based on the [Diátaxis Framework ](https://diataxis.fr/). This work is due to the [Joannah Nanjekye's 2021 Season of Docs project](https://github.com/sympy/sympy/wiki/GSoD-2021-Report-Joannah-Nanjekye:-Reorganizing-the-SymPy-Documentation).
 
+* The Laplace transform computations has become much more powerful using a rule-based system. ([#22376](https://github.com/sympy/sympy/pull/22376) by [@hanspi42](https://github.com/hanspi42))
+
 ## Backwards compatibility breaks and deprecations
 
 * All active deprecations in SymPy have been revamped. The deprecation warning messages are now more informative, and the [active deprecations](https://docs.sympy.org/latest/explanation/active-deprecations.html) page in the documentation lists all active deprecations and gives more details about them. Additionally, our [deprecation policy](https://docs.sympy.org/latest/guides/contributing/deprecations.html) has been moved to the documentation, and updated to formally state that all deprecations will last for **at least 1 year**.
+
+* A number of classes and functions have been moved to better locations. Most of these are deprecated and will emit a warning, although for some rare cases, there may have been moves without a deprecation.
 
 ## Changes
 
