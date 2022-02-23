@@ -44,6 +44,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `simplify` method of `DiracDelta`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * geometry
+  * parabolas that are not vertical or horizontal are now supported ([#22792](https://github.com/sympy/sympy/pull/22792) by [@smichr](https://github.com/smichr))
+
   * linear intersections of enitities defined in terms of Floats are now more robust ([#22920](https://github.com/sympy/sympy/pull/22920) by [@smichr](https://github.com/smichr))
 
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
