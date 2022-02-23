@@ -51,6 +51,12 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * matrices
+  * replacement of MatrixSymbol in MatrixElement requires shape to be compatible with indices to succeed ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
+
+  * MatrixElement now has `symbol` attributes (analogous to `base` attribute of `IndexedBase` ) ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
+
+  * `eval_hyper_sum` returns as unchanged arguments for which `is_hypergeometric` is False and those which produce singularities at `a` or `b + 1` where `and` and `b` are the lower and upper limits of evaluation, respectively. ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
+
   * Matrix expression derivative algorithm add support for matrix calculus. The derivative of a matrix expression by another matrix expression can now be computed and the result is either an array expression (4-dimensional) or, if two of the resulting dimensions can be suppressed, a matrix expression (2-dimensional). ([#23088](https://github.com/sympy/sympy/pull/23088) by [@Upabjojr](https://github.com/Upabjojr))
 
 * parsing
@@ -119,6 +125,9 @@ There are many changes in 1.10 (see below).
   * checksol no longer produces an error if ints or floats are passed as equations ([#22866](https://github.com/sympy/sympy/pull/22866) by [@NikhilSDate](https://github.com/NikhilSDate) and [@smichr](https://github.com/smichr))
 
   *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
+
+* stats
+  * removed deprecation warning about using `evaluate=False` ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
 
 * testing
   - The `kw` flag to `test()` is now case insensitive. ([#23062](https://github.com/sympy/sympy/pull/23062) by [@asmeurer](https://github.com/asmeurer))
