@@ -594,38 +594,7 @@ with Aaron Meurer (asmeurer).
 
 **Project Length**
 
-## Refactor the ODE module and make it fast
-
-**Idea**
-
-The current organisation of the ODE module (for solving ordinary differential equations)
-is hard to maintain and messy. It should be refactored. See [the issue](https://github.com/sympy/sympy/issues/18348)
-
-The idea is to organise each of the solvers into a class with a consistent interface. Then the
-main part of dsolve can loop over these classes rather than having a monolothic matching function.
-
-This will make the code easier to maintain and understand and eliminate the need for global variables.
-
-This can also make dsolve *much* faster. Currently all the matching code for all of the methods
-runs for every ODE before a solution is returned. Some of the methods can return a solution much faster
-than other methods can run their matching code. Once everything is neatly organised into classes
-the main match and solve code can be changed to return the first solution that matches.
-
-**Status**
-
-**Involved Software**
-
-**Difficulty**
-
-Medium
-
-**Prerequisite Knowledge**
-
-Differential equations
-
-Potential mentor: Oscar Benjamin
-
-**Project Length**
+350 hours.
 
 ## Other ODE ideas
 
