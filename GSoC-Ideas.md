@@ -476,6 +476,7 @@ Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
 **Project Length**
 
+350 hours.
 
 ## Optimize floating point expressions
 
@@ -503,6 +504,9 @@ much faster polynomial approximation.
 Intermediate, Advanced
 
 **Project Length**
+
+350 hours, although you may propose a 175 hour project with a more limited
+scope.
 
 ## Group theory
 
@@ -540,7 +544,6 @@ See the [2016](https://gxyd.github.io/blogs/Gsoc2016-project/), [2017](https://g
 
 Quite a lot of work has been done on permutation groups, but still, some things remain (some of those mentioned in [GSoC 2012 Report by Aleksandar Makelov](https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory#after-gsoc) are still relevant, e.g. subgroup intersection). Some work is already done on discrete groups. Nonetheless, there is still much that can be done both for discrete groups and for Lie groups.
 
-
 **Difficulty**: Medium/Difficult
 
 **Resources**: *Handbook of Computational Group Theory* by *Derek F. Holt*, *Bettina Eick* and *Eamonn A. O'Brien*
@@ -551,6 +554,7 @@ Potential mentor - Co-mentor: Divyanshu Thakur (@divyanshu132)
 
 **Project Length**
 
+350 hours.
 
 ## Risch algorithm for symbolic integration
 
@@ -626,6 +630,8 @@ Differential equations
 
 **Project Length**
 
+175 hours or 350 hours, depending on the project details (discuss with us).
+
 ## Series expansions
 
 **Idea**
@@ -678,6 +684,8 @@ Medium
 Calculus
 
 **Project Length**
+
+175 hours or 350 hours, depending on the project details (discuss with us).
 
 ## Probability
 
