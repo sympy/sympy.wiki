@@ -1280,6 +1280,10 @@ Intermediate to Advanced.
 
 This project does not require a lot of mathematics skills, it is mostly addressed to software developers.
 
+**Project Length**
+
+350 hours.
+
 ## Code Generation
 
 **Idea**
@@ -1314,6 +1318,8 @@ Intermediate to Advanced
 **Prerequisite Knowledge**
 
 **Project Length**
+
+175 hours or 350 hours, depending on the project details (discuss with us).
 
 ## Parsing
 
@@ -1353,6 +1359,8 @@ Intermediate to Advanced
 **Prerequisite Knowledge**
 
 **Project Length**
+
+175 hours or 350 hours, depending on the project details (discuss with us).
 
 ## Improve the plotting module
 
@@ -1406,6 +1414,8 @@ HTML, Javascript, CSS, Python
 **Prerequisite Knowledge**
 
 **Project Length**
+
+350 hours.
 
 ## Documentation tooling
 
@@ -1576,6 +1586,8 @@ Another idea for codegen is to add more support for directly working with matric
 
 **Project Length**
 
+350 hours.
+
 ## Parsing Fortran code to SymPy
 
 **Idea**
@@ -1610,6 +1622,8 @@ See https://github.com/sympy/sympy/wiki/GSoC-Ideas#optimize-floating-point-expre
 LFortran.
 
 **Project Length**
+
+350 hours.
 
 # SymEngine Projects
 
@@ -1676,6 +1690,8 @@ One needs to go through the code of the currently existing Polynomial module in 
 * [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
 
 **Project Length**
+
+350 hours.
 
 <!--
 ## Full fledged Calculus module for SymEngine
@@ -1761,6 +1777,8 @@ Medium
 
 **Project Length**
 
+350 hours.
+
 ## Implement solvers for SymEngine
 
 **Idea**
@@ -1785,6 +1803,8 @@ Intermediate
 **Prerequisite Knowledge**
 
 **Project Length**
+
+350 hours.
 
 ## Improve Ruby wrappers
 
@@ -1817,6 +1837,8 @@ Beginner
 The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/symengine/wiki/Beginner-Contributor-Guide---Ruby-Extensions) and the resources mentioned there contain everything the student needs to know to get started.
 
 **Project Length**
+
+350 hours.
 
 # Idea Prompts
 
