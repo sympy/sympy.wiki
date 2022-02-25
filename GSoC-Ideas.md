@@ -54,16 +54,16 @@ not listed here.
 
 ## Project length
 
-Starting in 2022, GSoC allows two different project lengths, medium term (175
-hours) and long term (350 hours). The ideas below specify whether they are
-better fit for medium or long term.
+Starting in 2022, GSoC allows two different project lengths, 175
+hours and 350 hours. The ideas below specify whether they are
+better fit for 175 or 350 hours.
 
-In some cases, it may be possible to extend a medium term project into a long
-term project by extending the ideas of what can be done in the project.
-Similarly, in some cases a long term project can be shortened into a medium
-term project by only implementing part of the full idea and leaving the rest
-for a future project. In either case, if you want to do this, please discuss
-it with us first.
+In some cases, it may be possible to extend a 175 hours project into a 350
+hours project by extending the ideas of what can be done in the project.
+Similarly, in some cases a 350 hours project can be shortened into a 175 hours
+project by only implementing part of the full idea and leaving the rest for a
+future project. In either case, if you want to do this, please discuss it with
+us first.
 
 # Submitting Your Own Idea
 
@@ -107,8 +107,7 @@ difficulty)
 
 **Project Length**
 
-Whether this project is appropriate for a medium term (175 hours) or long term
-(350 hours) GSoC project, or both.
+Whether this project is appropriate for a 175 hours or 350 hours GSoC project, or both.
 
 # Potential Mentors
 
@@ -229,7 +228,7 @@ Python, some understanding of abstract algebra and of algorithms.
 
 **Project Length**
 
-Medium term or long term, depending on the scope of the project.
+175 or 350 hours, depending on the scope of the project.
 
 ## Benchmarks and performance
 
@@ -288,7 +287,7 @@ Python
 
 **Project Length**
 
-Medium term or long term, depending on the scope of the project.
+175 hours or 350 hours, depending on the scope of the project.
 
 ## Assumptions
 
@@ -329,7 +328,7 @@ Number theory, Boolean algebra, etc.
 
 **Project Length**
 
-Long term
+350 hours
 
 ## Speed: Improve SymEngine - SymPy Integration
 
@@ -747,7 +746,8 @@ New Features
 - Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
 - Support for sampling using CuPy. See `sampling` submodule to have an idea of how libraries are used for sampling RVs.
 
-Feel free to comment on the links provided above for discussions or suggestions. You are not required to work on all of these ideas during your project for getting a pass in the evaluations. For large projects (350 hours) pick at least 3 ideas from Polishing APIs section and at least 2 from New Features. For small projects (175 hours) pick at least 2 ideas from polishing APIs section and at least 1 from New Features. Planning excess work is always better in any case.
+Feel free to comment on the links provided above for discussions or
+suggestions.
 
 **References**
 
@@ -768,6 +768,13 @@ Probability theory, Ability to write new algorithms (may be needed to test curre
 **Potential mentor** - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create)
 
 **Project Length**
+
+You are not required to work on all of these ideas during your
+project for getting a pass in the evaluations. For 350 hours projects pick at
+least 3 ideas from Polishing APIs section and at least 2 from New Features.
+For 175 hours projects pick at least 2 ideas from polishing APIs
+section and at least 1 from New Features. Planning excess work is always
+better in any case.
 
 ## Cylindrical algebraic decomposition
 
@@ -803,7 +810,7 @@ Probability theory, Ability to write new algorithms (may be needed to test curre
 
 **Project Length**
 
-Long term
+350 hours
 
 ## Efficient Groebner bases and their applications
 
@@ -845,7 +852,7 @@ matrices (see the ideas relating to this above).
 
 **Project Length**
 
-Long term
+350 hours
 
 ## Multivariate polynomials and factorization
 
@@ -885,7 +892,7 @@ Advanced
 
 **Project Length**
 
-Long term
+350 hours
 
 ## Univariate polynomials over algebraic domains
 
@@ -918,7 +925,7 @@ Advanced
 
 **Project Length**
 
-Long term
+350 hours
 
 ## Concrete module: Implement Karr algorithm, a decision procedure for symbolic summation
 
@@ -959,7 +966,7 @@ Advanced
 
 **Project Length**
 
-Long term
+350 hours
 
 # Physics Projects
 
@@ -1462,7 +1469,7 @@ Prior experience with RST and using autodoc is recommended.
 **Project Length**
 
 A project to implement all or the majority of the above ideas would require a
-long term project, but a medium term project can also be done that only
+350 hours project, but a 175 hours project can also be done that only
 implements a subset of the above ideas.
 
 # User Application Projects
@@ -1520,7 +1527,7 @@ really need to already be an expert)
 
 **Project Length**
 
-Medium term. If you want to do a long term project for this, you should
+175 hours. If you want to do a 350 hours project for this, you should
 include a number of additional ideas, for instance, for ways that Gamma can be
 extended.
 
