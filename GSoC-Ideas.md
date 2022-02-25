@@ -135,6 +135,7 @@ projects below that you would be willing to mentor.
 * Gagandeep Singh - gdp.1807@gmail.com and @czgdp1807 on most social media platforms (for `sympy.stats`)
 * Naveen Sai - naveensaisreenivas@gmail.com
 * Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
+* Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
 
 # Table of Contents
 
