@@ -988,22 +988,14 @@ Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_
 
 **Project Length**
 
-## Symbolic quantum mechanics (`sympy.physics.quantum`)
+350 hours.
 
-**Idea**
+## Symbolic quantum mechanics (`sympy.physics.quantum`)
 
 In the past, Brian Granger was the maintainer of the `sympy.physics.quantum`
 subpackage. He has stepped down from this position. Until someone takes over
 the maintenance of this subpackage, we will not be able to mentor any GSoC projects
 in this area. If you have questions about this, please contact Ondřej Čertík.
-
-**Status**
-
-**Involved Software**
-
-**Difficulty**
-
-**Prerequisite Knowledge**
 
 ## Continuum Mechanics: Create a Rich 2D Beam Solving System
 
@@ -1043,6 +1035,8 @@ No specific prerequisite knowledge is necessary but it would help if the
 student had some knowledge of beam stress/strain analysis methods.
 
 **Project Length**
+
+350 hours.
 
 ## Classical Mechanics: Implement an O(N) Equation of Motions Method
 
@@ -1087,6 +1081,8 @@ motion with the aforementioned Featherstone or Jain methods.
 
 **Project Length**
 
+350 hours.
+
 ## Classical Mechanics: Efficient Equation of Motion Generation with Python
 
 **Idea**
@@ -1124,6 +1120,8 @@ https://github.com/sympy/sympy/pull/9835
 
 **Project Length**
 
+350 hours.
+
 ## Classical Mechanics: Efficient Equation of Motion Generation with C++
 
 **Idea**
@@ -1158,6 +1156,8 @@ There are no prequisites to this project.
 
 **Project Length**
 
+350 hours.
+
 ## Classical Mechanics: Generalize the Equation of Motion Generation Classes
 
 **Idea**
@@ -1189,6 +1189,8 @@ understanding of one method of generating the equations of motion for a
 multi-body system.
 
 **Project Length**
+
+350 hours.
 
 ## System Dynamics: Bond Graph Tools
 
@@ -1222,6 +1224,9 @@ so quickly). General system dynamic and differential equation knowledge is
 needed too.
 
 **Project Length**
+
+
+350 hours.
 
 # Computer Science, Graphics, and Infrastructure Projects
 
