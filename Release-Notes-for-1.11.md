@@ -94,6 +94,9 @@ There are many changes in 1.10 (see below).
 
   * Physics Vector differentiation now outputs simpler expressions. ([#23082](https://github.com/sympy/sympy/pull/23082) by [@moorepants](https://github.com/moorepants))
 
+* plotting
+  * Labels etc can be set to expressions, including the default values, and are latexified using the Matplotlib backend. ([#23091](https://github.com/sympy/sympy/pull/23091) by [@oscargus](https://github.com/oscargus))
+
 * polys
   * fixed bug in `primitive_element` which now does not raise zero divisor error when zero is present in the input. ([#23099](https://github.com/sympy/sympy/pull/23099) by [@praneethratna](https://github.com/praneethratna))
 
