@@ -115,6 +115,8 @@ There are many changes in 1.10 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * bug involving error sometimes raised when using the `as_set=True` flag was fixed ([#23182](https://github.com/sympy/sympy/pull/23182) by [@smichr](https://github.com/smichr))
+
   * a bug fix in checking solutions now allows more complete solutions to some nonlinear systems using `solve` ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
 
   * use of the flag `quick` wthout setting `particular=True` will raise an error ([#22719](https://github.com/sympy/sympy/pull/22719) by [@smichr](https://github.com/smichr))
