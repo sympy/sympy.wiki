@@ -38,6 +38,8 @@ There are many changes in 1.10 (see below).
   * more summation are now recognized as telescopic sums ([#23129](https://github.com/sympy/sympy/pull/23129) by [@smichr](https://github.com/smichr))
 
 * core
+  * Improved results of evalf() based on precision ([#22999](https://github.com/sympy/sympy/pull/22999) by [@faze-geek](https://github.com/faze-geek))
+
   * BREAKING: removed deprecated `prec` keyword argument to `Float`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * functions
