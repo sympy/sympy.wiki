@@ -140,6 +140,8 @@ There are many changes in 1.10 (see below).
   - The `kw` flag to `test()` is now case insensitive. ([#23062](https://github.com/sympy/sympy/pull/23062) by [@asmeurer](https://github.com/asmeurer))
 
 * utilities
+  - Pass keyword arguments of `filldedent()` through to `textwrap.fill()`. ([#23193](https://github.com/sympy/sympy/pull/23193) by [@asmeurer](https://github.com/asmeurer))
+
   * itertools.subsets() and itertools.variations() should be a bit faster.  The return type of these functions now depends on the arguments, but is always an iterator.  In particular, isinstance(result, collections.abc.Iterator) should always be True. ([#23063](https://github.com/sympy/sympy/pull/23063) by [@rathmann](https://github.com/rathmann))
 
 * vector
