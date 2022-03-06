@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.10. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.10 has not been released yet.
+SymPy 1.10 was released on 6th March 2020.
 
 This version of SymPy has been tested on Python 3.7, 3.8, 3.9, 3.10 and
 PyPy 3.8. See our [Python version support
@@ -377,3 +377,86 @@ There are many changes in 1.10 (see below).
   * Type hints were added to silence all mypy errors in the sympy codebase. ([#22212](https://github.com/sympy/sympy/pull/22212) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 68 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 33 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+- Wang Ran (汪然)*
+- Advait*
+- AkuBrain*
+- alijosephine*
+- anutosh491*
+- Leo Battle*
+- Oscar Benjamin
+- Anurag Bhat*
+- Ayush Bisht
+- Remco de Boer
+- Francesco Bonazzi
+- Zach Carmichael
+- Kaustubh Chaudhari
+- James Cotton
+- Björn Dahlgren
+- Nikhil Date*
+- Risiraj Dey*
+- Travis Ens*
+- Isuru Fernando
+- Tom Fryers*
+- Matthias Geier
+- Naman Gera
+- Pieter Gijsbers*
+- Oscar Gustafsson
+- Sayandip Halder
+- S. Hanko*
+- Jerry James
+- Kuldeep Borkar Jr*
+- Evgenia Karunus*
+- Steve Kieffer*
+- Andreas Klöckner
+- Matthias Köppe
+- Ayush Kumar
+- lastcodestanding*
+- S.Y. Lee
+- Andrey Lekar*
+- Alex Lindsay
+- Qijia Liu
+- Hampus Malmberg*
+- Anibal M. Medina-Mardones*
+- Aaron Meurer
+- mohajain*
+- Abbas Mohammed*
+- Jeremy Monat*
+- Jason Moore
+- Sidharth Mundhra
+- naelsondouglas*
+- Joannah Nanjekye
+- Rikard Nordgren
+- Chris du Plessis
+- Mamidi Ratna Praneeth
+- rathmann
+- Hanspeter Schmid
+- scimax*
+- shubhayu09*
+- Sudeep Sidhu
+- Gagandeep Singh
+- Gurpartap Singh*
+- Chris Smith
+- Paul Spiering*
+- Aaron Stiff
+- Kalevi Suominen
+- Dennis Sweeney*
+- Diane Tchuindjo*
+- Aman Thakur*
+- Eric Wieser
+- Zouhair*
+- zzj*
+
+## SHA hashes
+
+6cf85a5cfe8fff69553e745b05128de6fc8de8f291965c63871c79701dc6efc9	sympy-1.10.tar.gz
+2009368e862cd29f1b568dc6572786371a2faa1cd8eb4d313e11a90195d6ee36	sympy-1.10-py3-none-any.whl
+362fb7ff7437a8ac156147395c89487c156ba57ba406655a6fddace30c4b0fc6	sympy-docs-html-1.10.zip
+de6a8445dbf0bf8f094495b18ccc49e1800d598adc40e194962ebe8792401164	sympy-docs-pdf-1.10.pdf
