@@ -30,7 +30,11 @@ There are many changes in 1.10 (see below).
 
 * All active deprecations in SymPy have been revamped. The deprecation warning messages are now more informative, and the [active deprecations](https://docs.sympy.org/latest/explanation/active-deprecations.html) page in the documentation lists all active deprecations and gives more details about them. Additionally, our [deprecation policy](https://docs.sympy.org/latest/guides/contributing/deprecations.html) has been moved to the documentation, and updated to formally state that all deprecations will last for **at least 1 year**.
 
-* A number of classes and functions have been moved to better locations. Most of these are deprecated and will emit a warning, although for some rare cases, there may have been moves without a deprecation.
+* A number of classes and functions have been moved to better locations mostly to resolve problems with cyclic imports within the SymPy codebase. Most of these are deprecated and will emit a warning, although for some rare cases, there may have been moves without a deprecation. Code that imports these classes and functions from the precise module where they are defined either needs to be updated or should be changed to use a generic import. For example the `ordered` function is intended to be imported as `from sympy import ordered`. However it was also possible to import it as `from sympy.utilities.iterables import ordered`. Since it has now moved a fully qualified import would be `from sympy.code.sorting import ordered` although importing in this way is still discouraged. Importing from `sympy.utilities.iterables` now returns a stub function that will emit a deprecation warning when called. In a future release the stub function will likely be removed so that `from sympy.utilities.iterables import ordered` will give an `ImportError`. The intended import `from sympy import ordered` continues to work with all SymPy versions and will not give any warning or error.
+
+* BREAKING: removed the since long deprecated `densearith`, `densesolve`, and `densetools` ([#22949](https://github.com/sympy/sympy/pull/22949) by [@oscargus](https://github.com/oscargus))
+
+* BREAKING CHANGE: `core.trace` with class `Tr` moved to `physics.quantum.trace`. ([#22297](https://github.com/sympy/sympy/pull/22297) by [@oscargus](https://github.com/oscargus) and [@smichr](https://github.com/smichr)).
 
 ## Changes
 
