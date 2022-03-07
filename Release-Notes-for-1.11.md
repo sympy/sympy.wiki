@@ -111,6 +111,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * The LaTeX printer now uses `\Delta` instead of `\triangle` for the Laplace operator. ([#23200](https://github.com/sympy/sympy/pull/23200) by [@wermos](https://github.com/wermos))
+
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
 * series
