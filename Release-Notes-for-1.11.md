@@ -104,6 +104,8 @@ There are many changes in 1.10 (see below).
   * Labels etc can be set to expressions, including the default values, and are latexified using the Matplotlib backend. ([#23091](https://github.com/sympy/sympy/pull/23091) by [@oscargus](https://github.com/oscargus))
 
 * polys
+  * Improve equal degree factorization mod powers of 2. ([#23175](https://github.com/sympy/sympy/pull/23175) by [@skieffer](https://github.com/skieffer))
+
   * fixed bug in `primitive_element` which now does not raise zero divisor error when zero is present in the input. ([#23099](https://github.com/sympy/sympy/pull/23099) by [@praneethratna](https://github.com/praneethratna))
 
   * Add convenience constructors for `AlgebraicField` ([#22973](https://github.com/sympy/sympy/pull/22973) by [@skieffer](https://github.com/skieffer))
