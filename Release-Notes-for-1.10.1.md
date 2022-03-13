@@ -24,6 +24,9 @@ There are not many changes in 1.10.1 (see below).
 
 ## Changes
 
+* core
+  * The `.diff` method accepts string arguments again (fixing a regression in 1.10). ([#23235](https://github.com/sympy/sympy/pull/23235) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
 ## Authors
 
 The following people contributed at least one patch to this release (names are
