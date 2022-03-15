@@ -113,6 +113,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * Allow to configure differential operator in latex printer. Default is "d". ([#23239](https://github.com/sympy/sympy/pull/23239) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * Fixed a bug in pretty_print, where sympy.vector objects were being incorrectly printed in certain cases. ([#23191](https://github.com/sympy/sympy/pull/23191) by [@wermos](https://github.com/wermos))
 
   * The LaTeX printer now uses `\Delta` instead of `\triangle` for the Laplace operator. ([#23200](https://github.com/sympy/sympy/pull/23200) by [@wermos](https://github.com/wermos))
