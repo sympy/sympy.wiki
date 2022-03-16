@@ -113,6 +113,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * `NumExprPrinter` now handles codegen AST objects. ([#23196](https://github.com/sympy/sympy/pull/23196) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
   * Allow to configure differential operator in latex printer. Default is "d". ([#23239](https://github.com/sympy/sympy/pull/23239) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Fixed a bug in pretty_print, where sympy.vector objects were being incorrectly printed in certain cases. ([#23191](https://github.com/sympy/sympy/pull/23191) by [@wermos](https://github.com/wermos))
