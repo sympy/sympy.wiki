@@ -6,15 +6,7 @@ repository.  Then you can push in patches that passed review.
 
 Once the Pull Request (PR) is reviewed, click the green "Merge" button at the github PR page.
 
-**Only use the merge button**. Don't try to do stuff from the command line, because it is too easy to mess stuff up, and it's not worth it (and plus, Travis won't run unless there is a pull request).
-
-To make sure that you never accidentally push something to SymPy, run
-
-```shell
-$ git remote set-url origin git://github.com/sympy/sympy.git
-```
-
-(replace `sympy.git` with the name of the repo for the other repos). This will set your origin url to `git://`, which is read only. Note that this may cause issues if you are on a firewall or proxy, so if you have issues pulling, you may need to set it back. To be sure, SymPy has branch protection on GitHub, so that pushing to master is actually impossible, but this is a good practice anyway (it will avoid accidentally pushing other branches, for instance). 
+**Only use the merge button**. GitHub branch protection will make it impossible to push directly to `master`, but it does not prevent accidentally pushing other branches. If you accidentally push a branch up to sympy/sympy, please delete it. 
 
 ## Checklist
 

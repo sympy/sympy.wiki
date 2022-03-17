@@ -113,11 +113,19 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * `NumExprPrinter` now handles codegen AST objects. ([#23196](https://github.com/sympy/sympy/pull/23196) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
+
+  * Allow to configure differential operator in latex printer. Default is "d". ([#23239](https://github.com/sympy/sympy/pull/23239) by [@eagleoflqj](https://github.com/eagleoflqj))
+
+  * Fixed a bug in pretty_print, where sympy.vector objects were being incorrectly printed in certain cases. ([#23191](https://github.com/sympy/sympy/pull/23191) by [@wermos](https://github.com/wermos))
+
   * The LaTeX printer now uses `\Delta` instead of `\triangle` for the Laplace operator. ([#23200](https://github.com/sympy/sympy/pull/23200) by [@wermos](https://github.com/wermos))
 
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
 * series
+  * Fixed leading term method inconsistency for expressions involving variables in powers. ([#23241](https://github.com/sympy/sympy/pull/23241) by [@anutosh491](https://github.com/anutosh491))
+
   * Fixes leading term for exponential functions involving AccumBounds based arguments. ([#23127](https://github.com/sympy/sympy/pull/23127) by [@anutosh491](https://github.com/anutosh491))
 
   * Improved Consistency between basic limits and added _eval_as_leading_term for csc function. ([#22905](https://github.com/sympy/sympy/pull/22905) by [@anutosh491](https://github.com/anutosh491))
@@ -164,6 +172,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * other
+  * Fixed several issues with `__slots__` (overlaps and omission in base classes) ([#22924](https://github.com/sympy/sympy/pull/22924) by [@ariebovenberg](https://github.com/ariebovenberg))
+
   - Update the deprecation policy, and include it in the documentation. SymPy's official deprecation policy is now that all deprecations will last at least 1 year. ([#22900](https://github.com/sympy/sympy/pull/22900) by [@asmeurer](https://github.com/asmeurer))
 
   - All active deprecations are now included in a new "active deprecations" page in the documentation. ([#22900](https://github.com/sympy/sympy/pull/22900) by [@asmeurer](https://github.com/asmeurer))
