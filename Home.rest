@@ -18,7 +18,7 @@ Links
 [[Project Main Page|http://sympy.org/]] |
 [[Planet SymPy (blogs)|http://planet.sympy.org]] |
 [[Mailing list|http://groups.google.com/group/sympy]] |
-[[Download current version|http://sympy.org/download.html]] |
+[[Download current version|https://bit.ly/37GHwBf]] |
 [[Documentation|http://docs.sympy.org/dev/index.html]] |
 [[Issues tracker|https://github.com/sympy/sympy/issues?state=open]] |
 [[Release Notes|https://github.com/sympy/sympy/wiki/Release-Notes|]]
