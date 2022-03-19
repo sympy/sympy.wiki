@@ -25,6 +25,8 @@ There are not many changes in 1.10.1 (see below).
 ## Changes
 
 * core
+  * Fixed a bug that prevented unpickling pickles created with older sympy versions. ([#23259](https://github.com/sympy/sympy/pull/23259) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The `.diff` method accepts string arguments again (fixing a regression in 1.10). ([#23235](https://github.com/sympy/sympy/pull/23235) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
 ## Authors
