@@ -75,6 +75,9 @@ There are many changes in 1.10 (see below).
 
   * Fixed labels of magnitude and phase plots. ([#23074](https://github.com/sympy/sympy/pull/23074) by [@faze-geek](https://github.com/faze-geek))
 
+* physics.optics
+  * Added refractive index to beam parameters. ([#22969](https://github.com/sympy/sympy/pull/22969) by [@faze-geek](https://github.com/faze-geek))
+
 * physics.quantum
   * The wrapper class `OracleGateFunction` is now provided for python functions used in `OracleGate`. ([#22887](https://github.com/sympy/sympy/pull/22887) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
