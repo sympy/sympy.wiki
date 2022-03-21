@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.10. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.10 was released on 6th March 2020.
+SymPy 1.10 was released on 6th March 2022.
 
 This version of SymPy has been tested on Python 3.7, 3.8, 3.9, 3.10 and
 PyPy 3.8. See our [Python version support
