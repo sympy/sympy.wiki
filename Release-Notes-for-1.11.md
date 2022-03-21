@@ -84,6 +84,12 @@ There are many changes in 1.10 (see below).
   * COMPATIBILITY BREAK: The deprecated `numpy.matrix` is replaced by `numpy.ndarray` (potentially breaking downstream code). ([#22295](https://github.com/sympy/sympy/pull/22295) by [@oscargus](https://github.com/oscargus))
 
 * physics.units
+  * `Quantity`: it is now possible to determine if a Quantity is prefixed (eg. `nanometers`) with the property `is_prefixed`. ([#23218](https://github.com/sympy/sympy/pull/23218) by [@dyc3](https://github.com/dyc3))
+
+  * `Quantity`: it is now possible to determine if a Quantity represents a physics constant (eg. `speed_of_light`) with the property `is_physical_constant` or if is an instance of the new subclass `PhysicalConstant`. ([#23218](https://github.com/sympy/sympy/pull/23218) by [@dyc3](https://github.com/dyc3))
+
+  * `quantity_simplify()` can now simplify units across dimensions using the optional flag `across_dimensions=True`. ([#23218](https://github.com/sympy/sympy/pull/23218) by [@dyc3](https://github.com/dyc3))
+
   * BREAKING: removed deprecated `print_unit_base` method of `UnitSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
   * BREAKING: removed deprecated `desc` and `name` keyword arguments of `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
