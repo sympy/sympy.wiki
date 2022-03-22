@@ -1579,6 +1579,53 @@ A project to implement all or the majority of the above ideas would require a
 350 hours project, but a 175 hours project can also be done that only
 implements a subset of the above ideas.
 
+## Hypothesis testing
+
+**Idea**
+
+[Hypothesis](https://hypothesis.readthedocs.io/en/latest/) is a Python library
+for property-based testing. Hypothesis tests work by specifying properties
+that a function should satisfy, and automatically generating inputs to test
+it. There are more details of the idea of adding hypothesis to SymPy in [this
+issue](https://github.com/sympy/sympy/issues/20914).
+
+The idea is to explore adding hypothesis testing to SymPy. We should start
+small, ideally with a function that is already well tested and has relatively
+easy to generate inputs. From there we can expand the testing.
+
+It's expected that throughout this process you will find many bugs in SymPy.
+You may end up spending a lot of time in this project debugging failures,
+fixing bugs, or working around bugs that are not so easily fixed.
+
+**Status**
+
+Currently there are no hypothesis tests in SymPy.
+
+**Involved Software**
+
+The hypothesis testing library.
+
+**Difficulty**
+
+Intermediate to Advanced.
+
+Hypothesis testing is simple in principle, but using it in practice can be
+difficult because it will uncover many bugs in SymPy. It will also not be
+straightforward to use hypothesis to test symbolic expressions (there are some
+ideas on how to do this outlined in the issue).
+
+**Prerequisite Knowledge**
+
+Prior experience with using hypothesis would be a huge plus, but it is not a
+hard requirement. If you have not used hypothesis before it is recommended
+that you play around with it and perhaps try adding some simple tests for
+something (in SymPy or somewhere else) to get familiar with it.
+
+**Project Length**
+
+350 hours (175 hours is possible, but the longer is preferred since there will
+be many things to do for this project).
+
 # User Application Projects
 
 ## SymPy Live and SymPy Gamma (on Google App Engine)
