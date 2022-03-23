@@ -61,25 +61,37 @@ We estimate the work will take about 10 hours per week for the 30 weeks of the S
 
 |   Month   |                         Solving types                         |                                                                       Main page                                                                      |                                           Sub-pages                                          |
 |:---------:|:-------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------:|
-| April     | Draft a list of solving types                                 |                                                                                                                                                      |                                                                                              |
-| May       | Crowdsource from the SymPy community additional solving types | Develop and publish main page with the draft list of types of solving, linking to the most relevant existing content on the SymPy documentation site |                                                                                              |
-| June      | Finalize and prioritize list of solving types                 | Request community feedback on the published main page                                                                                                | Develop and publish a first sub-page for 1 type of solving. Get feedback from the community. |
-| July      |                                                               | Incorporate feedback into the main page                                                                                                              | Develop and publish sub-pages for 4 types of solving                                         |
-| August    |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 4 types of solving                                         |
-| September |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 4 types of solving                                         |
+| **April**     | Draft a list of solving types                                 |                                                                                                                                                      |                                                                                              |
+| **May**       | Crowdsource from the SymPy community additional solving types | Develop and publish main page with the draft list of types of solving, linking to the most relevant existing content on the SymPy documentation site |                                                                                              |
+| **June**      | Finalize and prioritize list of solving types                 | Request community feedback on the published main page                                                                                                | Develop and publish a first sub-page for 1 type of solving. Get feedback from the community. |
+| **July**      |                                                               | Incorporate feedback into the main page                                                                                                              | Develop and publish sub-pages for 4 types of solving                                         |
+| **August**    |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 4 types of solving                                         |
+| **September** |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 4 types of solving                                         |
+| **October** |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 2 types of solving                                         |
 
 ## Project budget
 ### General guidelines
-_* You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal._
-_* All budgets should be in US dollars. We expect grants to range from US000 to US5000; if your project is outside of that range, please provide additional information to justify your budget._
-_* We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible._
-_* We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, please include a justification for the amount._
-_* Other possible expenses include:_
-_    * Design work to create branding, logos, templates, or other design assets for your documentation site_
-_    * Minimal amounts (<US00) for project swag (t-shirts or stickers for your participants). If you use the Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google._
-_    * Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than 00 per volunteer, please)_
-_    * Downstream donations to other open source projects should be no more than 10% of your budget total._
-_    * Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole._
+
+* _You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal._
+
+* _All budgets should be in US dollars. We expect grants to range from US000 to US5000; if your project is outside of that range, please provide additional information to justify your budget._
+
+* _We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible._
+
+* _We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, please include a justification for the amount._
+
+* _Other possible expenses include:_
+
+    * _Design work to create branding, logos, templates, or other design assets for your documentation site_
+
+    * _Minimal amounts (<US00) for project swag (t-shirts or stickers for your participants). If you use the Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google._
+
+    * _Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than 00 per volunteer, please)_
+
+    * _Downstream donations to other open source projects should be no more than 10% of your budget total._
+
+    * _Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole._
+
 Our budget is straightforward:
 
 |                            Budget item                            |  Amount  | Running Total | Notes/justifications |
@@ -92,9 +104,9 @@ TOTAL: 15000.00
 
 _Include here any additional information that is relevant to your proposal._
 
-_* Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs._
+* _Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs._
 
-_* Previous participation in Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs._
+* _Previous participation in Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs._
 
 The mentor Aaron Meurer mentored the prior Season of Docs technical writers for SymPy, and has worked with technical writers in a professional setting as part of his work as a software engineer.
 SymPy has participated in Season of Docs in 2019-2021 for a total of four projects. The reports for these projects can be found at
