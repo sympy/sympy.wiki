@@ -68,37 +68,37 @@ We estimate the work will take about 10 hours per week for the 30 weeks of the S
 | August    |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 4 types of solving                                         |
 | September |                                                               |                                                                                                                                                      | Develop and publish sub-pages for 4 types of solving                                         |
 
-Project budget
-General guidelines
-You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal.
-All budgets should be in US dollars. We expect grants to range from US$5000 to US$15000; if your project is outside of that range, please provide additional information to justify your budget.
-We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible.
-We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, please include a justification for the amount.
-Other possible expenses include:
-Design work to create branding, logos, templates, or other design assets for your documentation site
-Minimal amounts (<US$200) for project swag (t-shirts or stickers for your participants). If you use the Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google.
-Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than $500 per volunteer, please)
-Downstream donations to other open source projects should be no more than 10% of your budget total.
-Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole.
+## Project budget
+### General guidelines
+_* You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal._
+_* All budgets should be in US dollars. We expect grants to range from US000 to US5000; if your project is outside of that range, please provide additional information to justify your budget._
+_* We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible._
+_* We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, please include a justification for the amount._
+_* Other possible expenses include:_
+_    * Design work to create branding, logos, templates, or other design assets for your documentation site_
+_    * Minimal amounts (<US00) for project swag (t-shirts or stickers for your participants). If you use the Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google._
+_    * Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than 00 per volunteer, please)_
+_    * Downstream donations to other open source projects should be no more than 10% of your budget total._
+_    * Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole._
 Our budget is straightforward:
-Budget item
-Amount
-Running Total
-Notes/justifications
-Technical writer develops user-facing solving page and sub-pages.
-15000.00
-15000.00
 
-
+|                            Budget item                            |  Amount  | Running Total | Notes/justifications |
+|:-----------------------------------------------------------------:|:--------:|:-------------:|:--------------------:|
+| Technical writer develops user-facing solving page and sub-pages. | 15000.00 | 15000.00      |                      |
 
 TOTAL: 15000.00
-Additional information
-Include here any additional information that is relevant to your proposal.
-Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs.
-Previous participation in Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs.
+
+# Additional information
+
+_Include here any additional information that is relevant to your proposal._
+
+_* Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs._
+
+_* Previous participation in Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs._
+
 The mentor Aaron Meurer mentored the prior Season of Docs technical writers for SymPy, and has worked with technical writers in a professional setting as part of his work as a software engineer.
 SymPy has participated in Season of Docs in 2019-2021 for a total of four projects. The reports for these projects can be found at
-GSoD 2019 Report Lauren Glattly: SymPy Documentation Style Guide
-GSoD 2020 Report Soumi Bardhan: Consistency across docstrings - SymPy Documentation
-GSoD 2020 Report Rohit Goswami: SymEngine
-GSoD 2021 Report Joannah Nanjekye: Reorganizing the SymPy Documentation
+* [GSoD 2019 Report Lauren Glattly: SymPy Documentation Style Guide](https://github.com/sympy/sympy/wiki/GSoD-2019-Report-Lauren-Glattly%3A-SymPy-Documentation-Style-Guide)
+* [GSoD 2020 Report Soumi Bardhan: Consistency across docstrings - SymPy Documentation](https://github.com/sympy/sympy/wiki/GSoD-2020-Report-Soumi-Bardhan%3A-Consistency-across-docstrings---SymPy-Documentation)
+* [GSoD 2020 Report Rohit Goswami: SymEngine](https://github.com/sympy/sympy/wiki/GSoD-2020-Report-Rohit-Goswami%3A-SymEngine)
+* [GSoD 2021 Report Joannah Nanjekye: Reorganizing the SymPy Documentation](https://github.com/sympy/sympy/wiki/GSoD-2021-Report-Joannah-Nanjekye:-Reorganizing-the-SymPy-Documentation)
