@@ -1,0 +1,1 @@
+This page has moved to [[Season of Docs 2021 Participation by SymPy]]
