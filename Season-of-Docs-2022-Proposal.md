@@ -1,12 +1,12 @@
 # About your organization
-_In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world._
+<!--In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.-->
 
 SymPy is a Python library for symbolic mathematics. It was started in 2005, and has grown into a full-featured computer algebra system (CAS), which is used by people from a wide variety of domains, including education, finance, engineering, and science. As a symbolic mathematics system, it is applicable to virtually every field of science. SymPy is used by 30,000 Github repositories, has 8.7k GitHub stars and 3.5k forks, and is cited by more than 120 academic papers per year. SymPy also has a large contributor base. More than 1000 people have contributed to the project in its history. The contributors include hobbyists, people working in industry, academics, and students.
 
 # About your project
 ## Your project’s problem
 
-_Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?_
+<!--Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?-->
 
 Solving mathematical problems is a top interest of the SymPy community, and the existing documentation for them lacks basic information on that topic. According to the Google Search Console, for Google search terms that lead searchers to our documentation site, the second most popular term is “sympy solve”, exceeded by only “sympy”. In a survey of the SymPy community, “solvers” was tied for the most popular response to “what areas of SymPy do you feel are not documented well enough?"
 
@@ -17,7 +17,7 @@ Further, the SymPy documentation has few examples of how to programmatically ext
 It is important for SymPy to address this deficiency because many visitors are likely unable to quickly learn how to use SymPy to solve their math problems. This can lead to users giving up on SymPy or having to post for help on StackOverflow or SymPy’s mailing list. Those questions are often repeated with variations by different users. At best, the questions get answered by core developers at the cost of time that could have been spent improving SymPy. At worst, the questions may not get answered.
 
 ## Your project’s scope
-_Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project._
+<!--Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project.-->
 
 We will create a wide-ranging guide to solving for SymPy users. The main page will help direct users to the type of solving they need, whether it be one of SymPy’s solvers or “solving” an integral, etc. Initially, the main page will link to the most relevant existing content on the SymPy documentation site, for example an anchor on a page which demonstrates a given type of solving.
 
@@ -72,7 +72,7 @@ We estimate the work will take about 10 hours per week for the 30 weeks of the S
 ## Project budget
 ### General guidelines
 
-* _You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal._
+<!--* _You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal._
 
 * _All budgets should be in US dollars. We expect grants to range from US000 to US5000; if your project is outside of that range, please provide additional information to justify your budget._
 
@@ -90,7 +90,7 @@ We estimate the work will take about 10 hours per week for the 30 weeks of the S
 
     * _Downstream donations to other open source projects should be no more than 10% of your budget total._
 
-    * _Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole._
+    * _Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole._-->
 
 Our budget is straightforward:
 
@@ -102,11 +102,11 @@ TOTAL: 15000.00
 
 # Additional information
 
-_Include here any additional information that is relevant to your proposal._
+<!--Include here any additional information that is relevant to your proposal._
 
 * _Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Season of Docs._
 
-* _Previous participation in Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs._
+* _Previous participation in Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Season of Docs.-->
 
 The mentor Aaron Meurer mentored the prior Season of Docs technical writers for SymPy, and has worked with technical writers in a professional setting as part of his work as a software engineer.
 SymPy has participated in Season of Docs in 2019-2021 for a total of four projects. The reports for these projects can be found at
