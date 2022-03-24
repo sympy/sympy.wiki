@@ -56,6 +56,9 @@ There are many changes in 1.10 (see below).
 
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
+* integrals
+  * fixes bug in `integrals` and now double integrate with matrix does not raise an exception. ([#23277](https://github.com/sympy/sympy/pull/23277) by [@praneethratna](https://github.com/praneethratna))
+
 * matrices
   * replacement of MatrixSymbol in MatrixElement requires shape to be compatible with indices to succeed ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
 
