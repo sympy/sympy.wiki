@@ -1,0 +1,1 @@
+This page has been moved to [[Season of Docs 2020 Report Soumi Bardhan: Consistency across docstrings SymPy Documentation]]
