@@ -110,7 +110,7 @@ TOTAL: 15000.00
 
 The mentor Aaron Meurer mentored the prior Season of Docs technical writers for SymPy, and has worked with technical writers in a professional setting as part of his work as a software engineer.
 SymPy has participated in Season of Docs in 2019-2021 for a total of four projects. The reports for these projects can be found at
-* [GSoD 2019 Report Lauren Glattly: SymPy Documentation Style Guide](https://github.com/sympy/sympy/wiki/GSoD-2019-Report-Lauren-Glattly%3A-SymPy-Documentation-Style-Guide)
-* [GSoD 2020 Report Soumi Bardhan: Consistency across docstrings - SymPy Documentation](https://github.com/sympy/sympy/wiki/GSoD-2020-Report-Soumi-Bardhan%3A-Consistency-across-docstrings---SymPy-Documentation)
-* [GSoD 2020 Report Rohit Goswami: SymEngine](https://github.com/sympy/sympy/wiki/GSoD-2020-Report-Rohit-Goswami%3A-SymEngine)
-* [GSoD 2021 Report Joannah Nanjekye: Reorganizing the SymPy Documentation](https://github.com/sympy/sympy/wiki/GSoD-2021-Report-Joannah-Nanjekye:-Reorganizing-the-SymPy-Documentation)
+* [Season of Docs 2019 Report Lauren Glattly: SymPy Documentation Style Guide](https://github.com/sympy/sympy/wiki/GSoD-2019-Report-Lauren-Glattly%3A-SymPy-Documentation-Style-Guide)
+* [Season of Docs 2020 Report Soumi Bardhan: Consistency across docstrings - SymPy Documentation](https://github.com/sympy/sympy/wiki/GSoD-2020-Report-Soumi-Bardhan%3A-Consistency-across-docstrings---SymPy-Documentation)
+* [Season of Docs 2020 Report Rohit Goswami: SymEngine](https://github.com/sympy/sympy/wiki/GSoD-2020-Report-Rohit-Goswami%3A-SymEngine)
+* [Season of Docs 2021 Report Joannah Nanjekye: Reorganizing the SymPy Documentation](https://github.com/sympy/sympy/wiki/GSoD-2021-Report-Joannah-Nanjekye:-Reorganizing-the-SymPy-Documentation)
