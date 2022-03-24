@@ -1,3 +1,6 @@
+Improving SymPy's Solvers Documentation
+=======================================
+
 # About your organization
 <!--In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.-->
 
