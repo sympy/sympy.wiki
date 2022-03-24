@@ -10,6 +10,5 @@ source projects.
 
 **We are not accepting applications for technical writers this year.**
 
-Our [[Google Season of Docs 2022 Organization
-Application]] contains more details on
+[[Google Season of Docs 2022 Organization Application]] contains more details on
 the project.
