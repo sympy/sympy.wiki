@@ -1,0 +1,1 @@
+This page has been moved to [[Season of Docs 2019 Report Lauren Glattly: SymPy Documentation Style Guide]]
