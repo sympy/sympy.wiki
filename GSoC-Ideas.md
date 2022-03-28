@@ -135,6 +135,7 @@ projects below that you would be willing to mentor.
 * Naveen Sai - naveensaisreenivas@gmail.com
 * Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
 * Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
+* Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
 
 # Table of Contents
 
