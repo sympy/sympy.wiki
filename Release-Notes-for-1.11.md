@@ -93,6 +93,8 @@ There are many changes in 1.10 (see below).
   * COMPATIBILITY BREAK: The deprecated `numpy.matrix` is replaced by `numpy.ndarray` (potentially breaking downstream code). ([#22295](https://github.com/sympy/sympy/pull/22295) by [@oscargus](https://github.com/oscargus))
 
 * physics.units
+  * Fixed wrong dimension calculations for some mathematical functions. ([#23296](https://github.com/sympy/sympy/pull/23296) by [@faze-geek](https://github.com/faze-geek) and [@theanshm](https://github.com/theanshm))
+
   * `Quantity`: it is now possible to determine if a Quantity is prefixed (eg. `nanometers`) with the property `is_prefixed`. ([#23218](https://github.com/sympy/sympy/pull/23218) by [@dyc3](https://github.com/dyc3))
 
   * `Quantity`: it is now possible to determine if a Quantity represents a physics constant (eg. `speed_of_light`) with the property `is_physical_constant` or if is an instance of the new subclass `PhysicalConstant`. ([#23218](https://github.com/sympy/sympy/pull/23218) by [@dyc3](https://github.com/dyc3))
