@@ -59,6 +59,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * fix bug in Laplace transform of a derivative ([#23308](https://github.com/sympy/sympy/pull/23308) by [@jackschmidt](https://github.com/jackschmidt))
+
   * Fixed polytype_integrate for max_degree inputs ([#23141](https://github.com/sympy/sympy/pull/23141) by [@faze-geek](https://github.com/faze-geek))
 
   * fixes bug in `integrals` and now double integrate with matrix does not raise an exception. ([#23277](https://github.com/sympy/sympy/pull/23277) by [@praneethratna](https://github.com/praneethratna))
