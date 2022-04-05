@@ -66,6 +66,8 @@ There are many changes in 1.10 (see below).
   * fixes bug in `integrals` and now double integrate with matrix does not raise an exception. ([#23277](https://github.com/sympy/sympy/pull/23277) by [@praneethratna](https://github.com/praneethratna))
 
 * matrices
+  - Fixed `Matrix.QRdecomposition` giving wrong results for matrices containing symbols (for most cases where zero test can automatically infer the correct results) ([#23316](https://github.com/sympy/sympy/pull/23316) by [@sylee957](https://github.com/sylee957))
+
   * replacement of MatrixSymbol in MatrixElement requires shape to be compatible with indices to succeed ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
 
   * MatrixElement now has `symbol` attributes (analogous to `base` attribute of `IndexedBase` ) ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
