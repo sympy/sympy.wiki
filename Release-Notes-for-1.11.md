@@ -204,6 +204,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * other
+  - The documentation now uses the [Furo](https://pradyunsg.me/furo/) Sphinx theme. ([#23159](https://github.com/sympy/sympy/pull/23159) by [@asmeurer](https://github.com/asmeurer) and [@bertiewooster](https://github.com/bertiewooster))
+
   * Fixed several issues with `__slots__` (overlaps and omission in base classes) ([#22924](https://github.com/sympy/sympy/pull/22924) by [@ariebovenberg](https://github.com/ariebovenberg))
 
   - Update the deprecation policy, and include it in the documentation. SymPy's official deprecation policy is now that all deprecations will last at least 1 year. ([#22900](https://github.com/sympy/sympy/pull/22900) by [@asmeurer](https://github.com/asmeurer))
