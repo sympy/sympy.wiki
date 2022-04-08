@@ -204,6 +204,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * other
+  - Add the sphinx-copybutton extension to the docs. ([#23335](https://github.com/sympy/sympy/pull/23335) by [@asmeurer](https://github.com/asmeurer))
+
   - The documentation now uses the [Furo](https://pradyunsg.me/furo/) Sphinx theme. ([#23159](https://github.com/sympy/sympy/pull/23159) by [@asmeurer](https://github.com/asmeurer) and [@bertiewooster](https://github.com/bertiewooster))
 
   * Fixed several issues with `__slots__` (overlaps and omission in base classes) ([#22924](https://github.com/sympy/sympy/pull/22924) by [@ariebovenberg](https://github.com/ariebovenberg))
