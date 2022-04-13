@@ -161,6 +161,12 @@ There are many changes in 1.10 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * nonlinsolve now handles all polynomial equations using polynomial methods. ([#23011](https://github.com/sympy/sympy/pull/23011) by [@NikhilSDate](https://github.com/NikhilSDate))
+
+  * solve_poly_system accepts a keyword argument strict and raises NotImplementedError if it is not able to find a complete solution and strict is True ([#23011](https://github.com/sympy/sympy/pull/23011) by [@NikhilSDate](https://github.com/NikhilSDate))
+
+  * solve_generic accepts a keyword argument strict and raises NotImplementedError if it is not able to find a complete solution and strict is True ([#23011](https://github.com/sympy/sympy/pull/23011) by [@NikhilSDate](https://github.com/NikhilSDate))
+
   * improved detection of Lambert solutions when a power of x appear in `log` ([#23255](https://github.com/sympy/sympy/pull/23255) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
 
   * solve will give more factored results automatically when solving binomial expressions with similar powers in the constant term -- like when solving `x**3 - (1 - y)**6` for `x`. ([#22781](https://github.com/sympy/sympy/pull/22781) by [@smichr](https://github.com/smichr))
