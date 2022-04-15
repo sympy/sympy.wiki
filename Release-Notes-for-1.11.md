@@ -130,6 +130,8 @@ There are many changes in 1.10 (see below).
   * Labels etc can be set to expressions, including the default values, and are latexified using the Matplotlib backend. ([#23091](https://github.com/sympy/sympy/pull/23091) by [@oscargus](https://github.com/oscargus))
 
 * polys
+  * Support setting of an alias for the primitive element of an `AlgebraicField` ([#23339](https://github.com/sympy/sympy/pull/23339) by [@skieffer](https://github.com/skieffer))
+
   * Improve equal degree factorization mod powers of 2. ([#23175](https://github.com/sympy/sympy/pull/23175) by [@skieffer](https://github.com/skieffer))
 
   * fixed bug in `primitive_element` which now does not raise zero divisor error when zero is present in the input. ([#23099](https://github.com/sympy/sympy/pull/23099) by [@praneethratna](https://github.com/praneethratna))
@@ -139,6 +141,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * LaTeX printing of elements of `AlgebraicField`s is repaired (in terms of both speed and appearance). ([#23339](https://github.com/sympy/sympy/pull/23339) by [@skieffer](https://github.com/skieffer))
+
   * `NumExprPrinter` now handles codegen AST objects. ([#23196](https://github.com/sympy/sympy/pull/23196) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
   * Allow to configure differential operator in latex printer. Default is "d". ([#23239](https://github.com/sympy/sympy/pull/23239) by [@eagleoflqj](https://github.com/eagleoflqj))
