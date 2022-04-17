@@ -120,6 +120,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated ability to get an item from a `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * physics.vector
+  * More informative error message if args are swapped in Vector.diff() ([#23372](https://github.com/sympy/sympy/pull/23372) by [@moorepants](https://github.com/moorepants))
+
   * Restored pre-1.7 simplest form for body fixed angular velocities. ([#23171](https://github.com/sympy/sympy/pull/23171) by [@moorepants](https://github.com/moorepants))
 
   * Adds a new method to physics vectors that extracts the functions of time: `.free_dynamicsymbols()`. ([#23111](https://github.com/sympy/sympy/pull/23111) by [@moorepants](https://github.com/moorepants))
