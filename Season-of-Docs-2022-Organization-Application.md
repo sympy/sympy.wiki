@@ -1,3 +1,5 @@
+**NOTE: We are not currently accepting applications for this project.**
+
 Improving SymPy's Solvers Documentation
 =======================================
 
