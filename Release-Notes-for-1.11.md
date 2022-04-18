@@ -36,6 +36,9 @@ There are many changes in 1.10 (see below).
 
   * BREAKING: removed deprecated `as_finite_diff`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
+* combinatorics
+  * Added methods for nilpotent, abelian and cyclic numbers. ([#23329](https://github.com/sympy/sympy/pull/23329) by [@OrestisVaggelis](https://github.com/OrestisVaggelis))
+
 * concrete
   * more summation are now recognized as telescopic sums ([#23129](https://github.com/sympy/sympy/pull/23129) by [@smichr](https://github.com/smichr))
 
