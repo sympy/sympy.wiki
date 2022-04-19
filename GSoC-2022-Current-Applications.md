@@ -11,3 +11,5 @@ GSoC 2022 Application Anurag Bhat: [Classical Mechanics: Bug Burn Down](https://
 GSoC 2022 Application Varenyam Bhardwaj: [Physics: System Dynamics: Bond Graph Tools](https://docs.google.com/document/d/1uHBSyw9f0uBmVP1gck6D_Ld0j3PP-LktUFHqD6U2WVw/edit?usp=sharing)
 
 GSoC 2022 Application Aman Sharma: [Rebuild SymPy Gamma using Pyodide](https://drive.google.com/file/d/19fWisWCs4O5LiyXFqH-YtwHtxH2hXmPo/view?usp=sharing)
+
+GSoC 2022 Application Mamidi Ratna Praneeth: [Classical Mechanics: Implement Specific Forces and Torques](https://docs.google.com/document/d/13hmPNM2JdEhnMhctH5hsbuTOnA0916WUvrFOzvb98ig/edit?pli=1)
