@@ -139,6 +139,8 @@ There are many changes in 1.10 (see below).
   * Labels etc can be set to expressions, including the default values, and are latexified using the Matplotlib backend. ([#23091](https://github.com/sympy/sympy/pull/23091) by [@oscargus](https://github.com/oscargus))
 
 * polys
+  * Improve printing for `PrimeIdeal` ([#23404](https://github.com/sympy/sympy/pull/23404) by [@skieffer](https://github.com/skieffer))
+
   * Support setting of an alias for the primitive element of an `AlgebraicField` ([#23339](https://github.com/sympy/sympy/pull/23339) by [@skieffer](https://github.com/skieffer))
 
   * Improve equal degree factorization mod powers of 2. ([#23175](https://github.com/sympy/sympy/pull/23175) by [@skieffer](https://github.com/skieffer))
