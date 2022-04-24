@@ -208,6 +208,8 @@ There are many changes in 1.10 (see below).
   *  Added `Min`/`Max` support for `decompogen`. ([#23021](https://github.com/sympy/sympy/pull/23021) by [@praneethratna](https://github.com/praneethratna) and [@smichr](https://github.com/smichr))
 
 * stats
+  * Registered more distributions that can be sampled using numpy. ([#23346](https://github.com/sympy/sympy/pull/23346) by [@KuldeepBorkar](https://github.com/KuldeepBorkar))
+
   * removed deprecation warning about using `evaluate=False` ([#22677](https://github.com/sympy/sympy/pull/22677) by [@smichr](https://github.com/smichr))
 
 * testing
