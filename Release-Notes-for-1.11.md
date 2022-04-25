@@ -157,6 +157,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * Corrected LaTeX- and pretty-printing of Adjoint, Determinant, Inverse, and Transpose. ([#22773](https://github.com/sympy/sympy/pull/22773) by [@dispasha](https://github.com/dispasha) and [@oscargus](https://github.com/oscargus))
+
   * LaTeX printing of elements of `AlgebraicField`s is repaired (in terms of both speed and appearance). ([#23339](https://github.com/sympy/sympy/pull/23339) by [@skieffer](https://github.com/skieffer))
 
   * `NumExprPrinter` now handles codegen AST objects. ([#23196](https://github.com/sympy/sympy/pull/23196) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
