@@ -86,6 +86,8 @@ There are many changes in 1.10 (see below).
   * Matrix expression derivative algorithm add support for matrix calculus. The derivative of a matrix expression by another matrix expression can now be computed and the result is either an array expression (4-dimensional) or, if two of the resulting dimensions can be suppressed, a matrix expression (2-dimensional). ([#23088](https://github.com/sympy/sympy/pull/23088) by [@Upabjojr](https://github.com/Upabjojr))
 
 * ntheory
+  * `isprime`: test with `pow(2, n, n)` up to 31417 ([#23454](https://github.com/sympy/sympy/pull/23454) by [@oittaa](https://github.com/oittaa))
+
   * Remove dead code paths from `jacobi_symbol` ([#23445](https://github.com/sympy/sympy/pull/23445) by [@oittaa](https://github.com/oittaa))
 
 * parsing
