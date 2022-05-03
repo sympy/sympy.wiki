@@ -149,6 +149,8 @@ There are many changes in 1.10 (see below).
   * Labels etc can be set to expressions, including the default values, and are latexified using the Matplotlib backend. ([#23091](https://github.com/sympy/sympy/pull/23091) by [@oscargus](https://github.com/oscargus))
 
 * polys
+  * Repair representation of prime ideals for inert primes ([#23450](https://github.com/sympy/sympy/pull/23450) by [@skieffer](https://github.com/skieffer))
+
   * Provide method to reduce an algebraic number to a small representative mod an ideal. ([#23409](https://github.com/sympy/sympy/pull/23409) by [@skieffer](https://github.com/skieffer))
 
   * Lazy interval calculation for `CRootOf` on irreducible polys ([#23426](https://github.com/sympy/sympy/pull/23426) by [@skieffer](https://github.com/skieffer))
