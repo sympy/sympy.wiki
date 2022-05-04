@@ -185,6 +185,8 @@ There are many changes in 1.10 (see below).
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
 * series
+  * fixes bug in `series` and now series expansion with float does not give `NotImplementedError`. ([#23456](https://github.com/sympy/sympy/pull/23456) by [@praneethratna](https://github.com/praneethratna))
+
   * Fixes limit computations where arg0 would evaluate to S.NaN for the ceiling and floor functions. ([#23258](https://github.com/sympy/sympy/pull/23258) by [@anutosh491](https://github.com/anutosh491))
 
   * Fixed leading term method inconsistency for expressions involving variables in powers. ([#23241](https://github.com/sympy/sympy/pull/23241) by [@anutosh491](https://github.com/anutosh491))
