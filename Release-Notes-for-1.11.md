@@ -176,6 +176,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * The function names in the LaTeX printer, take the include sub- and superscripts into account then determining the name length. (e.g.: now `a_1` is interpreted as a one letter name with subscript) ([#23448](https://github.com/sympy/sympy/pull/23448) by [@Alex031544](https://github.com/Alex031544) and [@eagleoflqj](https://github.com/eagleoflqj))
+
   * Corrected LaTeX- and pretty-printing of Adjoint, Determinant, Inverse, and Transpose. ([#22773](https://github.com/sympy/sympy/pull/22773) by [@dispasha](https://github.com/dispasha) and [@oscargus](https://github.com/oscargus))
 
   * LaTeX printing of elements of `AlgebraicField`s is repaired (in terms of both speed and appearance). ([#23339](https://github.com/sympy/sympy/pull/23339) by [@skieffer](https://github.com/skieffer))
