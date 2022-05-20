@@ -45,6 +45,10 @@ There are many changes in 1.10 (see below).
   * more summation are now recognized as telescopic sums ([#23129](https://github.com/sympy/sympy/pull/23129) by [@smichr](https://github.com/smichr))
 
 * core
+  - The return values of `eval` on `Function` subclasses are now automatically sympified. ([#23526](https://github.com/sympy/sympy/pull/23526) by [@asmeurer](https://github.com/asmeurer))
+
+  - `Function` subclasses now raise an exception if the `eval` method is not defined as a `@classmethod`. ([#23526](https://github.com/sympy/sympy/pull/23526) by [@asmeurer](https://github.com/asmeurer))
+
   * support string-`format` for `Expr` with float precision. ([#23476](https://github.com/sympy/sympy/pull/23476) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Making Expr.__pow__ type consistent by sympify the returned ints ([#23378](https://github.com/sympy/sympy/pull/23378) by [@airpods69](https://github.com/airpods69))
