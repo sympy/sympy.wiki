@@ -40,6 +40,8 @@ There are many changes in 1.10 (see below).
   * Added methods for nilpotent, abelian and cyclic numbers. ([#23329](https://github.com/sympy/sympy/pull/23329) by [@OrestisVaggelis](https://github.com/OrestisVaggelis))
 
 * concrete
+  * A bug leading to incorrect results when evaluating some infinite summations was fixed. Previously an incorrect result might be found in some cases if the summation symbol was defined with the `integer=True` assumption set. ([#23507](https://github.com/sympy/sympy/pull/23507) by [@KuldeepBorkar](https://github.com/KuldeepBorkar))
+
   * more summation are now recognized as telescopic sums ([#23129](https://github.com/sympy/sympy/pull/23129) by [@smichr](https://github.com/smichr))
 
 * core
