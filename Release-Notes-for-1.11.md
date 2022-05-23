@@ -257,6 +257,8 @@ There are many changes in 1.10 (see below).
   - The `kw` flag to `test()` is now case insensitive. ([#23062](https://github.com/sympy/sympy/pull/23062) by [@asmeurer](https://github.com/asmeurer))
 
 * utilities
+  * Dummies now replaced in lambdify cse subexpressions. ([#23538](https://github.com/sympy/sympy/pull/23538) by [@moorepants](https://github.com/moorepants))
+
   * It is now possible to use `lambdify` with NumPy while running under PyPy. ([#23461](https://github.com/sympy/sympy/pull/23461) by [@eagleoflqj](https://github.com/eagleoflqj) and [@extraymond](https://github.com/extraymond))
 
   - Pass keyword arguments of `filldedent()` through to `textwrap.fill()`. ([#23193](https://github.com/sympy/sympy/pull/23193) by [@asmeurer](https://github.com/asmeurer))
