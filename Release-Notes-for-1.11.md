@@ -107,6 +107,8 @@ There are many changes in 1.10 (see below).
   * Remove dead code paths from `jacobi_symbol` ([#23445](https://github.com/sympy/sympy/pull/23445) by [@oittaa](https://github.com/oittaa))
 
 * parsing
+  * Latex parser supports f'(x) ([#23535](https://github.com/sympy/sympy/pull/23535) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * Latex parser treats \frac and \binom as atomic (needn't wrap with braces on exponent), and supports \dfrac, \tfrac ([#23475](https://github.com/sympy/sympy/pull/23475) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Added the `visit_Num` function back into `ast_parser.py`. ([#23122](https://github.com/sympy/sympy/pull/23122) by [@wermos](https://github.com/wermos))
