@@ -76,6 +76,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * Support integrate(sqrt(a+bx+cx**2)) ([#23530](https://github.com/sympy/sympy/pull/23530) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * Support integrate((d+ex)/sqrt(a+bx+cx**2)) ([#23511](https://github.com/sympy/sympy/pull/23511) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Support integrate(1/sqrt(a+bx+cx**2)) ([#23489](https://github.com/sympy/sympy/pull/23489) by [@eagleoflqj](https://github.com/eagleoflqj))
