@@ -67,6 +67,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `simplify` method of `DiracDelta`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * geometry
+  * idiff is more efficient at calculating derivatives ([#23560](https://github.com/sympy/sympy/pull/23560) by [@smichr](https://github.com/smichr))
+
   * Fixed `Circle` from equation (wrong radius in some cases; allow non-expanded equation). ([#23265](https://github.com/sympy/sympy/pull/23265) by [@gschintgen](https://github.com/gschintgen))
 
   * parabolas that are not vertical or horizontal are now supported ([#22792](https://github.com/sympy/sympy/pull/22792) by [@smichr](https://github.com/smichr))
