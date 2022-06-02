@@ -15,11 +15,11 @@ here.  See them all `here <https://github.com/sympy/sympy/wiki/_pages>`__.
 Links
 =====
 
-[[Project Main Page|http://sympy.org/]] |
+[[SymPy Home|http://sympy.org/]] |
 [[Mailing list|http://groups.google.com/group/sympy]] |
-[[Download current version|https://bit.ly/37GHwBf]] |
+[[Download|https://github.com/sympy/sympy/releases]] |
 [[Documentation|http://docs.sympy.org/dev/index.html]] |
-[[Issues tracker|https://github.com/sympy/sympy/issues?state=open]] |
+[[Issues|https://github.com/sympy/sympy/issues?state=open]] |
 [[Release Notes|https://github.com/sympy/sympy/wiki/Release-Notes]] |
 [[Planet SymPy (blogs)|http://planet.sympy.org]] |
 
