@@ -45,6 +45,8 @@ There are many changes in 1.10 (see below).
   * more summation are now recognized as telescopic sums ([#23129](https://github.com/sympy/sympy/pull/23129) by [@smichr](https://github.com/smichr))
 
 * core
+  * `Expr.as_coefficient_dict` now accepts one or more symbols so symbolic coefficients can be extracted ([#23325](https://github.com/sympy/sympy/pull/23325) by [@smichr](https://github.com/smichr))
+
   * Fix calling symbols with Iterable not pass cls parameter ([#23534](https://github.com/sympy/sympy/pull/23534) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   - The return values of `eval` on `Function` subclasses are now automatically sympified. ([#23526](https://github.com/sympy/sympy/pull/23526) by [@asmeurer](https://github.com/asmeurer))
