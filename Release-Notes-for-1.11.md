@@ -66,6 +66,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `prec` keyword argument to `Float`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * functions
+  * Improve performance of trigonometric functions ([#23541](https://github.com/sympy/sympy/pull/23541) by [@eendebakpt](https://github.com/eendebakpt))
+
   * BREAKING: removed deprecated `simplify` method of `DiracDelta`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * geometry
