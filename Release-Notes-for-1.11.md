@@ -20,7 +20,7 @@ or if you use Anaconda
 
 ## Highlights
 
-There are many changes in 1.10 (see below).
+There are many changes in 1.11 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
