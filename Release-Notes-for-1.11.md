@@ -200,6 +200,8 @@ There are many changes in 1.10 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * Fixed a bug with `Array` printing ([#23622](https://github.com/sympy/sympy/pull/23622) by [@viocha](https://github.com/viocha))
+
   * The llvmjit printer now works with Python 3.10. Previously a bug caused it to segfault. ([#23513](https://github.com/sympy/sympy/pull/23513) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The function names in the LaTeX printer, take the include sub- and superscripts into account then determining the name length. (e.g.: now `a_1` is interpreted as a one letter name with subscript) ([#23448](https://github.com/sympy/sympy/pull/23448) by [@Alex031544](https://github.com/Alex031544) and [@eagleoflqj](https://github.com/eagleoflqj))
