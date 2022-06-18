@@ -66,6 +66,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `prec` keyword argument to `Float`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * functions
+  * DEPRECATION: `is_prime`, `is_perfect_square`, and `divides` methods of `carmichael` deprecated. ([#23104](https://github.com/sympy/sympy/pull/23104) by [@oscargus](https://github.com/oscargus))
+
   * Fix derivative of acosh ([#23568](https://github.com/sympy/sympy/pull/23568) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Improve performance of trigonometric functions ([#23541](https://github.com/sympy/sympy/pull/23541) by [@eendebakpt](https://github.com/eendebakpt))
