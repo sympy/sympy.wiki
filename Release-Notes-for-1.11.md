@@ -208,6 +208,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * Reciprocals are printed as divisions in Python printers. ([#23649](https://github.com/sympy/sympy/pull/23649) by [@oscargus](https://github.com/oscargus))
+
   * Fixed a bug with `Array` printing ([#23622](https://github.com/sympy/sympy/pull/23622) by [@viocha](https://github.com/viocha))
 
   * The llvmjit printer now works with Python 3.10. Previously a bug caused it to segfault. ([#23513](https://github.com/sympy/sympy/pull/23513) by [@oscarbenjamin](https://github.com/oscarbenjamin))
