@@ -141,7 +141,7 @@ guidelines should be followed:
 
    ```markdown
    * core
-     * make `f(1).is_number` give False, where `f = Function('f')`
+     * Make `f(1).is_number` give False, where `f = Function('f')`.
    ```
 
    If a change fixes a bug, sometimes the best release notes entry is just
