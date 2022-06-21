@@ -86,6 +86,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * Support integrate(poly/sqrt(a+bx+cx**2)) ([#23608](https://github.com/sympy/sympy/pull/23608) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * manualintegrate improves f(x, (a+b*x)**(p/q)) ([#23642](https://github.com/sympy/sympy/pull/23642) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Fix integrate(1/sqrt(x**2-1)) ([#23573](https://github.com/sympy/sympy/pull/23573) by [@eagleoflqj](https://github.com/eagleoflqj))
