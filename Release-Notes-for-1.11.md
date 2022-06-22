@@ -216,6 +216,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * BREAKING CHANGE: The deprecated stub submodules `sympy.printing.ccode`, `sympy.printing.cxxcode` and `sympy.printing.fcode` have been removed. These modules were renamed to e.g. `sympy.printing.c` in SymPy 1.7 but deprecated stub modules were left behind to give a warning to anyone doing `from sympy.printing.ccode import ccode` that they should change their imports. Those deprecated stub modules are now removed. The reason for this change was because of ambiguity when writing `from sympy.printing import ccode` which might import the `ccode` submodule or the `ccode` function defined in the submodule. Even continuing to test these deprecated stub modules caused problems in the test suite precisely because of this ambiguity so the modules are now removed completely. The functions that used to be defined in these modules are still available as e.g. `from sympy import ccode, cxxcode, fcode` (as they have been since before 1.7). ([#23660](https://github.com/sympy/sympy/pull/23660) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * LaTeX-printing of Prefix is supported. ([#23646](https://github.com/sympy/sympy/pull/23646) by [@oscargus](https://github.com/oscargus))
 
   * Reciprocals are printed as divisions in Python printers. ([#23649](https://github.com/sympy/sympy/pull/23649) by [@oscargus](https://github.com/oscargus))
