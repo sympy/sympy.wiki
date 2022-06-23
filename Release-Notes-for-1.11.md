@@ -66,6 +66,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `prec` keyword argument to `Float`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * functions
+  * Auto evaluate DiracDelta(x, 0) to DiracDelta(x) ([#23670](https://github.com/sympy/sympy/pull/23670) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * The symbolic Min and Max functions now respect the global evaluate flag. ([#23663](https://github.com/sympy/sympy/pull/23663) by [@hsiang-wu](https://github.com/hsiang-wu))
 
   * DEPRECATION: `is_prime`, `is_perfect_square`, and `divides` methods of `carmichael` deprecated. ([#23104](https://github.com/sympy/sympy/pull/23104) by [@oscargus](https://github.com/oscargus))
@@ -88,6 +90,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * Support integral steps for DiracDelta ([#23670](https://github.com/sympy/sympy/pull/23670) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * Support integrate(poly/sqrt(a+bx+cx**2)) ([#23608](https://github.com/sympy/sympy/pull/23608) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * manualintegrate improves f(x, (a+b*x)**(p/q)) ([#23642](https://github.com/sympy/sympy/pull/23642) by [@eagleoflqj](https://github.com/eagleoflqj))
