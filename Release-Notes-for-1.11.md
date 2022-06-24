@@ -90,6 +90,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * Support integrate(poly*(a+bx+cx^2)^(n+1/2)) ([#23674](https://github.com/sympy/sympy/pull/23674) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * Support integral steps for DiracDelta ([#23670](https://github.com/sympy/sympy/pull/23670) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Support integrate(poly/sqrt(a+bx+cx**2)) ([#23608](https://github.com/sympy/sympy/pull/23608) by [@eagleoflqj](https://github.com/eagleoflqj))
