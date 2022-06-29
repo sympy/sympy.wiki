@@ -264,6 +264,10 @@ There are many changes in 1.11 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * non-symbols are now replaced with symbols that sort in the same order as the original objects ([#23703](https://github.com/sympy/sympy/pull/23703) by [@smichr](https://github.com/smichr))
+
+  * returned dictionaries are sorted by keys so a solution is easier to find visually ([#23703](https://github.com/sympy/sympy/pull/23703) by [@smichr](https://github.com/smichr))
+
   * A number of incorrect results from rsolve fixed by backport/cherry-pick from diofant (by @skirpichev) ([#23567](https://github.com/sympy/sympy/pull/23567) by [@ehren](https://github.com/ehren) and [@skirpichev](https://github.com/skirpichev))
 
   * A bug was fixed in the hypergeometric solver so that `classify_ode()` does not raise `PolynomialError` for certain ODEs. ([#23478](https://github.com/sympy/sympy/pull/23478) by [@praneethratna](https://github.com/praneethratna))
