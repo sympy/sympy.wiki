@@ -266,6 +266,8 @@ There are many changes in 1.11 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  - Allow initial conditions of the form `{f(0): f(0)}` in `dsolve()`. ([#23708](https://github.com/sympy/sympy/pull/23708) by [@asmeurer](https://github.com/asmeurer))
+
   * non-symbols are now replaced with symbols that sort in the same order as the original objects ([#23703](https://github.com/sympy/sympy/pull/23703) by [@smichr](https://github.com/smichr))
 
   * returned dictionaries are sorted by keys so a solution is easier to find visually ([#23703](https://github.com/sympy/sympy/pull/23703) by [@smichr](https://github.com/smichr))
