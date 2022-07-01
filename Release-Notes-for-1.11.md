@@ -263,6 +263,20 @@ There are many changes in 1.11 (see below).
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
 * series
+  * Refactored leading term method for log Function. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
+  * Added logx parameter to leading term methods of type add and power. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
+  * Introduced arg_flag in Limit.doit.set_signs. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixed leading term method for Ei, Chi and bessely functions. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
+  * Implemented branch cut handling for leading term methods of inverse trigonometric functions. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixed nseries for nested logarithms where logx parameter passed is not None. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixes integral for probability distribution function of cauchy distribution ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
+
   * fixes bug in `series` and now series expansion with float does not give `NotImplementedError`. ([#23456](https://github.com/sympy/sympy/pull/23456) by [@praneethratna](https://github.com/praneethratna))
 
   * Fixes limit computations where arg0 would evaluate to S.NaN for the ceiling and floor functions. ([#23258](https://github.com/sympy/sympy/pull/23258) by [@anutosh491](https://github.com/anutosh491))
