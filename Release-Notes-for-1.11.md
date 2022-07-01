@@ -137,6 +137,8 @@ There are many changes in 1.11 (see below).
   * Remove dead code paths from `jacobi_symbol` ([#23445](https://github.com/sympy/sympy/pull/23445) by [@oittaa](https://github.com/oittaa))
 
 * parsing
+  * LaTeX parser: support for fractions with no brackets. ([#23694](https://github.com/sympy/sympy/pull/23694) by [@eagleoflqj](https://github.com/eagleoflqj) and [@SethPoulsen](https://github.com/SethPoulsen))
+
   * add script for rebuilding autolev antlr parser ([#23416](https://github.com/sympy/sympy/pull/23416) by [@xrmx](https://github.com/xrmx))
 
   * Latex parser supports f'(x) ([#23535](https://github.com/sympy/sympy/pull/23535) by [@eagleoflqj](https://github.com/eagleoflqj))
