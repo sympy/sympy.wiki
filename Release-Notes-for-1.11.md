@@ -90,6 +90,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * A bug in the Risch integration algorithm was fixed. Previously certain integrals would fail with an exception if an intermediate step generated an empty subspace. ([#23717](https://github.com/sympy/sympy/pull/23717) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fix integrate sqrt(x**2) in risch ([#23689](https://github.com/sympy/sympy/pull/23689) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * Support integrate(x**n*(trig or Derivative)) ([#23559](https://github.com/sympy/sympy/pull/23559) by [@eagleoflqj](https://github.com/eagleoflqj))
@@ -213,6 +215,8 @@ There are many changes in 1.11 (see below).
   * Labels etc can be set to expressions, including the default values, and are latexified using the Matplotlib backend. ([#23091](https://github.com/sympy/sympy/pull/23091) by [@oscargus](https://github.com/oscargus))
 
 * polys
+  * Numerical calculations in `minpoly` were made more robust fixing a bug that failed to compute the minimal polynomial for certain complicated algebraic expressions. ([#23717](https://github.com/sympy/sympy/pull/23717) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Repair representation of prime ideals for inert primes ([#23450](https://github.com/sympy/sympy/pull/23450) by [@skieffer](https://github.com/skieffer))
 
   * Provide method to reduce an algebraic number to a small representative mod an ideal. ([#23409](https://github.com/sympy/sympy/pull/23409) by [@skieffer](https://github.com/skieffer))
@@ -290,6 +294,8 @@ There are many changes in 1.11 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * A bug that caused an AttributeError when solving some equations or evaluating some integrals with radicals was fixed. ([#23717](https://github.com/sympy/sympy/pull/23717) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Allow initial conditions of the form `{f(0): f(0)}` in `dsolve()`. ([#23708](https://github.com/sympy/sympy/pull/23708) by [@asmeurer](https://github.com/asmeurer))
 
   * non-symbols are now replaced with symbols that sort in the same order as the original objects ([#23703](https://github.com/sympy/sympy/pull/23703) by [@smichr](https://github.com/smichr))
