@@ -294,6 +294,8 @@ There are many changes in 1.11 (see below).
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * A bug preventing solveset from properly handling equations that can be factored was fixed. ([#23691](https://github.com/sympy/sympy/pull/23691) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug that caused an AttributeError when solving some equations or evaluating some integrals with radicals was fixed. ([#23717](https://github.com/sympy/sympy/pull/23717) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - Allow initial conditions of the form `{f(0): f(0)}` in `dsolve()`. ([#23708](https://github.com/sympy/sympy/pull/23708) by [@asmeurer](https://github.com/asmeurer))
