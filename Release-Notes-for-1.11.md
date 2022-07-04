@@ -162,6 +162,8 @@ There are many changes in 1.11 (see below).
   * New powerful Mathematica parser replacing the old one. Language support greatly improved. ([#23014](https://github.com/sympy/sympy/pull/23014) by [@Upabjojr](https://github.com/Upabjojr))
 
 * physics.control
+  * Fixed the failing tests in control_plots module. ([#23128](https://github.com/sympy/sympy/pull/23128) by [@akshanshbhatt](https://github.com/akshanshbhatt))
+
   * Added unit parameter to Bode's plot which returns plot accordingly. ([#23074](https://github.com/sympy/sympy/pull/23074) by [@faze-geek](https://github.com/faze-geek))
 
   * Fixed labels of magnitude and phase plots. ([#23074](https://github.com/sympy/sympy/pull/23074) by [@faze-geek](https://github.com/faze-geek))
