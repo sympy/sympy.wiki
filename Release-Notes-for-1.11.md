@@ -90,6 +90,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `equal` method of `Line`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * integrals
+  * A bug leading to an exception during integration was fixed and the handling of degenerate cases of integrals was made more deterministic and robust. ([#23722](https://github.com/sympy/sympy/pull/23722) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug in the Risch integration algorithm was fixed. Previously certain integrals would fail with an exception if an intermediate step generated an empty subspace. ([#23717](https://github.com/sympy/sympy/pull/23717) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fix integrate sqrt(x**2) in risch ([#23689](https://github.com/sympy/sympy/pull/23689) by [@eagleoflqj](https://github.com/eagleoflqj))
