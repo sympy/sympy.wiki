@@ -29,7 +29,7 @@ There are many changes in 1.11 (see below).
 
 
 * algebras
-  * Added hamilton's operators in Quaternion class in quaternion.py. ([#22713](https://github.com/sympy/sympy/pull/22713) by [@mayankray2020](https://github.com/mayankray2020) and [@praneethratna](https://github.com/praneethratna))
+  * Added Hamilton's operators in Quaternion class in quaternion.py. ([#22713](https://github.com/sympy/sympy/pull/22713) by [@mayankray2020](https://github.com/mayankray2020) and [@praneethratna](https://github.com/praneethratna))
 
 * calculus
   * Added singularity check to is_convex() ([#23199](https://github.com/sympy/sympy/pull/23199) by [@faze-geek](https://github.com/faze-geek) and [@smichr](https://github.com/smichr))
@@ -57,7 +57,7 @@ There are many changes in 1.11 (see below).
 
   * Making Expr.__pow__ type consistent by sympify the returned ints ([#23378](https://github.com/sympy/sympy/pull/23378) by [@airpods69](https://github.com/airpods69))
 
-  * A bug resulting in the core assumptions system being sometimes unreliable was fixed meaning that the assumptions system should now be fully reliable and deterministic including under multithreaded usage. The fix has a side effect that any code that is used as part of an `_eval_is_*` handler for an assumptions predicate (e.g. `_eval_is_real`) must not recursively query another assumption on the same object (e.g. by checking something like `self.is_positive`) or it will lead to infinite recursion. Any downstream code that implements such assumption handlers will need to be reviewed for bugs of this kind. Note that it isn't necessary to query something like `x.is_positive` in a handler for `x.is_real` because the assumptions system already understands the relationship between these so if `x_eval_is_positive()` returns True then the system will conclude that `x.is_real` should be true. ([#22557](https://github.com/sympy/sympy/pull/22557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+  * A bug resulting in the core assumptions system being sometimes unreliable was fixed meaning that the assumptions system should now be fully reliable and deterministic, even in multithread usage. The fix has a side effect that any code that is used as part of an `_eval_is_*` handler for an assumptions predicate (e.g. `_eval_is_real`) must not recursively query another assumption on the same object (e.g. by checking something like `self.is_positive`) or it will lead to infinite recursion. Any downstream code that implements such assumption handlers will need to be reviewed for bugs of this kind. Note that it isn't necessary to query something like `x.is_positive` in a handler for `x.is_real` because the assumptions system already understands the relationship between these so if `x_eval_is_positive()` returns True then the system will conclude that `x.is_real` should be true. ([#22557](https://github.com/sympy/sympy/pull/22557) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - rational expressions formerly reported as not-integer (False) may now be correctly reported as possibly so (None) ([#23289](https://github.com/sympy/sympy/pull/23289) by [@smichr](https://github.com/smichr))
 
