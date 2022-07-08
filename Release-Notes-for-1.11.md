@@ -145,8 +145,6 @@ There are many changes in 1.11 (see below).
   * Remove dead code paths from `jacobi_symbol` ([#23445](https://github.com/sympy/sympy/pull/23445) by [@oittaa](https://github.com/oittaa))
 
 * parsing
-  * Regenerate autolev and latex parsers with antlr 4.10.1 ([#23369](https://github.com/sympy/sympy/pull/23369) by [@eagleoflqj](https://github.com/eagleoflqj) and [@xrmx](https://github.com/xrmx))
-
   * Bump required antlr4 python runtime to 4.10.* ([#23369](https://github.com/sympy/sympy/pull/23369) by [@eagleoflqj](https://github.com/eagleoflqj) and [@xrmx](https://github.com/xrmx))
 
   * Latex parser supports \lg as base 10 log defined in ISO 80000-2:2019 ([#23618](https://github.com/sympy/sympy/pull/23618) by [@eagleoflqj](https://github.com/eagleoflqj))
