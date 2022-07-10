@@ -165,6 +165,9 @@ There are many changes in 1.11 (see below).
 
   * New powerful Mathematica parser replacing the old one. Language support greatly improved. ([#23014](https://github.com/sympy/sympy/pull/23014) by [@Upabjojr](https://github.com/Upabjojr))
 
+* physics.continuum_mechanics
+  * Started with the implementation of the Truss class by first adding the initialising methods like `add_node` and `add_member` methods along with the Documentation ([#23629](https://github.com/sympy/sympy/pull/23629) by [@AdvaitPote](https://github.com/AdvaitPote))
+
 * physics.control
   * Fixed the failing tests in control_plots module. ([#23128](https://github.com/sympy/sympy/pull/23128) by [@akshanshbhatt](https://github.com/akshanshbhatt))
 
