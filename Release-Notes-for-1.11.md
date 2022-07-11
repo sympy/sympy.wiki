@@ -68,6 +68,8 @@ There are many changes in 1.11 (see below).
   * Incorrect symbolic simplification of square roots of certain power of complex numbers such as `sqrt((-1+I)**2` was fixed to correctly give the principal root. ([#23653](https://github.com/sympy/sympy/pull/23653) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * hyperbolic functions can be rewritten to more other hyperbolic functions. ([#22993](https://github.com/sympy/sympy/pull/22993) by [@oscargus](https://github.com/oscargus))
+
   * Auto evaluate DiracDelta(x, 0) to DiracDelta(x) ([#23670](https://github.com/sympy/sympy/pull/23670) by [@eagleoflqj](https://github.com/eagleoflqj))
 
   * The symbolic Min and Max functions now respect the global evaluate flag. ([#23663](https://github.com/sympy/sympy/pull/23663) by [@hsiang-wu](https://github.com/hsiang-wu))
@@ -249,6 +251,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * `cot`, `sec`, `csc` and related inverse and hyperbolic functions are automatically rewritten if they cannot be printed. Enables `lambdify` for these expressions. ([#22993](https://github.com/sympy/sympy/pull/22993) by [@oscargus](https://github.com/oscargus))
+
   * Add extra spaces around binary operators to the result of `julia_code()` by default. ([#23729](https://github.com/sympy/sympy/pull/23729) by [@cocolato](https://github.com/cocolato))
 
   * Added `JaxPrinter`, allowing `sympy.lambdify` to operate on and produce JAX functions. Example: `f = lambdify(variables, expr, 'jax')`. ([#23627](https://github.com/sympy/sympy/pull/23627) by [@tttc3](https://github.com/tttc3))
