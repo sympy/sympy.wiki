@@ -306,6 +306,9 @@ There are many changes in 1.11 (see below).
 
   * Fixes series for expressions of type Pow having unspecified exponents ([#22870](https://github.com/sympy/sympy/pull/22870) by [@anutosh491](https://github.com/anutosh491))
 
+* simplify
+  * `collect` will now allow collection of coefficients in products of generators to be collected when exact=None ([#23757](https://github.com/sympy/sympy/pull/23757) by [@smichr](https://github.com/smichr))
+
 * solvers
   * A bug preventing solveset from properly handling equations that can be factored was fixed. ([#23691](https://github.com/sympy/sympy/pull/23691) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
