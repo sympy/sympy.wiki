@@ -65,6 +65,8 @@ There are many changes in 1.11 (see below).
 
   * BREAKING: removed deprecated `prec` keyword argument to `Float`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
+  * Incorrect symbolic simplification of square roots of certain power of complex numbers such as `sqrt((-1+I)**2` was fixed to correctly give the principal root. ([#23653](https://github.com/sympy/sympy/pull/23653) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * functions
   * Auto evaluate DiracDelta(x, 0) to DiracDelta(x) ([#23670](https://github.com/sympy/sympy/pull/23670) by [@eagleoflqj](https://github.com/eagleoflqj))
 
