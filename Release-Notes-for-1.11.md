@@ -127,6 +127,8 @@ There are many changes in 1.11 (see below).
   * fixes bug in `integrals` and now double integrate with matrix does not raise an exception. ([#23277](https://github.com/sympy/sympy/pull/23277) by [@praneethratna](https://github.com/praneethratna))
 
 * matrices
+  * Better support for computing `adjoint`, `re`, and `im` for `Identity`, `OneMatrix`, and `ZeroMatrix`. ([#23724](https://github.com/sympy/sympy/pull/23724) by [@oscargus](https://github.com/oscargus))
+
   * DEPRECATION: Previously the check argument to e.g. `MatAdd` could be used to form a mathematically incorrect expression like `MatAdd(1, Matrix([[1, 2]], check=False)`. The intention of the `check=False` argument is just as an optimization to avoid checking that all arguments are matrices with matching shapes for speed. However, it allowed creating objects that were both mathematically invalid and also break the internal invariant of `MatAdd` which expects that all of its args are of type `MatrixExp` leading to obscure failures in other routines such as printing. In SymPy 1.11 passing `check` to `MatAdd`, `MatMul` and `HadamardProduct` will emit a deprecation warning. In a future version of SymPy the arguments will always be checked and passing any non-Matrix argument will give an exception. ([#23671](https://github.com/sympy/sympy/pull/23671) by [@oscargus](https://github.com/oscargus))
 
   * Made type aliases for Matrix and MutableMatrix compliant with PEP 484 ([#23659](https://github.com/sympy/sympy/pull/23659) by [@agryman](https://github.com/agryman))
