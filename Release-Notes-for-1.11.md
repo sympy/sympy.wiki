@@ -371,6 +371,8 @@ There are many changes in 1.11 (see below).
   - The `kw` flag to `test()` is now case insensitive. ([#23062](https://github.com/sympy/sympy/pull/23062) by [@asmeurer](https://github.com/asmeurer))
 
 * utilities
+  * The autowrap module now sets `language_level = 3` in the generated Cython code. ([#23754](https://github.com/sympy/sympy/pull/23754) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Dummies now replaced in lambdify cse subexpressions. ([#23538](https://github.com/sympy/sympy/pull/23538) by [@moorepants](https://github.com/moorepants))
 
   * It is now possible to use `lambdify` with NumPy while running under PyPy. ([#23461](https://github.com/sympy/sympy/pull/23461) by [@eagleoflqj](https://github.com/eagleoflqj) and [@extraymond](https://github.com/extraymond))
