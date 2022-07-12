@@ -288,6 +288,8 @@ There are many changes in 1.11 (see below).
   * `NumPyPrinter` and `TensorflowPrinter` have improved support for array expressions. ([#22950](https://github.com/sympy/sympy/pull/22950) by [@ThePauliPrinciple](https://github.com/ThePauliPrinciple))
 
 * series
+  * Fixes leading term for exponential functions involving AccumBounds based arguments for limits being calculated at NegativeInfinity. ([#23753](https://github.com/sympy/sympy/pull/23753) by [@faze-geek](https://github.com/faze-geek))
+
   * Refactored leading term method for log Function. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
 
   * Added logx parameter to leading term methods of type add and power. ([#23592](https://github.com/sympy/sympy/pull/23592) by [@anutosh491](https://github.com/anutosh491))
