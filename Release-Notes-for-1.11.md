@@ -220,6 +220,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated ability to get an item from a `DimensionSystem`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * physics.vector
+  * Point.acc() will compute acceleration from the point's position vector when the point's velocity is not yet defined. ([#23628](https://github.com/sympy/sympy/pull/23628) by [@moorepants](https://github.com/moorepants) and [@TJStienstra](https://github.com/TJStienstra))
+
   * Fixed bug in the calculation of the velocity of a point. ([#23362](https://github.com/sympy/sympy/pull/23362) by [@TJStienstra](https://github.com/TJStienstra))
 
   * More informative error message if args are swapped in Vector.diff() ([#23372](https://github.com/sympy/sympy/pull/23372) by [@moorepants](https://github.com/moorepants))
