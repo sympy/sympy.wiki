@@ -401,6 +401,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * other
+  * Add documentation about the joints framework in the physics/mechanics module. ([#23730](https://github.com/sympy/sympy/pull/23730) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Added a four bar linkage example which uses the joints framework ([#23705](https://github.com/sympy/sympy/pull/23705) by [@TJStienstra](https://github.com/TJStienstra))
 
   - Add a guide to writing custom functions. ([#23488](https://github.com/sympy/sympy/pull/23488) by [@asmeurer](https://github.com/asmeurer))
