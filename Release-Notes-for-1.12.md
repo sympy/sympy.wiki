@@ -26,6 +26,9 @@ There are many changes in 1.12 (see below).
 ## Changes
 
 
+* printing
+  * `preview` now supports a `viewer=system_default_viewer` argument, which is now the default on windows and used as a final fallback on all platforms. ([#19867](https://github.com/sympy/sympy/pull/19867) by [@eric-wieser](https://github.com/eric-wieser))
+
 * series
   * Implemented taylor_term method for asec, acsc, asech, acsch functions. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
