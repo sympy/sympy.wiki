@@ -26,4 +26,17 @@ There are many changes in 1.12 (see below).
 ## Changes
 
 
+* series
+  * Implemented taylor_term method for asec, acsc, asech, acsch functions. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
+
+  * Implemented series for atan, acot at branch cuts. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
+
+  * Refactored leading term methods for all inverse hyperbolic functions. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixes bi-directional limits for acot, asec, acsc, acoth, asech, acsch. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixes Float handling for pow._eval_nseries. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
+
 ## Authors
