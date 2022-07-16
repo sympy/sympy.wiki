@@ -37,4 +37,7 @@ There are many changes in 1.12 (see below).
 
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
+* other
+  - Clean up the top-level organization in the documentation. ([#23669](https://github.com/sympy/sympy/pull/23669) by [@asmeurer](https://github.com/asmeurer))
+
 ## Authors
