@@ -261,6 +261,8 @@ There are many changes in 1.11 (see below).
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * `preview` now supports a `viewer=system_default_viewer` argument, which is now the default on windows and used as a final fallback on all platforms. ([#23800](https://github.com/sympy/sympy/pull/23800) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `cot`, `sec`, `csc` and related inverse and hyperbolic functions are automatically rewritten if they cannot be printed. Enables `lambdify` for these expressions. ([#22993](https://github.com/sympy/sympy/pull/22993) by [@oscargus](https://github.com/oscargus))
 
   * Add extra spaces around binary operators to the result of `julia_code()` by default. ([#23729](https://github.com/sympy/sympy/pull/23729) by [@cocolato](https://github.com/cocolato))
