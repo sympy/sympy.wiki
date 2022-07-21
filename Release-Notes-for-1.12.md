@@ -37,7 +37,20 @@ There are many changes in 1.12 (see below).
 
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
+* solvers
+  * solve can return full tuple(s) containing values for all symbols by using ``tuple=True``; set and dict output is ecomonical and does not report symbols that can have arbitrary values ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
+
+  * solve returns dict when solving single equation for one of several provided symbols (was formerly tuple) ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
+
+  * more efficient solving of an equation for several factors is implemented ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
+
+  * when passing a single polynomial expression in some variable `x` and desiring to find solutions for symbols that appear linearly as symbolic coefficients, use the flag `match=True`, e.g. `solve(Eq(a*x**2 + b*x,  3*x**2), a, b, match=True) -> {a: 3, b: 0}` otherwise a more general algebraic solution like `[{a: -b/x + 3}]` will be returned. ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
+
+  * `solve_undetermined_coeffs` now enforces that the coefficient system is linear in parameters; systems that are nonlinear in parameters will have to be created explicitly and passed to `solve` for a solution. ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
+
 * other
+  * added a "solve_output" explanation file to the documentation ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
+
   * A new, user-friendly page on solving an equation algebraically was added to the Guides section. ([#23638](https://github.com/sympy/sympy/pull/23638) by [@bertiewooster](https://github.com/bertiewooster))
 
 ## Authors
