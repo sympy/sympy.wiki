@@ -38,6 +38,8 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * Fixed recursion limit exceeded in `pow_rep_recursive` (issue #23807 ) ([#23808](https://github.com/sympy/sympy/pull/23808) by [@grhkm21](https://github.com/grhkm21))
+
   * solve can return full tuple(s) containing values for all symbols by using ``tuple=True``; set and dict output is ecomonical and does not report symbols that can have arbitrary values ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
 
   * solve returns dict when solving single equation for one of several provided symbols (was formerly tuple) ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
