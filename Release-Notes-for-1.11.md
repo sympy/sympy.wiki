@@ -26,7 +26,7 @@ The following may be of special interest:
 
 * Better support for integrating several different types of expressions.
 
-* The series expansion have seen several improvements.
+* The series expansion has seen several improvements.
 
 * The assumption system is now fully deterministic, so it should work in multi-threaded environments.
 
