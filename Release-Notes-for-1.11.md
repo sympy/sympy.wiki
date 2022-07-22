@@ -22,8 +22,35 @@ or if you use Anaconda
 
 There are many changes in 1.11 (see below).
 
+The following may be of special interest:
+
+* Better support for integrating several different types of expressions.
+
+* The series expansion have seen several improvements.
+
+* The assumption system is now fully deterministic, so it should work in multi-threaded environments.
+
+* A new and improved Mathematica parser.
+
 ## Backwards compatibility breaks and deprecations
 
+A number of earlier deprecated methods, functions, arguments, and attributes are removed:
+* `as_finite_diff` in the `calculus` module
+* The `prec` keyword argument to `Float`
+* The class-specific `simplify` method for `DiracDelta` (calling `simplify` on `DiracDelta` works, but uses the general `simplify` method, which in turn calls the correct simplification)
+* The `equal` method of `Line`
+* The `has_Field` and `has_Ring` methods of `Domain`
+* Several earlier deprecated aspects of `DimensionSystem` and `UnitSystem`
+* Several earlier deprecations in the `vector` module
+* The stub submodules `sympy.printing.ccode`, `sympy.printing.cxxcode` and `sympy.printing.fcode`
+
+The LaTeX expression `\log` is now parsed as having base E. On the other hand, parsing `\lg` is now supported and parses as base 10.
+
+The ability to skip checking the arguments, the `check` argument, to `MatAdd`, `MatMul`, and `HadamardProduct` is deprecated. Passing `check=False` can lead to creating incorrect expressions that do not make sense and cause issues for other code.
+
+The `is_prime`, `is_perfect_square`, and `divides` methods of `carmichael` are deprecated as they are just simple wrappers around other functions and not really related to Carmichael numbers.
+
+The deprecated `numpy.matrix` is replaced by `numpy.ndarray` in the `physics.quantum` module.
 
 ## Changes
 
