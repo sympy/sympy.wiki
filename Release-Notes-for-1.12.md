@@ -38,6 +38,14 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * solutions for lists of nonlinear equations should no longer have duplicate solutions ([#23826](https://github.com/sympy/sympy/pull/23826) by [@smichr](https://github.com/smichr))
+
+  * multiple solutions for nonlinear equations for which symbols have been specified should more consistently return as tuples ([#23826](https://github.com/sympy/sympy/pull/23826) by [@smichr](https://github.com/smichr))
+
+  * dictionary solutions are sorted consistently by *key* not by item ([#23826](https://github.com/sympy/sympy/pull/23826) by [@smichr](https://github.com/smichr))
+
+  * when using set=True, all symbols specified will be returned in the order given (or canonical order if unordered); if no symbols are given then only those symbols isolated will be included in the list of variables ([#23826](https://github.com/sympy/sympy/pull/23826) by [@smichr](https://github.com/smichr))
+
   * Fixed recursion limit exceeded in `pow_rep_recursive` (issue #23807 ) ([#23808](https://github.com/sympy/sympy/pull/23808) by [@grhkm21](https://github.com/grhkm21))
 
   * solve can return full tuple(s) containing values for all symbols by using ``tuple=True``; set and dict output is ecomonical and does not report symbols that can have arbitrary values ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
