@@ -26,6 +26,9 @@ There are many changes in 1.12 (see below).
 ## Changes
 
 
+* parsing
+  * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
+
 * series
   * Fixed log._eval_nseries method to perform correctly while dealing with points on branch cuts. ([#23798](https://github.com/sympy/sympy/pull/23798) by [@anutosh491](https://github.com/anutosh491))
 
