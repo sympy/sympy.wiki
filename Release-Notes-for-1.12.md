@@ -27,6 +27,14 @@ There are many changes in 1.12 (see below).
 
 
 * series
+  * Fixed log._eval_nseries method to perform correctly while dealing with points on branch cuts. ([#23798](https://github.com/sympy/sympy/pull/23798) by [@anutosh491](https://github.com/anutosh491))
+
+  * Implemented _eval_nseries method for all inverse hyperbolic functions along with atan, acot function. ([#23798](https://github.com/sympy/sympy/pull/23798) by [@anutosh491](https://github.com/anutosh491))
+
+  * Refactored series method in expr.py to use the cdir parameter effectively. ([#23798](https://github.com/sympy/sympy/pull/23798) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixed leading term method for floor and ceiling function to handle arguments of type AccumBounds. ([#23798](https://github.com/sympy/sympy/pull/23798) by [@anutosh491](https://github.com/anutosh491))
+
   * Implemented taylor_term method for asec, acsc, asech, acsch functions. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
   * Refactored leading term methods for all inverse hyperbolic functions. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
