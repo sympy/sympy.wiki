@@ -52,6 +52,8 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * `solve` will always return a tuple `(sym, sol)` when `set=True`, even if `sol` is empty ([#23840](https://github.com/sympy/sympy/pull/23840) by [@smichr](https://github.com/smichr))
+
   * solutions for lists of nonlinear equations should no longer have duplicate solutions ([#23826](https://github.com/sympy/sympy/pull/23826) by [@smichr](https://github.com/smichr))
 
   * multiple solutions for nonlinear equations for which symbols have been specified should more consistently return as tuples ([#23826](https://github.com/sympy/sympy/pull/23826) by [@smichr](https://github.com/smichr))
