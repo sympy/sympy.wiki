@@ -52,6 +52,8 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * automatic detection of undetermined coefficient solutions will only succeed when there is a single solution ([#23827](https://github.com/sympy/sympy/pull/23827) by [@smichr](https://github.com/smichr))
+
   * `rsolve_poly` will return results with contiguously numbered constants ([#23837](https://github.com/sympy/sympy/pull/23837) by [@smichr](https://github.com/smichr))
 
   * `solve` will always return a tuple `(sym, sol)` when `set=True`, even if `sol` is empty ([#23840](https://github.com/sympy/sympy/pull/23840) by [@smichr](https://github.com/smichr))
