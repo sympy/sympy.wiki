@@ -29,6 +29,9 @@ There are many changes in 1.12 (see below).
 * parsing
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
+* physics.hep
+  * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
+
 * printing
   * Better performance when passing `user_functions` to the printers. ([#23841](https://github.com/sympy/sympy/pull/23841) by [@bjodah](https://github.com/bjodah))
 
