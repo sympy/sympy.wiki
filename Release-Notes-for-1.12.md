@@ -79,6 +79,8 @@ There are many changes in 1.12 (see below).
   * `solve_undetermined_coeffs` now enforces that the coefficient system is linear in parameters; systems that are nonlinear in parameters will have to be created explicitly and passed to `solve` for a solution. ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
 
 * other
+  - Add a glossary of common SymPy terminology to the documentation. ([#23293](https://github.com/sympy/sympy/pull/23293) by [@asmeurer](https://github.com/asmeurer))
+
   * added a "solve_output" explanation file to the documentation ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
 
   * A new, user-friendly page on solving an equation algebraically was added to the Guides section. ([#23638](https://github.com/sympy/sympy/pull/23638) by [@bertiewooster](https://github.com/bertiewooster))
