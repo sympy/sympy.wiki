@@ -30,6 +30,8 @@ There are many changes in 1.12 (see below).
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
 * physics.hep
+  * Fixed a bug in gamma_matrices.kahane_simplify() when there is more than one uncontracted gamma matrix before the first contracted gamma matrix. ([#23824](https://github.com/sympy/sympy/pull/23824) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
+
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * printing
