@@ -13,16 +13,14 @@ Organization Description: SymPy is a Python library for symbolic mathematics. It
 ## Problem Statement
 <!-- What problem were you trying to solve with new or improved documentation? -->
 
-SymPy's has extensive online documentation at https://docs.sympy.org/, but it
-is not organized in a coherent way. The project aims to improve this
-organization using the [Diátaxis Framework](https://diataxis.fr/).
+Solving mathematical problems is a top interest of the SymPy community, and the existing documentation for them lacks basic information on that topic.
 
 ## Proposal Abstract
 <!-- A brief summary of your original organization proposal. Link to the proposal page on your project site, if possible. -->
 
-Solving mathematical problems is a top interest of the SymPy community, and the existing documentation for them lacks basic information on that topic. According to the Google Search Console, for Google search terms that lead searchers to our documentation site, the second most popular term is “sympy solve”, exceeded by only “sympy”.
+According to the Google Search Console, for Google search terms that lead searchers to our documentation site, the second most popular term is “sympy solve”, exceeded by only “sympy”.
 
-Currently, the vast majority of Google searches for “sympy solve” lead visitors to the API reference page for solvers. This page is very technical and long, and provides little high-level guidance on how to solve various types of math problems. Further, the SymPy documentation has few examples of how to programmatically extract information from results.
+Currently, the vast majority of Google searches for “sympy solve” lead visitors to the [API reference page for solvers](https://docs.sympy.org/latest/tutorial/solvers.html). This page is very technical and long, and provides little high-level guidance on how to solve various types of math problems. Further, the SymPy documentation has few examples of how to programmatically extract information from results.
 
 It is important for SymPy to address this deficiency because many visitors are likely unable to quickly learn how to use SymPy to solve their math problems.
 
@@ -64,8 +62,9 @@ the project.
 
 April 2022 - May 2022: Planned, developed, and incorporated feedback on the solving landing (main) page.
 
-July 2021: Initial categorization was implemented. The "getting started"
-category was completed.
+June 2022: Completed solving landing (main) page. Drafted and got feedback on first sub-page, solve an equation algebraically.
+
+July 2022: Completed solve an equation algebraically page. Drafted and got feedback on solve a system of equations algebraically, solve numerically, solving guidance, and solve a system of equations algebraically pages.
 
 August 2021: The "contributor guide" section was completed.
 
@@ -80,15 +79,10 @@ was not able to be completed for the duration of the project..
 ### Results
 <!-- What was created, updated, or otherwise changed? Include links to published documentation if available. Were there any deliverables in the proposal that did not get created? List those as well. -->
 
-The final documentation organization can be currently found on the development
-documentation website. https://docs.sympy.org/dev/index.html.
+The up-to-date solving guides can be found on the [development
+documentation website](https://docs.sympy.org/dev/guides/solving/index.html). 
 
-Two things were not completed in the project. The first was choosing a new
-theme for the documentation. This was not done because it was considered lower
-priority than the other tasks. The second was creating a new documentation
-page for internal documentation. Work on this has been started
-(https://github.com/sympy/sympy/pull/22444), however the full work for this
-ended up being more technically challenging than initially anticipated.
+_Things not completed_
 
 
 ### Metrics
@@ -97,19 +91,14 @@ you able to collect those metrics? Did the metrics correlate well or poorly
 with the outcomes you wanted for the project? Did your metrics change since
 your proposal? -->
 
-The new documentation organization is not live yet. It is visible on the
-development documentation site, but will not be on the main documentation site
-until we do a release of SymPy. Our original plan was to run before and after
-surveys, but we did not end up doing this. However, we are currently running a
-more [general survey on
-documentation](https://groups.google.com/g/sympy/c/sZM20TZt9z8) as part of a
-separate project from Season of Docs. Since the new organization is not yet
-live, the responses to this survey will all be based on the previous
-organization. We can then perform followup once the new organization is live
-to see if it has improved things.
+In terms of helping SymPy users get to an easy-to-navigate page for solving, using Google Search Console we will measure the percent of searches for “sympy solve” which
 
-Additionally, we will collect general feedback from the SymPy user community
-on the new organization once it goes live.
+- return the new solving page as the first result
+- lead to the searcher clicking on the new solving page instead of another page on SymPy.
+
+We also got constructive feedback on the new solving page from the SymPy community via the pull request process. 
+
+In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created *number* of sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
 
 ### Analysis
 <!-- What went well? What was unexpected? What hurdles or setbacks did you face? Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.) -->
