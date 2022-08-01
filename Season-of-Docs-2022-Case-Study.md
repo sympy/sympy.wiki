@@ -1,4 +1,4 @@
-# Season of Docs 2022 Case Study -- in progress
+# Season of Docs 2022 Case Study -- _in progress_
 <!-- Title -->
 Organization: [SymPy](Google-Season-of-Docs)
 Project: [Improving SymPy's Solvers Documentation](https://github.com/sympy/sympy/wiki/Season-of-Docs-2022-Organization-Application)
@@ -62,8 +62,7 @@ the project.
 ### Timeline
 <!-- Give a short overview of the timeline of your project (indicate estimated end date or intermediate milestones if project is ongoing). -->
 
-April 2021 - June 2021: Work was done to plan the new documentation layout
-based on Diátaxis.
+April 2022 - May 2022: Planned, developed, and incorporated feedback on the solving landing (main) page.
 
 July 2021: Initial categorization was implemented. The "getting started"
 category was completed.
