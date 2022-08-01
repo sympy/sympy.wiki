@@ -1,4 +1,4 @@
-# Season of Docs 2022 Case Study
+# Season of Docs 2022 Case Study -- in progress
 <!-- Title -->
 Organization: [SymPy](Google-Season-of-Docs)
 Project: [Improving SymPy's Solvers Documentation](https://github.com/sympy/sympy/wiki/Season-of-Docs-2022-Organization-Application)
@@ -32,40 +32,31 @@ Here is the [full proposal](Season-of-Docs-2022-Organization-Application).
 ### Creating the proposal
 <!-- How did you come up with your Season of Docs proposal? What process did your organization use to decide on an idea? How did you solicit and incorporate feedback? -->
 
-SymPy first participated in Season of Docs in 2019, which was the first
-iteration of the program. When we applied, we outlined several idea for
-improvements to our documentation, which can be found
-[here](https://github.com/sympy/sympy/wiki/GSoD-2019-Ideas). Our 2019
-technical writer tackled one of the most important of these, creating a style
-guide for our documentation, and a 2020 Season of Docs project continued this
-work. For the 2021 program, we picked the one of the remaining ideas on the
-list that we felt was highest priority and would have the most impact:
-improving the organization of our online documentation pages.
+Solvers were tied for the top result of "what areas of SymPy do you feel are not documented well enough?" in a [survey of the community](https://www.sympy.org/sympy-docs-survey/). According to the Google Search Console, for Google search terms that lead searchers to our documentation site, the second most popular term is “sympy solve”, exceeded by only “sympy”. [Analysis of Google Search Console results](http://www.sympy.org/sympy-search-analytics/search-terms.html) revealed that the search terms involving solving could be grouped into categories such as _equation_ and _numerical_, and those categorized ranked by number of number of Google search impressions, providing a way to prioritize solving guides.  The project maintainers, and the invited technical writer, agreed this was an area of interest.
 
 ### Budget
 <!-- Include a short section on your budget. How did you estimate the work? Were there any unexpected expenses? Did you end up spending less than the grant award? Did you have other funds outside of Season of Docs that you were able to use? -->
 
 Our budget was straightforward:
 
-| Budget item | Amount | Running Total | Notes/justifications |
-|-------------|--------|---------------|----------------------|
-| Technical writer develop and implement new documentation organization for SymPy documentation. | 10000.00 | 10000.00 | |
+|                            Budget item                            |  Amount  | Running Total | Notes/justifications |
+|:-----------------------------------------------------------------:|:--------:|:-------------:|:--------------------:|
+| Technical writer develops user-facing solving page and sub-pages. | 15000.00 | 15000.00      |                      |
 
-TOTAL: 10000.00
+TOTAL: 15000.00
 
-We decided that using the budget to hire a that a single writer would be most
+*We decided that using the budget to hire a that a single writer would be most
 effective. We did not have any unexpected expenses, did not spend less than
 the grant award, and did not require the use of other funds outside of Season
-of Docs.
+of Docs.*
 
 ### Participants
 <!-- Who worked on this project (use usernames if requested by participants)? How did you find and hire your technical writer? How did you find other volunteers or paid participants? What roles did they have? Did anyone drop out? What did you learn about recruiting, communication, and project management? -->
 
-The technical writer was Joannah Nanjekye
-([@nanjekyejoannah](https://github.com/nanjekyejoannah)). Project mentoring
-was done by Aaron Meurer ([@asmeurer](https://github.com/asmeurer)) and Oscar
-Benjamin ([@oscarbenjamin](https://github.com/oscarbenjamin)), who are both
-core contributors to SymPy. We met every other week on a video call to discuss
+The technical writer was Jeremy Monat
+([@bertiewooster](https://github.com/bertiewooster)). Project mentoring
+was done by Aaron Meurer ([@asmeurer](https://github.com/asmeurer)), who is a
+core contributor to SymPy and a project maintainer. We met every two weeks on a video call to discuss
 the project.
 
 ### Timeline
