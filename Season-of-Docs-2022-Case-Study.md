@@ -32,22 +32,6 @@ Here is the [full proposal](Season-of-Docs-2022-Organization-Application).
 
 Solvers were tied for the top result of "what areas of SymPy do you feel are not documented well enough?" in a [survey of the community](https://www.sympy.org/sympy-docs-survey/). According to the Google Search Console, for Google search terms that lead searchers to our documentation site, the second most popular term is “sympy solve”, exceeded by only “sympy”. [Analysis of Google Search Console results](http://www.sympy.org/sympy-search-analytics/search-terms.html) revealed that the search terms involving solving could be grouped into categories such as _equation_ and _numerical_, and those categorized ranked by number of number of Google search impressions, providing a way to prioritize solving guides.  The project maintainers, and the invited technical writer, agreed this was an area of interest.
 
-### Budget
-<!-- Include a short section on your budget. How did you estimate the work? Were there any unexpected expenses? Did you end up spending less than the grant award? Did you have other funds outside of Season of Docs that you were able to use? -->
-
-Our budget was straightforward:
-
-|                            Budget item                            |  Amount  | Running Total | Notes/justifications |
-|:-----------------------------------------------------------------:|:--------:|:-------------:|:--------------------:|
-| Technical writer develops user-facing solving page and sub-pages. | 15000.00 | 15000.00      |                      |
-
-TOTAL: 15000.00
-
-We decided that using the budget to hire a that a single writer would be most
-effective. *We did not have any unexpected expenses, did not spend less than
-the grant award, and did not require the use of other funds outside of Season
-of Docs.*
-
 ### Participants
 <!-- Who worked on this project (use usernames if requested by participants)? How did you find and hire your technical writer? How did you find other volunteers or paid participants? What roles did they have? Did anyone drop out? What did you learn about recruiting, communication, and project management? -->
 
@@ -55,7 +39,7 @@ The technical writer was Jeremy Monat
 ([@bertiewooster](https://github.com/bertiewooster)). Project mentoring
 was done by Aaron Meurer ([@asmeurer](https://github.com/asmeurer)), who is a
 core contributor to SymPy and a project maintainer. We met every two weeks on a video call to discuss
-the project.
+the project. Aaron approached Jeremy based on Jeremy's previous documentation work with SymPy (contributing to the documentation four times to SymPy, and leading the selection of a new Sphinx documentation theme).
 
 ### Timeline
 <!-- Give a short overview of the timeline of your project (indicate estimated end date or intermediate milestones if project is ongoing). -->
@@ -85,7 +69,7 @@ documentation website](https://docs.sympy.org/dev/guides/solving/index.html).
 _Things not completed_
 
 
-### Metrics
+## Metrics
 <!-- What metrics did you choose to measure the success of the project? Were
 you able to collect those metrics? Did the metrics correlate well or poorly
 with the outcomes you wanted for the project? Did your metrics change since
@@ -120,18 +104,12 @@ SymPy documentation page.
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
 
-The project resulted in a reorganization of SymPy's online documentation
-according to the Diátaxis Framework. Previously the documentation was not
-organized in a coherent way at all. Now, every documentation page is placed in
-one of four categories according to the framework. This also gives a location
-for all new documentation that will be written.
+The project resulted in a new section of SymPy's online documentation
+for solving math problems. Previously the solving documentation did not provide high-level guidance on how to solve common math problems, was highly technical, and was not in a central location (it was on the API pages for the specific functions). The new solving documentation includes:
+- the main page which provides examples in standard mathematical (rather than programming) format so visitors know which page to visit to solve their problem
+- the solving guidance which provides tips on how to use SymPy relevant to many types of solving
+- the sub-pages which provide alternatives to consider, guidance, ways to programmatically use the results, tradeoffs to consider, and the types of problems that cannot be solved in SymPy
 
-For other projects, I would recommend being aware that any part of the
-documentation that is automatically generated, such as automatic API
-documentation, may have technical difficulities associated with it, which may
-provide a challenge to your technical writer(s).
+*For other projects, I would recommend being aware that...*
 
-## Appendix
-<!-- If you have other materials you'd like to link to (for example, if you created a contract for working with your technical writer that you'd like to share, or templates for your documentation project, or other open documentation resources, you can list and link them here). The Appendix is also a good place to list links to any documentation tools or resources you used, or a place to add thanks or acknowledgments that might not fit into the sections above. -->
-
-Our documentation organization was based on the Diátaxis Framework: https://diataxis.fr/
+Regarding project management, I would recommend the technical writer contact SymPy's sponsoring organization, NumFOCUS, as soon as the project is approved to get in place the contractor agreement to allow for timely transfer of funds from NumFOCUS (after they are received from Google) to the technical writer.
