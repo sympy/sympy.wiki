@@ -84,23 +84,6 @@ We also got constructive feedback on the new solving page from the SymPy communi
 
 In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created *number* of sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
 
-### Analysis
-<!-- What went well? What was unexpected? What hurdles or setbacks did you face? Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.) -->
-
-The project was planned out ahead of time and stayed mostly on schedule. Two
-items were not completed: the new theme was considered lower priority, and the
-internal documentation ended up having technical difficulties. The
-organization itself was done successfully. The documentation is now organized
-in a more coherent way, and it will be easier to add new resources such as
-user guides and tutorials to the documentation by being able to place them in
-logical locations in the organization. Previously, there was no clear place
-for certain types of documentation, which somewhat hampered their ability to
-be written.
-
-As noted previously, it is still too early to tell how successful the project
-will be in practice because the new organization is not yet live on the main
-SymPy documentation page.
-
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
 
@@ -110,6 +93,6 @@ for solving math problems. Previously the solving documentation did not provide 
 - the solving guidance which provides tips on how to use SymPy relevant to many types of solving
 - the sub-pages which provide alternatives to consider, guidance, ways to programmatically use the results, tradeoffs to consider, and the types of problems that cannot be solved in SymPy
 
-*For other projects, I would recommend being aware that...*
+For other projects, I would recommend keeping in mind that there may be significant feedback from the community on pull requests. As a result, when estimating the pace of work, the amount of time required per pull request is quite a bit more than simply drafting the page. Also, it is wise for the technical writer to have several pages up for review (as draft pull requests) simultaneously so they can make progress on several of them, rather than waiting to complete one page before starting another page.
 
 Regarding project management, I would recommend the technical writer contact SymPy's sponsoring organization, NumFOCUS, as soon as the project is approved to get in place the contractor agreement to allow for timely transfer of funds from NumFOCUS (after they are received from Google) to the technical writer.
