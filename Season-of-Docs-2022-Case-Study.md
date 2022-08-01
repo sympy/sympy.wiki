@@ -43,8 +43,8 @@ Our budget was straightforward:
 
 TOTAL: 15000.00
 
-*We decided that using the budget to hire a that a single writer would be most
-effective. We did not have any unexpected expenses, did not spend less than
+We decided that using the budget to hire a that a single writer would be most
+effective. *We did not have any unexpected expenses, did not spend less than
 the grant award, and did not require the use of other funds outside of Season
 of Docs.*
 
