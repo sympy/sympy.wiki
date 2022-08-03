@@ -60,6 +60,10 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * `solve` raises an error if duplicate symbols are provided ([#23854](https://github.com/sympy/sympy/pull/23854) by [@smichr](https://github.com/smichr))
+
+  * corrected a case where set=True would send back an empty list of symbols; code which uses `set=True` and only tests whether the result is empty will now fail: `s, sol = solve(..., set=True)` will have empty `sol` if there is no solution. ([#23854](https://github.com/sympy/sympy/pull/23854) by [@smichr](https://github.com/smichr))
+
   * `linsolve` raises ValueError if duplicate symbols are detected (previously the wrong result was returned) ([#23872](https://github.com/sympy/sympy/pull/23872) by [@smichr](https://github.com/smichr))
 
   * automatic detection of undetermined coefficient solutions will only succeed when there is a single solution ([#23827](https://github.com/sympy/sympy/pull/23827) by [@smichr](https://github.com/smichr))
