@@ -430,6 +430,8 @@ The deprecated `numpy.matrix` is replaced by `numpy.ndarray` in the `physics.qua
   * BREAKING: removed deprecated `coord_sys` keyword argument of `curl`, `divergence`, and `gradient`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * other
+  * A new, user-friendly page on solving an equation algebraically was added to the Guides section. ([#23862](https://github.com/sympy/sympy/pull/23862) by [@bertiewooster](https://github.com/bertiewooster))
+
   - Clean up the top-level organization in the documentation. ([#23799](https://github.com/sympy/sympy/pull/23799) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Add documentation about the joints framework in the physics/mechanics module. ([#23730](https://github.com/sympy/sympy/pull/23730) by [@TJStienstra](https://github.com/TJStienstra))
