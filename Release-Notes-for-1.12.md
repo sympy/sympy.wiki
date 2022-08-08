@@ -26,6 +26,9 @@ There are many changes in 1.12 (see below).
 ## Changes
 
 
+* core
+  * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
+
 * functions
   * New function `piecewise_exclusive` which can be used to obtain a `Piecewise` with non-overlapping conditions. ([#23770](https://github.com/sympy/sympy/pull/23770) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
 
@@ -63,6 +66,12 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * `linsolve` no longer fully expands expressions so any nonlinear terms that would cancel after expansion now raise ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
+
+  * `linear_coeffs` is more efficient and can return results as a dictionary (which is more economical for sparse equations) ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
+
+  * `linear_eq_to_matrix` can now handle system expressed in terms of functions ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
+
   * `solve` raises an error if duplicate symbols are provided ([#23854](https://github.com/sympy/sympy/pull/23854) by [@smichr](https://github.com/smichr))
 
   * corrected a case where set=True would send back an empty list of symbols; code which uses `set=True` and only tests whether the result is empty will now fail: `s, sol = solve(..., set=True)` will have empty `sol` if there is no solution. ([#23854](https://github.com/sympy/sympy/pull/23854) by [@smichr](https://github.com/smichr))
