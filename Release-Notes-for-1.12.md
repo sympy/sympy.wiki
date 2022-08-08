@@ -66,6 +66,8 @@ There are many changes in 1.12 (see below).
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * solvers
+  * `solve` now raises an error if duplicate symbols are given in the unknowns to be solved for such as `solve(equations, [x, y, x])`. ([#23891](https://github.com/sympy/sympy/pull/23891) by [@smichr](https://github.com/smichr))
+
   * `linsolve` no longer fully expands expressions so any nonlinear terms that would cancel after expansion now raise ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
   * `linear_coeffs` is more efficient and can return results as a dictionary (which is more economical for sparse equations) ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
