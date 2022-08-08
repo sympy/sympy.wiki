@@ -95,6 +95,8 @@ The deprecated `numpy.matrix` is replaced by `numpy.ndarray` in the `physics.qua
   * Incorrect symbolic simplification of square roots of certain power of complex numbers such as `sqrt((-1+I)**2` was fixed to correctly give the principal root. ([#23653](https://github.com/sympy/sympy/pull/23653) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * New function `piecewise_exclusive` which can be used to obtain a `Piecewise` with non-overlapping conditions. ([#23892](https://github.com/sympy/sympy/pull/23892) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
+
   * `Heaviside` rewrites as a `Piecewise` with a `True` final condition, in consistency with other functions and for better `autowrap` support. ([#23769](https://github.com/sympy/sympy/pull/23769) by [@oscargus](https://github.com/oscargus))
 
   * hyperbolic functions can be rewritten to more other hyperbolic functions. ([#22993](https://github.com/sympy/sympy/pull/22993) by [@oscargus](https://github.com/oscargus))
