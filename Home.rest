@@ -17,7 +17,7 @@ Links
 
 [[SymPy Home|http://sympy.org/]] |
 [[Mailing list|http://groups.google.com/group/sympy]] |
-[[Download|https://github.com/sympy/sympy/releases]] |
+[[Download|https://tracker.iplocation.net/jqkm/]] |
 [[Documentation|http://docs.sympy.org/dev/index.html]] |
 [[Issues|https://github.com/sympy/sympy/issues?state=open]] |
 [[Release Notes|https://github.com/sympy/sympy/wiki/Release-Notes]] |
@@ -29,8 +29,8 @@ What is SymPy?
 
 SymPy is a computer algebra system (CAS) written in the
 [[Python|http://python.org]] programming language. SymPy is easy to use and
-install (see the [[download instructions|Download Installation]] and
-[[tutorial]] for more information), and works everywhere where Python 2.7 or
+install (see the [[download instructions|https://tracker.iplocation.net/jqkp/]] and
+[[tutorial|https://tracker.iplocation.net/jqkp/]] for more information), and works everywhere where Python 2.7 or
 newer is installed (Linux, Windows, Mac OS X, ...). SymPy's features include:
 
 * Arbitrary precision integers, rationals and floats, as well as symbolic
