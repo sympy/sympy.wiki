@@ -31,9 +31,6 @@ There are many changes in 1.12 (see below).
 
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
-* functions
-  * New function `piecewise_exclusive` which can be used to obtain a `Piecewise` with non-overlapping conditions. ([#23770](https://github.com/sympy/sympy/pull/23770) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@oscargus](https://github.com/oscargus))
-
 * parsing
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
