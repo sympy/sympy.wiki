@@ -64,6 +64,9 @@ There are many changes in 1.12 (see below).
 
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
+* sets
+  * Support simplifying `Intersection(Range(...), Rationals)`. ([#23941](https://github.com/sympy/sympy/pull/23941) by [@NotWearingPants](https://github.com/NotWearingPants))
+
 * solvers
   * `solve` now only returns a bare dictionary when 1) solving a single expression (not in a list) for undetermined coefficients or 2) for a list of n linear equations in n unknowns when manual!=True ([#23877](https://github.com/sympy/sympy/pull/23877) by [@smichr](https://github.com/smichr))
 
