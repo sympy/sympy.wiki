@@ -37,6 +37,8 @@ There are many changes in 1.12 (see below).
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
 * physics.continuum_mechanics
+  * Added the `solve_for_torsion` method and the `angular_deflection` property in the `Beam3D` class. ([#23868](https://github.com/sympy/sympy/pull/23868) by [@AdvaitPote](https://github.com/AdvaitPote))
+
   * Added the `solve` method for solving a given `truss` for its reaction loads and internal forces. ([#23755](https://github.com/sympy/sympy/pull/23755) by [@AdvaitPote](https://github.com/AdvaitPote))
 
 * physics.hep
