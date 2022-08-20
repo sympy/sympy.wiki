@@ -117,6 +117,8 @@ There are many changes in 1.12 (see below).
   * `solve_undetermined_coeffs` now enforces that the coefficient system is linear in parameters; systems that are nonlinear in parameters will have to be created explicitly and passed to `solve` for a solution. ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
 
 * other
+  * A new page on guidance applicable to many types of solving was added to the Guides section. ([#23777](https://github.com/sympy/sympy/pull/23777) by [@bertiewooster](https://github.com/bertiewooster))
+
   * an explanation about solve output was been added ([#23902](https://github.com/sympy/sympy/pull/23902) by [@smichr](https://github.com/smichr))
 
   * Replace PNG joint images for SVG ([#23890](https://github.com/sympy/sympy/pull/23890) by [@TJStienstra](https://github.com/TJStienstra))
