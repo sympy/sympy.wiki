@@ -290,6 +290,8 @@ The deprecated `numpy.matrix` is replaced by `numpy.ndarray` in the `physics.qua
   * BREAKING: removed deprecated `has_Field` and `has_Ring` methods of `Domain`. ([#22952](https://github.com/sympy/sympy/pull/22952) by [@oscargus](https://github.com/oscargus))
 
 * printing
+  * The Aesara printer no longer uses the deprecated Aesara functions `abs_`, `and_`, `or_` and `xor`. ([#23958](https://github.com/sympy/sympy/pull/23958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `preview` now supports a `viewer=system_default_viewer` argument, which is now the default on windows and used as a final fallback on all platforms. ([#23800](https://github.com/sympy/sympy/pull/23800) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `cot`, `sec`, `csc` and related inverse and hyperbolic functions are automatically rewritten if they cannot be printed. Enables `lambdify` for these expressions. ([#22993](https://github.com/sympy/sympy/pull/22993) by [@oscargus](https://github.com/oscargus))
