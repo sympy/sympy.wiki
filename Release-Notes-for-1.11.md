@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.11. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.11 has not been released yet.
+SymPy 1.11 was released on 23rd August 2022.
 
 This version of SymPy has been tested on Python 3.8, 3.9, 3.10, 3.11, and
 PyPy. See our [Python version support
