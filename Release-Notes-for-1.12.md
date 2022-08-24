@@ -27,6 +27,8 @@ There are many changes in 1.12 (see below).
 
 
 * core
+  * Lazy loading of testing code is used to reduce the time taken for `import sympy`. ([#23832](https://github.com/sympy/sympy/pull/23832) by [@eendebakpt](https://github.com/eendebakpt))
+
   * `Pow.as_base_exp` processing done for 1/Integer is now generalized for all positive Rationals: `(2/3)**x->(3/2,-x)` ([#23921](https://github.com/sympy/sympy/pull/23921) by [@smichr](https://github.com/smichr))
 
   * Calling subs with unsympifiable objects will now raise a `SympifyError` exception. The previous behaviour was to ignore any unsympifiable objects provided as arguments to subs. ([#23887](https://github.com/sympy/sympy/pull/23887) by [@oscarbenjamin](https://github.com/oscarbenjamin))
