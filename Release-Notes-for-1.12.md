@@ -74,6 +74,10 @@ There are many changes in 1.12 (see below).
   * Support simplifying `Intersection(Range(...), Rationals)`. ([#23941](https://github.com/sympy/sympy/pull/23941) by [@NotWearingPants](https://github.com/NotWearingPants))
 
 * solvers
+  * `solve_undetermined_coeffs` can identify coefficients in front of multivariate expressions ([#23925](https://github.com/sympy/sympy/pull/23925) by [@smichr](https://github.com/smichr))
+
+  * specifying the independent variable is no longer mandatory when calling `solve_undetermined_coeffs` ([#23925](https://github.com/sympy/sympy/pull/23925) by [@smichr](https://github.com/smichr))
+
   * `solve` now only returns a bare dictionary when 1) solving a single expression (not in a list) for undetermined coefficients or 2) for a list of n linear equations in n unknowns when manual!=True ([#23877](https://github.com/sympy/sympy/pull/23877) by [@smichr](https://github.com/smichr))
 
   * when using `solve` to solve for undetermined coefficients, the solution is no longer simplified (because it is detected as having been solved as a polynomial system; and such systems are not simplified) ([#23877](https://github.com/sympy/sympy/pull/23877) by [@smichr](https://github.com/smichr))
