@@ -35,6 +35,11 @@ There are many changes in 1.12 (see below).
 
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
+* functions
+  * BREAKING: `zeta(s, a)` now implements the analytically continued Hurwitz zeta function (Mathematica's `HurwitzZeta[]`), not Mathematica's `Zeta[]`. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
+  * `zeta()` now simplifies for more sets of parameters. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
 * parsing
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
