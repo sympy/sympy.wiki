@@ -36,6 +36,8 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `piecewise_fold` is applied recursively to always fold fully. ([#23987](https://github.com/sympy/sympy/pull/23987) by [@oscargus](https://github.com/oscargus))
+
   * BREAKING: `zeta(s, a)` now implements the analytically continued Hurwitz zeta function (Mathematica's `HurwitzZeta[]`), not Mathematica's `Zeta[]`. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
   * `zeta()` now simplifies for more sets of parameters. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
