@@ -39,6 +39,10 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * BREAKING: `bernoulli(1)` is now `1/2` instead of `-1/2` and `genocchi(1)` is now `-1` instead of `1`. ([#23984](https://github.com/sympy/sympy/pull/23984) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
+  * `bernoulli()` now accepts complex arguments, implementing [Luschny (2020)](https://arxiv.org/abs/2009.06743). ([#23984](https://github.com/sympy/sympy/pull/23984) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
   * `piecewise_fold` is applied recursively to always fold fully. ([#23987](https://github.com/sympy/sympy/pull/23987) by [@oscargus](https://github.com/oscargus))
 
   * BREAKING: `zeta(s, a)` now implements the analytically continued Hurwitz zeta function (Mathematica's `HurwitzZeta[]`), not Mathematica's `Zeta[]`. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
