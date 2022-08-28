@@ -26,6 +26,9 @@ There are many changes in 1.12 (see below).
 ## Changes
 
 
+* concrete
+  * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
+
 * core
   * Lazy loading of testing code is used to reduce the time taken for `import sympy`. ([#23832](https://github.com/sympy/sympy/pull/23832) by [@eendebakpt](https://github.com/eendebakpt))
 
