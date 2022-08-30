@@ -39,6 +39,8 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `genocchi()` now accepts two complex arguments, implementing the generalised Genocchi function described by Luschny. ([#23989](https://github.com/sympy/sympy/pull/23989) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
   * BREAKING: `bernoulli(1)` is now `1/2` instead of `-1/2` and `genocchi(1)` is now `-1` instead of `1`. ([#23984](https://github.com/sympy/sympy/pull/23984) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
   * `bernoulli()` now accepts complex arguments, implementing [Luschny (2020)](https://arxiv.org/abs/2009.06743). ([#23984](https://github.com/sympy/sympy/pull/23984) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
