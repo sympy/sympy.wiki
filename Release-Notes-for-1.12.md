@@ -65,6 +65,8 @@ There are many changes in 1.12 (see below).
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * printing
+  * Added a new printer for converting Sympy to SMTLib. ([#23961](https://github.com/sympy/sympy/pull/23961) by [@kunalsheth](https://github.com/kunalsheth))
+
   * Better performance when passing `user_functions` to the printers. ([#23841](https://github.com/sympy/sympy/pull/23841) by [@bjodah](https://github.com/bjodah))
 
 * series
