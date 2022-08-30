@@ -2,6 +2,8 @@ Here are release notes for SymPy releases.
 
 [[Release Notes for 1.12 (development)|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.12]]
 
+[[Release Notes for 1.11.1|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.11.1]]
+
 [[Release Notes for 1.11|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.11]]
 
 [[Release Notes for 1.10.1|https://github.com/sympy/sympy/wiki/Release-Notes-for-1.10.1]]
