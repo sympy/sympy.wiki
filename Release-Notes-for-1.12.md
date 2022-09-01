@@ -74,6 +74,8 @@ There are many changes in 1.12 (see below).
   * Better performance when passing `user_functions` to the printers. ([#23841](https://github.com/sympy/sympy/pull/23841) by [@bjodah](https://github.com/bjodah))
 
 * series
+  * Added test for trivial bounds on binomial coefficients ([#23999](https://github.com/sympy/sympy/pull/23999) by [@saicharan2804](https://github.com/saicharan2804))
+
   * Added tests for limits of some discontinuous functions with undefined limits. ([#23963](https://github.com/sympy/sympy/pull/23963) by [@saicharan2804](https://github.com/saicharan2804))
 
   * Fixed log._eval_nseries method to perform correctly while dealing with points on branch cuts. ([#23798](https://github.com/sympy/sympy/pull/23798) by [@anutosh491](https://github.com/anutosh491))
