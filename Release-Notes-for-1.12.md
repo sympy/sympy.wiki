@@ -27,6 +27,8 @@ There are many changes in 1.12 (see below).
 
 
 * concrete
+  * Fixed expand to not split sums and integrals with infinite limits. ([#23996](https://github.com/sympy/sympy/pull/23996) by [@meganly](https://github.com/meganly))
+
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
