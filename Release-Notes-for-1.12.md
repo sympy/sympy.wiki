@@ -41,6 +41,8 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `euler()` now accepts complex arguments, implementing the generalised Euler function described by Luschny. ([#23992](https://github.com/sympy/sympy/pull/23992) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
   * `harmonic()` now accepts complex arguments. ([#23985](https://github.com/sympy/sympy/pull/23985) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
   * `genocchi()` now accepts two complex arguments, implementing the generalised Genocchi function described by Luschny. ([#23989](https://github.com/sympy/sympy/pull/23989) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
