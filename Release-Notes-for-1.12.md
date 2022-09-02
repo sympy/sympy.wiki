@@ -32,6 +32,10 @@ There are many changes in 1.12 (see below).
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * `x**(a + b)` will not expand unless `a` and `b` are both nonnegative or nonpositive or `x` is not zero ([#23962](https://github.com/sympy/sympy/pull/23962) by [@smichr](https://github.com/smichr))
+
+  * expressions containing any illegal character as defined in numbers now gives `expr.is_rational_function()->False` ([#23962](https://github.com/sympy/sympy/pull/23962) by [@smichr](https://github.com/smichr))
+
   * Lazy loading of testing code is used to reduce the time taken for `import sympy`. ([#23832](https://github.com/sympy/sympy/pull/23832) by [@eendebakpt](https://github.com/eendebakpt))
 
   * `Pow.as_base_exp` processing done for 1/Integer is now generalized for all positive Rationals: `(2/3)**x->(3/2,-x)` ([#23921](https://github.com/sympy/sympy/pull/23921) by [@smichr](https://github.com/smichr))
