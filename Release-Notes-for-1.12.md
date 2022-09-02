@@ -61,6 +61,9 @@ There are many changes in 1.12 (see below).
 
   * `zeta()` now simplifies for more sets of parameters. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
+* integrals
+  * A bug in the `risch` integration routine was fixed. Previously in certain conditions involving complicated integrands the routine would fail with `AssertionError`. ([#23959](https://github.com/sympy/sympy/pull/23959) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * parsing
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
