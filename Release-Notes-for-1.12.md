@@ -47,6 +47,8 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `dirichlet_eta()` now accepts two complex arguments. ([#23994](https://github.com/sympy/sympy/pull/23994) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
   * `euler()` now accepts complex arguments, implementing the generalised Euler function described by Luschny. ([#23992](https://github.com/sympy/sympy/pull/23992) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
   * `harmonic()` now accepts complex arguments. ([#23985](https://github.com/sympy/sympy/pull/23985) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
