@@ -86,6 +86,10 @@ There are many changes in 1.12 (see below).
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * physics.mechanics
+  * Add optional frame argument to the parallel axis method of RigidBody ([#23981](https://github.com/sympy/sympy/pull/23981) by [@TJStienstra](https://github.com/TJStienstra))
+
+  * Implement parallel axis method for Body ([#23981](https://github.com/sympy/sympy/pull/23981) by [@TJStienstra](https://github.com/TJStienstra))
+
   * A Body representing a particle now has a zero inertia. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Implemented a central inertia setter. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
