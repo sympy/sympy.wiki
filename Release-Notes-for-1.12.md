@@ -47,6 +47,10 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `polygamma()` now accepts complex arguments, implementing the generalised polygamma function described in [Espinosa and Moll (2004)](http://www.math.tulane.edu/~vhm/papers_html/genoff.pdf). ([#24012](https://github.com/sympy/sympy/pull/24012) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
+  * BREAKING: As a result of using the Espinosa–Moll generalisation, `polygamma(-1, x)` now differs from `loggamma(x)` by a constant instead of being the same. ([#24012](https://github.com/sympy/sympy/pull/24012) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
   * `dirichlet_eta()` now accepts two complex arguments. ([#23994](https://github.com/sympy/sympy/pull/23994) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
   * `euler()` now accepts complex arguments, implementing the generalised Euler function described by Luschny. ([#23992](https://github.com/sympy/sympy/pull/23992) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
