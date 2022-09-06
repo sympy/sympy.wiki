@@ -99,6 +99,22 @@ There are many changes in 1.12 (see below).
   * Better performance when passing `user_functions` to the printers. ([#23841](https://github.com/sympy/sympy/pull/23841) by [@bjodah](https://github.com/bjodah))
 
 * series
+  * Fixed series expansions for bessely functions where terms from series were missing. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Implemented leading term and nseries methods for besseli and besselk functions. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Refactored `mrv_leadterm` function of gruntz.py to use the leadterm method rather than the calculate_series method , which can further be deprecated. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Implemented use cases of logx parameter in leading term methods of Ci and polygamma function. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixed errors arising for limits at infinites other than oo/-oo. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Removed calculate_series function from gruntz. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Removed compute_leading_term function's usage through the codebase. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
+  * Fixed few limits at infinites with respect to harmonic functions. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
+
   * Added test for trivial bounds on binomial coefficients ([#23999](https://github.com/sympy/sympy/pull/23999) by [@saicharan2804](https://github.com/saicharan2804))
 
   * Added tests for limits of some discontinuous functions with undefined limits. ([#23963](https://github.com/sympy/sympy/pull/23963) by [@saicharan2804](https://github.com/saicharan2804))
