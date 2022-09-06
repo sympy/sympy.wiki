@@ -81,6 +81,11 @@ There are many changes in 1.12 (see below).
 
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
+* physics.mechanics
+  * A Body representing a particle now has a zero inertia. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
+
+  * Implemented a central inertia setter. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
+
 * polys
   * New `appellseqs` module generating Appell sequences: Bernoulli, central Bernoulli, Genocchi, Euler and André polynomials. ([#24014](https://github.com/sympy/sympy/pull/24014) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
