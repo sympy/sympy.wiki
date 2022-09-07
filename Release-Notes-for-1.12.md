@@ -47,6 +47,8 @@ There are many changes in 1.12 (see below).
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * New `andre` function implementing the entire extension of [OEIS A000111](https://oeis.org/A000111) described by Luschny. ([#24024](https://github.com/sympy/sympy/pull/24024) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
+
   * New `hermite_prob` function providing the probabilist's Hermite polynomials. ([#24019](https://github.com/sympy/sympy/pull/24019) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
   * `polygamma()` now accepts complex arguments, implementing the generalised polygamma function described in [Espinosa and Moll (2004)](http://www.math.tulane.edu/~vhm/papers_html/genoff.pdf). ([#24012](https://github.com/sympy/sympy/pull/24012) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
