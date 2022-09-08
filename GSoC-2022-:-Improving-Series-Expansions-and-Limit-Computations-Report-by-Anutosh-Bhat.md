@@ -112,6 +112,20 @@ def test_log_series():
 
 Currently no new issues for series expansions and limit calculations for `inverse trig/hyperbolic functions` have been reported after the new methods were introduced . If any issues will be discovered , those would be looked into. **Overall 1 issue was closed through this pull request**. 
 
+4) [#23844: Implemented/Fixed a few series methods for `bessel` functions](https://github.com/sympy/sympy/pull/23844): This PR was meant to fix/implement `_eval_as_leading_term` and `_eval_nseries` methods for `bessel` and `modified bessel` functions but ended up fixing a lot more than what was expected. Good amount of testing was added for limit of all 4 bessel functions at both `real` and `imaginary` infinities. Apart from this ,some notable changes introduced were
+
+  * Refactored `mrv_leadterm` function of `gruntz.py` to make use of the `leadterm` method rather than the `calculate_series` method . This refactoring essentially deserved another pull request but a couple of issues based on `bessel` functions like [#19154](https://github.com/sympy/sympy/issues/19154) would require the `gruntz` refactoring if we would like to fix that, hence code for that was added . This eventually also led to deprecation of `calculate_series` function and the `compute_leading_term` function from the codebase. 
+  * Fixed limits/leading term methods for `Chi`, `Shi`,`polygamma` and the `harmonic` function.
+  * Series support was added for `pow._eval_nseries()` where the `exponent` is `variable` and the number of terms in the series expansion can be expressed in terms of the exponent.
+```python
+>>> n, k = symbols('n, k', positive=True)
+>>> ((1 + 1/n)**k)._eval_nseries(n, -k + 3, None)
+n**(-k) + k*n**(2 - k)*(k - 1)/2 + k*n**(1 - k) + O(n**(3 - k))
+>>> ((1 + 1/n)**k)._eval_nseries(n, 4, None)
+n**(-k) + k*n**(3 - k)*(k - 2)*(k - 1)/6 + k*n**(2 - k)*(k - 1)/2 + k*n**(1 - k) + O(n**4)
+```
+
+All limit and series issues based on `bessel` functions have now been addressed from the issues page . If any issues turn up in future, those would be looked into. **Overall 6 issues were closed through this pull request**. 
 
 ### Work in Progress
 
