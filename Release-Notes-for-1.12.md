@@ -97,6 +97,12 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * physics.mechanics
+  * BREAKING: deprecated parent_axis and child_axis arguments for the joint classes ([#23920](https://github.com/sympy/sympy/pull/23920) by [@TJStienstra](https://github.com/TJStienstra))
+
+  * Implemented a joint axis in combination with intermediate frames for defining joints ([#23920](https://github.com/sympy/sympy/pull/23920) by [@TJStienstra](https://github.com/TJStienstra))
+
+  * BREAKING: replaced parent_joint_pos and child_joint_pos arguments for parent_point and child_point ([#23920](https://github.com/sympy/sympy/pull/23920) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Add optional frame argument to the parallel axis method of RigidBody ([#23981](https://github.com/sympy/sympy/pull/23981) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Implement parallel axis method for Body ([#23981](https://github.com/sympy/sympy/pull/23981) by [@TJStienstra](https://github.com/TJStienstra))
