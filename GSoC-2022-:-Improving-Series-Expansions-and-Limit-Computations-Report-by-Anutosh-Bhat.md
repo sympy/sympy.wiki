@@ -121,6 +121,8 @@ Currently no new issues for series expansions and limit calculations for `invers
   * [#24027](https://github.com/sympy/sympy/pull/24027) : Implementing some leading term and series methods for `gamma` functions ( `uppergamma`, `lowergamma` and `loggamma`) and `error` functions (`expint`, `Si`, `Shi` and `Chi`).
 
 2) **To be done**
+  * Fix `Piecewise._eval_as_leading_term()` . SymPy's limit handling for `Piecewise` functions is not up to the mark as of now (at points where the piece changes or at points of discontinuity). Some related issues which need to be addressed are the following : [#23836](https://github.com/sympy/sympy/issues/23836), [#23299](https://github.com/sympy/sympy/issues/23299), [#6171](https://github.com/sympy/sympy/issues/6171), [#23299](https://github.com/sympy/sympy/issues/4315)
+  * Implementing leading term and series methods for the following functions - `zeta`, `lerchphi`, `polygamma`, `beta`, `elliptical`, `inverse error functions` like `erfcinv`, `erfinv`. There are issues scattered on SymPy's issues page which demands for implementation of these methods, a recent one being [#23635](https://github.com/sympy/sympy/issues/23635) . Also `aseries` support should also be added for `gamma`, `factorial` and `bessel` functions.
 
 
 ## Issues Opened
