@@ -5,7 +5,12 @@ This report summarizes my work during GSoC 2022, on the project **Improving Seri
 I am [Anutosh Bhat](https://github.com/anutosh491), a fourth-year undergraduate student pursuing a major in Data Science from the Indian Institute of Technology (IIT) Madras. I am open source enthusiast always looking forward to contribute to project involving any scientific/mathematical computation.
 
 ## Project Synopsis
-
+The primary goal of the project could be divided into 4 - 5 parts.
+   1) Refactoring/Implementing leading term & series method for functions involving branch cuts/ branch points such as `pow`, `log`, `inverse trig` and `inverse hyperbolic`.
+   2) Adding leading term and series support to elementary and special functions mainly revolving around `bessel`, `gamma` and `error` type functions.
+   3) Fixing limit errors through gruntz algorithm and improving performance of the algorithm overall by refactoring blocks in some functions like `mrv_leadterm`.
+   4) Addressing miscellaneous bugs and implementation ideas related to the series module.
+   5) Refactoring written code for order.py and extending functionality of the order term. (Was proposed but the goal couldn't be achieved due to time constraints and hence this section has been shifted to **Future Work**,)
 
 ## Pull Requests
 
