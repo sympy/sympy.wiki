@@ -1,0 +1,136 @@
+This report summarizes my work during GSoC 2022, on the project **Improving Series Expansions and Limit Computations** with SymPy. The links to the PRs are in chronological order.
+
+## About Me
+
+I am [Anutosh Bhat](https://github.com/anutosh491), a fourth-year undergraduate student pursuing a major in Data Science from the Indian Institute of Technology (IIT) Madras. I am open source enthusiast always looking forward to contribute to project involving any scientific/mathematical computation.
+
+## Project Synopsis
+
+
+## Pull Requests
+
+### Merged
+
+1) [#23492: Refactored leading term method for `log` Function](https://github.com/sympy/sympy/pull/23592): This Pr was essentially the foundation for the Phase 1 of my project. As the limit calculations for functions involving logarithms weren't performing well at points lying on branch cuts, the `_eval_as_leading_term` helper method for the log function needed to be refactored/re-written. This would eventually be helping us with addressing series and limits of other functions like hyperbolic and inverse hyperbolics that can be expressed using the log function. My mentors and I engineered a 5 step algorithm that was able to tackle all cases from basics to the complex ones. The basis of the algorithm is that, in leading term methods the parameter `x` is expected to tend to `0` along the half-ray `x = cdir*t` where `t` is `real` and `positive` .Hence we can define a positive dummy variable `t` and substitute `cdir*t` for `x` in the argument of `log: z = arg0.subs(x, cdir*t)`. The algorithm is further explained in the Pr description. Apart form this, some notable things/issues which were fixed are -
+
+  * Fixed buggy leading term method for `Ei`, `Chi` and `bessely` functions.
+  * Implemented branch cut handling for leading term methods of `inverse trigonometric functions`.
+  * [#21227](https://github.com/sympy/sympy/pull/21227) : Series expansions for nested logarithms involving the `logx` parameter were fixed
+
+``` python
+def test_issue_21227():
+    f = log(-log(x))
+
+    assert f.nseries(x, logx=y) == log(-y)
+    assert f.nseries(x, logx=-x) == log(x)
+
+    f = log(log(x))
+
+    assert f.nseries(x, logx=y) == log(y)
+    assert f.nseries(x, logx=-x) == log(-x)
+    assert f.nseries(x, logx=x) == log(x)
+
+    f = log(log(log(1/x)))
+
+    assert f.nseries(x, logx=y) == log(log(-y))
+    assert f.nseries(x, logx=-y) == log(log(y))
+    assert f.nseries(x, logx=x) == log(log(-x))
+    assert f.nseries(x, logx=-x) == log(log(x))
+```
+
+Currently no new issues for limit calculations of functions involving logarithms have been reported after the new algorithm was introduced . If any issues will be discovered , those would be looked into. **Overall 5 issues were closed through this pull request**. 
+
+
+2) [#23715: Implemented/Fixed a few series methods for `inverse trig/hyperbolic` functions](https://github.com/sympy/sympy/pull/23715): This PR fixes a long-standing issue ([#3663](https://github.com/sympy/sympy/issues/3663)) from 2008 where SymPy isn't able to calculate correct series expansions for inverse hyperbolic functions. Hence it wasn't unknown that SymPy doesn't perform well while calculating limits and series expansions for `inverse trig/hyperbolic functions` at points lying on branch cuts and otherwise. To tackle these changes, the `taylor_term` methods for all 12 inverse trig/hyperbolic functions was looked into where the buggy ones were fixed and in some cases a new method was introduced. After this, the `_eval_as_leading_term` methods for all 6 inverse hyperbolic functions were re-written and specific code blocks in `_eval_as_leading_term` methods for all 6 inverse trig functions were refactored. Once these methods were correctly framed, heavy testing was added catering to points from all over the axis (branch points, points lying on branch cuts and general points). We also made sure to test leading terms being calculated from different directions of approach (`cdir` being `real` or `imaginary`). Apart from this, some other notable changes introduced in this Pr are -
+
+  * [#23752](https://github.com/sympy/sympy/issues/23752) : Fixed branch cut handling for `pow._eval_as_leading_term` and `pow._eval_nseries` method where new direction (`ndir`) being calculated with respect to `base` of the `pow` expression is `real`.
+``` python
+def test_issue_23752():
+    expr1 = sqrt(-I*x**2 + x - 3)
+    expr2 = sqrt(-I*x**2 + I*x - 3)
+    assert limit(expr1, x, 0, '+') == -sqrt(3)*I
+    assert limit(expr1, x, 0, '-') == -sqrt(3)*I
+    assert limit(expr2, x, 0, '+') == sqrt(3)*I
+    assert limit(expr2, x, 0, '-') == -sqrt(3)*I
+
+def test_nseries():
+    x = Symbol('x')
+    # test issue 23752
+    assert sqrt(-I*x**2 + x - 3)._eval_nseries(x, 4, None, 1) == -sqrt(3)*I + sqrt(3)*I*x/6 - \
+    sqrt(3)*I*x**2*(-S(1)/72 + I/6) - sqrt(3)*I*x**3*(-S(1)/432 + I/36) + O(x**4)
+    assert sqrt(-I*x**2 + x - 3)._eval_nseries(x, 4, None, -1) == -sqrt(3)*I + sqrt(3)*I*x/6 - \
+    sqrt(3)*I*x**2*(-S(1)/72 + I/6) - sqrt(3)*I*x**3*(-S(1)/432 + I/36) + O(x**4)
+    assert cbrt(-I*x**2 + x - 3)._eval_nseries(x, 4, None, 1) == -(-1)**(S(2)/3)*3**(S(1)/3) + \
+    (-1)**(S(2)/3)*3**(S(1)/3)*x/9 - (-1)**(S(2)/3)*3**(S(1)/3)*x**2*(-S(1)/81 + I/9) - \
+    (-1)**(S(2)/3)*3**(S(1)/3)*x**3*(-S(5)/2187 + 2*I/81) + O(x**4)
+    assert cbrt(-I*x**2 + x - 3)._eval_nseries(x, 4, None, -1) == -(-1)**(S(2)/3)*3**(S(1)/3) + \
+    (-1)**(S(2)/3)*3**(S(1)/3)*x/9 - (-1)**(S(2)/3)*3**(S(1)/3)*x**2*(-S(1)/81 + I/9) - \
+    (-1)**(S(2)/3)*3**(S(1)/3)*x**3*(-S(5)/2187 + 2*I/81) + O(x**4)
+```
+
+Currently no new issues for faulty leading terms or taylor terms for `inverse trig/hyperbolic functions` have been reported after the new methods were introduced . If any issues will be discovered , those would be looked into. **Overall 5 issues were closed through this pull request**. 
+
+3) [#23798: Fixing/Implementing `nseries` methods for `inverse hyperbolic/trig` and `log` functions](https://github.com/sympy/sympy/pull/23798): The last Pr as we know was focused on fixing/implementing the `taylor_term` and `_eval_as_leading_term` methods, hence by obvious choice the following Pr should work towards correcting `_eval_nseries` for these functions. Hence `_eval_nseries` methods for all 6 `inverse hyperbolic` functions was implemented and specific code blocks (those responsible for handling points lying on `branch cuts`) from the method were refactored in case of all 6 `inverse trigonometric` functions. As these functions can be expressed in terms of logarithms, the Pr also had to make sure that `log._eval_nseries()` was working perfectly for all cases, as we would be using the `self.rewrite(log)._eval_nseries()` call for some specific cases in these functions. Hence `log._eval_nseries()` method was refactored too by introducing a `positive dummy variable - t` and replacing `x` with `cdir*t` . A block based on the `Heaviside` function was added and we would be subtracting a factor of `2*I*S.Pi` once a set of conditions are met. Good amount of testing was added for the same. 
+```python
+def test_log_nseries():
+    p = Symbol('p')
+    assert log(1/x)._eval_nseries(x, 4, logx=-p, cdir=1) == p
+    assert log(1/x)._eval_nseries(x, 4, logx=-p, cdir=-1) == p + 2*I*pi
+    assert log(2*x + (3 - I)*x**2)._eval_nseries(x, 3, None, 1) == log(2) + log(x) + \
+    x*(S(3)/2 - I/2) + x**2*(-1 + 3*I/4) + O(x**3)
+    assert log(2*x + (3 - I)*x**2)._eval_nseries(x, 3, None, -1) == -2*I*pi + log(2) + \
+    log(x) - x*(-S(3)/2 + I/2) + x**2*(-1 + 3*I/4) + O(x**3)
+    assert log(-2*x + (3 - I)*x**2)._eval_nseries(x, 3, None, 1) == -I*pi + log(2) + log(x) + \
+    x*(-S(3)/2 + I/2) + x**2*(-1 + 3*I/4) + O(x**3)
+    assert log(-2*x + (3 - I)*x**2)._eval_nseries(x, 3, None, -1) == -I*pi + log(2) + log(x) - \
+    x*(S(3)/2 - I/2) + x**2*(-1 + 3*I/4) + O(x**3)
+    assert log(sqrt(-I*x**2 - 3)*sqrt(-I*x**2 - 1) - 2)._eval_nseries(x, 3, None, 1) == -I*pi + \
+    log(sqrt(3) + 2) + I*x**2*(-2 + 4*sqrt(3)/3) + O(x**3)
+    assert log(-1/(1 - x))._eval_nseries(x, 3, None, 1) == I*pi + x + x**2/2 + O(x**3)
+    assert log(-1/(1 - x))._eval_nseries(x, 3, None, -1) == I*pi + x + x**2/2 + O(x**3)
+```
+Apart from this, some other notable changes introduced in this Pr are -
+
+  * Refactored series method in expr.py to use the cdir parameter effectively. As a result of this change SymPy can now cater to a more vaster cases of interest.        
+```python
+def test_log_series():
+    # Note Series at infinities other than oo/-oo were introduced as a part of
+    # pull request 23798. Refer https://github.com/sympy/sympy/pull/23798 for
+    # more information.
+    expr1 = log(1 + x)
+    expr2 = log(x + sqrt(x**2 + 1))
+
+    assert expr1.series(x, x0=I*oo, n=4) == 1/(3*x**3) - 1/(2*x**2) + 1/x + \
+    I*pi/2 - log(I/x) + O(x**(-4), (x, oo*I))
+    assert expr1.series(x, x0=-I*oo, n=4) == 1/(3*x**3) - 1/(2*x**2) + 1/x - \
+    I*pi/2 - log(-I/x) + O(x**(-4), (x, -oo*I))
+    assert expr2.series(x, x0=I*oo, n=4) == 1/(4*x**2) + I*pi/2 + log(2) - \
+    log(I/x) + O(x**(-4), (x, oo*I))
+    assert expr2.series(x, x0=-I*oo, n=4) == -1/(4*x**2) - I*pi/2 - log(2) + \
+    log(-I/x) + O(x**(-4), (x, -oo*I))
+```
+
+Currently no new issues for series expansions and limit calculations for `inverse trig/hyperbolic functions` have been reported after the new methods were introduced . If any issues will be discovered , those would be looked into. **Overall 1 issue was closed through this pull request**. 
+
+
+### Work in Progress
+
+1) **Ongoing**
+
+  * [#24020](https://github.com/sympy/sympy/pull/24020) : Impelementing leading term and nseries methods for `frac` function
+  * [#24027](https://github.com/sympy/sympy/pull/24027) : Implementing some leading term and series methods for `gamma` functions ( `uppergamma`, `lowergamma` and `loggamma`) and `error` functions (`expint`, `Si`, `Shi` and `Chi`).
+
+2) **To be done**
+
+
+## Issues Opened
+* [#23843: Asymptotic series for atan/acot functions shifted to their branch cuts gives wrong answer](https://github.com/sympy/sympy/issues/23843)
+* [#23752: Fix limits and series for a few particular cases of sqrt function at branch point 0](https://github.com/sympy/sympy/issues/23752)
+
+## Future Work
+
+
+
+## Conclusion
+
+
