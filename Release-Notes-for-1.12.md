@@ -22,6 +22,8 @@ There are many changes in 1.12 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
+The deprecated arguments `parent_axis` and `child_axis` are replaced `parent_interframe`, `child_interframe` and `joint_axis`. Also the deprecated arguments `parent_joint_pos` and `child_joint_pos` are replaced by `parent_point` and `child_point`. Both of these deprecations apply for the joints: `PinJoint' and `PrismaticJoint` in the `physics.mechanics` module.
+
 ### Luschny's Dream
 
 This version of SymPy is the first to include some of the generalised functions described in Peter Luschny's [An introduction to the Bernoulli function](https://arxiv.org/abs/2009.06743). This generalised behaviour, based on the Hurwitz zeta function, requires [`bernoulli(1) = +1/2`](http://luschny.de/math/zeta/The-Bernoulli-Manifesto.html). See the discussion at [#23866](https://github.com/sympy/sympy/issues/23866) and the implementing PRs at [#23926](https://github.com/sympy/sympy/pull/23926).
