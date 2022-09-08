@@ -144,7 +144,15 @@ All limit and series issues based on `bessel` functions have now been addressed 
 * [#23752: Fix limits and series for a few particular cases of sqrt function at branch point 0](https://github.com/sympy/sympy/issues/23752)
 
 ## Future Work
-
+* A lot of special functions now have an `_eval_as_leading_term` and `_eval_nseries` methods correctly implemented, but a few remain. Support for the remaining few should be added and also asymptotic expansions through `_eval_aseries` could be added if they exist for the respective function.
+* Improving documentation through the series/limits module - SymPy's series module makes use of lot of helper methods like `taylor_term`, `_eval_nseries`, `_eval_lseries`, `_eval_aseries` and `_eval_as_leading_term` but there isn't any clear guideline or documentation regarding what each of these do or the significance of these methods. We might also need to highlight the important constraints to keep in mind while implementing any of these methods for a particular function from the functions module. These documentation changes are being tracked in [#23625](https://github.com/sympy/sympy/issues/23625) 
+* Refactor Order code and order.py to handle more cases. This was proposed in my proposal but couldn't be acheived due to time constraints. Some notable issues which should be addressed are the following
+  * [#22836](https://github.com/sympy/sympy/issues/22836) - Possible improvements for Order of expressions involving factorials.
+  * [#22247](https://github.com/sympy/sympy/pull/22247) - Refactoring Order for Multivariate expressions and
+improving individual if-else blocks to handle specific cases.
+  * [#19120](https://github.com/sympy/sympy/issues/19120), [#10290](https://github.com/sympy/sympy/issues/10290), [#7872](https://github.com/sympy/sympy/issues/7872) - Issues related to `_eval_subs` method in `order.py`.
+  * [#22590](https://github.com/sympy/sympy/issues/22590) - Issues related to convergence tests (particularly `Dirichlet` and `Raabe` test) and order term.
+* Extending `ring_series` module.
 
 
 ## Conclusion
