@@ -22,7 +22,7 @@ There are many changes in 1.12 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
-The deprecated arguments `parent_axis` and `child_axis` are replaced `parent_interframe`, `child_interframe` and `joint_axis`. Also the deprecated arguments `parent_joint_pos` and `child_joint_pos` are replaced by `parent_point` and `child_point`. Both of these deprecations apply for the joints: `PinJoint' and `PrismaticJoint` in the `physics.mechanics` module.
+The deprecated arguments `parent_axis` and `child_axis` are replaced `parent_interframe`, `child_interframe` and `joint_axis`. Also the deprecated arguments `parent_joint_pos` and `child_joint_pos` are replaced by `parent_point` and `child_point`. Both of these deprecations apply for the joints: `PinJoint` and `PrismaticJoint` in the `physics.mechanics` module.
 
 ### Luschny's Dream
 
