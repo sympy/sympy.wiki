@@ -110,7 +110,7 @@ def test_log_series():
     log(-I/x) + O(x**(-4), (x, -oo*I))
 ```
 
-Currently no new issues for series expansions and limit calculations for `inverse trig/hyperbolic functions` have been reported after the new methods were introduced . If any issues will be discovered , those would be looked into. **Overall 1 issue was closed through this pull request**. 
+I had encountered an issue based on asymptotic series expansions([#23843](https://github.com/sympy/sympy/issues/23843)), when I was doing some basic testing after the Pr was merged. This issue will be looked into soon and other than this everything with respect to series expansions and limit calculations for `inverse trig/hyperbolic functions` looks good. **Overall 1 issue was closed through this pull request**. 
 
 4) [#23844: Implemented/Fixed a few series methods for `bessel` functions](https://github.com/sympy/sympy/pull/23844): This PR was meant to fix/implement `_eval_as_leading_term` and `_eval_nseries` methods for `bessel` and `modified bessel` functions but ended up fixing a lot more than what was expected. Good amount of testing was added for limit of all 4 bessel functions at both `real` and `imaginary` infinities. Apart from this ,some notable changes introduced were
 
