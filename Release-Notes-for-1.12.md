@@ -22,6 +22,13 @@ There are many changes in 1.12 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
+### Luschny's Dream
+
+This version of SymPy is the first to include some of the generalised functions described in Peter Luschny's [An introduction to the Bernoulli function](https://arxiv.org/abs/2009.06743). This generalised behaviour, based on the Hurwitz zeta function, requires [`bernoulli(1) = +1/2`](http://luschny.de/math/zeta/The-Bernoulli-Manifesto.html). See the discussion at [#23866](https://github.com/sympy/sympy/issues/23866) and the implementing PRs at [#23926](https://github.com/sympy/sympy/pull/23926).
+
+Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernoulli(n)` with `(-1)**n * bernoulli(n)` and simplifying afterwards.
+
+### Other changes and deprecations
 
 ## Changes
 
