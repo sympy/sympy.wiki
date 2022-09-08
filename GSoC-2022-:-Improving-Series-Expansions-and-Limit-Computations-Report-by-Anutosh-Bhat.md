@@ -145,7 +145,7 @@ All limit and series issues based on `bessel` functions have now been addressed 
 
 ## Future Work
 * A lot of special functions now have an `_eval_as_leading_term` and `_eval_nseries` methods correctly implemented, but a few remain. Support for the remaining few should be added and also asymptotic expansions through `_eval_aseries` could be added if they exist for the respective function.
-* Improving documentation through the series/limits module - SymPy's series module makes use of lot of helper methods like `taylor_term`, `_eval_nseries`, `_eval_lseries`, `_eval_aseries` and `_eval_as_leading_term` but there isn't any clear guideline or documentation regarding what each of these do or the significance of these methods. We might also need to highlight the important constraints to keep in mind while implementing any of these methods for a particular function from the functions module. These documentation changes are being tracked in [#23625](https://github.com/sympy/sympy/issues/23625) 
+* Improving documentation throughout the series/limits module - SymPy's series module makes use of lot of helper methods like `taylor_term`, `_eval_nseries`, `_eval_lseries`, `_eval_aseries` and `_eval_as_leading_term` but there isn't any clear guideline or documentation regarding what each of these do or the significance of these methods. We might also need to highlight the important constraints to keep in mind while implementing any of these methods for a particular function from the functions module. These documentation changes are being tracked in [#23625](https://github.com/sympy/sympy/issues/23625) 
 * Refactor Order code and order.py to handle more cases. This was proposed in my proposal but couldn't be acheived due to time constraints. Some notable issues which should be addressed are the following
   * [#22836](https://github.com/sympy/sympy/issues/22836) - Possible improvements for Order of expressions involving factorials.
   * [#22247](https://github.com/sympy/sympy/pull/22247) - Refactoring Order for Multivariate expressions and
@@ -156,5 +156,12 @@ improving individual if-else blocks to handle specific cases.
 
 
 ## Conclusion
+I am quite impressed with the current state of the series and limits module right now . A good number of issues which were pending since a long time have now been resolved. Earlier, the `gruntz` algorithm was responsible for most of the limit computations for functions of type `pow`, `log`, `inverse trig` and `inverse hyperbolic` at points lying on `branch cuts`. The algorithm being somewhat recursive was slow in many cases and as the `calculate_series` method was fragile and buggy, the algorithm would often return wrong results . Now that the `_eval_as_leading_term` and `_eval_nseries` methods have been refactored or completely re-written in most cases we not only have more control on the correctness of the results being returned but also on the speed behind these computations. The `calculate_series` method also stands deprecated as of SymPy version `1.12`.
+
+I had been hearing amazing things about GSoC since the past 2 - 3 years and my GSoC tenure exactly lived upto its expectation. I had an exceptional experience past summer working for SymPy. Apart from improving my coding skills, I got a gist of how documentation and testing driven software development works which would surely be of great help when I move to the industry in the upcoming years. I am grateful to SymPy for this experience.
+I am highly grateful to my mentors, [Kalevi Suominen](https://github.com/jksuom) and [Sidharth Mundhra](https://github.com/0sidharth) for always being there whenever and wherever I was stuck and have guided me in every possible way. I would also like to thank the org admins [Aaron Meurer](https://github.com/asmeurer) and [Oscar Benjamin](https://github.com/oscarbenjamin) for being readily available throughout the Summer and pitching in for code reviews whenever they had time.
+
+I plan to keep contributing to SymPy, trying to finish the work proposed in the **Future Work** after addressing the issues pointed out in the **Work in Progress** section. I would also like to pitch in as a co-mentor for modules such as the series, concrete and stats module for GSoC 2023 if required.
+
 
 
