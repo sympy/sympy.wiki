@@ -26,5 +26,5 @@ Some ideas that had come to mind while drafting my proposal or during my project
 
 ## Concluding Remarks
 
-I hope anyone looking start contributing to the `sympy.physics.continuum_mechanics` module or looking to participate in Google Summer of Code with SymPy finds this report helpful. This summer has been an incredible learning experience for me and I look forward to actively contributing to SymPy in the future. I would like to extend my deep gratitude to my mentor, [Prakhar Saxena]() for always being available, giving valuable suggestions, and reviewing my work.  
+I hope anyone looking start contributing to the `sympy.physics.continuum_mechanics` module or looking to participate in Google Summer of Code with SymPy finds this report helpful. This summer has been an incredible learning experience for me and I look forward to actively contributing to SymPy in the future. I would like to extend my deep gratitude to my mentor, [Prakhar Saxena](https://github.com/Psycho-Pirate) for always being available, giving valuable suggestions, and reviewing my work.  
 
