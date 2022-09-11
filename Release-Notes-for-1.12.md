@@ -122,6 +122,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Better performance when passing `user_functions` to the printers. ([#23841](https://github.com/sympy/sympy/pull/23841) by [@bjodah](https://github.com/bjodah))
 
 * series
+  * Implemented leading term and nseries methods for the frac function ([#24020](https://github.com/sympy/sympy/pull/24020) by [@anutosh491](https://github.com/anutosh491))
+
   * Fixed series expansions for bessely functions where terms from series were missing. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
 
   * Implemented leading term and nseries methods for besseli and besselk functions. ([#23844](https://github.com/sympy/sympy/pull/23844) by [@anutosh491](https://github.com/anutosh491))
