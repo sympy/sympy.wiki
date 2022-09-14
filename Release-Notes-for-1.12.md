@@ -108,6 +108,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * physics.mechanics
+  * Added a CylindricalJoint ([#24037](https://github.com/sympy/sympy/pull/24037) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Introduce a more flexible generalized coordinates/speeds parser to the joints framework. ([#24028](https://github.com/sympy/sympy/pull/24028) by [@TJStienstra](https://github.com/TJStienstra))
 
   * BREAKING: Generalize the formatting of the generalized coordinates/speeds in the joints framework. ([#24028](https://github.com/sympy/sympy/pull/24028) by [@TJStienstra](https://github.com/TJStienstra))
