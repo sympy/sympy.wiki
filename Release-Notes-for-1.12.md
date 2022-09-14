@@ -94,6 +94,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
 
 * physics.continuum_mechanics
+  * Added Symbolic Functions in the `solve` method for calculations instead of the `math` module ([#24039](https://github.com/sympy/sympy/pull/24039) by [@AdvaitPote](https://github.com/AdvaitPote))
+
   * Added a fully symbolic example to the `Beam` class ([#24047](https://github.com/sympy/sympy/pull/24047) by [@Davide-sd](https://github.com/Davide-sd))
 
   * Added the `solve_for_torsion` method and the `angular_deflection` property in the `Beam3D` class. ([#23868](https://github.com/sympy/sympy/pull/23868) by [@AdvaitPote](https://github.com/AdvaitPote))
