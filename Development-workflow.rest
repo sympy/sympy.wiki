@@ -138,7 +138,7 @@ This is done only once.
 Install Anaconda
 ----------------
 
-The easiest way to install Python is to install Anaconda. https://www.anaconda.com/products/individual. This will also install most of the dependencies you need to use SymPy.
+The easiest way to install Python is to install Anaconda. https://www.anaconda.com/products/distribution. This will also install most of the dependencies you need to use SymPy.
 
 Install mpmath
 --------------
