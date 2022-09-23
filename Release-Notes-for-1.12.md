@@ -133,6 +133,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 * physics.wigner
   * Added `real_gaunt` function to compute the integral of 3 real spherical harmonics. ([#24070](https://github.com/sympy/sympy/pull/24070) by [@AntiPhoton47](https://github.com/AntiPhoton47))
 
+* plotting
+  * Replace use of deprecated `Event.isSet()` method ([#24078](https://github.com/sympy/sympy/pull/24078) by [@chatcannon](https://github.com/chatcannon))
+
 * polys
   * New `appellseqs` module generating Appell sequences: Bernoulli, central Bernoulli, Genocchi, Euler and André polynomials. ([#24014](https://github.com/sympy/sympy/pull/24014) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
