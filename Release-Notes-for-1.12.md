@@ -241,6 +241,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 
   * `solve_undetermined_coeffs` now enforces that the coefficient system is linear in parameters; systems that are nonlinear in parameters will have to be created explicitly and passed to `solve` for a solution. ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
 
+* testing
+  * Support increased verbosity in the doctest runner ([#24099](https://github.com/sympy/sympy/pull/24099) by [@skieffer](https://github.com/skieffer))
+
 * utilities
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
 
