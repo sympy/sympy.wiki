@@ -90,8 +90,8 @@ In terms of content, we tracked the number of sub-pages created from the list of
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
 
-The project resulted in a new section of SymPy's online documentation
-for solving math problems. Previously the solving documentation did not provide high-level guidance on how to solve common math problems, was highly technical, and was not in a central location (it was on the API pages for the specific functions). The new solving documentation includes:
+The project resulted in a [new section of SymPy's online documentation
+for solving math problems](https://docs.sympy.org/dev/guides/solving/index.html). Previously the solving documentation did not provide high-level guidance on how to solve common math problems, was highly technical, and was not in a central location (it was on the API pages for the specific functions). The new solving documentation includes:
 - the main page which provides examples in standard mathematical (rather than programming) format so visitors know which page to visit to solve their problem
 - the solving guidance which provides tips on how to use SymPy relevant to many types of solving
 - the sub-pages which provide alternatives to consider, guidance, ways to programmatically use the results, tradeoffs to consider, and the types of problems that cannot be solved in SymPy
