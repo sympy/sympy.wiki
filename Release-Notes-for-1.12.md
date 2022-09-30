@@ -248,6 +248,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
 
 * other
+  * Update ANTLR version to 4.11 ([#24097](https://github.com/sympy/sympy/pull/24097) by [@xhochy](https://github.com/xhochy))
+
   * A new, user-friendly page on solving a system of equations numerically was added to the Guides section. ([#23853](https://github.com/sympy/sympy/pull/23853) by [@bertiewooster](https://github.com/bertiewooster))
 
   - an addition to documentation about inequalities solver. ([#23917](https://github.com/sympy/sympy/pull/23917) by [@metabiswadeep](https://github.com/metabiswadeep))
