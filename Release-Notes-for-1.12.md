@@ -93,6 +93,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `simplify_logic` now has a `dontcare` keyword argument for simplifying under don't care-conditions. ([#23986](https://github.com/sympy/sympy/pull/23986) by [@oscargus](https://github.com/oscargus))
 
 * parsing
+  * Fix unexpected LaTeX parsing result in case of subtraction. ([#24096](https://github.com/sympy/sympy/pull/24096) by [@cocolato](https://github.com/cocolato))
+
   *  Fix a bug with parsing Greek characters (and possibly others) ([#24102](https://github.com/sympy/sympy/pull/24102) by [@yvestumushimire](https://github.com/yvestumushimire))
 
   * Removed the validation of transformers in `parse_expr`, for performance purposes. ([#23804](https://github.com/sympy/sympy/pull/23804) by [@neutrinoceros](https://github.com/neutrinoceros))
