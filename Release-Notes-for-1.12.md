@@ -260,6 +260,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
 
 * other
+  - an addition to documentation about installation of pip on ubuntu before using pip. ([#23943](https://github.com/sympy/sympy/pull/23943) by [@metabiswadeep](https://github.com/metabiswadeep))
+
   * A new, user-friendly page on solving a system of equations algebraically was added to the Guides section. ([#23802](https://github.com/sympy/sympy/pull/23802) by [@bertiewooster](https://github.com/bertiewooster))
 
   - The documentation now lists each function, class, and method in the right sidebar. ([#24050](https://github.com/sympy/sympy/pull/24050) by [@asmeurer](https://github.com/asmeurer))
