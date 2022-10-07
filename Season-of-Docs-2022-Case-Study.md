@@ -57,7 +57,7 @@ August 2022: Drafted and got feedback on solving matrix equations and ODE (ordin
 
 September 2022: Drafted and got feedback on the last two new pages, solving polynomials and Diophantine equations.
 
-*October 2021: The "public API reference" section was started.*
+October 2021: Added links to the solving guide from existing modules. Combined multiple types of solving (for example, system of equations, system of _linear_ equations, and system of _nonlinear_ equations) into one row in table on main page, and into one sub-page with an example of each (linear and nonlinear).
 
 *November 2021: The "public API reference" section was finished. Various small
 pieces were completed. The "private API reference" section was started, but
