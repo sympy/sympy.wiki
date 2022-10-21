@@ -87,6 +87,8 @@ We also got constructive feedback on the new solving page from the SymPy communi
 
 In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created *number* of sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
 
+*Note: Not all content will be included in canonical version of docs until next version of SymPy released*
+
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
 
