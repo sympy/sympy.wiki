@@ -58,6 +58,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * `beta` evaluates directly for more cases. ([#23934](https://github.com/sympy/sympy/pull/23934) by [@oscargus](https://github.com/oscargus))
+
   * a bug selecting later expression when two successive conditions matched was fixed ([#24076](https://github.com/sympy/sympy/pull/24076) by [@smichr](https://github.com/smichr))
 
   * New `andre` function implementing the entire extension of [OEIS A000111](https://oeis.org/A000111) described by Luschny. ([#24024](https://github.com/sympy/sympy/pull/24024) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
