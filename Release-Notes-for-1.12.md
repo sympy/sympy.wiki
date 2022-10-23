@@ -140,6 +140,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 
   * Implemented a central inertia setter. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
 
+* physics.quantum
+  * Fixed incomplete expansion of TensorProduct if summands have scalar factors ([#24152](https://github.com/sympy/sympy/pull/24152) by [@Costor](https://github.com/Costor))
+
 * physics.wigner
   * Added `real_gaunt` function to compute the integral of 3 real spherical harmonics. ([#24070](https://github.com/sympy/sympy/pull/24070) by [@AntiPhoton47](https://github.com/AntiPhoton47))
 
