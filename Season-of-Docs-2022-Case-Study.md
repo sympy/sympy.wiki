@@ -57,7 +57,7 @@ August 2022: Drafted and got feedback on solving matrix equations and ODE (ordin
 
 September 2022: Drafted and got feedback on the last two new pages, solving polynomials and Diophantine equations.
 
-October 2021: Added links to the solving guide from existing modules. Combined multiple types of solving (for example, system of equations, system of _linear_ equations, and system of _nonlinear_ equations) into one row in table on main page, and into one sub-page with an example of each (linear and nonlinear).
+October 2021: Added links to the solving guide from existing modules. Combined multiple types of solving (for example, system of equations, system of _linear_ equations, and system of _nonlinear_ equations) into one row in table on main page, and into one sub-page with an example of each (linear and nonlinear). Updated several pages in response to review comments. Linked to solving guide from tutorial, solvers, and solveset pages.
 
 *November 2021: The "public API reference" section was finished. Various small
 pieces were completed. The "private API reference" section was started, but
@@ -70,7 +70,12 @@ The up-to-date solving guides can be found on the [development
 documentation website](https://docs.sympy.org/dev/guides/solving/index.html). 
 
 _Things not completed_
+The original target was 15 solving sub-pages, but it soon became apparent that
+* that was too ambitious, both for the technical writer to create, and for the mentor and community to review
+* some of the solving topics had a lot of overlap, so it made sense to put them on a single page, and simply describe all the grouped topics in a single row on the main page
+* there were not that many independent solving topics that merited their own page
 
+As a result, we revised the target to eight solving sub-pages, which we believe covers most of the topics that searchers seek based on Google Search Console data. We completed all of those pages.
 
 ## Metrics
 <!-- What metrics did you choose to measure the success of the project? Were
@@ -83,11 +88,13 @@ In terms of helping SymPy users get to an easy-to-navigate page for solving, usi
 - return the new solving page as the first result
 - lead to the searcher clicking on the new solving page instead of another page on SymPy.
 
-We also got constructive feedback on the new solving page from the SymPy community via the pull request process. 
+The canonical version of the solving guide has not yet appeared in Google Search Console results, probably due to it not being published until the SymPy 1.11 release on Aug 23, 2022. We have linked to it from the pages that "sympy solve" currently leads to, but the changes will not appear in canonical versions of those pages until the next SymPy release.
 
-In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created *number* of sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
+We also got constructive feedback on the new solving pages from the SymPy community via the pull request process. 
 
-*Note: Not all content will be included in canonical version of docs until next version of SymPy released*
+In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created *8* of sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
+
+*Note: Not all content will be included in canonical version of documentation until the next version of SymPy is released.*
 
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
@@ -98,14 +105,12 @@ for solving math problems](https://docs.sympy.org/dev/guides/solving/index.html)
 - the solving guidance which provides tips on how to use SymPy relevant to many types of solving
 - the sub-pages which provide alternatives to consider, guidance, ways to programmatically use the results, tradeoffs to consider, and the types of problems that cannot be solved in SymPy
 
-For other projects, I would recommend keeping in mind that there may be significant feedback from the community on pull requests. As a result, when estimating the pace of work, the amount of time required per pull request is quite a bit more than simply drafting the page. Also, it is wise for the technical writer to have several pages up for review (as draft pull requests) simultaneously so they can make progress on several of them, rather than waiting to complete one page before starting another page. Realize that the amount of work also taxes the mentor (who typically reviews it), so that can present another limit on the amount of content that can be added in a time period. And because your pages will often be based on doctests (code snippets with commands and outputs that demonstrate how to use package functionality), use a system that works for you to develop them; I put [doctests in Jupyter Notebook files in a public repo](https://github.com/bertiewooster/sympy-SoD-code) so I could save, revise, and copy them, and so anyone else could access them.
+For other projects, I would recommend keeping in mind that there may be significant feedback from the community on pull requests. As a result, when estimating the pace of work, the amount of time required per pull request is quite a bit more than simply drafting the page. For a project of this type, where pages require code examples, I would recommend aiming for around six pages--the nine pages this project ended up including was difficult to complete. Also, it is wise for the technical writer to have several pages up for review (as pull requests) simultaneously so they can make progress on several of them, rather than waiting to complete one page before starting another page. Realize that the amount of work also taxes the mentor (who typically reviews it), so that can present another limit on the amount of content that can be added in a time period. And because your pages will often be based on doctests (code snippets with commands and outputs that demonstrate how to use package functionality), use a system that works for you to develop them; I put [doctests in Jupyter Notebook files in a public repo](https://github.com/bertiewooster/sympy-SoD-code) so I could save, revise, and copy them, and so anyone else could access them. In terms of tracking external metrics such as Google Search Console data, realize that your changes will not go live to the [canonical documentation site](https://docs.sympy.org/latest) (not the [dev site](https://docs.sympy.org/dev)) until a release of SymPy, so it may be months between when your content is merged and when it goes live.
 
 If doing a project where there will be one main page and several similar sub-pages,
-* Create a template for the sub-pages for consistency and speed
+* Create a template for the sub-pages for consistency and speed of drafting
 * Realize that there may be merge conflicts if sub-page pull requests affect the main page
 * Because your pull requests may not be merged for a while, realize that you will need to go into your open pull requests to get content that you need in others
 * Let your mentor know which pull requests are blockers, that is, you need them to be merged before you can complete another one (typically because the second pull request needs to link to the first)
 
-Regarding project management, I would recommend the technical writer contact SymPy's sponsoring organization, NumFOCUS, as soon as the project is approved to get in place the contractor agreement to allow for timely transfer of funds from NumFOCUS (after they are received from Google) to the technical writer. Also, the technical writer should develop a metric to track their progress and check it against the time elapsed in the Season of Docs period. In [SymPy 2022 Season of Docs progress tracker Google Sheet](https://docs.google.com/spreadsheets/d/1p45JygXxqnF45dfXBCqZzq4oPcLpR8Ot6r4CbfvYKEg/edit?usp=sharing), I estimated that each new page was one unit of work, then estimated my progress on each page. For example, if I completed drafting the page, that might be 0.7 (70% complete); if I had addressed all existing comments and anticipating few or none until the pull request would be merged, that might be 0.9.
-
-In terms of tracking external metrics such as Google Search Console data, realize that your changes will not go live to the [canonical documentation site](https://docs.sympy.org/latest) (not the [dev site](https://docs.sympy.org/dev)) until a release of SymPy, so it may be months between when your content is merged and when it goes live.
+Regarding project management, I would recommend the technical writer contact SymPy's sponsoring organization, NumFOCUS, as soon as the project is approved, to get in place the contractor agreement to allow for timely transfer of funds from NumFOCUS (after they are received from Google) to the technical writer. Also, the technical writer should develop a metric to track their progress and check it against the time elapsed in the Season of Docs period. In [SymPy 2022 Season of Docs progress tracker Google Sheet](https://docs.google.com/spreadsheets/d/1p45JygXxqnF45dfXBCqZzq4oPcLpR8Ot6r4CbfvYKEg/edit?usp=sharing), I estimated that creating each new page was one unit of work, then estimated my progress on each page. For example, if I completed drafting the page, that might be 70% complete; if I had addressed all existing comments and anticipating few or none until the pull request would be merged, that might be 90% complete.
