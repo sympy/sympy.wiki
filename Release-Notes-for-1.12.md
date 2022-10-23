@@ -210,6 +210,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixes branch cut handling for pow._eval_as_leading_term and pow._eval_nseries method where new direction (ndir) being calculated with respect to base of the pow expression is real. ([#23715](https://github.com/sympy/sympy/pull/23715) by [@anutosh491](https://github.com/anutosh491))
 
 * sets
+  * Implemented `Contains(...).as_set()` ([#23950](https://github.com/sympy/sympy/pull/23950) by [@NotWearingPants](https://github.com/NotWearingPants))
+
   * Support simplifying `Intersection(Range(...), Rationals)`. ([#23941](https://github.com/sympy/sympy/pull/23941) by [@NotWearingPants](https://github.com/NotWearingPants))
 
 * solvers
