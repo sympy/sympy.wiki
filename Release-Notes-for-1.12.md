@@ -277,6 +277,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
 
 * other
+  * A new, user-friendly page on solving a matrix equation algebraically was added to the Guides section. ([#23951](https://github.com/sympy/sympy/pull/23951) by [@bertiewooster](https://github.com/bertiewooster))
+
   * A new, user-friendly page on solving a Diophantine equation (finding integer solutions to a polynomial equation) algebraically was added to the Guides section. ([#24051](https://github.com/sympy/sympy/pull/24051) by [@bertiewooster](https://github.com/bertiewooster))
 
   - an addition to documentation about Float. ([#24137](https://github.com/sympy/sympy/pull/24137) by [@metabiswadeep](https://github.com/metabiswadeep))
