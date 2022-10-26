@@ -121,6 +121,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * physics.mechanics
+  * Implemented the WeldJoint. ([#24177](https://github.com/sympy/sympy/pull/24177) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Added option to return kinematics and full mass matrix in implicit form in KanesMethod ([#23580](https://github.com/sympy/sympy/pull/23580) by [@zouhairm](https://github.com/zouhairm))
 
   * Added a SphericalJoint ([#24053](https://github.com/sympy/sympy/pull/24053) by [@TJStienstra](https://github.com/TJStienstra))
