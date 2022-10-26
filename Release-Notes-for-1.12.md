@@ -226,6 +226,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support simplifying `Intersection(Range(...), Rationals)`. ([#23941](https://github.com/sympy/sympy/pull/23941) by [@NotWearingPants](https://github.com/NotWearingPants))
 
 * solvers
+  * A bug in `checksol` was fixed. Previously in some cases exact incorrect solutions were reported as correct if substituting into the equation resulted in a small rational number. ([#24179](https://github.com/sympy/sympy/pull/24179) by [@NikhilSDate](https://github.com/NikhilSDate))
+
   * `solve_undetermined_coeffs` can identify coefficients in front of multivariate expressions ([#23925](https://github.com/sympy/sympy/pull/23925) by [@smichr](https://github.com/smichr))
 
   * specifying the independent variable is no longer mandatory when calling `solve_undetermined_coeffs` ([#23925](https://github.com/sympy/sympy/pull/23925) by [@smichr](https://github.com/smichr))
