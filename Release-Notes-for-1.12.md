@@ -58,6 +58,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
 * functions
+  * A bug in `cos.is_zero` was fixed. Previously `is_zero` would give incorrect results in some cases. ([#24219](https://github.com/sympy/sympy/pull/24219) by [@Ishanned](https://github.com/Ishanned))
+
   * `polylog` evaluates for a few more cases. ([#23938](https://github.com/sympy/sympy/pull/23938) by [@oscargus](https://github.com/oscargus))
 
   * `beta` evaluates directly for more cases. ([#23934](https://github.com/sympy/sympy/pull/23934) by [@oscargus](https://github.com/oscargus))
