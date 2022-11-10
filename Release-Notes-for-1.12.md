@@ -289,6 +289,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
 
 * other
+  * A new, user-friendly page on solving (finding the roots of) polynomial equations algebraically was added to the Guides section. ([#24013](https://github.com/sympy/sympy/pull/24013) by [@bertiewooster](https://github.com/bertiewooster))
+
   - Completely remove all usage/mentions of Travis CI. ([#24239](https://github.com/sympy/sympy/pull/24239) by [@asmeurer](https://github.com/asmeurer))
 
   * A new, user-friendly page on solving a matrix equation algebraically was added to the Guides section. ([#23951](https://github.com/sympy/sympy/pull/23951) by [@bertiewooster](https://github.com/bertiewooster))
