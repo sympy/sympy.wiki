@@ -170,6 +170,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Replace use of deprecated `Event.isSet()` method ([#24078](https://github.com/sympy/sympy/pull/24078) by [@chatcannon](https://github.com/chatcannon))
 
 * polys
+  * A bug that prevented printing elements of polynomial rings over the `EX` domain was fixed. ([#24248](https://github.com/sympy/sympy/pull/24248) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Made `roots_quintic()` accept quintics in general form (nonzero degree-4 coeff is now okay) ([#24094](https://github.com/sympy/sympy/pull/24094) by [@ForeverHaibara](https://github.com/ForeverHaibara) and [@smichr](https://github.com/smichr))
 
   * New `appellseqs` module generating Appell sequences: Bernoulli, central Bernoulli, Genocchi, Euler and André polynomials. ([#24014](https://github.com/sympy/sympy/pull/24014) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
