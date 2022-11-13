@@ -38,7 +38,7 @@ Solvers were tied for the top result of "what areas of SymPy do you feel are not
 The technical writer was Jeremy Monat
 ([@bertiewooster](https://github.com/bertiewooster)). Project mentoring
 was done by Aaron Meurer ([@asmeurer](https://github.com/asmeurer)), who is a
-core contributor to SymPy and a project maintainer. Aaron approached Jeremy based on Jeremy's previous documentation work with SymPy (contributing to the documentation four times to SymPy, and leading the selection of a new Sphinx documentation theme). We met every two weeks on a video call to discuss the project progress.
+core contributor to SymPy and a project maintainer. Aaron approached Jeremy based on Jeremy's previous documentation work with SymPy: contributing to the documentation four times to SymPy, and leading the selection of a new Sphinx documentation theme. We met every two weeks on a video call to discuss the project progress.
 
 ### Timeline
 <!-- Give a short overview of the timeline of your project (indicate estimated end date or intermediate milestones if project is ongoing). -->
