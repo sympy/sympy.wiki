@@ -32,6 +32,20 @@ Solvers were tied for the top result of "what areas of SymPy do you feel are not
 
 [Analysis of Google Search Console results](http://www.sympy.org/sympy-search-analytics/search-terms.html) revealed that the search terms involving solving could be grouped into categories such as _equation_ and _numerical_, and those categorized ranked by number of Google search impressions, providing a way to prioritize solving guides. The project maintainers, and the invited technical writer, agreed this was an area of interest.
 
+### Budget
+<!-- Include a short section on your budget. How did you estimate the work? Were there any unexpected expenses? Did you end up spending less than the grant award? Did you have other funds outside of Season of Docs that you were able to use? -->
+
+Our budget was straightforward:
+
+|                            Budget item                            |  Amount  | Running Total | Notes/justifications |
+|:-----------------------------------------------------------------:|:--------:|:-------------:|:--------------------:|
+| Technical writer develops user-facing solving page and sub-pages. | 15000.00 | 15000.00      |                      |
+
+TOTAL: 15000.00
+
+We estimated the work based on the number of hours we expected creating each page to take. We underestimated the number of hours per page; we kept the total number of hours constant at 300 by scaling back the number of pages. There were no unexpected expenses, and we spent the entire grant award. We did not have other funds outside of Season of Docs that we were able to use.
+*Aaron, is it relevant to mention your CZI grant as a source of funds for your time, or were those funds not used for this project?*
+
 ### Participants
 <!-- Who worked on this project (use usernames if requested by participants)? How did you find and hire your technical writer? How did you find other volunteers or paid participants? What roles did they have? Did anyone drop out? What did you learn about recruiting, communication, and project management? -->
 
@@ -91,7 +105,17 @@ We also got dozens of constructive comments on the new solving pages from the Sy
 
 In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created 8 sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
 
-*Note: Not all content will be included in canonical version of documentation until the next version of SymPy is released.*
+*Note: Not all content will be included in the canonical version of documentation until the next version of SymPy is released.*
+
+### Analysis
+
+<!-- What went well? What was unexpected? What hurdles or setbacks did you face? Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.) -->
+
+Many things went well: We developed a wide-ranging guide to solving different types of mathematical problems summarized on a home page and detailed on sub-pages, we came up with a template that worked well and we evolved over the project, and we got considerable feedback from the SymPy community. Even during the project, we linked to it in answer to user questions on the SymPy listserv.
+
+The most underestimated thing was the amount of time it took to create and refine new pages given feedback from the community.
+
+We consider the project very successful in terms of providing quality, math-focused guides for users to solve problems. In terms of the search traffic metric, it is too early to tell because the pages will not be in the canonical version of documentation until the next version of SymPy is released, and even after that there will be lag as search engines index and start to surface them.
 
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
