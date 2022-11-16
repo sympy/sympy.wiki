@@ -35,7 +35,7 @@ Solvers were tied for the top result of "what areas of SymPy do you feel are not
 ### Budget
 <!-- Include a short section on your budget. How did you estimate the work? Were there any unexpected expenses? Did you end up spending less than the grant award? Did you have other funds outside of Season of Docs that you were able to use? -->
 
-Our budget was straightforward:
+Our budget was straightforward and we kept to it:
 
 |                            Budget item                            |  Amount  | Running Total | Notes/justifications |
 |:-----------------------------------------------------------------:|:--------:|:-------------:|:--------------------:|
@@ -44,7 +44,6 @@ Our budget was straightforward:
 TOTAL: 15000.00
 
 We estimated the work based on the number of hours we expected creating each page to take. We underestimated the number of hours per page; we kept the total number of hours constant at 300 by scaling back the number of pages. There were no unexpected expenses, and we spent the entire grant award. We did not have other funds outside of Season of Docs that we were able to use.
-*Aaron, is it relevant to mention your CZI grant as a source of funds for your time, or were those funds not used for this project?*
 
 ### Participants
 <!-- Who worked on this project (use usernames if requested by participants)? How did you find and hire your technical writer? How did you find other volunteers or paid participants? What roles did they have? Did anyone drop out? What did you learn about recruiting, communication, and project management? -->
