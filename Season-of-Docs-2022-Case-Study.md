@@ -115,7 +115,7 @@ Many things went well: We developed a wide-ranging guide to solving different ty
 
 The most underestimated thing was the amount of time it took to create and refine new pages given feedback from the community.
 
-We consider the project very successful in terms of providing quality, math-focused guides for users to solve problems. In terms of the search traffic metric, it is too early to tell because the pages will not be in the canonical version of documentation until the next version of SymPy is released, and even after that there will be lag as search engines index and start to surface them.
+We consider the project very successful in terms of providing quality, example-rich, math-focused guides for users to solve problems and programmatically extract results. In terms of the search traffic metric, it is too early to tell because the pages will not be in the canonical version of documentation until the next version of SymPy is released, and even after that there will be lag as search engines index and start to surface the new pages.
 
 ### Summary
 <!-- In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with documentation? -->
