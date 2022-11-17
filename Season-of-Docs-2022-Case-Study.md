@@ -85,7 +85,7 @@ The original target was 15 solving sub-pages, but it soon became apparent that
 * some of the solving topics had a lot of overlap, so it made sense to put them on a single page, and simply describe all the grouped topics in a single row on the main page
 * there were not that many independent solving topics that merited their own page
 
-As a result, we revised the target to eight solving sub-pages, which we believe covers most of the topics that searchers seek based on Google Search Console data. We completed all of those pages.
+As a result, we revised the target to eight solving sub-pages, which we believe covers most of the topics that searchers seek based on Google Search Console data, plus one solving guidance page. We completed all of those pages.
 
 ## Metrics
 <!-- What metrics did you choose to measure the success of the project? Were
@@ -102,7 +102,7 @@ The canonical version of the solving guide has not yet appeared in Google Search
 
 We also got dozens of constructive comments on the new solving pages from the SymPy community via the pull request process. 
 
-In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created 8 sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance).
+In terms of content, we tracked the number of sub-pages created from the list of the types of solving needed based on priority. We created eight sub-pages, starting the most important (solve an equation algebraically, solve a system of equations algebraically, solve numerically, and solving guidance), plus one solving guidance page.
 
 *Note: Not all content will be included in the canonical version of documentation until the next version of SymPy is released.*
 
