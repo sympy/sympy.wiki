@@ -95,6 +95,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `zeta()` now simplifies for more sets of parameters. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
 * integrals
+  * Support integral steps for nested pow like (c*(a+b*x)**d)**e ([#23716](https://github.com/sympy/sympy/pull/23716) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * A bug in the `risch` integration routine was fixed. Previously in certain conditions involving complicated integrands the routine would fail with `AssertionError`. ([#23959](https://github.com/sympy/sympy/pull/23959) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * logic
