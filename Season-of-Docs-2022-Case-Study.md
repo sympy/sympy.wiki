@@ -1,4 +1,4 @@
-# Season of Docs 2022 Case Study -- _in progress_
+# Season of Docs 2022 Case Study
 <!-- Title -->
 Organization: [SymPy](Google-Season-of-Docs)
 
