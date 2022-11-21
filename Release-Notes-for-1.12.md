@@ -165,6 +165,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed incomplete expansion of TensorProduct if summands have scalar factors ([#24152](https://github.com/sympy/sympy/pull/24152) by [@Costor](https://github.com/Costor))
 
 * physics.units
+  * Changed _collect_factor_and_dimension dimension comparison to equivalent_dims instead of strict equality ([#24213](https://github.com/sympy/sympy/pull/24213) by [@blackyblack](https://github.com/blackyblack))
+
   * Fixed a bug with dimensionless power of exponent ([#24066](https://github.com/sympy/sympy/pull/24066) by [@blackyblack](https://github.com/blackyblack))
 
 * physics.wigner
