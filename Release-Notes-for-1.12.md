@@ -100,6 +100,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `zeta()` now simplifies for more sets of parameters. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
 * integrals
+  * BREAKING: manualintegrate internal data representation is changed ([#24282](https://github.com/sympy/sympy/pull/24282) by [@eagleoflqj](https://github.com/eagleoflqj))
+
   * corrected small errors in Laplace transform rules ([#24296](https://github.com/sympy/sympy/pull/24296) by [@hanspi42](https://github.com/hanspi42))
 
   * Support integral steps for nested pow like (c*(a+b*x)**d)**e ([#23716](https://github.com/sympy/sympy/pull/23716) by [@eagleoflqj](https://github.com/eagleoflqj))
