@@ -108,6 +108,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 
   * A bug in the `risch` integration routine was fixed. Previously in certain conditions involving complicated integrands the routine would fail with `AssertionError`. ([#23959](https://github.com/sympy/sympy/pull/23959) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* interactive
+  - Fix auto_int_to_Integer in the qtconsole. ([#24327](https://github.com/sympy/sympy/pull/24327) by [@asmeurer](https://github.com/asmeurer))
+
 * logic
   * `simplify_logic` now has a `dontcare` keyword argument for simplifying under don't care-conditions. ([#23986](https://github.com/sympy/sympy/pull/23986) by [@oscargus](https://github.com/oscargus))
 
