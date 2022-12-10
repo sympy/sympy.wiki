@@ -306,6 +306,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support increased verbosity in the doctest runner ([#24099](https://github.com/sympy/sympy/pull/24099) by [@skieffer](https://github.com/skieffer))
 
 * utilities
+  - Remove the use of the deprecated `numpy.distutils` in `ufuncify`. ([#24361](https://github.com/sympy/sympy/pull/24361) by [@asmeurer](https://github.com/asmeurer))
+
   * Faster generation of necklaces and bracelets. ([#24313](https://github.com/sympy/sympy/pull/24313) by [@Pontus-vB](https://github.com/Pontus-vB) and [@smichr](https://github.com/smichr))
 
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
