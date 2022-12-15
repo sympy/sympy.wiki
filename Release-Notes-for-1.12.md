@@ -38,6 +38,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 * codegen
   * `powm1` is now available for this enhanced precision math function. ([#24300](https://github.com/sympy/sympy/pull/24300) by [@bjodah](https://github.com/bjodah))
 
+* combinatorics
+  * Provide `PermutationGroup.is_dihedral` property ([#24384](https://github.com/sympy/sympy/pull/24384) by [@skieffer](https://github.com/skieffer))
+
 * concrete
   * Permitted expand to split sums and integrals with the force hint. ([#24002](https://github.com/sympy/sympy/pull/24002) by [@meganly](https://github.com/meganly))
 
