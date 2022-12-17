@@ -173,6 +173,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Implemented a central inertia setter. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
 
 * physics.quantum
+  * For `OrthogonalBra` / `OrthogonalKet` computing their inner product returns a correctly sympified result now ([#24403](https://github.com/sympy/sympy/pull/24403) by [@Costor](https://github.com/Costor))
+
   * IdentityOperator applied more stringently in qapply and speed up of IdentityGate ([#24237](https://github.com/sympy/sympy/pull/24237) by [@Costor](https://github.com/Costor))
 
   * In certain cases `qapply` would evaluate  `Ket * Operator` in expressions as `Operator * Ket`. This behavior could lead to incorrect results and has been removed. ([#24164](https://github.com/sympy/sympy/pull/24164) by [@Costor](https://github.com/Costor))
