@@ -35,6 +35,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 ## Changes
 
 
+* algebras
+  * added Matrix conversions to Quaternion. ([#24396](https://github.com/sympy/sympy/pull/24396) by [@evbernardes](https://github.com/evbernardes))
+
 * codegen
   * `powm1` is now available for this enhanced precision math function. ([#24300](https://github.com/sympy/sympy/pull/24300) by [@bjodah](https://github.com/bjodah))
 
