@@ -36,6 +36,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 
 
 * algebras
+  * Implemented homogeneous option to Quaternion.to_rotation_matrix ([#24382](https://github.com/sympy/sympy/pull/24382) by [@evbernardes](https://github.com/evbernardes))
+
   * Added two options to Quaternion.to_euler. ([#24402](https://github.com/sympy/sympy/pull/24402) by [@evbernardes](https://github.com/evbernardes))
 
   * added Matrix conversions to Quaternion. ([#24396](https://github.com/sympy/sympy/pull/24396) by [@evbernardes](https://github.com/evbernardes))
