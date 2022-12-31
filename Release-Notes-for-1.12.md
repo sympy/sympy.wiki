@@ -206,6 +206,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Replace use of deprecated `Event.isSet()` method ([#24078](https://github.com/sympy/sympy/pull/24078) by [@chatcannon](https://github.com/chatcannon))
 
 * polys
+  * symmetric_poly uses an explicit argument called polys ([#24453](https://github.com/sympy/sympy/pull/24453) by [@michelececcacci](https://github.com/michelececcacci))
+
   * A bug that prevented printing elements of polynomial rings over the `EX` domain was fixed. ([#24248](https://github.com/sympy/sympy/pull/24248) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Made `roots_quintic()` accept quintics in general form (nonzero degree-4 coeff is now okay) ([#24094](https://github.com/sympy/sympy/pull/24094) by [@ForeverHaibara](https://github.com/ForeverHaibara) and [@smichr](https://github.com/smichr))
