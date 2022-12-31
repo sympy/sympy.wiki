@@ -331,6 +331,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support increased verbosity in the doctest runner ([#24099](https://github.com/sympy/sympy/pull/24099) by [@skieffer](https://github.com/skieffer))
 
 * utilities
+  - Added `sequence_partitions`, `sequence_partitions_empty` for generic partitioning of sequence into bins, with the option to partition into empty sequence respectively. ([#24437](https://github.com/sympy/sympy/pull/24437) by [@sylee957](https://github.com/sylee957))
+
   - Remove the use of the deprecated `numpy.distutils` in `ufuncify`. ([#24361](https://github.com/sympy/sympy/pull/24361) by [@asmeurer](https://github.com/asmeurer))
 
   * Faster generation of necklaces and bracelets. ([#24313](https://github.com/sympy/sympy/pull/24313) by [@Pontus-vB](https://github.com/Pontus-vB) and [@smichr](https://github.com/smichr))
