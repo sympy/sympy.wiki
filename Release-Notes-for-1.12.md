@@ -48,6 +48,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `powm1` is now available for this enhanced precision math function. ([#24300](https://github.com/sympy/sympy/pull/24300) by [@bjodah](https://github.com/bjodah))
 
 * combinatorics
+  * Fix a bug in checking whether a PermutationGroup is cyclic. Previously this would return True incorrectly in some cases. ([#24455](https://github.com/sympy/sympy/pull/24455) by [@skieffer](https://github.com/skieffer))
+
   * Fix a bug in forming a group homomorphism with PermutationGroup as domain. Previously this would raise ValueError incorrectly in some cases. ([#24443](https://github.com/sympy/sympy/pull/24443) by [@skieffer](https://github.com/skieffer))
 
   * Provide `PermutationGroup.is_dihedral` property ([#24384](https://github.com/sympy/sympy/pull/24384) by [@skieffer](https://github.com/skieffer))
