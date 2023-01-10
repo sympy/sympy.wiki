@@ -62,6 +62,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * Assumptions queries on large Muls were made more efficient e.g. given `m = Mul(*symbols('x:1000'))` a first call to `m.is_zero` is around 10x faster. Assumptions queries often happen implicitly so this can have a broad effect on the speed of operations with large expressions. ([#24485](https://github.com/sympy/sympy/pull/24485) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed `with evaluate(False)` not working with negation of addition. ([#24303](https://github.com/sympy/sympy/pull/24303) by [@sylee957](https://github.com/sylee957))
 
   * Fixes incorrect results for Mod with float factors ([#24250](https://github.com/sympy/sympy/pull/24250) by [@praneethratna](https://github.com/praneethratna))
