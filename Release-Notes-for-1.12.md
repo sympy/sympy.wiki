@@ -366,6 +366,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support increased verbosity in the doctest runner ([#24099](https://github.com/sympy/sympy/pull/24099) by [@skieffer](https://github.com/skieffer))
 
 * utilities
+  - BREAKING: Removed deprecated `source` function. This had been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24502](https://github.com/sympy/sympy/pull/24502) by [@sylee957](https://github.com/sylee957))
+
   - Added `sequence_partitions`, `sequence_partitions_empty` for generic partitioning of sequence into bins, with the option to partition into empty sequence respectively. ([#24437](https://github.com/sympy/sympy/pull/24437) by [@sylee957](https://github.com/sylee957))
 
   - Remove the use of the deprecated `numpy.distutils` in `ufuncify`. ([#24361](https://github.com/sympy/sympy/pull/24361) by [@asmeurer](https://github.com/asmeurer))
