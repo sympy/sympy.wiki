@@ -38,6 +38,10 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 * matrices
   - BREAKING: Removed the support of non row or column matrix in `Matrix.dot` after the deprecation cycle. Now `Matrix([[1, 2], [3, 4]]).dot(Matrix([[5, 6], [7, 8]]))` should not work. ([#24498](https://github.com/sympy/sympy/pull/24498) by [@sylee957](https://github.com/sylee957))
 
+* physics.units
+  - BREAKING: Removed deprecated arguments `dimension, scale_factor` for `Quantity`. These have been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24499](https://github.com/sympy/sympy/pull/24499) by [@sylee957](https://github.com/sylee957))
+  - BREAKING: Removed deprecated methods `set_dimension, set_scale_factor, get_dimensional_expr`, `collect_factor_and_dimension` from `Quantity`. These have been deprecated and giving out DeprecationWarning since SymPy 1.5. ([#24499](https://github.com/sympy/sympy/pull/24499) by [@sylee957](https://github.com/sylee957))
+
 ## Changes
 
 
