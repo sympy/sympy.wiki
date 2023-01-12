@@ -210,6 +210,10 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed incomplete expansion of TensorProduct if summands have scalar factors ([#24152](https://github.com/sympy/sympy/pull/24152) by [@Costor](https://github.com/Costor))
 
 * physics.units
+  - BREAKING: Removed deprecated arguments `dimension, scale_factor` for `Quantity`. These have been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24499](https://github.com/sympy/sympy/pull/24499) by [@sylee957](https://github.com/sylee957))
+
+  - BREAKING: Removed deprecated methods `set_dimension, set_scale_factor, get_dimensional_expr`, `collect_factor_and_dimension` from `Quantity`. These have been deprecated and giving out DeprecationWarning since SymPy 1.5. ([#24499](https://github.com/sympy/sympy/pull/24499) by [@sylee957](https://github.com/sylee957))
+
   * Added electron rest mass unit ([#24463](https://github.com/sympy/sympy/pull/24463) by [@1e9abhi1e10](https://github.com/1e9abhi1e10))
 
   *  fixed numerical error in conversion of statcoulomb and coulomb ([#24325](https://github.com/sympy/sympy/pull/24325) by [@1e9abhi1e10](https://github.com/1e9abhi1e10) and [@smichr](https://github.com/smichr))
