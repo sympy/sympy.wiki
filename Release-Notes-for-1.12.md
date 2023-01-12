@@ -136,6 +136,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `simplify_logic` now has a `dontcare` keyword argument for simplifying under don't care-conditions. ([#23986](https://github.com/sympy/sympy/pull/23986) by [@oscargus](https://github.com/oscargus))
 
 * matrices
+  - Removed the support of non row or column matrix in `Matrix.dot` after the deprecation cycle. Now `Matrix([[1, 2], [3, 4]]).dot(Matrix([[5, 6], [7, 8]]))` should not work. ([#24498](https://github.com/sympy/sympy/pull/24498) by [@sylee957](https://github.com/sylee957))
+
   - Made ``ShapeError`` messages more readable for users. ([#24161](https://github.com/sympy/sympy/pull/24161) by [@sylee957](https://github.com/sylee957))
 
 * parsing
