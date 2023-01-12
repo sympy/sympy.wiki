@@ -356,6 +356,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 
   * `solve_undetermined_coeffs` now enforces that the coefficient system is linear in parameters; systems that are nonlinear in parameters will have to be created explicitly and passed to `solve` for a solution. ([#23699](https://github.com/sympy/sympy/pull/23699) by [@smichr](https://github.com/smichr))
 
+* strategies
+  - Added type annotations for functions in `strategies.core`. ([#24501](https://github.com/sympy/sympy/pull/24501) by [@sylee957](https://github.com/sylee957))
+
 * tensor
   * Fixed bug in printing TensMul. ([#24474](https://github.com/sympy/sympy/pull/24474) by [@Kishore96in](https://github.com/Kishore96in))
 
