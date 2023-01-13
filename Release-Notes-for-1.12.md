@@ -42,6 +42,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   - BREAKING: Removed deprecated arguments `dimension, scale_factor` for `Quantity`. These have been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24499](https://github.com/sympy/sympy/pull/24499) by [@sylee957](https://github.com/sylee957))
   - BREAKING: Removed deprecated methods `set_dimension, set_scale_factor, get_dimensional_expr`, `collect_factor_and_dimension` from `Quantity`. These have been deprecated and giving out DeprecationWarning since SymPy 1.5. ([#24499](https://github.com/sympy/sympy/pull/24499) by [@sylee957](https://github.com/sylee957))
 
+* utilities
+  - BREAKING: Removed deprecated `source` function. This had been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24502](https://github.com/sympy/sympy/pull/24502) by [@sylee957](https://github.com/sylee957))
+
 ## Changes
 
 
