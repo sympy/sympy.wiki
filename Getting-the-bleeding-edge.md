@@ -84,13 +84,3 @@ git reset --hard
 ```
 
 will clear the changes, but **WARNING: THIS WILL PERMANENTLY REVERT ALL CHANGES IN THE REPOSITORY TO THEIR ORIGINAL STATE.** If you are trying to develop for sympy, you will need to use git branches and git commit.  See our [[Development Workflow]] page, the GitHub documentation, or any git tutorial online.
-
-## Python 3
-
-If you want to work in Python 3, you will need to run
-
-```bash
-./bin/use2to3
-```
-
-after each pull, and then work from the `py3k-sympy` directory. 
