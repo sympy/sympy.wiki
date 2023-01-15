@@ -153,6 +153,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `simplify_logic` now has a `dontcare` keyword argument for simplifying under don't care-conditions. ([#23986](https://github.com/sympy/sympy/pull/23986) by [@oscargus](https://github.com/oscargus))
 
 * matrices
+  * Added 3D rotation matrices for counterclockwise rotation. ([#24529](https://github.com/sympy/sympy/pull/24529) by [@evbernardes](https://github.com/evbernardes))
+
   - Removed `clear_cache, clear_subproduct` keyword argument from `is_diagonalizable` which was deprecated after SymPy 1.4. ([#24525](https://github.com/sympy/sympy/pull/24525) by [@sylee957](https://github.com/sylee957))
 
   - Removed `rows, cols` keyword argument from `jordan_block` which was deprecated after SymPy 1.4. ([#24525](https://github.com/sympy/sympy/pull/24525) by [@sylee957](https://github.com/sylee957))
