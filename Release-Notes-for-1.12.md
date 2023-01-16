@@ -77,6 +77,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * Fixed a bug where the core assumptions system would sometimes alter the random seed during assumptions queries. Now assumptions queries use a separate RNG. ([#24521](https://github.com/sympy/sympy/pull/24521) by [@jan-philipp-hoffmann](https://github.com/jan-philipp-hoffmann))
+
   - Made `rhs` parameter from `Eq` required. It was optional before, but was deprecated after SymPy 1.5. ([#24527](https://github.com/sympy/sympy/pull/24527) by [@sylee957](https://github.com/sylee957))
 
   * Assumptions queries on large Muls were made more efficient e.g. given `m = Mul(*symbols('x:1000'))` a first call to `m.is_zero` is around 10x faster. Assumptions queries often happen implicitly so this can have a broad effect on the speed of operations with large expressions. ([#24485](https://github.com/sympy/sympy/pull/24485) by [@oscarbenjamin](https://github.com/oscarbenjamin))
