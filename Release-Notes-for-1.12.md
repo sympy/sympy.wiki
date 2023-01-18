@@ -155,6 +155,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `simplify_logic` now has a `dontcare` keyword argument for simplifying under don't care-conditions. ([#23986](https://github.com/sympy/sympy/pull/23986) by [@oscargus](https://github.com/oscargus))
 
 * matrices
+  * Implemented `rot_givens` to compute givens rotation matrix. ([#24535](https://github.com/sympy/sympy/pull/24535) by [@evbernardes](https://github.com/evbernardes))
+
   - Allowed creating of `MatAdd`, `MatMul`, `MatPow`, `Inverse` and `HadamardProduct` with more general matrix shape. For example, previously, `MatrixSymbol('A', m, n)**2` for symbolic shape `m, n` didn't work. ([#24168](https://github.com/sympy/sympy/pull/24168) by [@sylee957](https://github.com/sylee957))
 
   * Added 3D rotation matrices for counterclockwise rotation. ([#24529](https://github.com/sympy/sympy/pull/24529) by [@evbernardes](https://github.com/evbernardes))
