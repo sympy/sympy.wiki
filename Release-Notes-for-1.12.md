@@ -258,6 +258,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Replace use of deprecated `Event.isSet()` method ([#24078](https://github.com/sympy/sympy/pull/24078) by [@chatcannon](https://github.com/chatcannon))
 
 * polys
+  * Added a `PolyElement.symmetrize()` method for sparse symmetrization. ([#24541](https://github.com/sympy/sympy/pull/24541) by [@skieffer](https://github.com/skieffer))
+
   * Repaired a bug with `PolyElement.as_expr()`, so that it now accepts symbols. ([#24539](https://github.com/sympy/sympy/pull/24539) by [@skieffer](https://github.com/skieffer))
 
   * symmetric_poly uses an explicit argument called polys ([#24453](https://github.com/sympy/sympy/pull/24453) by [@michelececcacci](https://github.com/michelececcacci))
