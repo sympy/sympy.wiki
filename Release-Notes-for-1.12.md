@@ -193,6 +193,10 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * physics.mechanics
+  * Added the option to attach a frame to `Particle`. ([#24238](https://github.com/sympy/sympy/pull/24238) by [@TJStienstra](https://github.com/TJStienstra))
+
+  * Improve the bodies printable representation given by `repr` ([#24238](https://github.com/sympy/sympy/pull/24238) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Improve error messaging on invalid coordinates. ([#24192](https://github.com/sympy/sympy/pull/24192) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Implemented the WeldJoint. ([#24177](https://github.com/sympy/sympy/pull/24177) by [@TJStienstra](https://github.com/TJStienstra))
