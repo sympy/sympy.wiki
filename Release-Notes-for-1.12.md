@@ -101,6 +101,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
 
   * `Basic.has_xfree` has been added. Like `xreplace`, it targets only full expression matching ([#23821](https://github.com/sympy/sympy/pull/23821) by [@smichr](https://github.com/smichr))
 
+  * Fixed a bug where rational number is constructed wrong from the string. Now `Rational('0.5', '100')` correctly gives ``Rational(1, 200)`` ([#24562](https://github.com/sympy/sympy/pull/24562) by [@1e9abhi1e10](https://github.com/1e9abhi1e10))
+
 * functions
   * A bug in `cos.is_zero` was fixed. Previously `is_zero` would give incorrect results in some cases. ([#24219](https://github.com/sympy/sympy/pull/24219) by [@Ishanned](https://github.com/Ishanned))
 
