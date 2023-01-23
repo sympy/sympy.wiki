@@ -277,6 +277,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * New `appellseqs` module generating Appell sequences: Bernoulli, central Bernoulli, Genocchi, Euler and André polynomials. ([#24014](https://github.com/sympy/sympy/pull/24014) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
 * printing
+  * Added support for Si(x) and Ci(x) for using lambdify() ([#24571](https://github.com/sympy/sympy/pull/24571) by [@sayan9800](https://github.com/sayan9800))
+
   * Fix str of sum involving negative quantities. ([#24030](https://github.com/sympy/sympy/pull/24030) by [@Ishanned](https://github.com/Ishanned))
 
   * Fixed latex printing of multiplication with evaluate(False). ([#24091](https://github.com/sympy/sympy/pull/24091) by [@cocolato](https://github.com/cocolato))
