@@ -137,6 +137,7 @@ projects below that you would be willing to mentor.
 * Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
 * Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
 * Mohit Gupta - mohitgupta6678@gmail.com
+* Sam Brockie - sambrockie@icloud.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`, `sympy.codegen`, `sympy.utilities.lambdify`/`codegen`/`autowrap`)
 
 # Table of Contents
 
