@@ -141,6 +141,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * `zeta()` now simplifies for more sets of parameters. ([#23973](https://github.com/sympy/sympy/pull/23973) by [@Parcly-Taxel](https://github.com/Parcly-Taxel))
 
 * geometry
+  * fixes memory leak caused by unnecessarily creating new Dummies ([#24586](https://github.com/sympy/sympy/pull/24586) by [@smichr](https://github.com/smichr))
+
   - BREAKING: Removed the `'k'` argument to `Line3D.equation` after following deprecation policy. ([#24497](https://github.com/sympy/sympy/pull/24497) by [@sylee957](https://github.com/sylee957))
 
 * integrals
