@@ -146,6 +146,10 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   - BREAKING: Removed the `'k'` argument to `Line3D.equation` after following deprecation policy. ([#24497](https://github.com/sympy/sympy/pull/24497) by [@sylee957](https://github.com/sylee957))
 
 * integrals
+  * Introduces a rule engine for the inverse Laplace transform and rules for dealing with rational functions and time delays. Outputs containing `DiracDelta` will change a lot; this is because up to now many of those results were mathermatically incorrect. ([#24579](https://github.com/sympy/sympy/pull/24579) by [@hanspi42](https://github.com/hanspi42))
+
+  * Improves the speed of simple rules in Laplace transform. ([#24579](https://github.com/sympy/sympy/pull/24579) by [@hanspi42](https://github.com/hanspi42))
+
   * Improved algorithm for the Laplace transform; `noconds=False` will now always return conditions. Several small errors were corrected, many convergence planes will change, and some results will change as well. May new rules have been added to improve the speed and completeness of computing Laplace transforms. ([#24492](https://github.com/sympy/sympy/pull/24492) by [@hanspi42](https://github.com/hanspi42))
 
   * BREAKING CHANGE: The `LaplaceTransform.doit()` method now default to `noconds=True`. This means that calling `doit` returns an expression for the transformed function rather than a tuple with the convergence conditions. This is a bug fix because having `doit` return a tuple breaks using an unevaluated LaplaceTransform as part of an expression (e.g. `(2*LaplaceTransform(exp(t), t, s) - 1).doit()` previously failed because of the tuple). Although this is a bug fix it would likely break any code that currently uses `LaplaceTransform.doit()` directly and depends on the default value of `noconds`. Explicitly setting `noconds` or using the `laplace_transform` function will work the same way as in previous versions of SymPy. ([#24492](https://github.com/sympy/sympy/pull/24492) by [@hanspi42](https://github.com/hanspi42))
