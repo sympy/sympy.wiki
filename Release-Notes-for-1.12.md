@@ -242,6 +242,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Implemented a central inertia setter. ([#23982](https://github.com/sympy/sympy/pull/23982) by [@TJStienstra](https://github.com/TJStienstra))
 
 * physics.quantum
+  * Fixed a bug with power of hermitian operator that is also unitary. Power was incorrect if exponent was not an explicit integer. ([#24603](https://github.com/sympy/sympy/pull/24603) by [@Costor](https://github.com/Costor))
+
   * A missing argument has been fixed in the method `_apply_operator_<ket>()` of some operators ([#24404](https://github.com/sympy/sympy/pull/24404) by [@Costor](https://github.com/Costor))
 
   * For `OrthogonalBra` / `OrthogonalKet` computing their inner product returns a correctly sympified result now ([#24403](https://github.com/sympy/sympy/pull/24403) by [@Costor](https://github.com/Costor))
