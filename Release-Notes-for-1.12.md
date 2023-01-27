@@ -405,6 +405,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   - Added type annotations for functions in `strategies.core`. ([#24501](https://github.com/sympy/sympy/pull/24501) by [@sylee957](https://github.com/sylee957))
 
 * tensor
+  * Added wildcard classes WildTensorHead and WildTensorIndex that can be used to match and replace tensor expressions. ([#24321](https://github.com/sympy/sympy/pull/24321) by [@Kishore96in](https://github.com/Kishore96in))
+
   * Fixed bug in printing TensMul. ([#24474](https://github.com/sympy/sympy/pull/24474) by [@Kishore96in](https://github.com/Kishore96in))
 
 * testing
