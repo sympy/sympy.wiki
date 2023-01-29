@@ -104,8 +104,6 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed a bug where rational number is constructed wrong from the string. Now `Rational('0.5', '100')` correctly gives ``Rational(1, 200)`` ([#24562](https://github.com/sympy/sympy/pull/24562) by [@1e9abhi1e10](https://github.com/1e9abhi1e10))
 
 * functions
-  * Added `bilinear`, a function for the bilinear transform discretization of a continuous transfer function from Control API. ([#24558](https://github.com/sympy/sympy/pull/24558) by [@zolabar](https://github.com/zolabar))
-
   - Fixed slowdown issues of initial run caused by evaluating `cos(pi/257)` eagerly even if it is not needed. Now, `cos(x + pi/6).expand(trig=True)` gives more faster result. ([#24566](https://github.com/sympy/sympy/pull/24566) by [@sylee957](https://github.com/sylee957))
 
   * A bug in `cos.is_zero` was fixed. Previously `is_zero` would give incorrect results in some cases. ([#24219](https://github.com/sympy/sympy/pull/24219) by [@Ishanned](https://github.com/Ishanned))
@@ -202,6 +200,9 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Added the `solve_for_torsion` method and the `angular_deflection` property in the `Beam3D` class. ([#23868](https://github.com/sympy/sympy/pull/23868) by [@AdvaitPote](https://github.com/AdvaitPote))
 
   * Added the `solve` method for solving a given `truss` for its reaction loads and internal forces. ([#23755](https://github.com/sympy/sympy/pull/23755) by [@AdvaitPote](https://github.com/AdvaitPote))
+
+* physics.control
+  * Added `bilinear`, a function for the bilinear transform discretization of a continuous transfer function from Control API. ([#24558](https://github.com/sympy/sympy/pull/24558) by [@zolabar](https://github.com/zolabar))
 
 * physics.hep
   * Fixed a bug in gamma_matrices.kahane_simplify() when there is more than one uncontracted gamma matrix before the first contracted gamma matrix. ([#23824](https://github.com/sympy/sympy/pull/23824) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
