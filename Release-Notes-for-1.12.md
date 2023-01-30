@@ -146,6 +146,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   - BREAKING: Removed the `'k'` argument to `Line3D.equation` after following deprecation policy. ([#24497](https://github.com/sympy/sympy/pull/24497) by [@sylee957](https://github.com/sylee957))
 
 * integrals
+  * Time-derivative rule implemented for the inverse Laplace transform ([#24628](https://github.com/sympy/sympy/pull/24628) by [@hanspi42](https://github.com/hanspi42))
+
   *  `laplace_transform` can now handle partial derivatives of functions with more than one argument. ([#24623](https://github.com/sympy/sympy/pull/24623) by [@hanspi42](https://github.com/hanspi42))
 
   * Introduces a rule engine for the inverse Laplace transform and rules for dealing with rational functions and time delays. Outputs containing `DiracDelta` will change a lot; this is because up to now many of those results were mathermatically incorrect. ([#24579](https://github.com/sympy/sympy/pull/24579) by [@hanspi42](https://github.com/hanspi42))
