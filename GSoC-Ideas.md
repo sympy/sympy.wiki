@@ -138,6 +138,7 @@ projects below that you would be willing to mentor.
 * Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
 * Mohit Gupta - mohitgupta6678@gmail.com
 * Sam Brockie - sambrockie@icloud.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`, `sympy.codegen`, `sympy.utilities.lambdify`/`codegen`/`autowrap`)
+* Nikhil Maan - nikhilmaan22@gmail.com
 
 # Table of Contents
 
