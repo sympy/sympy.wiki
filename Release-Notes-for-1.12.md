@@ -366,6 +366,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Implemented inverse option for trigsimp ([#24411](https://github.com/sympy/sympy/pull/24411) by [@evbernardes](https://github.com/evbernardes))
 
 * solvers
+  * Duplicate solutions are now filtered out more consistently by `solve`. ([#24617](https://github.com/sympy/sympy/pull/24617) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * solveset automatically applies expand_log when generator is Rational**f(x) ([#24413](https://github.com/sympy/sympy/pull/24413) by [@smichr](https://github.com/smichr))
 
   * A bug in `checksol` was fixed. Previously in some cases exact incorrect solutions were reported as correct if substituting into the equation resulted in a small rational number. ([#24179](https://github.com/sympy/sympy/pull/24179) by [@NikhilSDate](https://github.com/NikhilSDate))
