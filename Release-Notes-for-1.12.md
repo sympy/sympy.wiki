@@ -216,6 +216,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Fixed a bug in finding traces of sums of products of GammaMatrix mixed with other factors. (#13636) ([#23786](https://github.com/sympy/sympy/pull/23786) by [@glenn-horton-smith](https://github.com/glenn-horton-smith))
 
 * physics.mechanics
+  * Implement dedicated load classes. ([#24641](https://github.com/sympy/sympy/pull/24641) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Added an more intuitive Inertia object. ([#24588](https://github.com/sympy/sympy/pull/24588) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Added compatibility of `Particle` and `RigidBody` with the joints framework. ([#24550](https://github.com/sympy/sympy/pull/24550) by [@TJStienstra](https://github.com/TJStienstra))
