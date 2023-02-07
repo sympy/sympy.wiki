@@ -77,6 +77,12 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * `Basic` no longer uses the `ManagedProperties` and `BasicMeta` metaclasses and is now just an ordinary class whose metaclass is type. ([#24670](https://github.com/sympy/sympy/pull/24670) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * DEPRECATION: The `ManagedProperties` metaclass is now deprecated. This used to be the metaclass for `Basic` but is no longer needed since `Basic` does not use metaclasses. Any code using this must be making metaclasses and should just subclass `type` instead of `ManagedProperties`. ([#24670](https://github.com/sympy/sympy/pull/24670) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * BREAKING CHANGE: The `BasicMeta` metaclass was removed. There has never been a good reason for downstream code to use this metaclass since `ManagedProperties` was the metaclass for `Basic`. Now `Basic` does not use any metaclasses so any downstream code that wants to use metaclasses should just use `type` rather than `ManagedProperties`. ([#24670](https://github.com/sympy/sympy/pull/24670) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed a bug where the core assumptions system would sometimes alter the random seed during assumptions queries. Now assumptions queries use a separate RNG. ([#24521](https://github.com/sympy/sympy/pull/24521) by [@jan-philipp-hoffmann](https://github.com/jan-philipp-hoffmann))
 
   - Made `rhs` parameter from `Eq` required. It was optional before, but was deprecated after SymPy 1.5. ([#24527](https://github.com/sympy/sympy/pull/24527) by [@sylee957](https://github.com/sylee957))
