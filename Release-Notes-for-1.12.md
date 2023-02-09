@@ -375,6 +375,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support simplifying `Intersection(Range(...), Rationals)`. ([#23941](https://github.com/sympy/sympy/pull/23941) by [@NotWearingPants](https://github.com/NotWearingPants))
 
 * simplify
+  * fixed a comparison x < 0 to x.is_negative to avoid type error for non-real x ([#24531](https://github.com/sympy/sympy/pull/24531) by [@Costor](https://github.com/Costor))
+
   * Implemented inverse option for trigsimp ([#24411](https://github.com/sympy/sympy/pull/24411) by [@evbernardes](https://github.com/evbernardes))
 
 * solvers
