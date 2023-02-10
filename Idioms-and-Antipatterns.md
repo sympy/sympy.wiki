@@ -216,29 +216,27 @@ There are several ways to create Symbols:
 There are also some variations on the above.  For example, 7 can also be
 spelled `symbols('x,y,z')` or `symbols('x:z')`.
 
-The recommended way to create Symbols is to use `symbols`, i.e.,
-number 7. Some of the other methods are useful when working interactively, but
-should be avoided when writing more permanent code.  Here is a discussion on
-each of the above:
+The recommended way to create Symbols is to use `Symbol` for single symbol and `symbols` for multiple symbols,  
+i.e., number 7. Some of the other methods are useful when working interactively, 
+but should be avoided when writing more permanent code.  
+Here is a discussion on each of the above:
 
 1. **`x = Symbol('x')`**
 
-   This way is actually the next best way, and if you are only creating a
-   single Symbol, it is fine. `Symbol` is the class of Symbol, so creating a
-   Symbol this way calls the constructor directly.  The primary disadvantage
-   of this method is that it does not generalize easily to creating multiple
-   Symbols.  The one situation where this method is convenient is if you wish to
+   This way is a good way for creating a single Symbol. 
+   `Symbol` is the class of Symbol, so creating a Symbol this way calls the constructor directly.
+   The one situation where this method is more convenient than `symbols` is if you wish to
    create a Symbol with a character in the name that will be parsed by
-   `symbols`, such as a space, `,`, or `:`. (To do this with `symbols` requires
-   escaping the special characters.)
+   `symbols`, such as a space, `,`, or `:`. 
+   (To do this with `symbols` requires escaping the special characters.)
 
 2. **`x, y, z = map(Symbol, 'xyz')`**
 
    There is no reason to do this. Just use `symbols` instead.  It is easier to
    read, and has nice syntax for things like numbered symbols (see below).
    Also, `map` works differently than `symbols` (if you put in space, you will
-   get the wrong thing), and it is harder to create multicharacter Symbols
-   with this method.
+   get the wrong thing), and it is harder to create multi character Symbols
+   with this method. 
 
 3. **`var('x y z')`**
 
@@ -282,9 +280,9 @@ each of the above:
 
 7. **`x, y, z = symbols('x y z')`**
 
-   This is the best way to create Symbols.  It works for single symbols (`x =
-   symbols('x')`), but generalizes easily to multiple symbols.  It has
-   convenient syntax for creating multiple Symbols at once. For example,
+   This is the best way to create multiple Symbols. 
+   It works for single symbols (`x = symbols('x')`), but generalizes easily to multiple symbols.  
+   It has convenient syntax for creating multiple Symbols at once. For example,
    `symbols('x0:5')`, or just `symbols('x:5')` will create `x0, x1, x2, x3,
    x4`.  `symbols('a:z')` will create a Symbol for every lowercase letter in
    the English alphabet.  `symbols` also generalizes to other `Symbol`-like
@@ -292,14 +290,22 @@ each of the above:
    argument).  Just use `x, y, z = symbols('x y z', cls=Dummy)`. See the
    docstring of `symbols` for more information on what this function can do.
 
+8. **`map(Symbol, ['x', 'y', 'z'])`** or **``[Symbol(s) for s in ['x', 'y', 'z']]``**
+   
+   This has disadvantage over ``symbols`` for simple cases because it is longer to write down,
+   However, if you have a program that generates the names of symbols as list of strings,
+   it is sufficient to use iteration, list comprehension, or map to generate the symbol instances because
+   it guarantees to preserve the structure of the list.
+   It is rather not recommended to use ``symbols`` for that case because the parser can break down the names.
+
 In summary
 
 **Don't**
 
-Don't use `map(Symbols, 'xyz')` or `sympify` (2 or 5) to create Symbols.
+Don't use `sympify` (2 or 5) to create Symbols.
 
 **Do**
 
-Do use `symbols` (number 7). If you are working strictly interactively, use `var`
-or `isympy -a` to avoid the hassle of creating symbols.  `Symbol('x')` and
-`from sympy.abc import x` are OK, but are not as general as `symbols`.
+Do use `symbols` (number 7). 
+If you are working strictly interactively, use `var` or `isympy -a` to avoid the hassle of creating symbols. 
+`Symbol('x')` and `from sympy.abc import x` are OK, but are not as general as `symbols`.
