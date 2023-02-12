@@ -154,6 +154,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   - BREAKING: Removed the `'k'` argument to `Line3D.equation` after following deprecation policy. ([#24497](https://github.com/sympy/sympy/pull/24497) by [@sylee957](https://github.com/sylee957))
 
 * integrals
+  * The Laplace transform now has better rules for dealing with trigonometric functions and their products. ([#24642](https://github.com/sympy/sympy/pull/24642) by [@hanspi42](https://github.com/hanspi42) and [@sylee957](https://github.com/sylee957))
+
   * Time-derivative rule implemented for the inverse Laplace transform ([#24628](https://github.com/sympy/sympy/pull/24628) by [@hanspi42](https://github.com/hanspi42))
 
   *  `laplace_transform` can now handle partial derivatives of functions with more than one argument. ([#24623](https://github.com/sympy/sympy/pull/24623) by [@hanspi42](https://github.com/hanspi42))
