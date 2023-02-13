@@ -301,6 +301,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Replace use of deprecated `Event.isSet()` method ([#24078](https://github.com/sympy/sympy/pull/24078) by [@chatcannon](https://github.com/chatcannon))
 
 * polys
+  * Add a `galois_group()` function, supporting polynomials up through degree 6. ([#24420](https://github.com/sympy/sympy/pull/24420) by [@skieffer](https://github.com/skieffer))
+
   * Added the Lenstra–Lenstra–Lovász (LLL) lattice basis reduction algorithm. ([#24572](https://github.com/sympy/sympy/pull/24572) by [@erdos4d](https://github.com/erdos4d))
 
   * Added a `PolyElement.symmetrize()` method for sparse symmetrization. ([#24541](https://github.com/sympy/sympy/pull/24541) by [@skieffer](https://github.com/skieffer))
