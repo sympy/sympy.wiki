@@ -469,6 +469,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Added macOS platform support for compilation module ([#24059](https://github.com/sympy/sympy/pull/24059) by [@vxst](https://github.com/vxst))
 
 * other
+  * Fixed a lot of redirected and broken links in the SymPy docs. ([#24702](https://github.com/sympy/sympy/pull/24702) by [@theWiseAman](https://github.com/theWiseAman))
+
   * A new, user-friendly page on solving a system of equations algebraically was added to the Guides section. ([#23916](https://github.com/sympy/sympy/pull/23916) by [@bertiewooster](https://github.com/bertiewooster))
 
   * A new, user-friendly page on solving (finding the roots of) polynomial equations algebraically was added to the Guides section. ([#24013](https://github.com/sympy/sympy/pull/24013) by [@bertiewooster](https://github.com/bertiewooster))
