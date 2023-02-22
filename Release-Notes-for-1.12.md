@@ -458,6 +458,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support increased verbosity in the doctest runner ([#24099](https://github.com/sympy/sympy/pull/24099) by [@skieffer](https://github.com/skieffer))
 
 * utilities
+  * Added a new parameter, `docstring_limit`, to `lambdify` that allows users to control the size of expressions that are included as fully rendered in the docstring. ([#24754](https://github.com/sympy/sympy/pull/24754) by [@brocksam](https://github.com/brocksam))
+
   - BREAKING: Removed deprecated `source` function. This had been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24502](https://github.com/sympy/sympy/pull/24502) by [@sylee957](https://github.com/sylee957))
 
   - Added `sequence_partitions`, `sequence_partitions_empty` for generic partitioning of sequence into bins, with the option to partition into empty sequence respectively. ([#24437](https://github.com/sympy/sympy/pull/24437) by [@sylee957](https://github.com/sylee957))
