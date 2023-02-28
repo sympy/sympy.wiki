@@ -1508,11 +1508,15 @@ More detailed information can be found on [this page](https://github.com/Davide-
 
 **Status**
 
+Currently, the new plotting module lives on an external repository: [sympy-plot-backends](https://github.com/Davide-sd/sympy-plot-backends)
+
 **Involved Software**
 
 Python, HTML, Javascript, CSS
 
 **Difficulty**
+
+Intermediate to Advanced: working with several different packages can be overwhelming.
 
 **Prerequisite Knowledge**
 
