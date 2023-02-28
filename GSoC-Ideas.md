@@ -139,6 +139,7 @@ projects below that you would be willing to mentor.
 * Mohit Gupta - mohitgupta6678@gmail.com
 * Sam Brockie - sambrockie@icloud.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`, `sympy.codegen`, `sympy.utilities.lambdify`/`codegen`/`autowrap`)
 * Nikhil Maan - nikhilmaan22@gmail.com
+* Davide Sandonà - sandona.davide@gmail.com (for `sympy.plotting`)
 
 # Table of Contents
 
@@ -1474,48 +1475,42 @@ Intermediate to Advanced
 
 **Idea**
 
-A very approximate difficulty guesstimate is given.
-
-  * medium-hard: Manipulate parameters in graphs (needs some kind of GUI
-    (matplotlib provides widgets)) (IPython's notebook?)
-  * medium: Animations (in matplotlib and IPython's notebook)
-  * easy-medium: Write/fix/extend/port backends: matplotlib, Google Chart API
-    link, pyglet, asciart, d3.js
-  * easy: The old pyglet module does not work with the new module. Simplify
-    the old module and write a backend for it.
-  * medium-hard: Write an openGL backend for matplotlib (that should be
-    discussed with the matplotlib team) (you may start with our pyglet module)
-  * hard: Implement an intelligent routine that decides on the sampling rate
-    so that sharp edges are better plotted (it is done for 2D however it would
-    be nice to have it for 3D). An "asymptote detector" would be
-    nice.
-  * easy /medium: Implement a intelligent routine that automatically determines
-    the regions of interest for plotting.
-  * easy: Plot:
-      * objects from the geometry module
-      * 2D and 3D linear operators (the effect of a matrix on a plane/3D
-        space)
-      * the effect of complex maps
-      * vector fields
-      * contours
-  * easy / medium: Implement a backend for Mayavi for 3D plotting.
-  * Fix related things/bugs in SymPy
-  * Implement high level features, so that it works akin to Mathematica
-    (http://reference.wolfram.com/mathematica/ref/Plot.html)
-  * Improve textplot so that it can support all kinds of plots using
-    ASCII/Unicode characters right in the terminal (with no dependencies).
-
-**Status**
-
 A new plotting module
 [sympy-plot-backends](https://github.com/Davide-sd/sympy-plot-backends) has
 been written, which is planned to replace the existing `sympy.plot` module
-(see https://github.com/sympy/sympy/issues/23036). However, this module is not
-yet integrated into SymPy itself.
+(see https://github.com/sympy/sympy/issues/23036).
+
+The idea is to merge this module into SymPy, also implementing substantial
+improvements and possibly new functionalities.
+
+A very approximate guesstimate is given.
+
+  * medium/hard: Refactoring of *Series classes in order to reduce code repetition
+    and allow the implementation of new features.
+  * easy/medium: Improve numerical evaluation.
+  * medium/hard: implement custom theming for interactive applications and fix a
+    behaviour affecting the current interactive module.
+  * easy/medium: Implement new functionalities:
+      * 2D and 3D linear operators (the effect of a matrix on a plane/3D space)
+      * Phase portrait for Ordinary Differential Equations.
+      * Improve plot_parametric_region to better visualize complex maps.
+      * Animations.
+  * easy/medium: Packaging: while the main plotting functionalities work just with
+    sympy, numpy and matplotlib, the full plotting module relies on several other
+    packages. It has been observed that building a conda package with the full
+    dependencies is difficult: most of the time the build succeed but the installation
+    fails. Debug and fix it.
+  * easy/medium: Implement a intelligent routine that automatically determines
+    the regions of interest for plotting.
+  * Fix related things/bugs in SymPy
+
+More detailed information can be found on [this page](https://github.com/Davide-sd/sympy-plot-backends/wiki/Roadmap-to-version-2).
+
+**Status**
 
 **Involved Software**
 
-HTML, Javascript, CSS, Python
+Python, HTML, Javascript, CSS
 
 **Difficulty**
 
