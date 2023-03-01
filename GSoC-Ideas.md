@@ -140,6 +140,7 @@ projects below that you would be willing to mentor.
 * Sam Brockie - sambrockie@icloud.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`, `sympy.codegen`, `sympy.utilities.lambdify`/`codegen`/`autowrap`)
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Davide Sandonà - sandona.davide@gmail.com (for `sympy.plotting`)
+* Advait Pote - apote2050@gmail.com (for `sympy.physics.continuum_mechanics`)
 
 # Table of Contents
 
