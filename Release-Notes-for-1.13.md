@@ -24,4 +24,7 @@ There are many changes in 1.13 (see below).
 
 ## Changes
 
+* core
+  * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
+
 ## Authors
