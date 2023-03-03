@@ -27,4 +27,7 @@ There are many changes in 1.13 (see below).
 * core
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
 
+* integrals
+  * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
+
 ## Authors
