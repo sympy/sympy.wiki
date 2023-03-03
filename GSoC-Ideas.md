@@ -170,7 +170,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
   - [Other ODE ideas](#other-ode-ideas)
   - [Series expansions](#series-expansions)
-  - [Probability](#probability)
+  <!-- - [Probability](#probability) -->
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
   - [Efficient Groebner bases and their applications](#efficient-groebner-bases-and-their-applications)
   - [Multivariate polynomials and factorization](#multivariate-polynomials-and-factorization)
@@ -699,6 +699,7 @@ Calculus
 
 175 hours or 350 hours, depending on the project details (discuss with us).
 
+<!--
 ## Probability
 
 Following are the various project ideas for different phases of the program,
@@ -764,6 +765,8 @@ least 3 ideas from Polishing APIs section and at least 2 from New Features.
 For 175 hours projects pick at least 2 ideas from polishing APIs
 section and at least 1 from New Features. Planning excess work is always
 better in any case.
+
+-->
 
 ## Cylindrical algebraic decomposition
 
