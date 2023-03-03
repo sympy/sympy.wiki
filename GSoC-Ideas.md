@@ -131,7 +131,6 @@ projects below that you would be willing to mentor.
 * Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
 * Faisal Riyaz - faisalriyaz011@gmail.com
 * Prakhar Saxena - prakharrsaxena@gmail.com (for `sympy.physics.continuum_mechanics`)
-* Gagandeep Singh - gdp.1807@gmail.com and @czgdp1807 on most social media platforms (for `sympy.stats`)
 * Naveen Sai - naveensaisreenivas@gmail.com
 * Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
 * Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
