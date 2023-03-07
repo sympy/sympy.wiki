@@ -38,6 +38,9 @@ There are many changes in 1.13 (see below).
 
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
+* sets
+  * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * tensor
   * fix bug in array_derivatives dispatch logic that prevented simplification of array exprs. ([#24854](https://github.com/sympy/sympy/pull/24854) by [@Skylion007](https://github.com/Skylion007))
 
