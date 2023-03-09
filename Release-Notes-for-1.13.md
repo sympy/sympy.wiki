@@ -28,6 +28,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * Multiplication of large expressions was made faster by reducing unnecessary assumptions queries. ([#24884](https://github.com/sympy/sympy/pull/24884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
 
 * integrals
