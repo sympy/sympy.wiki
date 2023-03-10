@@ -28,6 +28,10 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * A rare bug from using Symbol in multithreaded code was fixed. Previously an exception might be raised when comparing two symbols while querying an assumption in a parallel thread. ([#24882](https://github.com/sympy/sympy/pull/24882) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Symbols with assumptions are now encoded more efficiently in pickles reducing the number of bytes needed for each symbol. ([#24882](https://github.com/sympy/sympy/pull/24882) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Multiplication of large expressions was made faster by reducing unnecessary assumptions queries. ([#24884](https://github.com/sympy/sympy/pull/24884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
