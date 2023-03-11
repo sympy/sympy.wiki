@@ -188,7 +188,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Classical Mechanics: Efficient Equation of Motion Generation with Python](#classical-mechanics-efficient-equation-of-motion-generation-with-python)
   - [Classical Mechanics: Implement an O(N) Equation of Motions Method](#classical-mechanics-implement-an-on-equation-of-motions-method)
   - [Classical Mechanics: Efficient Equation of Motion Generation with C++](#classical-mechanics-efficient-equation-of-motion-generation-with-c)
-  - [System Dynamics: Bond Graph Tools](#system-dynamics-bond-graph-tools)
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
   - [Create a Wolfram Mathematica interpreter](#create-a-wolfram-mathematica-interpreter)
   - [Code Generation](#code-generation)
@@ -1320,41 +1319,6 @@ Intermediate
 **Prerequisite Knowledge**
 
 There are no prequisites to this project.
-
-**Project Length**
-
-350 hours.
-
-## System Dynamics: Bond Graph Tools
-
-**Idea**
-
-A [Bond Graph](https://en.wikipedia.org/wiki/Bond_graph) is a graphical tool
-for describing linear and non-linear models of multi-domain systems. The graphs
-are used to generate systems of ordinary differential equations. This project
-would involve developing a new package with an API that allows a user to
-construct and manipulate Bond Graphs. The graphs should be able to then
-generate the symbolic ordinary differential equations from the graph. Once
-the graph construction and equation generation are working visualization of the
-graphs and connection to the code generation tools could be developed.
-
-**Status**
-
-Not implemented.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-This project requires the user to either know how to use Bond Graphs (or learn
-so quickly). General system dynamic and differential equation knowledge is
-needed too.
 
 **Project Length**
 
