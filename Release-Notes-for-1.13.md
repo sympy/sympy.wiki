@@ -47,6 +47,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * physics.mechanics
+  * Fixed a bug with `KanesMethod.forcing`, which could formerly contain derivatives of the generalized coordinates. ([#24890](https://github.com/sympy/sympy/pull/24890) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Make `Particle` and `RigidBody` compatible with the joints framework. ([#24830](https://github.com/sympy/sympy/pull/24830) by [@TJStienstra](https://github.com/TJStienstra))
 
 * sets
