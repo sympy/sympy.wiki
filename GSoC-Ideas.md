@@ -1073,7 +1073,7 @@ found under the two labels:
 
 **Status**
 
-The status of each issue can be found in the issue itself. There are over 60
+The status of each issue can be found in the issue itself. There are about 60
 issues.
 
 **Involved Software**
@@ -1087,6 +1087,45 @@ Easy to Advanced
 **Prerequisite Knowledge**
 
 Familiarity with SymPy and dynamics.
+
+**Project Length**
+
+350 hours.
+
+## Classical Mechanics: Efficient Equation of Motion Generation with Python
+
+**Idea**
+
+Currently we have basic equation of motion generation with automated Kane's and
+Lagrange's methods. These methods work well but can take many minutes to
+complete for hard problems. The algorithms that derive these equations of
+motion can be improved in both speed of computation and the resulting
+simplification of the equations of motion. This project would involve cleaning
+up the code base, profiling to find the slow functions, and digging into the
+SymPy codebase for trigonometric simplification and other relevant function
+calls to speed up the EoM generation. Utilization of SymEngine as a backend can
+also be explored. These modification will help speed up both the entire SymPy
+codebase and the Mechanics package.
+
+**Status**
+
+There is no previous work on this topic.
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Beginner
+
+**Prerequisite Knowledge**
+
+There are no prequisites to this project.
+
+**Previous Work**
+
+https://github.com/sympy/sympy/pull/9835
 
 **Project Length**
 
@@ -1106,14 +1145,16 @@ of rigid bodies and the joints and constraints that connect them.
 - Sudeep Sidhu completed Sahil's work and merged a functioning joint based
   system than can solve open chain problems. See his report:
   https://github.com/sympy/sympy/wiki/GSoC-2021-Report-Sudeep-Sidhu-:-Implement-JointsMethod
+- Timo Steinstra furthered the work by enhancing the joint definition, adding
+  new joints, and developed examples of using the joints framework.
 
 The next steps are, in order of priority:
 
-- Fix the existing bugs with the joints.
+- Fix any existing bugs with the joints.
 - Add many different example problems to test the robustness of the
   implementation.
 - Add more joint types.
-- Make the rotations quaternion based.
+- Implement and test quaternion rotations.
 - Implement a way to construct systems with kinematic closed loops (holonomic
   constraints).
 - Implement a way to construct systems with nonholonomic constraints.
@@ -1204,45 +1245,6 @@ Intermediate
 **Prerequisite Knowledge**
 
 This project requires basic understanding of dynamics and numerical methods.
-
-**Project Length**
-
-350 hours.
-
-## Classical Mechanics: Efficient Equation of Motion Generation with Python
-
-**Idea**
-
-Currently we have basic equation of motion generation with automated Kane's and
-Lagrange's methods. These methods work well but can take many minutes to
-complete for hard problems. The algorithms that derive these equations of
-motion can be improved in both speed of computation and the resulting
-simplification of the equations of motion. This project would involve cleaning
-up the code base, profiling to find the slow functions, and digging into the
-SymPy codebase for trigonometric simplification and other relevant function
-calls to speed up the EoM generation. Utilization of SymEngine as a backend can
-also be explored. These modification will help speed up both the entire SymPy
-codebase and the Mechanics package.
-
-**Status**
-
-There is no previous work on this topic.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Beginner
-
-**Prerequisite Knowledge**
-
-There are no prequisites to this project.
-
-**Previous Work**
-
-https://github.com/sympy/sympy/pull/9835
 
 **Project Length**
 
