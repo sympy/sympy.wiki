@@ -77,6 +77,10 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * A rare bug from using Symbol in multithreaded code was fixed. Previously an exception might be raised when comparing two symbols while querying an assumption in a parallel thread. ([#24893](https://github.com/sympy/sympy/pull/24893) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Symbols with assumptions are now encoded more efficiently in pickles reducing the number of bytes needed for each symbol. ([#24893](https://github.com/sympy/sympy/pull/24893) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `Basic` no longer uses the `ManagedProperties` and `BasicMeta` metaclasses and is now just an ordinary class whose metaclass is type. ([#24670](https://github.com/sympy/sympy/pull/24670) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * DEPRECATION: The `ManagedProperties` metaclass is now deprecated. This used to be the metaclass for `Basic` but is no longer needed since `Basic` does not use metaclasses. Any code using this must be making metaclasses and should just subclass `type` instead of `ManagedProperties`. ([#24670](https://github.com/sympy/sympy/pull/24670) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
