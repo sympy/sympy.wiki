@@ -28,6 +28,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * A bug preventing the use of the old assumptions under `evaluate(False)` was fixed. ([#23693](https://github.com/sympy/sympy/pull/23693) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A rare bug from using Symbol in multithreaded code was fixed. Previously an exception might be raised when comparing two symbols while querying an assumption in a parallel thread. ([#24882](https://github.com/sympy/sympy/pull/24882) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Symbols with assumptions are now encoded more efficiently in pickles reducing the number of bytes needed for each symbol. ([#24882](https://github.com/sympy/sympy/pull/24882) by [@oscarbenjamin](https://github.com/oscarbenjamin))
