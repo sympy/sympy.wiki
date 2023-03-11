@@ -77,6 +77,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * The function of `Sum` and `Product` is now simplified when calling `simplify`. ([#22278](https://github.com/sympy/sympy/pull/22278) by [@oscargus](https://github.com/oscargus))
 
 * core
+  * A bug preventing the use of the old assumptions under evaluate(False) was fixed. ([#24895](https://github.com/sympy/sympy/pull/24895) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A rare bug from using Symbol in multithreaded code was fixed. Previously an exception might be raised when comparing two symbols while querying an assumption in a parallel thread. ([#24893](https://github.com/sympy/sympy/pull/24893) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Symbols with assumptions are now encoded more efficiently in pickles reducing the number of bytes needed for each symbol. ([#24893](https://github.com/sympy/sympy/pull/24893) by [@oscarbenjamin](https://github.com/oscarbenjamin))
