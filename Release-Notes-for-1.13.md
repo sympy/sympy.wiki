@@ -47,6 +47,10 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * physics.mechanics
+  * Implemented `Inertia`, an object to store the quantity and reference of an inertia. ([#24889](https://github.com/sympy/sympy/pull/24889) by [@TJStienstra](https://github.com/TJStienstra))
+
+  * BREAKING: moved the inertia functions from `physics.mechanics.functions.py` to `physics.mechanics.inertia.py` ([#24889](https://github.com/sympy/sympy/pull/24889) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Added the option to specify the linear solvers used in `KanesMethod` ([#24905](https://github.com/sympy/sympy/pull/24905) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Fixed a bug with `KanesMethod.forcing`, which could formerly contain derivatives of the generalized coordinates. ([#24890](https://github.com/sympy/sympy/pull/24890) by [@TJStienstra](https://github.com/TJStienstra))
