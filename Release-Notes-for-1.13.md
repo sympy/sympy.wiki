@@ -45,6 +45,8 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * Fixed bug where LUsolve() ignored the iszerofunc kwarg. ([#24950](https://github.com/sympy/sympy/pull/24950) by [@moorepants](https://github.com/moorepants))
+
   * Implemented diff support for `BlockMatrix`. ([#24866](https://github.com/sympy/sympy/pull/24866) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
