@@ -52,6 +52,10 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * physics.mechanics
+  * Implemented `Force` and `Torque` objects to store the location and vector of the load. ([#24924](https://github.com/sympy/sympy/pull/24924) by [@smichr](https://github.com/smichr) and [@TJStienstra](https://github.com/TJStienstra))
+
+  * BREAKING: moved the gravity function from `physics.mechanics.functions.py` to `physics.mechanics.loads.py` ([#24924](https://github.com/sympy/sympy/pull/24924) by [@smichr](https://github.com/smichr) and [@TJStienstra](https://github.com/TJStienstra))
+
   * Implemented `Inertia`, an object to store the quantity and reference of an inertia. ([#24889](https://github.com/sympy/sympy/pull/24889) by [@TJStienstra](https://github.com/TJStienstra))
 
   * BREAKING: moved the inertia functions from `physics.mechanics.functions.py` to `physics.mechanics.inertia.py` ([#24889](https://github.com/sympy/sympy/pull/24889) by [@TJStienstra](https://github.com/TJStienstra))
