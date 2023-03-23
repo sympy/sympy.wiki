@@ -41,6 +41,9 @@ There are many changes in 1.13 (see below).
 
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
 
+* functions
+  * Use Lucas' Theorem Generalization to calculate binomial coefficients modulo `n`. ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
+
 * geometry
   * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
 
@@ -53,6 +56,10 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `BlockMatrix`. ([#24866](https://github.com/sympy/sympy/pull/24866) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
+
+* ntheory
+  * Created functions `binomial_mod` and `_binomial_mod_prime_power` which can
+    be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * physics.mechanics
   * Implemented `Force` and `Torque` objects to store the location and vector of the load. ([#24924](https://github.com/sympy/sympy/pull/24924) by [@smichr](https://github.com/smichr) and [@TJStienstra](https://github.com/TJStienstra))
