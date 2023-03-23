@@ -41,6 +41,9 @@ There are many changes in 1.13 (see below).
 
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
 
+* geometry
+  * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
+
 * integrals
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
