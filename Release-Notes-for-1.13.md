@@ -83,6 +83,8 @@ There are many changes in 1.13 (see below).
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
 
 * polys
+  * Fixed a bug where `CRootOf` raised `KeyError` on irreducibles with negative lead coeff. ([#24979](https://github.com/sympy/sympy/pull/24979) by [@skieffer](https://github.com/skieffer))
+
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * sets
