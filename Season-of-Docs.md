@@ -1,7 +1,7 @@
 # Season of Docs
 
-SymPy is participating in [Google Season of
-Docs](https://developers.google.com/season-of-docs).
+**SymPy is not participating in [Google Season of
+Docs](https://developers.google.com/season-of-docs) in 2023.**
 
 [![Season of Docs logo](SeasonofDocs_Logo_MainGrey_72ppi.png)](https://developers.google.com/season-of-docs)
 
@@ -10,5 +10,10 @@ source projects.
 
 **We are not accepting applications for technical writers this year.**
 
-[[Season of Docs 2022 Organization Application]] contains more details on
-the project.
+See the following pages for information on SymPy's prior participation in Season of Docs:
+
+- [[Season of Docs 2019 Report Lauren Glattly: SymPy Documentation Style Guide]]
+- [[Season of Docs 2020 Report Rohit Goswami: SymEngine]]
+- [[Season of Docs 2020 Report Soumi Bardhan: Consistency across docstrings SymPy Documentation]]
+- [[Season of Docs 2021 Report Joannah Nanjekye: Reorganizing the SymPy Documentation]]
+- [[Season of Docs 2022 Case Study]]
