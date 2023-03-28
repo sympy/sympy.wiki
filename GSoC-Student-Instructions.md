@@ -14,8 +14,7 @@ deadline, so submit your application early. You will be able to edit your applic
 
 If you have any other questions, first check if they are answered in
 the [FAQ](https://developers.google.com/open-source/gsoc/faq). Then you can ask on the
-[SymPy list](http://groups.google.com/group/sympy) or [Gitter
-chat](https://gitter.im/sympy/sympy). The Python Software Foundation has
+[SymPy list](http://groups.google.com/group/sympy). The Python Software Foundation has
 another [good
 FAQ](https://wiki.python.org/moin/SummerOfCode/FrequentlyAskedQuestions) to
 read before asking questions.
@@ -40,7 +39,7 @@ Read this
 [FAQ](https://wiki.python.org/moin/SummerOfCode/FrequentlyAskedQuestions)
 from the PSF and [Shakthi Kannan's book "i want 2 do project. tell me wat 2
 do"](http://shakthimaan.com/downloads/book/chapter1.pdf) before posting
-questions to the mailing list or Gitter.
+questions to the mailing list.
 
 If posting for the first time to the mailing list please
 use an informative first email so that we can get to know you. Here are some
