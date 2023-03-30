@@ -33,10 +33,10 @@ Experience in coding:
 
 **Coding experience in general**
 
-I learned C++ for algorithm competition in my high school, but didn't continue to compete ACM in university. I kept using matlab as my courses mainly based on it.
-I learnt Java because it is more easier to understand the concept of OOP using Java.
+I learned C++ for algorithm competition in high school but didn't continue to compete in ACM at university. I kept using Matlab as my courses mainly based on it.
+I learned Java because it is more easier to understand the concept of OOP using Java.
 
-I taught myself Python during my second year of university. I wanted to control a Raspberry Pi and create an [Animal Identification Camera](https://bugmaker.netlify.app/project/animal-recognition-system-based-on-raspberry-pi/). As I progressed, I found that Python was an easy-to-understand language with many useful libraries.
+I taught myself Python during my second year of university. I controlled a Raspberry Pi and created an [Animal Identification Camera](https://bugmaker.netlify.app/project/animal-recognition-system-based-on-raspberry-pi/). As I progressed, I found that Python was an easy-to-understand language with many useful libraries.
 
 After completing that project, I learned Flask, a web-app framework, and other data analysis libraries like NumPy, Pandas, and Matplotlib. These libraries were instrumental in helping me analyze data effectively. For my [graduation project](https://github.com/bugmaker2/schizophrenia-classification-gui), I used Scikit-learn and PyQt5 to develop a machine learning model.
 Mostly I would use Python to create some tiny tools for personal use: [Spider to learn English](https://github.com/bugmaker2/China-daily-english-learning-spider), [Simple Diary](https://github.com/bugmaker2/Simple-diary-python)
@@ -60,16 +60,16 @@ After browsing the project list of this year's GSoC, I found my interest in SymP
 
 **So, why I choose Symbolic Control Systems (sympy.physics.control) as my target?**
 
-As I mentioned above, I am a bachelor of Communication Engineering. I had courses like Signals and Systems, and Digital Signal Processing. So the concepts like `zero-pole`, `bode`, `nyquist` in the *Future work* part of the idea attract me immediately. I quickly found that it is the same technique as I learnt, although in a physics.control context.
+As I mentioned above, I am a bachelor of Communication Engineering. I had courses like Signals and Systems, and Digital Signal Processing. So the concepts like `zero-pole`, `bode`, `nyquist` in the *Future work* part of the idea attract me immediately. I quickly found that it is the same technique as I learned, although in a physics.control context.
 
-As I am working on Machine Learning recently. The knowledge of TransferFunction, Pole Zero,... are fading away in my memory. I reviewed them these days, although there still remains much to read, I am able to contribute a little bit now([PR 24984](https://github.com/sympy/sympy/pull/24984)).
+As I am working on Machine Learning recently. The knowledge of TransferFunction, Pole Zero,... are fading away in my memory. I reviewed them these days, and although there still remains much to read, I am able to contribute a little bit now([PR 24984](https://github.com/sympy/sympy/pull/24984)).
 As I check the table of contents of the reference book [Feedback Systems: An Introduction for Scientists and Engineers](http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition), the topics are familiar to me.
 
-Another point is that, I think this idea is a perfect one-person's job to experience open source workflow from design to implementation, to documentation.
+Another point is that I think this idea is a perfect one-person job to experience open-source workflow from design to implementation, to documentation.
 
-**There are obviously some work done by others before:**
+**There is obviously some work done by others before:**
 
-My work would based on physics.control, which was introduced into SymPy by Naman Gera during GSoC 2020. The documents below can also support me.
+My work would be based on physics.control, which was introduced into SymPy by Naman Gera during GSoC 2020. The documents below can also support me.
 
 [Control System Toolbox in Matlab](https://www.mathworks.com/help/control/)
 
@@ -82,7 +82,7 @@ I can design SymPy classes and functions by referring to the way they have organ
 ### Deliverables
 - `gbt()` [[WIP] Added sample() and merged existing sampling methods in Control API #24984](https://github.com/sympy/sympy/pull/24984#issuecomment-1488020168)
 - `discrete TransferFunction class` 
-- `StateSpace` for creating State space models
+- `StateSpace` for creating State-space models
 - Graphical analyses such as `root_locus`, `pole_zero`, `bode`, and `nyquist`
 - Rebase `control_plots.py` on `sympy.plotting` instead of `matplotlib` #NTBD
 - Add more examples to show the users how to use the implemented functionality #NTBD
@@ -90,20 +90,20 @@ I can design SymPy classes and functions by referring to the way they have organ
 The deliverables with a '#' should be discussed further.
 
 ### Work time
-Because the official start date is May 29th, before that, I can only provide about 10 hours of contribution per week. I will try to finish my pull request [#24984](https://github.com/sympy/sympy/pull/24984) no matter whether I am selected. The schedule will be flexible, adjusted based on the response of community interactions and the intensity of my current academic work.
+Because the official start date is May 29th, before that, I can only provide about 10 hours of contribution per week. I will try to finish my pull request [#24984](https://github.com/sympy/sympy/pull/24984) no matter whether I am selected. The schedule will be flexible and adjusted based on the response to community interactions and the intensity of my current academic work.
 
-After the official start, I can get 25 hours per week until mid-June and up to 32 hours per week after mid-June. I think the specific time period needs to be discussed again, because there will be time difference when cooperating with team members, but the amount of time can be determined.
+After the official start, I can get 25 hours per week until mid-June and up to 32 hours per week after mid-June. I think the specific time period needs to be discussed again, because there will be time differences when cooperating with team members, but the amount of time can be determined.
 
 
 Patch requirement - Also my contribution so far
 -----------------
 [[WIP] Added sample() and merged existing sampling methods in Control API #24984](https://github.com/sympy/sympy/pull/24984)
 
-Bug and test error emerged after I added gbt. I am still working on it.
+Bug and test errors emerged after I added gbt. I am still working on it.
 
 Reference
 -----------------
-Formal Proposal - Haven't been updated yet
+Formal Proposal - Hasn't been updated yet
 
 [Feedback Systems: An Introduction for Scientists and Engineers](http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition)
 
