@@ -1,6 +1,6 @@
 Extensions of Symbolic Control Systems (sympy.physics.control)
 -----
-Control Systems subpackage ([sympy.physics.control](https://github.com/sympy/sympy/tree/master/sympy/physics/control)) was added to SymPy in the summer of 2020, by Naman Gera. A bunch of basic class was created, such as `TransferFunction`, `Series`, `Parallel`, and `Feedback`. But more work needs to be done to expand the functionality of this subpackage.
+Control Systems subpackage ([sympy.physics.control](https://github.com/sympy/sympy/tree/master/sympy/physics/control)) was added to SymPy in the summer of 2020, by Naman Gera. A bunch of basic classed was created, such as `TransferFunction`, `Series`, `Parallel`, and `Feedback`. But more work needs to be done to expand the functionality of this subpackage's functionality.
 
 Me the person
 --------------
@@ -11,7 +11,7 @@ University: National University of Singapore
 
 Short bio:
 
-I graduated from the University of Electronic Science and Technology, majoring in Communication Engineering during my undergraduate studies. Therefore, I have taken courses such as "Signals and Systems" and "Digital Signal Processing." Currently, I am studying Industry 4.0-related courses at the National University of Singapore, focusing on machine learning and data analysis. I have a wide range of hobbies, sometimes driven purely by whim. For instance, I have developed [a 2D shooting game](https://github.com/bugmaker2/Shooting-game) and a platform jumper game using the Godot Engine and have self-taught guitar and piano. This is also why I chose the username "ColourfulWhite" - I want my life to be colorful yet maintain a pure and unwavering white essence.
+I graduated from the University of Electronic Science and Technology, majoring in Communication Engineering during my undergraduate studies. Therefore, I have taken courses such as "Signals and Systems" and "Digital Signal Processing." Currently, I am studying Industry 4.0-related courses at the National University of Singapore, focusing on machine learning and data analysis. I have a wide range of hobbies, sometimes driven purely by whim. For instance, I have developed [a 2D shooting game](https://github.com/bugmaker2/Shooting-game) and a platform jumper game using the Godot Engine and have self-taught guitar and piano. This is also why I chose the username "ColourfulWhite" - I want my life to be colourful yet maintain a pure and unwavering white essence.
 
 Contact info:
   - Email: e0954477@u.nus.edu, qby1061688677@gmail.com
@@ -31,14 +31,19 @@ Experience in coding:
 - Basic: Java, C++, Bash. 
 - Intermediate: Python, Matlab.
 
+**Coding experience in general**
+
 I learned C++ for algorithm competition in my high school, but didn't continue to compete ACM in university. I kept using matlab as my courses mainly based on it.
 I learnt Java because it is more easier to understand the concept of OOP using Java.
 
 I taught myself Python during my second year of university. I wanted to control a Raspberry Pi and create an [Animal Identification Camera](https://bugmaker.netlify.app/project/animal-recognition-system-based-on-raspberry-pi/). As I progressed, I found that Python was an easy-to-understand language with many useful libraries.
 
-After completing that project, I learned Flask, a web-app framework, and other data analysis libraries like NumPy, Pandas, and Matplotlib. These libraries were instrumental in helping me analyze data effectively. For my graduation project, I used Scikit-learn and PyQt5 to develop a machine learning model.
+After completing that project, I learned Flask, a web-app framework, and other data analysis libraries like NumPy, Pandas, and Matplotlib. These libraries were instrumental in helping me analyze data effectively. For my [graduation project](https://github.com/bugmaker2/schizophrenia-classification-gui), I used Scikit-learn and PyQt5 to develop a machine learning model.
+Mostly I would use Python to create some tiny tools for personal use: [Spider to learn English](https://github.com/bugmaker2/China-daily-english-learning-spider), [Simple Diary](https://github.com/bugmaker2/Simple-diary-python)
 
-Also, I am using PyTorch for its excellence in machine learning.
+I am using PyTorch recently for its excellence in machine learning.
+
+**Git**
 
 I used git before. But some features like auto test and auto CI are new to me.
 
@@ -55,14 +60,16 @@ After browsing the project list of this year's GSoC, I found my interest in SymP
 
 **So, why I choose Symbolic Control Systems (sympy.physics.control) as my target?**
 
-As I mentioned above, I am a bachelor of Communication Engineering. I had courses like Signals and Systems, and Digital Signal Processing. So the concepts like zero-pole, bode, nyquist in the Future work part of the idea attract me immediately. I quickly found that it is the same technique as I learnt, although in a physics.control context.
+As I mentioned above, I am a bachelor of Communication Engineering. I had courses like Signals and Systems, and Digital Signal Processing. So the concepts like `zero-pole`, `bode`, `nyquist` in the *Future work* part of the idea attract me immediately. I quickly found that it is the same technique as I learnt, although in a physics.control context.
 
-As I am working on Machine Learning recently. The knowledge of TransferFunction, Pole Zero,... are fading away in my memory. I reviewed them these days, and there still remains much to read, but I am able to contribute a little bit now([PR 24984](https://github.com/sympy/sympy/pull/24984)).
-As I check the table of content of the reference book [Feedback Systems: An Introduction for Scientists and Engineers](http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition), the topics are familiar to me.
+As I am working on Machine Learning recently. The knowledge of TransferFunction, Pole Zero,... are fading away in my memory. I reviewed them these days, although there still remains much to read, I am able to contribute a little bit now([PR 24984](https://github.com/sympy/sympy/pull/24984)).
+As I check the table of contents of the reference book [Feedback Systems: An Introduction for Scientists and Engineers](http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition), the topics are familiar to me.
 
 Another point is that, I think this idea is a perfect one-person's job to experience open source workflow from design to implementation, to documentation.
 
-There are obviously some work done by others before:
+**There are obviously some work done by others before:**
+
+My work would based on physics.control, which was introduced into SymPy by Naman Gera during GSoC 2020. The documents below can also support me.
 
 [Control System Toolbox in Matlab](https://www.mathworks.com/help/control/)
 
@@ -77,8 +84,8 @@ I can design SymPy classes and functions by referring to the way they have organ
 - `discrete TransferFunction class` 
 - `StateSpace` for creating State space models
 - Graphical analyses such as `root_locus`, `pole_zero`, `bode`, and `nyquist`
-- Rebase `control_plots.py` on `sympy.plotting` instead of `matplotlib` #
-- Add a couple more examples to show the users how to use the implemented functionality as they tend to use any software more if the docs are top-notch #
+- Rebase `control_plots.py` on `sympy.plotting` instead of `matplotlib` #NTBD
+- Add more examples to show the users how to use the implemented functionality #NTBD
 
 The deliverables with a '#' should be discussed further.
 
@@ -88,11 +95,7 @@ Because the official start date is May 29th, before that, I can only provide abo
 After the official start, I can get 25 hours per week until mid-June and up to 32 hours per week after mid-June. I think the specific time period needs to be discussed again, because there will be time difference when cooperating with team members, but the amount of time can be determined.
 
 
-
-
-https://docs.sympy.org/latest/modules/physics/control/lti.html#module-sympy.physics.control.lti
-
-Patch requirement
+Patch requirement - Also my contribution so far
 -----------------
 [[WIP] Added sample() and merged existing sampling methods in Control API #24984](https://github.com/sympy/sympy/pull/24984)
 
@@ -100,7 +103,9 @@ Bug and test error emerged after I added gbt. I am still working on it.
 
 Reference
 -----------------
-Proposal in pdf version - Haven't been updated yet
+Formal Proposal - Haven't been updated yet
+
+[Feedback Systems: An Introduction for Scientists and Engineers](http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition)
 
 [[GSoC] Add TransferFunctionMatrix class in physics.control #19761](https://github.com/sympy/sympy/pull/19761)
 
