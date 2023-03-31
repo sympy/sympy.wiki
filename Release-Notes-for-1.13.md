@@ -76,6 +76,9 @@ There are many changes in 1.13 (see below).
 
   * Make `Particle` and `RigidBody` compatible with the joints framework. ([#24830](https://github.com/sympy/sympy/pull/24830) by [@TJStienstra](https://github.com/TJStienstra))
 
+* physics.quantum
+  * TensorProduct now processes immutable matrices and mutable matrices alike. Fixed a bug that TensorProduct didn't compute the result matrix if the argument matrices were immutable. ([#24993](https://github.com/sympy/sympy/pull/24993) by [@Costor](https://github.com/Costor))
+
 * physics.units
   * Corrected the bug in multiplication between prefix and quantity, e.g. milli * W = 1 which should be W/1000. ([#24909](https://github.com/sympy/sympy/pull/24909) by [@HieuLCM](https://github.com/HieuLCM))
 
