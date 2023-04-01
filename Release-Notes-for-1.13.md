@@ -93,6 +93,9 @@ There are many changes in 1.13 (see below).
 * sets
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* solvers
+  - Fix a recursion error when solving some modular equations. ([#24999](https://github.com/sympy/sympy/pull/24999) by [@asmeurer](https://github.com/asmeurer))
+
 * tensor
   * fix bug in array_derivatives dispatch logic that prevented simplification of array exprs. ([#24854](https://github.com/sympy/sympy/pull/24854) by [@Skylion007](https://github.com/Skylion007))
 
