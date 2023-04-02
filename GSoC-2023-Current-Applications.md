@@ -11,3 +11,5 @@ GSoC 2022 Application pages can be found [here](https://github.com/sympy/sympy/w
 GSoC 2023 Application Abhishek Patidar: [Improving Polynomial GCD](https://drive.google.com/file/d/1Xlf72ABH68kb3BT8MISgH9MNIUej-lGo/view?usp=share_link)
 
 GSoC 2023 Application Aman Kumar Shukla: [Draft Application](https://github.com/sympy/sympy/wiki/GSoC-2023-Application-Aman-Kumar-Shukla:--Project-Name-)
+
+GSoC 2023 Application Tilo Reneau-Cardoso: [Draft](https://drive.google.com/file/d/1CmHKtQ3DZYe-PH878o2bijJAtY8j1ahe/view)
