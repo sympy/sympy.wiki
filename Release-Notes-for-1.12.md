@@ -466,6 +466,8 @@ Existing code assuming `bernoulli(1) = -1/2` can be updated by replacing `bernou
   * Support increased verbosity in the doctest runner ([#24099](https://github.com/sympy/sympy/pull/24099) by [@skieffer](https://github.com/skieffer))
 
 * utilities
+  - Fixed XXE security vulnerability for mathml parsers mathml.apply_xsl, mathml.c2p. ([#25010](https://github.com/sympy/sympy/pull/25010) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sylee957](https://github.com/sylee957))
+
   * Added a new parameter, `docstring_limit`, to `lambdify` that allows users to control the size of expressions that are included as fully rendered in the docstring. ([#24754](https://github.com/sympy/sympy/pull/24754) by [@brocksam](https://github.com/brocksam))
 
   - BREAKING: Removed deprecated `source` function. This had been deprecated and giving out DeprecationWarning since SymPy 1.3. ([#24502](https://github.com/sympy/sympy/pull/24502) by [@sylee957](https://github.com/sylee957))
