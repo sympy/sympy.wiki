@@ -31,6 +31,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  - The `evaluate` context manager is now reentrant and reusable. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
+
   * A bug preventing the use of the old assumptions under `evaluate(False)` was fixed. ([#23693](https://github.com/sympy/sympy/pull/23693) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A rare bug from using Symbol in multithreaded code was fixed. Previously an exception might be raised when comparing two symbols while querying an assumption in a parallel thread. ([#24882](https://github.com/sympy/sympy/pull/24882) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -42,6 +44,8 @@ There are many changes in 1.13 (see below).
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
 
 * functions
+  - Hyperbolic function rewrites now correctly disable evaluation in cases where they would just rewrite back to another expression. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
+
   * Use Lucas' Theorem Generalization to calculate binomial coefficients modulo `n`. ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * geometry
@@ -95,6 +99,9 @@ There are many changes in 1.13 (see below).
 
 * solvers
   - Fix a recursion error when solving some modular equations. ([#24999](https://github.com/sympy/sympy/pull/24999) by [@asmeurer](https://github.com/asmeurer))
+
+* stats
+  - The (internal) `for_rewrite` flag has been renamed to `evaluate`. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
 * tensor
   * fix bug in array_derivatives dispatch logic that prevented simplification of array exprs. ([#24854](https://github.com/sympy/sympy/pull/24854) by [@Skylion007](https://github.com/Skylion007))
