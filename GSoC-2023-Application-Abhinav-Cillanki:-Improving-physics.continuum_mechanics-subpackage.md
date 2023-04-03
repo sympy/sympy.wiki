@@ -12,7 +12,7 @@ Personal Background
 * I a sophomore studying Mechanical Engineering at Indian Institute of Technology, Kharagpur. I am proficient in python and have been programming since Eighth grade. 
 * Pursuing my Bachelor's degree in mechanical engineering, I have studied about continuum_mechanics through the course Mechanics of solids ([Course info](http://www.facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2022/)). 
 * I am extremely enthusiastic about robotics and have been using computer algebra in programming robots to play soccer and compete in various Robosoccer competitions.
-* I am also quite interested in optimizing algorithms and I have a zeal for Game Theoric algorithms. I am the Head Strategist at out college club for Game theory.
+* I am also quite interested in optimizing algorithms and I have a zeal for Game Theoric algorithms. I am the Head Strategist at our college club for Game theory.
 * Being interested in Open Source, I am looking to find my first big Open Source project through GSOC-2023 and hoping to get guidance from the mentors to help me succeed.
 
 ### Contact info:
@@ -42,7 +42,7 @@ Programming Background
 
 **Open Source projects**
 * Under [Kharagpur Winter of code](https://kwoc.kossiitkgp.org/),
-  * Pomodoro timer to improve produntivity [[Pomodoro](https://github.com/JebronLames32/pomodoro-cli)]
+  * Pomodoro timer to improve productivity [[Pomodoro](https://github.com/JebronLames32/pomodoro-cli)]
   * Competitive programming time table scheduler [[Codestreak](https://github.com/JebronLames32/codestreak)]
 
 **Views on python**
@@ -106,6 +106,7 @@ In the 2D beam or simply, the class `Beam` in the beam.py file, we will check fo
 * **E** is the modulus of elasticity for the material
 * **I** is the moment of inertia for the column’s cross-sectional area
 * **L** is the Effective length of the beam
+* This formula can be derived from a fourth order differential equation which is mentioned in Task 3.
 
 The value of **Pcr** will be calculated using the above formula and the value of **L** will be calculated using the following convention:
 ![image](https://user-images.githubusercontent.com/95158195/229557402-eacc1459-a8b7-4e48-aec6-0fc2fa39394b.png)
@@ -160,10 +161,11 @@ a.) Since this load is quadratic in nature, we can split the distributed load in
   * The parabolic ramp load : x^2
   * The ramp load: x
   * The constant distributed load: constant
+    
 b.) We solve for these individually using the existing functions and get the expression of loads in 
 terms of singularity functions.
 
-* The other approach would be to solve using calculus. We integrate the load function to obtain shear force.
+c.) The other approach would be to solve using calculus. We integrate the load function to obtain shear force.
  We further integrate shear force to get bemding moment, Differentiate the load function to obtain the deflection.
 We use the boundary conditions to find the integration constants.
 
@@ -181,7 +183,7 @@ reactions of the beam i.e shear force, bending moment, deflection.
   * V is the shear force
   * M is the bending moment
   
-### Motivation
+### Motivation:
  Being a student who is studying Mechanical engineering, I encounter problems relating
  to beams on a regular basis. Having a passion for coding, I enjoy trying to automate
  the solutions to these problems while also getting a better grasp on the subject. 
@@ -199,7 +201,7 @@ The courses I have studied in my college that are directly helping me to impleme
 5. Transform Calculus <[Transform Calculus IITKgp](https://erp.iitkgp.ac.in/ERPWebServices/curricula/commonFileDownloader.jsp)>
 6. Fluid Mechanics <[Fluid Mechanics IITKgp](http://www.facweb.iitkgp.ac.in/~jeevanjyoti/teaching/fluidmech/2018/)>
 
-**Prior implementations:**
+### Prior implementations:
 
 To my best knowledge, buckling has not been implemented before using code.
 It has not been published anywhere if it has been implemented. There is a lot
