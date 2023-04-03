@@ -156,17 +156,31 @@ maximum bending moment and its location.
 
 **Steps to solve such questions**
 
-a.)
+a.) Since this load is quadratic in nature, we can split the distributed load into three loads:
+  * The parabolic ramp load : x^2
+  * The ramp load: x
+  * The constant distributed load: constant
+b.) We solve for these individually using the existing functions and get the expression of loads in 
+terms of singularity functions.
 
+* The other approach would be to solve using calculus. We integrate the load function to obtain shear force.
+ We further integrate shear force to get bemding moment, Differentiate the load function to obtain the deflection.
+We use the boundary conditions to find the integration constants.
 
+### 3. Use of fourth order differential equation for deflection and buckling
 
-### Use of fourth order differential equation for deflection and buckling
 Currently, beam deformation problems are being solved by integrating the second order 
 differential equation. We could also solve this using the fourth order differential equation
 which would require us to specify the boundary conditions using which we will compute all 
-properties of the beam. mention them here.
+reactions of the beam i.e shear force, bending moment, deflection.
 
+![image](https://user-images.githubusercontent.com/95158195/229610223-e8524bdf-03b7-456f-9297-1a9c09a85051.png)
 
+  * v is the deflection
+  * w is the distributed load function
+  * V is the shear force
+  * M is the bending moment
+  
 ### Motivation
  Being a student who is studying Mechanical engineering, I encounter problems relating
  to beams on a regular basis. Having a passion for coding, I enjoy trying to automate
@@ -185,9 +199,8 @@ The courses I have studied in my college that are directly helping me to impleme
 5. Transform Calculus <[Transform Calculus IITKgp](https://erp.iitkgp.ac.in/ERPWebServices/curricula/commonFileDownloader.jsp)>
 6. Fluid Mechanics <[Fluid Mechanics IITKgp](http://www.facweb.iitkgp.ac.in/~jeevanjyoti/teaching/fluidmech/2018/)>
 
-Books
+**Prior implementations:**
 
-Prior implementations:
 To my best knowledge, buckling has not been implemented before using code.
 It has not been published anywhere if it has been implemented. There is a lot
 of content available on buckling in various textbooks and I will be referring
@@ -224,23 +237,24 @@ a synchronized and uniform progress in this direction.
   * (Pull Request 1 - phase 1)
 
 * Start working with the proposed plan in Buckling of beams:
-  * Calculating the second moment of area for shapes. (Pull Request 2)
+  * Calculating the second moment of area for shapes. (Pull Request 2 - phase 1)
   * Breaking the cross section into parts of shapes based on the description of the cross sectional area.
   * Develop a function to sum up the individual moment of inertia. 
 
-* Start creating PRs and pushing the commits for the upcoming mid-evaluations.
+* Start creating PRs and pushing the commits for the upcoming mid-evaluations. (Any other pull requests before mid evaluations)
 
 ### Mid-Evaluations: July 10 - July 14
 
 ### Coding period (Phase 2 begins): July 14 - August 21
-* Solve the deflection of beams using fourth order differential equation. (Task3 would be completed here)
+* Solve the deflection of beams using fourth order differential equation. (Task3 would be completed here) [Pull request 1 - phase 2]
 * Generalise the deflection of beams along with previously completed shear force and bending moment. (Task 2 would be completed here)
+[Pull request 2 - phase 2]
 
 * Buckling of beams:
-  * Calculate the critical load for the column using the previously calculated moment of inertia.
-  * Apply the buckling for Beam3D by checking all columns of the beam for the minimum critical load.
+  * Calculate the critical load for the column using the previously calculated moment of inertia. 
+  * Apply the buckling for Beam3D by checking all columns of the beam for the minimum critical load. [Pull request 3 - phase 2]
   * Create necessary functions for calculating the axial deformation before before buckling of the beam.
-  (Task 1 will be complete here)
+  (Task 1 will be complete here) [Any remaining pull requests]
 
 * If I am ahead of my schedule,  
   * I will work on the pre-existing function that joins two beams and will tailor it to work for the above generalised cases.
@@ -280,3 +294,9 @@ References:
 [Beer & Johnston](https://www.mheducation.com/highered/product/mechanics-materials-beer-johnston/M9781260113273.html)(for problems on beam deflection)
 
 [My professor's repository](https://github.com/jeevanjyoti4/advmechsolids)(for basic understanding)
+
+[Image source 1](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.sciencedirect.com%2Ftopics%2Fmaterials-science%2Feuler-buckling&psig=AOvVaw3Vn284mwxCoO33PtFIEb56&ust=1680622167606000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCJDdrcyDjv4CFQAAAAAdAAAAABAJ)(effective length of a beam)
+
+[Image source 2](https://www.google.com/url?sa=i&url=https%3A%2F%2Fowlcation.com%2Fstem%2FHow-to-Solve-for-the-Moment-of-Inertia-of-Irregular-or-Compound-Shapes&psig=AOvVaw1TU1I7y8mME-BeNnl3IQmc&ust=1680623572855000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCLidpuqIjv4CFQAAAAAdAAAAABAP)(Moment of inertia of shapes)
+
+Image source 3: R.C. Hibbeler
