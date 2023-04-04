@@ -277,16 +277,21 @@ a synchronized and uniform progress in this direction.
   likely be hard to review and merge before the project deadline.
 
 
-Patch requirement
+Contributions to Sympy:
 -----------------
 [Pull request 1](https://github.com/sympy/sympy/pull/25008) -- Correcting the grammar in the Doctest: Merged
 
 [Pull request 2](https://github.com/sympy/sympy/pull/25017) -- Pull request on fixing the ramp load: Unmerged for now
 
+[Pull request 3](https://github.com/sympy/sympy/pull/25022) -- Reduced code repetition in plot.py
+
 [Issue 1](https://github.com/sympy/sympy/issues/25016) -- Issue raised on the ramp load being wrong
+
+[Issue 2](https://github.com/sympy/sympy/issues/25027)  -- Issue raised on improving the quality of plots
 
 
 References:
+-----------------
 [Problems on beams](http://www.facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2021/ts/ts2A.pdf)
 
 [Theory of Elastic Stability by Timoshenko and Gere ](https://books.google.co.in/books/about/Theory_of_Elastic_Stability.html?id=rAk_AwAAQBAJ&redir_esc=y)(for problems on buckling)
