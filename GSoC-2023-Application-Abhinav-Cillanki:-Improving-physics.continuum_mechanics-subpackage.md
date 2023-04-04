@@ -10,7 +10,7 @@ Personal Background
 ### Name: Abhinav Cillanki
 ### University: Indian Institute of Technology Kharagpur
 ### Short bio: 
-* I a sophomore studying Mechanical Engineering at Indian Institute of Technology, Kharagpur. I am proficient in python and have been programming since Eighth grade. 
+* I  am a sophomore studying Mechanical Engineering at Indian Institute of Technology, Kharagpur. I am proficient in python and have been programming since Eighth grade. 
 * Pursuing my Bachelor's degree in mechanical engineering, I have studied about continuum_mechanics through the course Mechanics of solids ([Course info](http://www.facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2022/)). 
 * I am extremely enthusiastic about robotics and have been using computer algebra in programming robots to play soccer and compete in various Robosoccer competitions.
 * I am also quite interested in optimizing algorithms and I have a zeal for Game Theoric algorithms. I am the Head Strategist at our college club for Game theory.
