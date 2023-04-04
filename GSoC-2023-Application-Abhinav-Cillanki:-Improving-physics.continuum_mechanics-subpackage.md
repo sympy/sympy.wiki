@@ -275,9 +275,12 @@ Contributions to Sympy:
 -----------------
 [Pull request 1](https://github.com/sympy/sympy/pull/25008) -- Correcting the grammar in the Doctest: Merged
 
-[Pull request 2](https://github.com/sympy/sympy/pull/25017) -- Pull request on fixing the ramp load: Unmerged for now
+[Pull request 2](https://github.com/sympy/sympy/pull/25017) -- Pull request on fixing the ramp load: Open
 
-[Pull request 3](https://github.com/sympy/sympy/pull/25022) -- Reduced code repetition in plot.py
+[Pull request 3](https://github.com/sympy/sympy/pull/25030) -- Computed max positive and negative values of
+shear force and bending moment: Open
+
+[Pull request 4](https://github.com/sympy/sympy/pull/25022) -- Reduced code repetition in plot.py: Closed
 
 [Issue 1](https://github.com/sympy/sympy/issues/25016) -- Issue raised on the ramp load being wrong
 
