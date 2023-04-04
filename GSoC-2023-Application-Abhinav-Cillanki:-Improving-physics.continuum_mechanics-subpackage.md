@@ -2,6 +2,7 @@ Improving physics.continuum_mechanics subpackage (sympy.physics.continuum_mechan
 -----
 
 The physics.continuum_mechanics submodule ([physics.continuum_mechanics](https://github.com/sympy/sympy/tree/master/sympy/physics/continuum_mechanics)) currently has the functions to find the shear force, bending moment and deflection in the beams using functions `shear_force`, `bending_moment`, `deflection`. However, there is no function present to find the deformation due to buckling in the beam. Hence, more work needs to be done to add this functionality.
+The loads that can currently be used are `point load, moment, constant distributed load, upward ramp load and parabolic ramp load`. There is a necessity for further generalisation of the functions so that more variety of problems can be solved.
 
 Personal Background
 --------------
