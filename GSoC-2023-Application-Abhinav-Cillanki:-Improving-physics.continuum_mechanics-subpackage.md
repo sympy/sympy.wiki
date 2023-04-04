@@ -110,6 +110,7 @@ In the 2D beam or simply, the class `Beam` in the beam.py file, we will check fo
 * This formula can be derived from a fourth order differential equation which is mentioned in Task 3.
 
 The value of **Pcr** will be calculated using the above formula and the value of **L** will be calculated using the following convention:
+
 ![image](https://user-images.githubusercontent.com/95158195/229557402-eacc1459-a8b7-4e48-aec6-0fc2fa39394b.png)
 
 * **L** is the length of the beam in the figure
