@@ -269,14 +269,6 @@ a synchronized and uniform progress in this direction.
 * I would like to continue contributing to the Sympy community and keep pushing improvements to physics.continuum_mechanics submodule.
 * I would also start contributing to other mechanics modules of Sympy as the theory will be taught in our college in the upcoming semesters.
 
-* In planning your project, it is good to note where along the way you could
-  formulate a pull request. These would be points where you can have a self
-  contained and well documented and tested piece of functionality. Doing this
-  at several points during the summer helps to keep branch merges reasonable
-  and code reviews manageable. A big code dump at the end of the summer will
-  likely be hard to review and merge before the project deadline.
-
-
 Contributions to Sympy:
 -----------------
 [Pull request 1](https://github.com/sympy/sympy/pull/25008) -- Correcting the grammar in the Doctest: Merged
