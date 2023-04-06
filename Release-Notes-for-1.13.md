@@ -67,6 +67,9 @@ There are many changes in 1.13 (see below).
   * Created functions `binomial_mod` and `_binomial_mod_prime_power` which can
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
+* physics.control
+  * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
+
 * physics.mechanics
   * Implemented a new `System` object to do the book-keeping of all your mechanics objects. ([#24962](https://github.com/sympy/sympy/pull/24962) by [@TJStienstra](https://github.com/TJStienstra))
 
