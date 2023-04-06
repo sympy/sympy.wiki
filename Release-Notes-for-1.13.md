@@ -66,6 +66,8 @@ There are many changes in 1.13 (see below).
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * physics.mechanics
+  * Implemented a new `System` object to do the book-keeping of all your mechanics objects. ([#24962](https://github.com/sympy/sympy/pull/24962) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Implemented `Force` and `Torque` objects to store the location and vector of the load. ([#24924](https://github.com/sympy/sympy/pull/24924) by [@smichr](https://github.com/smichr) and [@TJStienstra](https://github.com/TJStienstra))
 
   * BREAKING: moved the gravity function from `physics.mechanics.functions.py` to `physics.mechanics.loads.py` ([#24924](https://github.com/sympy/sympy/pull/24924) by [@smichr](https://github.com/smichr) and [@TJStienstra](https://github.com/TJStienstra))
