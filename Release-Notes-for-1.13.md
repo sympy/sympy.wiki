@@ -43,6 +43,9 @@ There are many changes in 1.13 (see below).
 
   * Fix `as_coeff_Mul` to return `(0.0, 1)` for `Float(0.0)` ([#24772](https://github.com/sympy/sympy/pull/24772) by [@meganly](https://github.com/meganly))
 
+* discrete
+  * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
+
 * functions
   - Hyperbolic function rewrites now correctly disable evaluation in cases where they would just rewrite back to another expression. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
