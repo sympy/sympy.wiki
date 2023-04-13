@@ -65,6 +65,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Added `smallest` option to `primitive_root` ([#24883](https://github.com/sympy/sympy/pull/24883) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
+
   * removed `_is_nthpow_residue_bign` ([#25045](https://github.com/sympy/sympy/pull/25045) by [@haru-44](https://github.com/haru-44))
 
   * removed `_polynomial_congruence_prime`, `_diff_poly`, `_val_poly` ([#25039](https://github.com/sympy/sympy/pull/25039) by [@haru-44](https://github.com/haru-44))
