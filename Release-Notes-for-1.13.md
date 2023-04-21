@@ -114,6 +114,9 @@ There are many changes in 1.13 (see below).
 
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* printing
+  * Fixed a bug with printing Lambdas. Formerly, the signature was printed incorrectly as `<tuple>`. ([#25062](https://github.com/sympy/sympy/pull/25062) by [@dweindl](https://github.com/dweindl))
+
 * sets
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
