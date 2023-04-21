@@ -99,6 +99,8 @@ There are many changes in 1.13 (see below).
   * Make `Particle` and `RigidBody` compatible with the joints framework. ([#24830](https://github.com/sympy/sympy/pull/24830) by [@TJStienstra](https://github.com/TJStienstra))
 
 * physics.quantum
+  * Fix normal_ordered_form of multiple fermions ([#25074](https://github.com/sympy/sympy/pull/25074) by [@iarayad](https://github.com/iarayad))
+
   * TensorProduct now processes immutable matrices and mutable matrices alike. Fixed a bug that TensorProduct didn't compute the result matrix if the argument matrices were immutable. ([#24993](https://github.com/sympy/sympy/pull/24993) by [@Costor](https://github.com/Costor))
 
 * physics.units
