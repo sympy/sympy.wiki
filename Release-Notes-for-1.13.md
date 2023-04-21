@@ -107,6 +107,8 @@ There are many changes in 1.13 (see below).
   * Corrected the bug in multiplication between prefix and quantity, e.g. milli * W = 1 which should be W/1000. ([#24909](https://github.com/sympy/sympy/pull/24909) by [@HieuLCM](https://github.com/HieuLCM))
 
 * physics.vector
+  * Removed use of Vector.simp in the documentation and unit tests. ([#24977](https://github.com/sympy/sympy/pull/24977) by [@moorepants](https://github.com/moorepants) and [@TJStienstra](https://github.com/TJStienstra))
+
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
 
 * polys
