@@ -82,6 +82,10 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * Added a `linear_solver` kwarg to `Linearizer` and then `KanesMethod` and `LagrangesMethod` allowing users to supply alternative linear equation solvers. This is necessary to avoid divide-by-zero in more complicated symbolic expressions. ([#24896](https://github.com/sympy/sympy/pull/24896) by [@moorepants](https://github.com/moorepants))
+
+  * Fixed test_kane3.py (bicycle example) and re-enabled in the test suite. ([#24896](https://github.com/sympy/sympy/pull/24896) by [@moorepants](https://github.com/moorepants))
+
   * Implemented a new `System` object to do the book-keeping of all your mechanics objects. ([#24962](https://github.com/sympy/sympy/pull/24962) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Implemented `Force` and `Torque` objects to store the location and vector of the load. ([#24924](https://github.com/sympy/sympy/pull/24924) by [@smichr](https://github.com/smichr) and [@TJStienstra](https://github.com/TJStienstra))
