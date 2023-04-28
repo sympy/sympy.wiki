@@ -31,6 +31,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * `ilcm` now returns an int, not an Integer ([#25096](https://github.com/sympy/sympy/pull/25096) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
+
   - The `evaluate` context manager is now reentrant and reusable. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
   * A bug preventing the use of the old assumptions under `evaluate(False)` was fixed. ([#23693](https://github.com/sympy/sympy/pull/23693) by [@oscarbenjamin](https://github.com/oscarbenjamin))
