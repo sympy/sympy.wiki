@@ -139,6 +139,8 @@ There are many changes in 1.13 (see below).
   - The (internal) `for_rewrite` flag has been renamed to `evaluate`. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
 * tensor
+  * Substituting a Tensor into a Mul now produces a TensMul as expected. ([#25056](https://github.com/sympy/sympy/pull/25056) by [@Kishore96in](https://github.com/Kishore96in))
+
   * fix bug in array_derivatives dispatch logic that prevented simplification of array exprs. ([#24854](https://github.com/sympy/sympy/pull/24854) by [@Skylion007](https://github.com/Skylion007))
 
 * utilities
