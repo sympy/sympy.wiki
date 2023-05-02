@@ -107,6 +107,8 @@ There are many changes in 1.13 (see below).
   * Make `Particle` and `RigidBody` compatible with the joints framework. ([#24830](https://github.com/sympy/sympy/pull/24830) by [@TJStienstra](https://github.com/TJStienstra))
 
 * physics.quantum
+  * Change the baseclass of `IdentityOperator` from `Operator` to `HermitianOperator` and `UnitaryOperator` ([#24910](https://github.com/sympy/sympy/pull/24910) by [@vtomole](https://github.com/vtomole))
+
   * Allowed `Dagger` to treat unrecognized inputs and stay unevaluated. ([#24850](https://github.com/sympy/sympy/pull/24850) by [@akhmerov](https://github.com/akhmerov))
 
   * Implemented fermion exponentiation. ([#25072](https://github.com/sympy/sympy/pull/25072) by [@iarayad](https://github.com/iarayad))
