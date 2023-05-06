@@ -49,6 +49,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Fixed noncommutative exponents being incorrectly put in denominators of expressions. ([#25110](https://github.com/sympy/sympy/pull/25110) by [@akhmerov](https://github.com/akhmerov))
+
   - Hyperbolic function rewrites now correctly disable evaluation in cases where they would just rewrite back to another expression. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
   * Use Lucas' Theorem Generalization to calculate binomial coefficients modulo `n`. ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
