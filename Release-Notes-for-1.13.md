@@ -127,6 +127,9 @@ There are many changes in 1.13 (see below).
 
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
 
+* plotting
+  * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
+
 * polys
   * Fixed a bug where `CRootOf` raised `KeyError` on irreducibles with negative lead coeff. ([#24979](https://github.com/sympy/sympy/pull/24979) by [@skieffer](https://github.com/skieffer))
 
