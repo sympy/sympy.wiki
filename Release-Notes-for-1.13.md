@@ -128,6 +128,8 @@ There are many changes in 1.13 (see below).
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
 
 * plotting
+  * DEPRECATION: Deprecating `markers`, `annotations`, `fill`, `rectangles` properties of the `Plot` class. These can still be provided as keyword arguments to the `plot` function but setting the attributes on the returned `Plot` object is now deprecated. ([#25117](https://github.com/sympy/sympy/pull/25117) by [@Davide-sd](https://github.com/Davide-sd))
+
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
