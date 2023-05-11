@@ -131,6 +131,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * Added `is_square` and `exsqrt` methods for abstract `Domain` and `ZZ`, `QQ`, `RR`, `CC,` `FF`. ([#25095](https://github.com/sympy/sympy/pull/25095) by [@cai-lw](https://github.com/cai-lw))
+
   * Fixed a bug where `CRootOf` raised `KeyError` on irreducibles with negative lead coeff. ([#24979](https://github.com/sympy/sympy/pull/24979) by [@skieffer](https://github.com/skieffer))
 
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
