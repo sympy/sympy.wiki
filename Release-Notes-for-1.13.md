@@ -71,6 +71,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Corrected modular arithmetic for elliptic curves. ([#25141](https://github.com/sympy/sympy/pull/25141) by [@DarkNisa](https://github.com/DarkNisa) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Let `continued_fraction_convergents` accept standard representation of periodic continued fractions as such might be returned by `continued_fraction` and `continued_fraction_periodic`. ([#25063](https://github.com/sympy/sympy/pull/25063) by [@cai-lw](https://github.com/cai-lw))
 
   * Added `smallest` option to `primitive_root` ([#24883](https://github.com/sympy/sympy/pull/24883) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
