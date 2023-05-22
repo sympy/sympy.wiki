@@ -56,6 +56,8 @@ There are many changes in 1.13 (see below).
   * Use Lucas' Theorem Generalization to calculate binomial coefficients modulo `n`. ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * geometry
+  * Added a distance method to Line3D that supports Plane, Line3D and Point3D. ([#25156](https://github.com/sympy/sympy/pull/25156) by [@manns](https://github.com/manns))
+
   * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
 
 * integrals
