@@ -88,6 +88,9 @@ There are many changes in 1.13 (see below).
   * Created functions `binomial_mod` and `_binomial_mod_prime_power` which can
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
+* parsing
+  * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
+
 * physics.control
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
