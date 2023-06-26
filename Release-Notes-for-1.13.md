@@ -153,6 +153,9 @@ There are many changes in 1.13 (see below).
 * printing
   * Fixed a bug with printing Lambdas. Formerly, the signature was printed incorrectly as `<tuple>`. ([#25062](https://github.com/sympy/sympy/pull/25062) by [@dweindl](https://github.com/dweindl))
 
+* series
+  * Added leading term and nseries methods for Mod Class. ([#25279](https://github.com/sympy/sympy/pull/25279) by [@anutosh491](https://github.com/anutosh491))
+
 * sets
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
