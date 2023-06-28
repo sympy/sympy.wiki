@@ -96,6 +96,8 @@ There are many changes in 1.13 (see below).
   * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
 
 * physics.control
+  * Added Instantiation methods for Transfer Functions ([#25287](https://github.com/sympy/sympy/pull/25287) by [@faze-geek](https://github.com/faze-geek))
+
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
