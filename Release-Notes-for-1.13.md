@@ -75,6 +75,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Add new function `kronecker_symbol` ([#25299](https://github.com/sympy/sympy/pull/25299) by [@haru-44](https://github.com/haru-44))
+
   * Added `sieve_interval` option to `Sieve` ([#25204](https://github.com/sympy/sympy/pull/25204) by [@haru-44](https://github.com/haru-44))
 
   * Corrected modular arithmetic for elliptic curves. ([#25141](https://github.com/sympy/sympy/pull/25141) by [@DarkNisa](https://github.com/DarkNisa) and [@oscarbenjamin](https://github.com/oscarbenjamin))
