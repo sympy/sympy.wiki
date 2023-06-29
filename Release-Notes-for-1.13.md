@@ -78,6 +78,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * `nthroot_mod` output when `all_roots=False` is not an int or None ([#25269](https://github.com/sympy/sympy/pull/25269) by [@haru-44](https://github.com/haru-44))
+
   * Add new function `kronecker_symbol` ([#25299](https://github.com/sympy/sympy/pull/25299) by [@haru-44](https://github.com/haru-44))
 
   * Added `sieve_interval` option to `Sieve` ([#25204](https://github.com/sympy/sympy/pull/25204) by [@haru-44](https://github.com/haru-44))
