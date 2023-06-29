@@ -27,6 +27,9 @@ There are many changes in 1.13 (see below).
 * algebras
   * Fixed definition of Quaternion angle method. ([#24926](https://github.com/sympy/sympy/pull/24926) by [@evbernardes](https://github.com/evbernardes))
 
+* assumptions
+  * Make `ask(Q.transcendental(x), Q.algebraic(x) | (0 > y))` give None, not False ([#25246](https://github.com/sympy/sympy/pull/25246) by [@TiloRC](https://github.com/TiloRC))
+
 * codegen
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
