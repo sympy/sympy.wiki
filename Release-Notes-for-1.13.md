@@ -162,6 +162,8 @@ There are many changes in 1.13 (see below).
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * make SMT-Lib printer handle some predicates from the new assumptions ([#25245](https://github.com/sympy/sympy/pull/25245) by [@TiloRC](https://github.com/TiloRC))
+
   * Fixed a bug with printing Lambdas. Formerly, the signature was printed incorrectly as `<tuple>`. ([#25062](https://github.com/sympy/sympy/pull/25062) by [@dweindl](https://github.com/dweindl))
 
 * series
