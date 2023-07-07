@@ -155,6 +155,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * A top-level function `all_roots` is added as a shorthand for calling the `Poly.all_roots` method. ([#25330](https://github.com/sympy/sympy/pull/25330) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added `is_square` and `exsqrt` methods for abstract `Domain` and `ZZ`, `QQ`, `RR`, `CC,` `FF`. ([#25095](https://github.com/sympy/sympy/pull/25095) by [@cai-lw](https://github.com/cai-lw))
 
   * Fixed a bug where `CRootOf` raised `KeyError` on irreducibles with negative lead coeff. ([#24979](https://github.com/sympy/sympy/pull/24979) by [@skieffer](https://github.com/skieffer))
