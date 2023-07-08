@@ -104,6 +104,9 @@ There are many changes in 1.13 (see below).
 * parsing
   * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
 
+* physics.continuum_mechanics
+  * Implemented the cable class, along with methods to add/remove/change supports and loads ([#25272](https://github.com/sympy/sympy/pull/25272) by [@Ishanned](https://github.com/Ishanned))
+
 * physics.control
   * Added Instantiation methods for Transfer Functions ([#25287](https://github.com/sympy/sympy/pull/25287) by [@faze-geek](https://github.com/faze-geek))
 
