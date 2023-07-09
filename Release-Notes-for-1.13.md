@@ -69,6 +69,14 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * Matrix now has a `to_DM()` method for converting a `Matrix` into the lower-level `DomainMatrix` type which can be faster for many operations and can also do things like working over finite fields. ([#25336](https://github.com/sympy/sympy/pull/25336) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * A method `clear_denoms` is added to `DomainMatrix` which can factor out a common denominator from a matrix like the `Poly.clear_denoms` method. ([#25336](https://github.com/sympy/sympy/pull/25336) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Various conversion methods `from_dok`, `from_flat_list` etc have been added to `DomainMatrix` and related classes for a more complete set of conversions. ([#25336](https://github.com/sympy/sympy/pull/25336) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * A `DomainMatrix.choose_domain` method was added to choose a domain based in the expressions in a matrix. This is analogous to the `Poly.retract` method. ([#25336](https://github.com/sympy/sympy/pull/25336) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Fixed some corner cases when `Matrix.eigenvals` gives wrong result when `multiplicity=False`. ([#25283](https://github.com/sympy/sympy/pull/25283) by [@sylee957](https://github.com/sylee957))
 
   * Fixed bug where LUsolve() ignored the iszerofunc kwarg. ([#24950](https://github.com/sympy/sympy/pull/24950) by [@moorepants](https://github.com/moorepants))
