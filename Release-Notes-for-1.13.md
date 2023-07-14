@@ -69,6 +69,24 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * A number of fraction-free and division free methods for matrix inverse, RREF and solving matrix equations are added to DomainMatrix. These methods are much faster than approaches based on field division for e.g. solving a system of linear equations where the coefficients are polynomial expressions. Also documentation was added for many DomainMatrix methods and for related classes and functions. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.rref_den`: A fraction-free method for computing the reduced row echelon form (RREF) with denominator was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.adj_det`: A division-free method for computing the adjugate and determinant of a square matrix was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.adjugate`: A division-free method for computing the adjugate of a square matrix was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.inv_den`: Fraction-free or division-free method for computing the inverse of a matrix with denominator was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.solve_den`: Fraction-free or division-free method for solving a matrix equation `A*x = b` was added ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.adj_poly_det`: A method for computing the polynomial `p` such that `p(A) = adjugate(A)` was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.eval_poly`: A method for evaluating a polynomial function of a matrix `p(A)` was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  - `DomainMatrix.eval_poly_mul`: A method for effciently evaluating a polynomial matrix product `p(A)*b` was added. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Matrix now has a `to_DM()` method for converting a `Matrix` into the lower-level `DomainMatrix` type which can be faster for many operations and can also do things like working over finite fields. ([#25336](https://github.com/sympy/sympy/pull/25336) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A method `clear_denoms` is added to `DomainMatrix` which can factor out a common denominator from a matrix like the `Poly.clear_denoms` method. ([#25336](https://github.com/sympy/sympy/pull/25336) by [@oscarbenjamin](https://github.com/oscarbenjamin))
