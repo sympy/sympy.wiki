@@ -175,6 +175,8 @@ There are many changes in 1.13 (see below).
   * TensorProduct now processes immutable matrices and mutable matrices alike. Fixed a bug that TensorProduct didn't compute the result matrix if the argument matrices were immutable. ([#24993](https://github.com/sympy/sympy/pull/24993) by [@Costor](https://github.com/Costor))
 
 * physics.units
+  * Fix incorrect cancellation of dimensions when performing substitutions with negative coefficients ([#25382](https://github.com/sympy/sympy/pull/25382) by [@mgreminger](https://github.com/mgreminger))
+
   * Corrected the bug in multiplication between prefix and quantity, e.g. milli * W = 1 which should be W/1000. ([#24909](https://github.com/sympy/sympy/pull/24909) by [@HieuLCM](https://github.com/HieuLCM))
 
 * physics.vector
