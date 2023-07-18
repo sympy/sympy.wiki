@@ -69,6 +69,8 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * decompositions: fixed svd. ([#25389](https://github.com/sympy/sympy/pull/25389) by [@DarkNisa](https://github.com/DarkNisa))
+
   * DomainMatrix methods are added for extracting gcd and cancelling factors between a matrix and a denominator. These are useful for simplifying the output of fraction free solvers like `solve_den` as a step towards converting the output back to ordinary sympy expressions. A method `cancel_denom` is added to cancel common factors between a matrix and a scalar denominator. A method `cancel_denom_elementwise` is added for fully reducing all elements of a matrix over a denominator. Methods `content` and `primitive` are added to compute and factor out the gcd of a matrix. ([#25367](https://github.com/sympy/sympy/pull/25367) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A number of fraction-free and division free methods for matrix inverse, RREF and solving matrix equations are added to DomainMatrix. These methods are much faster than approaches based on field division for e.g. solving a system of linear equations where the coefficients are polynomial expressions. Also documentation was added for many DomainMatrix methods and for related classes and functions. ([#25346](https://github.com/sympy/sympy/pull/25346) by [@oscarbenjamin](https://github.com/oscarbenjamin))
