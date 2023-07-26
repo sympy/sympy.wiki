@@ -69,6 +69,8 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * DomainMatrix methods `charpoly_factor_list` and `charpoly_factor_blocks` are add in addition to the existing `charpoly` method. These are used to compute factorisation of the characteristic polynomial more efficiently if the matrix can be permuted into block triangular form. Also the DomainMatrix `charpoly` method was made faster in the case of such matrices. ([#25369](https://github.com/sympy/sympy/pull/25369) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * decompositions: fixed svd. ([#25389](https://github.com/sympy/sympy/pull/25389) by [@DarkNisa](https://github.com/DarkNisa))
 
   * DomainMatrix methods are added for extracting gcd and cancelling factors between a matrix and a denominator. These are useful for simplifying the output of fraction free solvers like `solve_den` as a step towards converting the output back to ordinary sympy expressions. A method `cancel_denom` is added to cancel common factors between a matrix and a scalar denominator. A method `cancel_denom_elementwise` is added for fully reducing all elements of a matrix over a denominator. Methods `content` and `primitive` are added to compute and factor out the gcd of a matrix. ([#25367](https://github.com/sympy/sympy/pull/25367) by [@oscarbenjamin](https://github.com/oscarbenjamin))
