@@ -69,6 +69,10 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * A fraction-free sparse RREF method was added to DomainMatrix. This makes it possible to use fraction-free methods with `rref_den` to solve equations and compute nullspaces efficiently with large sparse matrices. ([#25395](https://github.com/sympy/sympy/pull/25395) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * The `DomainMatrix.nullspace()` method is now extended to non field rings so that the nullspace can be computed for e.g. a matrix of polynomials without using division. ([#25395](https://github.com/sympy/sympy/pull/25395) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * DomainMatrix methods `charpoly_factor_list` and `charpoly_factor_blocks` are add in addition to the existing `charpoly` method. These are used to compute factorisation of the characteristic polynomial more efficiently if the matrix can be permuted into block triangular form. Also the DomainMatrix `charpoly` method was made faster in the case of such matrices. ([#25369](https://github.com/sympy/sympy/pull/25369) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * decompositions: fixed svd. ([#25389](https://github.com/sympy/sympy/pull/25389) by [@DarkNisa](https://github.com/DarkNisa))
