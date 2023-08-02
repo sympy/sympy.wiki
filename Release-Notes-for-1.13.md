@@ -69,6 +69,10 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * The DomainMatrix.rref and rref_den methods have been optimised for the ZZ and QQ domains. The new methods for ZZ select between using division or fraction-free Gauss-Jordan elimination depending on sparseness, bit counts, and matrix dimensions. For QQ the denominators  are checked to consider whether to clear denominators and use ZZ or otherwise use division over QQ. ([#25443](https://github.com/sympy/sympy/pull/25443) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * `Matrix.rref` now uses `DomainMatrix.rref` when the matrix consists only of integers or rational numbers. This makes the `rref` operation a lot faster and speeds up many other matrix operations that use `rref` such as computing a matrix inverse, nullspace or solving a matrix equation. The exact timing difference depends on a number of factors and is larger for larger matrices. As an example computing the inverse of a dense 19x19 matrix of integers values between 0 and 100 is about 10000x faster. The speed difference is bigger if gmpy2 is installed since that speeds up elementary integer and rational arithmetic and will now be used by `Matrix.rref` when possible. ([#25443](https://github.com/sympy/sympy/pull/25443) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A fraction-free sparse RREF method was added to DomainMatrix. This makes it possible to use fraction-free methods with `rref_den` to solve equations and compute nullspaces efficiently with large sparse matrices. ([#25395](https://github.com/sympy/sympy/pull/25395) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The `DomainMatrix.nullspace()` method is now extended to non field rings so that the nullspace can be computed for e.g. a matrix of polynomials without using division. ([#25395](https://github.com/sympy/sympy/pull/25395) by [@oscarbenjamin](https://github.com/oscarbenjamin))
