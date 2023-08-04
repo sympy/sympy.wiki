@@ -150,6 +150,8 @@ There are many changes in 1.13 (see below).
   * Implemented the cable class, along with methods to add/remove/change supports and loads ([#25272](https://github.com/sympy/sympy/pull/25272) by [@Ishanned](https://github.com/Ishanned))
 
 * physics.control
+  *  XXX: REMOVE BOTH RELEASE NOTES LATER. Reverted evalfr method to TransferFunction and TransferFunctionMatrix class. ([#25409](https://github.com/sympy/sympy/pull/25409) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sympy](https://github.com/sympy))
+
   * Added evalfr method to TransferFunction and TransferFunctionMatrix class. ([#25335](https://github.com/sympy/sympy/pull/25335) by [@faze-geek](https://github.com/faze-geek))
 
   * Added Instantiation methods for Transfer Functions ([#25287](https://github.com/sympy/sympy/pull/25287) by [@faze-geek](https://github.com/faze-geek))
