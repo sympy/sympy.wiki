@@ -216,6 +216,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * A new ground type option is added to use python-flint for the ground types rather than Python or gmpy2. For now this is experimental and is not used by default but can be enabled by installing `python-flint` and setting the environment variable `SYMPY_GROUND_TYPES=flint` before importing SymPy. With `GROUND_TYPES=flint` the `ZZ` and `QQ` poly domains will use `flint.fmpz` and `flint.fmpq` rather than `gmpy2.mpz` and `gmpy2.mpq`. This should not lead to any noticeable difference in behaviour for ordinary usage of SymPy but might have an effect on performance in some cases. Both `gmpy2` and `python-flint` use GMP internally so for pure integer/rational arithmetic they should mostly have comparable performance. Adding `GROUND_TYPES=flint` lays the ground work for adding other flint types that gmpy2 does not have such as polynomials and matrices in future which will bring significant future speedups for SymPy. ([#25474](https://github.com/sympy/sympy/pull/25474) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A top-level function `all_roots` is added as a shorthand for calling the `Poly.all_roots` method. ([#25330](https://github.com/sympy/sympy/pull/25330) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added `is_square` and `exsqrt` methods for abstract `Domain` and `ZZ`, `QQ`, `RR`, `CC,` `FF`. ([#25095](https://github.com/sympy/sympy/pull/25095) by [@cai-lw](https://github.com/cai-lw))
