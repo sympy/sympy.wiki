@@ -215,6 +215,8 @@ There are many changes in 1.13 (see below).
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
 
 * plotting
+  * Refactoring of  `*Series` classes of the plotting module in order to enable interactive-widgets plots. ([#25469](https://github.com/sympy/sympy/pull/25469) by [@Davide-sd](https://github.com/Davide-sd))
+
   * Moved plotting `*Backend` classes from `sympy.plotting.plot` to new submodule `sympy.plotting.backends`. ([#25462](https://github.com/sympy/sympy/pull/25462) by [@Davide-sd](https://github.com/Davide-sd))
 
   * Moved all plotting `*Series` classes from `sympy.plotting.plot` to `sympy.plotting.series`. ([#25427](https://github.com/sympy/sympy/pull/25427) by [@Davide-sd](https://github.com/Davide-sd))
