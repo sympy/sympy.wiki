@@ -156,6 +156,8 @@ There are many changes in 1.13 (see below).
   * Implemented the cable class, along with methods to add/remove/change supports and loads ([#25272](https://github.com/sympy/sympy/pull/25272) by [@Ishanned](https://github.com/Ishanned))
 
 * physics.control
+  * Modified the behavior of division of Transfer Functions. ([#25329](https://github.com/sympy/sympy/pull/25329) by [@faze-geek](https://github.com/faze-geek) and [@smichr](https://github.com/smichr))
+
   * Added support for phase unwrap in bode plot ([#25463](https://github.com/sympy/sympy/pull/25463) by [@faze-geek](https://github.com/faze-geek))
 
   *  XXX: REMOVE BOTH RELEASE NOTES LATER. Reverted evalfr method to TransferFunction and TransferFunctionMatrix class. ([#25409](https://github.com/sympy/sympy/pull/25409) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sympy](https://github.com/sympy))
