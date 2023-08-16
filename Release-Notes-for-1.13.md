@@ -173,6 +173,8 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * Adds module for constructing force pathways to physics.mechanics. Includes a linear pathway and wrapping pathway. ([#25511](https://github.com/sympy/sympy/pull/25511) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
+
   * Wrapping geometry module with a Sphere and Cylinder added for facilitating eventual force actuator wrapping needs. ([#25510](https://github.com/sympy/sympy/pull/25510) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
 
   * Added a `linear_solver` kwarg to `Linearizer` and then `KanesMethod` and `LagrangesMethod` allowing users to supply alternative linear equation solvers. This is necessary to avoid divide-by-zero in more complicated symbolic expressions. ([#24896](https://github.com/sympy/sympy/pull/24896) by [@moorepants](https://github.com/moorepants))
