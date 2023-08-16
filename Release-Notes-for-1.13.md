@@ -146,6 +146,8 @@ There are many changes in 1.13 (see below).
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * parsing
+  * The Lark-based LaTeX parser now evaluates the input string and returns the result. For example, `"\sqrt{\frac{12}{6}}"` will re turn `\sqrt(2)` now. The previous behavior can achieved by using the `evaluate(False)` context manager. ([#25515](https://github.com/sympy/sympy/pull/25515) by [@wermos](https://github.com/wermos))
+
   * Added a Lark-based LaTeX parser. ([#25324](https://github.com/sympy/sympy/pull/25324) by [@Upabjojr](https://github.com/Upabjojr) and [@wermos](https://github.com/wermos))
 
   * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
