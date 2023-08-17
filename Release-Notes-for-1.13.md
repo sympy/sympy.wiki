@@ -272,6 +272,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * simplex module added with public functions `lpmin`, `lpmax` and `linprog` for dealing with linear optimization ([#25440](https://github.com/sympy/sympy/pull/25440) by [@orielmalihi](https://github.com/orielmalihi), [@smichr](https://github.com/smichr), and [@TiloRC](https://github.com/TiloRC))
+
   - Fix a recursion error when solving some modular equations. ([#24999](https://github.com/sympy/sympy/pull/24999) by [@asmeurer](https://github.com/asmeurer))
 
 * stats
