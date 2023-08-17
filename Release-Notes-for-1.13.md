@@ -178,6 +178,8 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * Adds an actuator module that provides an actuator base class and four specific implementations: ForceActuator, LinearSpring, LinearDamper, TorqueAcutator. ([#25518](https://github.com/sympy/sympy/pull/25518) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
+
   * Adds module for constructing force pathways to physics.mechanics. Includes a linear pathway and wrapping pathway. ([#25511](https://github.com/sympy/sympy/pull/25511) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
 
   * Wrapping geometry module with a Sphere and Cylinder added for facilitating eventual force actuator wrapping needs. ([#25510](https://github.com/sympy/sympy/pull/25510) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
