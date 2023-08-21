@@ -34,6 +34,10 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * new file `intfunc.py` was added and is not the place to import new function `num_digits`: returns number of digits in a number in a given base (e.g. `ndigits(100,10) == 3`) ([#25534](https://github.com/sympy/sympy/pull/25534) by [@smichr](https://github.com/smichr))
+
+  * files moved to `intfunc` from `power` (isqrt, integer_log and integer_nthroot) and from `numbers` (igcd, igcd2, igcd_lehmer, ilcm, igcdex, and mod_inverse) ([#25534](https://github.com/sympy/sympy/pull/25534) by [@smichr](https://github.com/smichr))
+
   * `ilcm` now returns an int, not an Integer ([#25096](https://github.com/sympy/sympy/pull/25096) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
 
   - The `evaluate` context manager is now reentrant and reusable. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
@@ -125,6 +129,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * files moved to `intfunc` from `factor_` (trailing) ([#25534](https://github.com/sympy/sympy/pull/25534) by [@smichr](https://github.com/smichr))
+
   * Arguments of `factorint` can now be added to the arguments of `primefactors`. ([#25284](https://github.com/sympy/sympy/pull/25284) by [@haru-44](https://github.com/haru-44))
 
   * `nthroot_mod` output when `all_roots=False` is not an int or None ([#25269](https://github.com/sympy/sympy/pull/25269) by [@haru-44](https://github.com/haru-44))
