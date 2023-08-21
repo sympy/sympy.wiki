@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  - Fixed issue of `Basic` not subclassable with `Generic` by multiple inheritance. ([#25557](https://github.com/sympy/sympy/pull/25557) by [@sylee957](https://github.com/sylee957))
+
   * new file `intfunc.py` was added and is not the place to import new function `num_digits`: returns number of digits in a number in a given base (e.g. `ndigits(100,10) == 3`) ([#25534](https://github.com/sympy/sympy/pull/25534) by [@smichr](https://github.com/smichr))
 
   * files moved to `intfunc` from `power` (isqrt, integer_log and integer_nthroot) and from `numbers` (igcd, igcd2, igcd_lehmer, ilcm, igcdex, and mod_inverse) ([#25534](https://github.com/sympy/sympy/pull/25534) by [@smichr](https://github.com/smichr))
