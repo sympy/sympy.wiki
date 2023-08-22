@@ -36,7 +36,7 @@ There are many changes in 1.13 (see below).
 * core
   * Some fixes were made for compatibility with recent changes in mpmath (since mpmath's 1.3 release). SymPy versions `<=1.12` may be incompatible with mpmath versions `>1.3`. ([#25290](https://github.com/sympy/sympy/pull/25290) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
 
-  * SymPy is more strict about the use of underscore when parsing numbers: an underscore must be surrounded by one or more digits. ([#25290](https://github.com/sympy/sympy/pull/25290) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
+  * Float is more strict about the use of underscore when parsing numbers: an underscore must be surrounded by one or more digits. ([#25290](https://github.com/sympy/sympy/pull/25290) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
 
   - Fixed issue of `Basic` not subclassable with `Generic` by multiple inheritance. ([#25557](https://github.com/sympy/sympy/pull/25557) by [@sylee957](https://github.com/sylee957))
 
