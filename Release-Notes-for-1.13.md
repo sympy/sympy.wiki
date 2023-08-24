@@ -62,6 +62,10 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * SingularityFunction(x,0,n) now returns `x**n*Heaviside(x, 1)` instead of `x**n*Heaviside(x)` ([#25570](https://github.com/sympy/sympy/pull/25570) by [@smichr](https://github.com/smichr))
+
+  * SingularityFunction(x, a, n).rewrite(Piecewise) will now evaluate to 1 if x = a and n = 0 ([#25570](https://github.com/sympy/sympy/pull/25570) by [@smichr](https://github.com/smichr))
+
   * Fixed noncommutative exponents being incorrectly put in denominators of expressions. ([#25110](https://github.com/sympy/sympy/pull/25110) by [@akhmerov](https://github.com/akhmerov))
 
   - Hyperbolic function rewrites now correctly disable evaluation in cases where they would just rewrite back to another expression. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
@@ -288,6 +292,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * when an expression in Piecewise is 0, solve will attempt to simplify it away before raising an error ([#25570](https://github.com/sympy/sympy/pull/25570) by [@smichr](https://github.com/smichr))
+
   * `linear_programming` function added. ([#21687](https://github.com/sympy/sympy/pull/21687) by [@orielmalihi](https://github.com/orielmalihi) and [@smichr](https://github.com/smichr))
 
   * simplex module added with public functions `lpmin`, `lpmax` and `linprog` for dealing with linear optimization ([#25440](https://github.com/sympy/sympy/pull/25440) by [@orielmalihi](https://github.com/orielmalihi), [@smichr](https://github.com/smichr), and [@TiloRC](https://github.com/TiloRC))
