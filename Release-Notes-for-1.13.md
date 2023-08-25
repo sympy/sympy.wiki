@@ -86,6 +86,10 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  - Fixed `block_collapse` giving wrong result for `Inverse` ([#24738](https://github.com/sympy/sympy/pull/24738) by [@sylee957](https://github.com/sylee957))
+
+  - Fixed an issue of `adjoint`, `transpose`, `conjugate` not commuting with `inverse` for matrix expressions. For example, `A.transpose().inverse()` and `A.inverse().transpose()` will give same result. ([#24738](https://github.com/sympy/sympy/pull/24738) by [@sylee957](https://github.com/sylee957))
+
   * Matrix.charpoly() now uses DomainMatrix to compute the characteristic polynomial of a matrix making it a lot faster. For dense integer matrices charpoly is now about 10x faster. For more complicated symbolic matrices (e.g. with polynomial entries) it is much, much faster so some calculations that would have effectively taken forever can now be completed in reasonable time. ([#25458](https://github.com/sympy/sympy/pull/25458) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The dense implementation of DomainMatrix will now use python-flint matrices for matrices over ZZ and QQ if `SYMPY_GROUND_TYPES=flint` and python-flint is installed. A new low-level matrix type `DFM` is added to be a wrapper for dense flint matrices. `DomainMatrix` will use this internally by default for dense matrices when the ground types are `flint`. This makes many operations with dense DomainMatrix much faster although for now to test this you need to explicitly choose to use the dense implementation by doing e.g. `M = Matrix([[1, 2], [3, 4]]).to_DM().to_dense()` to get a matrix that has a flint matrix as its internal representation. ([#25495](https://github.com/sympy/sympy/pull/25495) by [@oscarbenjamin](https://github.com/oscarbenjamin))
