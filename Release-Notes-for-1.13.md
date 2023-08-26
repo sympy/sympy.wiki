@@ -169,6 +169,8 @@ There are many changes in 1.13 (see below).
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * parsing
+  * `parse_latex_lark` is now visible from `sympy.parsing.latex`. ([#25535](https://github.com/sympy/sympy/pull/25535) by [@wermos](https://github.com/wermos))
+
   * The Lark-based parser now supports Min, Max, and Bra and Ket. ([#25552](https://github.com/sympy/sympy/pull/25552) by [@wermos](https://github.com/wermos))
 
   * The Lark-based LaTeX parser now evaluates the input string and returns the result. For example, `"\sqrt{\frac{12}{6}}"` will re turn `\sqrt(2)` now. The previous behavior can achieved by using the `evaluate(False)` context manager. ([#25515](https://github.com/sympy/sympy/pull/25515) by [@wermos](https://github.com/wermos))
