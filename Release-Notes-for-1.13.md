@@ -86,6 +86,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * Fixed Determinant.doit() ([#25201](https://github.com/sympy/sympy/pull/25201) by [@mrettl](https://github.com/mrettl))
+
   - Fixed `block_collapse` giving wrong result for `Inverse` ([#24738](https://github.com/sympy/sympy/pull/24738) by [@sylee957](https://github.com/sylee957))
 
   - Fixed an issue of `adjoint`, `transpose`, `conjugate` not commuting with `inverse` for matrix expressions. For example, `A.transpose().inverse()` and `A.inverse().transpose()` will give same result. ([#24738](https://github.com/sympy/sympy/pull/24738) by [@sylee957](https://github.com/sylee957))
