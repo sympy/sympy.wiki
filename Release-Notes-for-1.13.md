@@ -303,6 +303,8 @@ There are many changes in 1.13 (see below).
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  - Fixed an issue where noncommutative symbols with trigonometric functions would give incorrect simplification results. For example, `simplify(2*cos(x)*sin(x)*B*A + cos(x)**2)` ([#25595](https://github.com/sympy/sympy/pull/25595) by [@sylee957](https://github.com/sylee957))
+
   * Fixed a bug where cse adds temporary variables sharing names with symbols already in the expression. ([#25248](https://github.com/sympy/sympy/pull/25248) by [@jokasimr](https://github.com/jokasimr))
 
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
