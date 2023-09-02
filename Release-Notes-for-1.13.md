@@ -62,6 +62,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Implemented reality checks for Inverse Hyperbolic functions ([#25608](https://github.com/sympy/sympy/pull/25608) by [@HarryMountain](https://github.com/HarryMountain))
+
   * Fixed a bug in RkGate function of qft.py which coused wrong result of inverse quantum Fourier transformation with a decomposition ([#25585](https://github.com/sympy/sympy/pull/25585) by [@maremnev](https://github.com/maremnev) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * SingularityFunction(x,0,n) now returns `x**n*Heaviside(x, 1)` instead of `x**n*Heaviside(x)` ([#25570](https://github.com/sympy/sympy/pull/25570) by [@smichr](https://github.com/smichr))
