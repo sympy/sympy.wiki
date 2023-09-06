@@ -205,6 +205,8 @@ There are many changes in 1.13 (see below).
   * Implemented the cable class, along with methods to add/remove/change supports and loads ([#25272](https://github.com/sympy/sympy/pull/25272) by [@Ishanned](https://github.com/Ishanned))
 
 * physics.control
+  * Added eval_frequency method to TransferFunction and TransferFunctionMatrix class. ([#25555](https://github.com/sympy/sympy/pull/25555) by [@faze-geek](https://github.com/faze-geek))
+
   * Added phase and gain margins for transfer functions. ([#25418](https://github.com/sympy/sympy/pull/25418) by [@faze-geek](https://github.com/faze-geek))
 
   * Modified the behavior of division of Transfer Functions. ([#25329](https://github.com/sympy/sympy/pull/25329) by [@faze-geek](https://github.com/faze-geek) and [@smichr](https://github.com/smichr))
