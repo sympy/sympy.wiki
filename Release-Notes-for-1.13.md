@@ -155,6 +155,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Speed up `totientrange`. ([#25631](https://github.com/sympy/sympy/pull/25631) by [@yuanyelele](https://github.com/yuanyelele))
+
   * removed `_product` ([#25598](https://github.com/sympy/sympy/pull/25598) by [@haru-44](https://github.com/haru-44))
 
   * files moved to `intfunc` from `factor_` (trailing) ([#25534](https://github.com/sympy/sympy/pull/25534) by [@smichr](https://github.com/smichr))
