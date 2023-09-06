@@ -82,6 +82,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
 
 * integrals
+  * Rules for the inverse Laplace transform of differentiation, frequency shift, and irrational algebraic functions have been added ([#24847](https://github.com/sympy/sympy/pull/24847) by [@hanspi42](https://github.com/hanspi42))
+
   * Fixed bug with `sqrt(a)` factors in Erf/Fresnel rules to give correct result for negative `a` ([#25098](https://github.com/sympy/sympy/pull/25098) by [@sebtiburzio](https://github.com/sebtiburzio))
 
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
