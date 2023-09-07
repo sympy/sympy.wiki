@@ -8,7 +8,7 @@ At the time of writing this, I am beginning my third year as a math and computer
 ## Project Overview
 
 The bulk of my project can be found in [PR 25544](https://github.com/sympy/sympy/pull/25544) where I implement the paper "A Fast Linear-Arithmetic Solver for DPLL(T)". The same PR also includes code that uses the implementation to handle queries to the new assumptions involving inequalities with explicitly real variables. Here are some examples of queries that are now handled and were not previously implemented: 
-```
+```python
 from sympy import symbols, ask, Q
 x, y, z = symbols("x y z", real=True)
 
@@ -25,9 +25,13 @@ I improved the SMT-LIB printer by fixing a bug and enabling it to print predicat
 - [#25524](https://github.com/sympy/sympy/pull/25524)
 - [#25245](https://github.com/sympy/sympy/pull/25245)
 
-I fixed a wrong result with ask
-- [#25246](https://github.com/sympy/sympy/pull/25246)
+I found and fixed a bug with ask
+- [PR #25246](https://github.com/sympy/sympy/pull/25246); [Issue #25221](https://github.com/sympy/sympy/issues/25221)
 
+I also found and did not fix quite a few bugs with ask that remain unfixed
+- [#25532](https://github.com/sympy/sympy/issues/25532)
+- [#25349](https://github.com/sympy/sympy/issues/25349)
+- [#25200](https://github.com/sympy/sympy/issues/25200)
 
 
 
@@ -35,6 +39,55 @@ I fixed a wrong result with ask
 
 ## Future Work
 
+
+I created some issues related to topics tangentially related to improving the new assumptions but not directly related to my work:
+
+- [Issue #25533](https://github.com/sympy/sympy/issues/25533) suggests that the matrix and non-matrix facts be separated which would average halve the size of the SAT queries made by satask.
+- [Issue #25485](https://github.com/sympy/sympy/issues/25485) suggests a redesign of the new assumptions that could handle the substitution property of equality and would also be better for several other reasons including performance.
+
+
+In regards to my work, there is room for improvement in both handling more inputs and performance. 
+
+### Handling more than just rational numbers
+
+I have to explain a bit about the LRA Solver algorithm to be able to explain a bit about how non-rational inputs could be implemented. Suppose you want to check the satisfiability of $$x + y > 2 \land x + 2y < 2$$
+The theory solver reframes this as a different equisatifiable problem:
+$$s_1 > 2 \land s_2 < 2 \land s_1 = x + y \land s_2 = x + 2y$$
+The equalities are represented as a matrix. 
+
+I bring this up because handling non-rational inputs in the matrix is a different and much harder problem than handling non-rational inputs in the inequalities. Handling for such inputs for the matrix should come later and for some inputs possibly not at all.
+
+#### Handling Irrational Numbers
+
+@asmeurer and I discussed how such numbers could be treated as variables. One idea to keep track of an upper and lower bound on irrational numbers.
+
+
+In the context of a PR related to a linear programing function (which like my LRA solver also uses the simplex method) @oscarbenjamin wrote [this comment](https://github.com/sympy/sympy/pull/25277#issuecomment-1627269942) which is relevant to handling irrational numbers present in the matrix. I'm sure @oscarbenjamin would have thoughts about how irrational numbers should or shouldn't be implemented in the context of an LRA solver so he should probably consulted regarding improvements to the matrix part of the algorithm. 
+
+
+#### Handling Positive and Negative Infinity
+
+Infinity will never appear as the coefficient to a variable, so it will never appear in the matrix. Already, the way strict inequalities are handled involves handling arbitrarily small values. It's quite possible that an approach to handling infinity could be developed by taking inspiration from this.
+
+#### Handling Complex Variables
+
+Currently only inputs where all the variables are specified to be real with the old assumptions are handled. This is a big limitation as variables in the new assumptions are assumed to be complex valued by default. Queries like the following should be handled:
+
+```python
+from sympy.abc import x
+from sympy import ask, Q
+
+ask(Q.gt(x, 0), Q.gt(x 2) & Q.real(x)) # should return True instead of None
+ask(Q.imaginary(x), Q.gt(x 2)) # should return False instead of None
+```
+
+
+
+### Speed
+
+The paper explains how to speed up the algorithm by implementing backtracking and using theory propagation. It also says some preprocessing can be done with gaussian elimination to reduce the size of the matrices, but I couldn't figure out what that meant. 
+
+Additionally, handling equalities by by splitting it into two inequalities could possibly be faster than the method currently used.
 
 ## References
 
