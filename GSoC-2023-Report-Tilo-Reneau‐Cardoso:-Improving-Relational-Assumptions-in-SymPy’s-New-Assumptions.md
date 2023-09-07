@@ -10,7 +10,7 @@ At the time of writing this, I am beginning my third year as a math and computer
 ### Main Contributions 
 The bulk of my project can be found in [PR 25544](https://github.com/sympy/sympy/pull/25544) where I implement the paper "A Fast Linear-Arithmetic Solver for DPLL(T)". The same PR also includes code that uses the implementation to handle queries to the new assumptions involving inequalities with explicitly real variables. Here are some examples of queries that are now handled and were not previously implemented: 
 ```python
-from sympy import symbols, ask, Q
+from sympy import symbols, ask
 x, y, z = symbols("x y z", real=True)
 
 ask(x + y > 2, (x < 0) & (y <0)) # returns False instead of None
