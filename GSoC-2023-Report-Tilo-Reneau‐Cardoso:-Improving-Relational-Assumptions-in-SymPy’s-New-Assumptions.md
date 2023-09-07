@@ -56,7 +56,7 @@ In regards to my work, there is room for improvement in both handling more input
 
 The paper explains how to speed up the algorithm by implementing backtracking and using theory propagation. It also says some preprocessing can be done with gaussian elimination to reduce the size of the matrices, but I couldn't figure out what that meant. 
 
-Additionally, handling equalities by by splitting it into two inequalities could possibly be faster than the method currently used.
+Additionally, handling equalities by by splitting them into two inequalities could possibly be faster than the method currently used.
 
 
 ### Handling more than just rational numbers
@@ -76,7 +76,7 @@ In the context of a PR related to a linear programing function (which like my LR
 
 #### Handling Positive and Negative Infinity
 
-Infinity will never appear as the coefficient to a variable, so it will never appear in the matrix. Already, the way strict inequalities are handled involves handling arbitrarily small values. It's quite possible that an approach to handling infinity could be developed by taking inspiration from this.
+Infinity will never appear as the coefficient to a variable, so it will never appear in the matrix. Already, the way strict inequalities are handled involves handling arbitrarily small values. It's quite possible that an approach to handling infinity could be developed by taking inspiration from the way strict inequalities are handled.
 
 #### Handling Complex Variables
 
@@ -89,6 +89,8 @@ from sympy import ask, Q
 ask(Q.gt(x, 0), Q.gt(x 2) & Q.real(x)) # should return True instead of None
 ask(Q.imaginary(x), Q.gt(x 2)) # should return False instead of None
 ```
+
+I don't think implementing this should be too complicated. This would just involve adding an attribute to each variable denoting whether the variable was currently real or not. If the variable was asserted to be real, the predicate responsible should be kept track of so that a conflict clause involving that predicate and any predicate asserting the variable to be imaginary could be generated if necessary. 
 
 ## References
 
