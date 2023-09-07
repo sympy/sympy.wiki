@@ -51,6 +51,14 @@ I created some issues related to topics tangentially related to improving the ne
 
 In regards to my work, there is room for improvement in both handling more inputs and performance. 
 
+
+### Speed
+
+The paper explains how to speed up the algorithm by implementing backtracking and using theory propagation. It also says some preprocessing can be done with gaussian elimination to reduce the size of the matrices, but I couldn't figure out what that meant. 
+
+Additionally, handling equalities by by splitting it into two inequalities could possibly be faster than the method currently used.
+
+
 ### Handling more than just rational numbers
 
 I have to explain a bit about the LRA Solver algorithm to be able to explain a bit about how non-rational inputs could be implemented. Suppose you want to check the satisfiability of $$x + y > 2 \land x + 2y < 2$$
@@ -81,14 +89,6 @@ from sympy import ask, Q
 ask(Q.gt(x, 0), Q.gt(x 2) & Q.real(x)) # should return True instead of None
 ask(Q.imaginary(x), Q.gt(x 2)) # should return False instead of None
 ```
-
-
-
-### Speed
-
-The paper explains how to speed up the algorithm by implementing backtracking and using theory propagation. It also says some preprocessing can be done with gaussian elimination to reduce the size of the matrices, but I couldn't figure out what that meant. 
-
-Additionally, handling equalities by by splitting it into two inequalities could possibly be faster than the method currently used.
 
 ## References
 
