@@ -85,7 +85,7 @@ Currently only inputs where all the variables are specified to be real with the 
 from sympy.abc import x
 from sympy import ask, Q
 
-ask(Q.gt(x, 0), Q.gt(x 2) & Q.real(x)) # should return True instead of None
+ask(Q.gt(x, 0), Q.gt(x 2)) # should return True instead of None
 ask(Q.imaginary(x), Q.gt(x 2)) # should return False instead of None
 ```
 
