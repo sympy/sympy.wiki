@@ -7,6 +7,7 @@ At the time of writing this, I am beginning my third year as a math and computer
 
 ## Project Overview
 
+### Main Contributions 
 The bulk of my project can be found in [PR 25544](https://github.com/sympy/sympy/pull/25544) where I implement the paper "A Fast Linear-Arithmetic Solver for DPLL(T)". The same PR also includes code that uses the implementation to handle queries to the new assumptions involving inequalities with explicitly real variables. Here are some examples of queries that are now handled and were not previously implemented: 
 ```python
 from sympy import symbols, ask, Q
@@ -19,6 +20,8 @@ ask(x > z, ((x > y) & (y > z)) | ((x > w) & (w > y) & (y > z))) # returns True i
 
 I also integrated added some code to use Z3 as an optional dependency to provide an alternative way of handling inequalities that PR #25544 could be tested against. Furthermore, this code with slight modification and further testing for correctness could be used to handle non-linear inequalities. 
 - [#25436](https://github.com/sympy/sympy/pull/25436)
+
+### Additional Contributions
 
 I revived an old linear programming PR, and contributed a lot to it but I had to leave finishing it to other people so I could prioritize work more directly related to my GSoC project. However, as the simplex algorithm was relevant to both pull requests, gaining familiarity with it was helpful for understanding "A Fast Linear-Arithmetic Solver for DPLL(T)".
 - [#25440](https://github.com/sympy/sympy/pull/25440)
