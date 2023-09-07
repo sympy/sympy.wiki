@@ -20,7 +20,7 @@ ask(x > z, ((x > y) & (y > z)) | ((x > w) & (w > y) & (y > z))) # returns True i
 I also integrated added some code to use Z3 as an optional dependency to provide an alternative way of handling inequalities that PR #25544 could be tested against. Furthermore, this code with slight modification and further testing for correctness could be used to handle non-linear inequalities. 
 - [#25436](https://github.com/sympy/sympy/pull/25436)
 
-I contributed a lot to the new linear programing code as the algorithms used in that are shared wit
+I revived an old linear programming PR, and contributed a lot to it but I had to leave finishing it to other people so I could prioritize work more directly related to my GSoC project. However, as the simplex algorithm was relevant to both pull requests, gaining familiarity with it was helpful for understanding "A Fast Linear-Arithmetic Solver for DPLL(T)".
 - [#25440](https://github.com/sympy/sympy/pull/25440)
 
 
