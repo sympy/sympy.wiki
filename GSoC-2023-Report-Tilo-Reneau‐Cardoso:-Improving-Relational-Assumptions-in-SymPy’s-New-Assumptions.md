@@ -89,7 +89,7 @@ ask(Q.gt(x, 0), Q.gt(x 2) & Q.real(x)) # should return True instead of None
 ask(Q.imaginary(x), Q.gt(x 2)) # should return False instead of None
 ```
 
-I don't think implementing this should be too complicated. This would just involve adding an attribute to each variable denoting whether the variable was currently real or not. If the variable was asserted to be real, the predicate responsible should be kept track of so that a conflict clause involving that predicate and any predicate asserting the variable to be imaginary could be generated if necessary. 
+I don't think implementing this should be too complicated. This would just involve adding an attribute to each variable denoting whether the variable was currently real or not. If the variable was asserted to be real, the predicate responsible should be kept track of so that a conflict clause involving that predicate and any predicate causing the variable to be imaginary could be generated if necessary. 
 
 
 ## Conclusion
