@@ -20,6 +20,9 @@ ask(x > z, ((x > y) & (y > z)) | ((x > w) & (w > y) & (y > z))) # returns True i
 I also integrated added some code to use Z3 as an optional dependency to provide an alternative way of handling inequalities that PR #25544 could be tested against. Furthermore, this code with slight modification and further testing for correctness could be used to handle non-linear inequalities. 
 - [#25436](https://github.com/sympy/sympy/pull/25436)
 
+I contributed a lot to the new linear programing code as the algorithms used in that are shared wit
+- [#25440](https://github.com/sympy/sympy/pull/25440)
+
 
 I improved the SMT-LIB printer by fixing a bug and enabling it to print predicate from the new assumptions:
 - [#25524](https://github.com/sympy/sympy/pull/25524)
@@ -29,9 +32,9 @@ I found and fixed a bug with ask
 - [PR #25246](https://github.com/sympy/sympy/pull/25246); [Issue #25221](https://github.com/sympy/sympy/issues/25221)
 
 I also found and did not fix quite a few bugs with ask that remain unfixed
-- [#25532](https://github.com/sympy/sympy/issues/25532)
-- [#25349](https://github.com/sympy/sympy/issues/25349)
-- [#25200](https://github.com/sympy/sympy/issues/25200)
+- [Issue #25532](https://github.com/sympy/sympy/issues/25532)
+- [Issue #25349](https://github.com/sympy/sympy/issues/25349)
+- [Issue #25200](https://github.com/sympy/sympy/issues/25200)
 
 
 
@@ -58,8 +61,6 @@ The equalities are represented as a matrix.
 I bring this up because handling non-rational inputs in the matrix is a different and much harder problem than handling non-rational inputs in the inequalities. Handling for such inputs for the matrix should come later and for some inputs possibly not at all.
 
 #### Handling Irrational Numbers
-
-@asmeurer and I discussed how such numbers could be treated as variables. One idea to keep track of an upper and lower bound on irrational numbers.
 
 
 In the context of a PR related to a linear programing function (which like my LRA solver also uses the simplex method) @oscarbenjamin wrote [this comment](https://github.com/sympy/sympy/pull/25277#issuecomment-1627269942) which is relevant to handling irrational numbers present in the matrix. I'm sure @oscarbenjamin would have thoughts about how irrational numbers should or shouldn't be implemented in the context of an LRA solver so he should probably consulted regarding improvements to the matrix part of the algorithm. 
