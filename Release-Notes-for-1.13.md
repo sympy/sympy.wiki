@@ -66,6 +66,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * a logical error in Piecewise simplification was corrected ([#25649](https://github.com/sympy/sympy/pull/25649) by [@geetHonve](https://github.com/geetHonve) and [@smichr](https://github.com/smichr))
+
   * hyper and meijerg function now return canonically ordered tuples; hyper will automatically remove redundant args ([#25641](https://github.com/sympy/sympy/pull/25641) by [@smichr](https://github.com/smichr))
 
   * Implemented reality checks for Inverse Hyperbolic functions ([#25608](https://github.com/sympy/sympy/pull/25608) by [@HarryMountain](https://github.com/HarryMountain))
