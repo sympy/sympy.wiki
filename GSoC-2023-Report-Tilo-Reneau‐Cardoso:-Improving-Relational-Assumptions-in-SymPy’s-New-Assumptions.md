@@ -1,5 +1,3 @@
-# WIP
-
 ## About Me
 
 At the time of writing this, I am beginning my third year as a math and computer science undergraduate at Pomona College.
@@ -94,6 +92,7 @@ I don't think implementing this should be too complicated. This would just invol
 
 ## Conclusion
 
+I enjoyed working on this project a lot. Thank you Aaron and Francesco for this opportunity. I think I got a lot out of it and am grateful for the time you took to meet with me.  
 
 ## References
 
