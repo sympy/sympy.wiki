@@ -345,6 +345,8 @@ There are many changes in 1.13 (see below).
   * Added leading term and nseries methods for Mod Class. ([#25279](https://github.com/sympy/sympy/pull/25279) by [@anutosh491](https://github.com/anutosh491))
 
 * sets
+  * interval intersection will keep Float boundaries in preference to Rational if the underlying values are the same ([#25662](https://github.com/sympy/sympy/pull/25662) by [@smichr](https://github.com/smichr))
+
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
