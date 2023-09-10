@@ -2,8 +2,11 @@
 
 At the time of writing this, I am beginning my third year as a math and computer science undergraduate at Pomona College.
 
-
 ## Project Overview
+
+The original goals of the project were to implement relational assumptions for SymPy's new assumptions (e.i. add handling for inequalities). Though my project proposal included some examples of the sorts of queries that I would implement, what exactly would be implemented was left somewhat vague. What I was able to implement was handling for real linear inequalities. For example, SymPy's new assumptions are able to understand facts such as x > 2 implies x > 0.
+
+A big limitation of what I implemented is that all the variables must be specified to be real in a somewhat awkward way. The reason for this is that variables are assumed to be complex valued by default. As a result, the negation of an inequality doesn't mean what it usually means; ~(x > 0) implies (x <= 0) if and only if x is a real variable.
 
 ### Main Contributions 
 The bulk of my project can be found in [PR 25544](https://github.com/sympy/sympy/pull/25544) where I implement the paper "A Fast Linear-Arithmetic Solver for DPLL(T)". The same PR also includes code that uses the implementation to handle queries to the new assumptions involving inequalities with explicitly real variables. Here are some examples of queries that are now handled and were not previously implemented: 
@@ -92,7 +95,7 @@ I don't think implementing this should be too complicated. This would just invol
 
 ## Conclusion
 
-I enjoyed working on this project a lot. Thank you Aaron and Francesco for this opportunity. I think I got a lot out of it and am grateful for the time you took to meet with me.  
+I enjoyed working on this project a lot. Thank you Aaron and Francesco for this opportunity. I got a lot out of working on this project and am grateful for the time you took to meet with me.  
 
 ## References
 
