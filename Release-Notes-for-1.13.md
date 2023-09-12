@@ -335,6 +335,10 @@ There are many changes in 1.13 (see below).
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * pretty: use combining mark aware centering for equalLengths and stack ([#25673](https://github.com/sympy/sympy/pull/25673) by [@smichr](https://github.com/smichr))
+
+  * pretty: use combining mark aware wrapping ([#25673](https://github.com/sympy/sympy/pull/25673) by [@smichr](https://github.com/smichr))
+
   * Fixed a bug with printing of expint and polylog. ([#25599](https://github.com/sympy/sympy/pull/25599) by [@bsach64](https://github.com/bsach64))
 
   * `smtlib_code(Float(0))` now gives `'0.0'` instead of `''` and `smtlib_code(.00003)` gives `'(* 3.0 (^ 10 -5))'` instead of '3.00000000000000e-5'. ([#25524](https://github.com/sympy/sympy/pull/25524) by [@TiloRC](https://github.com/TiloRC))
