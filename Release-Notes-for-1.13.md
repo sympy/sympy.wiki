@@ -213,6 +213,8 @@ There are many changes in 1.13 (see below).
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * parsing
+  * The Lark-based parser now allows customizability by allowing the user to specify their own LaTeX grammar file. ([#25634](https://github.com/sympy/sympy/pull/25634) by [@wermos](https://github.com/wermos))
+
   * The Lark-based LaTeX parser now supports parsing derivative-related expressions. ([#25626](https://github.com/sympy/sympy/pull/25626) by [@wermos](https://github.com/wermos))
 
   * `parse_latex_lark` is now visible from `sympy.parsing.latex`. ([#25535](https://github.com/sympy/sympy/pull/25535) by [@wermos](https://github.com/wermos))
