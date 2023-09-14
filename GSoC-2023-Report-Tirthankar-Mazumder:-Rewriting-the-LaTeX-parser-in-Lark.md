@@ -4,7 +4,7 @@ At the time of writing this, I am in my final year as an undergraduate mathemati
 
 # Final Report
 
-In this page, I'll talk about all the work that I did in my GSoC.
+In this page, I'll talk about all the work that I did in my GSoC. This report is cross-posted from my [blog](https://wermos.github.io/blog/), where the [final report](https://wermos.github.io/blog/gsoc/sympy/gsoc-2-the-final-status-report/) was originally posted.
 
 # False Starts
 
@@ -392,5 +392,3 @@ There have been solutions suggested, such as making $\mathrm{\LaTeX}$ parsing a 
 # Future Work
 
 I think that any future work mostly be directed towards handling the two issues I pointed out above. Another viable area which would benefit from further work is adding as much user customizability to the parser as possible, in a sensible fashion.
-
-That's it for this blog post. Stay tuned for the next blog post, which will act as the developer documentation for the Lark-based $\mathrm{\LaTeX}$ parser.
