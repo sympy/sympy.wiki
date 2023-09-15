@@ -230,6 +230,8 @@ There are many changes in 1.13 (see below).
   * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
 
 * physics.continuum_mechanics
+  * Improved the schematic view produced by the `Beam.draw` method. ([#24073](https://github.com/sympy/sympy/pull/24073) by [@Davide-sd](https://github.com/Davide-sd) and [@smichr](https://github.com/smichr))
+
   * fixed doctests in `beam.py` and `truss.py` ([#25478](https://github.com/sympy/sympy/pull/25478) by [@Davide-sd](https://github.com/Davide-sd))
 
   * Methods of Truss class now accept multiple inputs ([#25171](https://github.com/sympy/sympy/pull/25171) by [@Ishanned](https://github.com/Ishanned))
