@@ -181,6 +181,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Changed `quadratic_congruence` argument name from `p` to `n` ([#25689](https://github.com/sympy/sympy/pull/25689) by [@haru-44](https://github.com/haru-44))
+
   * Add `is_fermat_pseudoprime` and `is_euler_jacobi_pseudoprime` functions ([#25671](https://github.com/sympy/sympy/pull/25671) by [@haru-44](https://github.com/haru-44))
 
   * The behavior of `is_euler_pseudoprime` has changed. Composite numbers that used to return `False` may now also return `True`. ([#25629](https://github.com/sympy/sympy/pull/25629) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
