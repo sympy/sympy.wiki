@@ -118,6 +118,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * `A.rref_rhs(b)` will return rref of A and resulting form of b without reducing b; pivots are returned as 3rd arg ([#25687](https://github.com/sympy/sympy/pull/25687) by [@smichr](https://github.com/smichr))
+
   - Fixed `Matrix.diff` ignoring the `evaluate=False` option. ([#25619](https://github.com/sympy/sympy/pull/25619) by [@sylee957](https://github.com/sylee957))
 
   * added row_add and row_mult methods to MutableRepMatrix. ([#25596](https://github.com/sympy/sympy/pull/25596) by [@philwillnyc](https://github.com/philwillnyc))
