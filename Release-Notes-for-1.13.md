@@ -233,6 +233,9 @@ There are many changes in 1.13 (see below).
 
   * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
 
+* physics.biomechanics
+  * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
+
 * physics.continuum_mechanics
   * Improved the schematic view produced by the `Beam.draw` method. ([#24073](https://github.com/sympy/sympy/pull/24073) by [@Davide-sd](https://github.com/Davide-sd) and [@smichr](https://github.com/smichr))
 
@@ -260,6 +263,8 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
+
   * Adds an actuator module that provides an actuator base class and four specific implementations: ForceActuator, LinearSpring, LinearDamper, TorqueAcutator. ([#25518](https://github.com/sympy/sympy/pull/25518) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
 
   * Adds module for constructing force pathways to physics.mechanics. Includes a linear pathway and wrapping pathway. ([#25511](https://github.com/sympy/sympy/pull/25511) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
@@ -303,6 +308,8 @@ There are many changes in 1.13 (see below).
   * Corrected the bug in multiplication between prefix and quantity, e.g. milli * W = 1 which should be W/1000. ([#24909](https://github.com/sympy/sympy/pull/24909) by [@HieuLCM](https://github.com/HieuLCM))
 
 * physics.vector
+  * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
+
   * Removed use of Vector.simp in the documentation and unit tests. ([#24977](https://github.com/sympy/sympy/pull/24977) by [@moorepants](https://github.com/moorepants) and [@TJStienstra](https://github.com/TJStienstra))
 
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
