@@ -267,6 +267,8 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * Improve `Point.vel` warning message. ([#25708](https://github.com/sympy/sympy/pull/25708) by [@TJStienstra](https://github.com/TJStienstra))
+
   * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
 
   * Adds an actuator module that provides an actuator base class and four specific implementations: ForceActuator, LinearSpring, LinearDamper, TorqueAcutator. ([#25518](https://github.com/sympy/sympy/pull/25518) by [@brocksam](https://github.com/brocksam) and [@moorepants](https://github.com/moorepants))
