@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * BREAKING CHANGE `eq.rewrite(Add)` should be replaced with `eq.lhs - eq.rhs` ([#25706](https://github.com/sympy/sympy/pull/25706) by [@smichr](https://github.com/smichr))
+
   * fixed off-by-one error when calculating `int(n)` when `n` is a numerical expression that almost evaluates to an integer ([#25704](https://github.com/sympy/sympy/pull/25704) by [@platypus999](https://github.com/platypus999) and [@smichr](https://github.com/smichr))
 
   * BREAKING CHANGE: Float and Integer/Rational no longer compare equal with `a == b`. From now on `Float(2.0) != Integer(2)`. Previously expressions involving `Float` would compare unequal e.g. `x*2.0 != x*2` but an individual `Float` would compare equal to an `Integer`. In SymPy 1.7 a `Float` will always compare unequal to an `Integer` even if they have the same "value". Use `sympy.numbers.int_valued(number)` to test if a number is a concrete number with no decimal part. ([#25614](https://github.com/sympy/sympy/pull/25614) by [@smichr](https://github.com/smichr))
