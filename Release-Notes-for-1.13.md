@@ -225,6 +225,8 @@ There are many changes in 1.13 (see below).
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * parsing
+  * Fixed a bug in the Mathematica parser parsing rational objects Rational[p,q]. ([#25717](https://github.com/sympy/sympy/pull/25717) by [@jcwhitehead](https://github.com/jcwhitehead))
+
   * The Lark-based parser now allows customizability by allowing the user to specify their own LaTeX grammar file. ([#25634](https://github.com/sympy/sympy/pull/25634) by [@wermos](https://github.com/wermos))
 
   * The Lark-based LaTeX parser now supports parsing derivative-related expressions. ([#25626](https://github.com/sympy/sympy/pull/25626) by [@wermos](https://github.com/wermos))
