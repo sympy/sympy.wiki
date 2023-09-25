@@ -330,6 +330,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with the `wigner_d_small` function. ([#25611](https://github.com/sympy/sympy/pull/25611) by [@gnrraphi](https://github.com/gnrraphi))
 
 * plotting
+  * Add 'sign' sympy-to-numpy same function ([#25729](https://github.com/sympy/sympy/pull/25729) by [@satels](https://github.com/satels))
+
   * Improved support for custom labels and rendering options in plotting functions ([#25531](https://github.com/sympy/sympy/pull/25531) by [@Davide-sd](https://github.com/Davide-sd))
 
   * Refactoring of  `*Series` classes of the plotting module in order to enable interactive-widgets plots. ([#25469](https://github.com/sympy/sympy/pull/25469) by [@Davide-sd](https://github.com/Davide-sd))
