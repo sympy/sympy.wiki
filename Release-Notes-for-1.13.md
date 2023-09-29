@@ -28,6 +28,8 @@ There are many changes in 1.13 (see below).
   * Fixed definition of Quaternion angle method. ([#24926](https://github.com/sympy/sympy/pull/24926) by [@evbernardes](https://github.com/evbernardes))
 
 * assumptions
+  * Linear inequalities and equalities with real variables and rational coefficients are now understood by `ask`. For example,  queries like `ask(x > 1, x> 0)` will no longer return None. However, x needs to be initialized as a real variable like this: `x = symbols("x", real=True)`. ([#25544](https://github.com/sympy/sympy/pull/25544) by [@smichr](https://github.com/smichr), [@TiloRC](https://github.com/TiloRC), and [@Upabjojr](https://github.com/Upabjojr))
+
   * Make `ask(Q.transcendental(x), Q.algebraic(x) | (0 > y))` give None, not False ([#25246](https://github.com/sympy/sympy/pull/25246) by [@TiloRC](https://github.com/TiloRC))
 
 * codegen
@@ -119,6 +121,8 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * logic
+  *  The dpll2 algorithm now has the option to use an LRA theory solver. ([#25544](https://github.com/sympy/sympy/pull/25544) by [@smichr](https://github.com/smichr), [@TiloRC](https://github.com/TiloRC), and [@Upabjojr](https://github.com/Upabjojr))
+
   * Added Z3 Theorem Prover as an optional algorithm for `satisfiable`. Can be used to handle linear and nonlinear inequalities. ([#25436](https://github.com/sympy/sympy/pull/25436) by [@TiloRC](https://github.com/TiloRC))
 
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
