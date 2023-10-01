@@ -19,8 +19,7 @@ ask(x > z, (x > y) & (y > z)) # returns True instead of None
 ask(x > z, ((x > y) & (y > z)) | ((x > w) & (w > y) & (y > z))) # returns True instead of None
 ```
 
-I also integrated added some code to use Z3 as an optional dependency to provide an alternative way of handling inequalities that PR #25544 could be tested against. Furthermore, this code with slight modification and further testing for correctness could be used to handle non-linear inequalities. 
-- [#25436](https://github.com/sympy/sympy/pull/25436)
+My second biggest PR was [#25436](https://github.com/sympy/sympy/pull/25436). I also integrated added some code to use Z3 as an optional dependency to provide an alternative way of handling inequalities that PR #25544 could be tested against. Furthermore, this code with slight modification and further testing for correctness could be used to handle non-linear inequalities. 
 
 ### Additional Contributions
 
