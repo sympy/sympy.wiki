@@ -353,6 +353,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * When the ground types are set to flint, python-flint's univariate integer and rational polynomials will be used which can speed up most operations with Poly as well as high-level functions like factor that use Poly internally. ([#25722](https://github.com/sympy/sympy/pull/25722) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * fixed bug in dup_zz_heu_gcd and dmp_zz_heu_gcd ([#25725](https://github.com/sympy/sympy/pull/25725) by [@smichr](https://github.com/smichr))
 
   * BREAKING CHANGE: Unification of domains like `GF(p)` with `ZZ` or other domains would previously result in `ZZ` (or any other domain). This now results in a UnificationFailed error. Previously unification like e.g. `GF(2).unify(GF(3))` would unify to the large characteristic but this now results in UnificationFailed. ([#25666](https://github.com/sympy/sympy/pull/25666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
