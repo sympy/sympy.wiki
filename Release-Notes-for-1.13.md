@@ -410,6 +410,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * `solve_univariate_inequality` is less likely to get hung up on expressions because of inability to verify a solution ([#25758](https://github.com/sympy/sympy/pull/25758) by [@smichr](https://github.com/smichr))
+
   * improve recognition of sytems involving algebraic trigonometric relationships so algebraic solutions are returned ([#25686](https://github.com/sympy/sympy/pull/25686) by [@smichr](https://github.com/smichr))
 
   * fewer periodic solutions are returned as solutions to equations like `cos(300*x) - cos(600*x)` ([#25686](https://github.com/sympy/sympy/pull/25686) by [@smichr](https://github.com/smichr))
