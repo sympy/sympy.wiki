@@ -36,6 +36,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * BREAKING CHANGE: The `sympify` function previously would fall back to converting an object to a string with `str(obj)` and then parsing that string with `parse_expr`. This behaviour was already deprecated and had been giving a SymPyDeprecationWarning since SymPy 1.6. As of SymPy 1.13 this string parsing fallback is now removed and in the situations where it might have previously been used SympifyError will be raised instead. Keeping this behaviour even in deprecated form is problematic because it leads to warnings in situations that should just give TypeError so the behaviour is now fully removed. ([#25761](https://github.com/sympy/sympy/pull/25761) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * BREAKING CHANGE `eq.rewrite(Add)` should be replaced with `eq.lhs - eq.rhs` ([#25706](https://github.com/sympy/sympy/pull/25706) by [@smichr](https://github.com/smichr))
 
   * fixed off-by-one error when calculating `int(n)` when `n` is a numerical expression that almost evaluates to an integer ([#25704](https://github.com/sympy/sympy/pull/25704) by [@platypus999](https://github.com/platypus999) and [@smichr](https://github.com/smichr))
