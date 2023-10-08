@@ -355,6 +355,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * The ANP class which is used to represent elements of an algebraic field is now built on top of the DMP class which is used to represent dense polynomials. This means that algebraic number fields like `QQ<sqrt(2)>` can benefit from the speed improvements of python-flint when the ground types are set to flint. ([#25764](https://github.com/sympy/sympy/pull/25764) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * When the ground types are set to flint, python-flint's univariate integer and rational polynomials will be used which can speed up most operations with Poly as well as high-level functions like factor that use Poly internally. ([#25722](https://github.com/sympy/sympy/pull/25722) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * fixed bug in dup_zz_heu_gcd and dmp_zz_heu_gcd ([#25725](https://github.com/sympy/sympy/pull/25725) by [@smichr](https://github.com/smichr))
