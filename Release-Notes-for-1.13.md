@@ -248,6 +248,14 @@ There are many changes in 1.13 (see below).
   * The 'strict' parameter is introduced as an additional option in the parse_latex. When set to true, it throws exceptions for invalid formulas. ([#25168](https://github.com/sympy/sympy/pull/25168) by [@zzc0430](https://github.com/zzc0430))
 
 * physics.biomechanics
+  * Created a new module that acts to extend physics.mechanics with biomechanical modelling functionality. ([#25772](https://github.com/sympy/sympy/pull/25772) by [@brocksam](https://github.com/brocksam))
+
+  * Implemented musculotendon characteristic curves for tendon and muscle fiber force-length and force-velocity relationships based on De Groote et al., 2016. ([#25772](https://github.com/sympy/sympy/pull/25772) by [@brocksam](https://github.com/brocksam))
+
+  * Implemented classes for modeling activation dynamics, including first-order activation dynamics based on De Groote et al., 2016. ([#25772](https://github.com/sympy/sympy/pull/25772) by [@brocksam](https://github.com/brocksam))
+
+  * Implemented classes for modeling musculotendons with both rigid and elastic tendon musculotendon dynamics. ([#25772](https://github.com/sympy/sympy/pull/25772) by [@brocksam](https://github.com/brocksam))
+
   * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
 
 * physics.continuum_mechanics
