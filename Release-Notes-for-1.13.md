@@ -86,6 +86,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Solved bug with atan when solving a left inf limit ([#25763](https://github.com/sympy/sympy/pull/25763) by [@borgesaugusto](https://github.com/borgesaugusto))
+
   * Updated pow function in the Quaternion class for improved efficiency and handling of negative powers. ([#25385](https://github.com/sympy/sympy/pull/25385) by [@mohammedouahman](https://github.com/mohammedouahman) and [@smichr](https://github.com/smichr))
 
   * a logical error in Piecewise simplification was corrected ([#25649](https://github.com/sympy/sympy/pull/25649) by [@geetHonve](https://github.com/geetHonve) and [@smichr](https://github.com/smichr))
