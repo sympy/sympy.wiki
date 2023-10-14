@@ -1,6 +1,8 @@
 These are the release notes for SymPy 1.12. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
+SymPy 1.12 was released on 10th May 2023.
+
 This version of SymPy has been tested on Python 3.8, 3.9, 3.10, 3.11, and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
