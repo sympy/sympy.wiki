@@ -430,6 +430,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * solution no longer dropped for equations involving `x**a = x**b` when `a` and `b` have term or factor in common ([#25803](https://github.com/sympy/sympy/pull/25803) by [@smichr](https://github.com/smichr))
+
   * `reduce_inequalities` bug fixed so inequalities with non-Rational numbers are handled correctly ([#25766](https://github.com/sympy/sympy/pull/25766) by [@smichr](https://github.com/smichr))
 
   * `solve_univariate_inequality` is less likely to get hung up on expressions because of inability to verify a solution ([#25758](https://github.com/sympy/sympy/pull/25758) by [@smichr](https://github.com/smichr))
