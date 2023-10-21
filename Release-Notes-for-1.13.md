@@ -134,6 +134,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * The `Matrix.inv()` method now uses DomainMatrix by default when a suitable domain can be found for the elements of a matrix. This makes computing matrix inverses enormously faster for common cases like a matrix with polynomial or rational function entries or Gaussian integers etc. Many matrix inverses that would previously take effectively forever to compute can now be computed in a reasonable amount of time. ([#25452](https://github.com/sympy/sympy/pull/25452) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `A.rref_rhs(b)` will return rref of A and resulting form of b without reducing b; pivots are returned as 3rd arg ([#25687](https://github.com/sympy/sympy/pull/25687) by [@smichr](https://github.com/smichr))
 
   - Fixed `Matrix.diff` ignoring the `evaluate=False` option. ([#25619](https://github.com/sympy/sympy/pull/25619) by [@sylee957](https://github.com/sylee957))
