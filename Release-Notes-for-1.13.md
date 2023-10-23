@@ -371,6 +371,10 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * The `GF(p)` domains will now use python-flint's nmod or `fmpz_mod` implementation with `GROUND_TYPES=flint`. This makes calculations with `GF(p)` significantly faster. ([#25663](https://github.com/sympy/sympy/pull/25663) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * DEPRECATION: Ordered comparisons like `a < b` with elements of `GF(p)` are now deprecated. When the ground types are `flint` a comparison such as `a < b` will give TypeError but if the ground types are not `flint` then a deprecation warning will be emitted. Also elements of `GF(p)` do not have a `.val` attribute when the ground types are `flint`. ([#25663](https://github.com/sympy/sympy/pull/25663) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The low-level polynomial implementations such as the polynomial domains and types like DMP now return `float('-inf')` rather than SymPy's symbolic `-oo` for `degree(0)`. This is because using `-oo` was making many operations slow e.g. this change made factorisation over the `ZZ_I` or `QQ_I` domains 4x faster for one case. ([#25784](https://github.com/sympy/sympy/pull/25784) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The ANP class which is used to represent elements of an algebraic field is now built on top of the DMP class which is used to represent dense polynomials. This means that algebraic number fields like `QQ<sqrt(2)>` can benefit from the speed improvements of python-flint when the ground types are set to flint. ([#25764](https://github.com/sympy/sympy/pull/25764) by [@oscarbenjamin](https://github.com/oscarbenjamin))
