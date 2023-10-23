@@ -451,6 +451,8 @@ There are many changes in 1.13 (see below).
   - Fix a recursion error when solving some modular equations. ([#24999](https://github.com/sympy/sympy/pull/24999) by [@asmeurer](https://github.com/asmeurer))
 
 * stats
+  * Corrected minor errors in error messages of hypergeometric ([#25823](https://github.com/sympy/sympy/pull/25823) by [@PabloRuizCuevas](https://github.com/PabloRuizCuevas))
+
   * Adds the Davis distribution to the pre-built continuous random variables, incuding documentation and tests. ([#24976](https://github.com/sympy/sympy/pull/24976) by [@jremes-foss](https://github.com/jremes-foss))
 
   - The (internal) `for_rewrite` flag has been renamed to `evaluate`. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
