@@ -438,6 +438,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * DiophantineSolutionSet now makes solution tuples canonical wrt sign ([#25830](https://github.com/sympy/sympy/pull/25830) by [@smichr](https://github.com/smichr))
+
   * `linear_eq_to_matrix` now raises TypeError when passing unordered symbols ([#25814](https://github.com/sympy/sympy/pull/25814) by [@haileyHaii](https://github.com/haileyHaii) and [@smichr](https://github.com/smichr))
 
   * solution no longer dropped for equations involving `x**a = x**b` when `a` and `b` have term or factor in common ([#25803](https://github.com/sympy/sympy/pull/25803) by [@smichr](https://github.com/smichr))
