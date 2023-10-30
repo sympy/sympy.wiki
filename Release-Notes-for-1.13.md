@@ -116,6 +116,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
 
 * integrals
+  - Fixed series expansion of integral left with dummy variable ([#25843](https://github.com/sympy/sympy/pull/25843) by [@saicharan2804](https://github.com/saicharan2804))
+
   * The Laplace transform can now parse and directly transform the functions Piecewise and SingularityFunction. ([#25647](https://github.com/sympy/sympy/pull/25647) by [@hanspi42](https://github.com/hanspi42))
 
   * The Laplace transform can now deal better with expressions that contain products of `sin(t)/t` and `DiracDelta(t)` with arbitrary time shifts. ([#25633](https://github.com/sympy/sympy/pull/25633) by [@hanspi42](https://github.com/hanspi42))
