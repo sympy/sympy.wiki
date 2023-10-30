@@ -36,6 +36,8 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  * a condition that would lead to an infinite loop has been corrected ([#25844](https://github.com/sympy/sympy/pull/25844) by [@smichr](https://github.com/smichr))
+
   * `expand_log` now detects the ratio `log(a)/log(b)` and will simplify if `a == c*b**m` ([#25751](https://github.com/sympy/sympy/pull/25751) by [@smichr](https://github.com/smichr))
 
   * BREAKING CHANGE: The `sympify` function previously would fall back to converting an object to a string with `str(obj)` and then parsing that string with `parse_expr`. This behaviour was already deprecated and had been giving a SymPyDeprecationWarning since SymPy 1.6. As of SymPy 1.13 this string parsing fallback is now removed and in the situations where it might have previously been used SympifyError will be raised instead. Keeping this behaviour even in deprecated form is problematic because it leads to warnings in situations that should just give TypeError so the behaviour is now fully removed. ([#25761](https://github.com/sympy/sympy/pull/25761) by [@oscarbenjamin](https://github.com/oscarbenjamin))
