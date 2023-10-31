@@ -88,6 +88,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  - Improved the _eval_as_leading_term method for inverse trigonometric and hyperbolic functions, ensuring correct behavior when dealing with `NaN` and infinite values. ([#25850](https://github.com/sympy/sympy/pull/25850) by [@saicharan2804](https://github.com/saicharan2804))
+
   * Solved bug with atan when solving a left inf limit ([#25763](https://github.com/sympy/sympy/pull/25763) by [@borgesaugusto](https://github.com/borgesaugusto))
 
   * Updated pow function in the Quaternion class for improved efficiency and handling of negative powers. ([#25385](https://github.com/sympy/sympy/pull/25385) by [@mohammedouahman](https://github.com/mohammedouahman) and [@smichr](https://github.com/smichr))
