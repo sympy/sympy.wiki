@@ -36,6 +36,10 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * core
+  - `Float.is_integer` is now `None` except for `0.0` and `Floats` with a non-zero fraction. Previously, only `Float(0)` was True ([#25875](https://github.com/sympy/sympy/pull/25875) by [@smichr](https://github.com/smichr))
+
+  - Fixed Eq incorrectly evaluating to `False` in some cases with floats. ([#25875](https://github.com/sympy/sympy/pull/25875) by [@smichr](https://github.com/smichr))
+
   * a condition that would lead to an infinite loop while flattening a product has been corrected ([#25844](https://github.com/sympy/sympy/pull/25844) by [@smichr](https://github.com/smichr))
 
   * `expand_log` now detects the ratio `log(a)/log(b)` and will simplify if `a == c*b**m` ([#25751](https://github.com/sympy/sympy/pull/25751) by [@smichr](https://github.com/smichr))
