@@ -215,6 +215,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Removed `_ismersenneprime` and `_isperfect`. ([#25881](https://github.com/sympy/sympy/pull/25881) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
+
   * fixes the numerical evaluation of `npartitions`. ([#24293](https://github.com/sympy/sympy/pull/24293) by [@maciejskorski](https://github.com/maciejskorski) and [@smichr](https://github.com/smichr))
 
   * Moved `_lucas_sequence` from `ntheory.primetest` to `external.ntheory`. And removed `primetest._lucas_selfridge_params`. ([#25826](https://github.com/sympy/sympy/pull/25826) by [@haru-44](https://github.com/haru-44))
