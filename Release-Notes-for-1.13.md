@@ -92,7 +92,7 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
-  * added extra condition for exp to be infinity in  `mrv` ([#25862](https://github.com/sympy/sympy/pull/25862) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+  * added extra condition to recognize infinite exponent in `mrv` when base tends to 1 ([#25862](https://github.com/sympy/sympy/pull/25862) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
   * ceiling and floor recognize Float that are integers so `ceiling(x + 1.0) as 1 + ceiling(x)` as the exact symbolic answer ([#25872](https://github.com/sympy/sympy/pull/25872) by [@smichr](https://github.com/smichr))
 
