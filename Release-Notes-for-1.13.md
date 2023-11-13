@@ -150,6 +150,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * The Matrix.inv_mod method was made significantly faster by using DomainMatrix and the GF(p) domain. ([#25902](https://github.com/sympy/sympy/pull/25902) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A Matrix.lll method was added for the LLL algorithm. ([#25880](https://github.com/sympy/sympy/pull/25880) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The `Matrix.inv()` method now uses DomainMatrix by default when a suitable domain can be found for the elements of a matrix. This makes computing matrix inverses enormously faster for common cases like a matrix with polynomial or rational function entries or Gaussian integers etc. Many matrix inverses that would previously take effectively forever to compute can now be computed in a reasonable amount of time. ([#25452](https://github.com/sympy/sympy/pull/25452) by [@oscarbenjamin](https://github.com/oscarbenjamin))
