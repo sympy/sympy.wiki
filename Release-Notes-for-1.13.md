@@ -221,6 +221,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Moved `is_mersenne_prime` from `factor_` to `primetest` ([#25905](https://github.com/sympy/sympy/pull/25905) by [@haru-44](https://github.com/haru-44))
+
   * Added `primetest.proth_test` ([#25898](https://github.com/sympy/sympy/pull/25898) by [@haru-44](https://github.com/haru-44))
 
   * Removed `_ismersenneprime` and `_isperfect`. ([#25881](https://github.com/sympy/sympy/pull/25881) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
