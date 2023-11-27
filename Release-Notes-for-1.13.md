@@ -437,6 +437,8 @@ There are many changes in 1.13 (see below).
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * CodePrinter got a new option "strict" (default is generally "True") to raise an exception, instead of generating comments, upon encountering unsupported constructs in a target language. ([#25913](https://github.com/sympy/sympy/pull/25913) by [@bjodah](https://github.com/bjodah))
+
   * The `parse_latex` function now supports `backend` as a keyword argument. The two backends that are currently available are `ANTLR` and `Lark`. ([#25733](https://github.com/sympy/sympy/pull/25733) by [@smichr](https://github.com/smichr) and [@wermos](https://github.com/wermos))
 
   * Added a rule in `CodePrinter` to rewrite `SingularityFunction` as `Piecewise` ([#25677](https://github.com/sympy/sympy/pull/25677) by [@Davide-sd](https://github.com/Davide-sd) and [@smichr](https://github.com/smichr))
