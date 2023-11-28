@@ -152,6 +152,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * DEPRECATION: The superclasses of Matrix are mostly merged together into a single class `MatrixBase`. The classes `MatrixRequired`, `MatrixShaping`, `MatrixSpecial`, `MatrixOperations`, `MatrixArithmetic`, `MatrixCommon`, `MatrixDeterminant`, `MatrixReductions`, `MatrixSuspaces`, `MatrixEigen`, `MatrixCalculus` and `MatrixDeprecated` are all now deprecated. These classes will be removed in a future release. For now they remain in case downstream code is subclassing them to make different matrix types. However these types are not superclasses of `Matrix` anymore so e.g. `isinstance(Matrix([[1]]]), MatrixCommon)` will now return `False`. The modules `sympy.matrices.common` and `sympy.matrices.matrices` are now deprecated and anything imported from there should either not be used or should be imported from somewhere else. All matrix exception types like `ShapeError` etc have been moved from `sympy.matrices.common` to a new `sympy.matrices.exceptions` module and should now be imported from there instead, ([#25911](https://github.com/sympy/sympy/pull/25911) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The Matrix.inv_mod method was made significantly faster by using DomainMatrix and the GF(p) domain. ([#25902](https://github.com/sympy/sympy/pull/25902) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A Matrix.lll method was added for the LLL algorithm. ([#25880](https://github.com/sympy/sympy/pull/25880) by [@oscarbenjamin](https://github.com/oscarbenjamin))
