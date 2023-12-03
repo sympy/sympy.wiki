@@ -32,6 +32,11 @@ There are many changes in 1.13 (see below).
 
   * Make `ask(Q.transcendental(x), Q.algebraic(x) | (0 > y))` give None, not False ([#25246](https://github.com/sympy/sympy/pull/25246) by [@TiloRC](https://github.com/TiloRC))
 
+* calculus
+  * Added support for trigonometric and hyperbolic functions and their inverses in `continuous_domain()` and `singularities()`. ([#25948](https://github.com/sympy/sympy/pull/25948) by [@gschintgen](https://github.com/gschintgen))
+
+  * Improve handling of powers in `continuous_domain()`. ([#25948](https://github.com/sympy/sympy/pull/25948) by [@gschintgen](https://github.com/gschintgen))
+
 * codegen
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
