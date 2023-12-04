@@ -40,6 +40,9 @@ There are many changes in 1.13 (see below).
 * codegen
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
+* combinatorics
+  * Added `groups_count` function to count the number of groups of order n ([#25947](https://github.com/sympy/sympy/pull/25947) by [@haru-44](https://github.com/haru-44))
+
 * core
   - `Float.is_integer` is now `None` except for `0.0` and `Floats` with a non-zero fraction. Previously, only `Float(0)` was True ([#25875](https://github.com/sympy/sympy/pull/25875) by [@smichr](https://github.com/smichr))
 
