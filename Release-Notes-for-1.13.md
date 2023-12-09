@@ -489,6 +489,10 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * `sum_of_squares(n,k)` will exit more quickly when there are many factors of 4 in n and k is 3 ([#25967](https://github.com/sympy/sympy/pull/25967) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
+
+  * other special cases (when `k==3` or `k==4`) will more also return None more quickly ([#25967](https://github.com/sympy/sympy/pull/25967) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
+
   - Fix some incorrect results from solveset solving equations with Mod. ([#25884](https://github.com/sympy/sympy/pull/25884) by [@asmeurer](https://github.com/asmeurer))
 
   * DiophantineSolutionSet now makes solution tuples canonical wrt sign ([#25830](https://github.com/sympy/sympy/pull/25830) by [@smichr](https://github.com/smichr))
