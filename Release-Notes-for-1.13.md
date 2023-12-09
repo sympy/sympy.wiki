@@ -526,6 +526,8 @@ There are many changes in 1.13 (see below).
   * fix bug in array_derivatives dispatch logic that prevented simplification of array exprs. ([#24854](https://github.com/sympy/sympy/pull/24854) by [@Skylion007](https://github.com/Skylion007))
 
 * utilities
+  * return values are now unique for `signed_permutations` when elements are identical in passed arg ([#25966](https://github.com/sympy/sympy/pull/25966) by [@smichr](https://github.com/smichr))
+
   * DEPRECATION: The sympy.utilities.pkgdata module is deprecated and will be removed. This module was never really useful and is no longer used in SymPy itself. The stdlib importlib.resources module should be used instead. ([#25753](https://github.com/sympy/sympy/pull/25753) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - Fixed XXE security vulnerability for mathml parsers `mathml.apply_xsl, mathml.c2p`. ([#25007](https://github.com/sympy/sympy/pull/25007) by [@sylee957](https://github.com/sylee957))
