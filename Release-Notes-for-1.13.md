@@ -100,6 +100,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Added conditions for correct handling of imaginary exponents for different bases in _eval_nseries method of Exponential class ([#25943](https://github.com/sympy/sympy/pull/25943) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
   * Improved automatic evaluation of `arg(exp())`. ([#25953](https://github.com/sympy/sympy/pull/25953) by [@gschintgen](https://github.com/gschintgen))
 
   * fixed the eval_aseries method for atan and acot in order to ensure their correct working at the branch cuts. ([#25852](https://github.com/sympy/sympy/pull/25852) by [@arnabnandikgp](https://github.com/arnabnandikgp))
