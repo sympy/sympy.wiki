@@ -491,6 +491,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * Implemented solving by inverting of hyperbolic equations over the reals in `solveset`. ([#25977](https://github.com/sympy/sympy/pull/25977) by [@gschintgen](https://github.com/gschintgen))
+
   * `sum_of_squares(n,k)` will exit more quickly when there are many factors of 4 in n and k is 3 ([#25967](https://github.com/sympy/sympy/pull/25967) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
 
   * other special cases (when `k==3` or `k==4`) will more also return None more quickly ([#25967](https://github.com/sympy/sympy/pull/25967) by [@haru-44](https://github.com/haru-44) and [@smichr](https://github.com/smichr))
