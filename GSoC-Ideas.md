@@ -140,6 +140,7 @@ projects below that you would be willing to mentor.
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Davide Sandonà - sandona.davide@gmail.com (for `sympy.plotting`)
 * Advait Pote - apote2050@gmail.com (for `sympy.physics.continuum_mechanics`)
+* Anurag Bhat - anuragbhatgsoc23@gmail.com
 
 # Table of Contents
 
@@ -967,6 +968,7 @@ Advanced
 
 A Control Systems subpackage ([`sympy.physics.control`](https://github.com/sympy/sympy/tree/master/sympy/physics/control)) was added to
 SymPy in the summer of 2020, by Naman Gera.
+This was built upon further by Akshansh Bhatt in 2021 and Anurag Bhat in 2023.
 It would be great to continue its development and make it more accessible to the public. Since the users are mostly students and researchers
 in the field of Control theory, a set of problems from a textbook can be solved in the documentation, as the development proceeds.
 
@@ -974,18 +976,28 @@ http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition can be used a
 
 **Status**
 
-2020 GSoC project implemented the functionality shown here:
+The functionalities of the project can be viewed here:
 
 https://docs.sympy.org/latest/modules/physics/control/lti.html#module-sympy.physics.control.lti
 
-Till now, a robust transfer function object is available for SISO block diagram algebra. Four classes were added, namely: `TransferFunction`, `Series`, `Parallel`, and `Feedback`. [PR-19761](https://github.com/sympy/sympy/pull/19761) for introducing a MIMO transfer function object (`TransferFunctionMatrix`) is very close to merging, so that task should be done first. As a result, we would be able to do some MIMO block diagram algebra.
-
 Future Work (can be modified after discussion):
-* Add `StateSpace` class for creating State space models
-* Further improve the documentation of control package. Add a couple more examples to show the users how to use the implemented functionality as they tend to use any software more if the docs are top-notch
-* Graphical analyses: `root_locus`, `pole_zero`, `bode`, and `nyquist` plots will be introduced
+* Refactor the old plots - All the plots that were implemented previously namely - **Pole Zero**, **Step Response**, **Impulse Response**, **Ramp Response**, **Bode Magnitude** and **Bode Phase** plot use `numpy` and `matplotlib`. The numerical methods were used for speed but they sacrifice on precision. Sympy's symbolic methods are used in the first place to the precision they provide, hence these numerical methods should be replaced by algebraic methods. \
+[Davide](https://github.com/Davide-sd), a fellow contributor has been revamping the plotting module. I would like to point out this [roadmap](https://github.com/sympy/sympy/issues/19263#issuecomment-1685859671), according to which `SymPy` will soon have it's own `plot_list` function after which this refactoring could be done with ease.
 
-It is best to follow the [final report](https://github.com/namannimmo10/Google-Summer-of-Code-with-SymPy) and [blog](https://namannimmo10.github.io/emerald/) to know more about the status.
+* Complete newly implemented plots - The plots added in this GSoC project namely - **Root Locus**, **Nichols** and **Nyquist** plot are draft pull requests. The have clear ideas to follow and some comments which can be addressed once `SymPy` no longer depends upon `matplotlib` and `numpy`.
+
+* Implementations for the `StateSpace` class - 
+    1. Solve examples mentioned in [#25502](https://github.com/sympy/sympy/issues/25502) and add them to the `control_problems` file . The required functionality is already supported in the pull request.
+    2. Add a symbolic solver (and a numeric solver if required) with the help of the ODE module to solve `x' = Ax + Bu` form.
+
+    Make the class more feature rich:
+    1. Read about Laub's or Horner's method to evaluate system transfer function at complex frequency. This will be the equivalent of `eval_frequency` for Transfer Functions.
+    2. Add Feedback interconnection between 2 state space LTI systems.
+    3. Other features can be picked up on comparison with `MATLAB` and `python-control`.
+
+* Adding a **Discrete time model** - A Discrete-time `TransferFunction` and Discrete-time `StateSpace` model. Discussing the API and making things compatible with the current implementation is a challenging task. It has already been a component of the `MATLAB` CST package from the beginning. As a control module, we have to realize that all signals in practical real life use are always discrete in nature. This is my motivation for wanting this model, so that users can have extensive use of `SymPy’s` CST package in their projects.
+
+It is best to follow the [final report](https://github.com/sympy/sympy/wiki/GSoC-2023-:-Improving-and-Expanding-the-Functionalities-of-SymPy's-Control-Module-by-Anurag-Bhat) and [blog](https://faze-geek.github.io/) to know more about the status.
 
 
 **Involved Software**
