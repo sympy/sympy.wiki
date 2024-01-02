@@ -44,6 +44,8 @@ There are many changes in 1.13 (see below).
   * Added `groups_count` function to count the number of groups of order n ([#25947](https://github.com/sympy/sympy/pull/25947) by [@haru-44](https://github.com/haru-44))
 
 * core
+  * minor changes in mod as mentioned in [commnet](https://github.com/sympy/sympy/issues/26016#issuecomment-1873374064) ([#26031](https://github.com/sympy/sympy/pull/26031) by [@harshkasat](https://github.com/harshkasat))
+
   - `Float.is_integer` is now `None` except for `0.0` and `Floats` with a non-zero fraction. Previously, only `Float(0)` was True ([#25875](https://github.com/sympy/sympy/pull/25875) by [@smichr](https://github.com/smichr))
 
   - Fixed Eq incorrectly evaluating to `False` in some cases with floats. ([#25875](https://github.com/sympy/sympy/pull/25875) by [@smichr](https://github.com/smichr))
