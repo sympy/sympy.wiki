@@ -102,6 +102,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * I made a change in the ceiling as [mentioned ](https://github.com/sympy/sympy/issues/25965#issuecomment-1873359863) in the issue ([#26033](https://github.com/sympy/sympy/pull/26033) by [@harshkasat](https://github.com/harshkasat))
+
   - Fixed incorrect limit of Fibonacci ratio to properly converge to the Golden Ratio ([#26027](https://github.com/sympy/sympy/pull/26027) by [@saicharan2804](https://github.com/saicharan2804))
 
   * Expanding sin and cos no longer rewrites using radical formulae. ([#25994](https://github.com/sympy/sympy/pull/25994) by [@oscarbenjamin](https://github.com/oscarbenjamin))
