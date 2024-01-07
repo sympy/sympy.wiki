@@ -249,6 +249,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * BREAKING CHANGE : moved `mobius` from `nthoey` to `functions` ([#26042](https://github.com/sympy/sympy/pull/26042) by [@haru-44](https://github.com/haru-44))
+
   * Made cycle_length docs and behaviour consistent with each other and with cited
   Wikipedia description of Brent's method ([#25923](https://github.com/sympy/sympy/pull/25923) by [@coreycerovsek](https://github.com/coreycerovsek))
 
