@@ -557,7 +557,7 @@ There are many changes in 1.13 (see below).
   - The (internal) `for_rewrite` flag has been renamed to `evaluate`. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
 * tensor
-  *  Fixed the issue that `commutative=False` assumption is not working with `IndexedBase`. For example, if `t` and `u` are `IndexedBase` with `commutative=False`, `u[0]*t[0]` should not simplify to `u[0]*t[0]`. ([#26051](https://github.com/sympy/sympy/pull/26051) by [@bjodah](https://github.com/bjodah), [@georgepittock](https://github.com/georgepittock), [@harshkasat](https://github.com/harshkasat), [@haru-44](https://github.com/haru-44), [@Ravindu-Hirimuthugoda](https://github.com/Ravindu-Hirimuthugoda), [@saicharan2804](https://github.com/saicharan2804), and [@sylee957](https://github.com/sylee957))
+  *  Fixed the issue that `commutative=False` assumption is not working with `IndexedBase`. For example, if `t` and `u` are `IndexedBase` with `commutative=False`, `u[0]*t[0]` should not simplify to `u[0]*t[0]`. ([#26051](https://github.com/sympy/sympy/pull/26051) by [@harshkasat](https://github.com/harshkasat), and [@sylee957](https://github.com/sylee957))
 
   * Substituting a Tensor into a Mul now produces a TensMul as expected. ([#25056](https://github.com/sympy/sympy/pull/25056) by [@Kishore96in](https://github.com/Kishore96in))
 
