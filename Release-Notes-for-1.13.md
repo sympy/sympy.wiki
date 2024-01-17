@@ -513,6 +513,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * A bug in `solveset` due to incorrect handling of Dummy symbols was fixed. Previously the `stationary_points` function might return incorrect results or raise an error due to this bug. ([#26089](https://github.com/sympy/sympy/pull/26089) by [@Ravindu-Hirimuthugoda](https://github.com/Ravindu-Hirimuthugoda))
+
   * Implemented `invert`ing of complex-valued trigonometric or hyperbolic functions. ([#26004](https://github.com/sympy/sympy/pull/26004) by [@gschintgen](https://github.com/gschintgen))
 
   * Improved `solveset` by using the inverter more often for trigonometric or hyperbolic equations. ([#26004](https://github.com/sympy/sympy/pull/26004) by [@gschintgen](https://github.com/gschintgen))
