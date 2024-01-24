@@ -1590,7 +1590,7 @@ fixing bugs, or working around bugs that are not so easily fixed.
 
 **Status**
 
-Currently there are no hypothesis tests in SymPy.
+SymPy has some basic hypothesis tests, which demonstrate a proof-of-concept of using it. However, the usage could be expanded significantly, as only a handful of functions currently have hypothesis tests. 
 
 **Involved Software**
 
