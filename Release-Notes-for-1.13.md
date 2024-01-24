@@ -44,6 +44,8 @@ There are many changes in 1.13 (see below).
   * Added `groups_count` function to count the number of groups of order n ([#25947](https://github.com/sympy/sympy/pull/25947) by [@haru-44](https://github.com/haru-44))
 
 * core
+  * Conversion from numpy types like float64 has been changed for compatibility with numpy 2.0. ([#26112](https://github.com/sympy/sympy/pull/26112) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * minor changes in mod as mentioned in [commnet](https://github.com/sympy/sympy/issues/26016#issuecomment-1873374064) ([#26031](https://github.com/sympy/sympy/pull/26031) by [@harshkasat](https://github.com/harshkasat))
 
   - `Float.is_integer` is now `None` except for `0.0` and `Floats` with a non-zero fraction. Previously, only `Float(0)` was True ([#25875](https://github.com/sympy/sympy/pull/25875) by [@smichr](https://github.com/smichr))
@@ -475,6 +477,8 @@ There are many changes in 1.13 (see below).
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Code printers for numpy no longer use np.PINF or np.NINF which will be removed in numpy 2.0. ([#26112](https://github.com/sympy/sympy/pull/26112) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * CodePrinter got a new option "strict" (default is generally "True") to raise an exception, instead of generating comments, upon encountering unsupported constructs in a target language. ([#25913](https://github.com/sympy/sympy/pull/25913) by [@bjodah](https://github.com/bjodah))
 
   * The `parse_latex` function now supports `backend` as a keyword argument. The two backends that are currently available are `ANTLR` and `Lark`. ([#25733](https://github.com/sympy/sympy/pull/25733) by [@smichr](https://github.com/smichr) and [@wermos](https://github.com/wermos))
