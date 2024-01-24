@@ -30,12 +30,6 @@ The list is organized as follows:
   <dt>Computer Science, Graphics, and Infrastructure Projects</dt>
   <dd>These ideas enhance the core capabilities of SymPy.</dd>
 
-  <dt>User Application Projects</dt>
-  <dd>We support two web applications (SymPy Live and SymPy Gamma) for end
-  users to interact with SymPy and there are many other external applications
-  that utilize SymPy as a library. These project ideas focus on development and
-  improvements of applications for end users.</dd>
-
   <dt>SymEngine Projects</dt>
   <dd>These ideas support the C++ based project SymEngine. SymEngine provides
   core symbolic capabilities at very fast speeds. It will eventually provide an
@@ -122,7 +116,7 @@ projects below that you would be willing to mentor.
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
-* Amit Kumar - dtu.amit@gmail.com (for SymPy Live & Gamma and `sympy.solvers`)
+* Amit Kumar - dtu.amit@gmail.com (for `sympy.solvers`)
 * Jason Moore - moorepants@gmail.com (physics.vector/mechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
 * Yathartha Joshi - yathartha32@gmail.com
 * Naman Gera - namangera15@gmail.com (for `sympy.physics`)
@@ -159,7 +153,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Benchmarks and performance](#benchmarks-and-performance)
   - [Assumptions](#assumptions)
   - [Speed: Improve SymEngine - SymPy Integration](#speed-improve-symengine---sympy-integration)
-  - [SymPy Live and SymPy Gamma](#sympy-live-and-sympy-gamma)
 - [Mathematics Projects](#mathematics-projects)
   - [Solvers](#solvers)
           - [GSoC 2014 Project: Harsh Gupta](#gsoc-2014-project-harsh-gupta)
@@ -196,8 +189,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Improve the plotting module](#improve-the-plotting-module)
   - [Documentation tooling](#documentation-tooling)
   - [Hypothesis testing](#hypothesis-testing)
-- [User Application Projects](#user-application-projects)
-  - [SymPy Live and SymPy Gamma (on Google App Engine)](#sympy-live-and-sympy-gamma-on-google-app-engine)
 - [LFortran SymPy Project Ideas](#lfortran-sympy-project-ideas)
   - [SymPy -> Fortran Code Generation and JIT](#sympy---fortran-code-generation-and-jit)
   - [Parsing Fortran code to SymPy](#parsing-fortran-code-to-sympy)
@@ -351,11 +342,6 @@ See here for more details:
 https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-sympy-integration
 
 Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
-
-## SymPy Live and SymPy Gamma
-
-See [below](#sympy-live-and-sympy-gamma-on-google-app-engine) for more
-information on this project idea.
 
 # Mathematics Projects
 
@@ -1618,63 +1604,6 @@ something (in SymPy or somewhere else) to get familiar with it.
 be many things to do for this project).
 
 # User Application Projects
-
-## SymPy Live and SymPy Gamma (on Google App Engine)
-
-**Idea**:
-
-SymPy has two online interactive web applications.
-
-One is SymPy Live (http://live.sympy.org/). This is an interactive console
-version of SymPy. It is also integrated into our docs, so that users can click
-on documentation examples and run them in the shell.
-
-The second is SymPy Gamma (http://sympygamma.com/). SymPy Gamma is a SymPy
-version of WolframAlpha. You can enter any mathematical expression and it will
-compute many things about it (the derivative, a solve, a plot, etc.). It also
-has some limited support for entering things in a non-Python syntax (e.g.,
-`2x` instead of `2*x`, see the [parsing idea](#parsing) above).
-
-Both of these projects currently run on the App Engine, but this is costing us
-money. We would like to migrate them to use pyiodide so that they run in the
-browser and do not require hosting on a cloud platform. See https://groups.google.com/g/sympy/c/eSLpasHuNnQ
-
-We would like to replace SymPy Live with something more generic, so
-that other projects can use it in their documentation as well. A good choice
-for this is Jupyterlite, but you may suggest other choices as well.
-
-SymPy Gamma also should be rewritten to use pyoidide.
-
-Additionally, for SymPy Gamma, it could be improved to support more types of
-inputs, have better parsing, etc.
-
-Many of these things should be implemented in SymPy itself and simply called from the
-web applications.
-
-**Status**
-
-Both SymPy Live and SymPy Gamma are still on the App Engine, but we will shut
-them down if they cannot be transferred to something that runs in the browser.
-
-**Involved Software**
-
-HTML, Javascript, CSS, Python, pyiodide
-
-**Difficulty**
-
-Medium
-
-**Prerequisite Knowledge**
-
-Frontend coding experience (CSS, Javascript) is required (note that most SymPy
-mentors will not be able to help you with frontend related stuff, so you
-really need to already be an expert)
-
-**Project Length**
-
-175 hours. If you want to do a 350 hours project for this, you should
-include a number of additional ideas, for instance, for ways that Gamma can be
-extended.
 
 # LFortran SymPy Project Ideas
 
