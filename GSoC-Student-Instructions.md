@@ -4,7 +4,7 @@ These are the steps to follow for applying to GSoC with SymPy:
    you can see any discussions about SymPy there.
 
 
-2. Go through our [[Introduction to Contributing]] page to see how to get started developing SymPy.
+2. Go through our [Introduction to Contributing](https://docs.sympy.org/dev/contributing/introduction-to-contributing.html) page to see how to get started developing SymPy.
 3. Review our [[ideas page|GSoC Ideas]] to see if you find a project that is interesting to you.
 4. You will need to create an account on GitHub and submit at least one patch to SymPy along with your application. See the [instructions](GSoC-Application-Template#patch-requirement) on the application template.
 5. Develop your application. We suggest putting your application on the SymPy wiki for reviewing. This lets people who aren't on [Google's website](https://summerofcode.withgoogle.com/) review your application, and it also is much easier to read things in the wiki than on Google's website. However, please remember that you **MUST SUBMIT YOUR APPLICATION IN GOOGLE'S WEBSITE**. It is not possible to accept you if you do not do this.
