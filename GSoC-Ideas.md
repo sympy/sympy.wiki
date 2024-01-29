@@ -135,6 +135,7 @@ projects below that you would be willing to mentor.
 * Davide Sandonà - sandona.davide@gmail.com (for `sympy.plotting`)
 * Advait Pote - apote2050@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Anurag Bhat - anuragbhatgsoc23@gmail.com
+* Anutosh Bhat - anutosh.bhat.21@gmail.com (for `sympy.series`, `sympy.concrete`)
 
 # Table of Contents
 
