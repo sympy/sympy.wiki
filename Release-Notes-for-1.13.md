@@ -104,6 +104,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * `_eval_rewrite_as_Integral` method was added for error functions like Si, Ci, FresnelS, FresnelC and Ei ([#26148](https://github.com/sympy/sympy/pull/26148) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
   * support expint rewrite as integral. ([#26135](https://github.com/sympy/sympy/pull/26135) by [@Ravindu-Hirimuthugoda](https://github.com/Ravindu-Hirimuthugoda))
 
   * `.doit` method of limit now better handles expressions that have exponents in their leading term. ([#26075](https://github.com/sympy/sympy/pull/26075) by [@arnabnandikgp](https://github.com/arnabnandikgp))
