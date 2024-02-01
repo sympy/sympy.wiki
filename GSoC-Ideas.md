@@ -953,11 +953,14 @@ Advanced
 
 **Idea**
 
-A Control Systems subpackage ([`sympy.physics.control`](https://github.com/sympy/sympy/tree/master/sympy/physics/control)) was added to
-SymPy in the summer of 2020, by Naman Gera.
-This was built upon further by Akshansh Bhatt in 2021 and Anurag Bhat in 2023.
-It would be great to continue its development and make it more accessible to the public. Since the users are mostly students and researchers
-in the field of Control theory, a set of problems from a textbook can be solved in the documentation, as the development proceeds.
+A Control Systems subpackage
+([`sympy.physics.control`](https://github.com/sympy/sympy/tree/master/sympy/physics/control))
+was added to SymPy in the summer of 2020, by Naman Gera. This was built upon
+further by Akshansh Bhatt in 2021 and Anurag Bhat in 2023. It would be great
+to continue its development and make it more accessible to the public. Since
+the users are mostly students and researchers in the field of Control theory, a
+set of problems from a textbook can be solved in the documentation, as the
+development proceeds.
 
 http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition can be used as a reference.
 
@@ -973,7 +976,7 @@ Future Work (can be modified after discussion):
 
 * Complete newly implemented plots - The plots added in this GSoC project namely - **Root Locus**, **Nichols** and **Nyquist** plot are draft pull requests. The have clear ideas to follow and some comments which can be addressed once `SymPy` no longer depends upon `matplotlib` and `numpy`.
 
-* Implementations for the `StateSpace` class - 
+* Implementations for the `StateSpace` class -
     1. Solve examples mentioned in [#25502](https://github.com/sympy/sympy/issues/25502) and add them to the `control_problems` file . The required functionality is already supported in the pull request.
     2. Add a symbolic solver (and a numeric solver if required) with the help of the ODE module to solve `x' = Ax + Bu` form.
 
@@ -1026,9 +1029,8 @@ sections, plotting, be robust, and add any other relevant features.
 
 **Status**
 
-- Sampad Saha implemented Singularity Functions in 2016.
-
-2017 and 2018 GSoC projects created the functionality shown here:
+Sampad Saha implemented Singularity Functions in 2016. The 2017 and 2018 GSoC
+projects created the functionality shown here:
 
 https://docs.sympy.org/dev/modules/physics/continuum_mechanics/beam_problems.html
 
@@ -1101,9 +1103,8 @@ motion can be improved in both speed of computation and the resulting
 simplification of the equations of motion. This project would involve cleaning
 up the code base, profiling to find the slow functions, and digging into the
 SymPy codebase for trigonometric simplification and other relevant function
-calls to speed up the EoM generation. Utilization of SymEngine as a backend can
-also be explored. These modification will help speed up both the entire SymPy
-codebase and the Mechanics package.
+calls to speed up the EoM generation. These modification will help speed up
+both the entire SymPy codebase and the Mechanics package.
 
 **Status**
 
@@ -1230,7 +1231,8 @@ robust numerical codes.
 
 **Status**
 
-No work has been done on this topic.
+In 2023 force and actuator objects were introduced along with one type of
+muscle forces.
 
 **Involved Software**
 
