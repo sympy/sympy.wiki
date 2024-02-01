@@ -117,7 +117,7 @@ projects below that you would be willing to mentor.
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
 * Amit Kumar - dtu.amit@gmail.com (for `sympy.solvers`)
-* Jason Moore - moorepants@gmail.com (physics.vector/mechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
+* Jason Moore - moorepants@gmail.com (physics.vector/mechanics/biomechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
 * Yathartha Joshi - yathartha32@gmail.com
 * Naman Gera - namangera15@gmail.com (for `sympy.physics`)
 * Akshansh Bhatt - qaz.akshansh@gmail.com (for `sympy.physics.control`)
