@@ -104,6 +104,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Corrected the code for unique visibility of variable of integration. ([#26147](https://github.com/sympy/sympy/pull/26147) by [@abhiphile](https://github.com/abhiphile))
+
   * Fixed usage of visually same variable when converting to integral in beta functions. ([#26159](https://github.com/sympy/sympy/pull/26159) by [@abhiphile](https://github.com/abhiphile))
 
   * Fixed usage of visually same variable when converting to integral in elliptical functions. ([#26152](https://github.com/sympy/sympy/pull/26152) by [@shishir-11](https://github.com/shishir-11))
