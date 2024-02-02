@@ -177,13 +177,12 @@ doctoc --title " " GSoC-Ideas.md
   - [Symbolic quantum mechanics (`sympy.physics.quantum`)](#symbolic-quantum-mechanics-sympyphysicsquantum)
   - [Continuum Mechanics: Create a Rich 2D Beam Solving System](#continuum-mechanics-create-a-rich-2d-beam-solving-system)
   - [Classical Mechanics](#classical-mechanics)
-  - [Classical Mechanics: Bug Burn Down](#classical-mechanics-bug-burn-down)
-  - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
-  - [Classical Mechanics: Generalize the Equation of Motion Generation Classes](#classical-mechanics-generalize-the-equation-of-motion-generation-classes)
-  - [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
+  - [Classical Mechanics: Generalize the Equations of Motion System Output](#classical-mechanics-generalize-the-eqauations-of-motion-system-output)
+  - [Classical Mechanics: Implement and Benchmark Equations of Motion Methods](#classical-mechanics-implement-and-benchmark-equations-of-motion-methods)
   - [Classical Mechanics: Efficient Equation of Motion Generation with Python](#classical-mechanics-efficient-equation-of-motion-generation-with-python)
+  - [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
+  - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
   - [Classical Mechanics: Implement an O(N) Equation of Motions Method](#classical-mechanics-implement-an-on-equation-of-motions-method)
-  - [Classical Mechanics: Efficient Equation of Motion Generation with C++](#classical-mechanics-efficient-equation-of-motion-generation-with-c)
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
   - [Create a Wolfram Mathematica interpreter](#create-a-wolfram-mathematica-interpreter)
   - [Code Generation](#code-generation)
@@ -1061,6 +1060,304 @@ student had some knowledge of beam stress/strain analysis methods.
 
 The following project ideas are in approximate order of priority.
 
+## Classical Mechanics: Generalize the Equations of Motion System Output
+
+**Idea**
+
+We would like an ecosystem in which you can define/create your mechanical system
+in a general way using joints, bodies, forces, torques, etc., compute the
+equations of motion based on different methods like `LagrangesMethod` and
+`KanesMethod`, to be used in numerical purposes, like simulations and
+optimizations.
+
+The above is the general picture for which a lot of work has been done over the
+years on the different parts. However, some parts are disjoint while other parts
+are still missing or should almost be entirely replaced.
+
+Note that defining/creating the mechanical system falls into two other projects,
+namely:
+- [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
+- [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
+- [Classical Mechanics: Implement and Benchmark Equations of Motion Methods](#classical-mechanics-implement-and-benchmark-equations-of-motion-methods)
+
+**Status**
+
+Previous work covers quite a few different parts, which can be improved and
+extended, but mostly require to be tied together more properly:
+- An abstract base class as an interface to the different equations of motion
+  generation methods has been introduced in
+  [#21778](https://github.com/sympy/sympy/pull/21778).
+- Refer to the project
+  [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
+  for the status of bodies and joints.
+- Refer to the project
+  [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
+  for the status of implementing specific loads.
+- In [#25560](https://github.com/sympy/sympy/pull/25560) a `System` class was
+  introduced as a general frontend to define a mechanical system and generate
+  the equations of motion using either of the implemented methods, i.e.
+  `LagrangesMethod` and `KanesMethod`.
+- In [#11431](https://github.com/sympy/sympy/pull/11431) as `SymbolicSystem` was
+  introduced as a data class to store all information about a system and its
+  equations of motion in a general format.
+- In [PyDy](https://github.com/pydy/pydy) there also exists a
+  [`System` class](https://github.com/pydy/pydy/blob/master/pydy/system.py),
+  which can be used to simulate a system that was solved using `KanesMethod`.
+
+The goal of this project is to implement a class to function as a general
+interface of a system from which the equations of motion can be used for
+numerical purposes. This class would be an extension or replacement of
+`sympy.physics.mechanics.system.SymbolicSystem`. Some of the features it should
+offer are:
+- A general representation of the equations of motion and the algebraic
+  constraints.
+- Methods to code generate the functions to be used in simulation purposes, like
+  with `scipy.integrate.odeint` and `scikits.odes.dae`.
+- It should use `sympy.physics.mechanics.system.System` for the basic system
+  information. It could possibly have multiple methods to be instantiated, like
+  a normal `__init__` where all equations and things need to be provided as is
+  currently the case with `SymbolicSystem`, and a classmethod `from_system`,
+  where it extracts most information from the `System` instance.
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Advanced
+
+**Prerequisite Knowledge**
+
+This project requires basic understanding of dynamical systems and at least
+understanding of one method of generating the equations of motion for a
+multi-body system.
+
+**Project Length**
+
+350 hours.
+
+## Classical Mechanics: Implement and Benchmark Equations of Motion Methods
+
+**Idea**
+
+There are many methods to derive the equations of motion. Each method has its
+advantageous and disadvantageous when modeling different systems. SymPy
+currently contains only two methods: `KanesMethod` and `LagrangesMethod`. The
+idea of this project is to develop more methods to form the equations of motion
+and to benchmark them for different models to also give users more insight what
+model they should use for their application.
+
+**Status**
+
+- An abstract base class as an interface to the different equations of motion
+  generation methods has been introduced in
+  [#21778](https://github.com/sympy/sympy/pull/21778).
+
+This project could roughly entail the following steps:
+- Improve the abstract base class, `sympy.physics.mechanics.method._Methods` of
+  the equations of motion generation methods, e.g. `KanesMethod`.
+- Implementing more methods to generate the equations of motion, like
+  `NetwonEulersMethod` or `HamiltonsMethod`.
+- Develop a benchmark suite deriving the equations of motion using the different
+  methods and measure their performance. Examples could include a 5-DoF planar
+  kinematic chain, a four-bar linkage, and the Carvallo-Whipple bicycle model.
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+
+This project requires basic understanding of dynamical systems and at least
+understanding of one method of generating the equations of motion for a
+multi-body system.
+
+**Project Length**
+
+175 or 350 hours.
+
+## Classical Mechanics: Efficient Equations of Motion Generation
+
+**Idea**
+
+Currently we have basic equation of motion generation with automated Kane's and
+Lagrange's methods. These methods work well but can take many minutes to
+complete for hard problems. The algorithms that derive these equations of
+motion can be improved in both speed of computation and the resulting
+simplification of the equations of motion. This project would involve cleaning
+up the code base, profiling to find the slow functions, and digging into the
+SymPy codebase for trigonometric simplification and other relevant function
+calls to speed up the EoM generation. These modification will help speed up
+both the entire SymPy codebase and the Mechanics package.
+
+**Status**
+
+There is no previous work on this topic.
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Beginner
+
+**Prerequisite Knowledge**
+
+There are no prequisites to this project.
+
+**Project Length**
+
+350 hours.
+
+## Classical Mechanics: Implement Specific Forces and Torques
+
+**Idea**
+
+Many forces and torques still have to be manually created by the user. It would
+be helpful if we had a set of typical and common forces and torques. Some
+possible examples:
+
+- Linear and nonlinear springs and dampers
+- Contact force models
+- Musculotendon models, like the Hill type muscle model
+- Actuator forces and torques
+- Aerodynamic forces
+
+Some kind of force and torque objects will likely be needed as well as symbolic
+mathematical descriptions of the force and torque models. The forces and
+torques should work with SymPy's code generation to generate efficient and
+robust numerical codes.
+
+**Status**
+
+- Timo Stienstra introduced a `Force` and `Torque` class, refer to
+  [#24258](https://github.com/sympy/sympy/issues/24240) and
+  [#24641](https://github.com/sympy/sympy/pull/24641).
+- Sam Brockie implemented an abstract base class to define actuators and
+  implemented several types of actuators, like a `LinearSpring` and
+  `LinearDamper`, refer to [#25518](https://github.com/sympy/sympy/pull/25518).
+- Sam Brockie has done a lot of work on muscle forces and actuators, refer to
+  [#24240](https://github.com/sympy/sympy/issues/24240).
+
+Some load types that could be worked on are:
+- Contact force models
+- Aerodynamic forces
+- Nonlinear springs and dampers
+- Models involving biomechanics, refer to
+  [#24240](https://github.com/sympy/sympy/issues/24240) for ideas.
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Beginner to intermediate
+
+**Prerequisite Knowledge**
+
+This project requires basic understanding of dynamics and numerical methods.
+
+**Project Length**
+
+350 hours.
+
+## Classical Mechanics: Constructing Systems From Bodies and Joints
+
+**Idea**
+
+We'd like to be able to construct multibody systems by specifying descriptions
+of rigid bodies and the joints and constraints that connect them.
+
+**Status**
+
+- Sahil Shekewat worked on implementing a joint-based descriptor for systems:
+  https://github.com/sympy/sympy/pulls/sahilshekhawat
+- Sudeep Sidhu completed Sahil's work and merged a functioning joint-based
+  system that can solve open-chain problems. See his report:
+  https://github.com/sympy/sympy/wiki/GSoC-2021-Report-Sudeep-Sidhu-:-Implement-JointsMethod
+- Timo Steinstra furthered the work by enhancing the joint definition, adding
+  new joints, and developing examples of using the joints framework.
+
+The next steps are, in order of priority:
+
+- Deprecate `sympy.physics.mechanics.body.Body` and
+  `sympy.physics.mechanics.jointsmethod.JointsMethod`.
+- Fix any existing bugs with the joints.
+- Add many different example problems to test the robustness of the
+  implementation.
+- Allow parsing constants as generalized coordinates to `Joint`, such as
+  `pi / 2` to the `PinJoint`, as if it is just a fixed pin.
+- Implement and test quaternion rotations.
+- Implement a `Mobilizer` joint or `CustomJoint` for describing complex motions,
+  refer to ([#23920 comment](https://github.com/sympy/sympy/pull/23920#issue-1337665929)).
+- Implement an option to choose the generalized speeds efficiently, refer to
+  [#24053 comment](https://github.com/sympy/sympy/pull/24053#issuecomment-1262468801).
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Advanced
+
+**Prerequisite Knowledge**
+
+This project requires familiarity with multibody dynamics. At the least, one
+should know how to form the equations of motion of complex systems with one
+method.
+
+**Project Length**
+
+350 hours.
+
+## Classical Mechanics: Implement an O(N) Equations of Motion Method
+
+**Idea**
+
+Roy Featherstone, Abhi Jain, and others developed recursive methods of forming
+the right-hand side of the differential equations for complex multibody systems
+that have an evaluation time of O(N) instead of O(N^3). This project would be
+dedicated to implementing a symbolic O(N) method to complement the
+`LagrangesMethod` and `KanesMethod` classes. This project would involve
+implementing 6D vectors and spatial operators, as well as the recursive
+methods. This would give a significant speed boost in numerical evaluation for
+systems with bodies greater than 20 or so.
+
+**Status**
+
+Brandom Milam made significant headway in this project in 2016. See:
+
+- https://github.com/sympy/sympy/wiki/GSoC-2016-Application-James-Brandon-Milam:-Base-Class-and-Increased-Efficiency-for-Equation-of-Motion-Generators
+- https://github.com/sympy/sympy/pulls/jbm950
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Extremely Advanced
+
+**Prerequisite Knowledge**
+
+This project requires proficiency with multibody dynamics. At the least, one
+should know how to form the equations of motion of complex systems with one
+method. The ideal candidate will have experience forming the equations of
+motion with the aforementioned Featherstone or Jain methods.
+
+**Project Length**
+
+350 hours.
+
+<!---
 ## Classical Mechanics: Bug Burn Down
 
 **Idea**
@@ -1091,204 +1388,7 @@ Familiarity with SymPy and dynamics.
 
 **Project Length**
 
-350 hours.
-
-## Classical Mechanics: Efficient Equation of Motion Generation with Python
-
-**Idea**
-
-Currently we have basic equation of motion generation with automated Kane's and
-Lagrange's methods. These methods work well but can take many minutes to
-complete for hard problems. The algorithms that derive these equations of
-motion can be improved in both speed of computation and the resulting
-simplification of the equations of motion. This project would involve cleaning
-up the code base, profiling to find the slow functions, and digging into the
-SymPy codebase for trigonometric simplification and other relevant function
-calls to speed up the EoM generation. These modification will help speed up
-both the entire SymPy codebase and the Mechanics package.
-
-**Status**
-
-There is no previous work on this topic.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Beginner
-
-**Prerequisite Knowledge**
-
-There are no prequisites to this project.
-
-**Previous Work**
-
-https://github.com/sympy/sympy/pull/9835
-
-**Project Length**
-
-350 hours.
-
-## Classical Mechanics: Constructing Systems From Bodies and Joints
-
-**Idea**
-
-We'd like to be able to construct multibody systems by specifying descriptions
-of rigid bodies and the joints and constraints that connect them.
-
-**Status**
-
-- Sahil Shekewat worked on implementing a joint based descriptor for systems:
-  https://github.com/sympy/sympy/pulls/sahilshekhawat
-- Sudeep Sidhu completed Sahil's work and merged a functioning joint based
-  system than can solve open chain problems. See his report:
-  https://github.com/sympy/sympy/wiki/GSoC-2021-Report-Sudeep-Sidhu-:-Implement-JointsMethod
-- Timo Steinstra furthered the work by enhancing the joint definition, adding
-  new joints, and developed examples of using the joints framework.
-
-The next steps are, in order of priority:
-
-- Fix any existing bugs with the joints.
-- Add many different example problems to test the robustness of the
-  implementation.
-- Add more joint types.
-- Implement and test quaternion rotations.
-- Implement a way to construct systems with kinematic closed loops (holonomic
-  constraints).
-- Implement a way to construct systems with nonholonomic constraints.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Advanced
-
-**Prerequisite Knowledge**
-
-This project requires familiarity with multibody dynamics. At the least, one
-should know how to form the equations of motion of complex systems with one
-method.
-
-**Project Length**
-
-350 hours.
-
-## Classical Mechanics: Generalize the Equation of Motion Generation Classes
-
-**Idea**
-
-We need to create an abstract base class for equations of motion methods
-(LagrangesMethod, KanesMethod) so that new methods are easy to add. This
-project would focus on the generalization and creating at least one new method
-class for example NewtonEulersMethod or HamiltonsMethod. This abstract base
-class would support a standard interface to access the system's states,
-constants, exogenous inputs, mass matrix, right hand side, etc.
-
-**Status**
-
-Initial work has been done here: https://github.com/sympy/sympy/pull/11431, but
-it needs to be integrated with the other classes and tied into PyDy.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-This project requires basic understanding of dynamical systems and at least
-understanding of one method of generating the equations of motion for a
-multi-body system.
-
-**Project Length**
-
-350 hours.
-
-## Classical Mechanics: Implement Specific Forces and Torques
-
-**Idea**
-
-Currently, all forces and torques have to be manually created by the user. It
-would be helpful if we had a set of typical and common forces and torques. Some
-possible examples:
-
-- Linear and nonlinear springs and dampers
-- Contact force models
-- Muscle forces (Hill type or other models)
-- Actuator forces and torques
-- Aerodynamic forces
-
-Some kind of force and torque objects will likely be needed as well as symbolic
-mathematical descriptions of the force and torque models. The forces and
-torques should work with SymPy's code generation to generate efficient and
-robust numerical codes.
-
-**Status**
-
-In 2023 force and actuator objects were introduced along with one type of
-muscle forces.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-This project requires basic understanding of dynamics and numerical methods.
-
-**Project Length**
-
-350 hours.
-
-## Classical Mechanics: Implement an O(N) Equation of Motions Method
-
-**Idea**
-
-Roy Featherstone, Abhi Jain, and others developed recursive methods of forming
-the right hand side of the differential equations for complex multibody systems
-that have an evaluation time of O(N) instead of O(N^3). This project would be
-dedicated to implementing a symbolic O(N) method to compliment the
-`LagrangesMethod` and `KanesMethod` classes. This project would involve
-implementing 6D vectors and spatial operators, as well as the recursive
-methods. This would give a significant speed boost in numerical evaluation for
-systems with bodies greater than 20 or so.
-
-**Status**
-
-Brandom Milam made significant headway in this project in 2016. See:
-
-- https://github.com/sympy/sympy/wiki/GSoC-2016-Application-James-Brandon-Milam:-Base-Class-and-Increased-Efficiency-for-Equation-of-Motion-Generators
-- https://github.com/sympy/sympy/pulls/jbm950
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Advanced
-
-**Prerequisite Knowledge**
-
-This project requires proficiency with multibody dynamics. At the least, one
-should know how to form the equations of motion of complex systems with one
-method. The ideal candidate will have experience forming the equations of
-motion with the aforementioned Featherstone or Jain methods.
-
-**Project Length**
-
-350 hours.
+175 or 350 hours.
 
 ## Classical Mechanics: Efficient Equation of Motion Generation with C++
 
@@ -1325,6 +1425,7 @@ There are no prequisites to this project.
 **Project Length**
 
 350 hours.
+--->
 
 # Computer Science, Graphics, and Infrastructure Projects
 
