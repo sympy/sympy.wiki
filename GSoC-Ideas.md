@@ -136,7 +136,7 @@ projects below that you would be willing to mentor.
 * Advait Pote - apote2050@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Anurag Bhat - anuragbhatgsoc23@gmail.com
 * Anutosh Bhat - anutosh.bhat.21@gmail.com (for `sympy.series`, `sympy.concrete`)
-* Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.vector` and `sympy.physics.mechanics`)
+* Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
 
 # Table of Contents
 
