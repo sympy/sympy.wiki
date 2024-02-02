@@ -104,6 +104,9 @@ Projects / Ideas
 Google Summer of Code
 =====================
 
+GSoC Ideas
+----------
+
 [[GSoC Ideas]]
 
 GSoC 2019
