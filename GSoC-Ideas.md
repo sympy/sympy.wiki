@@ -962,7 +962,7 @@ the users are mostly students and researchers in the field of Control theory, a
 set of problems from a textbook can be solved in the documentation, as the
 development proceeds.
 
-http://www.cds.caltech.edu/~murray/amwiki/index.php/Second_Edition can be used as a reference.
+https://www.cds.caltech.edu/~murray/amwiki/Second_Edition.html can be used as a reference.
 
 **Status**
 
