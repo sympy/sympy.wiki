@@ -168,6 +168,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
 
 * integrals
+  * Fixed a bug with integrating over negative real numbers using meijerint algorithm. Formerly, `integrate(exp(-x**2), (x,-5,0), meijerg=True)` incorrectly gave `-sqrt(pi)/2 * erf(5)` instead of `sqrt(pi)/2 * erf(5)`. ([#26173](https://github.com/sympy/sympy/pull/26173) by [@maliesen](https://github.com/maliesen))
+
   - several small changes and error corrections in laplace_transform ([#25755](https://github.com/sympy/sympy/pull/25755) by [@hanspi42](https://github.com/hanspi42))
 
   * fixed bug in log_to_real which caused only the log part to be returned ([#25900](https://github.com/sympy/sympy/pull/25900) by [@smichr](https://github.com/smichr))
