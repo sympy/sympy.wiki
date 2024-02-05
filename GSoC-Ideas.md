@@ -1287,8 +1287,6 @@ of rigid bodies and the joints and constraints that connect them.
 
 The next steps are, in order of priority:
 
-- Deprecate `sympy.physics.mechanics.body.Body` and
-  `sympy.physics.mechanics.jointsmethod.JointsMethod`.
 - Fix any existing bugs with the joints.
 - Add many different example problems to test the robustness of the
   implementation.
