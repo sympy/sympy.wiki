@@ -187,6 +187,8 @@ There are many changes in 1.13 (see below).
   * A keyword `fdict` is added to `laplace_transform` and `inverse_laplace_transform` that makes it possible to simplify unevaluated transforms. ([#24799](https://github.com/sympy/sympy/pull/24799) by [@hanspi42](https://github.com/hanspi42))
 
 * logic
+  * Fixed a bug which shows wrong result in computing anf. ([#26183](https://github.com/sympy/sympy/pull/26183) by [@abhiphile](https://github.com/abhiphile))
+
   *  The dpll2 algorithm now has the option to use an LRA theory solver. ([#25544](https://github.com/sympy/sympy/pull/25544) by [@smichr](https://github.com/smichr), [@TiloRC](https://github.com/TiloRC), and [@Upabjojr](https://github.com/Upabjojr))
 
   * Added Z3 Theorem Prover as an optional algorithm for `satisfiable`. Can be used to handle linear and nonlinear inequalities. ([#25436](https://github.com/sympy/sympy/pull/25436) by [@TiloRC](https://github.com/TiloRC))
