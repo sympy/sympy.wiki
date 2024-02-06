@@ -378,6 +378,10 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * BREAKING CHANGE: Deprecate Body class ([#26179](https://github.com/sympy/sympy/pull/26179) by [@tjstienstra](https://github.com/tjstienstra))
+
+  * BREAKING CHANGE: Deprecate JointsMethod ([#26179](https://github.com/sympy/sympy/pull/26179) by [@tjstienstra](https://github.com/tjstienstra))
+
   * Improve `Point.vel` warning message. ([#25708](https://github.com/sympy/sympy/pull/25708) by [@TJStienstra](https://github.com/TJStienstra))
 
   * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
