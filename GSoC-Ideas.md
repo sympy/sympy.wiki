@@ -137,6 +137,7 @@ projects below that you would be willing to mentor.
 * Anurag Bhat - anuragbhatgsoc23@gmail.com
 * Anutosh Bhat - anutosh.bhat.21@gmail.com (for `sympy.series`, `sympy.concrete`)
 * Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
+* Ishan Pandhare - ishan9096137017@gmail.com
 
 # Table of Contents
 
