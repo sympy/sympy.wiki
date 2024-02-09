@@ -503,6 +503,8 @@ There are many changes in 1.13 (see below).
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  - Fixed LaTeX printing of matrix elements of subscripted matrix symbol giving LaTeX with parsing errors. For example, `X_a[0, 0]` will print as `{X_{a}}_{0,0}` ([#26201](https://github.com/sympy/sympy/pull/26201) by [@sylee957](https://github.com/sylee957))
+
   *  Fix issues of `Min` and `Max` generating wrong code for `jax`. ([#26149](https://github.com/sympy/sympy/pull/26149) by [@virajvekaria](https://github.com/virajvekaria))
 
   * Code printers for numpy no longer use np.PINF or np.NINF which will be removed in numpy 2.0. ([#26112](https://github.com/sympy/sympy/pull/26112) by [@oscarbenjamin](https://github.com/oscarbenjamin))
