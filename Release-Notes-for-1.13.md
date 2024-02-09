@@ -464,6 +464,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * Fixed a bug which gives incorrect results in finding sqf_list for polynomials. ([#26182](https://github.com/sympy/sympy/pull/26182) by [@abhiphile](https://github.com/abhiphile))
+
   * The domain is_Exact and get_exact methods now correctly handle composite domains like polynomial rings and `CC.get_exact()` now gives `QQ_I`. ([#25982](https://github.com/sympy/sympy/pull/25982) by [@gschintgen](https://github.com/gschintgen) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Missing conversion methods were added for the EX domain. This fixes a bug when integrating expressions involving complex numbers and floats. ([#25889](https://github.com/sympy/sympy/pull/25889) by [@oscarbenjamin](https://github.com/oscarbenjamin))
