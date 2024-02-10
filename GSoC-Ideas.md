@@ -166,7 +166,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
   - [Other ODE ideas](#other-ode-ideas)
-  - [Series expansions](#series-expansions)
+  - [Improving Series Expansions & Limit Computations](#improving-series-expansions--limit-computations)
   <!-- - [Probability](#probability) -->
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
   - [Efficient Groebner bases and their applications](#efficient-groebner-bases-and-their-applications)
@@ -632,20 +632,26 @@ Differential equations
 
 175 hours or 350 hours, depending on the project details (discuss with us).
 
-## Series expansions
+## Improving Series Expansions & Limit Computations
 
 **Idea**
 
-This includes numerous smaller subprojects.
+This includes numerous smaller subprojects and is more of a bug burn down project than implementing things from scratch. Hence we should aim at solving as many bugs and possible issues having the label series or limits on them. There are around **146** open issues with the series label & around **26** open issues with the limits label with some overlap and the proposal should have a comprehensive list of ideas to fix a significant portion of these issues.
 
   * improve series expansions
     * [relevant issues](https://github.com/sympy/sympy/labels/series)
+  * improve limit computations
+    * [relevant issues](https://github.com/sympy/sympy/labels/limits)
   * improve formal power series
-  * improve limits - make sure all basic limits work
-    * limit of series
-  * asymptotic series
+  * asymptotic series (for instance aseries for gamma, bessel, error type functions)
+    * [issue 1](https://github.com/sympy/sympy/issues/26207), [issue 2](https://github.com/sympy/sympy/issues/26208), [issue 3](https://github.com/sympy/sympy/issues/26210)
   * Better support for Order term arithmetic (for example, expression of the
     order term of the series around a point that is not 0, like O((x - a)**3)).
+    * [issue 1](https://github.com/sympy/sympy/issues/22836)
+    * Read through [discussion](https://github.com/sympy/sympy/pull/22247#issuecomment-977811355) & comments for fixing [issue](https://github.com/sympy/sympy/issues/21315)
+    * Fix _eval_subs method to hanlde [issue 1](https://github.com/sympy/sympy/issues/19120), [issue 2](https://github.com/sympy/sympy/issues/10290), [issue 3](https://github.com/sympy/sympy/issues/7872), [issue 4](https://github.com/sympy/sympy/issues/15915)
+  * Fix limit computations for piecewise functions 
+    * revamp work on [PR](https://github.com/sympy/sympy/pull/22339) and test properly, [relevant issue](https://github.com/sympy/sympy/issues/24127)
   * All other problems, which are described in wiki page about [series](UD-series) and
     [current situation](UD-series-situation)
 
