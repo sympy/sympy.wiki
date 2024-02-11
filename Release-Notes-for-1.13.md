@@ -532,6 +532,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with printing Lambdas. Formerly, the signature was printed incorrectly as `<tuple>`. ([#25062](https://github.com/sympy/sympy/pull/25062) by [@dweindl](https://github.com/dweindl))
 
 * series
+  * Implemented _eval_as_leading_term function for Si function and added tests for the same. ([#26209](https://github.com/sympy/sympy/pull/26209) by [@anutosh491](https://github.com/anutosh491))
+
   * Added leading term and nseries methods for Mod Class. ([#25279](https://github.com/sympy/sympy/pull/25279) by [@anutosh491](https://github.com/anutosh491))
 
 * sets
