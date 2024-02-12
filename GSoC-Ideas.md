@@ -48,14 +48,11 @@ not listed here.
 
 ## Project length
 
-Starting in 2022, GSoC allows two different project lengths, 175
-hours and 350 hours. The ideas below specify whether they are
-better fit for 175 or 350 hours.
+GSoC allows three different project lengths, 90 hours, 175, 
+hours and 350 hours. The ideas below specify which project length is the best fit.
 
-In some cases, it may be possible to extend a 175 hours project into a 350
-hours project by extending the ideas of what can be done in the project.
-Similarly, in some cases a 350 hours project can be shortened into a 175 hours
-project by only implementing part of the full idea and leaving the rest for a
+In some cases, it may be possible to extend a smaller project into a larger one by extending the ideas of what can be done in the project.
+Similarly, in some cases a larger project can be shortened by only implementing part of the full idea and leaving the rest for a
 future project. In either case, if you want to do this, please discuss it with
 us first.
 
