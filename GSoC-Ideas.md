@@ -641,7 +641,7 @@ This includes numerous smaller subprojects and is more of a bug burn down projec
     * [relevant issues](https://github.com/sympy/sympy/labels/limits)
   * improve formal power series
   * asymptotic series (for instance aseries for gamma, bessel, error type functions)
-    * [issue 1](https://github.com/sympy/sympy/issues/26207), [issue 2](https://github.com/sympy/sympy/issues/26208), [issue 3](https://github.com/sympy/sympy/issues/26210)
+    * [issue 1](https://github.com/sympy/sympy/issues/26207), [issue 2](https://github.com/sympy/sympy/issues/26208), [issue 3](https://github.com/sympy/sympy/issues/26210), [issue 4](https://github.com/sympy/sympy/issues/26096)
   * Better support for Order term arithmetic (for example, expression of the
     order term of the series around a point that is not 0, like O((x - a)**3)).
     * [issue 1](https://github.com/sympy/sympy/issues/22836)
