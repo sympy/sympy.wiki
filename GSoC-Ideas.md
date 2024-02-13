@@ -1715,6 +1715,8 @@ The idea is to explore adding hypothesis testing to SymPy. We should start
 small, ideally with a function that is already well tested and has relatively
 easy to generate inputs. From there we can expand the testing.
 
+Experimental hypothesis support has been added to SymPy, but so far only a few functions are tested. Work on this project will involve adding tests to more functions, adding more hypothesis strategies for different kinds of inputs, and reporting and potentially fixing any SymPy bugs that you find along the way.
+
 It's expected that throughout this process you will find many bugs in SymPy.
 You may end up spending a lot of time in this project debugging failures,
 fixing bugs, or working around bugs that are not so easily fixed.
