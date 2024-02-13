@@ -1698,7 +1698,7 @@ Prior experience with RST and using autodoc is recommended.
 **Project Length**
 
 A project to implement all or the majority of the above ideas would require a
-350 hours project, but a 175 hours project can also be done that only
+350 hours project, but a 175 hours or even 90 hours project can also be done that only
 implements a subset of the above ideas.
 
 ## Hypothesis testing
