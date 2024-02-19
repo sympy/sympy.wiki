@@ -104,6 +104,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Implemented the asymptotic series expansion of Ci(x) at -oo, including the I*pi term ([#26233](https://github.com/sympy/sympy/pull/26233) by [@mohakmalviya](https://github.com/mohakmalviya))
+
   * Fixed usage of visually same variable when converting to integral in error functions. ([#26165](https://github.com/sympy/sympy/pull/26165) by [@abhiphile](https://github.com/abhiphile))
 
   * Corrected the code for unique visibility of variable of integration. ([#26147](https://github.com/sympy/sympy/pull/26147) by [@abhiphile](https://github.com/abhiphile))
