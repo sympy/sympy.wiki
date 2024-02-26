@@ -1161,6 +1161,7 @@ model they should use for their application.
 This project could roughly entail the following steps:
 - Improve the abstract base class, `sympy.physics.mechanics.method._Methods` of
   the equations of motion generation methods, e.g. `KanesMethod`.
+- Improve the implementation of `KanesMethod` and `LagrangesMethod`.
 - Implementing more methods to generate the equations of motion, like
   `NetwonEulersMethod` or `HamiltonsMethod`.
 - Develop a benchmark suite deriving the equations of motion using the different
