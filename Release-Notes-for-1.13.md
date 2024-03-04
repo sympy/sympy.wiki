@@ -104,6 +104,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Fixes for order and missing terms in trigonometric integrals in error functions ([#26290](https://github.com/sympy/sympy/pull/26290) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
   * A bug in series involving hypergeometric functions of functions has been fixed. Previously incorrect series forms were returned in some cases leading to wrong results also for some limits involving hypergeometric functions. ([#26264](https://github.com/sympy/sympy/pull/26264) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added tests for assoc_legendre to verify its numerical evaluation with non-integer arguments ([#26247](https://github.com/sympy/sympy/pull/26247) by [@mohakmalviya](https://github.com/mohakmalviya))
