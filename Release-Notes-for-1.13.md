@@ -371,6 +371,12 @@ There are many changes in 1.13 (see below).
   * Implemented the cable class, along with methods to add/remove/change supports and loads ([#25272](https://github.com/sympy/sympy/pull/25272) by [@Ishanned](https://github.com/Ishanned))
 
 * physics.control
+  * Added support for using Feedback as a TransferFunction. ([#26293](https://github.com/sympy/sympy/pull/26293) by [@abhiphile](https://github.com/abhiphile))
+
+  * Added methods to get the numerator and denominator of TransferFunction. ([#26293](https://github.com/sympy/sympy/pull/26293) by [@abhiphile](https://github.com/abhiphile))
+
+  * Added function to get the expression for the Feedback object. ([#26293](https://github.com/sympy/sympy/pull/26293) by [@abhiphile](https://github.com/abhiphile))
+
   * Added support for using Feedback as a TransferFunction. ([#26228](https://github.com/sympy/sympy/pull/26228) by [@abhiphile](https://github.com/abhiphile))
 
   * Added the state space model ([#25473](https://github.com/sympy/sympy/pull/25473) by [@anutosh491](https://github.com/anutosh491) and [@faze-geek](https://github.com/faze-geek))
