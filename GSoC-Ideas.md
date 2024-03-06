@@ -182,7 +182,6 @@ doctoc --title " " GSoC-Ideas.md
     - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
     - [Classical Mechanics: Implement an O(N) Equation of Motions Method](#classical-mechanics-implement-an-on-equations-of-motion-method)
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
-  - [Create a Wolfram Mathematica interpreter](#create-a-wolfram-mathematica-interpreter)
   - [Code Generation](#code-generation)
   - [Parsing](#parsing)
   - [Improve the plotting module](#improve-the-plotting-module)
@@ -1469,42 +1468,6 @@ This project necessitates proficiency in executing tree-visiting algorithms.
 
 350 hours.
 
-
-## Create a Wolfram Mathematica interpreter
-
-**Idea**
-
-Create a Wolfram Mathematica language interpreter that translates Mathematica code into SymPy and
-either executes it or returns the corresponding SymPy objects. It would be nice
-to support pattern matching by delegating Mathematica's pattern matched functions to
-the MatchPy library.
-
-The interpreter should also be able to read Mathematica language files.
-
-**Status**
-
-The latest development version of SymPy is able to parse Wolfram Mathematica code into its abstract syntax tree
-expressed as a "FullForm". In particular, the class **sympy.parsing.mathematica.MathematicaParser**
-contains all needed parsing. Some translation of Mathematica into SymPy is already performed by the parser.
-
-The MatchPy connection code is already in **sympy.utilities.matchpy_connector**.
-
-Previous GSoC have created a code generator in **sympy.integrals.rubi** that creates SymPy-MatchPy code
-to interpret the code in the RUBI project (Rule-based integrator). This could be taken as an initial guideline.
-
-**Involved software**
-
-Python, MatchPy
-
-**Difficulty**
-
-Intermediate to Advanced.
-
-This project does not require a lot of mathematics skills, it is mostly addressed to software developers.
-
-**Project Length**
-
-350 hours.
 
 ## Code Generation
 
