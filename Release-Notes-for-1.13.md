@@ -565,6 +565,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * The internal function `cornacchia` in the `sympy.solvers.diophantine.diophantine`, which returned `None` when no solution exists, has been changed to return `set()`. ([#26314](https://github.com/sympy/sympy/pull/26314) by [@haru-44](https://github.com/haru-44))
+
   * The function `gaussian_reduce` which is an internal helper used by `diophantine` was refactored and its own internal helper functions `dot` and `norm` were removed from the `sympy.solvers.diophantine.diophantine` module. ([#26282](https://github.com/sympy/sympy/pull/26282) by [@haru-44](https://github.com/haru-44))
 
   -   `dsolve()` can solve BDE when division appears. ([#26122](https://github.com/sympy/sympy/pull/26122) by [@hacquees](https://github.com/hacquees))
