@@ -104,6 +104,12 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * DEPRECATION : moved `is_carmichael` from `functions` to `ntheory`. The code `from sympy import carmichael; carmichael.is_carmichael(1)` or `from sympy.functions import carmichael; carmichael.is_carmichael(1)` needs to be modified to `from sympy import is_carmichael; is_carmichael(1)`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
+
+  * DEPRECATION : moved `find_carmichael_numbers_in_range`, `find_first_n_carmichaels` from `functions` to `ntheory`. The code `from sympy import carmichael; carmichael.find_carmichael_numbers_in_range(1, 2)` or `from sympy.functions import carmichael; carmichael.find_carmichael_numbers_in_range(1, 2)` needs to be modified to `from sympy.ntheory.factor_ import find_carmichael_numbers_in_range; find_carmichael_numbers_in_range(1, 2)`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
+
+  * Add new function `kronecker_symbol` ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
+
   * Fixes for order and missing terms in trigonometric integrals in error functions ([#26290](https://github.com/sympy/sympy/pull/26290) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
   * A bug in series involving hypergeometric functions of functions has been fixed. Previously incorrect series forms were returned in some cases leading to wrong results also for some limits involving hypergeometric functions. ([#26264](https://github.com/sympy/sympy/pull/26264) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -281,6 +287,10 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * DEPRECATION : moved `primenu`, `primeomega`, `totient`, `reduce_totient`, `divisor_sigma`, `primepi`, `npartitions`, `legendre_symbol`, `jacobi_symbol` from `ntheory` to `functions`. Code that imports these functions from top-level like ``from sympy import mobius`` will continue to work fine. However code that imports these from the fully qualified module like ``from sympy.ntheory import mobius`` or ``from sympy.ntheory.residue_ntheory import mobius`` will now see a deprecation warning. The new location for these functions is in ``sympy.functions`` but the intended way to import them is still from top-level like ``from sympy import mobius``. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
+
+  * DEPRECATION : moved `udivisor_sigma` from `ntheory` to `functions`. The code `from sympy.ntheory.factor_ import udivisor_sigma` needs to be modified to `from sympy.functions import udivisor_sigma`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
+
   * BREAKING CHANGE : moved `mobius` from `nthoey` to `functions` ([#26042](https://github.com/sympy/sympy/pull/26042) by [@haru-44](https://github.com/haru-44))
 
   * Made cycle_length docs and behaviour consistent with each other and with cited
