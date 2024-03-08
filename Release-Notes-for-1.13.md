@@ -641,6 +641,8 @@ There are many changes in 1.13 (see below).
   - Fixed XXE security vulnerability for mathml parsers `mathml.apply_xsl, mathml.c2p`. ([#25007](https://github.com/sympy/sympy/pull/25007) by [@sylee957](https://github.com/sylee957))
 
 * other
+  * Slotscheck work fine without extra arguements ([#26225](https://github.com/sympy/sympy/pull/26225) by [@shishir-11](https://github.com/shishir-11))
+
   - Add a "best practices" page to the documentation. ([#25512](https://github.com/sympy/sympy/pull/25512) by [@asmeurer](https://github.com/asmeurer))
 
   - Move the development workflow page from the wiki to the contributing section of the documentation. ([#23879](https://github.com/sympy/sympy/pull/23879) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
