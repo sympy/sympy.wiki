@@ -41,6 +41,10 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * combinatorics
+  * Fixed a bug with the simplification of group presentations. ([#26185](https://github.com/sympy/sympy/pull/26185) by [@AlexisSchotte](https://github.com/AlexisSchotte))
+
+  * Removed `_simplification_technique_1` function and moved its content to `_simplify_relators` ([#26185](https://github.com/sympy/sympy/pull/26185) by [@AlexisSchotte](https://github.com/AlexisSchotte))
+
   * Added `groups_count` function to count the number of groups of order n ([#25947](https://github.com/sympy/sympy/pull/25947) by [@haru-44](https://github.com/haru-44))
 
 * core
