@@ -48,6 +48,8 @@ There are many changes in 1.13 (see below).
   * Added `groups_count` function to count the number of groups of order n ([#25947](https://github.com/sympy/sympy/pull/25947) by [@haru-44](https://github.com/haru-44))
 
 * core
+  * expand will now accept the hint `exact` which  may be useful when trying to expand the numerator of a fraction having a power like `x**-y` which is to be kept in the numerator instead of defaulting to the denominator ([#26347](https://github.com/sympy/sympy/pull/26347) by [@smichr](https://github.com/smichr))
+
   * Conversion from numpy types like float64 has been changed for compatibility with numpy 2.0. ([#26112](https://github.com/sympy/sympy/pull/26112) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * minor changes in mod as mentioned in [commnet](https://github.com/sympy/sympy/issues/26016#issuecomment-1873374064) ([#26031](https://github.com/sympy/sympy/pull/26031) by [@harshkasat](https://github.com/harshkasat))
@@ -574,6 +576,8 @@ There are many changes in 1.13 (see below).
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  * `simplify` will automatically consider a `factor_terms` simplification in addition to the `together` form since sometimes the former will be simpler ([#26347](https://github.com/sympy/sympy/pull/26347) by [@smichr](https://github.com/smichr))
+
   - Fixed an issue where noncommutative symbols with trigonometric functions would give incorrect simplification results. For example, `simplify(2*cos(x)*sin(x)*B*A + cos(x)**2)` ([#25595](https://github.com/sympy/sympy/pull/25595) by [@sylee957](https://github.com/sylee957))
 
   * Fixed a bug where cse adds temporary variables sharing names with symbols already in the expression. ([#25248](https://github.com/sympy/sympy/pull/25248) by [@jokasimr](https://github.com/jokasimr))
