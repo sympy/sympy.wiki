@@ -109,7 +109,6 @@ projects below that you would be willing to mentor.
 
 * Aaron Meurer - asmeurer@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
-* Kalevi Suominen - jksuom@gmail.com
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Francesco Bonazzi - franz.bonazzi@gmail.com
