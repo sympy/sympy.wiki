@@ -181,6 +181,8 @@ There are many changes in 1.13 (see below).
   * Use Lucas' Theorem Generalization to calculate binomial coefficients modulo `n`. ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * geometry
+  * segments and rays touching an ellipse, contained in a line tangent to the ellipse are now considered as being tangents ([#26365](https://github.com/sympy/sympy/pull/26365) by [@smichr](https://github.com/smichr))
+
   * Computes the correct intersection result when using floats. ([#25425](https://github.com/sympy/sympy/pull/25425) by [@codecruisedor](https://github.com/codecruisedor) and [@smichr](https://github.com/smichr))
 
   * Added a distance method to Line3D that supports Plane, Line3D and Point3D. ([#25156](https://github.com/sympy/sympy/pull/25156) by [@manns](https://github.com/manns))
