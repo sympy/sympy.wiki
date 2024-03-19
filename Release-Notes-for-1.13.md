@@ -190,6 +190,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with Polygon.angles. Formerly, incorrectly gave conjugates of interior angles for edge cases. ([#24960](https://github.com/sympy/sympy/pull/24960) by [@smichr](https://github.com/smichr) and [@TiloRC](https://github.com/TiloRC))
 
 * integrals
+  * fixed the handling of mappings in heurisch to avoid returning false solutions (e.g. for `integrate(exp(-I*r**2/2), (r, 0, 1))`) ([#26358](https://github.com/sympy/sympy/pull/26358) by [@smichr](https://github.com/smichr))
+
   * Added tests that could close the related issues. ([#26195](https://github.com/sympy/sympy/pull/26195) by [@abhiphile](https://github.com/abhiphile))
 
   * Fixed a bug with integrating over negative real numbers using meijerint algorithm. Formerly, `integrate(exp(-x**2), (x,-5,0), meijerg=True)` incorrectly gave `-sqrt(pi)/2 * erf(5)` instead of `sqrt(pi)/2 * erf(5)`. ([#26173](https://github.com/sympy/sympy/pull/26173) by [@maliesen](https://github.com/maliesen))
