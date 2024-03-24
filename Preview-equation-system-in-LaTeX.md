@@ -8,7 +8,7 @@ Putting everything together:
 ```python
 from sympy import preview, Eq, Matrix
 
-eqs = [Eq(x + 42, y), Eq(100500*x - 2*y)]
+eqs = [Eq(x + 42, y), Eq(100500*x - 2*y, 0)]
 eqs_matrix = Matrix(eqs)
 preview(eqs_matrix, mode='equation*', mat_str='cases', mat_delim='')
 ```
