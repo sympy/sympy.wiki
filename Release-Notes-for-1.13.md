@@ -420,6 +420,8 @@ There are many changes in 1.13 (see below).
   * Add gbt and forware_diff in Control API ([#24984](https://github.com/sympy/sympy/pull/24984) by [@bugmaker2](https://github.com/bugmaker2))
 
 * physics.mechanics
+  * Implemented System.velocity_constraints to allow overwriting the automatically computed velocity constraints. ([#26374](https://github.com/sympy/sympy/pull/26374) by [@tjstienstra](https://github.com/tjstienstra))
+
   * BREAKING CHANGE: Deprecate Body class ([#26179](https://github.com/sympy/sympy/pull/26179) by [@tjstienstra](https://github.com/tjstienstra))
 
   * BREAKING CHANGE: Deprecate JointsMethod ([#26179](https://github.com/sympy/sympy/pull/26179) by [@tjstienstra](https://github.com/tjstienstra))
