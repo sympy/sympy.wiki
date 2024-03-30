@@ -25,6 +25,8 @@ There are many changes in 1.13 (see below).
 ## Changes
 
 * algebras
+  * Fixed unexpected errors for quaternion substitution. ([#26429](https://github.com/sympy/sympy/pull/26429) by [@Abhishekjsr283204](https://github.com/Abhishekjsr283204) and [@sylee957](https://github.com/sylee957))
+
   * Fixed definition of Quaternion angle method. ([#24926](https://github.com/sympy/sympy/pull/24926) by [@evbernardes](https://github.com/evbernardes))
 
 * assumptions
