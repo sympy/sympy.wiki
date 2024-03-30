@@ -50,8 +50,6 @@ There are many changes in 1.13 (see below).
   * Added `groups_count` function to count the number of groups of order n ([#25947](https://github.com/sympy/sympy/pull/25947) by [@haru-44](https://github.com/haru-44))
 
 * core
-  * Unit conversion off of Mul now allowed ([#26416](https://github.com/sympy/sympy/pull/26416) by [@SamLubelsky](https://github.com/SamLubelsky))
-
   * expand will now accept the hint `exact` which  may be useful when trying to expand the numerator of a fraction having a power like `x**-y` which is to be kept in the numerator instead of defaulting to the denominator ([#26347](https://github.com/sympy/sympy/pull/26347) by [@smichr](https://github.com/smichr))
 
   * Conversion from numpy types like float64 has been changed for compatibility with numpy 2.0. ([#26112](https://github.com/sympy/sympy/pull/26112) by [@oscarbenjamin](https://github.com/oscarbenjamin))
