@@ -257,6 +257,7 @@ This project should do the following:
   up to warn for performance regressions on PRs.
 - Make improvements to SymPy to improve performance issues found
   throughout the project.
+- Improve the usability of the current GitHub Actions bot that adds benchmarks outputs to pull requests. 
 
 Some prior art:
 
@@ -264,11 +265,7 @@ Some prior art:
 - PyPy benchmarks page
 - See https://www.youtube.com/watch?v=d65dCD3VH9Q for some ideas/warnings
   about setting up benchmarking.
-- See [this
-  discussion](https://groups.google.com/d/msgid/symengine/CADDwiVAaPYO7EXcd3Y5rhydgHPLbKO7HT%2BT%3DSOjAo6suSN3%3DLA%40mail.gmail.com)
-  on the SymEngine mailing list. It probably makes sense for this project to
-  support both SymPy and SymEngine benchmarks, although C++ experience is not
-  a requirement for this project.
+- See this issue for ways to run benchmarks on GitHub Actions https://github.com/sympy/sympy/issues/21374.
 
 **Status**
 
