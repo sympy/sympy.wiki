@@ -43,6 +43,10 @@ There are many changes in 1.13 (see below).
   * Implemented diff support for `MatrixSolve`. ([#24865](https://github.com/sympy/sympy/pull/24865) by [@TJStienstra](https://github.com/TJStienstra))
 
 * combinatorics
+  * Changed the behavior of `PermutationGroup.elements` to output a list of all elements rather than a set. It now caches the result in the `self._elements` attribute. Note that `PermutationGroup._elements` is no longer a property but has been changed to an attribute (which is set to an empty list on initialization). ([#26455](https://github.com/sympy/sympy/pull/26455) by [@AlexisSchotte](https://github.com/AlexisSchotte))
+
+  * `PermutationGroup.center()` now caches its result in `self._center` . ([#26455](https://github.com/sympy/sympy/pull/26455) by [@AlexisSchotte](https://github.com/AlexisSchotte))
+
   * Fixed a bug with the simplification of group presentations. ([#26185](https://github.com/sympy/sympy/pull/26185) by [@AlexisSchotte](https://github.com/AlexisSchotte))
 
   * Removed `_simplification_technique_1` function and moved its content to `_simplify_relators` ([#26185](https://github.com/sympy/sympy/pull/26185) by [@AlexisSchotte](https://github.com/AlexisSchotte))
