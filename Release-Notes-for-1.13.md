@@ -303,6 +303,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * .discrete_log now computes the order and its factorization in one pass ([#26487](https://github.com/sympy/sympy/pull/26487) by [@teschlg](https://github.com/teschlg))
+
   * DEPRECATION : moved `primenu`, `primeomega`, `totient`, `reduce_totient`, `divisor_sigma`, `primepi`, `npartitions`, `legendre_symbol`, `jacobi_symbol` from `ntheory` to `functions`. Code that imports these functions from top-level like ``from sympy import mobius`` will continue to work fine. However code that imports these from the fully qualified module like ``from sympy.ntheory import mobius`` or ``from sympy.ntheory.residue_ntheory import mobius`` will now see a deprecation warning. The new location for these functions is in ``sympy.functions`` but the intended way to import them is still from top-level like ``from sympy import mobius``. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
 
   * DEPRECATION : moved `udivisor_sigma` from `ntheory` to `functions`. The code `from sympy.ntheory.factor_ import udivisor_sigma` needs to be modified to `from sympy.functions import udivisor_sigma`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
