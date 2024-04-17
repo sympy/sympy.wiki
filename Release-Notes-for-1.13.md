@@ -520,6 +520,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * A bug in `sqf` was fixed. Previously incorrect results were returned in some cases when computing the square free factorisation of multivariate polynomials. ([#26514](https://github.com/sympy/sympy/pull/26514) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Improved `dup_clear_denoms` function's efficiency in symbolic computations. ([#26180](https://github.com/sympy/sympy/pull/26180) by [@mohakmalviya](https://github.com/mohakmalviya) and [@sylee957](https://github.com/sylee957))
 
   * Fixed a bug which gives incorrect results in finding sqf_list for polynomials. ([#26182](https://github.com/sympy/sympy/pull/26182) by [@abhiphile](https://github.com/abhiphile))
