@@ -116,6 +116,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Fixed a bug with log of integers. Formerly, `log(-x)` incorrectly gave `-log(x)`. ([#26444](https://github.com/sympy/sympy/pull/26444) by [@samuelard7](https://github.com/samuelard7))
+
   * DEPRECATION : moved `is_carmichael` from `functions` to `ntheory`. The code `from sympy import carmichael; carmichael.is_carmichael(1)` or `from sympy.functions import carmichael; carmichael.is_carmichael(1)` needs to be modified to `from sympy import is_carmichael; is_carmichael(1)`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
 
   * DEPRECATION : moved `find_carmichael_numbers_in_range`, `find_first_n_carmichaels` from `functions` to `ntheory`. The code `from sympy import carmichael; carmichael.find_carmichael_numbers_in_range(1, 2)` or `from sympy.functions import carmichael; carmichael.find_carmichael_numbers_in_range(1, 2)` needs to be modified to `from sympy.ntheory.factor_ import find_carmichael_numbers_in_range; find_carmichael_numbers_in_range(1, 2)`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
@@ -613,6 +615,8 @@ There are many changes in 1.13 (see below).
   * Fix parsing of factorial syntax for Python 3.12 ([#25224](https://github.com/sympy/sympy/pull/25224) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@pablogsal](https://github.com/pablogsal))
 
 * solvers
+  * Added a new solver for logarithmic equations. ([#26444](https://github.com/sympy/sympy/pull/26444) by [@samuelard7](https://github.com/samuelard7))
+
   * The internal function `cornacchia` in the `sympy.solvers.diophantine.diophantine`, which returned `None` when no solution exists, has been changed to return `set()`. ([#26314](https://github.com/sympy/sympy/pull/26314) by [@haru-44](https://github.com/haru-44))
 
   * The function `gaussian_reduce` which is an internal helper used by `diophantine` was refactored and its own internal helper functions `dot` and `norm` were removed from the `sympy.solvers.diophantine.diophantine` module. ([#26282](https://github.com/sympy/sympy/pull/26282) by [@haru-44](https://github.com/haru-44))
