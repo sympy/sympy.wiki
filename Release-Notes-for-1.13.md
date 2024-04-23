@@ -493,6 +493,8 @@ There are many changes in 1.13 (see below).
   * Corrected the bug in multiplication between prefix and quantity, e.g. milli * W = 1 which should be W/1000. ([#24909](https://github.com/sympy/sympy/pull/24909) by [@HieuLCM](https://github.com/HieuLCM))
 
 * physics.vector
+  * Improved speed of Point/Frame partial_velocity methods ([#26384](https://github.com/sympy/sympy/pull/26384) by [@ricdigi](https://github.com/ricdigi))
+
   * Improved speed of partial_velocity() ([#26367](https://github.com/sympy/sympy/pull/26367) by [@ricdigi](https://github.com/ricdigi))
 
   * Implemented `ReferenceFrame.orient_dcm` to match the direction `ReferenceFrame.dcm`. ([#25916](https://github.com/sympy/sympy/pull/25916) by [@harshkasat](https://github.com/harshkasat) and [@TJStienstra](https://github.com/TJStienstra))
