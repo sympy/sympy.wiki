@@ -509,6 +509,8 @@ There are many changes in 1.13 (see below).
   * Fixed a bug with the `wigner_d_small` function. ([#25611](https://github.com/sympy/sympy/pull/25611) by [@gnrraphi](https://github.com/gnrraphi))
 
 * plotting
+  * Fixed an issue which caused plotting using backend='text' to error. ([#26484](https://github.com/sympy/sympy/pull/26484) by [@SamLubelsky](https://github.com/SamLubelsky))
+
   * Add 'sign' sympy-to-numpy same function ([#25729](https://github.com/sympy/sympy/pull/25729) by [@satels](https://github.com/satels))
 
   * Improved support for custom labels and rendering options in plotting functions ([#25531](https://github.com/sympy/sympy/pull/25531) by [@Davide-sd](https://github.com/Davide-sd))
