@@ -366,6 +366,8 @@ There are many changes in 1.13 (see below).
     be used to calculate large binomial coefficients modulo arbitrary numbers ([#24891](https://github.com/sympy/sympy/pull/24891) by [@LaurenceWarne](https://github.com/LaurenceWarne))
 
 * parsing
+  * Replaced 3 assert statements with if statements that throw exceptions. ([#26536](https://github.com/sympy/sympy/pull/26536) by [@ethandeguire](https://github.com/ethandeguire))
+
   * Python 3.13 compatibility ([#26386](https://github.com/sympy/sympy/pull/26386) by [@jamesjer](https://github.com/jamesjer))
 
   * Fixed a bug in the Mathematica parser parsing rational objects Rational[p,q]. ([#25717](https://github.com/sympy/sympy/pull/25717) by [@jcwhitehead](https://github.com/jcwhitehead))
