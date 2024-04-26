@@ -307,6 +307,8 @@ There are many changes in 1.13 (see below).
   * Implemented `hat` and `vee` operations for matrices. ([#24825](https://github.com/sympy/sympy/pull/24825) by [@evbernardes](https://github.com/evbernardes))
 
 * ntheory
+  * Added index calculus as a new method for discrete_log ([#26488](https://github.com/sympy/sympy/pull/26488) by [@teschlg](https://github.com/teschlg))
+
   * Fixed outputs for floating point number for isprime ([#26516](https://github.com/sympy/sympy/pull/26516) by [@shishir-11](https://github.com/shishir-11))
 
   * .discrete_log now computes the order and its factorization in one pass ([#26487](https://github.com/sympy/sympy/pull/26487) by [@teschlg](https://github.com/teschlg))
