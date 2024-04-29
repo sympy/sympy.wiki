@@ -536,6 +536,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * The ground types will use python-flint by default if it is installed and the version of python-flint is `0.6.*`. The `SYMPY_GROUND_TYPES` environment variable can be used to choose alternative ground types (`python` or `gmpy2`) even if python-flint is installed or to force the use of python-flint even if it has a different version (set `SYMPY_GROUND_TYPES=flint` explicitly). By default if available then the python-flint ground types will be preferred over gmpy2 ground types. A warning will be emitted during the import of sympy if a non-matching version of python-flint is installed. ([#26550](https://github.com/sympy/sympy/pull/26550) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `chebyshevt_poly(n, x)` was made faster for large `n`. ([#26548](https://github.com/sympy/sympy/pull/26548) by [@haru-44](https://github.com/haru-44))
 
   * A bug in `sqf` was fixed. Previously incorrect results were returned in some cases when computing the square free factorisation of multivariate polynomials. ([#26514](https://github.com/sympy/sympy/pull/26514) by [@oscarbenjamin](https://github.com/oscarbenjamin))
