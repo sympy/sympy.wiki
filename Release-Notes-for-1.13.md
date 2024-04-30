@@ -624,6 +624,8 @@ There are many changes in 1.13 (see below).
   * `Intersection.__new__` now accepts only an explicit keyword-only argument `evaluate` rather than `**kwargs`. ([#24794](https://github.com/sympy/sympy/pull/24794) by [@Jay-Patankar](https://github.com/Jay-Patankar) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * simplify
+  * Prevent RecursionError when simplifying expressions with floating-point coefficients on a non-commutative symbol ([#26557](https://github.com/sympy/sympy/pull/26557) by [@rrodenbusch](https://github.com/rrodenbusch))
+
   * TR3 and TR4 of fu will now work with unevaluated numbers in trig functions; previously such numbers were unchanged ([#26390](https://github.com/sympy/sympy/pull/26390) by [@smichr](https://github.com/smichr))
 
   - Fixed an issue where noncommutative symbols with trigonometric functions would give incorrect simplification results. For example, `simplify(2*cos(x)*sin(x)*B*A + cos(x)**2)` ([#25595](https://github.com/sympy/sympy/pull/25595) by [@sylee957](https://github.com/sylee957))
