@@ -581,6 +581,8 @@ There are many changes in 1.13 (see below).
   * A bug in factor_list was fixed. Previously factor_list might fail with an exception when factoring over EX e.g. an expression involving radicals like `sqrt(2)`. This was causing some integral computations to fail with the same exception. ([#24958](https://github.com/sympy/sympy/pull/24958) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Fixed issue with latex output for unevaluated Mul. ([#26558](https://github.com/sympy/sympy/pull/26558) by [@xzdlj](https://github.com/xzdlj))
+
   * fixed a bug in printing the boolean operators with the maple printer ([#26426](https://github.com/sympy/sympy/pull/26426) by [@voffch](https://github.com/voffch))
 
   * Raise ValueError if Symbol does not print to valid C variable name. ([#26360](https://github.com/sympy/sympy/pull/26360) by [@moorepants](https://github.com/moorepants))
