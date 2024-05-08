@@ -540,6 +540,16 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * A serious bug in factorisation of multivariate polynomials over extension fields was fixed. Previously, incorrect results were returned in some cases. The bug would most likely manifest when calling `factor` on an expression with more than one symbol and the complex unit `I`. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * A bug in the Poly method `is_sqf` was fixed. Previously some multivariate polynomials were incorrectly reported as being square-free. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * BREAKING CHANGE: The `sqf_norm` function and `Poly.sqf_norm` functions are now changed to return a list of integer shifts instead of a single integer shift. This is not a backwards compatible change but is needed because in general in the multivariate case different shifts are needed for each variable. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * A new `shift_list` method is added to `Poly` and other polynomial types for computing shifts of multivariate polynomials. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Some documentation was added for internal routines in the polys module. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The ground types will use python-flint by default if it is installed and the version of python-flint is `0.6.*`. The `SYMPY_GROUND_TYPES` environment variable can be used to choose alternative ground types (`python` or `gmpy2`) even if python-flint is installed or to force the use of python-flint even if it has a different version (set `SYMPY_GROUND_TYPES=flint` explicitly). By default if available then the python-flint ground types will be preferred over gmpy2 ground types. A warning will be emitted during the import of sympy if a non-matching version of python-flint is installed. ([#26550](https://github.com/sympy/sympy/pull/26550) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `chebyshevt_poly(n, x)` was made faster for large `n`. ([#26548](https://github.com/sympy/sympy/pull/26548) by [@haru-44](https://github.com/haru-44))
