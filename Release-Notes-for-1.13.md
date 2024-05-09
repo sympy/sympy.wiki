@@ -711,6 +711,8 @@ There are many changes in 1.13 (see below).
   - The (internal) `for_rewrite` flag has been renamed to `evaluate`. ([#25000](https://github.com/sympy/sympy/pull/25000) by [@asmeurer](https://github.com/asmeurer))
 
 * tensor
+  * Calling match on Tensor instances now accounts for index symmetries ([#26335](https://github.com/sympy/sympy/pull/26335) by [@Kishore96in](https://github.com/Kishore96in))
+
   * Fixed wrong results of `IndexedBase` with assumptions `commutative=False` and `commutative=True` multiplied together. For example, `u = IndexedBase('u', commutative=False)` and `v = IndexedBase('v')` should work as `t[0]*v[0] == v[0]*t[0]`. ([#26192](https://github.com/sympy/sympy/pull/26192) by [@shishir-11](https://github.com/shishir-11))
 
   *  Fixed the issue that `commutative=False` assumption is not working with `IndexedBase`. For example, if `t` and `u` are `IndexedBase` with `commutative=False`, `u[0]*t[0]` should not simplify to `u[0]*t[0]`. ([#26051](https://github.com/sympy/sympy/pull/26051) by [@harshkasat](https://github.com/harshkasat), and [@sylee957](https://github.com/sylee957))
