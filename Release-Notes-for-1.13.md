@@ -118,6 +118,8 @@ There are many changes in 1.13 (see below).
   * Use int packing to compute `convolution` when inputs consist of integers ([#25018](https://github.com/sympy/sympy/pull/25018) by [@LaurenceWarne](https://github.com/LaurenceWarne) and [@smichr](https://github.com/smichr))
 
 * functions
+  * Defined singularity functions for exponents -3 and -4. ([#26576](https://github.com/sympy/sympy/pull/26576) by [@mvg2002](https://github.com/mvg2002))
+
   * Fixed a bug with log of integers. Formerly, `log(-x)` incorrectly gave `-log(x)`. ([#26444](https://github.com/sympy/sympy/pull/26444) by [@samuelard7](https://github.com/samuelard7))
 
   * DEPRECATION : moved `is_carmichael` from `functions` to `ntheory`. The code `from sympy import carmichael; carmichael.is_carmichael(1)` or `from sympy.functions import carmichael; carmichael.is_carmichael(1)` needs to be modified to `from sympy import is_carmichael; is_carmichael(1)`. ([#26050](https://github.com/sympy/sympy/pull/26050) by [@haru-44](https://github.com/haru-44))
