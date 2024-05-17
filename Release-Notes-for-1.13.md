@@ -240,6 +240,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * fixed matrix constructor ([#26605](https://github.com/sympy/sympy/pull/26605) by [@AlbertoJimenezRuiz](https://github.com/AlbertoJimenezRuiz))
+
   * Delegate analytic_func to mutable matrix in ImmutableMatrix ([#26559](https://github.com/sympy/sympy/pull/26559) by [@Abhishekjsr283204](https://github.com/Abhishekjsr283204))
 
   * A DomainMatrix.clear_denoms_rowwise() method was added. ([#25996](https://github.com/sympy/sympy/pull/25996) by [@oscarbenjamin](https://github.com/oscarbenjamin))
