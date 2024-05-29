@@ -414,6 +414,8 @@ There are many changes in 1.13 (see below).
   * Symengine backend support removed. ([#25617](https://github.com/sympy/sympy/pull/25617) by [@moorepants](https://github.com/moorepants))
 
 * physics.continuum_mechanics
+  * solve method implemented in the cable class ([#25461](https://github.com/sympy/sympy/pull/25461) by [@Ishanned](https://github.com/Ishanned) and [@shishir-11](https://github.com/shishir-11))
+
   * Changed `apply_support()` to prevent having to create unknown reaction symbols. ([#26569](https://github.com/sympy/sympy/pull/26569) by [@mvg2002](https://github.com/mvg2002))
 
   * Improved the schematic view produced by the `Beam.draw` method. ([#24073](https://github.com/sympy/sympy/pull/24073) by [@Davide-sd](https://github.com/Davide-sd) and [@smichr](https://github.com/smichr))
