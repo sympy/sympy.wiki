@@ -552,6 +552,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * A bug in `apart(full=True)` was fixed. Previously incorrect results might be returned if the expression contained floats. ([#26649](https://github.com/sympy/sympy/pull/26649) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A serious bug in factorisation of multivariate polynomials over extension fields was fixed. Previously, incorrect results were returned in some cases. The bug would most likely manifest when calling `factor` on an expression with more than one symbol and the complex unit `I`. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A bug in the Poly method `is_sqf` was fixed. Previously some multivariate polynomials were incorrectly reported as being square-free. ([#26515](https://github.com/sympy/sympy/pull/26515) by [@oscarbenjamin](https://github.com/oscarbenjamin))
