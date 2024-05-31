@@ -734,6 +734,8 @@ There are many changes in 1.13 (see below).
   * fix bug in array_derivatives dispatch logic that prevented simplification of array exprs. ([#24854](https://github.com/sympy/sympy/pull/24854) by [@Skylion007](https://github.com/Skylion007))
 
 * utilities
+  * Fixed previously incorrect mapping of sympy spherical bessel function to normal scipy bessel function ([#26643](https://github.com/sympy/sympy/pull/26643) by [@deanrp2](https://github.com/deanrp2))
+
   * Fix bug that caused lambdify to crash on empty tuples. ([#26125](https://github.com/sympy/sympy/pull/26125) by [@mohakmalviya](https://github.com/mohakmalviya))
 
   * return values are now unique for `signed_permutations` when elements are identical in passed arg ([#25966](https://github.com/sympy/sympy/pull/25966) by [@smichr](https://github.com/smichr))
