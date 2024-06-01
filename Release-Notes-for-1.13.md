@@ -528,6 +528,8 @@ There are many changes in 1.13 (see below).
   * Added access to unit dyads and unit dyadic directly from ReferenceFrame objects. ([#24974](https://github.com/sympy/sympy/pull/24974) by [@kostas-rigan](https://github.com/kostas-rigan))
 
 * physics.wigner
+  * Modify the behavior of  `physics.wigner.wigner_3j` ([#26654](https://github.com/sympy/sympy/pull/26654) by [@xzdlj](https://github.com/xzdlj))
+
   * Fixed a bug with the `wigner_d_small` function. ([#25611](https://github.com/sympy/sympy/pull/25611) by [@gnrraphi](https://github.com/gnrraphi))
 
 * plotting
