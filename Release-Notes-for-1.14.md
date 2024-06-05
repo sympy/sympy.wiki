@@ -33,4 +33,9 @@ There are many changes in 1.13 (see below).
 * polys
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* vector
+  * Added VectorKind ([#26623](https://github.com/sympy/sympy/pull/26623) by [@Henrique-S123](https://github.com/Henrique-S123) and [@JotacBravo](https://github.com/JotacBravo))
+
+  * Add with vectors now calls VectorAdd ([#26623](https://github.com/sympy/sympy/pull/26623) by [@Henrique-S123](https://github.com/Henrique-S123) and [@JotacBravo](https://github.com/JotacBravo))
+
 ## Authors
