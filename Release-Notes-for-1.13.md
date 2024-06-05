@@ -240,6 +240,8 @@ There are many changes in 1.13 (see below).
   * Improved handling of logical simplification involving binary symbols like `Eq` ([#25528](https://github.com/sympy/sympy/pull/25528) by [@sahinfalcon](https://github.com/sahinfalcon))
 
 * matrices
+  * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26674](https://github.com/sympy/sympy/pull/26674) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * fixed matrix constructor ([#26605](https://github.com/sympy/sympy/pull/26605) by [@AlbertoJimenezRuiz](https://github.com/AlbertoJimenezRuiz))
 
   * Delegate analytic_func to mutable matrix in ImmutableMatrix ([#26559](https://github.com/sympy/sympy/pull/26559) by [@Abhishekjsr283204](https://github.com/Abhishekjsr283204))
