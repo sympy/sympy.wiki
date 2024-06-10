@@ -30,6 +30,9 @@ There are many changes in 1.13 (see below).
 * physics.continuum_mechanics
   * Implemented hinges in a new way which makes it possible to calculate beams with multiple hinges. ([#26594](https://github.com/sympy/sympy/pull/26594) by [@mvg2002](https://github.com/mvg2002))
 
+* physics.control
+  * Added support to use `StateSpace` with `Series` and `MIMOSeries`. ([#26647](https://github.com/sympy/sympy/pull/26647) by [@abhiphile](https://github.com/abhiphile))
+
 * polys
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
