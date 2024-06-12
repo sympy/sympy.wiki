@@ -27,6 +27,9 @@ There are many changes in 1.13 (see below).
 * core
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
+* functions
+  * removed instance of nsimplify from log _eval_nseries ([#26693](https://github.com/sympy/sympy/pull/26693) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
 * matrices
   * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26058](https://github.com/sympy/sympy/pull/26058) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
