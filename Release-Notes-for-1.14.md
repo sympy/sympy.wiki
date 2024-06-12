@@ -45,6 +45,9 @@ There are many changes in 1.13 (see below).
 * series
   * removal of unnecesary conditional in mrv term calculation in gruntz. ([#26694](https://github.com/sympy/sympy/pull/26694) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
+* tensor
+  * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
+
 * vector
   * Added VectorKind ([#26623](https://github.com/sympy/sympy/pull/26623) by [@Henrique-S123](https://github.com/Henrique-S123) and [@JotacBravo](https://github.com/JotacBravo))
 
