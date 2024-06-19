@@ -37,6 +37,8 @@ There are many changes in 1.13 (see below).
   * Speed up `_primepi` ([#26710](https://github.com/sympy/sympy/pull/26710) by [@haru-44](https://github.com/haru-44))
 
 * physics.continuum_mechanics
+  * Implemented ILD calculations for beams with hinges. ([#26683](https://github.com/sympy/sympy/pull/26683) by [@moorepants](https://github.com/moorepants) and [@mvg2002](https://github.com/mvg2002))
+
   * Implemented hinges in a new way which makes it possible to calculate beams with multiple hinges. ([#26594](https://github.com/sympy/sympy/pull/26594) by [@mvg2002](https://github.com/mvg2002))
 
 * physics.control
