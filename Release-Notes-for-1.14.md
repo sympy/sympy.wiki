@@ -62,6 +62,8 @@ There are many changes in 1.13 (see below).
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
 * tensor
+  * Matching now works for TensAdd ([#26721](https://github.com/sympy/sympy/pull/26721) by [@Kishore96in](https://github.com/Kishore96in))
+
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
 
 * vector
