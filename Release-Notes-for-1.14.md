@@ -48,6 +48,8 @@ There are many changes in 1.13 (see below).
   * Implemented hinges in a new way which makes it possible to calculate beams with multiple hinges. ([#26594](https://github.com/sympy/sympy/pull/26594) by [@mvg2002](https://github.com/mvg2002))
 
 * physics.control
+  * Added method to solve `StateSpace` equations using `dsolve()`. ([#26736](https://github.com/sympy/sympy/pull/26736) by [@abhiphile](https://github.com/abhiphile))
+
   * `pole_zero_numerical_data()` function no longer depends on numpy or any other external dependency for polynomial root calculations. ([#26738](https://github.com/sympy/sympy/pull/26738) by [@akshanshbhatt](https://github.com/akshanshbhatt))
 
   * Added methods to find state and output vectors for StateSpace. ([#26685](https://github.com/sympy/sympy/pull/26685) by [@abhiphile](https://github.com/abhiphile))
