@@ -31,6 +31,8 @@ There are many changes in 1.13 (see below).
   * removed instance of nsimplify from log _eval_nseries ([#26693](https://github.com/sympy/sympy/pull/26693) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
 * matrices
+  * A bug (gh-24947) in matrix multiplcation with Order expressions was fixed. Previously `RuntimeError` was raised when multiplying matrices with certain expressions that do not behave as expected under multiplication by zero. ([#26746](https://github.com/sympy/sympy/pull/26746) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26058](https://github.com/sympy/sympy/pull/26058) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * ntheory
