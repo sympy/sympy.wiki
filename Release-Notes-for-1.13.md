@@ -556,6 +556,8 @@ There are many changes in 1.13 (see below).
   * Replacing `nb_of_points_*` keyword arguments of plotting module ([#25120](https://github.com/sympy/sympy/pull/25120) by [@Davide-sd](https://github.com/Davide-sd))
 
 * polys
+  * python-flint versions 0.6.0-0.9.0 will be used automatically for the ground types. It is still possible to force the use of other versions of python-flint by setting `SYMPY_GROUND_TYPES=flint`. ([#26759](https://github.com/sympy/sympy/pull/26759) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The galois_resolvents.py file is now only imported when needed which prevents hitting the RecursionLimit during `import sympy` under debug builds of CPython. Fixes gh-26692. ([#26755](https://github.com/sympy/sympy/pull/26755) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26669](https://github.com/sympy/sympy/pull/26669) by [@oscarbenjamin](https://github.com/oscarbenjamin))
