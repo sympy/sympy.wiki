@@ -38,6 +38,9 @@ There are many changes in 1.13 (see below).
 * ntheory
   * Speed up `_primepi` ([#26710](https://github.com/sympy/sympy/pull/26710) by [@haru-44](https://github.com/haru-44))
 
+* parsing
+  * Introduced matrix and literal complex number parsing. ([#26098](https://github.com/sympy/sympy/pull/26098) by [@8vasu](https://github.com/8vasu))
+
 * physics.continuum_mechanics
   * A draw method to plot the Cable diagram as specified by the user ([#26640](https://github.com/sympy/sympy/pull/26640) by [@shishir-11](https://github.com/shishir-11))
 
