@@ -41,6 +41,9 @@ There are many changes in 1.13 (see below).
 * parsing
   * Introduced matrix and literal complex number parsing. ([#26098](https://github.com/sympy/sympy/pull/26098) by [@8vasu](https://github.com/8vasu))
 
+* physics.biomechanics
+  * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
+
 * physics.continuum_mechanics
   * A draw method to plot the Cable diagram as specified by the user ([#26640](https://github.com/sympy/sympy/pull/26640) by [@shishir-11](https://github.com/shishir-11))
 
@@ -62,6 +65,12 @@ There are many changes in 1.13 (see below).
   * Added methods to find state and output vectors for StateSpace. ([#26685](https://github.com/sympy/sympy/pull/26685) by [@abhiphile](https://github.com/abhiphile))
 
   * Added support to use `StateSpace` with `Series` and `MIMOSeries`. ([#26647](https://github.com/sympy/sympy/pull/26647) by [@abhiphile](https://github.com/abhiphile))
+
+* physics.mechanics
+  * Moved files in the API Reference to Explanation and Tutorials ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
+
+* physics.vector
+  * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
