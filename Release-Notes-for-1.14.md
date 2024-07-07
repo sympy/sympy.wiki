@@ -30,6 +30,9 @@ There are many changes in 1.13 (see below).
 * functions
   * removed instance of nsimplify from log _eval_nseries ([#26693](https://github.com/sympy/sympy/pull/26693) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
+* integrals
+  * Fixed incorrect inverse laplace transforms of polynomials in s. ([#26779](https://github.com/sympy/sympy/pull/26779) by [@hanspi42](https://github.com/hanspi42))
+
 * matrices
   * A bug (gh-24947) in matrix multiplcation with Order expressions was fixed. Previously `RuntimeError` was raised when multiplying matrices with certain expressions that do not behave as expected under multiplication by zero. ([#26746](https://github.com/sympy/sympy/pull/26746) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
