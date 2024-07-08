@@ -84,6 +84,9 @@ There are many changes in 1.13 (see below).
 * simplify
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
+* solvers
+  * Fix a bug with cornacchia(). Formerly diophantine() and diop_quadratic() may miss some solutions for quadratic equations. ([#26780](https://github.com/sympy/sympy/pull/26780) by [@zylipku](https://github.com/zylipku))
+
 * tensor
   * Matching now works for TensAdd ([#26721](https://github.com/sympy/sympy/pull/26721) by [@Kishore96in](https://github.com/Kishore96in))
 
