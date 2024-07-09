@@ -1,0 +1,1 @@
+They are here: https://github.com/sympy/sympy/wiki/Release-Notes-for-1.13
