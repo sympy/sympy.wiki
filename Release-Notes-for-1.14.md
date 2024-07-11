@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fixed incorrect inverse laplace transforms of polynomials in s. ([#26779](https://github.com/sympy/sympy/pull/26779) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
+  * Flint's matrix types nmod_mat or fmpz_mod_mat are used by DomainMatrix for dense matrices over GF(p) when the ground types are set to `"flint"`. This makes many operations with matrices over GF(p) much faster. ([#25940](https://github.com/sympy/sympy/pull/25940) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug (gh-24947) in matrix multiplcation with Order expressions was fixed. Previously `RuntimeError` was raised when multiplying matrices with certain expressions that do not behave as expected under multiplication by zero. ([#26746](https://github.com/sympy/sympy/pull/26746) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26058](https://github.com/sympy/sympy/pull/26058) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -76,6 +78,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * Flint's univariate nmod_poly or fmpz_mod_poly types are used by Poly/DMP for polynomials over GF(p) when the ground types are set to `"flint"`. This makes many operations with univariate polynomials over GF(p) much faster. ([#25940](https://github.com/sympy/sympy/pull/25940) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * series
