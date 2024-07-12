@@ -50,6 +50,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.continuum_mechanics
+  * a parabolic arches structure is added ([#26735](https://github.com/sympy/sympy/pull/26735) by [@shishir-11](https://github.com/shishir-11))
+
   * A draw method to plot the Cable diagram as specified by the user ([#26640](https://github.com/sympy/sympy/pull/26640) by [@shishir-11](https://github.com/shishir-11))
 
   * Changes to solver for consistency with lowest point ([#26640](https://github.com/sympy/sympy/pull/26640) by [@shishir-11](https://github.com/shishir-11))
