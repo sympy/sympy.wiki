@@ -26,4 +26,4 @@ There are not many changes in 1.13.1 (see below).
   * A bug in pretty printing of vectors was fixed. A regression in 1.13.0 means that an exception would be raised when printing the zero vector. ([#26805](https://github.com/sympy/sympy/pull/26805) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
-  * Fix GF with Integer argument. A regression in 1.13.0 meant that when the ground types are flint GF(3)(Integer(2)) would raise an exception.
+  * Fix GF with Integer argument. A regression in 1.13.0 meant that when the ground types are flint GF(3)(Integer(2)) would raise an exception. ([#26802](https://github.com/sympy/sympy/pull/26802) by [@J08nY](https://github.com/J08nY) and [@oscarbenjamin](https://github.com/oscarbenjamin))
