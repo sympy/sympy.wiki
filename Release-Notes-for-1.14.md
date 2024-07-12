@@ -75,6 +75,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation and Tutorials ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.vector
+  * A bug in pretty printing of vectors was fixed. Previously an exception would be raised when printing the zero vector. ([#26801](https://github.com/sympy/sympy/pull/26801) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
