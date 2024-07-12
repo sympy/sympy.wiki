@@ -766,3 +766,167 @@ There are many changes in 1.13 (see below).
   - Move the development workflow page from the wiki to the contributing section of the documentation. ([#23879](https://github.com/sympy/sympy/pull/23879) by [@asmeurer](https://github.com/asmeurer) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
+
+## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 147 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 101 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+- Daan Koning (he/him)*
+- Anton Akhmerov
+- Han Wei Ang*
+- anutosh491
+- Isidora Araya*
+- atharvParlikar*
+- Oscar Benjamin
+- Evandro Bernardes
+- Anurag Bhat
+- Francesco Bonazzi
+- Augusto Borges*
+- João Bravo*
+- Sam Brockie
+- Pontus von Brömssen
+- Steven Burns*
+- Liwei Cai*
+- Corey Cerovsek*
+- HeeJae Chang*
+- Abhishek Chaudhary*
+- Abhinav Cillanki*
+- codecruisader*
+- Costor
+- Björn Dahlgren
+- Saikat Das*
+- Ethan DeGuire*
+- Theodore Dias*
+- dodo*
+- fazledyn-or*
+- Emile Fourcini*
+- Mark van Gelder*
+- Riccardo Di Girolamo*
+- Pascal Gitz*
+- Aaron Gokaslan
+- Kishore Gopalakrishnan
+- Michael Greminger
+- Oscar Gustafsson
+- Nick Harder*
+- Zac Hatfield-Dodds*
+- Le Cong Minh Hieu*
+- Warren Jacinto*
+- Jerry James
+- Hwayeon Kang*
+- Samith Karunathilake*
+- Harsh Kasat*
+- Johannes Kasimir*
+- Kaustubh*
+- Hugo Kerstens*
+- Steve Kieffer
+- Evelyn King
+- Matthias Köppe
+- K. Kraus*
+- Abhishek Kumar*
+- Abhishek kumar*
+- Shishir Kushwaha*
+- S.Y. Lee
+- Raphael Lehner*
+- Matthias Liesenfeld*
+- Qijia Liu
+- Sam Lubelsky
+- Fabio Luporini*
+- Megan Ly
+- Nikhil Maan
+- Colin B. Macdonald
+- Oriel Malihi*
+- Mohak Malviya*
+- Martin Manns*
+- Tirthankar Mazumder
+- Ehren Metcalfe
+- Aaron Meurer
+- mohammedouahman*
+- Lukas Molleman*
+- John Möller*
+- Suman mondal*
+- Jason Moore
+- Harry Mountain*
+- Arnab Nandi*
+- Harrison Oates*
+- omahs*
+- Victory Omole*
+- Julien Palard
+- Bobby Palmer*
+- Ishan Pandhare
+- Jay Patankar*
+- Prey Patel*
+- Abhishek Patidar
+- Idan Pazi*
+- Ivan Petukhov*
+- philwillnyc*
+- George Pittock*
+- platypus*
+- Advait Pote
+- James A. Preiss*
+- Dean Price*
+- Psycho-Pirate
+- Sophia Pustova*
+- Baiyuan Qiu*
+- Ravindu-Hirimuthugoda*
+- Juha Remes
+- Mikhail Remnev*
+- Tilo Reneau-Cardoso*
+- Matthias Rettl*
+- Mohamed Rezk*
+- Konstantinos Riganas*
+- Sam Ritchie*
+- Richard Rodenbusch*
+- Pedro Rosa*
+- Alberto Jiménez Ruiz*
+- Bhavik Sachdev*
+- Taylan Sahin*
+- Saicharan
+- Pablo Galindo Salgado
+- Richard Samuel*
+- Davide Sandonà
+- Raj Sapale
+- Gilles Schintgen
+- Nico Schlömer
+- Hanspeter Schmid
+- Alexis Schotte*
+- Vladimir Sereda*
+- Ankit Kumar Singh*
+- Sachin Singh*
+- Maciej Skórski*
+- Chris Smith
+- Henrique Soares*
+- Vivek Soni*
+- Timo Stienstra
+- Grace Su*
+- Kalevi Suominen
+- Daiki Takahashi
+- Diane Tchuindjo
+- Gerald Teschl*
+- Seb Tiburzio*
+- Tommaso Vaccari*
+- Geetika Vadali*
+- Viraj Vekaria*
+- Laurence Warne*
+- Daniel Weindl*
+- James Whitehead*
+- Lorenz Winkler*
+- Congxu Yang*
+- 袁野 (Yuan Ye)*
+- Lauren Yim*
+- Zedmat*
+- Shuai Zhou*
+- Zhenxu Zhu*
+- Alexander Zhura*
+- zzc*
+
+## SHA256 hashes
+
+3b6af8f4d008b9a1a6a4268b335b984b23835f26d1d60b0526ebc71d48a25f57	sympy-1.13.0.tar.gz
+6b0b32a4673fb91bd3cac3b55406c8e01d53ae22780be467301cc452f6680c92	sympy-1.13.0-py3-none-any.whl
+3addadf7b806e94477f0371c5781a5f2cd300b7768cae022a327e72994d6ab53	sympy-docs-html-1.13.0.zip
+58c1025c8bf3cf2ee9eaa731764a80f96fe296c171fb69ccc6842fdf404f1051	sympy-docs-pdf-1.13.0.pdf
