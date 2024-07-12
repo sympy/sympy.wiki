@@ -22,5 +22,8 @@ There are not many changes in 1.13.1 (see below).
 
 ## Changes
 
+* physics.vector
+  * A bug in pretty printing of vectors was fixed. Previously an exception would be raised when printing the zero vector.
+
 * polys
   * Fix GF with Integer argument. A regression in 1.13.0 meant that when the ground types are flint GF(3)(Integer(2)) would raise an exception.
