@@ -21,3 +21,6 @@ or if you use Anaconda
 There are not many changes in 1.13.1 (see below).
 
 ## Changes
+
+* polys
+  * Fix GF with Integer argument. A regression in 1.13.0 meant that when the ground types are flint GF(3)(Integer(2)) would raise an exception.
