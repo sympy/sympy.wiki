@@ -82,6 +82,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * The `Poly.lift()` method has been improved to use resultants. Previously it would fail with an exception in some cases. It now can return lower degree polynomials in many cases as well. ([#26812](https://github.com/sympy/sympy/pull/26812) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `RootOf.is_algebraic` now returns True. This means that `Poly(..., extension=True)` can correctly construct extension fields when `RootOf` are in the coefficients. ([#26806](https://github.com/sympy/sympy/pull/26806) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
 
   * Flint's univariate nmod_poly or fmpz_mod_poly types are used by Poly/DMP for polynomials over GF(p) when the ground types are set to `"flint"`. This makes many operations with univariate polynomials over GF(p) much faster. ([#25940](https://github.com/sympy/sympy/pull/25940) by [@oscarbenjamin](https://github.com/oscarbenjamin))
