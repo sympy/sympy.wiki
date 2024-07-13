@@ -100,6 +100,8 @@ There are many changes in 1.13 (see below).
   * Fix a bug with cornacchia(). Formerly diophantine() and diop_quadratic() may miss some solutions for quadratic equations. ([#26780](https://github.com/sympy/sympy/pull/26780) by [@zylipku](https://github.com/zylipku))
 
 * tensor
+  * Marks ArraySymbol as not iterable to allow lambdify to work with ArraySymbols ([#26809](https://github.com/sympy/sympy/pull/26809) by [@amosson](https://github.com/amosson))
+
   * Matching now works for TensAdd ([#26721](https://github.com/sympy/sympy/pull/26721) by [@Kishore96in](https://github.com/Kishore96in))
 
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
