@@ -99,6 +99,8 @@ There are many changes in 1.13 (see below).
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
 * solvers
+  * Now `diophantine()` only returns a trivial solution under assumptions. ([#26796](https://github.com/sympy/sympy/pull/26796) by [@zylipku](https://github.com/zylipku))
+
   * Fix a bug with cornacchia(). Formerly diophantine() and diop_quadratic() may miss some solutions for quadratic equations. ([#26780](https://github.com/sympy/sympy/pull/26780) by [@zylipku](https://github.com/zylipku))
 
 * tensor
