@@ -82,6 +82,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * A bug in `count_roots` for polynomials over real algebraic extension fields was fixed. Previously incorrect results were returned when counting roots over a domain like `QQ.algebraic_field(sqrt(2))`. ([#26813](https://github.com/sympy/sympy/pull/26813) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Elements of algebraic numberfields are converted to simpler expressions in many cases when converted back to ordinary expressions. This can lead to big simplifications of expressions generated when using algebraic fields with multiple generators of types like RootOf that do not simplify automatically in the Expr representation. ([#26816](https://github.com/sympy/sympy/pull/26816) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * The `Poly.lift()` method has been improved to use resultants. Previously it would fail with an exception in some cases. It now can return lower degree polynomials in many cases as well. ([#26812](https://github.com/sympy/sympy/pull/26812) by [@oscarbenjamin](https://github.com/oscarbenjamin))
