@@ -24,6 +24,9 @@ There are many changes in 1.13 (see below).
 
 ## Changes
 
+* codegen
+  * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
+
 * core
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
