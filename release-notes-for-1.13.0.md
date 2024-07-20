@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.13. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.13 has not been released yet.
+SymPy 1.13.0 was released on the 8th July 2024.
 
 This version of SymPy has been tested on Python 3.8, 3.9, 3.10, 3.11, and
 PyPy. See our [Python version support
@@ -82,7 +82,7 @@ There are many changes in 1.13 (see below).
 
   * BREAKING CHANGE: Float and Integer/Rational no longer compare equal with `a == b`. From now on `Float(2.0) != Integer(2)`. Previously expressions involving `Float` would compare unequal e.g. `x*2.0 != x*2` but an individual `Float` would compare equal to an `Integer`. In SymPy 1.7 a `Float` will always compare unequal to an `Integer` even if they have the same "value". Use `sympy.numbers.int_valued(number)` to test if a number is a concrete number with no decimal part. ([#25614](https://github.com/sympy/sympy/pull/25614) by [@smichr](https://github.com/smichr))
 
-  * BREAKING CHANGE: Floats with different prevision no longer compare equal with `a == b`. From now on `Float(2.0, 10) != Float(2.0, 5)`. Previously expressions involving `Float` with different precision would compare equal although they would have different hashes. Now expressions compared with `a == b` involving Floats respect structural equality since Floats of differing precision are not interchangeable. ([#25614](https://github.com/sympy/sympy/pull/25614) by [@smichr](https://github.com/smichr))
+  * BREAKING CHANGE: Floats with different precision no longer compare equal with `a == b`. From now on `Float(2.0, 10) != Float(2.0, 5)`. Previously expressions involving `Float` with different precision would compare equal although they would have different hashes. Now expressions compared with `a == b` involving Floats respect structural equality since Floats of differing precision are not interchangeable. ([#25614](https://github.com/sympy/sympy/pull/25614) by [@smichr](https://github.com/smichr))
 
   * The hash function for Floats and expressions involving Float now respects the hash invariant that if `a == b` then `hash(a) == hash(b)`. This ensures that it is possible to use such expressions in a guaranteed deterministic way in Python's core `set` and `dict` data structures. It is however not recommended to mix up sympy `Basic` objects with non-sympy number types such as core Python's `float` or `int` in the same `set/dict`. ([#25614](https://github.com/sympy/sympy/pull/25614) by [@smichr](https://github.com/smichr))
 
