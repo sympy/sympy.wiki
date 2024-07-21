@@ -21,3 +21,5 @@ or if you use Anaconda
 There are not many changes in 1.13.1 (see below).
 
 ## Changes
+
+## Authors
