@@ -22,4 +22,7 @@ There are not many changes in 1.13.1 (see below).
 
 ## Changes
 
+* functions
+  * Fixed a bug that caused `LambertW` to hang on specific inputs. ([#26841](https://github.com/sympy/sympy/pull/26841) by [@haru-44](https://github.com/haru-44))
+
 ## Authors
