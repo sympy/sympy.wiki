@@ -89,6 +89,10 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * The RR and CC domains now use mpmath's mpf and mpc types directly rather than making custom subclasses of mpf, mpc and PythonMPContext. This ensures that only mpmath's public interface is used. This also means that elements of RR and CC no longer have a `.parent` attribute (as is also the case for ZZ , QQ and GF(p)). A bug causing all RealField domains to share a global precision setting was also fixed. The tolerance parameter of RealField and ComplexField is also removed. ([#26861](https://github.com/sympy/sympy/pull/26861) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * BREAKING CHANGE: The elements of RR and CC no longer have a `.parent()` method. This is because they are no plain mpmath `mpf` and `mpc` instances rather than subclasses. ([#26861](https://github.com/sympy/sympy/pull/26861) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A bug in `count_roots` for polynomials over real algebraic extension fields was fixed. Previously incorrect results were returned when counting roots over a domain like `QQ.algebraic_field(sqrt(2))`. ([#26813](https://github.com/sympy/sympy/pull/26813) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Elements of algebraic numberfields are converted to simpler expressions in many cases when converted back to ordinary expressions. This can lead to big simplifications of expressions generated when using algebraic fields with multiple generators of types like RootOf that do not simplify automatically in the Expr representation. ([#26816](https://github.com/sympy/sympy/pull/26816) by [@oscarbenjamin](https://github.com/oscarbenjamin))
