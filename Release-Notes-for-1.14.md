@@ -28,6 +28,8 @@ There are many changes in 1.13 (see below).
   * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
 
 * core
+  * Pow.as_base_exp for positive Rationals: (2/3)**x->(3/2,-x) is not done ant more. This reverts a change in SymPy 1.12 to restore SymPy 1.11 behaviour. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
 * functions
@@ -104,6 +106,9 @@ There are many changes in 1.13 (see below).
   * Flint's univariate nmod_poly or fmpz_mod_poly types are used by Poly/DMP for polynomials over GF(p) when the ground types are set to `"flint"`. This makes many operations with univariate polynomials over GF(p) much faster. ([#25940](https://github.com/sympy/sympy/pull/25940) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* printing
+  *  A bug in the LaTeX printer causing an infinite recursion for some inputs was fixed. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * series
   * removal of unnecesary conditional in mrv term calculation in gruntz. ([#26694](https://github.com/sympy/sympy/pull/26694) by [@arnabnandikgp](https://github.com/arnabnandikgp))
