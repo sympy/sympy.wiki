@@ -108,6 +108,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  - Add `_print_isnan` and `_print_isinf` in TensorflowPrinter. ([#26876](https://github.com/sympy/sympy/pull/26876) by [@zexuan-zhou](https://github.com/zexuan-zhou))
+
   *  A bug in the LaTeX printer causing an infinite recursion for some inputs was fixed. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * series
