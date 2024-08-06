@@ -83,6 +83,8 @@ There are many changes in 1.13 (see below).
   * Added support to use `StateSpace` with `Series` and `MIMOSeries`. ([#26647](https://github.com/sympy/sympy/pull/26647) by [@abhiphile](https://github.com/abhiphile))
 
 * physics.mechanics
+  * Updated the bicycle model example in the documentation to produce correct results and improve the explanation and formatting. ([#26921](https://github.com/sympy/sympy/pull/26921) by [@moorepants](https://github.com/moorepants))
+
   * Introduced `CoulombKineticFriction` to include Coulomb kinetic friction with Stribeck and viscous effect. ([#26412](https://github.com/sympy/sympy/pull/26412) by [@eh111eh](https://github.com/eh111eh))
 
   * Moved files in the API Reference to Explanation and Tutorials ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
