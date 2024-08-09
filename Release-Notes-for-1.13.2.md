@@ -25,4 +25,7 @@ There are not many changes in 1.13.1 (see below).
 * functions
   * Fixed a bug that caused `LambertW` to hang on specific inputs. ([#26841](https://github.com/sympy/sympy/pull/26841) by [@haru-44](https://github.com/haru-44))
 
+* integrals
+  * A regression introduced in SymPy 1.13 in the heurisch integration routine was fixed. The regression prevented some integrals from being evaluated. ([#26940](https://github.com/sympy/sympy/pull/26940) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@sylee957](https://github.com/sylee957))
+
 ## Authors
