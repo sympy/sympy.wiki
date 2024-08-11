@@ -22,6 +22,9 @@ There are not many changes in 1.13.1 (see below).
 
 ## Changes
 
+* core
+  * An inconsistency in Float/Rational comparisons was fixed. SymPy 1.13 made it so that `Rational(n) != Float(n)` but this was inconsistent in the case of `Rational(0) == Float(0)` and `Float(0) == Rational(0)` which gave different results. Now both give `False`. ([#26948](https://github.com/sympy/sympy/pull/26948) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * functions
   * Fixed a bug that caused `LambertW` to hang on specific inputs. ([#26841](https://github.com/sympy/sympy/pull/26841) by [@haru-44](https://github.com/haru-44))
 
