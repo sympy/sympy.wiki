@@ -28,6 +28,8 @@ There are many changes in 1.13 (see below).
   * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
 
 * core
+  * Comparisons like `Integer(0) == Float(0)` now always return False. Previously this behaviour was inconsistent depending on the order of the operands e.g. `Float(0)==Integer(0)` gave False but `Integer(0)==Float(0)` gave True. ([#26910](https://github.com/sympy/sympy/pull/26910) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Pow.as_base_exp for positive Rationals: (2/3)**x->(3/2,-x) is not done ant more. This reverts a change in SymPy 1.12 to restore SymPy 1.11 behaviour. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
