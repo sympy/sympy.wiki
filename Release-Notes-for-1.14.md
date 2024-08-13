@@ -74,6 +74,8 @@ There are many changes in 1.13 (see below).
   * Implemented hinges in a new way which makes it possible to calculate beams with multiple hinges. ([#26594](https://github.com/sympy/sympy/pull/26594) by [@mvg2002](https://github.com/mvg2002))
 
 * physics.control
+  * Added support of Feedback to work with StateSpace. ([#26863](https://github.com/sympy/sympy/pull/26863) by [@abhiphile](https://github.com/abhiphile))
+
   * Introduced a `PIDController` class in the control module. ([#26781](https://github.com/sympy/sympy/pull/26781) by [@abhiphile](https://github.com/abhiphile))
 
   * Added support to use `StateSpace` with `Parallel` and `MIMOParallel`. ([#26718](https://github.com/sympy/sympy/pull/26718) by [@abhiphile](https://github.com/abhiphile) and [@faze-geek](https://github.com/faze-geek))
