@@ -131,6 +131,8 @@ There are many changes in 1.13 (see below).
   *  A bug in the LaTeX printer causing an infinite recursion for some inputs was fixed. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * series
+  * Support Ei(z) expansion at -oo ([#26954](https://github.com/sympy/sympy/pull/26954) by [@anutosh491](https://github.com/anutosh491))
+
   * Validate number of terms for the series function ([#26955](https://github.com/sympy/sympy/pull/26955) by [@anutosh491](https://github.com/anutosh491))
 
   * removal of unnecesary conditional in mrv term calculation in gruntz. ([#26694](https://github.com/sympy/sympy/pull/26694) by [@arnabnandikgp](https://github.com/arnabnandikgp))
