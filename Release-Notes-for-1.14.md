@@ -35,6 +35,8 @@ There are many changes in 1.13 (see below).
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
 * functions
+  * `_eval_aseries` method  was added for modified bessel functions. ([#26298](https://github.com/sympy/sympy/pull/26298) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
   * Fixed a bug that caused `LambertW` to hang on specific inputs. ([#26840](https://github.com/sympy/sympy/pull/26840) by [@haru-44](https://github.com/haru-44))
 
   * removed instance of nsimplify from log _eval_nseries ([#26693](https://github.com/sympy/sympy/pull/26693) by [@arnabnandikgp](https://github.com/arnabnandikgp))
