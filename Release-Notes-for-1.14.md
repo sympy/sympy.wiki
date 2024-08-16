@@ -28,6 +28,8 @@ There are many changes in 1.13 (see below).
   * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
 
 * core
+  * `Mul.as_base_exp` no longer allows `(x**z*y**z) -> (x*y)**z` unless `z` is an integer. Previously this could lead to incorrect results if the bases are not positive and the exponent is not an integer. ([#26965](https://github.com/sympy/sympy/pull/26965) by [@hanspi42](https://github.com/hanspi42), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@sympy](https://github.com/sympy))
+
   * Comparisons like `Integer(0) == Float(0)` now always return False. Previously this behaviour was inconsistent depending on the order of the operands e.g. `Float(0)==Integer(0)` gave False but `Integer(0)==Float(0)` gave True. ([#26910](https://github.com/sympy/sympy/pull/26910) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Pow.as_base_exp for positive Rationals: (2/3)**x->(3/2,-x) is not done ant more. This reverts a change in SymPy 1.12 to restore SymPy 1.11 behaviour. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -42,6 +44,8 @@ There are many changes in 1.13 (see below).
   * removed instance of nsimplify from log _eval_nseries ([#26693](https://github.com/sympy/sympy/pull/26693) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
 * integrals
+  * rules containing `sqrt(a*t)` and `sqrt(a/t)` and their test cases have been removed from the rule-based `laplace_transform` method, they will be re-instated after a mathematical investigation into the validity of the respective table entries in Bateman54 ([#26965](https://github.com/sympy/sympy/pull/26965) by [@hanspi42](https://github.com/hanspi42), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@sympy](https://github.com/sympy))
+
   * Fixed incorrect inverse laplace transforms of polynomials in s. ([#26779](https://github.com/sympy/sympy/pull/26779) by [@hanspi42](https://github.com/hanspi42))
 
 * matrices
