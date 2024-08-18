@@ -107,6 +107,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * duplicate factors are now collected by factor_list ([#24665](https://github.com/sympy/sympy/pull/24665) by [@Ishanned](https://github.com/Ishanned) and [@smichr](https://github.com/smichr))
+
   * It is now possible to compute the roots of polynomials with algebraic coefficients as RootOf using `real_roots(p, extension=True)` or `all_roots(p, extension=True)`. ([#26945](https://github.com/sympy/sympy/pull/26945) by [@mmaaz-git](https://github.com/mmaaz-git))
 
   * fixed minpoly to not return `-x**2` instead of `x` for an unsimplified value of 0 comprised of a difference of square roots ([#26919](https://github.com/sympy/sympy/pull/26919) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
