@@ -107,6 +107,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * It is now possible to compute the roots of polynomials with algebraic coefficients as RootOf using `real_roots(p, extension=True)` or `all_roots(p, extension=True)`. ([#26945](https://github.com/sympy/sympy/pull/26945) by [@mmaaz-git](https://github.com/mmaaz-git))
+
   * fixed minpoly to not return `-x**2` instead of `x` for an unsimplified value of 0 comprised of a difference of square roots ([#26919](https://github.com/sympy/sympy/pull/26919) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@smichr](https://github.com/smichr))
 
   * The RR and CC domains now use mpmath's mpf and mpc types directly rather than making custom subclasses of mpf, mpc and PythonMPContext. This ensures that only mpmath's public interface is used. This also means that elements of RR and CC no longer have a `.parent` attribute (as is also the case for ZZ , QQ and GF(p)). A bug causing all RealField domains to share a global precision setting was also fixed. The tolerance parameter of RealField and ComplexField is also removed. ([#26861](https://github.com/sympy/sympy/pull/26861) by [@oscarbenjamin](https://github.com/oscarbenjamin))
