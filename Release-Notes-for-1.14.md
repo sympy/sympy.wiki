@@ -27,6 +27,9 @@ There are many changes in 1.13 (see below).
 * codegen
   * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
 
+* concrete
+  * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
+
 * core
   * `Mul.as_base_exp` no longer allows `(x**z*y**z) -> (x*y)**z` unless `z` is an integer. Previously this could lead to incorrect results if the bases are not positive and the exponent is not an integer. ([#26965](https://github.com/sympy/sympy/pull/26965) by [@hanspi42](https://github.com/hanspi42), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@sympy](https://github.com/sympy))
 
