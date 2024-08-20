@@ -115,6 +115,10 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * polys
+  * Implement gcdex for Field and GaussianIntegerRing ([#26983](https://github.com/sympy/sympy/pull/26983) by [@isuruf](https://github.com/isuruf))
+
+  * Set ZZ_I.is_PID to be true ([#26983](https://github.com/sympy/sympy/pull/26983) by [@isuruf](https://github.com/isuruf))
+
   * duplicate factors are now collected by factor_list ([#24665](https://github.com/sympy/sympy/pull/24665) by [@Ishanned](https://github.com/Ishanned) and [@smichr](https://github.com/smichr))
 
   * It is now possible to compute the roots of polynomials with algebraic coefficients as RootOf using `real_roots(p, extension=True)` or `all_roots(p, extension=True)`. ([#26945](https://github.com/sympy/sympy/pull/26945) by [@mmaaz-git](https://github.com/mmaaz-git))
