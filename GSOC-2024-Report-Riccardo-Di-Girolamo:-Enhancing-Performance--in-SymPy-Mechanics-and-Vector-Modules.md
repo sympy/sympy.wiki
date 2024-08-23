@@ -158,6 +158,12 @@ These two PRs have been successfully merged; however, there are several other ar
 
 # Thoughts on GSoC experience
 
+This project has been an incredible introduction to the world of open-source. I've always felt indebted to the open-source community, and now I've finally had the opportunity to contribute. As a mechanical engineer, I particularly enjoyed working on SymPy, tackling topics closely related to my field of study while also gaining valuable experience in software engineering through an in-depth exploration of SymPy’s codebase.
+
+Although the project's goals were adjusted during the GSoC period and some work still needs to be completed, I thoroughly enjoyed the journey. I encountered challenging problems and collaborated with the community to find solutions. Learning how to work on a large-scale project like SymPy, with contributors from all around the world, was my primary goal, and I’m very pleased with how it turned out.
+
+I would like to extend my sincere thanks to my mentors [@moorepants](https://github.com/moorepants) and [@tjstienstra](https://github.com/tjstienstra) for this opportunity and for their invaluable guidance throughout the process. Beyond the technical support, I’m grateful for their reminders to stay focused and sometimes accept compromises to achieve the overall objectives.
+
 # Appendix
 
 ## Forward Jacobian function - Algorithm
