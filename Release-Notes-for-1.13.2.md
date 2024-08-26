@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.13.2. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.13.2 has not been released yet.
+SymPy 1.13.2 was released on the 11th August 2024.
 
 This version of SymPy has been tested on Python 3.8, 3.9, 3.10, 3.11, 3.12 and
 PyPy. See our [Python version support
@@ -18,7 +18,7 @@ or if you use Anaconda
 
 ## Highlights
 
-There are not many changes in 1.13.1 (see below).
+There are not many changes in 1.13.2 (see below).
 
 ## Changes
 
