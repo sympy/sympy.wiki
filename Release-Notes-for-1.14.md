@@ -155,6 +155,8 @@ There are many changes in 1.13 (see below).
   *  A bug in the LaTeX printer causing an infinite recursion for some inputs was fixed. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * series
+  * Better handling of Substitution of expression containing order terms in order terms. ([#26941](https://github.com/sympy/sympy/pull/26941) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
   * Fixed issues regarding auto-simplification of expressions of the form `exp(log(...))` in gruntz. ([#26848](https://github.com/sympy/sympy/pull/26848) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
   * Added leading term and nseries Methods for Arg Function. ([#23595](https://github.com/sympy/sympy/pull/23595) by [@anutosh491](https://github.com/anutosh491))
