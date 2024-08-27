@@ -170,6 +170,10 @@ There are many changes in 1.13 (see below).
   * removal of unnecesary conditional in mrv term calculation in gruntz. ([#26694](https://github.com/sympy/sympy/pull/26694) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
 * simplify
+  * Added a new class, `CseExpr` for expressions that have undergone common subexpression elimination. ([#24649](https://github.com/sympy/sympy/pull/24649) by [@brocksam](https://github.com/brocksam))
+
+  * Updated the `cse` function to return a (backwards compatible) instance of `CseExpr`. ([#24649](https://github.com/sympy/sympy/pull/24649) by [@brocksam](https://github.com/brocksam))
+
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
 * solvers
