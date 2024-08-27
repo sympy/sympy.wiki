@@ -170,6 +170,10 @@ There are many changes in 1.13 (see below).
   * removal of unnecesary conditional in mrv term calculation in gruntz. ([#26694](https://github.com/sympy/sympy/pull/26694) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
 * simplify
+  * Refactored `forward_jacobian` function to be private and handle `dynamicsymbols`. ([#26773](https://github.com/sympy/sympy/pull/26773) by [@brocksam](https://github.com/brocksam) and [@ricdigi](https://github.com/ricdigi))
+
+  * Optimized DAG to canonical expression tree transformations. ([#26773](https://github.com/sympy/sympy/pull/26773) by [@brocksam](https://github.com/brocksam) and [@ricdigi](https://github.com/ricdigi))
+
   * Added a new class, `CseExpr` for expressions that have undergone common subexpression elimination. ([#24649](https://github.com/sympy/sympy/pull/24649) by [@brocksam](https://github.com/brocksam))
 
   * Updated the `cse` function to return a (backwards compatible) instance of `CseExpr`. ([#24649](https://github.com/sympy/sympy/pull/24649) by [@brocksam](https://github.com/brocksam))
