@@ -53,6 +53,9 @@ There are many changes in 1.13 (see below).
 
   * Fixed incorrect inverse laplace transforms of polynomials in s. ([#26779](https://github.com/sympy/sympy/pull/26779) by [@hanspi42](https://github.com/hanspi42))
 
+* interactive
+  - Fixed an issue where `init_printing` did not pass settings specific to the user-provided pretty printer. For example, when using `init_printing(use_latex=False, pretty_printer=my_pretty_printer, applied_func_with_no_args=False)`, the custom option `applied_func_with_no_args` is now correctly propagated to the custom pretty printer. ([#26997](https://github.com/sympy/sympy/pull/26997) by [@sylee957](https://github.com/sylee957))
+
 * matrices
   * Add `smith_normal_decomp` that returns the smith normal form and the matrices
     that decomposes the matrix into the smith normal form. ([#17451](https://github.com/sympy/sympy/pull/17451) by [@isuruf](https://github.com/isuruf) and [@oscarbenjamin](https://github.com/oscarbenjamin))
