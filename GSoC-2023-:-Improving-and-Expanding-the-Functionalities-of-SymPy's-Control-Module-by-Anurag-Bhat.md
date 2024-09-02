@@ -2,7 +2,7 @@ This report summarizes my work during GSoC 2023, on the project **Improving and 
 
 ## About Me
 
-I am [Anurag Bhat](https://github.com/faze-geek), a fourth-year undergraduate student pursuing a major in Computer Science from the Indian Institute of Technology (IIT) Jodhpur. I'm particularly interested in the fields of mathematics, algorithms and fast computations.
+I am [Anurag Bhat](https://github.com/faze-geek), a third-year undergraduate student pursuing a major in Computer Science from the Indian Institute of Technology (IIT) Jodhpur. I'm particularly interested in the fields of mathematics, algorithms and fast computations.
 I usually work on open source PyData repositories and would love to contribute and collaborate on more interesting projects.
 
 ## Project Outline
