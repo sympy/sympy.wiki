@@ -201,6 +201,8 @@ There are many changes in 1.13 (see below).
   * Fix a bug with cornacchia(). Formerly diophantine() and diop_quadratic() may miss some solutions for quadratic equations. ([#26780](https://github.com/sympy/sympy/pull/26780) by [@zylipku](https://github.com/zylipku))
 
 * tensor
+  * Internal calls to `doit()` are now always shallow. ([#27015](https://github.com/sympy/sympy/pull/27015) by [@Kishore96in](https://github.com/Kishore96in))
+
   * For any TensMul instance `A`, ensure that `A.coeff*A.nocoeff == A` is always true. ([#26476](https://github.com/sympy/sympy/pull/26476) by [@Kishore96in](https://github.com/Kishore96in))
 
   * Calling `subs` on `TensMul` no longer leads to index conflicts in some cases ([#26878](https://github.com/sympy/sympy/pull/26878) by [@Kishore96in](https://github.com/Kishore96in))
