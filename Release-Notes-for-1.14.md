@@ -194,6 +194,10 @@ There are many changes in 1.13 (see below).
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
 * solvers
+  * better removal of redundant solutions from systems of equations ([#27020](https://github.com/sympy/sympy/pull/27020) by [@smichr](https://github.com/smichr))
+
+  * positive-dimensional systems of polynomials which raised an error may now report a solution ([#27020](https://github.com/sympy/sympy/pull/27020) by [@smichr](https://github.com/smichr))
+
   * Added a new test for wrong result integral. ([#27025](https://github.com/sympy/sympy/pull/27025) by [@bharatAmeria](https://github.com/bharatAmeria) and [@smichr](https://github.com/smichr))
 
   * Now `diophantine()` only returns a trivial solution under assumptions. ([#26796](https://github.com/sympy/sympy/pull/26796) by [@zylipku](https://github.com/zylipku))
