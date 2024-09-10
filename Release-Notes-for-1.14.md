@@ -162,6 +162,8 @@ There are many changes in 1.13 (see below).
   *  A bug in the LaTeX printer causing an infinite recursion for some inputs was fixed. ([#26884](https://github.com/sympy/sympy/pull/26884) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * series
+  * Fixed `sign` in gruntz for better handling of terms having negative bases in power expressions with symbolic exponents. ([#27013](https://github.com/sympy/sympy/pull/27013) by [@arnabnandikgp](https://github.com/arnabnandikgp))
+
   * Fixing cdir for limit & leadterm calculation. ([#26992](https://github.com/sympy/sympy/pull/26992) by [@anutosh491](https://github.com/anutosh491))
 
   * Better Order computations to handle simplification of complex expressions containing factorials. ([#27014](https://github.com/sympy/sympy/pull/27014) by [@arnabnandikgp](https://github.com/arnabnandikgp))
