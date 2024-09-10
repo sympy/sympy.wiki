@@ -27,6 +27,9 @@ There are many changes in 1.13 (see below).
 * codegen
   * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
 
+* combinatorics
+  * Add pickle support to FreeGroup. ([#27044](https://github.com/sympy/sympy/pull/27044) by [@amirebrahimi](https://github.com/amirebrahimi))
+
 * concrete
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
