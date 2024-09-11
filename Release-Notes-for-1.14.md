@@ -156,6 +156,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * `dps` can now be passed as a keyword for StrPrinter to control the number of digits shown ([#27043](https://github.com/sympy/sympy/pull/27043) by [@VectorNd](https://github.com/VectorNd))
+
   * Subclasses of CodePrinter can now customize printing of `Derivative` instances
     by implementing e.g. `_print_Derivative_zeta(args, deriv_orders)`. This allows lambdify
     to work with expressions involving unexpanded `Derivative` instances. ([#26678](https://github.com/sympy/sympy/pull/26678) by [@bjodah](https://github.com/bjodah))
