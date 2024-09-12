@@ -45,6 +45,10 @@ There are many changes in 1.13 (see below).
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
 * functions
+  * Implemented besselk series expansion for non-integer order ([#25664](https://github.com/sympy/sympy/pull/25664) by [@Kishore96in](https://github.com/Kishore96in))
+
+  * besselk: fixed calculation of leading term for non-integer negative orders ([#25664](https://github.com/sympy/sympy/pull/25664) by [@Kishore96in](https://github.com/Kishore96in))
+
   * create a function in test_integral file for handling issue ([#27025](https://github.com/sympy/sympy/pull/27025) by [@bharatAmeria](https://github.com/bharatAmeria) and [@smichr](https://github.com/smichr))
 
   * Fixed a bug in _eval_nseries method of Pow class to better handle the operation of negating the constant term from the expression. ([#26036](https://github.com/sympy/sympy/pull/26036) by [@arnabnandikgp](https://github.com/arnabnandikgp) and [@smichr](https://github.com/smichr))
