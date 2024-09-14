@@ -1,4 +1,4 @@
-This report summarizes my work in the Google Summer of Code 2024 under Sympy, titled "Improving Series Expansions and Limit Computations". I was mentored by [Anutosh Bhatt ](https://github.com/anutosh491)and [Oscar Benjamin](https://github.com/oscarbenjamin).
+This report summarizes my work in the Google Summer of Code 2024 under Sympy, titled "Improving Series Expansions and Limit Computations". I was mentored by [Anutosh Bhat ](https://github.com/anutosh491)and [Oscar Benjamin](https://github.com/oscarbenjamin).
 # About me
 I am Arnab Nandi, a fourth-year Undergraduate student at the Indian Institute of Technology Kharagpur pursuing a major in Civil Engineering and minor in Computer Science.
 
