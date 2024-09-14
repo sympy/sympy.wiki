@@ -80,6 +80,8 @@ There are many changes in 1.13 (see below).
   * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26058](https://github.com/sympy/sympy/pull/26058) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * ntheory
+  * Improved the performance of the `prime(n)` function. ([#27051](https://github.com/sympy/sympy/pull/27051) by [@aasim-maverick](https://github.com/aasim-maverick))
+
   * Speed up `_primepi` ([#26710](https://github.com/sympy/sympy/pull/26710) by [@haru-44](https://github.com/haru-44))
 
 * parsing
