@@ -6,8 +6,8 @@ I am Arnab Nandi, a fourth-year Undergraduate student at the Indian Institute of
 The main focus of my project was to help identify and remove major pain points in the already mature series module. The work done in my project can be broadly classified into two parts i.e solving major bug problems in limit computation and implementing series methods for functions which were not implemented uptil now and thus enabling there limit computation and series expansions.
 
 ##  Limit computations
-### 1. limit computation of undefined functions
-Sympy used to treat all the dummy functions like f(x) of the UndefinedFunctions kind to have x to as the most rapidly varying(mrv) subexpression, that was fundamentally wrong to assume without knowing more about the function thus in [#26989](https://github.com/sympy/sympy/pull/26989) this was resolved and now sympy returns self for limits of expressions containing such functions.
+### 1. Limit Computation of Undefined Functions
+Sympy used to treat all dummy functions like f(x) of the UndefinedFunctions kind as having x as the most rapidly varying (mrv) subexpression, which was fundamentally wrong to assume without knowing more about the function. This was resolved in [PR #26989](https://github.com/sympy/sympy/pull/26989), and now Sympy returns self for limits of expressions containing such functions.
 ```python3
 def test_issue_7391_8166():
     f = Function('f')
@@ -16,8 +16,8 @@ def test_issue_7391_8166():
     assert limit(x*f(x)**2/(x**2 + f(x)**4), x, 0) == Limit(x*f(x)**2/(x**2 + f(x)**4), x, 0, dir='+')
 
 ```
-### 2. limit computations for piecewise functions
-Sympy lacked limit computation for piecewise funcitons as it `piecewise` functions lacked methods like `_eval_as_leading_term` and helper functions and routines to handle iecewise functions in `limit` and thus through [#26766](https://github.com/sympy/sympy/pull/26766) such capabilities were added and we have things like 
+### 2. Limit Computations for Piecewise Functions
+Sympy lacked limit computation for piecewise functions as it lacked methods like _eval_as_leading_term and helper functions and routines to handle piecewise functions in limit computations. This was resolved in [PR #26766](https://github.com/sympy/sympy/pull/26766), which added capabilities for piecewise functions.
 ```python3
 def test_piecewise_basic():
     expr1 = Piecewise((x, x < 0), (10, True))
@@ -43,8 +43,8 @@ def test_issue_23836():
     assert limit(p, x, 3, '-') == 27
     raises(ValueError, lambda: limit(p, x, 3, dir='+-'))
 ```
-### 3. Not allowing log(exp(...)) simplification to happen in gruntz
-The gruntz algorithm is sensitive to the form in which exp-log terms are passed in its routines as explained in this [comment](https://github.com/sympy/sympy/issues/15323#issuecomment-478639399) and SymPy in many cases used to auto simplify terms of the form exp(log(...)) this behaviour causes problems with workings of gruntz as this complicates the comparison of terms in their respective comparability classes thus through [#26848](https://github.com/sympy/sympy/pull/26848) this issue was solved by ensuring that every symbolic pow term is expressed in the form `exp(exp*log(base))` thus we now have these examples working perfectly as also added as tests
+### 3. Not Allowing Log(Exp(...)) Simplification to Happen in Gruntz
+The Gruntz algorithm is sensitive to the form in which exp-log terms are passed in its routines, as explained in this [comment](https://github.com/sympy/sympy/issues/15323#issuecomment-233678399). Sympy used to auto-simplify terms of the form exp(log(...)), which caused problems with the workings of Gruntz. This issue was resolved in [PR #26848](https://github.com/sympy/sympy/pull/26848) by ensuring every symbolic pow term is expressed in the form exp(exp*log(base)).
 ```python3
 def test_issue_22982_15323():
     assert limit((log(E + 1/x) - 1)**(1 - sqrt(E + 1/x)), x, oo) == oo
