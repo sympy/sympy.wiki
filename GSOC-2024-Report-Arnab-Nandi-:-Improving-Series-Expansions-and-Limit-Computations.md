@@ -7,10 +7,51 @@ The main focus of my project was to help identify and remove major pain points i
 
 ##  Limit computations
 ### 1. limit computation of undefined functions
-Currently sympy used to treat
-### 2. limit computations for piecewise functions
-### 3. Not allowing log(exp(...)) simplification to happen in gruntz
+Sympy used to treat all the dummy functions like f(x) of the UndefinedFunctions kind to have x to as the most rapidly varying(mrv) subexpression, that was fundamentally wrong to assume without knowing more about the function thus in [#26989](https://github.com/sympy/sympy/pull/26989) this was resolved and now sympy returns self for limits of expressions containing such functions.
+```python3
+def test_issue_7391_8166():
+    f = Function('f')
+    # limit should depend on the continuity of the expression at the point passed
+    assert limit(f(x), x, 4) == Limit(f(x), x, 4, dir='+')
+    assert limit(x*f(x)**2/(x**2 + f(x)**4), x, 0) == Limit(x*f(x)**2/(x**2 + f(x)**4), x, 0, dir='+')
 
+```
+### 2. limit computations for piecewise functions
+Sympy lacked limit computation for piecewise funcitons as it `piecewise` functions lacked methods like `_eval_as_leading_term` and helper functions and routines to handle iecewise functions in `limit` and thus through [#26766](https://github.com/sympy/sympy/pull/26766) such capabilities were added and we have things like 
+```python3
+def test_piecewise_basic():
+    expr1 = Piecewise((x, x < 0), (10, True))
+    expr2 = Piecewise((x - 3, x <= 0), ((x + 1)**2, x < 10), (5, True))
+    assert limit(expr1, x, 0, dir = '+') == 10
+    assert limit(expr1, x, 0, dir = '-') == 0
+    assert limit(expr1, x, oo) == 10
+    assert limit(expr1, x, -oo) == -oo
+    assert limit(expr2, x, 0, dir = '+') == 1
+    assert limit(expr2, x, 0, dir = '-') == -3
+    assert limit(expr2, x, 10, dir = '+') == 5
+    assert limit(expr2, x, 10, dir = '-') == 121
+    assert limit(expr2, x, oo) == 5
+    assert limit(expr2, x, -oo) == -oo
+    raises(ValueError, lambda: limit(expr1, x, 0, dir='+-'))
+    raises(ValueError, lambda: limit(expr2, x, 0, dir='+-'))
+    raises(ValueError, lambda: limit(expr2, x, 10, dir='+-'))
+
+
+def test_issue_23836():
+    p = Piecewise((x**3, x < 3), (-x**2, x > 3), (2, True))
+    assert limit(p, x, 3, '+') == -9
+    assert limit(p, x, 3, '-') == 27
+    raises(ValueError, lambda: limit(p, x, 3, dir='+-'))
+```
+### 3. Not allowing log(exp(...)) simplification to happen in gruntz
+The gruntz algorithm is sensitive to the form in which exp-log terms are passed in its routines as explained in this [comment](https://github.com/sympy/sympy/issues/15323#issuecomment-478639399) and SymPy in many cases used to auto simplify terms of the form exp(log(...)) this behaviour causes problems with workings of gruntz as this complicates the comparison of terms in their respective comparability classes thus through [#26848](https://github.com/sympy/sympy/pull/26848) this issue was solved by ensuring that every symbolic pow term is expressed in the form `exp(exp*log(base))` thus we now have these examples working perfectly as also added as tests
+```python3
+def test_issue_22982_15323():
+    assert limit((log(E + 1/x) - 1)**(1 - sqrt(E + 1/x)), x, oo) == oo
+    assert limit((1 - 1/x)**x*(log(1 - 1/x) + 1/(x*(1 - 1/x))), x, 1, dir='+') == 1
+    assert limit((log(E + 1/x) )**(1 - sqrt(E + 1/x)), x, oo) == 1
+    assert limit((log(E + 1/x) - 1)**(- sqrt(E + 1/x)), x, oo) == oo
+```
 
 ##  Series expansions
 
@@ -130,9 +171,7 @@ The Hypergeometric functions implementation in sympy lacked series support for a
 
 
 #  Future Work
-Coming to the possible future work there is a lot that can be achieved in the series module, namely the implementation of a new series class will greatly help and will be able to unify all the currently not so organised series module. 
+1. Coming to the possible future work there is a lot that can be achieved in the series module, namely the implementation of a new series class will greatly help and will be able to unify all the currently not so organised series module. A detailed overview about what should be done in the process is in [#26957](https://github.com/sympy/sympy/issues/26957)
+2. Also the recently discovered problems in the order modules need to be solved as pointed out in issues [#27031](https://github.com/sympy/sympy/issues/27031) and [#27048](https://github.com/sympy/sympy/issues/27048)
+3. When it comes to the current modus operandi which requires the use of Order._eval_subs a lot for series expansions([How?](https://github.com/sympy/sympy/pull/26941#issuecomment-2286002532)) we need the overall procedure of substitution to be better but currently the only bottleneck in that is the use of solveset in the code. Solveset is not only expensive and overkill for the job but it is not implemented for many kinds of solution finding. So untill a whole new routine of series computation(perhaps a new class as mentioned above) comes up, hoping that future patches improving solveset is the way out.
 
-also the recent problems in the order modules need to be solved.
-When it comes to the current modus operandi which requires the use of Order._eval_subs a lot for series expansions([How?](https://github.com/sympy/sympy/pull/26941#issuecomment-2286002532)) we need the overall procedure of substitution to be better but currently the only bottleneck in that is the use of solveset in the code. Solveset is not only expensive and overkill for the job but it is not implemented for many kinds of solution finding. So untill a whole new routine of series computation comes up hoping that future patches improving solveset is the way out.
-
-Shi and Chi handling through new helper classes?
