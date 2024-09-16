@@ -7,6 +7,7 @@ The main focus of my project was to help identify and remove major pain points i
 
 ##  Limit computations
 ### 1. limit computation of undefined functions
+Currently sympy used to treat
 ### 2. limit computations for piecewise functions
 ### 3. Not allowing log(exp(...)) simplification to happen in gruntz
 
@@ -14,21 +15,90 @@ The main focus of my project was to help identify and remove major pain points i
 ##  Series expansions
 
 ### 1. Modified Bessel functions
-   Modified Bessel functions i.e besslI and besselk lacked implementation of asymtotic expansions at infinities, and since both weren't truly tractable at infinity limits involving modified bessel fnunctions failed at infinty hence in [#26298](https://github.com/sympy/sympy/pull/26298) the aseries expansion along with helper classes `_besseli` and `_besselk` were added for series computations and limit evaluations at infinty.
+   Modified Bessel functions i.e besslI and besselk lacked implementation of asymtotic expansions at infinities, and since both weren't truly tractable at infinity limits involving modified bessel fnunctions failed at infinty hence in [#26298](https://github.com/sympy/sympy/pull/26298) the aseries expansion along with helper classes `_besseli` and `_besselk` were added for series computations and limit evaluations at infinity.
+```python3
+    #test for aseries
+    assert besselk(0,x).series(x, oo, n=4) == sqrt(2)*sqrt(pi)*(sqrt(1/x) + (1/x)**(S(3)/2)/8 - \
+            3*(1/x)**(S(5)/2)/128 + 15*(1/x)**(S(7)/2)/1024 + O((1/x)**(S(9)/2), (x, oo)))*exp(-x)/2
+    assert besselk(0,x).series(x, -oo, n=4) == sqrt(2)*sqrt(pi)*(-I*sqrt(-1/x) + I*(-1/x)**(S(3)/2)/8 + \
+            3*I*(-1/x)**(S(5)/2)/128 + 15*I*(-1/x)**(S(7)/2)/1024 + O((-1/x)**(S(9)/2), (x, -oo)))*exp(-x)/2
+
+    #test for aseries
+    assert besseli(0,x).series(x, oo, n=4) == sqrt(2)*(sqrt(1/x) - (1/x)**(S(3)/2)/8 - \
+        3*(1/x)**(S(5)/2)/128 - 15*(1/x)**(S(7)/2)/1024 + O((1/x)**(S(9)/2), (x, oo)))*exp(x)/(2*sqrt(pi))
+    assert besseli(0,x).series(x,-oo, n=4) == sqrt(2)*(sqrt(-1/x) - (-1/x)**(S(3)/2)/8 - 3*(-1/x)**(S(5)/2)/128 - \
+        15*(-1/x)**(S(7)/2)/1024 + O((-1/x)**(S(9)/2), (x, -oo)))*exp(-x)/(2*sqrt(pi))
+
+```
+
 ### 2. Airyai and Airybi
    Airy functions i.e Airyai(first kind) and Airybi(second kind) lacked asymtotic expansions for large values of its argument and thus unable to calculate the values of limits of these functions at infinty. In [#26951](https://github.com/sympy/sympy/pull/26951) implementation for asymptotic expansion at infinity was done along with adding helper classes  `_airyai` and `_airybi` that help in limit comutatoion by making them tractable for gruntz to work upon were added.
 
 ### 3. LambertW
    All the series related methods were poorly written and thus had to be partly or fully rewritten including the `_eval_as_leading_term`, `_eval_nseries` and a new `_eval_aseries` was added in [#26961](https://github.com/sympy/sympy/pull/26961)for asymptotic series computations at infinty, along with limit comutations.
+```python3
+    #test nseries
+    assert LambertW(x).series(x) == x - x**2 + 3*x**3/2 - 8*x**4/3 + 125*x**5/24 + O(x**6)
+    assert LambertW(exp(x)).series(x, n=3) == LambertW(1) + x*LambertW(1)/(LambertW(1) + 1) + \
+        x**2*(-LambertW(1)**2/(2*LambertW(1)**3 + 6*LambertW(1)**2 + 2 + 6*LambertW(1)) + \
+        LambertW(1)/(2*LambertW(1)**2 + 2 + 4*LambertW(1))) + O(x**3)
+    assert LambertW(x+1).series(x, n=3) == LambertW(1) + x*LambertW(1)/(LambertW(1) + 1) + \
+        x**2*(-LambertW(1)/(2*LambertW(1) + 2) - LambertW(1)**2/(2*LambertW(1)**3 + 6*LambertW(1)**2 + \
+        2 + 6*LambertW(1)) + LambertW(1)/(2*LambertW(1)**2 + 2 + 4*LambertW(1))) + O(x**3)
+    assert LambertW(sqrt(x)).series(x) == -x - 8*x**2/3 - 54*x**3/5 - 16384*x**4/315 - 156250*x**5/567 + \
+        sqrt(x) + 3*x**(S(3)/2)/2 + 125*x**(S(5)/2)/24 + 16807*x**(S(7)/2)/720 + 531441*x**(S(9)/2)/4480 + \
+        2357947691*x**(S(11)/2)/3628800 + O(x**6)
+
+    #test aseries
+    assert LambertW(x).series(x, oo, n=2) == -log(log(x))/log(x)**2 + log(log(x))/log(x) - log(log(x)) + \
+        log(x) + O(x**(-2), (x, oo))
+    assert LambertW(exp(x)).series(x, oo, n=3) == 3*log(x)**2/x**4 + log(x)/x**3 - 3*log(x)**2/(2*x**3) - \
+        log(x)/x**2 + log(x)**2/(2*x**2) + log(x)/x - log(x) + x + O(exp(-3*x), (x, oo))
+```
+
 ### 4. BesselY
 BesselY lacked series expansions for non-integer orders and thus implementations for the same was added thorough [#27032](https://github.com/sympy/sympy/pull/27032)
+```python3
+
+def test_bessely_frac_order_series():
+    assert bessely(S(1)/2, x).series(x, n=2) == -sqrt(2)/(sqrt(pi)*sqrt(x)) + sqrt(2)*x**(S(3)/2)/\
+        (2*sqrt(pi)) + O(x**2)
+    assert bessely(S(5)/3, x).series(x, n=2) == -2*2**(S(2)/3)*gamma(S(5)/3)/(pi*x**(S(5)/3)) - 3*2**(S(2)/3)*x**(S(1)/3)\
+        *gamma(S(5)/3)/(4*pi) - 2**(S(1)/3)*x**(S(5)/3)*gamma(-S(5)/3)/(8*pi) + O(x**2)
+    assert bessely(S(1)/2, sqrt(x)).series(x, n=2) == -sqrt(2)/(sqrt(pi)*x**(S(1)/4)) + sqrt(2)*x**(S(3)/4)/\
+        (2*sqrt(pi)) - sqrt(2)*x**(S(7)/4)/(24*sqrt(pi)) + O(x**2)
+    assert bessely(S(1)/2, x**2).series(x, n=2) == -sqrt(2)/(sqrt(pi)*x) + O(x**2)
+```
 
 ### 5. Abs(absolute value function)
 There were problems involving series expansion of expressions containing 
 ### 6. Gamma and incomplete gamma functions.
-The gamma function lacked an asymptotic series implementation at infinity
+The gamma function lacked an asymptotic series implementation at infinity and thus also lacked capabilities to compute limits at infinity thus through [#26892](https://github.com/sympy/sympy/pull/26892) these shortcomings were implemented as can be seen in the tests added
+```python3
+def test_gamma_limit():
+    assert limit(gamma(x), x, oo) == S.Infinity
+    assert limit(gamma(x), x, -oo) == S.Zero
+    assert limit(gamma(1/x), x, 0, dir='+') == S.Infinity
+    assert limit(gamma(1/x), x, 0, dir='-') == S.Zero
+``` 
+and also the leading term methods for incomplete gamma functions i.e `uppergamma` and `lowergamma` were added, along with extending the aseries implementation for loggamma for negative infinity.
 ### 7. Expint
-expint function in sympy lacked proper handling of cases in `_eval_nseries` and limits of expressions containing as shown [here](https://github.com/sympy/sympy/pull/26892#issuecomment-2336783136), so in [#26892](https://github.com/sympy/sympy/pull/26892) among other things an aseries expansion was implmented for exipint along with a new helper class `_expint` for the purpose of tractable exressions at infinity for gruntz in limits.
+expint function in sympy lacked proper handling of cases in `_eval_nseries` and limits of expressions containing as shown [here](https://github.com/sympy/sympy/pull/26892#issuecomment-2336783136), so in [#26892](https://github.com/sympy/sympy/pull/26892) among other things an aseries expansion was implmented for exipint along with a new helper class `_expint` for the purpose of tractable exressions at infinity for gruntz in limits. examples from tests added
+```python3
+    # test leading term
+    assert expint(1, x).as_leading_term(x) == -log(x) - EulerGamma
+    assert expint(3, x).as_leading_term(x) == S.Half
+    assert expint(1, 1/x).as_leading_term(x, logx=None, cdir=1) ==  expint(1, 1/x)
+    assert expint(1, 1/x).as_leading_term(x, logx=None, cdir=-1) ==  expint(1, 1/x)
+
+    # test limits
+    assert limit(expint(3, x), x, oo) == S.Zero
+    assert limit(expint(1, x), x, oo) == S.Zero
+    assert limit(expint(3, x), x, -oo) == S.NegativeInfinity
+    assert limit(expint(1, x), x, -oo) == S.NegativeInfinity
+    assert limit(expint(1, 1/x), x, 0, dir='+') == S.Zero
+    assert limit(expint(1, 1/x), x, 0, dir='-') == S.NegativeInfinity
+```
 ### 8. Hyper
 The Hypergeometric functions implementation in sympy lacked series support for asymptotic expansion at infinity, in [#26064](https://github.com/sympy/sympy/pull/26064) the aseries implementation for the case of `p=q+1` was added along with relevant limit computations abilities.
 
@@ -41,6 +111,19 @@ The Hypergeometric functions implementation in sympy lacked series support for a
 [#26693](https://github.com/sympy/sympy/pull/26693) and [#26036](https://github.com/sympy/sympy/pull/26036)
 ### 2. refactored code in order class.
    The code in order class requried refactoring especially the `_eval_subs` part of the code which had many fundamental flaws. In [#26941](https://github.com/sympy/sympy/pull/26941) such bugs were fixed.
+```python3
+    assert O(x).subs(x, O(x)) == O(x)
+    assert O(x**2).subs(x, x + O(x)) == O(x**2)
+    assert O(x, (x, oo)).subs(x, O(x, (x, oo))) == O(x, (x, oo))
+    assert O(x**2, (x, oo)).subs(x, x + O(x, (x, oo))) == O(x**2, (x, oo))
+    assert (x + O(x**2)).subs(x, x + O(x**2)) == x + O(x**2)
+    assert (x**2 + O(x**2) + 1/x**2).subs(x, x + O(x**2)) == (x + O(x**2))**(-2) + O(x**2)
+    assert (x**2 + O(x**2) + 1).subs(x, x + O(x**2)) == 1 + O(x**2)
+    assert O(x, (x, oo)).subs(x, x + O(x**2, (x, oo))) == O(x**2, (x, oo))
+    assert sin(x).series(n=8).subs(x,sin(x).series(n=8)).expand() == x - x**3/3 + x**5/10 - 8*x**7/315 + O(x**8)
+    assert cos(x).series(n=8).subs(x,sin(x).series(n=8)).expand() == 1 - x**2/2 + 5*x**4/24 - 37*x**6/720 + O(x**8)
+    assert O(x).subs(x, O(1/x, (x, oo))) == O(1/x, (x, oo))
+```
 
 
 
