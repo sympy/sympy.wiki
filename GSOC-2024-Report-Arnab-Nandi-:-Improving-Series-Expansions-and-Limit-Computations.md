@@ -111,7 +111,16 @@ def test_bessely_frac_order_series():
 ```
 
 ### 5. Abs(absolute value function)
-There were problems involving series expansion of expressions containing 
+There were problems involving series expansion of expressions containing `abs` around branch cuts, through [#26349](https://github.com/sympy/sympy/pull/26349) bugs present in the `_eval_nseries` method of the `abs` function were fixed, as can be seen here:
+```python3
+def test_issue_25682():
+    x = Symbol('x', negative=True)
+    y = Symbol('y', positive=True)
+    assert (1/abs(sqrt(1 - (-1 + 1/x)**2))).series(x) == -x - x**2 - 3*x**3/2 - 5*x**4/2 - 35*x**5/8 + O(x**6)
+    assert (1/abs(sqrt(1 - (-1 + 1/y)**2))).series(y) == y + y**2 + 3*y**3/2 + 5*y**4/2 + 35*y**5/8 + O(y**6)
+    assert abs(sqrt(sin(x))).series(x) == sqrt(-x) - (-x)**(S(5)/2)/12 + (-x)**(S(9)/2)/1440 + O(x**6)
+    assert abs(sqrt(sin(y))).series(y) == sqrt(y) - y**(S(5)/2)/12 + y**(S(9)/2)/1440 + O(y**6)
+```
 ### 6. Gamma and Incomplete Gamma Functions
 The gamma function lacked asymptotic series implementations at infinity, making limit computations at infinity impossible. In [#26892](https://github.com/sympy/sympy/pull/26892), these issues were addressed, and leading term methods for uppergamma and lowergamma were added, along with extending the aseries implementation for loggamma.
 
