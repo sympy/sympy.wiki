@@ -55,8 +55,8 @@ def test_issue_22982_15323():
 
 ##  Series expansions
 
-### 1. Modified Bessel functions
-   Modified Bessel functions i.e besslI and besselk lacked implementation of asymtotic expansions at infinities, and since both weren't truly tractable at infinity limits involving modified bessel fnunctions failed at infinty hence in [#26298](https://github.com/sympy/sympy/pull/26298) the aseries expansion along with helper classes `_besseli` and `_besselk` were added for series computations and limit evaluations at infinity.
+### 1. Modified Bessel Functions
+Modified Bessel functions besseli and besselk lacked implementations for asymptotic expansions at infinity, which caused limit computations involving these functions to fail at infinity. In [#26298](https://github.com/sympy/sympy/pull/26298), the aseries expansion, along with helper classes _besseli and _besselk, was added to handle series expansions and limit evaluations at infinity.
 ```python3
     #test for aseries
     assert besselk(0,x).series(x, oo, n=4) == sqrt(2)*sqrt(pi)*(sqrt(1/x) + (1/x)**(S(3)/2)/8 - \
@@ -72,11 +72,9 @@ def test_issue_22982_15323():
 
 ```
 
-### 2. Airyai and Airybi
-   Airy functions i.e Airyai(first kind) and Airybi(second kind) lacked asymtotic expansions for large values of its argument and thus unable to calculate the values of limits of these functions at infinty. In [#26951](https://github.com/sympy/sympy/pull/26951) implementation for asymptotic expansion at infinity was done along with adding helper classes  `_airyai` and `_airybi` that help in limit comutatoion by making them tractable for gruntz to work upon were added.
-
+### Airy functions Airyai and Airybi lacked asymptotic expansions for large values of their arguments, and thus were unable to compute limits at infinity. In [#26951](https://github.com/sympy/sympy/pull/26951), asymptotic expansions were implemented for these functions, along with helper classes _airyai and _airybi to make them tractable for Gruntz.
 ### 3. LambertW
-   All the series related methods were poorly written and thus had to be partly or fully rewritten including the `_eval_as_leading_term`, `_eval_nseries` and a new `_eval_aseries` was added in [#26961](https://github.com/sympy/sympy/pull/26961)for asymptotic series computations at infinty, along with limit comutations.
+The series-related methods of LambertW were poorly implemented and required partial or full rewriting. In [#26961](https://github.com/sympy/sympy/pull/26961), the methods _eval_as_leading_term, _eval_nseries, and a new _eval_aseries for asymptotic series computations at infinity were added.
 ```python3
     #test nseries
     assert LambertW(x).series(x) == x - x**2 + 3*x**3/2 - 8*x**4/3 + 125*x**5/24 + O(x**6)
@@ -98,7 +96,7 @@ def test_issue_22982_15323():
 ```
 
 ### 4. BesselY
-BesselY lacked series expansions for non-integer orders and thus implementations for the same was added thorough [#27032](https://github.com/sympy/sympy/pull/27032)
+BesselY lacked series expansions for non-integer orders. The necessary implementations were added in [#27032](https://github.com/sympy/sympy/pull/27032).
 ```python3
 
 def test_bessely_frac_order_series():
@@ -113,8 +111,9 @@ def test_bessely_frac_order_series():
 
 ### 5. Abs(absolute value function)
 There were problems involving series expansion of expressions containing 
-### 6. Gamma and incomplete gamma functions.
-The gamma function lacked an asymptotic series implementation at infinity and thus also lacked capabilities to compute limits at infinity thus through [#26892](https://github.com/sympy/sympy/pull/26892) these shortcomings were implemented as can be seen in the tests added
+### 6. Gamma and Incomplete Gamma Functions
+The gamma function lacked asymptotic series implementations at infinity, making limit computations at infinity impossible. In [#26892](https://github.com/sympy/sympy/pull/26892), these issues were addressed, and leading term methods for uppergamma and lowergamma were added, along with extending the aseries implementation for loggamma.
+
 ```python3
 def test_gamma_limit():
     assert limit(gamma(x), x, oo) == S.Infinity
@@ -123,8 +122,9 @@ def test_gamma_limit():
     assert limit(gamma(1/x), x, 0, dir='-') == S.Zero
 ``` 
 and also the leading term methods for incomplete gamma functions i.e `uppergamma` and `lowergamma` were added, along with extending the aseries implementation for loggamma for negative infinity.
-### 7. Expint
-expint function in sympy lacked proper handling of cases in `_eval_nseries` and limits of expressions containing as shown [here](https://github.com/sympy/sympy/pull/26892#issuecomment-2336783136), so in [#26892](https://github.com/sympy/sympy/pull/26892) among other things an aseries expansion was implmented for exipint along with a new helper class `_expint` for the purpose of tractable exressions at infinity for gruntz in limits. examples from tests added
+### 7. Expint (Exponential Integral)
+The expint function in SymPy lacked proper handling of series and limits. In [#26892](https://github.com/sympy/sympy/pull/26892), an aseries expansion was implemented for expint, along with a helper class _expint to make it tractable for Gruntz.
+
 ```python3
     # test leading term
     assert expint(1, x).as_leading_term(x) == -log(x) - EulerGamma
@@ -143,7 +143,8 @@ expint function in sympy lacked proper handling of cases in `_eval_nseries` and 
 ### 8. Hyper
 The Hypergeometric functions implementation in sympy lacked series support for asymptotic expansion at infinity, in [#26064](https://github.com/sympy/sympy/pull/26064) the aseries implementation for the case of `p=q+1` was added along with relevant limit computations abilities.
 
-### 9. Zeta and lerchhi (WIP)  a patch for adding the missing series expansion is almost ready we, just need some reviews before we can get it in.
+### 9. Zeta and lerchhi (WIP) 
+a patch for adding the missing series expansion is almost ready we, just need some reviews before we can get it in.
 
 
 ##  Miscellaneous
@@ -175,3 +176,5 @@ The Hypergeometric functions implementation in sympy lacked series support for a
 2. Also the recently discovered problems in the order modules need to be solved as pointed out in issues [#27031](https://github.com/sympy/sympy/issues/27031) and [#27048](https://github.com/sympy/sympy/issues/27048)
 3. When it comes to the current modus operandi which requires the use of Order._eval_subs a lot for series expansions([How?](https://github.com/sympy/sympy/pull/26941#issuecomment-2286002532)) we need the overall procedure of substitution to be better but currently the only bottleneck in that is the use of solveset in the code. Solveset is not only expensive and overkill for the job but it is not implemented for many kinds of solution finding. So untill a whole new routine of series computation(perhaps a new class as mentioned above) comes up, hoping that future patches improving solveset is the way out.
 
+#  Conclusion
+My GSoC journey has been incredibly fulfilling, as I delved deep into the symbolic computation realm and improved SymPy’s series expansions and limit computations. Working alongside my mentors, I learned a great deal about symbolic mathematics, Python, and open-source development, which will shape my future endeavors.
