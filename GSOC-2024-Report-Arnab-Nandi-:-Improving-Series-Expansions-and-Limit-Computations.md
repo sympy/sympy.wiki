@@ -72,7 +72,8 @@ Modified Bessel functions besseli and besselk lacked implementations for asympto
 
 ```
 
-### Airy functions Airyai and Airybi lacked asymptotic expansions for large values of their arguments, and thus were unable to compute limits at infinity. In [#26951](https://github.com/sympy/sympy/pull/26951), asymptotic expansions were implemented for these functions, along with helper classes _airyai and _airybi to make them tractable for Gruntz.
+### 2. Airy functions 
+Airyai and Airybi lacked asymptotic expansions for large values of their arguments, and thus were unable to compute limits at infinity. In [#26951](https://github.com/sympy/sympy/pull/26951), asymptotic expansions were implemented for these functions, along with helper classes _airyai and _airybi to make them tractable for Gruntz.
 ### 3. LambertW
 The series-related methods of LambertW were poorly implemented and required partial or full rewriting. In [#26961](https://github.com/sympy/sympy/pull/26961), the methods _eval_as_leading_term, _eval_nseries, and a new _eval_aseries for asymptotic series computations at infinity were added.
 ```python3
