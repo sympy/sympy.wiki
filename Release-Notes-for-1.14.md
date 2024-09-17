@@ -136,6 +136,9 @@ There are many changes in 1.13 (see below).
 
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
+* physics.wigner
+  * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * polys
   * Implement gcdex for Field and GaussianIntegerRing ([#26983](https://github.com/sympy/sympy/pull/26983) by [@isuruf](https://github.com/isuruf))
 
