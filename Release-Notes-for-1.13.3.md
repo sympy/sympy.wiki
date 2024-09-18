@@ -23,4 +23,10 @@ There are not many changes in 1.13.3 (see below).
 ## Changes
 
 
+* matrices
+  * Handle matrices of zero columns correctly in the `Matrix` constructor. In SymPy 1.12 these produced empty matrices of the wrong shape and in 1.13 they resulted in an error. Now `Matrix([[], []]).shape == (2,0)`. ([#27081](https://github.com/sympy/sympy/pull/27081) by [@mattwang44](https://github.com/mattwang44) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* physics.wigner
+  * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27081](https://github.com/sympy/sympy/pull/27081) by [@mattwang44](https://github.com/mattwang44) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 ## Authors
