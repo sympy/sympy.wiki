@@ -140,6 +140,8 @@ There are many changes in 1.13 (see below).
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
+  * `cancel` can accept a tuple or Tuple but it must now be of length 2; any other length will raise an error ([#27098](https://github.com/sympy/sympy/pull/27098) by [@smichr](https://github.com/smichr))
+
   * Implement gcdex for Field and GaussianIntegerRing ([#26983](https://github.com/sympy/sympy/pull/26983) by [@isuruf](https://github.com/isuruf))
 
   * Set ZZ_I.is_PID to be true ([#26983](https://github.com/sympy/sympy/pull/26983) by [@isuruf](https://github.com/isuruf))
