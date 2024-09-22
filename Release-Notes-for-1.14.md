@@ -229,8 +229,6 @@ There are many changes in 1.13 (see below).
 * tensor
   * `TensAdd.contract_delta` no longer raises an error for non-TensExpr arguments ([#27056](https://github.com/sympy/sympy/pull/27056) by [@Kishore96in](https://github.com/Kishore96in) and [@smichr](https://github.com/smichr))
 
-  * A `contract_delta` function has been added that will call `contract_delta` only if the argument is a `TensExpr` ([#27056](https://github.com/sympy/sympy/pull/27056) by [@Kishore96in](https://github.com/Kishore96in) and [@smichr](https://github.com/smichr))
-
   * Fix a bug where `TensAdd( K(p) , - 2*K(p) ).canon_bp()` would raise an error. ([#27030](https://github.com/sympy/sympy/pull/27030) by [@Kishore96in](https://github.com/Kishore96in))
 
   * Internal calls to `doit()` are now always shallow. ([#27015](https://github.com/sympy/sympy/pull/27015) by [@Kishore96in](https://github.com/Kishore96in))
