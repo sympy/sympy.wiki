@@ -97,6 +97,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.continuum_mechanics
+  - Added examples 12 and 13 to the documentation, demonstrating the use of `apply_support()`, `apply_rotation_hinge()`, and `apply_sliding_hinge(loc)`. ([#27099](https://github.com/sympy/sympy/pull/27099) by [@BorekSaheli](https://github.com/BorekSaheli))
+
   * add a draw method for the Arch class ([#26981](https://github.com/sympy/sympy/pull/26981) by [@shishir-11](https://github.com/shishir-11))
 
   * adds solver for arch class in continuum_mechanics module ([#26811](https://github.com/sympy/sympy/pull/26811) by [@shishir-11](https://github.com/shishir-11))
