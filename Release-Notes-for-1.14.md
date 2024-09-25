@@ -68,6 +68,8 @@ There are many changes in 1.13 (see below).
   - Fixed an issue where `init_printing` did not pass settings specific to the user-provided pretty printer. For example, when using `init_printing(use_latex=False, pretty_printer=my_pretty_printer, applied_func_with_no_args=False)`, the custom option `applied_func_with_no_args` is now correctly propagated to the custom pretty printer. ([#26997](https://github.com/sympy/sympy/pull/26997) by [@sylee957](https://github.com/sylee957))
 
 * matrices
+  * SparseMatrix reshaping is now more efficient ([#27100](https://github.com/sympy/sympy/pull/27100) by [@smichr](https://github.com/smichr))
+
   * domain matrix no longer modifies instantiating list of lists ([#27085](https://github.com/sympy/sympy/pull/27085) by [@smichr](https://github.com/smichr))
 
   * Handle matrices of zero columns correctly in the `Matrix` constructor. In SymPy 1.12 these produced empty matrices of the wrong shape and in 1.13 they resulted in an error. Now `Matrix([[], []]).shape == (2,0)`. ([#27065](https://github.com/sympy/sympy/pull/27065) by [@oscarbenjamin](https://github.com/oscarbenjamin))
