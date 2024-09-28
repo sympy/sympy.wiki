@@ -143,6 +143,9 @@ There are many changes in 1.13 (see below).
 
   * Moved files in the API Reference to Explanation and Tutorials ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
+* physics.quantum
+  * A bug in Qubit.measure_all_oneshot was fixed. Previously measuring `measure_all_oneshot(Qubit(0))` would return incorrectly `|01>`. Now `Qubit.measure_all_oneshot(Qubit(0))` returns correct results `|0>` ([#27105](https://github.com/sympy/sympy/pull/27105) by [@groncarolo](https://github.com/groncarolo))
+
 * physics.vector
   * A bug in pretty printing of vectors was fixed. Previously an exception would be raised when printing the zero vector. ([#26801](https://github.com/sympy/sympy/pull/26801) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
