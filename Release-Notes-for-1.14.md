@@ -137,6 +137,8 @@ There are many changes in 1.13 (see below).
   * Added support to use `StateSpace` with `Series` and `MIMOSeries`. ([#26647](https://github.com/sympy/sympy/pull/26647) by [@abhiphile](https://github.com/abhiphile))
 
 * physics.mechanics
+  * KanesMethod requires linear speed constraints, but it does not check whether they indeed are linear. Using _linear_eq_to_matrix_ instead of the Jacobian serves two purposes: 1) it makes solving the constraints faster and 2) it will raise an error in the speed constraints are not linear. ([#26900](https://github.com/sympy/sympy/pull/26900) by [@Peter230655](https://github.com/Peter230655))
+
   * Updated the bicycle model example in the documentation to produce correct results and improve the explanation and formatting. ([#26921](https://github.com/sympy/sympy/pull/26921) by [@moorepants](https://github.com/moorepants))
 
   * Introduced `CoulombKineticFriction` to include Coulomb kinetic friction with Stribeck and viscous effect. ([#26412](https://github.com/sympy/sympy/pull/26412) by [@eh111eh](https://github.com/eh111eh))
