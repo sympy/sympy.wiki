@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * Cache assumption canonicalization in SymPy. ([#27136](https://github.com/sympy/sympy/pull/27136) by [@isuruf](https://github.com/isuruf))
+
   * 0*f(zoo) is no longer 0 (it is nan) ([#27053](https://github.com/sympy/sympy/pull/27053) by [@smichr](https://github.com/smichr))
 
   * `Mul.as_base_exp` no longer allows `(x**z*y**z) -> (x*y)**z` unless `z` is an integer. Previously this could lead to incorrect results if the bases are not positive and the exponent is not an integer. ([#26965](https://github.com/sympy/sympy/pull/26965) by [@hanspi42](https://github.com/hanspi42), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@sympy](https://github.com/sympy))
