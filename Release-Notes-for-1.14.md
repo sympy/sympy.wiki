@@ -188,6 +188,10 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  - Replaced deprecated `mfenced` for MathML printer. ([#27137](https://github.com/sympy/sympy/pull/27137) by [@sylee957](https://github.com/sylee957))
+
+  - Replaced deprecated `fraktur` attribute for MathML printer. ([#27137](https://github.com/sympy/sympy/pull/27137) by [@sylee957](https://github.com/sylee957))
+
   - Implemented LaTeX printing of `DotProduct` for matrix expressions. ([#27135](https://github.com/sympy/sympy/pull/27135) by [@sylee957](https://github.com/sylee957))
 
   * `dps` can now be passed as a keyword for StrPrinter to control the number of digits shown ([#27043](https://github.com/sympy/sympy/pull/27043) by [@VectorNd](https://github.com/VectorNd))
