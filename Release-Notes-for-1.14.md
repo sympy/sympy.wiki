@@ -271,6 +271,8 @@ There are many changes in 1.13 (see below).
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
 
 * utilities
+  * `lambdify` now generates correct code for `Sum` instances running over multiple summation indices (nested sums). ([#27155](https://github.com/sympy/sympy/pull/27155) by [@bjodah](https://github.com/bjodah))
+
   * Added support for passing already-CSEd expressions to `lambdify` directly. ([#25797](https://github.com/sympy/sympy/pull/25797) by [@brocksam](https://github.com/brocksam))
 
 * vector
