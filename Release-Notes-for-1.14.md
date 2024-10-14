@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * Fixed type-checking issue in `decompose_power_rat` by ensuring non-rational exponents are handled properly. ([#27162](https://github.com/sympy/sympy/pull/27162) by [@BorekSaheli](https://github.com/BorekSaheli))
+
   * Cache assumption canonicalization in SymPy. ([#27136](https://github.com/sympy/sympy/pull/27136) by [@isuruf](https://github.com/isuruf))
 
   * 0*f(zoo) is no longer 0 (it is nan) ([#27053](https://github.com/sympy/sympy/pull/27053) by [@smichr](https://github.com/smichr))
