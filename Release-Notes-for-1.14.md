@@ -158,6 +158,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.wigner
+  * Fixed a bug with inconsistent signs of real Gaunt coefficients, occurring for certain combination of orders ([#27167](https://github.com/sympy/sympy/pull/27167) by [@strawpants](https://github.com/strawpants))
+
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
