@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * Fixed a bug with Float. Formerly, `ZeroDivisionError` as using python built-in types caused result to be zero in the denominator ([#27173](https://github.com/sympy/sympy/pull/27173) by [@MostafaGalal1](https://github.com/MostafaGalal1))
+
   * Fixed type-checking issue in `decompose_power_rat` by ensuring non-rational exponents are handled properly. ([#27162](https://github.com/sympy/sympy/pull/27162) by [@BorekSaheli](https://github.com/BorekSaheli))
 
   * Cache assumption canonicalization in SymPy. ([#27136](https://github.com/sympy/sympy/pull/27136) by [@isuruf](https://github.com/isuruf))
