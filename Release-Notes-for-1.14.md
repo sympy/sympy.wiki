@@ -294,6 +294,12 @@ There are many changes in 1.13 (see below).
   * Added support for passing already-CSEd expressions to `lambdify` directly. ([#25797](https://github.com/sympy/sympy/pull/25797) by [@brocksam](https://github.com/brocksam))
 
 * vector
+  * A bug in VectorAdd causing terms to be dropped was fixed. Previously incorrect results were returned. ([#27104](https://github.com/sympy/sympy/pull/27104) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Vector.equals has been fixed so that vectors can be compared with `v1.equals(v2)`. Previously incorrect results were returned. ([#27104](https://github.com/sympy/sympy/pull/27104) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Complex conjugates of vectors can be comuted with e.g. `v1.conjugate()`. Previously incorrect results were returned. ([#27104](https://github.com/sympy/sympy/pull/27104) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added VectorKind ([#26623](https://github.com/sympy/sympy/pull/26623) by [@Henrique-S123](https://github.com/Henrique-S123) and [@JotacBravo](https://github.com/JotacBravo))
 
   * Add with vectors now calls VectorAdd ([#26623](https://github.com/sympy/sympy/pull/26623) by [@Henrique-S123](https://github.com/Henrique-S123) and [@JotacBravo](https://github.com/JotacBravo))
