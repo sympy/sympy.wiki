@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * BREAKING CHANGE: In SymPy 1.7 Basic.match and Basic.replace were changed to treat bound symbols in a pattern as wild cards. This change is now reverted so that patterns are matched structurally without distinguishing between free and bound symbols. This means that e.g. `Integral(x, (x, 0, 1)).match(Integral(y, (y, 0, 1)))` no longer matches if `y` is an ordinary symbol. Matching bound symbols was redundant since a Wild symbol can be used in place of any bound symbol in the pattern e.g. `Integral(x, (x, 0, 1)).match(Integral(w, (w, 0, 1)))` where `w = Wild('w')`. This change to match fixes a bug in replace where matches involving expressions with bound symbols would give incorrect expressions involving Dummy symbols. ([#27175](https://github.com/sympy/sympy/pull/27175) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed a bug with Float. Formerly, `ZeroDivisionError` as using python built-in types caused result to be zero in the denominator ([#27173](https://github.com/sympy/sympy/pull/27173) by [@MostafaGalal1](https://github.com/MostafaGalal1))
 
   * Fixed type-checking issue in `decompose_power_rat` by ensuring non-rational exponents are handled properly. ([#27162](https://github.com/sympy/sympy/pull/27162) by [@BorekSaheli](https://github.com/BorekSaheli))
