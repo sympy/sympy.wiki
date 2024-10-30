@@ -55,6 +55,8 @@ There are many changes in 1.13 (see below).
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
 * functions
+  * Ramanujan's congruences have been implemented. The expression `partition(5*n+4) % 5` evaluates to zero. ([#27208](https://github.com/sympy/sympy/pull/27208) by [@haru-44](https://github.com/haru-44))
+
   * Implemented besselk series expansion for non-integer order ([#25664](https://github.com/sympy/sympy/pull/25664) by [@Kishore96in](https://github.com/Kishore96in))
 
   * besselk: fixed calculation of leading term for non-integer negative orders ([#25664](https://github.com/sympy/sympy/pull/25664) by [@Kishore96in](https://github.com/Kishore96in))
