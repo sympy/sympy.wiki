@@ -208,6 +208,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Added log10 to the list of C89 functions ([#27243](https://github.com/sympy/sympy/pull/27243) by [@kjakatter](https://github.com/kjakatter))
+
   - Fixed errors of `NumPyPrinter` from printing `Array` with more than 2 dimensions. For example, `NumPyPrinter().doprint(Array([[[1, 2, 3]]]))`. ([#27153](https://github.com/sympy/sympy/pull/27153) by [@sylee957](https://github.com/sylee957))
 
   - Fixed issues that `NumPyPrinter` prints arrays with wrong shape for `Array` with some `0` in the shape. For example, `NumPyPrinter().doprint(Array([], (0, 1)))` ([#27153](https://github.com/sympy/sympy/pull/27153) by [@sylee957](https://github.com/sylee957))
