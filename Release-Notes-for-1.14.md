@@ -104,6 +104,8 @@ There are many changes in 1.13 (see below).
   * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26058](https://github.com/sympy/sympy/pull/26058) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * ntheory
+  * `perfect_power` returns an odd exponent, if possible, for negative n and respects key words when dealing with non-Integers ([#27239](https://github.com/sympy/sympy/pull/27239) by [@aasim-maverick](https://github.com/aasim-maverick) and [@smichr](https://github.com/smichr))
+
   * New Mersenne prime added to `MERSENNE_PRIME_EXPONENTS`. ([#27184](https://github.com/sympy/sympy/pull/27184) by [@haru-44](https://github.com/haru-44))
 
   * Improved the performance of the `prime(n)` function. ([#27051](https://github.com/sympy/sympy/pull/27051) by [@aasim-maverick](https://github.com/aasim-maverick))
