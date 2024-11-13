@@ -322,4 +322,7 @@ There are many changes in 1.13 (see below).
 
   * Add with vectors now calls VectorAdd ([#26623](https://github.com/sympy/sympy/pull/26623) by [@Henrique-S123](https://github.com/Henrique-S123) and [@JotacBravo](https://github.com/JotacBravo))
 
+* other
+  - Make checkboxes in the docs clickable. ([#27255](https://github.com/sympy/sympy/pull/27255) by [@asmeurer](https://github.com/asmeurer))
+
 ## Authors
