@@ -78,6 +78,8 @@ There are many changes in 1.13 (see below).
   * removed instance of nsimplify from log _eval_nseries ([#26693](https://github.com/sympy/sympy/pull/26693) by [@arnabnandikgp](https://github.com/arnabnandikgp))
 
 * integrals
+  *  Added a regression test for a specific floating-point Definite integral variant  #27231 to prevent future discrepancies      in evaluation. ([#27258](https://github.com/sympy/sympy/pull/27258) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
+
   * rules containing `sqrt(a*t)` and `sqrt(a/t)` and their test cases have been removed from the rule-based `laplace_transform` method, they will be re-instated after a mathematical investigation into the validity of the respective table entries in Bateman54 ([#26965](https://github.com/sympy/sympy/pull/26965) by [@hanspi42](https://github.com/hanspi42), [@oscarbenjamin](https://github.com/oscarbenjamin), and [@sympy](https://github.com/sympy))
 
   * Fixed incorrect inverse laplace transforms of polynomials in s. ([#26779](https://github.com/sympy/sympy/pull/26779) by [@hanspi42](https://github.com/hanspi42))
