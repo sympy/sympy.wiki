@@ -313,6 +313,8 @@ There are many changes in 1.13 (see below).
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
 
 * utilities
+  * It is now possible to pickle expressions containing undefined functions (like `Function('f')`). Previously trying to pickle such expressions would fail with an exception. ([#26881](https://github.com/sympy/sympy/pull/26881) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Fix a memory leak from lambdifying too many functions. ([#27223](https://github.com/sympy/sympy/pull/27223) by [@asmeurer](https://github.com/asmeurer))
 
   * `lambdify` now generates correct code for `Sum` instances running over multiple summation indices (nested sums). ([#27155](https://github.com/sympy/sympy/pull/27155) by [@bjodah](https://github.com/bjodah))
