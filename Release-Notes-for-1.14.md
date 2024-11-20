@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * Fixed a bug with `sympify` when infinite floats are passed. For example: `sympify(np.float32('inf'))`. ([#27287](https://github.com/sympy/sympy/pull/27287) by [@solvedbiscuit71](https://github.com/solvedbiscuit71))
+
   * Cache hashable_content in symbol ([#27251](https://github.com/sympy/sympy/pull/27251) by [@isuruf](https://github.com/isuruf))
 
   * Type hints have been added to improve type inference for code that uses sympy expressions. This should improve code completion and help tips for end users using an editor such as vscode that typically uses the pyright language server. ([#25103](https://github.com/sympy/sympy/pull/25103) by [@oscarbenjamin](https://github.com/oscarbenjamin))
