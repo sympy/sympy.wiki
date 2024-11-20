@@ -182,6 +182,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.wigner
+  * Numpy floats can be used with wigner_6j and wigner_9j functions ([#27288](https://github.com/sympy/sympy/pull/27288) by [@RushabhMehta2005](https://github.com/RushabhMehta2005))
+
   * Numpy floats can be used with wigner_3j ([#27228](https://github.com/sympy/sympy/pull/27228) by [@RushabhMehta2005](https://github.com/RushabhMehta2005))
 
   * Fixed a bug with inconsistent signs of real Gaunt coefficients, occurring for certain combination of orders ([#27167](https://github.com/sympy/sympy/pull/27167) by [@strawpants](https://github.com/strawpants))
