@@ -220,6 +220,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  *  Fixed handling of LaTeX-style symbols in test_lambdify_LaTeX_symbols_issue_23374  by accounting for possible  substitution with  Dummy symbols during lambdify. ([#27269](https://github.com/sympy/sympy/pull/27269) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
+
   * Added log10 to the list of C89 functions ([#27243](https://github.com/sympy/sympy/pull/27243) by [@kjakatter](https://github.com/kjakatter))
 
   - Fixed errors of `NumPyPrinter` from printing `Array` with more than 2 dimensions. For example, `NumPyPrinter().doprint(Array([[[1, 2, 3]]]))`. ([#27153](https://github.com/sympy/sympy/pull/27153) by [@sylee957](https://github.com/sylee957))
