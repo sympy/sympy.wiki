@@ -193,6 +193,9 @@ There are many changes in 1.13 (see below).
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
+  * Added new factor_system function to find all possible factor combinations
+     that satisfy a system of equations. ([#27169](https://github.com/sympy/sympy/pull/27169) by [@aasim-maverick](https://github.com/aasim-maverick))
+
   * minpoly no longer errors on unevaluate `exp` numbers (via import `_is_surd_sum`) ([#27075](https://github.com/sympy/sympy/pull/27075) by [@smichr](https://github.com/smichr))
 
   * `cancel` can accept a tuple or Tuple but it must now be of length 2; any other length will raise an error ([#27098](https://github.com/sympy/sympy/pull/27098) by [@smichr](https://github.com/smichr))
