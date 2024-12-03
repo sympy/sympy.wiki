@@ -296,6 +296,8 @@ There are many changes in 1.13 (see below).
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
 * solvers
+  * clarify wording in the docs that there are no current plans to remove `solve` ([#27343](https://github.com/sympy/sympy/pull/27343) by [@klmcwhirter](https://github.com/klmcwhirter))
+
   * better removal of redundant solutions from systems of equations ([#27020](https://github.com/sympy/sympy/pull/27020) by [@smichr](https://github.com/smichr))
 
   * positive-dimensional systems of polynomials which raised an error may now report a solution ([#27020](https://github.com/sympy/sympy/pull/27020) by [@smichr](https://github.com/smichr))
