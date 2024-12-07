@@ -308,6 +308,9 @@ There are many changes in 1.13 (see below).
 
   * Fix a bug with cornacchia(). Formerly diophantine() and diop_quadratic() may miss some solutions for quadratic equations. ([#26780](https://github.com/sympy/sympy/pull/26780) by [@zylipku](https://github.com/zylipku))
 
+* stats
+  * Fixed expectation calculation for Poisson Distribution ([#27347](https://github.com/sympy/sympy/pull/27347) by [@RushabhMehta2005](https://github.com/RushabhMehta2005))
+
 * tensor
   * `doit` is no longer automatically called on the result of `TensExpr.expand` ([#27103](https://github.com/sympy/sympy/pull/27103) by [@Kishore96in](https://github.com/Kishore96in))
 
