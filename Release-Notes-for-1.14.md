@@ -180,6 +180,8 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation and Tutorials ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.quantum
+  * Breaking change: The `IdentityOperator` class in `sympy.physics.quantum` has been deprecated. Please use `S.One` in the future as the multiplicative identity for quantum operators and states. ([#27397](https://github.com/sympy/sympy/pull/27397) by [@ellisonbg](https://github.com/ellisonbg))
+
   * All quantum expressions (operators and states) now have a proper free_symbols property, which is needed for them to work with Sum. ([#27395](https://github.com/sympy/sympy/pull/27395) by [@ellisonbg](https://github.com/ellisonbg))
 
   * qapply now handles Sum instances in quantum expressions. ([#27395](https://github.com/sympy/sympy/pull/27395) by [@ellisonbg](https://github.com/ellisonbg))
