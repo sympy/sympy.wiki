@@ -184,6 +184,16 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation and Tutorials ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.quantum
+  * Removed custom `__mul__` and `__pow__` methods from quantum classes. This logic has been replaced by `_constructor_postprocessor_mapping` based transforms that are more complete and consistent. ([#27407](https://github.com/sympy/sympy/pull/27407) by [@ellisonbg](https://github.com/ellisonbg))
+
+  * Created kinds for bras, kets and operators, with kind dispatch resolution. ([#27407](https://github.com/sympy/sympy/pull/27407) by [@ellisonbg](https://github.com/ellisonbg))
+
+  * All combinations of bras and kets are now consistently identified as inner/outer products, with inner products taking taking the highest priority when there is ambiguity. ([#27407](https://github.com/sympy/sympy/pull/27407) by [@ellisonbg](https://github.com/ellisonbg))
+
+  * TypeError is raised when trying to build tensor products using `*`, such as `Ket()*Ket()` or `Bra()*Bra()`. ([#27407](https://github.com/sympy/sympy/pull/27407) by [@ellisonbg](https://github.com/ellisonbg))
+
+  * Breaking change: `tensor_product_simp` and its helper functions have been deprecated as the transformations they apply are now handled automatically using `_constructor_postprocessor_mapping`. ([#27407](https://github.com/sympy/sympy/pull/27407) by [@ellisonbg](https://github.com/ellisonbg))
+
   * Breaking change: The `IdentityOperator` class in `sympy.physics.quantum` has been deprecated. Please use `S.One` in the future as the multiplicative identity for quantum operators and states. ([#27397](https://github.com/sympy/sympy/pull/27397) by [@ellisonbg](https://github.com/ellisonbg))
 
   * All quantum expressions (operators and states) now have a proper free_symbols property, which is needed for them to work with Sum. ([#27395](https://github.com/sympy/sympy/pull/27395) by [@ellisonbg](https://github.com/ellisonbg))
