@@ -96,6 +96,8 @@ There are many changes in 1.13 (see below).
   - Fixed an issue where `init_printing` did not pass settings specific to the user-provided pretty printer. For example, when using `init_printing(use_latex=False, pretty_printer=my_pretty_printer, applied_func_with_no_args=False)`, the custom option `applied_func_with_no_args` is now correctly propagated to the custom pretty printer. ([#26997](https://github.com/sympy/sympy/pull/26997) by [@sylee957](https://github.com/sylee957))
 
 * matrices
+  * Fixed the LU solver to correctly handle noncommutative matrix entries ([#27437](https://github.com/sympy/sympy/pull/27437) by [@akhmerov](https://github.com/akhmerov))
+
   * Added qr method for DomainMatrix to compute the QR decomposition. ([#27352](https://github.com/sympy/sympy/pull/27352) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
 
   * Added a Division-based qr method for DDM to handle domain-aware QR decomposition. ([#27352](https://github.com/sympy/sympy/pull/27352) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
