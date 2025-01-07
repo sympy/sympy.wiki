@@ -34,6 +34,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * Changed adjoint of a commutative expression to be the same as conjugate (and transpose is the same as the original) ([#27422](https://github.com/sympy/sympy/pull/27422) by [@akhmerov](https://github.com/akhmerov))
+
   * Fixed rewrite(abs) to call rewrite(Abs), ensuring consistent behavior. ([#27325](https://github.com/sympy/sympy/pull/27325) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
 
   * Fixed a bug with `sympify` when infinite floats are passed. For example: `sympify(np.float32('inf'))`. ([#27287](https://github.com/sympy/sympy/pull/27287) by [@solvedbiscuit71](https://github.com/solvedbiscuit71))
@@ -96,6 +98,8 @@ There are many changes in 1.13 (see below).
   - Fixed an issue where `init_printing` did not pass settings specific to the user-provided pretty printer. For example, when using `init_printing(use_latex=False, pretty_printer=my_pretty_printer, applied_func_with_no_args=False)`, the custom option `applied_func_with_no_args` is now correctly propagated to the custom pretty printer. ([#26997](https://github.com/sympy/sympy/pull/26997) by [@sylee957](https://github.com/sylee957))
 
 * matrices
+  * Fixed adjoint of a matrix containing operators to apply adjoint to the operators instead of conjugate. ([#27422](https://github.com/sympy/sympy/pull/27422) by [@akhmerov](https://github.com/akhmerov))
+
   * Fixed the LU solver to correctly handle noncommutative matrix entries ([#27437](https://github.com/sympy/sympy/pull/27437) by [@akhmerov](https://github.com/akhmerov))
 
   * Added qr method for DomainMatrix to compute the QR decomposition. ([#27352](https://github.com/sympy/sympy/pull/27352) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
