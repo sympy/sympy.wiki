@@ -25,6 +25,8 @@ There are many changes in 1.13 (see below).
 ## Changes
 
 * codegen
+  * new classes mapping to numpy's functions: amin, amax, minimum, maximum ([#27481](https://github.com/sympy/sympy/pull/27481) by [@bjodah](https://github.com/bjodah))
+
   * Added `isinf` in `.codegen.cfunctions`. ([#26794](https://github.com/sympy/sympy/pull/26794) by [@bjodah](https://github.com/bjodah))
 
 * combinatorics
