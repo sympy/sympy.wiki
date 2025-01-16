@@ -367,6 +367,8 @@ There are many changes in 1.13 (see below).
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
 
 * utilities
+  * lambdify now maps Min and Max to the numpy functions minimum and maximum. ([#27483](https://github.com/sympy/sympy/pull/27483) by [@bjodah](https://github.com/bjodah))
+
   * It is now possible to pickle expressions containing undefined functions (like `Function('f')`). Previously trying to pickle such expressions would fail with an exception. ([#26881](https://github.com/sympy/sympy/pull/26881) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   - Fix a memory leak from lambdifying too many functions. ([#27223](https://github.com/sympy/sympy/pull/27223) by [@asmeurer](https://github.com/asmeurer))
