@@ -183,6 +183,8 @@ There are many changes in 1.13 (see below).
   * Added support to use `StateSpace` with `Series` and `MIMOSeries`. ([#26647](https://github.com/sympy/sympy/pull/26647) by [@abhiphile](https://github.com/abhiphile))
 
 * physics.mechanics
+  * Add a redirect to the top level explanation page from the old url in the reference section. ([#27500](https://github.com/sympy/sympy/pull/27500) by [@moorepants](https://github.com/moorepants))
+
   * KanesMethod requires linear speed constraints, but it does not check whether they indeed are linear. Using _linear_eq_to_matrix_ instead of the Jacobian serves two purposes: 1) it makes solving the constraints faster and 2) it will raise an error in the speed constraints are not linear. ([#26900](https://github.com/sympy/sympy/pull/26900) by [@Peter230655](https://github.com/Peter230655))
 
   * Updated the bicycle model example in the documentation to produce correct results and improve the explanation and formatting. ([#26921](https://github.com/sympy/sympy/pull/26921) by [@moorepants](https://github.com/moorepants))
@@ -211,6 +213,8 @@ There are many changes in 1.13 (see below).
   * A bug in Qubit.measure_all_oneshot was fixed. Previously measuring `measure_all_oneshot(Qubit(0))` would return incorrectly `|01>`. Now `Qubit.measure_all_oneshot(Qubit(0))` returns correct results `|0>` ([#27105](https://github.com/sympy/sympy/pull/27105) by [@groncarolo](https://github.com/groncarolo))
 
 * physics.vector
+  * Add a redirect to the top level explanation page from the old url in the reference section. ([#27500](https://github.com/sympy/sympy/pull/27500) by [@moorepants](https://github.com/moorepants))
+
   * A bug in pretty printing of vectors was fixed. Previously an exception would be raised when printing the zero vector. ([#26801](https://github.com/sympy/sympy/pull/26801) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
