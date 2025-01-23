@@ -67,6 +67,8 @@ There are many changes in 1.13 (see below).
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
 * functions
+  * Fixed a bug in `dmp_shift` to handle zero elements correctly. ([#27506](https://github.com/sympy/sympy/pull/27506) by [@leomanga](https://github.com/leomanga))
+
   * Fixed and improved some inequality simplifications for floor and ceiling ([#27388](https://github.com/sympy/sympy/pull/27388) by [@kjakatter](https://github.com/kjakatter))
 
   * Optimize `quadratic_congruence` ([#27241](https://github.com/sympy/sympy/pull/27241) by [@Mivik](https://github.com/Mivik))
