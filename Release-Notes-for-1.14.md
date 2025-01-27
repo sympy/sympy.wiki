@@ -24,6 +24,9 @@ There are many changes in 1.13 (see below).
 
 ## Changes
 
+* assumptions
+  * Fixed incorrect output for `ask(Q.composite(x), Q.integer(y) & Q.positive(y) & ~Q.prime(y))`, making sure that a non-prime positive integer is not necessarily composite. ([#27463](https://github.com/sympy/sympy/pull/27463) by [@anandkaranubc](https://github.com/anandkaranubc))
+
 * codegen
   * new classes mapping to numpy's functions: amin, amax, minimum, maximum ([#27481](https://github.com/sympy/sympy/pull/27481) by [@bjodah](https://github.com/bjodah))
 
