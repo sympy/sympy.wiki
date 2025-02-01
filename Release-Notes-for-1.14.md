@@ -41,6 +41,8 @@ There are many changes in 1.13 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * A bug in Relational was fixed. Previously operations involving an expression like `Eq(y < 1, True)` might raise an exception. ([#27541](https://github.com/sympy/sympy/pull/27541) by [@bjodah](https://github.com/bjodah))
+
   * Changed adjoint of a commutative expression to be the same as conjugate (and transpose is the same as the original) ([#27422](https://github.com/sympy/sympy/pull/27422) by [@akhmerov](https://github.com/akhmerov))
 
   * Fixed rewrite(abs) to call rewrite(Abs), ensuring consistent behavior. ([#27325](https://github.com/sympy/sympy/pull/27325) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
