@@ -146,6 +146,8 @@ There are many changes in 1.13 (see below).
   * Speed up `_primepi` ([#26710](https://github.com/sympy/sympy/pull/26710) by [@haru-44](https://github.com/haru-44))
 
 * parsing
+  - Fixed an issue for lark parser that factorials with multiplication is parsed with ambiguity. For example, $12! \times 12!$. ([#27540](https://github.com/sympy/sympy/pull/27540) by [@sylee957](https://github.com/sylee957))
+
   - Fixed an issue that `parse_expr` with `evaluate=False` did not handle chained equation or inequality comparisons. For example, `parse_expr("0 < x < 100", evaluate=False)` should now work. ([#27102](https://github.com/sympy/sympy/pull/27102) by [@sylee957](https://github.com/sylee957))
 
   * Introduced matrix and literal complex number parsing. ([#26098](https://github.com/sympy/sympy/pull/26098) by [@8vasu](https://github.com/8vasu))
