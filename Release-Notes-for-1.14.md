@@ -25,6 +25,8 @@ There are many changes in 1.13 (see below).
 ## Changes
 
 * assumptions
+  * Fixed a bug in the `ask` function where `Q.algebraic` queries did not handle three-valued logic correctly. This ensures the behavior is consistent when handling cases with undefined truth values. ([#27511](https://github.com/sympy/sympy/pull/27511) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
   * Make ```ask(Q.real(n**p), Q.positive(p) & Q.negative(n))``` give ```None``` instead of incorrectly giving ```False``` ([#27489](https://github.com/sympy/sympy/pull/27489) by [@GaganMishra305](https://github.com/GaganMishra305))
 
   * Fixed incorrect output for `ask(Q.composite(x), Q.integer(y) & Q.positive(y) & ~Q.prime(y))`, making sure that a non-prime positive integer is not necessarily composite. ([#27463](https://github.com/sympy/sympy/pull/27463) by [@anandkaranubc](https://github.com/anandkaranubc))
