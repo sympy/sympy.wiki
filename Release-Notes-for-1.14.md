@@ -225,6 +225,9 @@ There are many changes in 1.13 (see below).
 
   * A bug in Qubit.measure_all_oneshot was fixed. Previously measuring `measure_all_oneshot(Qubit(0))` would return incorrectly `|01>`. Now `Qubit.measure_all_oneshot(Qubit(0))` returns correct results `|0>` ([#27105](https://github.com/sympy/sympy/pull/27105) by [@groncarolo](https://github.com/groncarolo))
 
+* physics.secondquant
+  * Add support for Dagger of a Function ([#27530](https://github.com/sympy/sympy/pull/27530) by [@Matt-Ord](https://github.com/Matt-Ord))
+
 * physics.vector
   * Add a redirect to the top level explanation page from the old url in the reference section. ([#27500](https://github.com/sympy/sympy/pull/27500) by [@moorepants](https://github.com/moorepants))
 
