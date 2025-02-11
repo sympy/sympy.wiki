@@ -238,6 +238,10 @@ There are many changes in 1.13 (see below).
   * Moved files in the API Reference to Explanation ([#26727](https://github.com/sympy/sympy/pull/26727) by [@eh111eh](https://github.com/eh111eh))
 
 * physics.wigner
+  * Explained how to index the matrices output by `wigner_d` and `wigner_d_small`. ([#27583](https://github.com/sympy/sympy/pull/27583) by [@moble](https://github.com/moble) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Noted discrepancy in angles compared to cited reference. ([#27583](https://github.com/sympy/sympy/pull/27583) by [@moble](https://github.com/moble) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Numpy floats can be used with wigner_6j and wigner_9j functions ([#27288](https://github.com/sympy/sympy/pull/27288) by [@RushabhMehta2005](https://github.com/RushabhMehta2005))
 
   * Numpy floats can be used with wigner_3j ([#27228](https://github.com/sympy/sympy/pull/27228) by [@RushabhMehta2005](https://github.com/RushabhMehta2005))
