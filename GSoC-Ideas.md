@@ -40,8 +40,14 @@ worth of coding, if it is not too much work, and if it is within the scope of
 our project.
 
 Please be aware that some ideas are specifically [out of scope for
-SymPy](#non-ideas) and may be a better fit for other GSoC organizations.
-
+SymPy](#non-ideas) and may be a better fit for other GSoC organizations. Also
+be aware that ideas that propose completely new modules to SymPy are less
+likely to be accepted, unless they have already been mentioned on this page or
+somewhere in the SymPy issue tracker. This is because most of the things that
+are in-scope for SymPy already have at least a partial implementation in a
+submodule in SymPy. However, many of these things are not fleshed out very
+well yet and doing so can often make a good project. If you are unsure, it
+doesn't hurt to ask us.
 
 # Potential Mentors
 
@@ -49,6 +55,11 @@ If you are willing to mentor, please add yourself here. Also please register at
 https://summerofcode.withgoogle.com and add your email that you registered
 with. Finally, list your name with any
 projects below that you would be willing to mentor.
+
+(Note from Aaron, the org admin: if your name is on this list, I'm assuming
+you're willing to either mentor or at least help review applications. If you
+aren't able to help this year, please remove your name from the list. If you
+have any questions about mentoring feel free to email me.)
 
 * Aaron Meurer - asmeurer@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
@@ -1826,6 +1837,10 @@ code base but related. See https://github.com/pydy/pydy/wiki/GSoC-2016-Ideas.
 Every year, people ask about implementing various things that we have already
 decided do not belong in SymPy. Among these are:
 
+- Out-of-scope ideas. SymPy is primarily a symbolic mathematics software.
+  Ideas that are not related to **symbolic** mathematics are generally out of
+  scope (with the exception of related topics like plotting or code
+  generation, which are already mentioned here).
 - Graph theory. The [NetworkX](http://networkx.github.com/) package already
   does a great job of graph theory in Python. If you are interested in working
   in graph theory, you should contact them.
