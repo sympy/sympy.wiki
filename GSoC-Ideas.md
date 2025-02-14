@@ -110,7 +110,8 @@ doctoc --title " " GSoC-Ideas.md
   - [Optimize floating point expressions](#optimize-floating-point-expressions)
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
-  - [Other ODE ideas](#other-ode-ideas)
+  - [Rule-based symbolic integration](#rule-based-symbolic-integration)
+  - [ODE ideas](#ode-ideas)
   - [Improving Series Expansions & Limit Computations](#improving-series-expansions--limit-computations)
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
   - [Efficient Groebner bases and their applications](#efficient-groebner-bases-and-their-applications)
@@ -177,8 +178,8 @@ difficulty)
 
 **Project Length**
 
-Whether this project is appropriate for a 175 hours or 350 hours GSoC project,
-or both.
+Whether this project is appropriate for a 90, 175, or 350 hours GSoC project.
+The same idea can have different project length sub-ideas.
 
 NOTE: This section is required by Google. Be sure to include it for
 any idea!
@@ -565,7 +566,74 @@ with Aaron Meurer (asmeurer).
 
 350 hours.
 
-## Other ODE ideas
+## Rule-based symbolic integration
+
+**Idea**
+
+Symbolic integration can also be performed with a "rule-based" system, which
+pattern matches the integrand against a set of known integrals uses them to
+return a result. This is a different approach to the Risch algorithm discussed
+in the previous approach, and is generally seen as complementary to it. For
+instance, the Risch algorithm can handle very complex expressions but it can
+only work with elementary integrals. Rule-based systems are limited to
+expressions that can match the given set or rules, but it can work with a
+large set of special functions.
+
+**Status**
+
+The main work here is a software called [RUBI](https://rulebasedintegration.org/), which is a rule-based
+integration system written in Wolfram Language. Several previous GSoC projects
+have worked on integrating RUBI in SymPy, but this work has not yet been
+successfully completed.
+
+See
+
+- [[GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator]]
+- [GSoC 2018 Rubi Final Report](https://github.com/ashishkg0022/Gsoc-proposal-Rubi/wiki/GSoC-2018-Rubi-Final-Report)
+- [[Improving-Rule-Based-Integrator]]
+- Tracking issue [#12233](https://github.com/sympy/sympy/issues/12233)
+
+The RUBI code that has been written is now at https://github.com/sympy/rubi.
+The primary issue with it is that RUBI is very large and the Python
+translation is too slow to be useful.
+
+RUBI also involves using MatchPy (see [Enhancing the flexibility of
+MatchPy](#enhancing-the-flexibility-of-matchpy)), which enables the sort of
+Mathematica-style pattern matching needed for integration.
+
+Because previous projects have failed to integrate the entirety of RUBI due to
+its size, a project working on RUBI should focus on integrating parts of it at
+a time.
+
+SymPy also has a separate module called
+[manualintegrate](https://github.com/sympy/sympy/blob/master/sympy/integrals/manualintegrate.py)
+which implements a pattern-based integration system. It only has a limited of
+patterns right now, but could be extended. A potential project could just be
+to extend manualintegrate and not involve RUBI.
+
+**Involved Software**
+
+- MatchPy
+- RUBI
+
+**Difficulty**
+
+Intermediate to difficult
+
+**Prerequisite Knowledge**
+
+If working on RUBI knowledge of Mathematica code will be useful, but not
+required. Prior knowledge of special functions will be useful, but can also
+quite easily be learned.
+
+**Project Length**
+
+For anything involving RUBI, this should be 350 hours.
+
+Smaller 175 or even 90 hour projects to just improve manualintegrate are
+possible. Discuss with us.
+
+## ODE ideas
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
