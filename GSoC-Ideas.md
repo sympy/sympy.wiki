@@ -10,37 +10,6 @@ If you want to pursue an idea listed here, you should contact us on our
 to always ask about these ideas to get the latest information about what is
 implemented and what exactly has to be done.**
 
-The list is organized as follows:
-
-<dl>
-  <dt>High Priority Projects</dt>
-  <dd>Projects that are considered important in our roadmap.</dd>
-
-  <dt>Mathematics Projects</dt>
-  <dd>Well developed ideas of interest for us, however they do not block the
-  release of the next major version of SymPy. These require deep understanding
-  of the mathematics in question.</dd>
-
-  <dt>Physics Projects</dt>
-  <dd>Well developed ideas of interest for us, however they do not block the
-  release of the next major version of SymPy. A number of well developed
-  modules dealing with classical and modern physics are being developed as part
-  of SymPy.</dd>
-
-  <dt>Computer Science, Graphics, and Infrastructure Projects</dt>
-  <dd>These ideas enhance the core capabilities of SymPy.</dd>
-
-  <dt>SymEngine Projects</dt>
-  <dd>These ideas support the C++ based project SymEngine. SymEngine provides
-  core symbolic capabilities at very fast speeds. It will eventually provide an
-  optional core for SymPy to improve its computation speeds.</dt>
-
-  <dt>Idea Prompts</dt>
-  <dd>List in a "brainstorming" style that has <em>many</em> nice project
-  ideas. Each of the above projects were born in this list. Read it carefully
-  as the most interesting projects may come from there.</dd>
-</dl>
-
 The order of ideas in this list has no bearing to the chances of an idea to be
 accepted. All of them are equally good and your chances depend on the quality
 of your application. Also do not worry if there are no mentors assigned to a given idea. If the application is good, we will find a mentor. As already said, you can very well submit your own idea
@@ -70,35 +39,9 @@ it is already been implemented, if it is enough work to constitute a summer's
 worth of coding, if it is not too much work, and if it is within the scope of
 our project.
 
-**Please use the below Idea Template to Mention Ideas:**
+Please be aware that some ideas are specifically [out of scope for
+SymPy](#non-ideas) and may be a better fit for other GSoC organizations.
 
-## Title
-
-**Idea**
-
-(Specify your idea with proper explanation)
-
-**Status**
-
-(What is the Status of this Idea in the Sympy Community currently, previous
-work done and Issues)
-
-**Involved Software**
-
-(Any other Software Involved that would be required to implement your idea)
-
-**Difficulty**
-
-(Advanced, Intermediate, or Beginner and any specific comments on the
-difficulty)
-
-**Prerequisite Knowledge**
-
-(Any prerequisite knowledge or approach needed)
-
-**Project Length**
-
-Whether this project is appropriate for a 175 hours or 350 hours GSoC project, or both.
 
 # Potential Mentors
 
@@ -192,6 +135,43 @@ doctoc --title " " GSoC-Ideas.md
 - [Non-Ideas](#non-ideas)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
+**Mentors, please use the following template to add ideas to this page:**
+
+```
+## Title
+
+**Idea**
+
+(Specify your idea with proper explanation)
+
+**Status**
+
+(What is the Status of this Idea in the Sympy Community currently, previous
+work done and Issues)
+
+**Involved Software**
+
+(Any other Software Involved that would be required to implement your idea)
+
+**Difficulty**
+
+(Advanced, Intermediate, or Beginner and any specific comments on the
+difficulty)
+
+**Prerequisite Knowledge**
+
+(Any prerequisite knowledge or approach needed)
+
+**Project Length**
+
+Whether this project is appropriate for a 175 hours or 350 hours GSoC project,
+or both.
+
+NOTE: This section is required by Google. Be sure to include it for
+any idea!
+```
 
 # High Priority
 
