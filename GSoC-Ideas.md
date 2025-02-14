@@ -48,7 +48,7 @@ not listed here.
 
 ## Project length
 
-GSoC allows three different project lengths, 90 hours, 175, 
+GSoC allows three different project lengths, 90 hours, 175,
 hours and 350 hours. The ideas below specify which project length is the best fit.
 
 In some cases, it may be possible to extend a smaller project into a larger one by extending the ideas of what can be done in the project.
@@ -146,7 +146,6 @@ doctoc --title " " GSoC-Ideas.md
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 
 - [High Priority](#high-priority)
   - [Polynomial GCD](#polynomial-gcd)
@@ -327,16 +326,6 @@ Number theory, Boolean algebra, etc.
 **Project Length**
 
 350 hours
-
-## Speed: Improve SymEngine - SymPy Integration
-
-SymPy can be slow. SymEngine provides a very fast implementation of core symbolic algorithms, and SymPy should use it to gain speed.
-
-See here for more details:
-
-https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-sympy-integration
-
-Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
 
 # Mathematics Projects
 
@@ -643,7 +632,7 @@ This includes numerous smaller subprojects and is more of a bug burn down projec
     * [issue 1](https://github.com/sympy/sympy/issues/22836)
     * Read through [discussion](https://github.com/sympy/sympy/pull/22247#issuecomment-977811355) & comments for fixing [issue](https://github.com/sympy/sympy/issues/21315)
     * Fix _eval_subs method to hanlde [issue 1](https://github.com/sympy/sympy/issues/19120), [issue 2](https://github.com/sympy/sympy/issues/10290), [issue 3](https://github.com/sympy/sympy/issues/7872), [issue 4](https://github.com/sympy/sympy/issues/15915)
-  * Fix limit computations for piecewise functions 
+  * Fix limit computations for piecewise functions
     * revamp work on [PR](https://github.com/sympy/sympy/pull/22339) and test properly, [relevant issue](https://github.com/sympy/sympy/issues/24127)
   * All other problems, which are described in wiki page about [series](UD-series) and
     [current situation](UD-series-situation)
@@ -1466,7 +1455,7 @@ For example: "Solve dy/dx = y with y(0) = 1 and evaluate the solution at x = 2."
   * Integrating the function using integrate().
   * Calculating the moments of the area using integrate() again (with appropriate weighting functions).
   * Calculating the centroid coordinates by dividing the moments by the area.
-  
+
 For example: "Find the area under the curve y = x^3 from x = 0 to x = 2 and then find the x-coordinate of the centroid of that area."
 
 These examples demonstrate the need for an LLM agent that can orchestrate multiple function calls within SymPy to solve more complex mathematical problems. The agent needs to understand the dependencies between different operations and handle intermediate results effectively. This capability is beyond the scope of simple one-to-one function call mappings and requires the more sophisticated approach proposed in this project.
@@ -1866,6 +1855,8 @@ LFortran.
 
 350 hours.
 
+<!--
+
 # SymEngine Projects
 
 [SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ symbolic
@@ -1934,7 +1925,6 @@ One needs to go through the code of the currently existing Polynomial module in 
 
 350 hours.
 
-<!--
 ## Full fledged Calculus module for SymEngine
 
 **Idea**
@@ -1988,7 +1978,6 @@ Intermediate
 **Prerequisite Knowledge**
 
 **Project Length**
--->
 
 ## Improve SymPy integration
 
@@ -2080,6 +2069,18 @@ The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/
 **Project Length**
 
 350 hours.
+
+## Speed: Improve SymEngine - SymPy Integration
+
+SymPy can be slow. SymEngine provides a very fast implementation of core symbolic algorithms, and SymPy should use it to gain speed.
+
+See here for more details:
+
+https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-sympy-integration
+
+Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
+
+-->
 
 # Idea Prompts
 
