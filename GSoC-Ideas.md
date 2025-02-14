@@ -257,7 +257,7 @@ This project should do the following:
   up to warn for performance regressions on PRs.
 - Make improvements to SymPy to improve performance issues found
   throughout the project.
-- Improve the usability of the current GitHub Actions bot that adds benchmarks outputs to pull requests. 
+- Improve the usability of the current GitHub Actions bot that adds benchmarks outputs to pull requests.
 
 Some prior art:
 
@@ -1734,7 +1734,14 @@ The idea is to explore adding hypothesis testing to SymPy. We should start
 small, ideally with a function that is already well tested and has relatively
 easy to generate inputs. From there we can expand the testing.
 
-Experimental hypothesis support has been added to SymPy, but so far only a few functions are tested. Work on this project will involve adding tests to more functions, adding more hypothesis strategies for different kinds of inputs, and reporting and potentially fixing any SymPy bugs that you find along the way.
+Some work has begun on this but hypothesis is currently only used in a couple
+of tests (search the sympy codebase for "hypothesis" to see where it is
+currently used). However, we would like for much larger fractions of the tests
+to use hypothesis.
+
+Work on this project will involve adding tests to more functions, adding more
+hypothesis strategies for different kinds of inputs, and reporting and
+potentially fixing any SymPy bugs that you find along the way.
 
 It's expected that throughout this process you will find many bugs in SymPy.
 You may end up spending a lot of time in this project debugging failures,
@@ -1742,7 +1749,7 @@ fixing bugs, or working around bugs that are not so easily fixed.
 
 **Status**
 
-SymPy has some basic hypothesis tests, which demonstrate a proof-of-concept of using it. However, the usage could be expanded significantly, as only a handful of functions currently have hypothesis tests. 
+SymPy has some basic hypothesis tests, which demonstrate a proof-of-concept of using it. However, the usage could be expanded significantly, as only a handful of functions currently have hypothesis tests.
 
 **Involved Software**
 
