@@ -126,7 +126,6 @@ projects below that you would be willing to mentor.
 * Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
 * Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
 * Mohit Gupta - mohitgupta6678@gmail.com
-* Sam Brockie - sambrockie@icloud.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`, `sympy.codegen`, `sympy.utilities.lambdify`/`codegen`/`autowrap`)
 * Nikhil Maan - nikhilmaan22@gmail.com
 * Davide Sandonà - sandona.davide@gmail.com (for `sympy.plotting`)
 * Advait Pote - apote2050@gmail.com (for `sympy.physics.continuum_mechanics`)
@@ -1064,15 +1063,15 @@ The following project ideas are in approximate order of priority.
 
 **Idea**
 
-We would like an ecosystem in which you can define/create your mechanical system
-in a general way using joints, bodies, forces, torques, etc., compute the
-equations of motion based on different methods like `LagrangesMethod` and
+We would like an ecosystem in which you can define/create your mechanical
+system in a general way using joints, bodies, forces, torques, etc., compute
+the equations of motion based on different methods like `LagrangesMethod` and
 `KanesMethod`, to be used in numerical purposes, like simulations and
 optimizations.
 
 The above is the general picture for which a lot of work has been done over the
-years on the different parts. However, some parts are disjoint while other parts
-are still missing or should almost be entirely replaced.
+years on the different parts. However, some parts are disjoint while other
+parts are still missing or should almost be entirely replaced.
 
 Note that defining/creating the mechanical system falls into two other projects,
 namely:
@@ -1112,7 +1111,7 @@ offer are:
 - A general representation of the equations of motion and the algebraic
   constraints.
 - Methods to code generate the functions to be used in simulation purposes, like
-  with `scipy.integrate.odeint` and `scikits.odes.dae`.
+  with `scipy.integrate.solve_ivp` and `scikits.odes.dae`.
 - It should use `sympy.physics.mechanics.system.System` for the basic system
   information. It could possibly have multiple methods to be instantiated, like
   a normal `__init__` where all equations and things need to be provided as is
@@ -1190,11 +1189,11 @@ Currently we have basic equation of motion generation with automated Kane's and
 Lagrange's methods. These methods work well but can take many minutes to
 complete for hard problems. The algorithms that derive these equations of
 motion can be improved in both speed of computation and the resulting
-simplification of the equations of motion. This project would involve cleaning
-up the code base, profiling to find the slow functions, and digging into the
-SymPy codebase for trigonometric simplification and other relevant function
-calls to speed up the EoM generation. These modification will help speed up
-both the entire SymPy codebase and the Mechanics package.
+simplification of the equations of motion. This project would involve profiling
+to find the slow functions and speeding up the slow parts. This may involve
+digging into the SymPy codebase for trigonometric simplification and other
+relevant function calls to speed up the EoM generation. These modification will
+help speed up both the entire SymPy codebase and the Mechanics package.
 
 **Status**
 
@@ -1214,7 +1213,43 @@ There are no prequisites to this project.
 
 **Project Length**
 
-350 hours.
+175 or 350 hours.
+
+## Classical Mechanics: Implement Wrapping Geometry and Pathways for Musculoskeletal Modeling
+
+**Idea**
+
+SymPy Mechanics includes classes to manage how forces and torques act on
+connected bodies when the path of action is a complex pathway that wraps over
+geometric features. This is critical for accurate musculotendon force
+generation. The [Biomechanical Model
+Example](https://docs.sympy.org/dev/tutorials/physics/biomechanics/biomechanical-model-example.html)
+shows a simple cylindrical wrapping of a muscle around the elbow. This idea
+involves adding more wrapping surfaces and pathways that are useful for
+musculoskeletal modeling.
+
+**Status**
+
+- [Cylinder and sphere wrapping geometry
+  exist](https://docs.sympy.org/dev/modules/physics/mechanics/api/wrapping_geometry.html)
+- [Linear and obstacle pathway
+  exist](https://docs.sympy.org/dev/modules/physics/mechanics/api/pathway.html#sympy.physics.mechanics.pathway.WrappingPathway)
+
+**Involved Software**
+
+Python, Git
+
+**Difficulty**
+
+Beginner to intermediate
+
+**Prerequisite Knowledge**
+
+This project requires basic understanding geometry, forces, and anatomy.
+
+**Project Length**
+
+175 to 350 hours.
 
 ## Classical Mechanics: Implement Specific Forces and Torques
 
@@ -1224,16 +1259,19 @@ Many forces and torques still have to be manually created by the user. It would
 be helpful if we had a set of typical and common forces and torques. Some
 possible examples:
 
-- Linear and nonlinear springs and dampers
-- Contact force models
-- Musculotendon models, like the Hill type muscle model
 - Actuator forces and torques
 - Aerodynamic forces
+- Contact force models
+- Friction force models
+- Linear and nonlinear springs and dampers
+- Musculotendon models, like the Hill type muscle model
+- Controller forces (like PID or full state feedback)
 
 Some kind of force and torque objects will likely be needed as well as symbolic
 mathematical descriptions of the force and torque models. The forces and
 torques should work with SymPy's code generation to generate efficient and
-robust numerical codes.
+robust numerical codes. Here is a [soft introduction to forces and
+torques](https://moorepants.github.io/learn-multibody-dynamics/loads.html).
 
 **Status**
 
@@ -1243,8 +1281,11 @@ robust numerical codes.
 - Sam Brockie implemented an abstract base class to define actuators and
   implemented several types of actuators, like a `LinearSpring` and
   `LinearDamper`, refer to [#25518](https://github.com/sympy/sympy/pull/25518).
-- Sam Brockie has done a lot of work on muscle forces and actuators, refer to
-  [#24240](https://github.com/sympy/sympy/issues/24240).
+- Sam Brockie implemented base classes for Musculotendon force generators,
+  refer to the [musculotendon
+  API](https://docs.sympy.org/dev/modules/physics/biomechanics/api/musculotendon.html)
+- Hwayeon Kang implemented [CoulombKineticFriction and
+  DuffingSpring](https://docs.sympy.org/dev/modules/physics/mechanics/api/actuator.html#sympy.physics.mechanics.actuator.CoulombKineticFriction)
 
 Some load types that could be worked on are:
 - Contact force models
@@ -1355,76 +1396,6 @@ motion with the aforementioned Featherstone or Jain methods.
 **Project Length**
 
 350 hours.
-
-<!---
-## Classical Mechanics: Bug Burn Down
-
-**Idea**
-
-The idea is to address and close as many of the open issues regarding the
-`sympy.physics.vector` and `sympy.physics.mechanics` packages. The issues are
-found under the two labels:
-
-- https://github.com/sympy/sympy/labels/physics.vector
-- https://github.com/sympy/sympy/labels/physics.mechanics
-
-**Status**
-
-The status of each issue can be found in the issue itself. There are about 60
-issues.
-
-**Involved Software**
-
-Python, Git
-
-**Difficulty**
-
-Easy to Advanced
-
-**Prerequisite Knowledge**
-
-Familiarity with SymPy and dynamics.
-
-**Project Length**
-
-175 or 350 hours.
-
-## Classical Mechanics: Efficient Equation of Motion Generation with C++
-
-**Idea**
-
-Recently, a C++ implementation of the SymPy core has matured (SymEngine). Use
-of this library could significantly increase the speed of derivation of the
-equations of motion of complex multibody systems. This project would be
-dedicated to ensuring SymEngine worked with all operations typically used in
-the sympy.physics.vector and sympy.physics.mechanics packages. Work is needed
-to add in core data types and algorithms in SymEngine to mimic the equivalent
-in SymPy and work will need to be done to provide seamless wrappers for
-optional use in SymPy. Large benchmark multibody problems would be developed in
-Python to test the speed.
-
-**Status**
-
-There has been some work on this in the SymEngine project. There are some
-benchmarks that test matrix differentiation speed and the like. Please ask on
-the mailing list about the previous work.
-
-**Involved Software**
-
-C++, Python, CMake, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-There are no prequisites to this project.
-
-**Project Length**
-
-350 hours.
---->
 
 # Computer Science, Graphics, and Infrastructure Projects
 
