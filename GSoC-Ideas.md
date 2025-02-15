@@ -89,6 +89,7 @@ have any questions about mentoring feel free to email me.)
 * Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
 * Ishan Pandhare - ishan9096137017@gmail.com
 * Peter Stahlecker - peter.stahlecker@gmail.com (for `sympy.physics.mechanics` (Kane's method)`)
+* Hwayeon Kang - hwayeonniii@gmail.com (for `sympy.physics.mechanics`)
 
 # Table of Contents
 
