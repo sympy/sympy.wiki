@@ -1223,7 +1223,7 @@ This project requires basic understanding geometry, forces, and anatomy.
 
 **Project Length**
 
-175 to 350 hours.
+90, 175, or 350 hours (depends on how many features you'd like to implement)
 
 ## Classical Mechanics: Implement Specific Forces and Torques
 
@@ -1282,7 +1282,7 @@ This project requires basic understanding of dynamics and numerical methods.
 
 **Project Length**
 
-350 hours.
+90, 175, or 350 hours (depends on how many features you'd like to implement)
 
 ## Classical Mechanics: Constructing Systems From Bodies and Joints
 
@@ -1320,7 +1320,7 @@ Python, Git
 
 **Difficulty**
 
-Advanced
+Intermediate to Advanced
 
 **Prerequisite Knowledge**
 
@@ -1330,7 +1330,7 @@ method.
 
 **Project Length**
 
-350 hours.
+90, 175, or 350 hours
 
 ## Classical Mechanics: Implement an O(N) Equations of Motion Method
 
