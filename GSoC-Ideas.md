@@ -145,7 +145,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Parsing Fortran code to SymPy](#parsing-fortran-code-to-sympy)
 - [Idea Prompts](#idea-prompts)
 - [Other Related Projects](#other-related-projects)
-  - [PyDy](#pydy)
 - [Non-Ideas](#non-ideas)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -2017,14 +2016,6 @@ LFortran.
   these, nevertheless there is more work possible to improve the solver.
 
 # Other Related Projects
-
-## PyDy
-
-The classical mechanics package is tightly coupled with the PyDy project which
-enhances the mechanics package with numeric and visualization capabilities. All
-of the ideas for `sympy.physics.vector` and `sympy.physics.mechanics` are
-listed on the PyDy wiki in addition to other projects that are not in the SymPy
-code base but related. See https://github.com/pydy/pydy/wiki/GSoC-2016-Ideas.
 
 # Non-Ideas
 
