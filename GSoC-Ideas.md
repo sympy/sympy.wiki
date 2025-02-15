@@ -134,6 +134,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Official LLM Tool Agent for SymPy](#official-llm-tool-agent-for-sympy)
   - [Enhancing the flexibility of MatchPy](#enhancing-the-flexibility-of-matchpy)
   - [Code Generation](#code-generation)
+  -[Code Generation: Efficient Jacobian and Hessian Evaluation for Optimization and ODE Integration](#code-generation-efficient-jacobian-and-hessian-evaluation-for-optimization-and-ode-integration)
   - [Parsing](#parsing)
   - [Improve the plotting module](#improve-the-plotting-module)
   - [Documentation tooling](#documentation-tooling)
@@ -1544,7 +1545,7 @@ Similarly, when numerically integrating ordinary differential equations, the
 Jacobian of the integrand  (and its sparsity information) can be useful for the
 integration algorithms.
 
-``python
+```python
 rhs = [
     v(t),
     (-sign(v(t))*B*v(t)**2 - k*x(t) - c*v(t) + A*sin(w*t))/m
