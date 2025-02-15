@@ -104,10 +104,75 @@ Projects / Ideas
 Google Summer of Code
 =====================
 
-GSoC Ideas
-----------
+* [[GSoC Student Instructions]] -- Starting instructions for for SymPy GSoC applicants.
+* [[GSoC Ideas]] -- List of ideas for GSoC project proposals and list of potential mentors which is updated annually.
+* [[GSoC Application Template]] -- Application template (copy into a new page and edit)
 
-[[GSoC Ideas]]
+GSoC 2024
+---------
+
+* [[GSoC 2024 Current Applications]]
+* Reports
+  * [[GSoC 2024 Report Hwayeon Kang: Implementing Specific Forces and Torques]]
+  * [[GSoC 2024 Report Riccardo Di Girolamo: Enhancing Performance  in SymPy Mechanics and Vector Modules]]
+
+GSoC 2023
+---------
+
+* [[GSoC 2023 Current Applications]]
+  * [[GSoC 2023 : Improving and Expanding the Functionalities of SymPy's Control Module by Anurag Bhat]]
+  * [[GSoC 2023 Application Abhinav Cillanki: Improving physics.continuum_mechanics subpackage]]
+  * [[GSoC 2023 Application Aman Kumar Shukla:  Sympy Gamma]]
+  * [[GSoC 2023 Application Baiyuan Qiu: Extensions of Symbolic Control Systems (sympy.physics.control)]]
+* Reports
+  * [[GSoC 2023 Project Report by Ishan Pandhare | Project titled "Extending Continuum mechanics module: Introducing classes for Cables and Improving the Truss class"]]
+  * [[GSoC 2023 Report Abhishek Patidar : Improving Polynomial GCD]]
+  * [[GSoC 2023 Report Tilo Reneau‐Cardoso: Improving Relational Assumptions in SymPy’s New Assumptions]]
+  * [[GSoC 2023 Report Tirthankar Mazumder: Rewriting the LaTeX parser in Lark]]
+
+GSoC 2022
+---------
+
+* [[GSoC 2022 Organization Application]]
+* [[GSoC 2022 Phase III plan]]
+* [[GSoC 2022 Current Applications]]
+* [[GSoC 2022 Report]]
+  * [[GSoC 2022 : Improving Series Expansions and Limit Computations Report by Anutosh Bhat]]
+  * [[GSoC 2022 Report Advait Pote : Extending the Continuum Mechanics Module]]
+  * [[GSoC 2022 Report Timo Stienstra : Enhancing the Joints Framework]]
+
+GSoC 2021
+---------
+
+* [[GSoC 2021 Organization Application]]
+* [[GSoC 2021 Current Applications]]
+  * [[GSoC 2021 Application NTEM, KENYOR K.: Improving the Sympy Live and Sympy Gamma]]
+* [[GSoC 2021 Report]]
+  * [[GSoC 2021 Report: Improve and Expand Functionalities in Control Module (Akshansh Bhatt)]]
+  * [[GSoC 2021 Report: Improving Series Expansion (Sidharth Mundhra)]]
+  * [[GSoC 2021 Report: Mohit Balwani Refactor the ODE module and make it fast]]
+  * [[GSoC 2021 Report: Naveen Sai   Rational Solutions of Riccati ODEs]]
+  * [[GSoC 2021 Report Prakhar Saxena : Creating a Rich Beam Solver and Extending Continuum Mechanics Module]]
+  * [[GSoC 2021 Report Sudeep Sidhu : Implement JointsMethod]]
+
+GSoC 2020
+---------
+
+* [[GSoC 2020 Organization Application]]
+* [[GSoC 2020 Student Instructions]]
+* [[GSoC 2020 Ideas]]
+* [[GSoC 2020 Application Template]]
+* [[GSoC 2020 Current Applications]]
+  * [[GSoC 2020 Application Faisal Riyaz: Implementation of Vector Integration]]
+  * [[GSoC 2020 Application Moses Paul R: Advancing SymPy Gamma]]
+  * [[GSoC 2020 Application Omar Wagih: Benchmarks and performance]]
+  * [[GSoC 2020 proposal Arpan Chattopadhyay: Improving Assumptions Module]]
+  * [[GSoC 2020 proposal Arpan Chattopadhyay: Improving SymEngine Sympy Integration and SymPy core to SymEngine]]
+* [[GSoC 2020 Report]]
+  * [[GSoC 2020 Report Faisal Riyaz: Implementation of Vector Integration]]
+  * [[GSoC 2020 Report Milan Jolly: Improving and Extending ODE Module]]
+  * [[GSoC 2020 Report Sachin Agarwal: Series and Limits]]
+  * [[GSoC 2020 Report Smit Lunagariya: Improving and Extending stats module]]
 
 GSoC 2019
 ---------
