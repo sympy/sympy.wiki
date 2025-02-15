@@ -126,6 +126,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Classical Mechanics: Generalize the Equations of Motion System Output](#classical-mechanics-generalize-the-equations-of-motion-system-output)
   - [Classical Mechanics: Implement and Benchmark Equations of Motion Methods](#classical-mechanics-implement-and-benchmark-equations-of-motion-methods)
   - [Classical Mechanics: Efficient Equations of Motion Generation](#classical-mechanics-efficient-equations-of-motion-generation)
+  - [Classical Mechanics: Implement Wrapping Geometry and Pathways for Musculoskeletal Modeling](#classical-mechanics-implement-wrapping-geometry-and-pathways-for-musculoskeletal-modeling)
   - [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
   - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
   - [Classical Mechanics: Implement an O(N) Equations of Motion Method](#classical-mechanics-implement-an-on-equations-of-motion-method)
