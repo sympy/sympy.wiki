@@ -10,37 +10,6 @@ If you want to pursue an idea listed here, you should contact us on our
 to always ask about these ideas to get the latest information about what is
 implemented and what exactly has to be done.**
 
-The list is organized as follows:
-
-<dl>
-  <dt>High Priority Projects</dt>
-  <dd>Projects that are considered important in our roadmap.</dd>
-
-  <dt>Mathematics Projects</dt>
-  <dd>Well developed ideas of interest for us, however they do not block the
-  release of the next major version of SymPy. These require deep understanding
-  of the mathematics in question.</dd>
-
-  <dt>Physics Projects</dt>
-  <dd>Well developed ideas of interest for us, however they do not block the
-  release of the next major version of SymPy. A number of well developed
-  modules dealing with classical and modern physics are being developed as part
-  of SymPy.</dd>
-
-  <dt>Computer Science, Graphics, and Infrastructure Projects</dt>
-  <dd>These ideas enhance the core capabilities of SymPy.</dd>
-
-  <dt>SymEngine Projects</dt>
-  <dd>These ideas support the C++ based project SymEngine. SymEngine provides
-  core symbolic capabilities at very fast speeds. It will eventually provide an
-  optional core for SymPy to improve its computation speeds.</dt>
-
-  <dt>Idea Prompts</dt>
-  <dd>List in a "brainstorming" style that has <em>many</em> nice project
-  ideas. Each of the above projects were born in this list. Read it carefully
-  as the most interesting projects may come from there.</dd>
-</dl>
-
 The order of ideas in this list has no bearing to the chances of an idea to be
 accepted. All of them are equally good and your chances depend on the quality
 of your application. Also do not worry if there are no mentors assigned to a given idea. If the application is good, we will find a mentor. As already said, you can very well submit your own idea
@@ -48,7 +17,7 @@ not listed here.
 
 ## Project length
 
-GSoC allows three different project lengths, 90 hours, 175, 
+GSoC allows three different project lengths, 90 hours, 175,
 hours and 350 hours. The ideas below specify which project length is the best fit.
 
 In some cases, it may be possible to extend a smaller project into a larger one by extending the ideas of what can be done in the project.
@@ -70,35 +39,15 @@ it is already been implemented, if it is enough work to constitute a summer's
 worth of coding, if it is not too much work, and if it is within the scope of
 our project.
 
-**Please use the below Idea Template to Mention Ideas:**
-
-## Title
-
-**Idea**
-
-(Specify your idea with proper explanation)
-
-**Status**
-
-(What is the Status of this Idea in the Sympy Community currently, previous
-work done and Issues)
-
-**Involved Software**
-
-(Any other Software Involved that would be required to implement your idea)
-
-**Difficulty**
-
-(Advanced, Intermediate, or Beginner and any specific comments on the
-difficulty)
-
-**Prerequisite Knowledge**
-
-(Any prerequisite knowledge or approach needed)
-
-**Project Length**
-
-Whether this project is appropriate for a 175 hours or 350 hours GSoC project, or both.
+Please be aware that some ideas are specifically [out of scope for
+SymPy](#non-ideas) and may be a better fit for other GSoC organizations. Also
+be aware that ideas that propose completely new modules to SymPy are less
+likely to be accepted, unless they have already been mentioned on this page or
+somewhere in the SymPy issue tracker. This is because most of the things that
+are in-scope for SymPy already have at least a partial implementation in a
+submodule in SymPy. However, many of these things are not fleshed out very
+well yet and doing so can often make a good project. If you are unsure, it
+doesn't hurt to ask us.
 
 # Potential Mentors
 
@@ -106,6 +55,11 @@ If you are willing to mentor, please add yourself here. Also please register at
 https://summerofcode.withgoogle.com and add your email that you registered
 with. Finally, list your name with any
 projects below that you would be willing to mentor.
+
+(Note from Aaron, the org admin: if your name is on this list, I'm assuming
+you're willing to either mentor or at least help review applications. If you
+aren't able to help this year, please remove your name from the list. If you
+have any questions about mentoring feel free to email me.)
 
 * Aaron Meurer - asmeurer@gmail.com
 * Oscar Benjamin - oscar.j.benjamin@gmail.com
@@ -134,6 +88,7 @@ projects below that you would be willing to mentor.
 * Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
 * Ishan Pandhare - ishan9096137017@gmail.com
 * Peter Stahlecker - peter.stahlecker@gmail.com (for `sympy.physics.mechanics` (Kane's method)`)
+* Hwayeon Kang - hwayeonniii@gmail.com (for `sympy.physics.mechanics`)
 
 # Table of Contents
 
@@ -146,24 +101,18 @@ doctoc --title " " GSoC-Ideas.md
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-
 - [High Priority](#high-priority)
   - [Polynomial GCD](#polynomial-gcd)
   - [Benchmarks and performance](#benchmarks-and-performance)
   - [Assumptions](#assumptions)
-  - [Speed: Improve SymEngine - SymPy Integration](#speed-improve-symengine---sympy-integration)
 - [Mathematics Projects](#mathematics-projects)
   - [Solvers](#solvers)
-          - [GSoC 2014 Project: Harsh Gupta](#gsoc-2014-project-harsh-gupta)
-          - [GSoC 2015 Project: Amit Kumar](#gsoc-2015-project-amit-kumar)
-          - [GSoC 2016 Project: Kshitij SaraogiKshitij Saraogi | GSoC 2016 Project: Shekhar Rajak](#gsoc-2016-project-kshitij-saraogikshitij-saraogi--gsoc-2016-project-shekhar-rajak)
-          - [GSoC 2018 Project: Yathartha Joshi](#gsoc-2018-project-yathartha-joshi)
   - [Optimize floating point expressions](#optimize-floating-point-expressions)
   - [Group theory](#group-theory)
   - [Risch algorithm for symbolic integration](#risch-algorithm-for-symbolic-integration)
-  - [Other ODE ideas](#other-ode-ideas)
+  - [Rule-based symbolic integration](#rule-based-symbolic-integration)
+  - [ODE ideas](#ode-ideas)
   - [Improving Series Expansions & Limit Computations](#improving-series-expansions--limit-computations)
-  <!-- - [Probability](#probability) -->
   - [Cylindrical algebraic decomposition](#cylindrical-algebraic-decomposition)
   - [Efficient Groebner bases and their applications](#efficient-groebner-bases-and-their-applications)
   - [Multivariate polynomials and factorization](#multivariate-polynomials-and-factorization)
@@ -174,32 +123,67 @@ doctoc --title " " GSoC-Ideas.md
   - [Symbolic quantum mechanics (`sympy.physics.quantum`)](#symbolic-quantum-mechanics-sympyphysicsquantum)
   - [Continuum Mechanics: Create a Rich 2D Beam Solving System](#continuum-mechanics-create-a-rich-2d-beam-solving-system)
   - [Classical Mechanics](#classical-mechanics)
-    - [Classical Mechanics: Generalize the Equations of Motion System Output](#classical-mechanics-generalize-the-equations-of-motion-system-output)
-    - [Classical Mechanics: Implement and Benchmark Equations of Motion Methods](#classical-mechanics-implement-and-benchmark-equations-of-motion-methods)
-    - [Classical Mechanics: Efficient Equation of Motion Generation with Python](#classical-mechanics-efficient-equations-of-motion-generation)
-    - [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
-    - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
-    - [Classical Mechanics: Implement an O(N) Equation of Motions Method](#classical-mechanics-implement-an-on-equations-of-motion-method)
+  - [Classical Mechanics: Generalize the Equations of Motion System Output](#classical-mechanics-generalize-the-equations-of-motion-system-output)
+  - [Classical Mechanics: Implement and Benchmark Equations of Motion Methods](#classical-mechanics-implement-and-benchmark-equations-of-motion-methods)
+  - [Classical Mechanics: Efficient Equations of Motion Generation](#classical-mechanics-efficient-equations-of-motion-generation)
+  - [Classical Mechanics: Implement Specific Forces and Torques](#classical-mechanics-implement-specific-forces-and-torques)
+  - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
+  - [Classical Mechanics: Implement an O(N) Equations of Motion Method](#classical-mechanics-implement-an-on-equations-of-motion-method)
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
+  - [Official LLM Tool Agent for SymPy](#official-llm-tool-agent-for-sympy)
+  - [Enhancing the flexibility of MatchPy](#enhancing-the-flexibility-of-matchpy)
   - [Code Generation](#code-generation)
   - [Parsing](#parsing)
   - [Improve the plotting module](#improve-the-plotting-module)
   - [Documentation tooling](#documentation-tooling)
   - [Hypothesis testing](#hypothesis-testing)
+- [User Application Projects](#user-application-projects)
 - [LFortran SymPy Project Ideas](#lfortran-sympy-project-ideas)
   - [SymPy -> Fortran Code Generation and JIT](#sympy---fortran-code-generation-and-jit)
   - [Parsing Fortran code to SymPy](#parsing-fortran-code-to-sympy)
-- [SymEngine Projects](#symengine-projects)
-  - [Polynomials and the rest of SymEngine](#polynomials-and-the-rest-of-symengine)
-  - [Improve SymPy integration](#improve-sympy-integration)
-  - [Implement solvers for SymEngine](#implement-solvers-for-symengine)
-  - [Improve Ruby wrappers](#improve-ruby-wrappers)
 - [Idea Prompts](#idea-prompts)
 - [Other Related Projects](#other-related-projects)
   - [PyDy](#pydy)
 - [Non-Ideas](#non-ideas)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
+**Mentors, please use the following template to add ideas to this page:**
+
+```
+## Title
+
+**Idea**
+
+(Specify your idea with proper explanation)
+
+**Status**
+
+(What is the Status of this Idea in the Sympy Community currently, previous
+work done and Issues)
+
+**Involved Software**
+
+(Any other Software Involved that would be required to implement your idea)
+
+**Difficulty**
+
+(Advanced, Intermediate, or Beginner and any specific comments on the
+difficulty)
+
+**Prerequisite Knowledge**
+
+(Any prerequisite knowledge or approach needed)
+
+**Project Length**
+
+Whether this project is appropriate for a 90, 175, or 350 hours GSoC project.
+The same idea can have different project length sub-ideas.
+
+NOTE: This section is required by Google. Be sure to include it for
+any idea!
+```
 
 # High Priority
 
@@ -257,7 +241,7 @@ This project should do the following:
   up to warn for performance regressions on PRs.
 - Make improvements to SymPy to improve performance issues found
   throughout the project.
-- Improve the usability of the current GitHub Actions bot that adds benchmarks outputs to pull requests. 
+- Improve the usability of the current GitHub Actions bot that adds benchmarks outputs to pull requests.
 
 Some prior art:
 
@@ -327,16 +311,6 @@ Number theory, Boolean algebra, etc.
 
 350 hours
 
-## Speed: Improve SymEngine - SymPy Integration
-
-SymPy can be slow. SymEngine provides a very fast implementation of core symbolic algorithms, and SymPy should use it to gain speed.
-
-See here for more details:
-
-https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-sympy-integration
-
-Potential mentor - Co-mentor: Shekhar (@Shekharrajak)
-
 # Mathematics Projects
 
 ## Solvers
@@ -390,19 +364,19 @@ issues
 
 **Status**
 
-###### [GSoC 2014 Project: Harsh Gupta](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Harsh-Gupta:-Solvers)
+**[GSoC 2014 Project: Harsh Gupta](https://github.com/sympy/sympy/wiki/GSoC-2014-Application-Harsh-Gupta:-Solvers)**
 During the summer of 2014 Harsh Gupta worked to improve solvers as part of his
 GSoC project. Instead of making changes in the current `solve` function a new
 submodule named `solveset` was written.
 
-###### [GSoC 2015 Project: Amit Kumar](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-AMiT-Kumar--Solvers-:-Extending-Solveset)
+**[GSoC 2015 Project: Amit Kumar](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-AMiT-Kumar--Solvers-:-Extending-Solveset)**
 In the summer of 2015 Amit Kumar worked on this project to improve solveset, implement complex sets as a part of his GSoC project.
 
-###### [GSoC 2016 Project: Kshitij SaraogiKshitij Saraogi](https://docs.google.com/document/d/1GljN3hj_qDzMvTAUW2X7idcsoDPhJ0uAqmMrqykSGGg/edit?usp=sharing) | [GSoC 2016 Project: Shekhar Rajak](https://github.com/sympy/sympy/wiki/GSoC-2016-Shekhar-Prasad-Rajak-Application:-Solvers:-Completing-Solveset)
+**[GSoC 2016 Project: Kshitij SaraogiKshitij Saraogi](https://docs.google.com/document/d/1GljN3hj_qDzMvTAUW2X7idcsoDPhJ0uAqmMrqykSGGg/edit?usp=sharing) | [GSoC 2016 Project: Shekhar Rajak](https://github.com/sympy/sympy/wiki/GSoC-2016-Shekhar-Prasad-Rajak-Application:-Solvers:-Completing-Solveset)**
 In the summer of 2016, two projects were selected to participate in Google Summer of Code to work on the Solvers.
 New solver helper functions such as `solve_decomposition` and `nonlinsolve` were implemented to facilitate the porting from `solve` to `solveset`. Also, the inequality solver `solve_univariate_inequality` was refactored and added to `solveset`. Several methods related to functional analysis, such as `periodicty`, `continuous_domain` and `function_range` were implemented.
 
-###### [GSoC 2018 Project: Yathartha Joshi](https://docs.google.com/document/d/1kcZCdQuY3XxgHPuSA8vvwc6O8AbVZ-nYskMuXIia9hA/edit#)
+**[GSoC 2018 Project: Yathartha Joshi](https://docs.google.com/document/d/1kcZCdQuY3XxgHPuSA8vvwc6O8AbVZ-nYskMuXIia9hA/edit#)**
 In the summer of 2018, Yathartha worked on the project to implement transcendental equation solver for `solveset`. `transolve` alongwith its helper solvers was implemented as a result of it.
 
 **TODOs**
@@ -592,7 +566,74 @@ with Aaron Meurer (asmeurer).
 
 350 hours.
 
-## Other ODE ideas
+## Rule-based symbolic integration
+
+**Idea**
+
+Symbolic integration can also be performed with a "rule-based" system, which
+pattern matches the integrand against a set of known integrals uses them to
+return a result. This is a different approach to the Risch algorithm discussed
+in the previous approach, and is generally seen as complementary to it. For
+instance, the Risch algorithm can handle very complex expressions but it can
+only work with elementary integrals. Rule-based systems are limited to
+expressions that can match the given set or rules, but it can work with a
+large set of special functions.
+
+**Status**
+
+The main work here is a software called [RUBI](https://rulebasedintegration.org/), which is a rule-based
+integration system written in Wolfram Language. Several previous GSoC projects
+have worked on integrating RUBI in SymPy, but this work has not yet been
+successfully completed.
+
+See
+
+- [[GSoC-2017-Report-Abdullah-Javed-Nesar:-Rule-based-Integrator]]
+- [GSoC 2018 Rubi Final Report](https://github.com/ashishkg0022/Gsoc-proposal-Rubi/wiki/GSoC-2018-Rubi-Final-Report)
+- [[Improving-Rule-Based-Integrator]]
+- Tracking issue [#12233](https://github.com/sympy/sympy/issues/12233)
+
+The RUBI code that has been written is now at https://github.com/sympy/rubi.
+The primary issue with it is that RUBI is very large and the Python
+translation is too slow to be useful.
+
+RUBI also involves using MatchPy (see [Enhancing the flexibility of
+MatchPy](#enhancing-the-flexibility-of-matchpy)), which enables the sort of
+Mathematica-style pattern matching needed for integration.
+
+Because previous projects have failed to integrate the entirety of RUBI due to
+its size, a project working on RUBI should focus on integrating parts of it at
+a time.
+
+SymPy also has a separate module called
+[manualintegrate](https://github.com/sympy/sympy/blob/master/sympy/integrals/manualintegrate.py)
+which implements a pattern-based integration system. It only has a limited of
+patterns right now, but could be extended. A potential project could just be
+to extend manualintegrate and not involve RUBI.
+
+**Involved Software**
+
+- MatchPy
+- RUBI
+
+**Difficulty**
+
+Intermediate to difficult
+
+**Prerequisite Knowledge**
+
+If working on RUBI knowledge of Mathematica code will be useful, but not
+required. Prior knowledge of special functions will be useful, but can also
+quite easily be learned.
+
+**Project Length**
+
+For anything involving RUBI, this should be 350 hours.
+
+Smaller 175 or even 90 hour projects to just improve manualintegrate are
+possible. Discuss with us.
+
+## ODE ideas
 
 You also might want to look at [Manuel Bronstein's sumit](http://www-sop.inria.fr/cafe/Manuel.Bronstein/sumit/index.html).
 
@@ -642,7 +683,7 @@ This includes numerous smaller subprojects and is more of a bug burn down projec
     * [issue 1](https://github.com/sympy/sympy/issues/22836)
     * Read through [discussion](https://github.com/sympy/sympy/pull/22247#issuecomment-977811355) & comments for fixing [issue](https://github.com/sympy/sympy/issues/21315)
     * Fix _eval_subs method to hanlde [issue 1](https://github.com/sympy/sympy/issues/19120), [issue 2](https://github.com/sympy/sympy/issues/10290), [issue 3](https://github.com/sympy/sympy/issues/7872), [issue 4](https://github.com/sympy/sympy/issues/15915)
-  * Fix limit computations for piecewise functions 
+  * Fix limit computations for piecewise functions
     * revamp work on [PR](https://github.com/sympy/sympy/pull/22339) and test properly, [relevant issue](https://github.com/sympy/sympy/issues/24127)
   * All other problems, which are described in wiki page about [series](UD-series) and
     [current situation](UD-series-situation)
@@ -685,74 +726,6 @@ Calculus
 
 175 hours or 350 hours, depending on the project details (discuss with us).
 
-<!--
-## Probability
-
-Following are the various project ideas for different phases of the program,
-
-**Community Bonding**
-
-- Redesign/Revamp `sympy.stats` module while keeping the public APIs unchanged - (Discussion Thread)[https://github.com/sympy/sympy/issues/20643]. During the program you can submit draft PRs trying out different designs. While doing so, you should document the challenges, the positive and negatives of various designs. This will strengthen your understanding of the module for the upcoming phases.
-- Testing APIs - Thoroughly test different APIs such as `sample`, subclasses of `StochasticProcess`, `CompoundDistribution`. Document the failures by opening issues. More robust multivariate distributions (test for symbolic sizes and parameters).
-
-**Coding Period**
-
-Polishing APIs
-
-A nice list is available at https://github.com/sympy/sympy/issues/20111 and https://github.com/sympy/sympy/issues/19979 and some of the specific ideas and issues are listed below,
-
-- Reproducibility of Sampling Outputs of Stochastic Processes - Currently, `stats.rv.sample_stochastic_process` doesn't accept seed argument, hence reproducing the outputs of sampling of `StochasticProcess` isn't possible. This feature should be added.
-- Allowing different types of matrices in MarkovChains - https://github.com/sympy/sympy/issues/20448
-- JointDistributions - [Expectation Issues](https://github.com/sympy/sympy/pull/19957), Indexing Issues - [sympy.stats](https://github.com/sympy/sympy/issues/20540), [Specifically for sampeling](https://github.com/sympy/sympy/issues/20541)
-- JointPSpace - https://github.com/sympy/sympy/issues/20634
-- Distribution specific optimisations for sampling - https://github.com/sympy/sympy/issues/20534
-- Symbolic sized statespace for `FiniteRV` - [Discussion Thread](https://github.com/sympy/sympy/issues/20447).
-- E and variance fail for Matrix distributions - [Issue](https://github.com/sympy/sympy/issues/20739). Might be hard.
-- WienerProcess - https://github.com/sympy/sympy/issues/19931
-
-New Features
-
-- Complete Random Walks Protorype and get it merged. - https://github.com/sympy/sympy/pull/19482
-- Hidden Markov Model - [Discussion Thread](https://github.com/sympy/sympy/issues/20534). Make sure to support your ideas on this with strong use cases, such as examples from research papers, academic lectures, etc.
-- Order and Range statistics - [Discussion Thread](https://github.com/sympy/sympy/issues/19729).
-- Bayesian networks support - [Discussion Thread](https://github.com/sympy/sympy/issues/19728).
-- Mixture models and Mixture Distributions - [Discussion Thread](https://github.com/sympy/sympy/issues/18730). [Previous Pull Request](https://github.com/sympy/sympy/pull/19886).
-- Support assumptions of dependence between random variables - [Pull Request](https://github.com/sympy/sympy/pull/19949), [Older Pull Request](https://github.com/sympy/sympy/pull/17387).
-- Circular Ensembles -[Future Work](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#future-work)
-- Random matrices - [Phase 3](https://gist.github.com/czgdp1807/199ae335a28bcfc4a6bcd02138c4108e#phase-3)
-- Support for sampling using CuPy. See `sampling` submodule to have an idea of how libraries are used for sampling RVs.
-
-Feel free to comment on the links provided above for discussions or
-suggestions.
-
-**References**
-
-You may refer Wikipedia, University Lecture Notes, Books relevant to the ideas in which you are interested.
-
-**Involved Software**
-
-SymPy. You may need to use sampling APIs of PyMC3, SciPy, NumPy and Tensorflow.
-
-**Difficulty**
-
-Medium - Hard
-
-**Prerequisite Knowledge**
-
-Probability theory, Ability to write new algorithms (may be needed to test current implementations). Knowledge of designing good software help, however you will learn most of this part while working on the project, so do not worry much.
-
-**Potential mentor** - Gagandeep Singh(@czgdp1807), Smit Lunagariya(@Smit-create)
-
-**Project Length**
-
-You are not required to work on all of these ideas during your
-project for getting a pass in the evaluations. For 350 hours projects pick at
-least 3 ideas from Polishing APIs section and at least 2 from New Features.
-For 175 hours projects pick at least 2 ideas from polishing APIs
-section and at least 1 from New Features. Planning excess work is always
-better in any case.
-
--->
 
 ## Cylindrical algebraic decomposition
 
@@ -1437,7 +1410,7 @@ For example: "Solve dy/dx = y with y(0) = 1 and evaluate the solution at x = 2."
   * Integrating the function using integrate().
   * Calculating the moments of the area using integrate() again (with appropriate weighting functions).
   * Calculating the centroid coordinates by dividing the moments by the area.
-  
+
 For example: "Find the area under the curve y = x^3 from x = 0 to x = 2 and then find the x-coordinate of the centroid of that area."
 
 These examples demonstrate the need for an LLM agent that can orchestrate multiple function calls within SymPy to solve more complex mathematical problems. The agent needs to understand the dependencies between different operations and handle intermediate results effectively. This capability is beyond the scope of simple one-to-one function call mappings and requires the more sophisticated approach proposed in this project.
@@ -1716,7 +1689,14 @@ The idea is to explore adding hypothesis testing to SymPy. We should start
 small, ideally with a function that is already well tested and has relatively
 easy to generate inputs. From there we can expand the testing.
 
-Experimental hypothesis support has been added to SymPy, but so far only a few functions are tested. Work on this project will involve adding tests to more functions, adding more hypothesis strategies for different kinds of inputs, and reporting and potentially fixing any SymPy bugs that you find along the way.
+Some work has begun on this but hypothesis is currently only used in a couple
+of tests (search the sympy codebase for "hypothesis" to see where it is
+currently used). However, we would like for much larger fractions of the tests
+to use hypothesis.
+
+Work on this project will involve adding tests to more functions, adding more
+hypothesis strategies for different kinds of inputs, and reporting and
+potentially fixing any SymPy bugs that you find along the way.
 
 It's expected that throughout this process you will find many bugs in SymPy.
 You may end up spending a lot of time in this project debugging failures,
@@ -1724,7 +1704,7 @@ fixing bugs, or working around bugs that are not so easily fixed.
 
 **Status**
 
-SymPy has some basic hypothesis tests, which demonstrate a proof-of-concept of using it. However, the usage could be expanded significantly, as only a handful of functions currently have hypothesis tests. 
+SymPy has some basic hypothesis tests, which demonstrate a proof-of-concept of using it. However, the usage could be expanded significantly, as only a handful of functions currently have hypothesis tests.
 
 **Involved Software**
 
@@ -1832,221 +1812,6 @@ possible if the range is say [1.5, 1.7], or any other finite range).
 
 See https://github.com/sympy/sympy/wiki/GSoC-Ideas#optimize-floating-point-expressions for the expansion of this idea, as this capability is independent of
 LFortran.
-
-**Project Length**
-
-350 hours.
-
-# SymEngine Projects
-
-[SymEngine](https://github.com/symengine/symengine) is a standalone fast C++ symbolic
-manipulation library. Optional thin Python wrappers allow easy usage from
-Python and integration with SymPy.
-
-Please contact the [SymEngine](http://groups.google.com/group/symengine) list (or Ondřej Čertík) for questions about the
-SymEngine related topics. You can also ask on SymEngine's gitter:
-https://gitter.im/symengine/symengine and propose something that is not listed
-below.
-
-## Polynomials and the rest of SymEngine
-
-**Idea**
-
-Build on the already existing univariate/multivariate polynomial module and have seamless interop with the rest of SymEngine. Keeping in mind the eventual goal of being a fast core, this is of high importance for SymPy as well.
-
-**Status**
-
-* Interop Proposal
-	* https://groups.google.com/forum/#!topic/symengine/nBx1IhhCThA
-	* https://github.com/symengine/symengine/pull/1058
-* Univariate class improvements:
-	* GCD and LCM functions for the SymEngine polynomials
-	* Few convenience functions remain (set_coeff, is_zero, is_one etc.)
-	* Interop with the rest of the SymEngine
-	* https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine
-* Multivariate class improvements
-	* Currently implemented as a hashmap from vector of ints (degrees of respective symbols) to the coefficient.
-	* For any operations between two multivariate polynomials, the vectors of all of the entries in the map must be updated to a common format (representing the union of the two symbols sets)
-	* This is slow
-	* We can try and use a ordered_map/hashmap instead of a vector for storing the degree of each symbol (in a particular monomial)
-	* Operations should become much faster
-* Multivariate bindings for Piranha
-	* Write wrappers for the multivariate piranha class for easy use within SymEngine
-* Miscellaneous
-	* Groebner basis
-	* Square free decomposition
-	* Factorization
-
-**Involved Software**
-
-C++, Cython, Python, Git
-
-* For implementing/testing as an interface one may need to kindle with SymEngine.py and SymPy as well.
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-One needs to go through the code of the currently existing Polynomial module in SymEngine.
-
-**Additional reading**
-
-* [En route to Polynomial](https://github.com/sympy/symengine/wiki/En-route-to-Polynomial)
-* [Univariate Polynomials in SymEngine](https://github.com/symengine/symengine/wiki/Univariate-Polynomials-in-SymEngine)
-* [Functionalities of Univariable & Multivariable Polynomials and Series](https://github.com/symengine/symengine/wiki/Functionalities-of-Univariable-&-Multivariable-Polynomials-and-Series)
-* [UC Davis Series Expansion Project Multivariable Polynomial Benchmarks](https://github.com/symengine/symengine/wiki/UC-Davis-Series-Expansion-Project-Multivariable-Polynomial-Benchmarks)
-* [Sumith's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application-Sumith-:-Implementing-polynomial-module-in-CSymPy)
-* [Shivam's GSoC proposal](https://github.com/sympy/sympy/wiki/GSoC-2015-Application--Shivam-Vats-:-Series-expansions)
-* [Srajan's GSoC proposal](https://www.cse.iitb.ac.in/~sumith/srajan_proposal.pdf)
-
-**Project Length**
-
-350 hours.
-
-<!--
-## Full fledged Calculus module for SymEngine
-
-**Idea**
-
-Integrals are necessary symbolic manipulations and as they can be heavy, it is
-good to have a dedicated integral module in SymEngine. SymPy has a very good
-one. The student will have to study and implement heuristics for symbolic
-integration. There are good literature/books available. Limits are necessary
-too. Student will be expected to bank on the upcoming series expansion module
-and implement limits of functions. Adding all this will result in a complete
-calculus module.
-
-**Status**
-
-Integrals, limits are not currently implemented in SymEngine.
-
-**Involved Software**
-
-C++, Cmake, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-
-## Port SymPy's new Assumptions to C++
-
-**Idea**:
-
-Assumptions are used in Computer Algebra Systems for queries and automatic
-simplification. SymPy has a [new
-assumptions](http://docs.sympy.org/dev/modules/assumptions/index.html) module.
-Port this module to C++ so that assumptions can be used within SymEngine. Fast
-SAT solvers like [pycosat](https://github.com/ContinuumIO/pycosat) can be used
-in the implementation.
-
-**Status**
-
-Assumptions are not currently implemented in SymEngine.
-
-**Involved Software**
-
-C++, CMake, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-**Project Length**
--->
-
-## Improve SymPy integration
-
-**Idea**
-
-SymEngine can be used as the symbolic backend for all the functions in sympy.physics.mechanics instead of SymPy's core by setting a environment variable. This project is to expand it to more modules in SymPy and also implement missing features from SymPy core in SymEngine.
-
-A good proposal should briefly outline the changes that needs to be implemented in order to get good results. Some prior work was done on this by [@ShikharJ](https://github.com/sympy/sympy/wiki/GSoC-2017-Application-Shikhar-Jaiswal:-Improving-SymEngine's-Python-Wrappers-and-SymPy-SymEngine-Integration) during GSoC 2017, and the tasks undertaken should build up on the prior work.
-
-Related Issues:
-https://github.com/symengine/symengine/issues/912
-https://github.com/symengine/symengine/issues/1324
-
-Related Pull Requests:
-https://github.com/symengine/symengine/pull/1332
-https://github.com/sympy/sympy/pulls/ShikharJ
-
-**Involved Software**
-
-C++, Cython, Python, Git
-
-**Difficulty**
-
-Medium
-
-**Prerequisite Knowledge**
-
-**Project Length**
-
-350 hours.
-
-## Implement solvers for SymEngine
-
-**Idea**
-
-A lot of work is actively going on in SymPy as to the design of solvers. In
-this project, the student will be expected to implement expression solvers for
-SymEngine along the lines of those in SymPy. At least implement most of the
-robust solvers that are done right in SymPy.
-
-**Status**
-
-Solvers are not present currently in SymEngine
-
-**Involved Software**
-
-C++, CMake, Git
-
-**Difficulty**
-
-Intermediate
-
-**Prerequisite Knowledge**
-
-**Project Length**
-
-350 hours.
-
-## Improve Ruby wrappers
-
-**Idea**
-
-The motivation for SymEngine is to develop the Computer Algebra System once in C++ and then use it from other languages rather than doing the same thing all over again for each language that it is required in. Not all the SymEngine classes present are wrapped in Ruby, student can dive right in and look as to what else needs to be done. Few things that the project involves are:
-  - Extending the C interface of SymEngine library.
-  - Wrapping up the C interface for Ruby using Ruby C API, including error handling.
-  - Designing the Ruby interface.
-  - Integrating IRuby with symengine gem for better printing and preparing new IRuby notebooks.
-  - Integrating the gem with existing gems like `gmp`, `mpfr` and `mpc`.
-  - Making the installation of symengine gem easier.
-
-SciRuby organisation may also accept the student working in this project.
-
-**Status**
-
-The ruby wrappers, [symengine.rb](https://github.com/symengine/symengine.rb), are a result of Abinash's GSoC. Have a look at the [blog post](http://sciruby.com/blog/2015/08/17/ruby-wrappers-for-symengine/). Improve them by wrapping the rest of SymEngine.
-
-**Involved Software**
-
-Ruby, C++, CMake, Git
-
-**Difficulty**
-
-Beginner
-
-**Prerequisite Knowledge**
-
-The [Beginner Contributor Guide - Ruby Extensions](https://github.com/symengine/symengine/wiki/Beginner-Contributor-Guide---Ruby-Extensions) and the resources mentioned there contain everything the student needs to know to get started.
 
 **Project Length**
 
@@ -2182,6 +1947,10 @@ code base but related. See https://github.com/pydy/pydy/wiki/GSoC-2016-Ideas.
 Every year, people ask about implementing various things that we have already
 decided do not belong in SymPy. Among these are:
 
+- Out-of-scope ideas. SymPy is primarily a symbolic mathematics software.
+  Ideas that are not related to **symbolic** mathematics are generally out of
+  scope (with the exception of related topics like plotting or code
+  generation, which are already mentioned here).
 - Graph theory. The [NetworkX](http://networkx.github.com/) package already
   does a great job of graph theory in Python. If you are interested in working
   in graph theory, you should contact them.
