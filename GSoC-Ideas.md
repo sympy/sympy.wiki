@@ -1517,6 +1517,88 @@ Intermediate to Advanced
 
 175 hours or 350 hours, depending on the project details (discuss with us).
 
+## Code Generation: Efficient Jacobian and Hessian Evaluation for Optimization and ODE Integration
+
+**Idea**
+
+When solving optimization problems with gradient based solutions, you typically
+need to evaluate the function to optimize along with its Jacobian and/or
+Hessian (or the Lagrangian of the Hessian). SciPy offers many optimization
+routines, many which accept three functions for evaluating the function, the
+Jacobian, and the Hessian. If you create a function in SymPy, then having the
+ability to do something like:
+
+```python
+rosenbrock_expr = (a - x)**2 + b*(y - x**2)**2
+eval_f, eval_j, eval_h = generate_minimize_derivative_funcs(expr, (x, y), extra_args=(a, b))
+result = minimize(eval_f, x0, jac=eval_j, hess=eval_h)
+```
+
+would make it very easy to solve optimization problems from functions defined in
+SymPy. If the expression is very large, the computational cost of evaluating
+those three functions needs to be minimized. With careful use of lambdify,
+autorwrap, and shared common sub expressions, SymPy can generate very efficient
+versions of these functions.
+
+Similarly, when numerically integrating ordinary differential equations, the
+Jacobian of the integrand  (and its sparsity information) can be useful for the
+integration algorithms.
+
+``python
+rhs = [
+    v(t),
+    (-sign(v(t))*B*v(t)**2 - k*x(t) - c*v(t) + A*sin(w*t))/m
+]
+eval_f, eval_j, sparsity = generate_ode_derivative_funcs(rhs, (x(t), v(t)), extra_args=(A, B, m, c, k))
+result = solve_ivp(eval_f, (0.0, 1.0), y0, jac=eval_j, jac_sparsity=sparsity)
+```
+
+Once again, for very large expressions, generating computationally efficient
+code becomes very important for fast integration performance.
+
+**Status**
+
+There are existing tools where these basic ideas have been implemented outside
+of SymPy. For example:
+
+- [pyodesys](https://github.com/bjodah/pyodesys): integrates ODEs defined with
+  SymPy
+- [symopt](https://github.com/spcornelius/symopt): optimizes functions defined
+  with SymPy
+- [opty](https://github.com/csu-hmc/opty): generates a numerical function and
+  its sparse jacobian
+- [simple stackoverflow
+  question](https://stackoverflow.com/questions/34115233/python-optimization-using-sympy-lambdify-and-scipy)
+- [optimization problem that doesn't quite connect sympy to
+  scipy](https://gist.github.com/XavierMBP/5b783b4b03100483c107d7425070a15b)
+
+Riccardo added a new Jacobian function in 2024 that efficiently computes
+Jacobians of very large expressions in
+[#26773](https://github.com/sympy/sympy/pull/26773). We should be able to use
+this, at least optionally, for computing derivatives.
+
+See the SciPy documentation:
+
+- [SciPy Optimization](https://docs.scipy.org/doc/scipy/tutorial/optimize.html)
+- [solve_ivp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html)
+
+**Involved Software**
+
+None
+
+**Difficulty**
+
+Intermediate to Advanced
+
+**Prerequisite Knowledge**
+
+Knowledge of optimization and ODE integration and their associated numerical
+methods.
+
+**Project Length**
+
+175 or 350
+
 ## Parsing
 
 **Idea**
