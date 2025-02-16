@@ -285,6 +285,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * CmathPrinter was implemented to print cmath functions correctly in lambdified code. ([#27552](https://github.com/sympy/sympy/pull/27552) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
   * Fixed missing space in translation of 'Not' in pycode printer. ([#27462](https://github.com/sympy/sympy/pull/27462) by [@kletzi](https://github.com/kletzi))
 
   * Fixed the printing of Julia sinc expressions ([#27308](https://github.com/sympy/sympy/pull/27308) by [@kjakatter](https://github.com/kjakatter))
@@ -393,6 +395,8 @@ There are many changes in 1.13 (see below).
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
 
 * utilities
+  * Enhanced lambdify to support Python's built-in cmath module. ([#27552](https://github.com/sympy/sympy/pull/27552) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
   * Improved documentation for the helpers parameter in autowrap() and ufuncify() functions to clarify parameter format, types, and provide more comprehensive examples, including use of helper functions with multiple arguments. (#27496) ([#27496](https://github.com/sympy/sympy/pull/27496) by [@pratykshg9999](https://github.com/pratykshg9999))
 
   * lambdify now maps Min and Max to the numpy functions minimum and maximum. ([#27483](https://github.com/sympy/sympy/pull/27483) by [@bjodah](https://github.com/bjodah))
