@@ -1570,6 +1570,8 @@ of SymPy. For example:
   question](https://stackoverflow.com/questions/34115233/python-optimization-using-sympy-lambdify-and-scipy)
 - [optimization problem that doesn't quite connect sympy to
   scipy](https://gist.github.com/XavierMBP/5b783b4b03100483c107d7425070a15b)
+- [symjit](https://github.com/siravan/symjit) has a simple API for generated
+  numerical functions on-the-fly.
 
 Riccardo added a new Jacobian function in 2024 that efficiently computes
 Jacobians of very large expressions in
