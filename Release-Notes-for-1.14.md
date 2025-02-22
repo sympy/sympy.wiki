@@ -255,6 +255,8 @@ There are many changes in 1.13 (see below).
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
+  - Added a unit check for the constant term in `_series_inversion1` function of `ring_series` to ensure valid series inversion. ([#27637](https://github.com/sympy/sympy/pull/27637) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * Enhanced `GroebnerBasis.reduce` method to accept `Poly` objects instead of just `Expr` objects. ([#27598](https://github.com/sympy/sympy/pull/27598) by [@aasim-maverick](https://github.com/aasim-maverick))
 
   * Added new factor_system function to find all possible factor combinations
