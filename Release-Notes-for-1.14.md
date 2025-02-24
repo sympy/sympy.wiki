@@ -143,6 +143,10 @@ There are many changes in 1.13 (see below).
   * Two new Matrix methods `iter_values` and `iter_items` are added for lazy iteration over the nonzero elements of a `Matrix`. A Matrix method `from_dok` is added for efficient direct construction of sparse matrices. Some basic matrix operations are made faster by using these methods. ([#26058](https://github.com/sympy/sympy/pull/26058) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * ntheory
+  * The output of `qs` is a set of factors of `N`, but until now, their product could exceed `N`. We have fixed it to ensure that it does not exceed `N`. ([#27644](https://github.com/sympy/sympy/pull/27644) by [@haru-44](https://github.com/haru-44))
+
+  * We have implemented a new function, `qs_factor`. Like the existing `qs`, it performs prime factorization using the quadratic sieve. However, the difference is that `qs_factor` returns the results as a dictionary. ([#27644](https://github.com/sympy/sympy/pull/27644) by [@haru-44](https://github.com/haru-44))
+
   * Resolved an issue in the Quadratic Sieve (QS) where factor 2 was not fully removed from N, causing a NoneType error in factor base generation. ([#27635](https://github.com/sympy/sympy/pull/27635) by [@vprayag2005](https://github.com/vprayag2005))
 
   * The `factor_cache` has been added to store the results of prime factorization. Results from `factorint` are automatically cached, and users can also add their own entries to the cache. ([#27193](https://github.com/sympy/sympy/pull/27193) by [@haru-44](https://github.com/haru-44))
