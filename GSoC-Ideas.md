@@ -1239,6 +1239,7 @@ possible examples:
 - Linear and nonlinear springs and dampers
 - Musculotendon models, like the Hill type muscle model
 - Controller forces (like PID or full state feedback)
+- [Eardrum model](https://www.cfm.brown.edu/people/dobrush/am33/Mathematica/ch4/nspring.html)
 
 Some kind of force and torque objects will likely be needed as well as symbolic
 mathematical descriptions of the force and torque models. The forces and
@@ -1257,8 +1258,9 @@ torques](https://moorepants.github.io/learn-multibody-dynamics/loads.html).
 - Sam Brockie implemented base classes for Musculotendon force generators,
   refer to the [musculotendon
   API](https://docs.sympy.org/dev/modules/physics/biomechanics/api/musculotendon.html)
-- Hwayeon Kang implemented [CoulombKineticFriction and
-  DuffingSpring](https://docs.sympy.org/dev/modules/physics/mechanics/api/actuator.html#sympy.physics.mechanics.actuator.CoulombKineticFriction)
+- Hwayeon Kang implemented [CoulombKineticFriction](https://docs.sympy.org/dev/modules/physics/mechanics/api/actuator.html#sympy.physics.mechanics.actuator.CoulombKineticFriction) and
+  [DuffingSpring](https://docs.sympy.org/dev/modules/physics/mechanics/api/actuator.html#sympy.physics.mechanics.actuator.DuffingSpring) classes, refer to [#26438](https://github.com/sympy/sympy/pull/26438) and [#26412](https://github.com/sympy/sympy/pull/26412).
+- Initial idea for the Hill muscle model is introduced in [#26443](https://github.com/sympy/sympy/pull/26443) -- it will be helpful to refer to the `DeGroote2016` classes in `sympy.physics.biomechanics.activation` together.
 
 Some load types that could be worked on are:
 - Contact force models
