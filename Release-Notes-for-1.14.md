@@ -117,6 +117,8 @@ There are many changes in 1.13 (see below).
   - Fixed an issue where `init_printing` did not pass settings specific to the user-provided pretty printer. For example, when using `init_printing(use_latex=False, pretty_printer=my_pretty_printer, applied_func_with_no_args=False)`, the custom option `applied_func_with_no_args` is now correctly propagated to the custom pretty printer. ([#26997](https://github.com/sympy/sympy/pull/26997) by [@sylee957](https://github.com/sylee957))
 
 * matrices
+  * A regression in Matrix.inv_mod was fixed. In versions before 1.12 inv_mod could compute the inverse of a matrix modulo a composite number if it exists. This would potentially fail in 1.12 and 1.13 due to the inverse algorithm encountering zero divisors even if the inverse matrix does exist. Now if the determinant is invertible mod m then the inverse of the matrix mod m is always computed. ([#27664](https://github.com/sympy/sympy/pull/27664) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed adjoint of a matrix containing operators to apply adjoint to the operators instead of conjugate. ([#27422](https://github.com/sympy/sympy/pull/27422) by [@akhmerov](https://github.com/akhmerov))
 
   * Fixed the LU solver to correctly handle noncommutative matrix entries ([#27437](https://github.com/sympy/sympy/pull/27437) by [@akhmerov](https://github.com/akhmerov))
