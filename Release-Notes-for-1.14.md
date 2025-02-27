@@ -265,6 +265,14 @@ There are many changes in 1.13 (see below).
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
+  * A memory leak caused by using many polynomial rings is fixed by not "caching" all rings permanently in memory. Elements of polynomial rings no longer use dynamically created classes. ([#27577](https://github.com/sympy/sympy/pull/27577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * A new PuiseuxRing type is added that can represent "polynomials" with negative or fractional exponents. These are used in the ring_series module to represent truncated Puiseux series. ([#27577](https://github.com/sympy/sympy/pull/27577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * **BREAKING CHANGE**: Using polynomial rings with the ring_series module now only works for series that have nonnegative integer exponents. For series with negative or fractional exponents the PuiseuxRing type must be used instead. ([#27577](https://github.com/sympy/sympy/pull/27577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * **BREAKING CHANGE**: True division like `a / b` with elements of polynomial rings now computes an exact division (`exquo`) rather than floor division. For floor division use `a // b`. ([#27577](https://github.com/sympy/sympy/pull/27577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - Added a unit check for the constant term in `_series_inversion1` function of `ring_series` to ensure valid series inversion. ([#27637](https://github.com/sympy/sympy/pull/27637) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
 
   * Enhanced `GroebnerBasis.reduce` method to accept `Poly` objects instead of just `Expr` objects. ([#27598](https://github.com/sympy/sympy/pull/27598) by [@aasim-maverick](https://github.com/aasim-maverick))
