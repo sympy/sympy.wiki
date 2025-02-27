@@ -25,6 +25,8 @@ There are many changes in 1.13 (see below).
 ## Changes
 
 * assumptions
+  * Make Q.finite(Mul(...)) return `None` when a finite argument’s nonzero status is indeterminate instead of `False`. ([#27524](https://github.com/sympy/sympy/pull/27524) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093) and [@TiloRC](https://github.com/TiloRC))
+
   * Make ```ask(Q.prime(x**y),Q.integer(x) & Q.integer(y))``` give ```None``` instead of incorrectly giving ```False``` . ([#27512](https://github.com/sympy/sympy/pull/27512) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
 
   * Fixed a bug in the `ask` function where `Q.algebraic` queries did not handle three-valued logic correctly. This ensures the behavior is consistent when handling cases with undefined truth values. ([#27511](https://github.com/sympy/sympy/pull/27511) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
