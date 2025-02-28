@@ -25,6 +25,8 @@ There are many changes in 1.13 (see below).
 ## Changes
 
 * assumptions
+  * Make ```ask(Q.integer(x**y), Q.integer(x) & Q.integer(y))``` give ```None``` instead of wrongly giving ```True```. ([#27555](https://github.com/sympy/sympy/pull/27555) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
   * ```ask(Q.infinite(I*oo))``` now returns ```True``` instead of ```None```. ([#27666](https://github.com/sympy/sympy/pull/27666) by [@krishnavbajoria02](https://github.com/krishnavbajoria02) and [@TiloRC](https://github.com/TiloRC))
 
   * Make Q.finite(Mul(...)) return `None` when a finite argument’s nonzero status is indeterminate instead of `False`. ([#27524](https://github.com/sympy/sympy/pull/27524) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093) and [@TiloRC](https://github.com/TiloRC))
