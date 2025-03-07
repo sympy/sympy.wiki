@@ -273,6 +273,8 @@ There are many changes in 1.13 (see below).
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
+  * Fix `TypeError` in `rs_series` by ensuring prec is always an integer when handling rational exponents. ([#27702](https://github.com/sympy/sympy/pull/27702) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * A memory leak caused by using many polynomial rings is fixed by not "caching" all rings permanently in memory. Elements of polynomial rings no longer use dynamically created classes. ([#27577](https://github.com/sympy/sympy/pull/27577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A new PuiseuxRing type is added that can represent "polynomials" with negative or fractional exponents. These are used in the ring_series module to represent truncated Puiseux series. ([#27577](https://github.com/sympy/sympy/pull/27577) by [@oscarbenjamin](https://github.com/oscarbenjamin))
