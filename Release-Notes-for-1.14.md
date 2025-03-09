@@ -25,6 +25,8 @@ There are many changes in 1.13 (see below).
 ## Changes
 
 * assumptions
+  * Bug Fix: Now ```ask(Q.real(1/Abs(x)))```  correctly returns ```None``` instead of incorrectly returning ```True```. ([#27693](https://github.com/sympy/sympy/pull/27693) by [@krishnavbajoria02](https://github.com/krishnavbajoria02) and [@TiloRC](https://github.com/TiloRC))
+
   * Bug fix: ```ask(Q.integer(Abs(x)), ~Q.integer(x))``` now correctly returns ```None``` instead of ```False```. ([#27685](https://github.com/sympy/sympy/pull/27685) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
 
   * Bug fix: Now ```ask(Q.finite(x**-1), Q.real(x))``` correctly returns ```None``` instead of ```True```. ([#27708](https://github.com/sympy/sympy/pull/27708) by [@krishnavbajoria02](https://github.com/krishnavbajoria02) and [@TiloRC](https://github.com/TiloRC))
