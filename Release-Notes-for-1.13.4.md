@@ -23,7 +23,7 @@ There are not many changes in 1.13.4 (see below).
 ## Changes
 
 * combinatorics
-  * Add support for pickling FreeGroup.`FreeGroup` class wasn't pickleable because it is lacking the [__getnewargs__](https://docs.python.org/2/library/pickle.html#object.__getnewargs__) method that is used for protocol 2. ([#27044](https://github.com/sympy/sympy/pull/27044) by [@amirebrahimi](https://github.com/amirebrahimi))
+  * Add support for pickling `FreeGroup` -- the class wasn't pickleable because it is lacking the [__getnewargs__](https://docs.python.org/2/library/pickle.html#object.__getnewargs__) method that is used for protocol 2. ([#27044](https://github.com/sympy/sympy/pull/27044) by [@amirebrahimi](https://github.com/amirebrahimi))
 
 
 ## Authors
