@@ -325,6 +325,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Fixed a bug with printing of `sympy.sign` in Rust.  Formerly, the printed expression returned +-1 for arguments of 0, which does not match the definition of `sympy.sign`. ([#27736](https://github.com/sympy/sympy/pull/27736) by [@aaron-skydio](https://github.com/aaron-skydio))
+
   * CmathPrinter was implemented to print cmath functions correctly in lambdified code. ([#27552](https://github.com/sympy/sympy/pull/27552) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
 
   * Fixed missing space in translation of 'Not' in pycode printer. ([#27462](https://github.com/sympy/sympy/pull/27462) by [@kletzi](https://github.com/kletzi))
