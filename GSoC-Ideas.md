@@ -62,32 +62,32 @@ aren't able to help this year, please remove your name from the list. If you
 have any questions about mentoring feel free to email me.)
 
 * Aaron Meurer - asmeurer@gmail.com
-* Oscar Benjamin - oscar.j.benjamin@gmail.com
-* Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
-* Smit Lunagariya - smitplunagariya@gmail.com
-* Francesco Bonazzi - franz.bonazzi@gmail.com
-* Amit Kumar - dtu.amit@gmail.com (for `sympy.solvers`)
-* Jason Moore - moorepants@gmail.com (physics.vector/mechanics/biomechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
-* Yathartha Joshi - yathartha32@gmail.com
-* Naman Gera - namangera15@gmail.com (for `sympy.physics`)
-* Akshansh Bhatt - qaz.akshansh@gmail.com (for `sympy.physics.control`)
-* Ishan Joshi - ishanaj98@gmail.com
-* Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
-* Faisal Riyaz - faisalriyaz011@gmail.com
-* Prakhar Saxena - prakharrsaxena@gmail.com (for `sympy.physics.continuum_mechanics`)
-* Naveen Sai - naveensaisreenivas@gmail.com
-* Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
-* Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
-* Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
-* Mohit Gupta - mohitgupta6678@gmail.com
-* Nikhil Maan - nikhilmaan22@gmail.com
 * Advait Pote - apote2050@gmail.com (for `sympy.physics.continuum_mechanics`)
+* Akshansh Bhatt - qaz.akshansh@gmail.com (for `sympy.physics.control`)
+* Amit Kumar - dtu.amit@gmail.com (for `sympy.solvers`)
 * Anurag Bhat - anuragbhatgsoc23@gmail.com
 * Anutosh Bhat - anutosh.bhat.21@gmail.com (for `sympy.series`, `sympy.concrete`)
-* Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
-* Ishan Pandhare - ishan9096137017@gmail.com
-* Peter Stahlecker - peter.stahlecker@gmail.com (for `sympy.physics.mechanics` (Kane's method)`)
+* Faisal Riyaz - faisalriyaz011@gmail.com
+* Francesco Bonazzi - franz.bonazzi@gmail.com
 * Hwayeon Kang - hwayeonniii@gmail.com (for `sympy.physics.mechanics`)
+* Ishan Joshi - ishanaj98@gmail.com
+* Ishan Pandhare - ishan9096137017@gmail.com
+* Jason Moore - moorepants@gmail.com (physics.vector/mechanics/biomechanics, parsing.autolev, utilities.autowrap/codegen/lambdify)
+* Mohit Balwani - mohitbalwani.ict17@gmail.com (for `sympy.solvers.ode`)
+* Mohit Gupta - mohitgupta6678@gmail.com
+* Naman Gera - namangera15@gmail.com (for `sympy.physics`)
+* Naveen Sai - naveensaisreenivas@gmail.com
+* Nijso Beishuizen - nijso.beishuizen@gmail.com (for ode and pde solvers)
+* Nikhil Maan - nikhilmaan22@gmail.com
+* Oscar Benjamin - oscar.j.benjamin@gmail.com
+* Peter Stahlecker - peter.stahlecker@gmail.com (for `sympy.physics.mechanics` (Kane's method)`)
+* Prakhar Saxena - prakharrsaxena@gmail.com (for `sympy.physics.continuum_mechanics`)
+* Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
+* Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
+* Smit Lunagariya - smitplunagariya@gmail.com
+* Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
+* Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
+* Yathartha Joshi - yathartha32@gmail.com
 
 # Table of Contents
 
