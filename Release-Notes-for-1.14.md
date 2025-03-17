@@ -329,6 +329,8 @@ There are many changes in 1.13 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Added new PyTorch printer module for lambdify ([#27760](https://github.com/sympy/sympy/pull/27760) by [@clayton-r](https://github.com/clayton-r) and [@synthetic-tensors](https://github.com/synthetic-tensors))
+
   * Fixed a bug with printing of `sympy.sign` in Rust.  Formerly, the printed expression returned +-1 for arguments of 0, which does not match the definition of `sympy.sign`. ([#27736](https://github.com/sympy/sympy/pull/27736) by [@aaron-skydio](https://github.com/aaron-skydio))
 
   * CmathPrinter was implemented to print cmath functions correctly in lambdified code. ([#27552](https://github.com/sympy/sympy/pull/27552) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
@@ -443,6 +445,8 @@ There are many changes in 1.13 (see below).
   * Matching now works for TensMul whose arguments all commute. ([#26615](https://github.com/sympy/sympy/pull/26615) by [@Kishore96in](https://github.com/Kishore96in))
 
 * utilities
+  * Added PyTorch backend support to lambdify ([#27760](https://github.com/sympy/sympy/pull/27760) by [@clayton-r](https://github.com/clayton-r) and [@synthetic-tensors](https://github.com/synthetic-tensors))
+
   * Enhanced lambdify to support Python's built-in cmath module. ([#27552](https://github.com/sympy/sympy/pull/27552) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
 
   * Improved documentation for the helpers parameter in autowrap() and ufuncify() functions to clarify parameter format, types, and provide more comprehensive examples, including use of helper functions with multiple arguments. (#27496) ([#27496](https://github.com/sympy/sympy/pull/27496) by [@pratykshg9999](https://github.com/pratykshg9999))
