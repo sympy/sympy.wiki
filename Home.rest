@@ -108,6 +108,12 @@ Google Summer of Code
 * [[GSoC Ideas]] -- List of ideas for GSoC project proposals and list of potential mentors which is updated annually.
 * [[GSoC Application Template]] -- Application template (copy into a new page and edit)
 
+GSoC 2025
+---------
+
+* [[GSoC 2025 Current Applications]]
+* Reports
+
 GSoC 2024
 ---------
 
