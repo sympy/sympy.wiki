@@ -34,8 +34,6 @@ The changes in 1.13.4 are minor changes to improve mypy, formatting, and picklin
   * Fixed errors of `NumPyPrinter` from printing `Array` with more than 2 dimensions. For example, `NumPyPrinter().doprint(Array([[[1, 2, 3]]]))`. ([#27153](https://github.com/sympy/sympy/pull/27153) by [@sylee957](https://github.com/sylee957))
   * Fixed issues that `NumPyPrinter` prints arrays with wrong shape for `Array` with some `0` in the shape. For example, `NumPyPrinter().doprint(Array([], (0, 1)))`. ([#27153](https://github.com/sympy/sympy/pull/27153) by [@sylee957](https://github.com/sylee957))
   * Fixed issues that `sstr` gives errors for `Array` with some `0` in the shape. For example, `sstr(Array([], (0, 1)))`. ([#27153](https://github.com/sympy/sympy/pull/27153) by [@sylee957](https://github.com/sylee957))
-  * Replaced deprecated `mfenced` for MathML printer. ([#27137](https://github.com/sympy/sympy/pull/27137) by [@sylee957](https://github.com/sylee957))
-  * Replaced deprecated `fraktur` attribute for MathML printer. ([#27137](https://github.com/sympy/sympy/pull/27137) by [@sylee957](https://github.com/sylee957))
 
 * utilities
   * It is now possible to pickle expressions containing undefined functions (like `Function('f')`). Previously trying to pickle such expressions would fail with an exception. ([#26881](https://github.com/sympy/sympy/pull/26881) by [@oscarbenjamin](https://github.com/oscarbenjamin))
