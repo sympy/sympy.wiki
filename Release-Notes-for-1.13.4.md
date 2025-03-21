@@ -25,5 +25,7 @@ There are not many changes in 1.13.4 (see below).
 * combinatorics
   * Add support for pickling `FreeGroup` -- the class wasn't pickleable because it is lacking the [__getnewargs__](https://docs.python.org/2/library/pickle.html#object.__getnewargs__) method that is used for protocol 2. ([#27044](https://github.com/sympy/sympy/pull/27044) by [@amirebrahimi](https://github.com/amirebrahimi))
 
+* utilities
+  * It is now possible to pickle expressions containing undefined functions (like Function('f')). Previously trying to pickle such expressions would fail with an exception. ([#26881](https://github.com/sympy/sympy/pull/26881) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 ## Authors
