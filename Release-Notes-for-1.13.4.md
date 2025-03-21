@@ -18,7 +18,7 @@ or if you use Anaconda
 
 ## Highlights
 
-There are not many changes in 1.13.4 (see below).
+The changes in 1.13.4 are minor changes to improve mypy, formatting, and pickling. (see below).
 
 ## Changes
 
