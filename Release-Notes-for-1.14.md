@@ -18,7 +18,7 @@ or if you use Anaconda
 
 ## Highlights
 
-There are many changes in 1.13 (see below).
+There are many changes in 1.14 (see below).
 
 ## Backwards compatibility breaks and deprecations
 
