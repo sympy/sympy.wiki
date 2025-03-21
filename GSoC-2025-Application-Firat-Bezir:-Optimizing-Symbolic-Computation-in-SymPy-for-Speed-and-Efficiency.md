@@ -213,6 +213,13 @@ From a maintainers’ perspective, the work is sustainable: we are not introduci
 Ultimately, this project will make SymPy more robust for large problems and more competitive with faster CAS systems, all while keeping its ease of use. A researcher or engineer using SymPy after these changes will find that they can solve equations or simplify expressions that previously would have taken too long or run out of memory. In effect, we are extending SymPy’s practical capabilities by removing performance roadblocks. This aligns perfectly with SymPy’s goal to be “a full-featured CAS”​ - because a feature isn’t truly “full” if it’s too slow to use. By the end of GSoC, we expect to deliver a SymPy that not only can do the math, but does it fast enough to keep up with its users’ needs.
 
 
+# Patch Requirement and My Contributions
+
+I understand that each GSoC applicant must submit at least one code-related patch to SymPy’s main repository, demonstrating both familiarity with the workflow and proficiency in Python. Below is a brief summary of my contributions so far:
+
+* [PR #501](https://github.com/symengine/symengine.py/pull/501): README Update for Python Bindings
+  * Description: Improved installation and verification instructions for the Python bindings of SymEngine, addressing a known issue with incomplete documentation steps.
+
 
 # Sources (selected): 
 
