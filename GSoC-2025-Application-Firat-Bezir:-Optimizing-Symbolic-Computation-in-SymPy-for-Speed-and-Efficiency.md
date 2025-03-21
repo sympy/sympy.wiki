@@ -173,24 +173,99 @@ For **simplify()** itself, completely reworking it is beyond GSoC scope (it trie
 
 I’m prepared to dedicate 40 hours per week over the GSoC period, with no major vacations planned. Before coding officially begins, I’ll continue reviewing performance-related PRs and issues, ensuring a seamless start. After GSoC, I intend to keep refining these optimizations to ensure they remain maintained and extended.
 
-## Project Timeline (Tentative)
+## 📅 Project Timeline (Tentative)
 
 Below is a rough breakdown for a ~12-week coding period:
 
-* **Week 1–2:** Community bonding, familiarize deeply with `SymPy’s solver` and `polys code`. Profile existing benchmarks to identify hottest functions. Plan integration points for `SymEngine/FLINT`. Discuss designs on mailing list/Slack to ensure alignment with maintainers. Set up a local asv benchmarking environment for later use.
+### **Weeks 1–2: Community Bonding, Profiling, Design Discussions** 
+  * Deep dive into SymPy’s `solver`, `polys`, and `matrices` modules.
+  * Set up `asv` benchmarking suite locally.
+  * Profile existing benchmarks to identify performance bottlenecks.
+  * Investigate feasibility of:
+    * Timeout/iteration-limit mechanism for `simplify()` (e.g., via `signal` module or counter).
+  * Plan integration points for SymEngine and FLINT optimizations.
+  * Initiate design discussions with the community (e.g., fallback behavior, solver changes).
+  * Identify key performance regression cases to target in later benchmarks.
 
-* **Week 3–5:** Implement FLINT-backed polynomial GCD and factor in `sympy.polys`. Write tests comparing results with the old functions to ensure identical mathematical output. Benchmark polynomial simplifications (e.g., `(f/g).simplify()` where f,g are polynomials) to confirm speedups. Begin implementing improved DomainMatrix handling in `solve`: add preprocessing for floats and special symbols. Test on known cases (the 18-equation system from Issue [#14694](https://github.com/sympy/sympy/issues/14694)​, etc.). Work on adding a `simplify=False `option to linsolve and verifying that it skips simplification.
+### **Weeks 3–5: Polynomial and Solver Optimizations**
+* **FLINT Integration:**
+  * Implement FLINT-backed GCD and factorization in `sympy.polys`.
+  * Handle domain detection and fallbacks (e.g., skip algebraic numbers).
+  * Add benchmarks for rational simplification, partial fraction decomposition, integration.
+* **DomainMatrix Enhancements:**
+  * Improve `linsolve`: add preprocessing for floats and symbolic functions (e.g., `sin(θ)` → dummy symbols).
+  * Add `simplify=False` option to `linsolve`, route internally to skip simplification.
+* **Matrix Performance:**
+  * Optimize `Matrix.det()` and `Matrix.inv() `using DomainMatrix for QQ/ZZ matrices.
 
-* **Week 6–7:** Focus on solver and simplify behavior. Fix internal simplify calls in `solve()` (ensure that e.g. polynomial root finding uses `simplify=False`). `Optimize simplify()` heuristics for large exponents and similar patterns (as discussed). Create new benchmarks for simplify on tricky expressions. If time, explore implementing a time-limit mechanism in simplify (this might involve using Python’s signal module or a counter in the algorithm – will discuss feasibility with mentors).
+* _(Optional if time permits):_ Begin prototyping tridiagonal/banded matrix detection logic.
 
-* **Week 8:** Mid-term evaluation – by this point, ideally polynomial ops and basic solver speedups are done and merged. I will gather feedback and real-world testing from the community (perhaps ask on the mailing list to test the branch on their previously slow examples). Adjust as needed. Document any new user-facing options.
+### **Weeks 6–7: Simplify Optimizations and Solve Behavior Fixes**
+* Audit `solve()` internals to ensure `simplify=False` disables all simplification.
+  * Patch polynomial root finding and related logic.
+  * Add regression tests for simplify-disabled behavior.
+* Implement simplify heuristics:
+  * Fast exit on very large exponents (e.g., skip evaluation for `10**1000000`).
+  * Prevent runaway recursive simplification on large expressions.
+* Benchmark simplify performance on known edge cases (e.g., logs, nested logic).
+* Integrate lightweight continuous benchmarking (e.g., via `pytest-benchmark`).
+* Add documentation for new flags and changed behaviors.
 
-* **Week 9–10:** SymEngine integration tasks. Implement fast substitution using SymEngine: e.g., a function for evaluating a SymPy `Add/Mul` expression by converting to SymEngine, evaluating, and returning a SymPy result. Optimize `.evalf()` to use that for large expressions. Also implement an optional SymEngine-based simplify or expand (whichever seems more useful after analysis). This week, I’ll also improve `Matrix.det` and `Matrix.inv` by routing through DomainMatrix as described, since that code will be fresh in my mind from earlier work.
+### **Week 8: Midterm Evaluation**
+* Ensure completion of:
+  * FLINT integration and polynomial speedups.
+  * DomainMatrix enhancements to solvers.
+  * Simplify optimization infrastructure.
+* Collect community feedback:
+  * Share test branch via mailing list or Gitter for real-world testing.
+  * Adjust behavior based on feedback and edge cases.
+* Finalize matrix-related optimizations started earlier (if incomplete).
+  * Matrix determinant/inversion routing via DomainMatrix.
+  * DomainMatrix preprocessing logic for linsolve/solve.
+* Document user-facing changes (new flags, behavioral notes).
+* Reassess task order or re-prioritize based on mentor input.
 
-* **Week 11:** Polish and testing. Ensure all new features have comprehensive unit tests. Finalize documentation updates (especially for any new flags or recommendations to use optional deps). Run the full sympy benchmark suite and compare with baseline – prepare a report of performance improvements (this will also be useful for the GSoC final submission and SymPy release notes). If any benchmarks still show regressions or missed opportunities, try to address those in this week.
+### **Weeks 9–10: SymEngine Integration and Optional Backends**
+* Implement optional use of SymEngine for:
+  * Fast substitution and expression evaluation (e.g., large Add/Mul evaluation).
+  * `.evalf()` acceleration using SymEngine’s backend.
+* Design and expose an API for alternative backends:
+  * Add `backend="symengine"` option to `simplify()`, with fallback to core.
+  * (Optional): Explore `expand(expr, backend="symengine")` if analysis shows value.
+* Benchmark performance impact of SymEngine usage on large expressions.
+* Add robust availability checks and fallback logic for optional dependencies.
+* Finalize improvements to `Matrix.det()` and `Matrix.inv()` (if not completed earlier).
+* Update SymPy documentation:
+  * Explain optional backend usage and installation of `symengine`, `gmpy2`.
+  * Clarify which functions benefit from optional acceleration.
 
-* **Week 12:** Buffer for finishing up, fixing bugs, and integration. At this stage, tackle any remaining smaller tasks if time allows (for example, if banded solver wasn’t done yet, implement a simple tridiagonal solve as a special-case in DomainMatrix). Work on the GSoC final report, summarizing the before/after metrics for each improvement. Coordinate with SymPy mentors to get all PRs merged or in merge-ready state.
+### **Week 11: Testing, Benchmarking, and Final Polish**
+* Ensure all new code paths have:
+  * Comprehensive unit tests.
+  * Performance regression tests (e.g., simplify completes within 1s for known cases).
+* Add final benchmark entries to `sympy_benchmarks`, including:
+  * Polynomial simplification and rational expressions.
+  * Linear solve performance (preprocessed vs. unoptimized).
+  * Simplify on large symbolic/logical expressions.
+* Run complete performance comparison:
+  * Document speedups, slowdowns, or regressions.
+  * Identify remaining performance gaps (if any).
+* Finalize:
+  * Inline documentation and docstrings for all new functions and flags.
+  * Release notes entries and end-user upgrade notes.
+* Prepare slides and/or summary for final mentor review.
 
+### **Week 12: Buffer, Final Report, and Merge Coordination**
+* Fix outstanding bugs and polish rough edges.
+* Address mentor feedback on open PRs to ensure they are merge-ready.
+* Finalize and submit GSoC Final Report:
+  * Summarize all optimizations, design decisions, and benchmarks.
+  * Link all merged PRs and documentation changes.
+* If time permits:
+  * Complete or prototype tridiagonal/banded solver for DomainMatrix.
+* Coordinate final reviews with maintainers to ensure:
+  * All core features are either merged or queued with maintainer approval.
+  * Documentation and tests meet project standards.
 
 Throughout the project, I will keep in close contact with the SymPy community, posting updates on the mailing list weekly. This will ensure the work will stay aligned with maintainer expectations (e.g., any concerns about using external libraries or changing solver behavior can be addressed early). The structured timeline is flexible; some tasks might take less time (freeing up room for extra improvements), or some might reveal complexities (in which case I’ll re-prioritize with mentor guidance). By the end of GSoC, the aim is to have delivered a set of merged PRs that collectively make SymPy faster and more robust for large-scale computations.
 
