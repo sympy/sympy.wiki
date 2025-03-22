@@ -279,6 +279,8 @@ There are many changes in 1.14 (see below).
   * NumPy numbers can be used with `clebsch_gordan`. Fixes a regression introduced in SymPy 1.13.0. ([#27066](https://github.com/sympy/sympy/pull/27066) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * polys
+  * Fixed a bug where `primitive_element` returned non-canonical minimal polynomials. ([#27809](https://github.com/sympy/sympy/pull/27809) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
   * New `rs_asinh` function in `ring_series` module to compute `arcsinh` Taylor series at x=0. ([#27764](https://github.com/sympy/sympy/pull/27764) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
 
   * Fix `TypeError` in `rs_series` by ensuring prec is always an integer when handling rational exponents. ([#27702](https://github.com/sympy/sympy/pull/27702) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
