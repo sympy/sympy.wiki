@@ -30,7 +30,7 @@ Optimizing Symbolic Computation in SymPy for Speed and Efficiency
 
 ## Coding Platform
 
-I primarily use **Ubuntu 22.04 LTS **as my development environment, often complemented by **WSL (Windows Subsystem for Linux) on Windows**. This setup gives me flexibility in testing cross-platform code and leveraging Linux-based tools for containerization (Docker, Kubernetes) and cloud deployments.
+I primarily use **Ubuntu 22.04 LTS** as my development environment, often complemented by **WSL (Windows Subsystem for Linux) on Windows**. This setup gives me flexibility in testing cross-platform code and leveraging Linux-based tools for containerization (Docker, Kubernetes) and cloud deployments.
 
 ## Editor Preference
 * **VS Code:** My primary editor due to its rich ecosystem of extensions (for Python, Docker, etc.), integrated terminal, and Git integration.
