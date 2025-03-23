@@ -292,7 +292,7 @@ I understand that each GSoC applicant must submit at least one code-related patc
   * Description: Improved installation and verification instructions for the Python bindings of SymEngine, addressing a known issue with incomplete documentation steps.
 
 
-# Sources : 
+# Sources
 
 * [1] : [SymPy: Symbolic Computing in Python](https://peerj.com/articles/cs-103/)
 * [2] : [Towards a new SymPy: Part 1 - Outline](https://oscarbenjamin.github.io/blog/czi/post1.html#towards-a-new-sympy-part-1-outline)
