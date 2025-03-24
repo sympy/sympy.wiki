@@ -87,6 +87,7 @@ have any questions about mentoring feel free to email me.)
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
 * Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
+* Tom van Woudenberg - tom.van.woudenberg@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Yathartha Joshi - yathartha32@gmail.com
 
 # Table of Contents
