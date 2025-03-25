@@ -1007,10 +1007,15 @@ projects created the functionality shown here:
 
 https://docs.sympy.org/dev/modules/physics/continuum_mechanics/beam_problems.html
 
+Some students at Delft Univeristy of Technology expanded both the theoretical
+and coding capabilities (https://oit.tudelft.nl/Macaulays-method/overview.html).
+
 The next steps involve making it easier to define complex cross sectional
 geometry via the geometry package, developing the 3D Beam into a well tested
 and robust class, and polishing to the plotting for 2D and 3D beams. Adding a
 large set of example problems that exercise the functionally.
+
+Other next steps focus on extending capabilities to frames.
 
 **Involved Software**
 
