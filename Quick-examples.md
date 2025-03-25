@@ -11,7 +11,7 @@ Also take a look at the [introductory tutorial](https://docs.sympy.org/latest/tu
 ```
 
 ### Construct a symbolic expression
-Construct the formula \( \frac{3 \pi}{2} + \frac{e^{ix}}{x^2 + y}\) :
+Construct the formula $\displaystyle \frac{3 \pi}{2} + \frac{e^{I x}}{x^{2} + y}\ :$
 ```py
  >>> Rational(3,2)*pi + exp(I*x) / (x**2 + y)
  3*pi/2 + exp(I*x)/(x**2 + y)
@@ -19,7 +19,7 @@ Construct the formula \( \frac{3 \pi}{2} + \frac{e^{ix}}{x^2 + y}\) :
 
 ### Evaluate a symbolic expression
 
-Calculate the value of \( e^{ix}\)  for \( x=\pi\) :
+Calculate the value of $\displaystyle e^{ix}\$ for $\displaystyle x=\pi\ :$
 ```py
  >>> x = Symbol('x')
  >>> exp(I*x).subs(x,pi).evalf()    #doctest: +SKIP
@@ -36,7 +36,7 @@ Calculate the value of \( e^{ix}\)  for \( x=\pi\) :
 ```
 
 ### Calculate a numerical value
-Calculate 50 digits of \( e^{\pi \sqrt{163}}\) :
+Calculate 50 digits of $\displaystyle e^{\pi\ \sqrt{163}}\ :$
 ```py
  >>> exp(pi * sqrt(163)).evalf(50)
  262537412640768743.99999999999925007259719818568888
@@ -56,14 +56,14 @@ Allowing evaluation
 
 ## Algebra
 ### Expand products and powers
-Expand \( (x+y)^2 (x+1)\) :
+Expand $\displaystyle (x+y)^2\ (x+1)\ :$
 ```py
  >>> ((x+y)**2 * (x+1)).expand()
  x**3 + 2*x**2*y + x**2 + x*y**2 + 2*x*y + y**2
 ```
 
 ### Simplify a formula
-Simplify \( \frac{1}{x} + \frac{x \sin x - 1}{x}\) :
+Simplify $\displaystyle \left(\frac{1}{x} + \frac{x\ sin\ x - 1}{x} \right)\ :$
 ```py
  >>> a = 1/x + (x*sin(x) - 1)/x
  >>> simplify(a)
@@ -71,7 +71,7 @@ Simplify \( \frac{1}{x} + \frac{x \sin x - 1}{x}\) :
 ```
 
 ### Solve a polynomial equation
-Find the roots of \( x^3 + 2x^2 + 4x + 8\) :
+Find the roots of $\displaystyle x^3 + 2x^2 + 4x + 8\ :$
 ```py
  >>> solve(Eq(x**3 + 2*x**2 + 4*x + 8, 0), x)
  [-2*I, 2*I, -2]
@@ -85,7 +85,7 @@ or more easily:
 For details, see: [[Finding roots of polynomials]].
 
 ### Solve an equation system
-Solve the equation system \( \left(x+5y=2, -3x+6y=15\right)\) :
+Solve the equation system $\displaystyle \\{\ x + 5y = 2,\\  -3x + 6y = 15 \\}\ :$
 ```py
  >>> solve([Eq(x + 5*y, 2), Eq(-3*x + 6*y, 15)], [x, y])
  {x: -3, y: 1}
@@ -97,7 +97,7 @@ or
 ```
 
 ### Solve a recurrence relation
-Solve \( { y }_{ 0 }=1,\quad { y }_{ 1 }=4,\quad { y }_{ n }=2{ y }_{ n-1 }+5{ y }_{ n-2 } \) :
+Solve $\displaystyle y_0 = 1, \quad y_1 = 4, \quad y_n = 2y_{ n-1 }+5{ y }_{ n-2 }\ :$
 ```py
 >>> y=Function('y')
 >>> n=Symbol('n', integer=True)
@@ -108,7 +108,7 @@ Solve \( { y }_{ 0 }=1,\quad { y }_{ 1 }=4,\quad { y }_{ n }=2{ y }_{ n-1 }+5{ y
 
 
 ### Calculate a sum
-Evaluate \( \sum_{n=a}^b 6 n^2 + 2^n\) :
+Evaluate $\displaystyle \sum_{n=a}^b 6 n^2 + 2^n\ :$
 ```py
  >>> a, b = symbols('a b')
  >>> s = Sum(6*n**2 + 2**n, (n, a, b))
@@ -119,14 +119,14 @@ Evaluate \( \sum_{n=a}^b 6 n^2 + 2^n\) :
 ```
 
 ### Calculate a product
-Evaluate \( \prod_{n=1}^b n (n+1)\) :
+Evaluate $\displaystyle \prod_{n=1}^b n(n+1)\ :$
 ```py
  >>> product(n*(n+1), (n, 1, b))
  RisingFactorial(2, b)*b!
 ```
 
 ### Solve a functional equation
-Example: if \( f\left( \frac { 1 }{ x }  \right) -3f\left( x \right)=x \) then find \( f\left( 2 f\right( \) :
+Example: if $\displaystyle \ f \left(\frac{1}{x} \right) - 3f(x) = x$ then find $\displaystyle f\left(2f(x) \right)\ :$
 ```py
 >>> f=Function('f')
 >>> ex=Eq(f(1/x)-3*f(x),x)
@@ -140,41 +140,41 @@ f(1/2) - 3*f(2) == 2
 
 ## Calculus
 ### Calculate a limit
-Evaluate \( \lim_{x\to 0} \frac{\sin x - x}{x^3}\) :
+Evaluate $\displaystyle \lim_{x\to 0} \frac{\sin\ x - x}{x^3}\ :$
 ```py
  >>> limit((sin(x)-x)/x**3, x, 0)
  -1/6
 ```
 
 ### Calculate a Taylor series
-Find the Maclaurin series of \( \frac{1}{\cos x}\)  up to the \( O(x^6)\)  term:
+Find the Maclaurin series of $\displaystyle \frac{1}{\cos\ x}$  up to the $\displaystyle O(x^6)$ term:
 ```py
  >>> (1/cos(x)).series(x, 0, 6)
  1 + x**2/2 + 5*x**4/24 + O(x**6)
 ```
 
 ### Calculate a derivative
-Differentiate \( \frac{\cos(x^2)^2}{1+x}\) :
+Differentiate $\displaystyle \frac{\cos(x^2)^2}{1+x}\ :$
 ```py
  >>> diff(cos(x**2)**2 / (1+x), x)
  -4*x*sin(x**2)*cos(x**2)/(x + 1) - cos(x**2)**2/(x + 1)**2
 ```
 
 ### Calculate an integral
-Calculate the indefinite integral \( \int x^2 \cos x \, dx\)
+Calculate the indefinite integral $\displaystyle \int\ x^2 \cos\ x\ dx\ :$
 ```py
  >>> integrate(x**2 * cos(x), x)
  x**2*sin(x) + 2*x*cos(x) - 2*sin(x)
 ```
 
-Calculate the definite integral \( \int_0^{\pi/2} x^2 \cos x \, dx\) :
+Calculate the definite integral $\displaystyle \int_0^{\pi/2} x^2 \cos\ x\ dx\\ :$
 ```py
  >>> integrate(x**2 * cos(x), (x, 0, pi/2))
  -2 + pi**2/4
 ```
 
 ### Solve an ordinary differential equation
-Solve \( f''(x) + 9 f(x) = 1\,\!\) :
+Solve $\displaystyle f''(x) + 9 f(x) = 1\ :$
 
 ```py
  >>> f = Function('f')
