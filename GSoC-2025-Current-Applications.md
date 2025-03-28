@@ -5,3 +5,5 @@ GSoC 2024 Application pages can be found [here](https://github.com/sympy/sympy/w
 ---
 
 GSoC 2025 Application Firat Bezir: [Optimizing Symbolic Computation in SymPy for Speed and Efficiency](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Firat-Bezir:-Optimizing-Symbolic-Computation-in-SymPy-for-Speed-and-Efficiency)
+
+GSoC 2025 Application Rushabh Mehta: [Classical Mechanics: Implement Specific Forces and Torques](https://titanium-poison-91d.notion.site/Classical-Mechanics-Implement-Specific-Forces-and-Torques-1c412cddff7480c083c1e2c81266bac0)
