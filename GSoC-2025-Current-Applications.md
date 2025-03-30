@@ -13,3 +13,5 @@ GSoC 2025 Application Jatin Bhardwaj: [Implement Domain System for Formal Power 
 GSoC 2025 Application Leonardo Mangani: [Enhancing SymPy’s Control Module: Discrete-Time Systems and New Functionalities](https://drive.google.com/file/d/18mq7-euijdlEnOz13_HQkKTefhNtza25/view?usp=sharing)
 
 GSoC 2025 Application Zhenxu Zhu: [Implementing Typst Printer and Parser](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Zhenxu-Zhu:-Implementing-Typst-Printer-and-Parser)
+
+GSoC 2025 Application Alejandro Garcia: [Implementing Cylindrical Algebraic Decomposition (CAD)](https://drive.google.com/file/d/1jQ5gKEjCccKXh7SiFrluADVnd9RwBWOE/view?usp=sharing)
