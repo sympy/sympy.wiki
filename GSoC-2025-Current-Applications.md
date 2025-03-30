@@ -11,3 +11,5 @@ GSoC 2025 Application Rushabh Mehta: [Classical Mechanics: Implement Specific Fo
 GSoC 2025 Application Jatin Bhardwaj: [Implement Domain System for Formal Power Series Ring](https://docs.google.com/document/d/1mOomP8yPW6bUd1ncP3YIrSez14z3nsqWLQMsY4ZRzc0/edit?usp=sharing)
 
 GSoC 2025 Application Leonardo Mangani: [Enhancing SymPy’s Control Module: Discrete-Time Systems and New Functionalities](https://drive.google.com/file/d/18mq7-euijdlEnOz13_HQkKTefhNtza25/view?usp=sharing)
+
+GSoC 2025 Application Zhenxu Zhu: [Implementing Typst Printer and Parser](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Zhenxu-Zhu:-Implementing-Typst-Printer-and-Parser)
