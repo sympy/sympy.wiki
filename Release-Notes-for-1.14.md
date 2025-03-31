@@ -335,6 +335,8 @@ There are many changes in 1.14 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Add `disable_split_super_sub` option to `print_mathml` to stop symbol names being split into name, superscript, and subscript parts. ([#27849](https://github.com/sympy/sympy/pull/27849) by [@dbrnz](https://github.com/dbrnz))
+
   * Added new PyTorch printer module for lambdify ([#27760](https://github.com/sympy/sympy/pull/27760) by [@clayton-r](https://github.com/clayton-r) and [@synthetic-tensors](https://github.com/synthetic-tensors))
 
   * Fixed a bug with printing of `sympy.sign` in Rust.  Formerly, the printed expression returned +-1 for arguments of 0, which does not match the definition of `sympy.sign`. ([#27736](https://github.com/sympy/sympy/pull/27736) by [@aaron-skydio](https://github.com/aaron-skydio))
