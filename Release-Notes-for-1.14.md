@@ -94,6 +94,8 @@ There are many changes in 1.14 (see below).
   * Print the expression when you cannot determine truth value of relational ([#26679](https://github.com/sympy/sympy/pull/26679) by [@ezyang](https://github.com/ezyang))
 
 * functions
+  * Added caching to speed up harmonic number computation. ([#27838](https://github.com/sympy/sympy/pull/27838) by [@vprayag2005](https://github.com/vprayag2005))
+
   * Fixed inconsistent behavior of the `primitive` method for the zero polynomial. ([#27593](https://github.com/sympy/sympy/pull/27593) by [@guptapratykshh](https://github.com/guptapratykshh))
 
   * Removed `Poly.unit` which has same functionality as `Poly.one`. ([#27611](https://github.com/sympy/sympy/pull/27611) by [@guptapratykshh](https://github.com/guptapratykshh))
