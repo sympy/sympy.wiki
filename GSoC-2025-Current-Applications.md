@@ -17,3 +17,5 @@ GSoC 2025 Application Leonardo Mangani: [Enhancing SymPy’s Control Module: Dis
 GSoC 2025 Application Zhenxu Zhu: [Implementing Typst Printer and Parser](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Zhenxu-Zhu:-Implementing-Typst-Printer-and-Parser)
 
 GSoC 2025 Application Alejandro Garcia: [Implementing Cylindrical Algebraic Decomposition (CAD)](https://drive.google.com/file/d/1jQ5gKEjCccKXh7SiFrluADVnd9RwBWOE/view?usp=sharing)
+
+GSoC 2025 Application Rushabh Mehta: [Implement Wrapping Geometry and Pathways for Musculoskeletal Modeling](https://drive.google.com/file/d/1p6kUBIbPrr-Orf9MfkN3qKFPEjx0QVBh/view?usp=sharing)
