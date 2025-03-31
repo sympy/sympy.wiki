@@ -2,7 +2,7 @@ Add a link to your application on the wiki here.
 
 GSoC 2024 Application pages can be found [here](https://github.com/sympy/sympy/wiki/GSoC-2024-Current-Applications)
 
-NOTE : Please include your proposal in the wiki directly as plaintext (markdown), do not link to external websites as those links may rot over time.
+NOTE : Please include your proposal in the wiki directly as plaintext (e.g. markdown), do not link to external websites as those links may rot over time.
 
 ---
 
