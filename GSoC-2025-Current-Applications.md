@@ -20,6 +20,6 @@ GSoC 2025 Application Alejandro Garcia: [Implementing Cylindrical Algebraic Deco
 
 GSoC 2025 Application Rushabh Mehta: [Implement Wrapping Geometry and Pathways for Musculoskeletal Modeling](https://drive.google.com/file/d/1p6kUBIbPrr-Orf9MfkN3qKFPEjx0QVBh/view?usp=sharing)
 
-GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework](https://drive.google.com/file/d/1injP-yE3mSxm2Ky3J9cqV9W_96i-ccIo/view?usp=sharing)
+GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework](https://drive.google.com/file/d/1gVxdNcVZsXlxrflNs0UPN5W3cbA7NLhN/view?usp=sharing)
 
 GSoC 2025 Application Temiloluwa Yusuf: [Implementation of Division based LU and Fraction-free LU decomposition algorithms in sympy's DomainMatrix](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-Temiloluwa-Yusuf-:-Implementation-of-Division-based-LU-and-Fraction%E2%80%90free-LU-(fflu)-algorithms-in-sympy-Domainmatrix)
