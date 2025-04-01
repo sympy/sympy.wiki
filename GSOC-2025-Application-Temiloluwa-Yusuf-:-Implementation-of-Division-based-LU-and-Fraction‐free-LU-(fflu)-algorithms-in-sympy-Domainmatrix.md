@@ -797,9 +797,9 @@ Tasks:
 2. Data Collection: Collect and record performance metrics, including:
     Execution time
 
-    Memory usage
+    * Memory usage
 
-    Accuracy of results
+    * Accuracy of results
 
 Expected Outcome: A detailed report summarizing the findings, including:
 Comparative performance metrics for division-based LU and fraction-free LU across different test cases.
@@ -877,7 +877,7 @@ Final week: GSoC contributors submit their final work product and their final me
 
 The LU decomposition serves as a foundational building block for numerous computational algorithms, including the QRD decomposition in SymPy’s DomainMatrix. Given its significance, this is a project that deserves dedicated time and effort. My ultimate goal is to ensure the LU implementation is robust and complete. If any pull requests or tasks remain unfinished during the summer of GSoC 2025, I am committed to extending my work beyond the program to see them through.
 SymPy is a platform where developers can engage in meaningful and impactful work. With my passion for linear algebra, perseverance, and determination, I am confident in my ability to deliver on the goals I have set. It would bring me immense joy to see fellow SymPy developers and contributors benefit from the algorithms proposed in this project in the future.
-I am deeply grateful for the mentorship of key SymPy members like Oscar Benjamin (@oscarbenjamin) and S.Y. Lee (@sylee957), whose guidance has been invaluable to my contributions. I look forward to staying connected with the organization and continuing to contribute in meaningful ways. In fact, I aspire to give back by mentoring future GSoC participants, helping others grow just as I have.
+I am deeply grateful for the mentorship of key SymPy members like Oscar Benjamin [@oscarbenjamin](https://github.com/oscarbenjamin) and S.Y. Lee [sylee957](https://github.com/sylee957), whose guidance has been invaluable to my contributions. I look forward to staying connected with the organization and continuing to contribute in meaningful ways. In fact, I aspire to give back by mentoring future GSoC participants, helping others grow just as I have.
 
 ### Related Work
 
