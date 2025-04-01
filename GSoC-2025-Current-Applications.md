@@ -19,3 +19,6 @@ GSoC 2025 Application Zhenxu Zhu: [Implementing Typst Printer and Parser](https:
 GSoC 2025 Application Alejandro Garcia: [Implementing Cylindrical Algebraic Decomposition (CAD)](https://drive.google.com/file/d/1jQ5gKEjCccKXh7SiFrluADVnd9RwBWOE/view?usp=sharing)
 
 GSoC 2025 Application Rushabh Mehta: [Implement Wrapping Geometry and Pathways for Musculoskeletal Modeling](https://drive.google.com/file/d/1p6kUBIbPrr-Orf9MfkN3qKFPEjx0QVBh/view?usp=sharing)
+
+GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework]
+(https://drive.google.com/file/d/1injP-yE3mSxm2Ky3J9cqV9W_96i-ccIo/view?usp=sharing)
