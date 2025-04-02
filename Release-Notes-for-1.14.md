@@ -45,6 +45,8 @@ There are many changes in 1.14 (see below).
 
   * Fixed incorrect output for `ask(Q.composite(x), Q.integer(y) & Q.positive(y) & ~Q.prime(y))`, making sure that a non-prime positive integer is not necessarily composite. ([#27463](https://github.com/sympy/sympy/pull/27463) by [@anandkaranubc](https://github.com/anandkaranubc))
 
+  * Make `ask(Q.negative(S.NaN))` give `None` instead of wrongly giving `False` . ([#27520](https://github.com/sympy/sympy/pull/27520) by [@guptapratykshh](https://github.com/guptapratykshh))
+
 * codegen
   * new classes mapping to numpy's functions: amin, amax, minimum, maximum ([#27481](https://github.com/sympy/sympy/pull/27481) by [@bjodah](https://github.com/bjodah))
 
@@ -57,8 +59,6 @@ There are many changes in 1.14 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
-  * Make `ask(Q.negative(S.NaN))` give `None` instead of wrongly giving `False` . ([#27520](https://github.com/sympy/sympy/pull/27520) by [@guptapratykshh](https://github.com/guptapratykshh))
-
   * Fixed a bug where `Mod(1, n)` evaluates to `1 - n` when n is a positive integer. ([#27803](https://github.com/sympy/sympy/pull/27803) by [@haru-44](https://github.com/haru-44))
 
   * Added handling for tan functions of complex numbers in evalf ([#27732](https://github.com/sympy/sympy/pull/27732) by [@AlexGarciaPrada](https://github.com/AlexGarciaPrada))
