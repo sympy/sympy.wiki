@@ -592,7 +592,7 @@ def float_lu(a):
    return L, U, P, swaps
 ```
 
-### Deliverable 4 : The next task I plan to achieve is to integrate LU-based solving into core SymPy functions (solve and Matrix.solve )
+### Deliverable 4 : The next task I plan to achieve is to integrate LU-based solving into core SymPy functions (RREF, Inverse and Nullspace)
 For better performance and also  utilize LU for computing matrix inverse, RREF, and null space efficiently.
 The LU and FFLU can be leveraged in a lot of matrix methods but for the scope of this proposal and the time constraints of GSOC. I will only be utilizing LU and FFLU in a few matrix methods. Sympy isn't just a community, project or symbolic maths library, it is a project where a developer can do meaningful and life work. My ultimate goal is to make the LU decomposition in sympy’s domainmatrix complete by adding the variants that are not yet implemented and to achieve that i will be extending my contributions and work post GSOC 2025. Here are the matrix methods I plan to compute LU with.
 
@@ -805,7 +805,8 @@ Expected Outcome: A detailed report summarizing the findings, including:
 Comparative performance metrics for division-based LU and fraction-free LU across different test cases.
 Analysis of when to use each algorithm based on matrix characteristics and performance results.
 Recommendations for optimal algorithm selection based on specific scenarios.
-Project Timeline 
+
+# Project Timeline 
 
 During the summer of code, I will be committing 40 hours/week on my project.
 
