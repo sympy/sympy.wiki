@@ -5,6 +5,7 @@ GSoC 2024 Application pages can be found [here](https://github.com/sympy/sympy/w
 NOTE : Please include your proposal in the wiki directly as plaintext (e.g. markdown), do not link to external websites as those links may rot over time.
 
 ---
+GSoC 2025 Application Udayagiri Saibabu: [Strengthening Structure2d: Enhancing Sympy's 2D Beam Analysis Capabilities](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-UDAYAGIRI-SAIBABU:Strengthening-Structure2d:-Enhancing-SymPy%E2%80%99s-2D-Beam-Analysis-Capabilities)
 
 GSoC 2025 Application Firat Bezir: [Optimizing Symbolic Computation in SymPy for Speed and Efficiency](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Firat-Bezir:-Optimizing-Symbolic-Computation-in-SymPy-for-Speed-and-Efficiency)
 
