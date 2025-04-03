@@ -1,1 +1,0 @@
-[Extending Continuum Mechanics Module: Enhancement of 2D, 3D Beam and Arch Classes.](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0#heading=h.nk1n75hrz2x5)
