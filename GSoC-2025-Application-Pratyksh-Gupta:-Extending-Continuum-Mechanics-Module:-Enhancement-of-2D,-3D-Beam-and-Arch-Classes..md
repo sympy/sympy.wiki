@@ -1,1 +1,0 @@
-[Proposal](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0)
