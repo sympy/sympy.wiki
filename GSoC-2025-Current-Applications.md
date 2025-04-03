@@ -23,3 +23,5 @@ GSoC 2025 Application Rushabh Mehta: [Implement Wrapping Geometry and Pathways f
 GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework](https://drive.google.com/file/d/1gVxdNcVZsXlxrflNs0UPN5W3cbA7NLhN/view?usp=sharing)
 
 GSoC 2025 Application Temiloluwa Yusuf: [Implementation of Division based LU and Fraction-free LU decomposition algorithms in sympy's DomainMatrix](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-Temiloluwa-Yusuf-:-Implementation-of-Division-based-LU-and-Fraction%E2%80%90free-LU-(fflu)-algorithms-in-sympy-Domainmatrix)
+
+GSoC 2025 Application SalahDin Rezk: [Improving manualintegrate with Special Function Rules and Complex Valued Expressions](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-SalahDin-Rezk:-Improving-manualintegrate-with-Special-Function-Rules-and-Complex-Valued-Expressions)
