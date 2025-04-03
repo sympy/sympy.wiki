@@ -136,6 +136,9 @@ There are many changes in 1.14 (see below).
 * interactive
   - Fixed an issue where `init_printing` did not pass settings specific to the user-provided pretty printer. For example, when using `init_printing(use_latex=False, pretty_printer=my_pretty_printer, applied_func_with_no_args=False)`, the custom option `applied_func_with_no_args` is now correctly propagated to the custom pretty printer. ([#26997](https://github.com/sympy/sympy/pull/26997) by [@sylee957](https://github.com/sylee957))
 
+* logic
+  * Fixed hanging issue with `satisfiable` queries involving complex expressions where `use_lra_theory` is True. ([#27735](https://github.com/sympy/sympy/pull/27735) by [@TiloRC](https://github.com/TiloRC))
+
 * matrices
   * Added fraction-free LU Decomposition method for DomainMatrix. ([#27423](https://github.com/sympy/sympy/pull/27423) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
 
