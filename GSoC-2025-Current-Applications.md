@@ -6,8 +6,6 @@ NOTE : Please include your proposal in the wiki directly as plaintext (e.g. mark
 
 ---
 
-GSoC 2025 Application Pratyksh Gupta: [Extending Continuum Mechanics Module: Enhancement of 2D, 3D Beam and Arch Classes](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0#heading=h.70u02bta5mzt)
-
 GSoC 2025 Application Udayagiri Saibabu: [Strengthening Structure2d: Enhancing Sympy's 2D Beam Analysis Capabilities](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-UDAYAGIRI-SAIBABU:Strengthening-Structure2d:-Enhancing-SymPy%E2%80%99s-2D-Beam-Analysis-Capabilities)
 
 GSoC 2025 Application Firat Bezir: [Optimizing Symbolic Computation in SymPy for Speed and Efficiency](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Firat-Bezir:-Optimizing-Symbolic-Computation-in-SymPy-for-Speed-and-Efficiency)
@@ -18,11 +16,15 @@ GSoC 2025 Application Jatin Bhardwaj: [Implement Domain System for Formal Power 
 
 GSoC 2025 Application Leonardo Mangani: [Enhancing SymPy’s Control Module: Discrete-Time Systems and New Functionalities](https://drive.google.com/file/d/18mq7-euijdlEnOz13_HQkKTefhNtza25/view?usp=sharing)
 
+GSoC 2025 Application Pratyksh Gupta: [Extending Classical Mechanics Module: Implementing Specific Forces and Torques](https://docs.google.com/document/d/1kBhidN3FIFkJ_-M2aQn-KA64cg_kDq-TqRYZTSf3P8U/edit?tab=t.0#heading=h.nk1n75hrz2x5)
+
 GSoC 2025 Application Zhenxu Zhu: [Implementing Typst Printer and Parser](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Zhenxu-Zhu:-Implementing-Typst-Printer-and-Parser)
 
 GSoC 2025 Application Alejandro Garcia: [Implementing Cylindrical Algebraic Decomposition (CAD)](https://drive.google.com/file/d/1jQ5gKEjCccKXh7SiFrluADVnd9RwBWOE/view?usp=sharing)
 
 GSoC 2025 Application Rushabh Mehta: [Implement Wrapping Geometry and Pathways for Musculoskeletal Modeling](https://drive.google.com/file/d/1p6kUBIbPrr-Orf9MfkN3qKFPEjx0QVBh/view?usp=sharing)
+
+GSoC 2025 Application Pratyksh Gupta: [Extending Continuum Mechanics Module: Enhancement of 2D, 3D Beam and Arch Classes](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0#heading=h.70u02bta5mzt)
 
 GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework](https://drive.google.com/file/d/1gVxdNcVZsXlxrflNs0UPN5W3cbA7NLhN/view?usp=sharing)
 
