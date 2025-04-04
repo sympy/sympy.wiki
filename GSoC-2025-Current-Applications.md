@@ -6,7 +6,7 @@ NOTE : Please include your proposal in the wiki directly as plaintext (e.g. mark
 
 ---
 
-GSoC 2025 Application Pratyksh Gupta: [Extending Continuum Mechanics Module: Enhancement of 2D, 3D Beam and Arch Classes](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0#heading=h.nk1n75hrz2x5)
+GSoC 2025 Application Pratyksh Gupta: [Extending Continuum Mechanics Module: Enhancement of 2D, 3D Beam and Arch Classes](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0#heading=h.70u02bta5mzt)
 
 GSoC 2025 Application Udayagiri Saibabu: [Strengthening Structure2d: Enhancing Sympy's 2D Beam Analysis Capabilities](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-UDAYAGIRI-SAIBABU:Strengthening-Structure2d:-Enhancing-SymPy%E2%80%99s-2D-Beam-Analysis-Capabilities)
 
