@@ -174,4 +174,3 @@ While my contributions mainly involve small fixes and improvements, they have he
 * Airspeed Velocity (ASV) Documentation – https://asv.readthedocs.io/en/stable/ 
 * GitHub Actions Documentation – https://docs.github.com/en/actions 
 * Automating Benchmarks with ASV and GitHub Actions (YouTube) – https://www.youtube.com/watch?v=d65dCD3VH9Q 
-* SymPy Performance Tracking (GitHub Issue) – https://github.com/sympy/sympy/issues/10524 
