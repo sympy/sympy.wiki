@@ -25,6 +25,10 @@ There are many changes in 1.14 (see below).
 ## Changes
 
 * assumptions
+  * Now ```ask(Q.integer(x/y), Q.integer(x) & Q.integer(y))``` gives ```None``` instead of wrongly giving ```True```. ([#27741](https://github.com/sympy/sympy/pull/27741) by [@krishnavbajoria02](https://github.com/krishnavbajoria02) and [@TiloRC](https://github.com/TiloRC))
+
+  * Now ```ask(Q.integer(1/x), Q.integer(x))``` gives ```None``` instead of wrongly giving ```True```. ([#27741](https://github.com/sympy/sympy/pull/27741) by [@krishnavbajoria02](https://github.com/krishnavbajoria02) and [@TiloRC](https://github.com/TiloRC))
+
   * Bug Fix: Now ```ask(Q.real(1/Abs(x)))```  correctly returns ```None``` instead of incorrectly returning ```True```. ([#27693](https://github.com/sympy/sympy/pull/27693) by [@krishnavbajoria02](https://github.com/krishnavbajoria02) and [@TiloRC](https://github.com/TiloRC))
 
   * Bug fix: ```ask(Q.integer(Abs(x)), ~Q.integer(x))``` now correctly returns ```None``` instead of ```False```. ([#27685](https://github.com/sympy/sympy/pull/27685) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
