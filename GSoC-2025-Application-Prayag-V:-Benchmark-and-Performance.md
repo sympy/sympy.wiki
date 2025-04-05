@@ -2,7 +2,7 @@
 ### Personal Information: 
 * Name: Prayag V 
 * University: Vidya Academy of Science and Technology, Kerala, India 
-* Short Bio:I'm a second-year BTech AI/ML student with three years of coding experience, specializing in Python. I enjoy learning about AI and exploring 
+* Short Bio:I'm a second-year BTech AI/ML student with two years of coding experience, specializing in Python. I enjoy learning about AI and exploring 
   new technologies. 
 *  Contact info: 
 * * Email ID: [v.prayag2005@gmail.com](mailto:v.prayag2005@gmail.com)
