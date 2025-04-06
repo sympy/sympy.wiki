@@ -26,7 +26,7 @@ GSoC 2025 Application Rushabh Mehta: [Implement Wrapping Geometry and Pathways f
 
 GSoC 2025 Application Pratyksh Gupta: [Extending Continuum Mechanics Module: Enhancement of 2D, 3D Beam and Arch Classes](https://docs.google.com/document/d/1pf5wvGrDtvk_yPewhc6swembL2PS6A_n-WMpbgsDbG0/edit?tab=t.0#heading=h.70u02bta5mzt)
 
-GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework](https://drive.google.com/file/d/1gVxdNcVZsXlxrflNs0UPN5W3cbA7NLhN/view?usp=sharing)
+GSoC 2025 Application Krishnav Bajoria: [Improving Relational Reasoning and Introducing Quantifier Support in SymPy's Assumptions Framework](https://drive.google.com/file/d/1QHW04b12VUIuDEACbwgkuctH5jXBaqBt/view?usp=sharing)
 
 GSoC 2025 Application Temiloluwa Yusuf: [Implementation of Division based LU and Fraction-free LU decomposition algorithms in sympy's DomainMatrix](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-Temiloluwa-Yusuf-:-Implementation-of-Division-based-LU-and-Fraction%E2%80%90free-LU-(fflu)-algorithms-in-sympy-Domainmatrix)
 
