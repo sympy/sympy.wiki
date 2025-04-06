@@ -195,7 +195,7 @@ We use the concepts of  \- extensions (discussed in Karr Algorithm) to find the 
 * **Week 5-7**:  
   * Generalize Karr Summation for **definite summation**.
 
-If the telescoping term g is obtained then,	$\displaystyle \sum_{k=a}^b f(k) = g(b + 1) - g(a)$
+If the telescoping term <i>g(n)</i> is obtained then,	$\displaystyle \sum_{k=a}^b f(k) = g(b + 1) - g(a)$
 
 Once the upper and lower limits are known, it becomes merely a substitution.
 
