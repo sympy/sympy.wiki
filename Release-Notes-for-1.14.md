@@ -60,6 +60,8 @@ There are many changes in 1.14 (see below).
   * Add pickle support to FreeGroup. ([#27044](https://github.com/sympy/sympy/pull/27044) by [@amirebrahimi](https://github.com/amirebrahimi))
 
 * concrete
+  * Gives **_evaluated_** result when **lower limit > upper limit** in summation, especially in case if either of them is `infinite` (following Karr convention) ([#27894](https://github.com/sympy/sympy/pull/27894) by [@Harikrishna-Srinivasan](https://github.com/Harikrishna-Srinivasan))
+
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
