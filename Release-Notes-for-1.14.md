@@ -148,6 +148,8 @@ There are many changes in 1.14 (see below).
   * Fixed hanging issue with `satisfiable` queries involving complex expressions where `use_lra_theory` is True. ([#27735](https://github.com/sympy/sympy/pull/27735) by [@TiloRC](https://github.com/TiloRC))
 
 * matrices
+  * Fixed Matrix.is_hermitian for matrices of quantum operators. ([#27904](https://github.com/sympy/sympy/pull/27904) by [@mathiscr](https://github.com/mathiscr))
+
   * Added fraction-free LU Decomposition method for DomainMatrix. ([#27423](https://github.com/sympy/sympy/pull/27423) by [@Ytemiloluwa](https://github.com/Ytemiloluwa))
 
   * A regression in Matrix.inv_mod was fixed. In versions before 1.12 inv_mod could compute the inverse of a matrix modulo a composite number if it exists. This would potentially fail in 1.12 and 1.13 due to the inverse algorithm encountering zero divisors even if the inverse matrix does exist. Now if the determinant is invertible mod m then the inverse of the matrix mod m is always computed. ([#27664](https://github.com/sympy/sympy/pull/27664) by [@oscarbenjamin](https://github.com/oscarbenjamin))
