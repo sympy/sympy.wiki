@@ -14,7 +14,8 @@ GSoC 2025 Application Rushabh Mehta: [Classical Mechanics: Implement Specific Fo
 
 GSoC 2025 Application Jatin Bhardwaj: [Implement Domain System for Formal Power Series Ring](https://docs.google.com/document/d/1mOomP8yPW6bUd1ncP3YIrSez14z3nsqWLQMsY4ZRzc0/edit?usp=sharing)
 
-GSoC 2025 Application Leonardo Mangani: [Enhancing SymPy’s Control Module: Discrete-Time Systems and New Functionalities](https://drive.google.com/file/d/18mq7-euijdlEnOz13_HQkKTefhNtza25/view?usp=sharing)
+GSoC 2025 Application Leonardo Mangani: [Extending Sympy’s Control Module to
+Discrete-Time Systems](https://drive.google.com/file/d/1OL7zpJMRjMPeiNLwxQPSGoYVVvWSKstp/view?usp=sharing)
 
 GSoC 2025 Application Pratyksh Gupta: [Extending Classical Mechanics Module: Implementing Specific Forces and Torques](https://docs.google.com/document/d/1kBhidN3FIFkJ_-M2aQn-KA64cg_kDq-TqRYZTSf3P8U/edit?tab=t.0#heading=h.nk1n75hrz2x5)
 
