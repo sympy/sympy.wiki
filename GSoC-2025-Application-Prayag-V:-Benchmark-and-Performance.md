@@ -42,9 +42,19 @@ print("Eigenvectors:", eigen_vecs)
 I have been using Git as my primary version control system for almost a year. I have not used any other version control system. 
 
 ## About the Project 
-This project aims to enhance SymPy’s benchmarking infrastructure by migrating existing benchmarks to sympy_benchmarks, adding missing benchmarks for key functions, and automating ASV benchmarking using GitHub Actions. Additionally, it will improve PR feedback on performance regressions and optimize slow-performing components, ensuring more effective performance tracking and overall efficiency.
+This project aims to improve SymPy’s benchmarking infrastructure by:
 
-I chose this project because performance and efficiency are crucial—faster results enhance the user experience and make computations more practical. Optimizing SymPy and establishing a reliable benchmarking system will ensure it remains fast, scalable, and efficient, which I find both exciting and impactful. 
+* Migrating existing benchmarks to the sympy_benchmarks repository
+* Adding new benchmarks for important functions
+* Automating ASV benchmarking using GitHub Actions
+* Enhancing PR feedback by detecting and warning about performance regressions
+* Improving the benchmark output formatting for better readability and usability
+
+These improvements will make it easier to track performance changes over time and help maintain SymPy’s efficiency and responsiveness as it grows.
+
+I chose this project because performance and efficiency are essential for any symbolic computation library. Optimizing SymPy and building a reliable benchmarking system will make it faster, more scalable, and practical for real-world use—something I find both exciting and impactful.
+
+This is a medium-sized (175-hour) GSoC project.
 
 I have 2 years of coding experience, with Python as my primary language, and have made multiple contributions to SymPy, gaining hands-on experience with its codebase. While my previous works has not been primarily in benchmarking, I have been actively learning about performance optimization and tools like ASV. 
 
@@ -65,56 +75,63 @@ Note: I have university exams until May 23, so my initial focus will be on resea
 
 ***
 
-**June 2 – July 14: Benchmark Migration & Expansion**
-* June 2 – June 8: Move existing benchmarks to sympy_benchmarks. 
-* June 9 – June 15: Identify key missing benchmarks. 
-* June 16 – June 22: Add missing benchmarks for critical SymPy functions. 
-* June 23 – June 29: Review, test, and finalize benchmark migration. 
-* June 30 – July 6: Start integrating benchmarking automation with GitHub Actions. 
+**June 2 – July 13: Benchmark Migration & Expansion**
+* June 2 – June 8 : Move existing benchmarks from the SymPy repo to sympy_benchmarks.
+* June 9 – June 16 : Identify missing benchmarks in key areas such as simplify, solve, and matrices.
+* June 17 – June 23 : Add new ASV benchmarks for critical SymPy functionality.
+* June 24 – July 1 : Review, clean up, and finalize all benchmarks.
+* July 2 – July 13 : Prepare for CI integration and ensure benchmarks are stable and reproducible.
 
-* Planned pull requests: 
-* * Migrate existing benchmarks to sympy_benchmarks. 
-* * Add missing benchmarks for key SymPy functions. 
+* Planned pull requests:
+* * Migrate benchmarks to sympy_benchmarks
+* * Add new benchmarks for uncovered functionality
 
-* Deliverable: Fully migrated sympy_benchmarks with added benchmarks. 
-
-***
-
-**July 7 – July 18: Automating ASV Benchmarking & Midterm Evaluation** 
-* July 7 – July 13: Set up GitHub Actions to automatically run ASV benchmarks. 
-* July 14 – July 18: Submit Midterm Evaluation and address mentor feedback. 
-
-* Planned pull request: 
-* * Automate ASV benchmarking via GitHub Actions. 
-
-* Deliverable: Automated ASV benchmarking workflow. 
+* Deliverable:
+* * Fully migrated and expanded benchmark suite in sympy_benchmarks.
 
 ***
 
-**July 19 – August 25: PR Feedback & Performance Regressions** 
-* July 19 – July 25: Implement ASV comparison with main to detect regressions. 
-* July 26 – August 1: Post regression reports as GitHub PR comments. 
-* August 2 – August 8: Improve feedback system (e.g., fail PR check if regression is significant). 
-* August 9 – August 15: Test and refine automation to ensure reliable results. 
-* August 16 – August 22: Start identifying slow-performing SymPy functions. 
+**July 14 – July 18 : Midterm Evaluation** 
+* July 14 – July 18 : Submit Midterm Evaluation and address mentor feedback if required.
 
-* Planned pull request: 
-* * Add PR feedback system for performance regressions. 
+* Deliverable  :Midterm evaluation submitted, benchmarks ready for automation phase.. 
 
-* Deliverable: GitHub Actions workflow that provides PR feedback on performance regressions. 
- 
 ***
 
-**August 26 – September 1: Performance Optimization & Final Submission** 
+**July 19 – August 11 : Automating Benchmarking & Bot Output** 
+* July 19 – July 25  :Set up GitHub Actions to run ASV benchmarks automatically on PRs.
+* July 26 – August 1  :Improve GitHub bot output formatting (Markdown, tables, indicators).
+* August 2 – August 8 : Test the benchmarking workflow and polish output messages.
+* August 9 – August 11 : Finalize CI setup and ensure reliable execution across PRs.
 
-* August 26 – September 1: Optimize slow functions based on benchmark data. 
-* Submit final work and mentor evaluation by September 1. 
+* Planned pull request:
+* * Implement GitHub Actions workflow for ASV benchmarking
+* * Improve benchmark comment output on PRs
 
-* Planned pull requests: 
-* * Optimize slow-performing functions based on benchmark data. 
-* * Final documentation and improvements for SymPy benchmarking. 
+* Deliverable:Automated benchmarking with clear GitHub bot output.
+***
 
-* Deliverable: Documented performance improvements and final report. 
+**August 12 – August 25: Regression Detection on PRs** 
+
+* August 12 – August 18 : Implement performance regression detection using asv compare.
+* August 19 – August 24 : Automatically post warnings on PRs when regressions are detected.
+
+* Planned pull request:
+* * Enable automatic regression detection in GitHub Actions
+
+* Deliverable:Regression warnings integrated into PRs via GitHub Actions.
+
+***
+
+** September 1 : Final Improvements & Submission**
+* August 25 – September 1 : Clean up code and documentation.Submit final evaluation and final report.
+
+* Planned pull requests:
+* * Final improvements and documentation for benchmarking system
+
+* Deliverable:Complete, documented benchmarking system with automated reporting and regression checks.
+
+***
 
 ## Patch Requirement 
 I have contributed to SymPy by making small but meaningful improvements, including bug fixes, documentation updates, and handling edge cases in various functions. My contributions so far include:
