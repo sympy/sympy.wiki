@@ -1,5 +1,3 @@
-![SymPy Logo](https://github.com/user-attachments/assets/27afae32-f34f-4e13-afe7-90bc1f29465a)
-
 # **<div style="text-align: center;">Implementation of Karr Algorithm for Symbolic Summation</div>**
 
 <h3 style="text-align: center;">Harikrishna Srinivasan</h3>
@@ -148,8 +146,8 @@ The following is a detailed and structured plan of the above (overview).
 
 ## **<span style="color: rgb(72, 174, 20);">Community Bonding Period</span>**
 
-* During this period, I’ll prepare a blog website for weekly updates by Github Pages.  
-* I will discuss the proposal and relevant points with mentors
+* Prepare a blog for weekly updates on the work.  
+* Discuss the proposal and relevant points with mentors.
 
 ## **<u style="color: rgb(72, 174, 20);">Phase 1: 4 Weeks (2 June \- 29 June)</u>**
 
