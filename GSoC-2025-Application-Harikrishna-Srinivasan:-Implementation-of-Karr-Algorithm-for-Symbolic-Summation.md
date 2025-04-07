@@ -6,7 +6,7 @@
 
 <br></br>
 
-# **<span style="color:rgb(72, 174, 20); text-align: left;">Table of Contents</span>**
+# **<span style="color: rgb(72, 174, 20); text-align: left;">Table of Contents</span>**
 
 ## **1\. About Me**
 
@@ -42,7 +42,7 @@
 **GitHub:** [Harikrishna-Srinivasan](https://github.com/Harikrishna-Srinivasan)  
 **LinkedIn:** [harikrishna-srinivasan-48485b27b](https://www.linkedin.com/in/harikrishna-srinivasan-48485b27b/)  
 **University:** SASTRA Deemed To Be University  
-**Degree:** Computer Science Engineering  
+**Degree:** B.Tech. Computer Science Engineering  
 **Timezone:** Indian Standard Time (UTC \+5:30)  
 **Language:** English, Tamil
 
@@ -91,7 +91,7 @@ I’ve been using **Git** and **GitHub** on the projects that I work on, through
 
 ## **<span style="color: rgb(72, 174, 20);">Motivation</span>**
 
-I began learning programming through Python in high school, driven by my interest in **Mathematics**. As I progressed, I decided to develop a Python module to consolidate everything I had learned up to that point. I started by implementing basic matrix operations such as addition, subtraction, multiplication, inversion, and solving the characteristic equation (eigenvalue equation).
+I began learning programming through Python in $\displaystyle 11^{th}$ grade. As I progressed, driven by my interest in **Mathematics**, I decided to develop a Python module to consolidate everything I had learned up to that point. I started by implementing basic matrix operations such as addition, subtraction, multiplication, inversion, and solving the characteristic equation (eigenvalue equation).
 
 Then, I expanded my work to include solving quartic equations (degree 4 polynomials). As my projects developed, I became increasingly interested in creating modules for tasks like finding derivatives, integration, and solving differential equations (but the project is unfortunately not in GitHub, and was dropped).
 
@@ -107,7 +107,7 @@ Although SymPy may not have reached the maturity of these systems yet (in my opi
 
 After learning about GSoC, I saw an opportunity to contribute meaningfully to SymPy, especially in implementing the Karr Algorithm, which has yet to be added.
 
-### **<span style="color:rgb(110, 110, 110);">Why Karr Algorithm?</span>**
+### **<span style="color: rgb(110, 110, 110);">Why Karr Algorithm?</span>**
 
 From the list of [GSoC ideas](https://github.com/sympy/sympy/wiki/GSoC-ideas), Karr Algorithm has not yet been implemented in SymPy. So I would like to be the first to work on it in **SymPy**, as I believe that Karr Algorithm holds a great potential in expanding the capabilities of symbolic computation in SymPy.
 
