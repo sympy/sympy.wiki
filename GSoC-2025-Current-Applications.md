@@ -36,3 +36,6 @@ GSoC 2025 Application Temiloluwa Yusuf: [Implementation of Division based LU and
 GSoC 2025 Application SalahDin Rezk: [Improving manualintegrate with Special Function Rules and Complex Valued Expressions](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-SalahDin-Rezk:-Improving-manualintegrate-with-Special-Function-Rules-and-Complex-Valued-Expressions)
 
 GSoC 2025 Application Prayag V: [Benchmark and Performance](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Prayag-V:-Benchmark-and-Performance)
+
+GSoC 2025 Application Junde Song: [Enhancing PDE Solvers and Building a Comprehensive Optics Module in SymPy
+](https://github.com/sympy/sympy/wiki/Enhancing-PDE-Solvers-and-Building-a-Comprehensive-Optics-Module-in-SymPy)
