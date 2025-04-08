@@ -39,3 +39,5 @@ GSoC 2025 Application Prayag V: [Benchmark and Performance](https://github.com/s
 
 GSoC 2025 Application Junde Song: [Enhancing PDE Solvers and Building a Comprehensive Optics Module in SymPy
 ](https://github.com/sympy/sympy/wiki/Enhancing-PDE-Solvers-and-Building-a-Comprehensive-Optics-Module-in-SymPy)
+
+GSoC 2025 Application Thangaraju Sibiraj: [Enchancing Sympy Benchmarking System](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Thangaraju-Sibiraj:-Enchancing-Sympy-Benchmarking-System.md)
