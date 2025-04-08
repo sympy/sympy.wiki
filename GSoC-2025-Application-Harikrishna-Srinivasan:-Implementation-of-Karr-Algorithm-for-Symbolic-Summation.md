@@ -44,7 +44,7 @@
 **University:** SASTRA Deemed To Be University  
 **Degree:** B.Tech. Computer Science Engineering  
 **Timezone:** Indian Standard Time (UTC \+5:30)  
-**Language:** English, Tamil
+**Languages:** English, Tamil
 
 ## **<span style="color: rgb(72, 174, 20);">Academic Background</span>**
 
