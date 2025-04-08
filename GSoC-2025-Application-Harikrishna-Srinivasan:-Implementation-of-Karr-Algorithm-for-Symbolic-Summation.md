@@ -212,7 +212,7 @@ We should find WZ-pair such that,
 $\displaystyle F(n+1, k) - F(n, k) = G(n, k+1) - G(n, k)$
 <i>...(i)</i>
 
-Where $\displaystyle F(n, k) = f(n, k)s(n, k)$,
+Where $\displaystyle F(n, k) = \frac {f(n, k)}{s(n, k)}$,
 $\displaystyle f(n)$ is the summand, s(n) is the sum on the RHS, and we assume that $\displaystyle \lim_{m \to \infty} G(n, m) = 0$ <i>...(ii)</i>  
 Here, sum is *with respect to* *‘n’* only, and $\displaystyle f(n, k)$ is *hypergeometric*.
 
