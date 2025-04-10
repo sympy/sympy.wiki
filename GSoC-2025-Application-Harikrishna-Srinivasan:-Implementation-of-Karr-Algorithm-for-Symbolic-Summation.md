@@ -217,7 +217,7 @@ $\displaystyle f(n)$ is the summand, s(n) is the sum on the RHS, and we assume t
 Here, sum is *with respect to* *‘n’* only, and $\displaystyle f(n, k)$ is *hypergeometric*.
 
 Now we need to solve the recurrence for G(n, k) by *rsolve*.  
-Since *equation (i)* is True, we need to find verify that $\displaystyle \sum_{k=0}^\infty F(0, k) = 1$ <i>...(iii)</i>  
+Since *equation (i)* is True, we need to find verify that $\displaystyle \sum_{k=-\infty}^\infty F(0, k) = 1$ <i>...(iii)</i>  
 If all *(i), (ii)* and *(iii)* are True, then the summation is correct.
 
 ## **<u style="color: rgb(72, 174, 20);">Phase 3: 3 Weeks (3 August \- 25 August)</u>**
