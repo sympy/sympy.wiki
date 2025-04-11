@@ -431,6 +431,8 @@ There are many changes in 1.14 (see below).
   * Made `radsimp` handle non-Expr arguments. ([#26720](https://github.com/sympy/sympy/pull/26720) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
 * solvers
+  * `solve` will now reject matrices with symbolic shape. Previously it would go into an infinite loop. ([#27928](https://github.com/sympy/sympy/pull/27928) by [@vprayag2005](https://github.com/vprayag2005))
+
   * Added `extension=True` option to `solve_triangulated` for computing solutions in algebraic fields using `CRootOf`. ([#27688](https://github.com/sympy/sympy/pull/27688) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
   - A new function `factor_system()` is added to factorize a system of equations into subsystems consisting of only irreducible factors. Functions `factor_system_bool()`, `factor_system_cond` and `factor_system_poly` are also added to express a factorized system of equations in disjunctive normal form while preserving all information about degenerate cases of any symbolic parameters. ([#27303](https://github.com/sympy/sympy/pull/27303) by [@aasim-maverick](https://github.com/aasim-maverick))
