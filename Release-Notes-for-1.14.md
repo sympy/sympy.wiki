@@ -3,7 +3,7 @@ These are the release notes for SymPy 1.14. You can also find release notes for
 
 SymPy 1.14 has not been released yet.
 
-This version of SymPy has been tested on Python 3.8, 3.9, 3.10, 3.11, 3.12 and
+This version of SymPy has been tested on Python 3.9, 3.10, 3.11, 3.12, 3.13 and
 PyPy. See our [Python version support
 policy](https://github.com/sympy/sympy/wiki/Python-version-support-policy) for
 more information on when we plan to drop support for older Python versions.
