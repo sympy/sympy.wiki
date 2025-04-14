@@ -65,6 +65,8 @@ There are many changes in 1.14 (see below).
   * Fix Ratio test to check if limit ratio is NaN. ([#26980](https://github.com/sympy/sympy/pull/26980) by [@anutosh491](https://github.com/anutosh491))
 
 * core
+  * DEPRECATION: The gcd parameter for Rational is now deprecated. This parameter is used to create "unevaluated rationals" but those are impossible to represent if SymPy uses any more efficient implementation of rational numbers (e.g. from gmpy2 or python-flint). This parameter is deprecated and using it will likely become a hard error much quicker than usual deprecation timelines because keeping this behaviour even with a deprecation warning prevents making Rational much faster. ([#27949](https://github.com/sympy/sympy/pull/27949) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The output of `igcdex(0, 0)` has been changed from `(0, 1, 0)` to `(0, 0, 0)`. ([#27884](https://github.com/sympy/sympy/pull/27884) by [@haru-44](https://github.com/haru-44))
 
   * Fixed a bug where `Mod(1, n)` evaluates to `1 - n` when n is a positive integer. ([#27803](https://github.com/sympy/sympy/pull/27803) by [@haru-44](https://github.com/haru-44))
