@@ -214,13 +214,11 @@ One of my pull requests is in its final review stage all the required code is co
 
 - Open - [Fix unit conversion for custom quantities with non-SI reference units (e.g. ft²)#27821](https://github.com/sympy/sympy/pull/27821)
 
+- Closed - [Deprecate and replace internal usage of gcd in Rational](https://github.com/sympy/sympy/pull/27916)
 
-
-  
+- Open - [Add hamburger button for larger screen sizes and make the sidebar collapsable #2794(https://github.com/sympy/sympy/pull/27944)
 
   **Draft or WIP Pull Requests**
-
-- Open - Draft or WIP- [Deprecate and replace internal usage of gcd in Rational](https://github.com/sympy/sympy/pull/27916)
 
 - Open - Draft or WIP - [Add missing sphinx hyperlinks for functions and classes in the intro tutorial pages #27915](https://github.com/sympy/sympy/pull/27915)
 
