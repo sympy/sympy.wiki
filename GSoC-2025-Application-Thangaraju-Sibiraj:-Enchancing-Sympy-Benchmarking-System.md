@@ -208,11 +208,13 @@ One of my pull requests is in its final review stage all the required code is co
 
 #### Pull Requests
 
+- Merged - [Add Sphinx hyperlinks for missing function references in basic_operations.rst and calculus.rst #27722](https://github.com/sympy/sympy/pull/27722)
+
 - Open – Hopefully will be merged soon - [Handle sum from -∞ to k in eval_sum_residue #27827](https://github.com/sympy/sympy/pull/27827)
 
 - Open - [Fix unit conversion for custom quantities with non-SI reference units (e.g. ft²)#27821](https://github.com/sympy/sympy/pull/27821)
 
-- Open - [Add Sphinx hyperlinks for missing function references in basic_operations.rst and calculus.rst #27722](https://github.com/sympy/sympy/pull/27722)
+
 
   
 
