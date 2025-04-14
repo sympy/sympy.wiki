@@ -352,6 +352,8 @@ There are many changes in 1.14 (see below).
   * A bug in `poly(expr)` involving mixed integer and rational coefficients was fixed. This indirectly fixes some other things like `solve` for some inputs where previously an exception was raised. ([#26666](https://github.com/sympy/sympy/pull/26666) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * printing
+  * Breaking change: The aesaracode in sympy.printing has been deprecated. ([#27935](https://github.com/sympy/sympy/pull/27935) by [@vprayag2005](https://github.com/vprayag2005))
+
   * Updates the rust printer to reflect the reserved words in the 2024 edition. ([#27919](https://github.com/sympy/sympy/pull/27919) by [@RCoder01](https://github.com/RCoder01))
 
   * Add `disable_split_super_sub` option to `print_mathml` to stop symbol names being split into name, superscript, and subscript parts. ([#27849](https://github.com/sympy/sympy/pull/27849) by [@dbrnz](https://github.com/dbrnz))
