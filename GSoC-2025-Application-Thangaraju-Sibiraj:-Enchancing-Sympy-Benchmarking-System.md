@@ -217,7 +217,8 @@ One of my pull requests is in its final review stage all the required code is co
 - Open - [Add hamburger button for larger screen sizes and make the sidebar collapsable #2794](https://github.com/sympy/sympy/pull/27944)
 
 - Closed - [Deprecate and replace internal usage of gcd in Rational](https://github.com/sympy/sympy/pull/27916)
-  **Draft or WIP Pull Requests**
+  
+**Draft or WIP Pull Requests**
 
 - Open - Draft or WIP - [Add missing sphinx hyperlinks for functions and classes in the intro tutorial pages #27915](https://github.com/sympy/sympy/pull/27915)
 
