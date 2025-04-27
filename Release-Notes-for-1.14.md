@@ -1,7 +1,7 @@
 These are the release notes for SymPy 1.14. You can also find release notes for
 [[previous versions|https://github.com/sympy/sympy/wiki/Release-Notes]].
 
-SymPy 1.14 has not been released yet.
+SymPy 1.14 was release on 27th April 2025.
 
 This version of SymPy has been tested on Python 3.9, 3.10, 3.11, 3.12, 3.13 and
 PyPy. See our [Python version support
@@ -511,3 +511,116 @@ There are many changes in 1.14 (see below).
   - Make checkboxes in the docs clickable. ([#27255](https://github.com/sympy/sympy/pull/27255) by [@asmeurer](https://github.com/asmeurer))
 
 ## Authors
+
+The following people contributed at least one patch to this release (names are
+given in alphabetical order by last name). A total of 98 people
+contributed to this release. People with a * by their names contributed a
+patch for the first time for this release; 61 people contributed
+for the first time for this release.
+
+Thanks to everyone who contributed to this release!
+- Zexuan Zhou (Bruce)*
+- Anton Akhmerov
+- Aasim Ali*
+- Karan Anand*
+- Jean-François B*
+- Krishnav Bajoria*
+- Oscar Benjamin
+- bharatAmeria*
+- Jatin Bhardwaj*
+- Anutosh Bhat
+- Anurag Bhat
+- Akshansh Bhatt
+- Francesco Bonazzi
+- Michael Boyle
+- João Bravo
+- Sam Brockie
+- David Brooks*
+- Mathis Cros*
+- Björn Dahlgren
+- dependabot[bot]*
+- Amir Ebrahimi*
+- Corbet Elkins*
+- Steven Esquea*
+- Isuru Fernando
+- ForeverHaibara
+- George Frolov*
+- Soumendra Ganguly*
+- Matthias Geier
+- Mark van Gelder
+- Riccardo Di Girolamo
+- Aaron Gokaslan
+- Kishore Gopalakrishnan
+- Brian E. Granger
+- Shiyao Guo*
+- Pratyksh Gupta*
+- Harshit Gupta*
+- Oscar Gustafsson
+- Au Huishan*
+- Jan Jancar
+- Rishabh Kamboj*
+- Hwayeon Kang
+- Kris Katterjohn*
+- Agriya Khetarpal*
+- KJaybhaye*
+- Lucas Kletzander*
+- Victoria Koval*
+- Abhishek Kumar
+- Shishir Kushwaha
+- Håkon Kvernmoen*
+- Davi Laerte*
+- Nicholas Laustrup*
+- S.Y. Lee
+- Zhuoyuan Li*
+- Nikhil Maan
+- Muhammad Maaz*
+- Marek Madejski*
+- Leonardo Mangani*
+- Kevin McWhirter*
+- Rushabh Mehta*
+- Ivan A. Melnikov*
+- Ovsk Mendov*
+- Aaron Meurer
+- Aaron Miller
+- Gagan Mishra*
+- Jason Moore
+- Andrew Mosson*
+- MostafaGalal1*
+- Arnav Mummineni*
+- Arnab Nandi
+- Matt Ord*
+- Ishan Pandhare
+- Praveen Perumal*
+- Alejandro García Prada*
+- Clayton Rabideau*
+- Tilo Reneau-Cardoso
+- Roelof Rietbroek*
+- Voaides Negustor Robert*
+- João Rodrigues*
+- Guido Roncarolo*
+- Borek Saheli*
+- Hanspeter Schmid
+- Thangaraju Sibiraj*
+- Paramjit Singh*
+- Chris Smith
+- Henrique Soares
+- Harikrishna Srinivasan*
+- Peter Stahlecker*
+- Timo Stienstra
+- Daiki Takahashi
+- Prashant Tandon*
+- James Titus*
+- Gonzalo Tornaría*
+- Matthew Treinish*
+- Prayag V*
+- Matt Wang
+- Edward Z. Yang*
+- Quek Zi Yao*
+- Temiloluwa Yusuf ytemiloluwa@gmail.com ytemiloluwa*
+
+## SHA256 hashes
+
+d3d3fe8df1e5a0b42f0e7bdf50541697dbe7d23746e894990c030e2b05e72517	sympy-1.14.0.tar.gz
+e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5	sympy-1.14.0-py3-none-any.whl
+4ac70c68d2b644c0c02b388da9206fe6620451a8874c9d4b0b44676a4a1af0cc	sympy-docs-html-1.14.0.zip
+48351ac0b1349c040ccaf34d08177b477c3747a0e0e5ce7175a4551587273859	sympy-docs-pdf-1.14.0.pdf
