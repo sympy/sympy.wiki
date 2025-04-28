@@ -27,4 +27,11 @@ There are many changes in 1.15.0 (see below).
 * core
   * The hermitian and antihermitian predicates are no longer part of the old assumption system so for example `Symbol('x', hermitian=True)` does not make a symbol with `x.is_hermitian -> True`. The `x.is_hermitian` property is still available on all expressions though and should behave as before. ([#27997](https://github.com/sympy/sympy/pull/27997) by [@mathiscr](https://github.com/mathiscr) and [@TiloRC](https://github.com/TiloRC))
 
+* physics.control
+  * Added the `RouthHurwitz` class to compute the Routh-Hurwitz table. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
+
+  * Introduced a function to derive inequalities on symbolic coefficients for analyzing asymptotic stability in `physics.control.TransferFunction` and `physics.control.StateSpace` objects. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
+
+  * Introduced a function to retrieve a `physics.control.TransferFunction` in its standard form. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
+
 ## Authors
