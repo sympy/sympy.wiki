@@ -40,6 +40,8 @@ There are many changes in 1.15.0 (see below).
   * Introduced a function to retrieve a `physics.control.TransferFunction` in its standard form. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
 
 * physics.quantum
+  * Documented previously omitted modules `pauli`, `boson`, `fermion` ([#28057](https://github.com/sympy/sympy/pull/28057) by [@akhmerov](https://github.com/akhmerov))
+
   * Defined `is_annihilation` attribute on `pauli.SigmaPlus` and `pauli.SigmaMinus`. ([#28063](https://github.com/sympy/sympy/pull/28063) by [@akhmerov](https://github.com/akhmerov))
 
 * physics.wigner
