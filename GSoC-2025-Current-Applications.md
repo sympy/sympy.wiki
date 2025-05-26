@@ -36,5 +36,3 @@ GSoC 2025 Application Temiloluwa Yusuf: [Implementation of Division based LU and
 GSoC 2025 Application SalahDin Rezk: [Improving manualintegrate with Special Function Rules and Complex Valued Expressions](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-SalahDin-Rezk:-Improving-manualintegrate-with-Special-Function-Rules-and-Complex-Valued-Expressions)
 
 GSoC 2025 Application Prayag V: [Benchmark and Performance](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Prayag-V:-Benchmark-and-Performance)
-
-GSoC 2025 Application Thangaraju Sibiraj: [Enchancing Sympy Benchmarking System](https://github.com/sympy/sympy/wiki/GSoC-2025-Application-Thangaraju-Sibiraj:-Enchancing-Sympy-Benchmarking-System)
