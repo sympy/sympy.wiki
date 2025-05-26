@@ -52,6 +52,12 @@ There are many changes in 1.15.0 (see below).
 * physics.wigner
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
+* polys
+  * Added functions `gcdex_steps`, `_gcdex_steps_domain`, and `_gcdex_steps_polynomial`. `gcdex_steps(p, q)` returns all intermediate steps of the extended euclidean algorithm for the given `p` and `q`. If $p$ and `q` are convertible to polynomials, then `_gcdex_steps_polynomial` is called and if they are not convertible to polynomials (e.g. if `p` and `q` are integers) then the euclidean algorithm is attempted with`_gcdex_steps_domain`. `gcdex_steps` is used internally by `pade_approximants_gcdex`. ([#27671](https://github.com/sympy/sympy/pull/27671) by [@LylePoley](https://github.com/LylePoley) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+* series
+  * Added functions `pade_approximant`, `pade_approximants_gcdex`, and `pade_approximant_gcdex`. `pade_approximant(f, x, x0, m, n)` computes the `[m/n]` pade approximant to the expression `f(x)` around the point `x0`.  `pade_approximant_gcdex` does the same for polynomials and `pade_approximants_gcdex` computes all pade approximants to a certain order for a given polynomial. `pade_approximants_gcdex` is used internally by `pade_approximant_gcdex`, and `pade_approximant_gcdex` is used internally by `pade_approximant`. ([#27671](https://github.com/sympy/sympy/pull/27671) by [@LylePoley](https://github.com/LylePoley) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * utilities
   * A bug in lambdify for the torch backend was fixed. Previously incorrect code was generated for the Max and Min functions. ([#28079](https://github.com/sympy/sympy/pull/28079) by [@eliegoudout](https://github.com/eliegoudout))
 
