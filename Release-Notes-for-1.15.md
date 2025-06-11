@@ -66,6 +66,9 @@ There are many changes in 1.15.0 (see below).
 * series
   * Added functions `pade_approximant`, `pade_approximants_gcdex`, and `pade_approximant_gcdex`. `pade_approximant(f, x, x0, m, n)` computes the `[m/n]` pade approximant to the expression `f(x)` around the point `x0`.  `pade_approximant_gcdex` does the same for polynomials and `pade_approximants_gcdex` computes all pade approximants to a certain order for a given polynomial. `pade_approximants_gcdex` is used internally by `pade_approximant_gcdex`, and `pade_approximant_gcdex` is used internally by `pade_approximant`. ([#27671](https://github.com/sympy/sympy/pull/27671) by [@LylePoley](https://github.com/LylePoley) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* simplify
+  * Fixed nc_simplify() incorrectly simplifying expressions involving powers of adjoint(). ([#28137](https://github.com/sympy/sympy/pull/28137) by [@rosborn](https://github.com/rosborn))
+
 * solvers
   * Fix simplex method bug causing infinite loops and impossible solutions on some infeasible LPs. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
 
