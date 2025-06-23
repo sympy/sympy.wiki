@@ -43,6 +43,15 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug in `LRASolver.reset_bounds()` where the `upper_from_neg` flag was not being properly reset. ([#28075](https://github.com/sympy/sympy/pull/28075) by [@meatulbisht](https://github.com/meatulbisht) and [@TiloRC](https://github.com/TiloRC))
 
+* parsing
+  * Allowed the mathematica parser to accept general Unicode variable names ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
+
+  * Added the function `mathematica.named_characters_to_unicode` to convert Mathematica's
+    named characters into Unicode equivalents, when possible. ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
+
+  * `mathematica.parse_mathematica` now automatically converts named characters before
+    trying to parse. ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
+
 * physics.control
   * Added the `RouthHurwitz` class to compute the Routh-Hurwitz table. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
 
