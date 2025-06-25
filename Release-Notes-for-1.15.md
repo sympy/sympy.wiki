@@ -68,6 +68,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Fixed normalization issue in ANP class where polynomial representations were not properly reduced modulo their modulus ([#28183](https://github.com/sympy/sympy/pull/28183) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
   * Fixed a Flint TypeError when working with fmpz_mod_poly rep. ([#28157](https://github.com/sympy/sympy/pull/28157) by [@J08nY](https://github.com/J08nY))
 
   * Fixed  a bug in DomainMatrix subtraction by implementing __pos__ ([#28099](https://github.com/sympy/sympy/pull/28099) by [@vprayag2005](https://github.com/vprayag2005))
