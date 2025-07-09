@@ -38,6 +38,9 @@ There are many changes in 1.15.0 (see below).
 * functions
   * Fixed a bug where `erfcinv` is not evaluated numerically when using `evalf` ([#28090](https://github.com/sympy/sympy/pull/28090) by [@APN-Pucky](https://github.com/APN-Pucky))
 
+* integrals
+  * A bug in ratint was fixed. Previously integrate would give incorrect results for many integrals of rational functions with coefficients that involve symbols with the real=True assumption. ([#28189](https://github.com/sympy/sympy/pull/28189) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * logic
   - Fixed an issue that `evaluate=False` is not working for `And`, `Or`, `Xor`, `Equivalent`. ([#28062](https://github.com/sympy/sympy/pull/28062) by [@sylee957](https://github.com/sylee957))
 
@@ -73,6 +76,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * The roots function was changed (roots_binomial) so that coputing roots of binomials like `x**n - a` factorises the base `a` to avoid introducing radicals when possible. This leads to simpler expressions from roots in some case and from many operations that use roots internally. ([#28189](https://github.com/sympy/sympy/pull/28189) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added dup_series_reversion, dup_series_compose in `densetools.py`. ([#28208](https://github.com/sympy/sympy/pull/28208) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
 
   * Added dup_series_mul, dup_series_pow in `densearith.py`. ([#28208](https://github.com/sympy/sympy/pull/28208) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
