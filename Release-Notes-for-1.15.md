@@ -73,6 +73,12 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Added dup_series_reversion, dup_series_compose in `densetools.py`. ([#28208](https://github.com/sympy/sympy/pull/28208) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
+  * Added dup_series_mul, dup_series_pow in `densearith.py`. ([#28208](https://github.com/sympy/sympy/pull/28208) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
+  * Added dup_truncate, dup_from_list, dup_print in `densebasic.py`. ([#28208](https://github.com/sympy/sympy/pull/28208) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * `PolyRing.index` now raises a `ValueError` for nonpositive or out-of-range integer generator indices. Previously, this method accepted negative indices as well, which is not intuitive or useful and is now disallowed. ([#28207](https://github.com/sympy/sympy/pull/28207) by [@aasim-maverick](https://github.com/aasim-maverick))
 
   * Fixed normalization issue in ANP class where polynomial representations were not properly reduced modulo their modulus ([#28183](https://github.com/sympy/sympy/pull/28183) by [@ForeverHaibara](https://github.com/ForeverHaibara))
