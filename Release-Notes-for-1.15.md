@@ -58,6 +58,8 @@ There are many changes in 1.15.0 (see below).
     trying to parse. ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
 
 * physics.continuum_mechanics
+  * Added basic checks to handle input types better for apply_support(), join functionalities. ([#28194](https://github.com/sympy/sympy/pull/28194) by [@saiudayagiri](https://github.com/saiudayagiri))
+
   * Added a new `Column` class for modeling axially loaded structural elements, similar in structure to the `Beam` class. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
 
   * Supports applying axial point loads and fixed horizontal supports using singularity functions. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
