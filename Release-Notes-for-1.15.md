@@ -57,6 +57,25 @@ There are many changes in 1.15.0 (see below).
   * `mathematica.parse_mathematica` now automatically converts named characters before
     trying to parse. ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
 
+* physics.continuum_mechanics
+  * Added a new `Column` class for modeling axially loaded structural elements, similar in structure to the `Beam` class. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Supports applying axial point loads and fixed horizontal supports using singularity functions. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Implemented support for distributed axial loads (with optional `end` location) via singularity function expansion. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Added functionality to remove previously applied loads (`remove_load`), updating the internal load equation accordingly. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Automatically assembles the total axial load equation symbolically using singularity functions. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Introduced a solver method (`solve_for_reaction_loads`) to compute unknown reaction forces by applying equilibrium and boundary conditions. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Added support for telescope hinges, allowing displacement in the axial direction. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Enabled definition and symbolic solution of axial force and deflection functions. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
+  * Added plotting capabilities for axial force and deflection diagrams, supporting visualization of internal responses along the column. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
+
 * physics.control
   * Added the `RouthHurwitz` class to compute the Routh-Hurwitz table. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
 
