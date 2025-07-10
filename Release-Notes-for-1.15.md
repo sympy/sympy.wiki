@@ -76,6 +76,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Type annotations have been added to some parts of the domain system. The Domain class is now a generic type Domain[E] where E is the type of the domain elements. Other types like PolyElement that use domains are also generically typed as well now. ([#28177](https://github.com/sympy/sympy/pull/28177) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The roots function was changed (roots_binomial) so that coputing roots of binomials like `x**n - a` factorises the base `a` to avoid introducing radicals when possible. This leads to simpler expressions from roots in some case and from many operations that use roots internally. ([#28189](https://github.com/sympy/sympy/pull/28189) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added dup_series_reversion, dup_series_compose in `densetools.py`. ([#28208](https://github.com/sympy/sympy/pull/28208) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
