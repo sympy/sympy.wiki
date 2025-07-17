@@ -33,6 +33,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * core
+  * Extend `as_independent` method to handle subclasses of `Add` or `Mul`, ([#28248](https://github.com/sympy/sympy/pull/28248) by [@JDBetteridge](https://github.com/JDBetteridge) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * The hermitian and antihermitian predicates are no longer part of the old assumption system so for example `Symbol('x', hermitian=True)` does not make a symbol with `x.is_hermitian -> True`. The `x.is_hermitian` property is still available on all expressions though and should behave as before. ([#27997](https://github.com/sympy/sympy/pull/27997) by [@mathiscr](https://github.com/mathiscr) and [@TiloRC](https://github.com/TiloRC))
 
 * functions
