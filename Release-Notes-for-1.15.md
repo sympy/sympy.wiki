@@ -121,6 +121,9 @@ There are many changes in 1.15.0 (see below).
 
   * Added functions `gcdex_steps`, `_gcdex_steps_domain`, and `_gcdex_steps_polynomial`. `gcdex_steps(p, q)` returns all intermediate steps of the extended euclidean algorithm for the given `p` and `q`. If $p$ and `q` are convertible to polynomials, then `_gcdex_steps_polynomial` is called and if they are not convertible to polynomials (e.g. if `p` and `q` are integers) then the euclidean algorithm is attempted with`_gcdex_steps_domain`. `gcdex_steps` is used internally by `pade_approximants_gcdex`. ([#27671](https://github.com/sympy/sympy/pull/27671) by [@LylePoley](https://github.com/LylePoley) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+* printing
+  * Fixed a bug in `PythonCodePrinter` when printing `Indexed` expressions. ([#28251](https://github.com/sympy/sympy/pull/28251) by [@Teskann](https://github.com/Teskann))
+
 * series
   * Fixed incorrect result for `limit(2**x, x, -oo)` which previously returned `oo` instead of `0`. ([#28148](https://github.com/sympy/sympy/pull/28148) by [@jatingaur18](https://github.com/jatingaur18))
 
