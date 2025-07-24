@@ -52,6 +52,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in `LRASolver.reset_bounds()` where the `upper_from_neg` flag was not being properly reset. ([#28075](https://github.com/sympy/sympy/pull/28075) by [@meatulbisht](https://github.com/meatulbisht) and [@TiloRC](https://github.com/TiloRC))
 
 * parsing
+  * The parse_latex function now raises a more informative error message when it encounters the unsupported LaTeX cases environment. ([#28257](https://github.com/sympy/sympy/pull/28257) by [@kaxuya](https://github.com/kaxuya))
+
   - Fixed an issue that `parse_expr` with `evaluate=False` gives syntax error for keyword argument being duplicated. For example: `parse_expr("1 < sin(x) < 2", evaluate=False)`. ([#28197](https://github.com/sympy/sympy/pull/28197) by [@sylee957](https://github.com/sylee957))
 
   * Allowed the mathematica parser to accept general Unicode variable names ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
