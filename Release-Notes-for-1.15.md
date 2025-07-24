@@ -40,6 +40,9 @@ There are many changes in 1.15.0 (see below).
 * functions
   * Fixed a bug where `erfcinv` is not evaluated numerically when using `evalf` ([#28090](https://github.com/sympy/sympy/pull/28090) by [@APN-Pucky](https://github.com/APN-Pucky))
 
+* geometry
+  * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
+
 * integrals
   * A bug in ratint was fixed. Previously integrate would give incorrect results for many integrals of rational functions with coefficients that involve symbols with the real=True assumption. ([#28189](https://github.com/sympy/sympy/pull/28189) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
