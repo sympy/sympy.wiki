@@ -104,6 +104,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * The functions `dup_degree`, `dmp_degree`, etc now return `-1` for the zero polynomial rather than `float('-inf')`. Also the `DMP` class methods such as `degree` not return `-1` as well. This ensures that all of these functions have the well-defined return type `int` rather than `int | float`. ([#28250](https://github.com/sympy/sympy/pull/28250) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Added a new `series` module supporting truncated power series ring operation over **ZZ** and **QQ**, with both pure Python and FLINT-based backends. ([#28109](https://github.com/sympy/sympy/pull/28109) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
 
   * Type annotations have been added in some internal functions in the polys module. ([#28236](https://github.com/sympy/sympy/pull/28236) by [@oscarbenjamin](https://github.com/oscarbenjamin))
