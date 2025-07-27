@@ -104,6 +104,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Added a new `series` module supporting truncated power series ring operation over **ZZ** and **QQ**, with both pure Python and FLINT-based backends. ([#28109](https://github.com/sympy/sympy/pull/28109) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * Type annotations have been added in some internal functions in the polys module. ([#28236](https://github.com/sympy/sympy/pull/28236) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Type annotations have been added to some parts of the domain system. The Domain class is now a generic type Domain[E] where E is the type of the domain elements. Other types like PolyElement that use domains are also generically typed as well now. ([#28177](https://github.com/sympy/sympy/pull/28177) by [@oscarbenjamin](https://github.com/oscarbenjamin))
