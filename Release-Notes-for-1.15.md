@@ -104,6 +104,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Fixed: rs_cosh(0) now correctly returns 1 instead of 0. ([#28283](https://github.com/sympy/sympy/pull/28283) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * Added `dup_pretty`, a utility function that returns a pretty string representation of a dense univariate polynomial(dup). ([#28272](https://github.com/sympy/sympy/pull/28272) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
 
   * The functions `dup_degree`, `dmp_degree`, etc now return `-1` for the zero polynomial rather than `float('-inf')`. Also the `DMP` class methods such as `degree` not return `-1` as well. This ensures that all of these functions have the well-defined return type `int` rather than `int | float`. ([#28250](https://github.com/sympy/sympy/pull/28250) by [@oscarbenjamin](https://github.com/oscarbenjamin))
