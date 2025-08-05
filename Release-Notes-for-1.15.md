@@ -164,4 +164,7 @@ There are many changes in 1.15.0 (see below).
 * utilities
   * A bug in lambdify for the torch backend was fixed. Previously incorrect code was generated for the Max and Min functions. ([#28079](https://github.com/sympy/sympy/pull/28079) by [@eliegoudout](https://github.com/eliegoudout))
 
+* other
+  - The "show source" link at the top of the documentation now links to GitHub. ([#28288](https://github.com/sympy/sympy/pull/28288) by [@asmeurer](https://github.com/asmeurer))
+
 ## Authors
