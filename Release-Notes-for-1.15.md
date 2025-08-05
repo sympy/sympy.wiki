@@ -44,6 +44,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
 
 * integrals
+  * Some integrals involving `erf(x)` are now handled by manualintegrate. ([#27862](https://github.com/sympy/sympy/pull/27862) by [@salastro](https://github.com/salastro))
+
   * Added `powsimp_rule` to simplify exponent expressions in manual integration. ([#27839](https://github.com/sympy/sympy/pull/27839) by [@salastro](https://github.com/salastro))
 
   * A bug in ratint was fixed. Previously integrate would give incorrect results for many integrals of rational functions with coefficients that involve symbols with the real=True assumption. ([#28189](https://github.com/sympy/sympy/pull/28189) by [@oscarbenjamin](https://github.com/oscarbenjamin))
