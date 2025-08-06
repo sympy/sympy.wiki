@@ -44,6 +44,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
 
 * integrals
+  * `manualintegrate`: more support for exponential-error function products. ([#27863](https://github.com/sympy/sympy/pull/27863) by [@salastro](https://github.com/salastro))
+
   * Some integrals involving `erf(x)` are now handled by manualintegrate. ([#27862](https://github.com/sympy/sympy/pull/27862) by [@salastro](https://github.com/salastro))
 
   * Added `powsimp_rule` to simplify exponent expressions in manual integration. ([#27839](https://github.com/sympy/sympy/pull/27839) by [@salastro](https://github.com/salastro))
