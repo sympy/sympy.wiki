@@ -115,6 +115,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Added `dup_series_sqr` to square dense poly to modulo `x**n`. ([#28293](https://github.com/sympy/sympy/pull/28293) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * The `dup_from_dict` function now only accepts a dict with tuple keys rather than a dict that could have int or tuple keys. The `DMP.from_dict` function also now requires tuple keys and a `DMP.from_raw_dict` method is added that allows a function with `int` keys. The `Poly.from_dict` function still accepts both kinds of input. ([#28271](https://github.com/sympy/sympy/pull/28271) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed: rs_cosh(0) now correctly returns 1 instead of 0. ([#28283](https://github.com/sympy/sympy/pull/28283) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
