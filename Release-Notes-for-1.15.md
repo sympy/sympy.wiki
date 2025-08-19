@@ -78,6 +78,8 @@ There are many changes in 1.15.0 (see below).
     trying to parse. ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
 
 * physics.continuum_mechanics
+  * Updated the module to make it user friendly and to avoid passing support symbols to solve_for_reaction_loads() ([#28263](https://github.com/sympy/sympy/pull/28263) by [@saiudayagiri](https://github.com/saiudayagiri))
+
   * Renamed `deflection()` in the `Column` module to `extension()` to clearly indicate it calculates axial displacement. ([#28304](https://github.com/sympy/sympy/pull/28304) by [@saiudayagiri](https://github.com/saiudayagiri))
 
   * Added support for manual definition of supports using `apply_load()` and explicit boundary conditions, alongside the existing `apply_support()` method. ([#28305](https://github.com/sympy/sympy/pull/28305) by [@saiudayagiri](https://github.com/saiudayagiri))
