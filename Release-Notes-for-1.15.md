@@ -125,6 +125,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * An abstract RingExtension domain class was added that incorporates polynomial rings and algebraic fields. ([#28319](https://github.com/sympy/sympy/pull/28319) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Type annotations are added for more internal functions in the polys module. ([#28292](https://github.com/sympy/sympy/pull/28292) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Added `dup_series_sqr` to square dense poly to modulo `x**n`. ([#28293](https://github.com/sympy/sympy/pull/28293) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
