@@ -107,6 +107,12 @@ There are many changes in 1.15.0 (see below).
   * Added plotting capabilities for axial force and deflection diagrams, supporting visualization of internal responses along the column. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
 
 * physics.control
+  * Added observable, controllable decompositions and the `apply_similarity_transform` function to the `StateSpace` class. ([#27986](https://github.com/sympy/sympy/pull/27986) by [@leomanga](https://github.com/leomanga))
+
+  * (Fixed a bug) Fixed the way to compute the observable subspace. ([#27986](https://github.com/sympy/sympy/pull/27986) by [@leomanga](https://github.com/leomanga))
+
+  * Changed the output of the methods `is_observable()` and `is_controllable()` to return `None` in symbolic cases, instead of returning `True`, which was not generally correct. ([#27986](https://github.com/sympy/sympy/pull/27986) by [@leomanga](https://github.com/leomanga))
+
   * Added the `RouthHurwitz` class to compute the Routh-Hurwitz table. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
 
   * Introduced a function to derive inequalities on symbolic coefficients for analyzing asymptotic stability in `physics.control.TransferFunction` and `physics.control.StateSpace` objects. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
