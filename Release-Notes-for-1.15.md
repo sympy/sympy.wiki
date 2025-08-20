@@ -32,6 +32,9 @@ There are many changes in 1.15.0 (see below).
 * codegen
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
+* combinatorics
+  * Fix data corruption bug in coset_transversal(). ([#28334](https://github.com/sympy/sympy/pull/28334) by [@rbrijder](https://github.com/rbrijder))
+
 * concrete
   * Added logic for handling summations of rational functions over the interval [-∞, k] ([#27827](https://github.com/sympy/sympy/pull/27827) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@t-sibiraj](https://github.com/t-sibiraj))
 
