@@ -110,6 +110,8 @@ There are many changes in 1.15.0 (see below).
   * Added plotting capabilities for axial force and deflection diagrams, supporting visualization of internal responses along the column. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
 
 * physics.control
+  * Fixed a bug with `Series.doit()` in state space objects. ([#28336](https://github.com/sympy/sympy/pull/28336) by [@leomanga](https://github.com/leomanga))
+
   * Added a new class for discrete time transfer functions. ([#28318](https://github.com/sympy/sympy/pull/28318) by [@leomanga](https://github.com/leomanga))
 
   * Added a general method for creating both discrete-time and continuous-time transfer functions ([#28318](https://github.com/sympy/sympy/pull/28318) by [@leomanga](https://github.com/leomanga))
