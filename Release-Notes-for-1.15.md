@@ -54,6 +54,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
 
 * integrals
+  * Added support for combinations of error functions and trigonometric/hyperbolic functions. ([#28295](https://github.com/sympy/sympy/pull/28295) by [@salastro](https://github.com/salastro))
+
   * `manualintegrate`: more support for exponential-error function products. ([#27863](https://github.com/sympy/sympy/pull/27863) by [@salastro](https://github.com/salastro))
 
   * Some integrals involving `erf(x)` are now handled by manualintegrate. ([#27862](https://github.com/sympy/sympy/pull/27862) by [@salastro](https://github.com/salastro))
