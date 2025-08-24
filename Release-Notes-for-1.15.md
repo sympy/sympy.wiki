@@ -205,6 +205,9 @@ There are many changes in 1.15.0 (see below).
 
   * Fix bug where `lpmax`/`lpmin` sometimes returned solutions with native Python `int` 0 instead of `S.Zero`. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
 
+* tensor
+  * Fix incorrect index permutation in tensor contraction with metric ([#28240](https://github.com/sympy/sympy/pull/28240) by [@arkadiusz-trawinski](https://github.com/arkadiusz-trawinski))
+
 * utilities
   * A bug in lambdify for the torch backend was fixed. Previously incorrect code was generated for the Max and Min functions. ([#28079](https://github.com/sympy/sympy/pull/28079) by [@eliegoudout](https://github.com/eliegoudout))
 
