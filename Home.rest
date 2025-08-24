@@ -114,6 +114,8 @@ GSoC 2025
 * [[GSoC 2025 Current Applications]]
 * Reports
 
+  * [[GSoC 2025 Report Leonardo Mangani: "Enhancing SymPy’s Control Module: Symbolic Stability and Discrete‐Time Systems"]]
+
 GSoC 2024
 ---------
 
