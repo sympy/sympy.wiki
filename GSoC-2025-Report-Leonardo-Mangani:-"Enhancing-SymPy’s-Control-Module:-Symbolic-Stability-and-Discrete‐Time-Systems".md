@@ -22,7 +22,7 @@ This PR was my first attempt to include symbolic stability checks using the [Rou
 
 However, it was not complete, as there were some edge cases due to the construction of the Routh-Hurwitz table in which the conditions were wrong or impossible to determine.
 
-During the Community Bonding period I fixed that issue with PR [#28021](https://github.com/sympy/sympy/pull/28021), using the theory of the paper [1]; developing an algorithm with no edge cases and no divisions.
+I fixed that issue with PR [#28021](https://github.com/sympy/sympy/pull/28021), using the theory of the paper [1]; developing an algorithm with no edge cases and no divisions.
 
 This new algorithm, though, generated exponentially growing conditions, which were barely usable in cases with a lot of symbols.
 For this reason, I opened PR [#28265](https://github.com/sympy/sympy/pull/28265), in which most of my effort was spent in reducing the conditions growth, simplifying factors with odd exponent and clearing, if possible, even factors.
@@ -62,7 +62,7 @@ In [3]: fbk = cn.DiscreteTransferFunction(1, k, z, sampling_time = T)
 In [4]: cn.Feedback(dtf, fbk).doit().to_standard_form(cancel_poles_zeros = True)
 Out[4]:
       k⋅z
-────────────────, sampling time: T
+──────────────── -> sampling time: T
    2
 - k  + z⋅(k + 1)
 ```
