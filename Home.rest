@@ -115,6 +115,7 @@ GSoC 2025
 * Reports
 
   * [[GSoC 2025 Report Leonardo Mangani: "Enhancing SymPy’s Control Module: Symbolic Stability and Discrete‐Time Systems"]]
+  * [[GSoC 2025 Report Rushabh Mehta: Implementing Wrapping Geometries for Musculoskeletal Modeling]]
 
 GSoC 2024
 ---------
