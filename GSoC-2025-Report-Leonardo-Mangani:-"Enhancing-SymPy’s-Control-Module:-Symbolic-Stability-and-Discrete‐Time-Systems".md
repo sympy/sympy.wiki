@@ -4,7 +4,8 @@ SymPy's `physics/control` is a useful tool, which permits to model and analyze s
 
 Previously, users were limited to working with continuous-time systems and could only check the stability of small, numerical models. This severely restricted the analysis of more complex, symbolic systems, which are common in research and advanced engineering.
 
-My goals for the project was about expanding both functionalities.
+Having planned to solve the existing stability issues before the GSoC began, my initial goals were to extend the module for discrete-time systems by expanding its classes and implementing the [Z-transform](https://en.wikipedia.org/wiki/Z-transform). However, I soon realized the stability work required a much deeper effort than anticipated. After discussing with my mentors, we agreed to prioritize stability and postpone the Z-transform.
+
 For a more detailed overview of my journey, you can visit [my project blog](https://leomanga.github.io/).
 
 ## My contributions
@@ -85,7 +86,7 @@ As I said above, the symbolic stability conditions are only developed for contin
 The next step will be to extend this concept to the discrete-time case.
 Let's suppose `z` is the complex variable representing the discrete-time system in the z-domain. A good idea would be to map `z = (1+s)/(1-s)` and run the continuous-time stability function [2].
 
-In order to reach the complete "discretization" of the `physics.control` module, we would need to extend the `PIDController` class using its proper definition for discrete-time [3].
+In order to reach the complete "discretization" of the physics.control module, we would also need the Z-transform and extend the PIDController class using its proper definition for discrete-time [3].
 
 ## Conclusion
 This project has been crucial for my personal and technical growth.
