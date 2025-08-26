@@ -39,6 +39,8 @@ There are many changes in 1.15.0 (see below).
   * Added logic for handling summations of rational functions over the interval [-∞, k] ([#27827](https://github.com/sympy/sympy/pull/27827) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@t-sibiraj](https://github.com/t-sibiraj))
 
 * core
+  * Added `__format__` to the Rational class in core. (#28217). This new functionality would only work on Python versions >= 3.12 ([#28235](https://github.com/sympy/sympy/pull/28235) by [@SujalKumar06](https://github.com/SujalKumar06))
+
   * Rounding an expression to an int with `int(expr)` uses more robust numeric evaluation to avoid using slower symbolic simplification more often. ([#28307](https://github.com/sympy/sympy/pull/28307) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Merged non-return type annotations from ``microsoft/python-type-stubs`` ([#28267](https://github.com/sympy/sympy/pull/28267) by [@Avasam](https://github.com/Avasam))
