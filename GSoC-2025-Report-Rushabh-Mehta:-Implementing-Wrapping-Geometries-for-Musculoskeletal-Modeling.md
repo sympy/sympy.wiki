@@ -5,34 +5,33 @@ This report summarises my contributions to the project **Implementing Wrapping G
 The goal of this project was to extend and verify the wrapping geometry support in `sympy.physics.mechanics`. Wrapping geometries are essential for modeling cable-like or musculotendon paths that wrap around obstacles which is a common requirement in biomechanics and mechanical systems modeling.
 
 The proposal initially aimed to implement new wrapping primitives (Cone, Spheroid, Torus) and provide example models, docs and tests for each of them. After discussions with my mentor Jason Moore, the priorities shifted to
-- verifying and fixing existing geometries 
-- improving API design for symbolic correctness
+- verifying and fixing existing wrapping geometry classes
+- developing and documenting their usage through the means of example models
 - implementing a new geometry with comprehensive documentation and examples.
  
 ## Contribution Overview
-
-Contributions fall into three key areas: verification and correction through making usage example documentation, API design improvements, and new geometry implementation.
 
 ### Verification of Existing Geometries
 
 * Verified and corrected the behavior of `WrappingSphere` and `WrappingCylinder`.
 * Developed end-to-end usage examples:
 
-  * **Atwood’s machine** using `WrappingCylinder`.
-  * **Muscle-wrapping** example using `WrappingSphere`.
-* Attempted to integrate `WrappingSphere` into the currently existing biomechanical model example, this PR was closed after review.
+  * **Atwood’s machine** using `WrappingCylinder`. Check it out [here](https://docs.sympy.org/dev/tutorials/physics/mechanics/atwoods_machine_example.html).
+  * **Muscle-wrapping** example using `WrappingSphere`. Check it out [here](https://docs.sympy.org/dev/tutorials/physics/mechanics/muscle_model_example.html).
+* Attempted to integrate `WrappingSphere` into the currently [existing biomechanical model](https://docs.sympy.org/dev/tutorials/physics/biomechanics/biomechanical-model-example.html) example, this PR was closed after review.
 
-### API & Design Enhancements
+### Design Enhancements to the Wrapping Geometry Codebase
 
 * Overhauled `point_on_surface`:
-
+  * Removed calls to this method in `geodesic_length` of both `WrappingCylinder` and `WrappingSphere`.
+  * Changed it to return an unevaluated equality rather than a strict boolean, this enhances symbolic flexibility and also ensures backwards compatibility.
   * Removed it as an abstract method in `WrappingGeometryBase`.
-  * Changed it to return an **unevaluated equality** rather than a strict boolean, this enhances symbolic flexibility and also ensures backwards compatibility.
+  
 
-### New Implementation: `WrappingCone`
+### New Wrapping Geometry Implementation: `WrappingCone`
 
 * Created the `WrappingCone` geometry class.
-* Added unit tests to verify tangent point computation and edge cases.
+* Added complete unit tests.
 * Built a **Cable Car** example model for end-to-end testing.
 * Built a **Elastic Conical Pendulum** usage example model in the documentation.
 
@@ -49,14 +48,14 @@ This list of PRs has every line of code written in the duration of this project:
 
 ## Conclusions
 
-This project significantly enhanced the reliability, flexibility, and scope of wrapping geometries in SymPy Mechanics. Existing classes were verified and refined, a new geometry (`WrappingCone`) was implemented with tutorials, and symbolic design choices were improved—making the system more intuitive and robust. Models like the Atwood’s machine and muscle-wrapping provide solid documentation examples for new users and domain experts alike.
+This project significantly enhanced the reliability, flexibility, and scope of wrapping geometries in SymPy Mechanics. Existing classes were verified, a new geometry (`WrappingCone`) was implemented with tutorials. Models like the Atwood’s machine and muscle-wrapping provide solid documentation examples for new users.
 
 ## Future Work
 
 * Add a `tangent_points(angle)` convenience method to all wrapping geometry classes so that the user has to avoid specifying tangent points by themselves.
-* Implement new geometries: `WrappingSpheroid`, `WrappingTorus` and any other geometry deemed useful.
-* Develop more example models and tutorials for these additions to aid adoption.
+* Implement new geometries: `WrappingSpheroid`, `WrappingTorus` and any other geometry deemed useful by the community.
+* Develop more example models and tutorials for these additions to aid their usage and adoption.
 
 ## Acknowledgements
 
-I extend heartfelt thanks to **Hwayeon Kang** for her foundational work and examples, and especially to my mentors **Jason Moore** and core maintainer **Oscar Benjamin** for their rigorous reviews. Their feedback shaped the entire project and my learnings. 
+I extend heartfelt thanks to **Hwayeon Kang** for her foundational work and examples, and to my mentors **Jason Moore** and core maintainer **Oscar Benjamin** for their rigorous reviews. Their feedback shaped the entire project and my learnings. Overall I had a very fun summer and got to work on an important part of SymPy.
