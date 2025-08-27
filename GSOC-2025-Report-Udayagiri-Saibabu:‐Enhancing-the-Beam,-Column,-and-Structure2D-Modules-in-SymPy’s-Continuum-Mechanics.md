@@ -254,7 +254,7 @@ The Column module previously allowed computation of axial force and extension ex
 - These changes resolve issue [#28165](https://github.com/sympy/sympy/issues/28165). but still lacks the proper algorithm as same as beam the better algorithm could add benefit to these two methods
 
 **Open Pull Request**:
-- [#28165](https://github.com/sympy/sympy/pull/28165)
+- [#28198](https://github.com/sympy/sympy/pull/28198)
 
 ### 3.2.3 Improved validation in `apply_supports` for consistency with Beam
 
