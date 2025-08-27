@@ -144,6 +144,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Type annotations have been added so internal code in the polys module in galoistools. ([#28344](https://github.com/sympy/sympy/pull/28344) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * New method for computing routh hurwitz conditions is added in `Poly`. ([#28265](https://github.com/sympy/sympy/pull/28265) by [@leomanga](https://github.com/leomanga))
 
   * An abstract RingExtension domain class was added that incorporates polynomial rings and algebraic fields. ([#28319](https://github.com/sympy/sympy/pull/28319) by [@oscarbenjamin](https://github.com/oscarbenjamin))
