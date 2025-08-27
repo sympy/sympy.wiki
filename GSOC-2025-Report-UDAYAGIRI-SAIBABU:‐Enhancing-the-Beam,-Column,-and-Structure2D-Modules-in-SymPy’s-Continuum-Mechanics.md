@@ -1,4 +1,4 @@
-# GSoC FINAL REPORT 2025:-Enhancing the Beam, Column, and Structure2D Modules in SymPy’s Continuum Mechanics
+
 **Enhancing the Beam, Column, and Structure2D Modules in SymPy’s Continuum Mechanics**  
 *— Sai Udayagiri*
 
@@ -411,7 +411,7 @@ The Structure2D module has been enhanced to include a wide range of test cases i
 **Changes Made**:
 - Integrated a broad set of test cases covering various 2D structures, including multi-membered frames, irregular shapes, and complex geometries.
 - Validated each test case against the Alex algorithm, ensuring accuracy and reliability of results.
-- Referenced the implementation details in the notebook available at [https://github.com/saiudayagiri/GSoC/blob/main/Test%20cases%20using%20alex%20algorithm.ipynb](https://github.com/saiudayagiri/GSoC/blob/main/Test%20cases%20using%20alex%20algorithm.ipynb).
+- Referenced the implementation details in the notebook available at [jupyter notebook](https://github.com/saiudayagiri/GSoC/blob/main/Test%20cases%20using%20alex%20algorithm.ipynb).
 
   **Open Pull Request for all the 3.3 changes**:
 - [#28309](https://github.com/sympy/sympy/pull/28309)
@@ -585,3 +585,4 @@ These blogs provide a detailed account of my progress, challenges, and growth as
 - [Egyptian E-GyanKosh Unit-4](https://egyankosh.ac.in/bitstream/123456789/31827/1/Unit-4.pdf)  
 - [Beams 3D PDF](http://homes.civil.aau.dk/jc/FemteSemester/Beams3D.pdf)  
 - [SymPy Continuum Mechanics Issues](https://github.com/sympy/sympy/issues?q=is%3Aissue%20state%3Aopen%20label%3Aphysics.continuum_mechanics&page=1)
+-[Strengthening Structure2d: Enhancing Sympy's Beam and Structure2d  Capabilities](https://github.com/sympy/sympy/wiki/GSOC-2025-Application-UDAYAGIRI-SAIBABU:Strengthening-Structure2d:-Enhancing-SymPy%E2%80%99s-2D-Beam-Analysis-Capabilities)
