@@ -148,6 +148,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * The internal functions `dup_to_dict`, `dup_to_raw_dict` and `dmp_to_dict` are changed to no longer have a zero parameter that changes how the zero polynomial is handled. Also the domain parameter is now required and is no longer an optional parameter. ([#28291](https://github.com/sympy/sympy/pull/28291) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Type annotations have been added so internal code in the polys module in galoistools. ([#28344](https://github.com/sympy/sympy/pull/28344) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * New method for computing routh hurwitz conditions is added in `Poly`. ([#28265](https://github.com/sympy/sympy/pull/28265) by [@leomanga](https://github.com/leomanga))
