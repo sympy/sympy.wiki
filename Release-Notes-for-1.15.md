@@ -150,6 +150,14 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * A new Power Series module (polys/series) introduces **PowerSeriesRing** for working with univariate power series truncated to finite precision. It provides two ring types: ([#28325](https://github.com/sympy/sympy/pull/28325) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
+  * **PowerSeriesRingRing** for ring domains such as ZZ, and ([#28325](https://github.com/sympy/sympy/pull/28325) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
+  * **PowerSeriesRingField** for field domains such as QQ. 	Current implementation for QQ supports Taylor expansions at `x = 0` for functions such as exp, log, sin, cos, and others with well-defined series of rational coefficients. ([#28325](https://github.com/sympy/sympy/pull/28325) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
+  * A helper function power_series_ring automatically selects the appropriate series ring based on the ground domain. ([#28325](https://github.com/sympy/sympy/pull/28325) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
+
   * The internal functions `dup_to_dict`, `dup_to_raw_dict` and `dmp_to_dict` are changed to no longer have a zero parameter that changes how the zero polynomial is handled. Also the domain parameter is now required and is no longer an optional parameter. ([#28291](https://github.com/sympy/sympy/pull/28291) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Type annotations have been added so internal code in the polys module in galoistools. ([#28344](https://github.com/sympy/sympy/pull/28344) by [@oscarbenjamin](https://github.com/oscarbenjamin))
