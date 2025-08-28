@@ -55,6 +55,7 @@ This project significantly enhanced the reliability, flexibility, and scope of w
 * Add a `tangent_points(angle)` convenience method to all wrapping geometry classes so that the user has to avoid specifying tangent points by themselves.
 * Implement new geometries: `WrappingSpheroid`, `WrappingTorus` and any other geometry deemed useful by the community.
 * Develop more example models and tutorials for these additions to aid their usage and adoption.
+* Finishing the Elastic Conical Pendulum example for `WrappingCone`.
 
 ## Acknowledgements
 
