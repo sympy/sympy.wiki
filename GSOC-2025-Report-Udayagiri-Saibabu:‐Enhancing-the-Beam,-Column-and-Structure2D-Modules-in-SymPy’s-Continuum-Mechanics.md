@@ -67,9 +67,9 @@
 
         3.3.3 Integrated horizontal (axial) analysis via Column module
 
-            3.3.3.1 Extended `apply_supports` to handle columns
+            3.3.3.1 Extended `apply_support` to handle horizontal analysis via column module
 
-            3.3.3.2 Adapted `apply_loads` for hinge and column support
+            3.3.3.2 Adapted `apply_load` for hinge and column module support
 
         3.3.4 Added `apply_rotation_hinge` support
 
@@ -307,7 +307,8 @@ The Structure2D module previously lacked support for horizontal (axial) analysis
 - added self.variables like self.load_qx for column loads which are horizontal
 
 
-#### 3.3.3.1 Extended `apply_supports` with column module
+#### 3.3.3.1 Extended `apply_support` to handle horizontal analysis via column module
+
 
 The `apply_supports` method in Structure2D previously supported only Beam-related boundary conditions, lacking integration with the Column module for axial constraints.
 
@@ -316,7 +317,7 @@ The `apply_supports` method in Structure2D previously supported only Beam-relate
 - Added horizontal reaction loads with angle 0 for supports as similar as vertcal loads with angle 90
 - Ensured consistency in support application across Beam and Column components, with appropriate boundary conditions for each support type (pin, roller, fixed).
 
-#### 3.3.3.2 Adapted `apply_loads` for hinge and column support
+#### 3.3.3.2 Adapted `apply_load` for hinge and column module support
 
 The `apply_loads` method in Structure2D was not fully equipped to handle loads associated with column supports or hinges, limiting its ability to apply axial loads correctly.
 
@@ -335,7 +336,7 @@ The Structure2D module previously lacked the ability to apply rotational hinges,
 - Updated documentation to describe the new method and its application in 2D structures.
 - Added test cases to validate the correctness of the rotational hinge problems for structural analysis.
 
-### 3.3.5 Added methods: `deflection()`, `extension()`, and `axial_force()`
+### 3.3.5 Added methods: `deflection()`, `extension()` and `axial_force()`
 
 The Structure2D module  lacked dedicated methods to compute deflection, extension, and axial force as column was missing, limiting its ability to provide comprehensive 2D structural analysis. These functionalities were critical for analyzing both vertical and horizontal behavior in structures.
 
