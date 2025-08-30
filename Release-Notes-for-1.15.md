@@ -150,6 +150,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * polys
+  * Some polys functions such as `dmp_zero`, `dmp_ground`, `dmp_strip`, and `dup_strip` now take a domain argument. For compatibility this parameter is optional but it may become required in future. ([#28355](https://github.com/sympy/sympy/pull/28355) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * A new Power Series module (polys/series) introduces **PowerSeriesRing** for working with univariate power series truncated to finite precision. It provides two ring types: ([#28325](https://github.com/sympy/sympy/pull/28325) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
 
   * **PowerSeriesRingRing** for ring domains such as ZZ, and ([#28325](https://github.com/sympy/sympy/pull/28325) by [@Jatinbhardwaj-093](https://github.com/Jatinbhardwaj-093))
