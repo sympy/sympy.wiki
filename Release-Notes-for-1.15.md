@@ -50,6 +50,8 @@ There are many changes in 1.15.0 (see below).
   * The hermitian and antihermitian predicates are no longer part of the old assumption system so for example `Symbol('x', hermitian=True)` does not make a symbol with `x.is_hermitian -> True`. The `x.is_hermitian` property is still available on all expressions though and should behave as before. ([#27997](https://github.com/sympy/sympy/pull/27997) by [@mathiscr](https://github.com/mathiscr) and [@TiloRC](https://github.com/TiloRC))
 
 * functions
+  * `atan(zoo)` no longer evaluates to `AccumBounds`. This fixed a bug causing incorrect limit evaluations. ([#28361](https://github.com/sympy/sympy/pull/28361) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed a bug where `erfcinv` is not evaluated numerically when using `evalf` ([#28090](https://github.com/sympy/sympy/pull/28090) by [@APN-Pucky](https://github.com/APN-Pucky))
 
 * geometry
