@@ -26,3 +26,13 @@ Application: [My GSoC proposal](https://drive.google.com/file/d/1p6kUBIbPrr-Orf9
 Blog: [Link](https://rushabhmehta2005.github.io/)
 
 Report: [Link](https://github.com/sympy/sympy/wiki/GSoC-2025-Report-Rushabh-Mehta%3A-Implementing-Wrapping-Geometries-for-Musculoskeletal-Modeling)
+
+
+### Leonardo Mangani (Enhancing SymPy’s Control Module: Symbolic Stability and Discrete‐Time Systems): Jason K. Moore, Francesco Bonazzi
+
+Application: [Link
+](https://github.com/sympy/sympy/wiki/GSoC-2025-Current-Applications#:~:text=GSoC%202025%20Application%20Leonardo%20Mangani%3A%20Extending%20Sympy%E2%80%99s%20Control%20Module%20to%20Discrete%2DTime%20Systems)
+
+Blog: [Link](https://leomanga.github.io/)
+
+Report: [Link](https://github.com/sympy/sympy/wiki/GSoC-2025-Report-Leonardo-Mangani%3A-%22Enhancing-SymPy%E2%80%99s-Control-Module%3A-Symbolic-Stability-and-Discrete%E2%80%90Time-Systems%22)
