@@ -144,6 +144,8 @@ There are many changes in 1.15.0 (see below).
   * Added the spherical harmonic function Y_lm() to sympy.physics.hydrogen.py ([#28188](https://github.com/sympy/sympy/pull/28188) by [@weisscharlesj](https://github.com/weisscharlesj))
 
 * physics.quantum
+  * Simplify tensor product printing for bras and kets ([#28335](https://github.com/sympy/sympy/pull/28335) by [@ellisonbg](https://github.com/ellisonbg))
+
   * Documented previously omitted modules `pauli`, `boson`, `fermion` ([#28057](https://github.com/sympy/sympy/pull/28057) by [@akhmerov](https://github.com/akhmerov))
 
   * Defined `is_annihilation` attribute on `pauli.SigmaPlus` and `pauli.SigmaMinus`. ([#28063](https://github.com/sympy/sympy/pull/28063) by [@akhmerov](https://github.com/akhmerov))
