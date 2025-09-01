@@ -9,6 +9,8 @@ Blog: link to your blog
 
 Report: link to your final report on the wiki
 ```
+---
+
 ### Udayagiri Saibabu (Enhancing the Beam, Column, and Structure2D Modules in SymPy’s Continuum Mechanics)
  Mentors:- [Tom van Woudenberg](https://github.com/Tom-van-Woudenberg), [Francesco Bonazzi](https://github.com/Upabjojr), [Jason Moore](https://github.com/moorepants)
 
@@ -18,6 +20,7 @@ Blog: [Blogs](https://medium.com/@saibabu.udayagiri/my-gsoc-journey-from-cosmos-
 
 Report: * [[GSOC 2025 Report Udayagiri Saibabu:‐Enhancing the Beam, Column and Structure2D Modules in SymPy’s Continuum Mechanics]]
 
+---
 
 ### Rushabh Mehta (Implementing Wrapping Geometries for Musculoskeletal Modeling): Hwayeon Kang, Jason Moore
 
@@ -27,6 +30,7 @@ Blog: [Link](https://rushabhmehta2005.github.io/)
 
 Report: [Link](https://github.com/sympy/sympy/wiki/GSoC-2025-Report-Rushabh-Mehta%3A-Implementing-Wrapping-Geometries-for-Musculoskeletal-Modeling)
 
+---
 
 ### Leonardo Mangani (Enhancing SymPy’s Control Module: Symbolic Stability and Discrete‐Time Systems): Jason K. Moore, Francesco Bonazzi
 
@@ -36,3 +40,13 @@ Application: [Link
 Blog: [Link](https://leomanga.github.io/)
 
 Report: [Link](https://github.com/sympy/sympy/wiki/GSoC-2025-Report-Leonardo-Mangani%3A-%22Enhancing-SymPy%E2%80%99s-Control-Module%3A-Symbolic-Stability-and-Discrete%E2%80%90Time-Systems%22)
+
+---
+
+### Aasim Ali (FLINT‐Backed Multivariate Polynomials in SymPy): Oscar Benjamin, Aaron Meurer, Francesco Bonazzi
+
+Application: [My Project Proposal to SymPy for GSoC'25](https://docs.google.com/document/d/1CXfE6PhIbnOK1l3RV5gLXHUycvdHvfUNf_g0bX6R8Zs)
+
+Blogs: [My blog(temporarily template broken)](https://aasim-maverick.github.io/)
+
+Report: [Final Work Report for GSoC'25](https://github.com/sympy/sympy/wiki/GSoC'25-Final-Work-Report-by-Aasim-Ali:-FLINT%E2%80%90Backed-Multivariate-Polynomials-in-SymPy)
