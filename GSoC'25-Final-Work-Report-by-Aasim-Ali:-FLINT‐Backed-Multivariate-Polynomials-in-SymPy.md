@@ -483,7 +483,7 @@ Integrate FLINT's optimized C routines for multivariate polynomial operations in
 
 ## Acknowledgments
 
-First of all, I want to thank my main mentor [Oscar Benjamin](https://github.com/oscarbenjamin) for the continuous support, weekly meet ups, extensive reviews, great discussions, major lessons and mostly for being so patient with me at each turn. I am genuinely grateful for all the great things I learned and understood under Oscar's guidance. Thanks a lot once again to Oscar. I have worked for SymPy under Oscar's review much before GSoC even started, and now I sincerely hope to keep working under their lead even post-GSoC
+First of all, I want to thank my main mentor [Oscar Benjamin](https://github.com/oscarbenjamin) for the continuous support, weekly meet ups, extensive reviews, great discussions, major lessons and mostly for being so patient with me at each turn. I am genuinely grateful for all the great things I learned and understood under Oscar's guidance. Thanks a lot once again to Oscar. I have worked for SymPy under Oscar's review much before GSoC even started, and now I sincerely hope to keep working under his lead even post-GSoC.
 
 I would extend my gratitude to my backup mentors [Aaron Meurer](https://github.com/asmeurer) and [Francesco Bonazzi](https://github.com/Upabjojr) for being present behind the curtains, available for whenever me, the mentee, would be in need. 
 
