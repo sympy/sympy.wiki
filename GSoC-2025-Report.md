@@ -50,3 +50,14 @@ Application: [My Project Proposal to SymPy for GSoC'25](https://docs.google.com/
 Blogs: [My blog(temporarily template broken)](https://aasim-maverick.github.io/)
 
 Report: [Final Work Report for GSoC'25](https://github.com/sympy/sympy/wiki/GSoC'25-Final-Work-Report-by-Aasim-Ali:-FLINT%E2%80%90Backed-Multivariate-Polynomials-in-SymPy)
+
+---
+
+
+### Jatin Bhardwaj (Implementing a Domain for Formal Power Series in SymPy): Aaron Meurer, Oscar Benjamin
+
+Application: [Project Proposal](https://docs.google.com/document/d/1mOomP8yPW6bUd1ncP3YIrSez14z3nsqWLQMsY4ZRzc0/edit?usp=sharing)
+
+Blogs: [Blog](https://jatinbhardwaj-093.github.io/JB/blogs)
+
+Report: [Final Report](https://github.com/sympy/sympy/wiki/GSoC-2025-Report-Jatin-Bhardwaj:-%22A-New-Power-Series-Ring-Module-for-SymPy%22)
