@@ -83,6 +83,9 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug in `LRASolver.reset_bounds()` where the `upper_from_neg` flag was not being properly reset. ([#28075](https://github.com/sympy/sympy/pull/28075) by [@meatulbisht](https://github.com/meatulbisht) and [@TiloRC](https://github.com/TiloRC))
 
+* matrices
+  * Fixed inverse_GE for noncommutative elements. ([#28294](https://github.com/sympy/sympy/pull/28294) by [@CerebralPaulZ](https://github.com/CerebralPaulZ))
+
 * parsing
   * The parse_latex function now raises a more informative error message when it encounters the unsupported LaTeX cases environment. ([#28257](https://github.com/sympy/sympy/pull/28257) by [@kaxuya](https://github.com/kaxuya))
 
