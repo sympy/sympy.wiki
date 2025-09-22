@@ -115,6 +115,7 @@ GSoC 2025
 * Reports
 
   * [GSoC 2025 Report Aasim Ali: "FLINT-Backed Multivariate Polynomials in SymPy"](https://github.com/sympy/sympy/wiki/GSoC'25-Final-Work-Report-by-Aasim-Ali:-FLINT%E2%80%90Backed-Multivariate-Polynomials-in-SymPy)
+  * [[GSoC 2025 Report Jatin Bhardwaj: "A New Power Series Ring Module for SymPy"]]
   * [[GSoC 2025 Report Leonardo Mangani: "Enhancing SymPy’s Control Module: Symbolic Stability and Discrete‐Time Systems"]]
   * [[GSoC 2025 Report Rushabh Mehta: Implementing Wrapping Geometries for Musculoskeletal Modeling]]
   * [[GSOC 2025 Report Udayagiri Saibabu:‐Enhancing the Beam, Column and Structure2D Modules in SymPy’s Continuum Mechanics]]
