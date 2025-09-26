@@ -4,13 +4,87 @@
 
 # 1. Project Goals
 
-The main objective of my project was to improve SymPy’s assumption handling system and integrate a new theory solver for equality with uninterpreted functions (EUF) into the ask framework. This included:
+The goal of this project was to improve SymPy’s **assumptions module**, the framework that allows users to query properties of mathematical objects, such as whether a symbol is real, integer, prime, positive, and so on. This system underpins much of SymPy’s symbolic reasoning, but it has important limitations:  
 
-1) Fixing low-hanging fruit in the ask system for linear inequalities and trivial implications.
+1. **Restricted inference power.**  
+   Many logically valid queries currently return `None` because the system cannot propagate implications effectively.  
 
-2) Refactoring assumption normalization and preprocessing to simplify reasoning and improve performance.
+2. **No support for equality reasoning with functions.**  
+   The framework does not handle the substitution property of equality, which states:  
+   \[
+   x = y &rarr; f(x) = f(y).
+   \]  
+   As a result, queries involving equalities with functions often fail.  
 
-3) Implementing a new EUF theory solver, including proof-producing congruence closure, for efficient SAT solver integration.
+For example, under the current system:  
+
+```python
+ask(Q.prime(x), Q.prime(y) & Q.eq(x, y))        # returns None
+ask(Q.prime(f(x)), Q.prime(f(y)) & Q.eq(x, y))  # returns None
+```
+
+Both should return `True`.
+
+
+**Why EUF Matters**
+The main focus of this project was to integrate a theory solver for equality with uninterpreted functions (EUF) into the ask framework. EUF provides efficient reasoning about equalities and their consequences using congruence closure, an algorithm based on the union–find (disjoint set union) data structure.
+
+With EUF, SymPy can correctly handle queries such as:
+
+```python
+ask(Q.prime(x), Q.prime(z) & Q.eq(z, y) & Q.eq(y, x))  # now True
+ask(Q.real(x), Q.integer(y) & Q.eq(y, x))              # now True
+```
+
+In the second case, not only does the solver infer that x is an integer, but it also infers all properties implied by integerness (e.g., Q.real(x), Q.rational(x)), thanks to integration with SymPy’s SAT handlers.
+
+
+**Two Smaller Tasks**
+
+Alongside EUF integration, I also worked on smaller but important improvements to the assumptions system:
+
+1) Fixing low-hanging fruit and improving documentation
+
+2) Implemented trivial inference rules for linear inequalities.
+
+These tasks were smaller in scope compared to EUF integration but helped improve the robustness and extensibility of the assumptions system.
+
+**Impact for End Users**
+
+For end users, this means:
+
+1) Fewer “None” results – queries that previously failed will now return correct answers.
+
+2) More automation – the system can automatically chain equalities through function applications.
+
+3) Better performance – normalization and preprocessing reduce redundant calls, making reasoning faster.
+
+4) Future extensibility – the solver is designed to mirror existing theory solvers (e.g., linear real arithmetic), making it easier for future contributors to extend.
+
+**References & Resources**
+
+This project builds on both foundational research and accessible resources:
+
+1) **Technical papers**
+
+- [DPLL(T): Fast Decision Procedures – Ganzinger et al., 2004](https://www.cs.cmu.edu/~emc/15-819O/reading/Ganzinger.pdf) 
+ 
+- [Congruence Closure with Integer Offsets – Nieuwenhuis & Oliveras, 2003](https://www.cs.upc.edu/~albert/CCIO.pdf)  
+
+- [Proof-Producing Congruence Closure – Nieuwenhuis & Oliveras, 2005](https://www.cs.upc.edu/~albert/ppcc.pdf)  
+
+- [Fast Congruence Closure and Extensions – Nieuwenhuis & Oliveras](https://www.cs.upc.edu/~albert/ccfast.pdf)  
+
+2) **Solver internals**
+
+- [Z3 internals – notes on CDCL(T) vs. DPLL(T)](https://theory.stanford.edu/~nikolaj/programmingz3.html)  
+
+3) **Accessible introductions for contributors**
+
+- [A Gentle Introduction to SAT Solvers](https://www.cs.cornell.edu/~zilles/4140-Fall2011/reading/sat.pdf) 
+ 
+- [Congruence Closure Explained](https://yurichev.com/writings/CC_explained.pdf)  
+
 
 # 2. Work Breakdown
 
