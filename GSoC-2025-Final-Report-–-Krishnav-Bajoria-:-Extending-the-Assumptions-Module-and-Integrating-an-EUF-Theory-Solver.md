@@ -67,13 +67,9 @@ This project builds on both foundational research and accessible resources:
 
 1) **Technical papers**
 
-- [DPLL(T): Fast Decision Procedures – Ganzinger et al., 2004](https://www.cs.cmu.edu/~emc/15-819O/reading/Ganzinger.pdf) 
- 
-- [Congruence Closure with Integer Offsets – Nieuwenhuis & Oliveras, 2003](https://www.cs.upc.edu/~albert/CCIO.pdf)  
-
-- [Proof-Producing Congruence Closure – Nieuwenhuis & Oliveras, 2005](https://www.cs.upc.edu/~albert/ppcc.pdf)  
-
-- [Fast Congruence Closure and Extensions – Nieuwenhuis & Oliveras](https://www.cs.upc.edu/~albert/ccfast.pdf)  
+- [DPLL(T): Fast Decision Procedures – Ganzinger et al., 2004](https://www.cs.toronto.edu/~fbacchus/csc2512/Readings/dpllt.pdf)  
+- [Proof-Producing Congruence Closure – Nieuwenhuis & Oliveras, 2005](https://www.cs.upc.edu/~roberto/papers/rta05.pdf)  
+- [Fast Congruence Closure and Extensions](https://www.cs.upc.edu/~oliveras/IC.pdf)  
 
 2) **Solver internals**
 
@@ -81,9 +77,7 @@ This project builds on both foundational research and accessible resources:
 
 3) **Accessible introductions for contributors**
 
-- [A Gentle Introduction to SAT Solvers](https://www.cs.cornell.edu/~zilles/4140-Fall2011/reading/sat.pdf) 
- 
-- [Congruence Closure Explained](https://yurichev.com/writings/CC_explained.pdf)  
+- [Proof-producing Congruence Closure (lecture notes)](https://homepage.cs.uiowa.edu/~tinelli/classes/295/Spring05/notes/albert2.pdf) 
 
 
 # 2. Work Breakdown
