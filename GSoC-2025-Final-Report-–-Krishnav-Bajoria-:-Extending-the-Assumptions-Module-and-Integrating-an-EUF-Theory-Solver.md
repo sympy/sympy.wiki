@@ -175,6 +175,18 @@ Improved EncodedCNF documentation in the following ways:
 
 ## Part 3: Adding the EUF Theory Solver
 
+The goal of Part 3 was to provide a first-class EUF theory solver that integrates with the SAT layer via DPLL(T), enabling symbolic reasoning about equalities/disequalities over terms with uninterpreted functions. This enables the satask approach to take on problems previously handled by recursive ask() handlers, and it is a prerequisite for replacing recursive handlers with a robust, testable SAT+theory pipeline.
+
+### Key design requirements:
+
+1) Produce conflict explanations (clauses) suitable for the SAT solver.
+
+2) Support efficient incremental operations (assertions, backtracking).
+
+3) Generate minimal or near-minimal conflicts for better SAT search/pruning.
+
+4) Offer a public API so satask / euf_ask can feed encoded CNF into the EUF layer
+
 The third and most significant part of my project was the development of a new EUF (Equality with Uninterpreted Functions) theory solver. This required studying and implementing several research papers, including:
 
 1) _“DPLL(T): Fast Decision Procedures” (Ganzinger et al., 2004)_
@@ -222,13 +234,35 @@ With these in place, we now have the core EUF congruence closure engine and solv
 
 ### Future steps include:
 
-1) Integrating the EUF solver with the ask system.
+1) Integrate EUF solver with the ask system / satask
 
-2) Removing the provisional `euf_ask` file.
+     - Replace provisional euf_ask file with the production API and retire temporary glue code.
 
-3) Fully replacing recursive rule handlers with SAT + theory solvers. (Most important and challenging)
+2) Remove the provisional euf_ask and fully wire theory solver into satask
 
-4) Extending support with additional theory solvers.
+     - Ensure satask performs the single-call conversion of queries into CNF and sends the batch to the SAT+theory pipeline (no intermediate per-recursive-call satask invocations).
+
+3) Eliminate recursive ask() handlers (issue #28129)
+
+     - Migrate capability of recursive handlers into satask + theory solvers (EUF first, then LRA, etc.). This both simplifies the call-graph and avoids unnecessary repeated preprocessing.
+
+4) Rebalance DSU vs explanation performance
+
+     - Experiment with alternatives to standard path compression (e.g., store merge history, maintain justification pointers) and benchmark explanation latency.
+
+     - Proposed experiments: measure time per union, time per explanation, and total runtime on representative CNFs.
+
+5) Extend theory support
+
+     - Add more theories (Linear Real Arithmetic (LRA), arrays, bitvectors) and their combination strategies.
+
+6) Improved minimization for conflicts
+
+     - Implement clause minimizers (e.g., iterative removal of literals from explanations) to refine minimality.
+
+7) Benchmarks & scaling tests
+
+     - Run the solver on larger CNFs extracted from real SymPy workloads and measure SAT decisions, learned clause size distribution, and total solve time.
 
 
 
