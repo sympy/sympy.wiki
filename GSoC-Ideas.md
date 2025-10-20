@@ -958,7 +958,7 @@ Future Work (can be modified after discussion):
     2. Add Feedback interconnection between 2 state space LTI systems.
     3. Other features can be picked up on comparison with `MATLAB` and `python-control`.
 
-* Adding a **Discrete time model** - A Discrete-time `TransferFunction` and Discrete-time `StateSpace` model. Discussing the API and making things compatible with the current implementation is a challenging task. It has already been a component of the `MATLAB` CST package from the beginning. As a control module, we have to realize that all signals in practical real life use are always discrete in nature. This is my motivation for wanting this model, so that users can have extensive use of `SymPy’s` CST package in their projects.
+* Improve the discrete-time classes, check [#28347](https://github.com/sympy/sympy/issues/28347#issuecomment-3225522105).
 
 It is best to follow the [final report](https://github.com/sympy/sympy/wiki/GSoC-2023-:-Improving-and-Expanding-the-Functionalities-of-SymPy's-Control-Module-by-Anurag-Bhat) and [blog](https://faze-geek.github.io/) to know more about the status.
 
