@@ -7,6 +7,7 @@ Below is an incomplete list of papers and presentations that mention SymPy which
 See also [Google Scholar](http://scholar.google.com/scholar?q=sympy&hl=en&btnG=Search&as_sdt=1%2C32&as_sdtp=on).
 
 **Papers using SymPy:**
+- 2024, [Using SymPy (Symbolic Python) for Understanding Structural Equation Modeling](https://doi.org/10.1080/10705511.2024.2325122) - Joel S. Steele, Kevin J. Grimm
 - 2016, [PyR@TE 2: A Python tool for computing RGEs at two-loop](http://arxiv.org/pdf/1608.07274.pdf) - Florian Lyonnet, Ingo Schienbein
 - 2016, [Periods, supercongruences, and their motivic lifts](https://www.arxiv.org/pdf/1608.06864v1.pdf) - Julian Rosen
 - 2016, [Bend|P|y: Python framework for computing complex plate-beam systems](
