@@ -41,19 +41,6 @@ from the PSF and [Shakthi Kannan's book "i want 2 do project. tell me wat 2
 do"](http://shakthimaan.com/downloads/book/chapter1.pdf) before posting
 questions to the mailing list.
 
-If posting for the first time to the mailing list please
-use an informative first email so that we can get to know you. Here are some
-example pieces of information that would be useful for you to include in
-your introductory email:
-- level of familiarity with python (years of programming, previous projects)
-- mathematical education level (high school / ... / PhD?)
-- particular expertise (physics? biology? ...subtopics)
-- particular algorithmic interests
-- level of familiarity with symbolic math systems "computer algebra". Perhaps even course work in (say) algebra, or books read.
-- your familiarity with SymPy (e.g. how have you used SymPy)?
-- other possibly relevant information -- geographical location? native
- language?
-
 Note that the first time you post to the mailing list, your message will be
 moderated. Do not post the same message twice. This is an anti-spam
 measure. After you are moderated your posts will appear immediately. If you
