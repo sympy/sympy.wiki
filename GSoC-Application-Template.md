@@ -3,6 +3,8 @@ GSoC Application Template
 
 Be sure to read through the [[GSoC Student Instructions]] first!
 
+**IMPORTANT: Your profile on Google's GSoC site has a "username" field. You must add your GitHub username to this field. If you do not do so, we will not be able to link your application to your pull requests.**
+
 Writing your proposal
 ---------------------
 
