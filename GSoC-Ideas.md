@@ -90,6 +90,7 @@ have any questions about mentoring feel free to email me.)
 * Tom van Woudenberg - tom.van.woudenberg@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Yathartha Joshi - yathartha32@gmail.com
 * Rushabh Mehta - mehtarushabh2005@gmail.com (for `sympy.physics.mechanics` (Wrapping Geometries))
+* Sai Udayagiri - saibabu.udayagiri@gmail.com (for `sympy.physics.continuum_mechanics`)
 
 # Table of Contents
 
