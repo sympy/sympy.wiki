@@ -34,6 +34,11 @@ All code you write should follow our AI policy, specifically, you must disclose 
 
 See Google's guidance on the use of LLMs https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
 
+Project Size
+------------
+
+Google allows three different size projects, small (90 hours), medium (175 hours), and large (350 hours). Depending projects will have different sizes that are appropriate for them. Note that **we cannot change the project size from the one that you select in your application**. 
+
 Title
 -----
 
