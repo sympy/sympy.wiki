@@ -28,9 +28,9 @@ You should include the following information in your proposal:
 AI Policy
 ---------
 
-Your GSoC application must be written by you, not by an LLM. You may use LLM tools (such as ChatGPT or Gemini), to help aid you in improving your writing, e.g., to translate text into English, or to improve the grammar of the text. But the text itself should be written by you. Applications that are written by LLMs will be rejected. 
+Your GSoC application must be written by you, not by an LLM. Applications that are written by LLMs will be rejected. 
 
-As for the code you write, please follow our AI policy, specifically, you must disclose if you use AI as part of a contribution. 
+All code you write should follow our AI policy, specifically, you must disclose if you use AI as part of a contribution. 
 
 See Google's guidance on the use of LLMs https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
 
