@@ -1208,11 +1208,13 @@ Example](https://docs.sympy.org/dev/tutorials/physics/biomechanics/biomechanical
 shows a simple cylindrical wrapping of a muscle around the elbow. This idea
 involves adding more wrapping surfaces and pathways that are useful for
 musculoskeletal modeling.
+The work can include implementing new wrapping geometry classes, such as an ellipsoid or torus. In addition, the APIs of wrapping geometry objects can be expanded to expose new useful convenience methods (for example, computing tangent or contact points). More end to end example models can also be added to the documentation.
 
 **Status**
 
-- [Cylinder and sphere wrapping geometry
+- [Cylindrical, sphereical and conical wrapping geometry
   exist](https://docs.sympy.org/dev/modules/physics/mechanics/api/wrapping_geometry.html)
+- [Example models for cylindrical, spherical and conical geometries exist in the dev documentation](https://docs.sympy.org/dev/tutorials/physics/mechanics/atwoods_machine_example.html)
 - [Linear and obstacle pathway
   exist](https://docs.sympy.org/dev/modules/physics/mechanics/api/pathway.html#sympy.physics.mechanics.pathway.WrappingPathway)
 
@@ -1226,7 +1228,7 @@ Beginner to intermediate
 
 **Prerequisite Knowledge**
 
-This project requires basic understanding geometry, forces, and anatomy.
+This project requires basic understanding geometry, forces, anatomy and basic familiarity with Kane's/Lagrange's method.
 
 **Project Length**
 
