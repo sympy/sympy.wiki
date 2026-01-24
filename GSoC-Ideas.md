@@ -1612,6 +1612,40 @@ methods.
 
 175 or 350
 
+## Improve the Lark-based LaTeX parser
+
+** Idea **
+
+There are a lot of issues with the old ANTLR-based parser. Motivations for why we need a new LaTeX parser
+can be found [here](https://wermos.github.io/blog/gsoc/sympy/gsoc-2-the-sympy-boogaloo/), where it is discussed
+in great detail.
+
+**Status**
+
+There was some work done in 2023: [Rewrite the LaTeX parser (GSoC 2023)](https://summerofcode.withgoogle.com/archive/2023/projects/apj3AeJL),
+wherein a new parser was designed and implemented from the ground up. It supports a lot of the features of the existing ANTLR-based parser,
+but is not a full drop-in replacement yet.
+
+But the Lark-based parser is not complete, as it is not a drop-in replacement for the ANTLR-based parser. The current state of the parser can
+be found in [this blog post](https://wermos.github.io/blog/gsoc/sympy/gsoc-2-the-final-status-report/) that was written during the 2023 GSoC, and
+SymPy Issue [#25365](https://github.com/sympy/sympy/issues/25365).
+
+**Involved Software**
+
+Python, [Lark](https://lark-parser.readthedocs.io/en/latest/)
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+
+Some knowledge of LaTeX would be helpful
+
+**Project Length**
+
+175 hours or 350 hours, depending on the details (discuss with us).
+
 ## Parsing
 
 **Idea**
