@@ -137,7 +137,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Enhancing the flexibility of MatchPy](#enhancing-the-flexibility-of-matchpy)
   - [Code Generation](#code-generation)
   - [Code Generation: Efficient Jacobian and Hessian Evaluation for Optimization and ODE Integration](#code-generation-efficient-jacobian-and-hessian-evaluation-for-optimization-and-ode-integration)
-  - [New, Improved LaTeX Parser for SymPy](https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-the-lark-based-latex-parser)
+  - [Improve the LaTeX Parser for SymPy](https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-the-lark-based-latex-parser)
   - [Parsing](#parsing)
   - [Improve the plotting module](#improve-the-plotting-module)
   - [Documentation tooling](#documentation-tooling)
