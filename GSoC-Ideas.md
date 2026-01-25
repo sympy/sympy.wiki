@@ -133,7 +133,6 @@ doctoc --title " " GSoC-Ideas.md
   - [Classical Mechanics: Constructing Systems From Bodies and Joints](#classical-mechanics-constructing-systems-from-bodies-and-joints)
   - [Classical Mechanics: Implement an O(N) Equations of Motion Method](#classical-mechanics-implement-an-on-equations-of-motion-method)
 - [Computer Science, Graphics, and Infrastructure Projects](#computer-science-graphics-and-infrastructure-projects)
-  - [Official LLM Tool Agent for SymPy](#official-llm-tool-agent-for-sympy)
   - [Enhancing the flexibility of MatchPy](#enhancing-the-flexibility-of-matchpy)
   - [Code Generation](#code-generation)
   - [Code Generation: Efficient Jacobian and Hessian Evaluation for Optimization and ODE Integration](#code-generation-efficient-jacobian-and-hessian-evaluation-for-optimization-and-ode-integration)
