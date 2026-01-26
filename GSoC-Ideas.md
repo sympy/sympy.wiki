@@ -91,6 +91,7 @@ have any questions about mentoring feel free to email me.)
 * Yathartha Joshi - yathartha32@gmail.com
 * Rushabh Mehta - mehtarushabh2005@gmail.com (for `sympy.physics.mechanics` (Wrapping Geometries))
 * Sai Udayagiri - saibabu.udayagiri@gmail.com (for `sympy.physics.continuum_mechanics`)
+* Leonardo Mangani - leomangani4@gmail.com (for `sympy.physics.control`)
 
 # Table of Contents
 
