@@ -947,24 +947,24 @@ The functionalities of the project can be viewed here:
 https://docs.sympy.org/latest/modules/physics/control/lti.html#module-sympy.physics.control.lti
 
 Future Work (can be modified after discussion):
-* Refactor the old plots - All the plots that were implemented previously namely - **Pole Zero**, **Step Response**, **Impulse Response**, **Ramp Response**, **Bode Magnitude** and **Bode Phase** plot use `numpy` and `matplotlib`. The numerical methods were used for speed but they sacrifice on precision. Sympy's symbolic methods are used in the first place to the precision they provide, hence these numerical methods should be replaced by algebraic methods. \
-[Davide](https://github.com/Davide-sd), a fellow contributor has been revamping the plotting module. I would like to point out this [roadmap](https://github.com/sympy/sympy/issues/19263#issuecomment-1685859671), according to which `SymPy` will soon have it's own `plot_list` function after which this refactoring could be done with ease.
 
-* Complete newly implemented plots - The plots added in this GSoC project namely - **Root Locus**, **Nichols** and **Nyquist** plot are draft pull requests. The have clear ideas to follow and some comments which can be addressed once `SymPy` no longer depends upon `matplotlib` and `numpy`.
+* Refactor and complete plots:
+    1. The plots namely **Pole Zero**, **Step Response**, **Impulse Response**, **Ramp Response**, **Bode Magnitude** and **Bode Phase** plots need to be refactored since they use `numpy` and `matplotlib`. The numerical methods were used for speed but they sacrifice on precision. Sympy's symbolic methods are used in the first place for the precision they provide, hence these numerical methods should be replaced by algebraic methods. \
+[Davide](https://github.com/Davide-sd), a fellow contributor has been revamping the plotting module. Check this [roadmap](https://github.com/sympy/sympy/issues/19263#issuecomment-1685859671), according to which `SymPy` will soon have its own `plot_list` function after which this refactoring could be done with ease.
+    2. The plots namely **Root Locus**, **Nichols** and **Nyquist** plots are draft pull requests and need to be completed. They have clear ideas to follow and some comments which can be addressed once `SymPy` no longer depends upon `matplotlib` and `numpy`.
 
-* Implementations for the `StateSpace` class -
+* Implementations for the `StateSpace` class:
     1. Solve examples mentioned in [#25502](https://github.com/sympy/sympy/issues/25502) and add them to the `control_problems` file . The required functionality is already supported in the pull request.
-    2. Add a symbolic solver (and a numeric solver if required) with the help of the ODE module to solve `x' = Ax + Bu` form.
 
-    Make the class more feature rich:
+* Make the classes more feature rich:
     1. Read about Laub's or Horner's method to evaluate system transfer function at complex frequency. This will be the equivalent of `eval_frequency` for Transfer Functions.
-    2. Add Feedback interconnection between 2 state space LTI systems.
-    3. Other features can be picked up on comparison with `MATLAB` and `python-control`.
-
-* Improve the discrete-time classes, check [#28347](https://github.com/sympy/sympy/issues/28347#issuecomment-3225522105).
-
-It is best to follow the [final report](https://github.com/sympy/sympy/wiki/GSoC-2023-:-Improving-and-Expanding-the-Functionalities-of-SymPy's-Control-Module-by-Anurag-Bhat) and [blog](https://faze-geek.github.io/) to know more about the status.
-
+    2. Other features can be picked up on comparison with `MATLAB` and `python-control`.
+    3. Implement the Z-Transform and its inverse. See [#28347](https://github.com/sympy/sympy/issues/28347#issuecomment-3225522105) for more information.
+    4. Implement the DiscretePIDController.
+    
+* Refactoring:
+    1. Simplify the code to improve clarity.
+    2. Add type annotations.
 
 **Involved Software**
 
@@ -980,7 +980,7 @@ Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_
 
 **Project Length**
 
-350 hours.
+150 or 350 hours.
 
 ## Symbolic quantum mechanics (`sympy.physics.quantum`)
 
