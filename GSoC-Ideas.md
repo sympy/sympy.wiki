@@ -89,6 +89,9 @@ have any questions about mentoring feel free to email me.)
 * Timo Stienstra - timostienstra00@gmail.com (for `sympy.physics.mechanics`/`vector`/`biomechanics`)
 * Tom van Woudenberg - tom.van.woudenberg@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Yathartha Joshi - yathartha32@gmail.com
+* Rushabh Mehta - mehtarushabh2005@gmail.com (for `sympy.physics.mechanics` (Wrapping Geometries))
+* Sai Udayagiri - saibabu.udayagiri@gmail.com (for `sympy.physics.continuum_mechanics`)
+* Leonardo Mangani - leomangani4@gmail.com (for `sympy.physics.control`)
 
 # Table of Contents
 
@@ -134,6 +137,7 @@ doctoc --title " " GSoC-Ideas.md
   - [Enhancing the flexibility of MatchPy](#enhancing-the-flexibility-of-matchpy)
   - [Code Generation](#code-generation)
   - [Code Generation: Efficient Jacobian and Hessian Evaluation for Optimization and ODE Integration](#code-generation-efficient-jacobian-and-hessian-evaluation-for-optimization-and-ode-integration)
+  - [Improve the LaTeX Parser for SymPy](https://github.com/sympy/sympy/wiki/GSoC-Ideas#improve-the-lark-based-latex-parser)
   - [Parsing](#parsing)
   - [Improve the plotting module](#improve-the-plotting-module)
   - [Documentation tooling](#documentation-tooling)
@@ -943,24 +947,24 @@ The functionalities of the project can be viewed here:
 https://docs.sympy.org/latest/modules/physics/control/lti.html#module-sympy.physics.control.lti
 
 Future Work (can be modified after discussion):
-* Refactor the old plots - All the plots that were implemented previously namely - **Pole Zero**, **Step Response**, **Impulse Response**, **Ramp Response**, **Bode Magnitude** and **Bode Phase** plot use `numpy` and `matplotlib`. The numerical methods were used for speed but they sacrifice on precision. Sympy's symbolic methods are used in the first place to the precision they provide, hence these numerical methods should be replaced by algebraic methods. \
-[Davide](https://github.com/Davide-sd), a fellow contributor has been revamping the plotting module. I would like to point out this [roadmap](https://github.com/sympy/sympy/issues/19263#issuecomment-1685859671), according to which `SymPy` will soon have it's own `plot_list` function after which this refactoring could be done with ease.
 
-* Complete newly implemented plots - The plots added in this GSoC project namely - **Root Locus**, **Nichols** and **Nyquist** plot are draft pull requests. The have clear ideas to follow and some comments which can be addressed once `SymPy` no longer depends upon `matplotlib` and `numpy`.
+* Refactor and complete plots:
+    1. The plots namely **Pole Zero**, **Step Response**, **Impulse Response**, **Ramp Response**, **Bode Magnitude** and **Bode Phase** plots need to be refactored since they use `numpy` and `matplotlib`. The numerical methods were used for speed but they sacrifice on precision. Sympy's symbolic methods are used in the first place for the precision they provide, hence these numerical methods should be replaced by algebraic methods. \
+[Davide](https://github.com/Davide-sd), a fellow contributor has been revamping the plotting module. Check this [roadmap](https://github.com/sympy/sympy/issues/19263#issuecomment-1685859671), according to which `SymPy` will soon have its own `plot_list` function after which this refactoring could be done with ease.
+    2. The plots namely **Root Locus**, **Nichols** and **Nyquist** plots are draft pull requests and need to be completed. They have clear ideas to follow and some comments which can be addressed once `SymPy` no longer depends upon `matplotlib` and `numpy`.
 
-* Implementations for the `StateSpace` class -
+* Implementations for the `StateSpace` class:
     1. Solve examples mentioned in [#25502](https://github.com/sympy/sympy/issues/25502) and add them to the `control_problems` file . The required functionality is already supported in the pull request.
-    2. Add a symbolic solver (and a numeric solver if required) with the help of the ODE module to solve `x' = Ax + Bu` form.
 
-    Make the class more feature rich:
+* Make the classes more feature rich:
     1. Read about Laub's or Horner's method to evaluate system transfer function at complex frequency. This will be the equivalent of `eval_frequency` for Transfer Functions.
-    2. Add Feedback interconnection between 2 state space LTI systems.
-    3. Other features can be picked up on comparison with `MATLAB` and `python-control`.
-
-* Improve the discrete-time classes, check [#28347](https://github.com/sympy/sympy/issues/28347#issuecomment-3225522105).
-
-It is best to follow the [final report](https://github.com/sympy/sympy/wiki/GSoC-2023-:-Improving-and-Expanding-the-Functionalities-of-SymPy's-Control-Module-by-Anurag-Bhat) and [blog](https://faze-geek.github.io/) to know more about the status.
-
+    2. Other features can be picked up on comparison with `MATLAB` and `python-control`.
+    3. Implement the Z-Transform and its inverse. See [#28347](https://github.com/sympy/sympy/issues/28347#issuecomment-3225522105) for more information.
+    4. Implement the DiscretePIDController.
+    
+* Refactoring:
+    1. Simplify the code to improve clarity.
+    2. Add type annotations.
 
 **Involved Software**
 
@@ -976,7 +980,7 @@ Undergraduate level Control Systems knowledge will suffice. Otherwise, one _can_
 
 **Project Length**
 
-350 hours.
+150 or 350 hours.
 
 ## Symbolic quantum mechanics (`sympy.physics.quantum`)
 
@@ -1205,11 +1209,13 @@ Example](https://docs.sympy.org/dev/tutorials/physics/biomechanics/biomechanical
 shows a simple cylindrical wrapping of a muscle around the elbow. This idea
 involves adding more wrapping surfaces and pathways that are useful for
 musculoskeletal modeling.
+The work can include implementing new wrapping geometry classes, such as an ellipsoid or torus. In addition, the APIs of wrapping geometry objects can be expanded to expose new useful convenience methods (for example, computing tangent or contact points). More end to end example models can also be added to the documentation.
 
 **Status**
 
-- [Cylinder and sphere wrapping geometry
+- [Cylindrical, sphereical and conical wrapping geometry
   exist](https://docs.sympy.org/dev/modules/physics/mechanics/api/wrapping_geometry.html)
+- [Example models for cylindrical, spherical and conical geometries exist in the dev documentation](https://docs.sympy.org/dev/tutorials/physics/mechanics/atwoods_machine_example.html)
 - [Linear and obstacle pathway
   exist](https://docs.sympy.org/dev/modules/physics/mechanics/api/pathway.html#sympy.physics.mechanics.pathway.WrappingPathway)
 
@@ -1223,7 +1229,7 @@ Beginner to intermediate
 
 **Prerequisite Knowledge**
 
-This project requires basic understanding geometry, forces, and anatomy.
+This project requires basic understanding geometry, forces, anatomy and basic familiarity with Kane's/Lagrange's method.
 
 **Project Length**
 
@@ -1537,6 +1543,40 @@ methods.
 **Project Length**
 
 175 or 350
+
+## Improve the Lark-based LaTeX parser
+
+**Idea**
+
+There are a lot of issues with the old ANTLR-based parser. Motivations for why we need a new LaTeX parser
+can be found [here](https://wermos.github.io/blog/gsoc/sympy/gsoc-2-the-sympy-boogaloo/), where it is discussed
+in great detail.
+
+**Status**
+
+There was some work done in 2023: [Rewrite the LaTeX parser (GSoC 2023)](https://summerofcode.withgoogle.com/archive/2023/projects/apj3AeJL),
+wherein a new parser was designed and implemented from the ground up. It supports a lot of the features of the existing ANTLR-based parser,
+but is not a full drop-in replacement yet.
+
+But the Lark-based parser is not complete, as it is not a drop-in replacement for the ANTLR-based parser. The current state of the parser can
+be found in [this blog post](https://wermos.github.io/blog/gsoc/sympy/gsoc-2-the-final-status-report/) that was written during the 2023 GSoC, and
+SymPy Issue [#25365](https://github.com/sympy/sympy/issues/25365).
+
+**Involved Software**
+
+Python, [Lark](https://lark-parser.readthedocs.io/en/latest/)
+
+**Difficulty**
+
+Intermediate
+
+**Prerequisite Knowledge**
+
+Some knowledge of LaTeX would be helpful
+
+**Project Length**
+
+175 hours or 350 hours, depending on the details (discuss with us).
 
 ## Parsing
 

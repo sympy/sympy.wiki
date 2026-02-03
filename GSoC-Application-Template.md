@@ -3,6 +3,8 @@ GSoC Application Template
 
 Be sure to read through the [[GSoC Student Instructions]] first!
 
+**IMPORTANT: Your profile on Google's GSoC site has a "username" field. You must add your GitHub username to this field. If you do not do so, we will not be able to link your application to your pull requests.**
+
 Writing your proposal
 ---------------------
 
@@ -22,6 +24,20 @@ Note that your final application must be submitted at
 https://summerofcode.withgoogle.com.
 
 You should include the following information in your proposal:
+
+AI Policy
+---------
+
+Your GSoC application must be written by you, not by an LLM. Applications that are written by LLMs will be rejected. 
+
+All code you write should follow our AI policy, specifically, you must disclose if you use AI as part of a contribution. 
+
+See Google's guidance on the use of LLMs https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
+
+Project Size
+------------
+
+Google allows three different size projects, small (90 hours), medium (175 hours), and large (350 hours). Depending projects will have different sizes that are appropriate for them. Note that **we cannot change the project size from the one that you select in your application**. 
 
 Title
 -----
