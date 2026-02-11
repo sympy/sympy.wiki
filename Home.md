@@ -48,7 +48,7 @@ Documentation
 The main SymPy documentation is maintained at [[http://docs.sympy.org]] (where
 you can see both the [[development|http://docs.sympy.org/dev/index.html]] and
 the [[latest stable|http://docs.sympy.org/]] versions docs).  The full change
-log can be viewed [[here|Change Log]].
+log can be viewed [[here|https://github.com/sympy/sympy/releases]].
 
 The issue tracker is located at [[http://github.com/sympy/sympy/issues]].
 
