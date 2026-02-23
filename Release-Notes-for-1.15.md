@@ -24,10 +24,35 @@ There are many changes in 1.15.0 (see below).
 
 ## Changes
 
+* algebras
+  * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
 * assumptions
   * `ask` can identify some known transcendental expressions. ([#28017](https://github.com/sympy/sympy/pull/28017) by [@NicoSantamaria](https://github.com/NicoSantamaria), [@prady0t](https://github.com/prady0t), and [@TiloRC](https://github.com/TiloRC))
 
   * `ask` now returns `None` for queries about algebraic and transcendental expressions with float arguments. ([#28017](https://github.com/sympy/sympy/pull/28017) by [@NicoSantamaria](https://github.com/NicoSantamaria), [@prady0t](https://github.com/prady0t), and [@TiloRC](https://github.com/TiloRC))
+
+  * Correct `ask(Q.real(sqrt(x)), Q.real(x))` into giving `None` instead of `True`. ([#29200](https://github.com/sympy/sympy/pull/29200) by [@SujalKumar06](https://github.com/SujalKumar06))
+
+  * Enable `refine` to perform simplifications of sin and cos functions. ([#28873](https://github.com/sympy/sympy/pull/28873) by [@SujalKumar06](https://github.com/SujalKumar06))
+
+  * Fix expr.is_integer reporting true for even integer numerators in some cases. ([#28442](https://github.com/sympy/sympy/pull/28442) by [@isuruf](https://github.com/isuruf))
+
+  * ```ask(Q.positive(a**b), Q.nonzero(a) & Q.even(b))``` now returns ```True``` instead of ```None```. ([#27679](https://github.com/sympy/sympy/pull/27679) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
+  * `ask` query time no longer increases exponentially with the number of variables in an expression. ([#27492](https://github.com/sympy/sympy/pull/27492) by [@TiloRC](https://github.com/TiloRC))
+
+
+* calculus
+  * util.py have additional RootOf object handler. ([#29085](https://github.com/sympy/sympy/pull/29085) by [@shahid-rahaman](https://github.com/shahid-rahaman))
+
+  * Fixed [is_monotonic](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/calculus/singularities.py:362:0-430:62) and related functions to verify continuity before checking monotonicity. Functions with poles or discontinuities now correctly return `False`. ([#28590](https://github.com/sympy/sympy/pull/28590) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fix `AccumBounds.intersection`, it obeys commutativity when the two intervals share the same upper bound but differ on the lower bound now. ([#28611](https://github.com/sympy/sympy/pull/28611) by [@T90REAL](https://github.com/T90REAL))
+
+  * Fixes singularity detection in case of $f(t) \propto 0^t$. ([#28402](https://github.com/sympy/sympy/pull/28402) by [@klimanek](https://github.com/klimanek))
+
+  * Fixes therefore domains of continuity. ([#28402](https://github.com/sympy/sympy/pull/28402) by [@klimanek](https://github.com/klimanek))
 
 * codegen
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
@@ -35,8 +60,62 @@ There are many changes in 1.15.0 (see below).
 * combinatorics
   * Fix data corruption bug in coset_transversal(). ([#28334](https://github.com/sympy/sympy/pull/28334) by [@rbrijder](https://github.com/rbrijder))
 
+  * Added Molien series computation for permutation groups. ([#29134](https://github.com/sympy/sympy/pull/29134) by [@bilichboris](https://github.com/bilichboris))
+
+  * Optimized `FreeGroupElement.__pow__` which is now up to 20x faster. ([#29112](https://github.com/sympy/sympy/pull/29112) by [@bilichboris](https://github.com/bilichboris))
+
+  * Added `FreeGroupElement.prod` method to efficiently compute the product of a list of group elements. ([#29112](https://github.com/sympy/sympy/pull/29112) by [@bilichboris](https://github.com/bilichboris))
+
+  * `nP()` now raises `ValueError` for negative `k`, consistent with `nC()` behavior. ([#29119](https://github.com/sympy/sympy/pull/29119) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Implemented `GroupHomomorphism.kernel` for homomorphisms to `FpGroup` with image of finite index. ([#29106](https://github.com/sympy/sympy/pull/29106) by [@bilichboris](https://github.com/bilichboris))
+
+  * Added `GroupHomomorphism.factor` method, which produces a factorization into injective and surjective homomorphisms. ([#29106](https://github.com/sympy/sympy/pull/29106) by [@bilichboris](https://github.com/bilichboris))
+
+  * Implemented `GroupHomomorphism.is_surjective` for infinite groups. ([#29106](https://github.com/sympy/sympy/pull/29106) by [@bilichboris](https://github.com/bilichboris))
+
+  * Implement kernel computation for surjective homomorphisms of `FpGroup`s. ([#29093](https://github.com/sympy/sympy/pull/29093) by [@bilichboris](https://github.com/bilichboris))
+
+  * Added quotient group method `FpGroup.quotient`. ([#29067](https://github.com/sympy/sympy/pull/29067) by [@bilichboris](https://github.com/bilichboris))
+
+  * Improved `FpSubgroup.__contains__` for normal subgroups. ([#29067](https://github.com/sympy/sympy/pull/29067) by [@bilichboris](https://github.com/bilichboris))
+
+  * Fixed how cyclic operations of `FreeGroupElement` treat identity. ([#29055](https://github.com/sympy/sympy/pull/29055) by [@bilichboris](https://github.com/bilichboris))
+
+  * Fixed hash collisions for elements of free groups. ([#29052](https://github.com/sympy/sympy/pull/29052) by [@bilichboris](https://github.com/bilichboris))
+
+  * Ensure that a `FreeGroupElement` is stored in reduced form. ([#29033](https://github.com/sympy/sympy/pull/29033) by [@bilichboris](https://github.com/bilichboris))
+
+  * Fixed `PermutationGroup` initialization to correctly handle multiple identity generators when `dups=False`. ([#29021](https://github.com/sympy/sympy/pull/29021) by [@bilichboris](https://github.com/bilichboris))
+
+  * Fixed an off-by-one error in `Permutation.__call__` so that applying a permutation to an index equal to its size raises `TypeError` instead of `IndexError`. ([#29018](https://github.com/sympy/sympy/pull/29018) by [@bilichboris](https://github.com/bilichboris))
+
+  * Rewrote `FpSubgroup.__contains__` using the Stallings foldings algorithm to correctly handle subgroup membership testing in free groups. ([#29017](https://github.com/sympy/sympy/pull/29017) by [@bilichboris](https://github.com/bilichboris))
+
+  * Changed the group isomorphism algorithm so that it only checks mappings that match elements of the same order to improve its speed. ([#28795](https://github.com/sympy/sympy/pull/28795) by [@luca-berton1](https://github.com/luca-berton1))
+
+  * implementation of quotient_group method for permutation groups. ([#28626](https://github.com/sympy/sympy/pull/28626) by [@luca-berton1](https://github.com/luca-berton1))
+
+  * Fixed `collector.induced_pcgs()`dropping generators whose depth equals the length of the PC sequence, which caused `constructive_membership_test()` to incorrectly return `False` for valid group elements. ([#28651](https://github.com/sympy/sympy/pull/28651) by [@adarsh-priydarshi-5646](https://github.com/adarsh-priydarshi-5646))
+
+  * Alternating group of order 2 was instantiated as the identity permutation on one element, now it is instantiated as the identity permutation on 2 elements as it should. ([#28638](https://github.com/sympy/sympy/pull/28638) by [@luca-berton1](https://github.com/luca-berton1))
+
+  * Invert method for homomorphisms is rewritten for the case of Fp groups, since it wasn't consistent mathematically and crashed with key errors. In addition, an image membership test is added to invert. ([#28662](https://github.com/sympy/sympy/pull/28662) by [@luca-berton1](https://github.com/luca-berton1))
+
+  * Fixed [Cycle().list(size=0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/combinatorics/permutations.py:243:0-469:26) to return `[]` instead of `[0]`, ensuring consistency with [Permutation](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/combinatorics/permutations.py:472:0-3027:23) behavior. ([#28661](https://github.com/sympy/sympy/pull/28661) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Corrected the initialization of the Extended Todd-Coxeter algorithm (useful for the rewriting of a Fp group element in terms of a chosen set of generators) : previously modified_coset_enumeration_r failed with a key error when it handled certain (non trivial) Fp groups, now it correctly returns the extended coset table. ([#28653](https://github.com/sympy/sympy/pull/28653) by [@luca-berton1](https://github.com/luca-berton1))
+
+  * Fixed [AbelianGroup(1).random()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/combinatorics/named_groups.py:7:0-52:12) crash. Trivial groups now correctly return identity element. ([#28639](https://github.com/sympy/sympy/pull/28639) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed a wrong implementation of group isomorphisms. ([#28570](https://github.com/sympy/sympy/pull/28570) by [@luca-berton1](https://github.com/luca-berton1))
+
+
 * concrete
   * Added logic for handling summations of rational functions over the interval [-∞, k] ([#27827](https://github.com/sympy/sympy/pull/27827) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@t-sibiraj](https://github.com/t-sibiraj))
+
+  * Fixed a bug where matrix summation over a null range returned Zero instead of ZeroMatrix. ([#28738](https://github.com/sympy/sympy/pull/28738) by [@rishabhc33](https://github.com/rishabhc33))
+
 
 * core
   * Improved typing of as_coeff_Mul using @overload and Literal, so that calls with rational=True now correctly infer Rational coefficients instead of generic Number. ([#28383](https://github.com/sympy/sympy/pull/28383) by [@merintheres](https://github.com/merintheres))
@@ -51,6 +130,28 @@ There are many changes in 1.15.0 (see below).
 
   * The hermitian and antihermitian predicates are no longer part of the old assumption system so for example `Symbol('x', hermitian=True)` does not make a symbol with `x.is_hermitian -> True`. The `x.is_hermitian` property is still available on all expressions though and should behave as before. ([#27997](https://github.com/sympy/sympy/pull/27997) by [@mathiscr](https://github.com/mathiscr) and [@TiloRC](https://github.com/TiloRC))
 
+  * Added a non private variable (`all_assumptions`) that exposes the full list of asumptions predicates in the core assumptions. ([#29022](https://github.com/sympy/sympy/pull/29022) by [@SujalKumar06](https://github.com/SujalKumar06))
+
+  * Fixed `Pow.as_real_imag` to correctly return `(nan, nan)` instead of `(zoo, 0)` when the base is zero. ([#28956](https://github.com/sympy/sympy/pull/28956) by [@harshgupta2125](https://github.com/harshgupta2125))
+
+  * reduce overhead from typing imports. ([#28920](https://github.com/sympy/sympy/pull/28920) by [@Skylion007](https://github.com/Skylion007))
+
+  * Derivatives of powers of commutative expressions are no unevaluated rather than incorrectly applying the commutative differentiation rule for powers. ([#28893](https://github.com/sympy/sympy/pull/28893) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed precision loss in evalf for log arguments extremely close to 1 (e.g., log(1 + 10**-10)). ([#28790](https://github.com/sympy/sympy/pull/28790) by [@ANAS727189](https://github.com/ANAS727189))
+
+  * fixed bug in modulo evaluation that resulted in spurious squaring of terms when integer assumptions were on. ([#28759](https://github.com/sympy/sympy/pull/28759) by [@harsh-nod](https://github.com/harsh-nod))
+
+  * Add back the py.typed file to expose sympy's type annotations. ([#28716](https://github.com/sympy/sympy/pull/28716) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Removed legacy Python 2 `__cmp__` methods from `logic.py` and `entity.py`, replaced with Python 3 comparison operators. ([#28484](https://github.com/sympy/sympy/pull/28484) by [@merintheres](https://github.com/merintheres))
+
+  * Fixed `Mul.is_zero` returning `False` instead of `None` for products created with `evaluate=False`. ([#28122](https://github.com/sympy/sympy/pull/28122) by [@rosborn](https://github.com/rosborn))
+
+
+* external
+  * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
 * functions
   * Fixed a bug where `atanh(tanh(x))` was not simplifying for real number inputs. ([#28382](https://github.com/sympy/sympy/pull/28382) by [@cp50](https://github.com/cp50))
 
@@ -58,8 +159,24 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug where `erfcinv` is not evaluated numerically when using `evalf` ([#28090](https://github.com/sympy/sympy/pull/28090) by [@APN-Pucky](https://github.com/APN-Pucky))
 
+  * Fixed a bug with multiple nested integrals of a piecewise function. ([#28511](https://github.com/sympy/sympy/pull/28511) by [@luca-berton1](https://github.com/luca-berton1))
+
+
 * geometry
   * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
+
+  * Raised an error when `Plane.equation` would create a symbol clash. ([#29172](https://github.com/sympy/sympy/pull/29172) by [@adityap-codes07](https://github.com/adityap-codes07))
+
+  * Fix RecursionError in GeometryEntity.subs when substituting Points. ([#29044](https://github.com/sympy/sympy/pull/29044) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed Polygon.centroid returns nan coordinates for zero area polygon. ([#29088](https://github.com/sympy/sympy/pull/29088) by [@IronwallxR5](https://github.com/IronwallxR5))
+
+  * Fixed `UnboundLocalError` in centroid() when processing mixed geometry types (e.g. Points and Segments together). ([#29077](https://github.com/sympy/sympy/pull/29077) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed `Line.is_parallel`, `Line.is_perpendicular`, `Line.angle_between`, and `Line.smallest_angle_between` raising `AttributeError` instead of `TypeError` when passed invalid arguments. ([#29032](https://github.com/sympy/sympy/pull/29032) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed `IndexError` in `Plane.projection()` for planes with zero normal vector components. ([#28613](https://github.com/sympy/sympy/pull/28613) by [@adarsh-priydarshi-5646](https://github.com/adarsh-priydarshi-5646))
+
 
 * integrals
   * Extend support for products involving special functions. ([#28351](https://github.com/sympy/sympy/pull/28351) by [@salastro](https://github.com/salastro))
@@ -78,13 +195,61 @@ There are many changes in 1.15.0 (see below).
 
   * A bug in ratint was fixed. Previously integrate would give incorrect results for many integrals of rational functions with coefficients that involve symbols with the real=True assumption. ([#28189](https://github.com/sympy/sympy/pull/28189) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+  * Import time was made faster by not using dataclasses in manualintegrate. ([#28921](https://github.com/sympy/sympy/pull/28921) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Added reduction rule for quadratic forms `(ax^2 + bx + c)**(n/2)` where `n` is an odd integer < -1 (e.g. -3, -5), allowing `manualintegrate` to handle these recursive cases. ([#28914](https://github.com/sympy/sympy/pull/28914) by [@ayush-bothra](https://github.com/ayush-bothra))
+
+  * Added a test for the hypertangent case for Risch Differential Equations. ([#28904](https://github.com/sympy/sympy/pull/28904) by [@ayush-bothra](https://github.com/ayush-bothra))
+
+  * Added a regression test for a Gaussian integral that previously caused infinite recursion. ([#28780](https://github.com/sympy/sympy/pull/28780) by [@ANAS727189](https://github.com/ANAS727189))
+
+  * transforms: LaplaceTransform: ILT(LT(f(t), t, s), s, t) now returns f(t)*Heaviside(t). ([#28726](https://github.com/sympy/sympy/pull/28726) by [@hanspi42](https://github.com/hanspi42))
+
+  * LaplaceTransform: correction of a sign error in one of the simple rules. ([#28691](https://github.com/sympy/sympy/pull/28691) by [@hanspi42](https://github.com/hanspi42))
+
+  * Some improvements to the Risch algorithm that makes some integrals involving exponentials work now. ([#28428](https://github.com/sympy/sympy/pull/28428) by [@asmeurer](https://github.com/asmeurer))
+
+
 * logic
   - Fixed an issue that `evaluate=False` is not working for `And`, `Or`, `Xor`, `Equivalent`. ([#28062](https://github.com/sympy/sympy/pull/28062) by [@sylee957](https://github.com/sylee957))
 
   * Fixed a bug in `LRASolver.reset_bounds()` where the `upper_from_neg` flag was not being properly reset. ([#28075](https://github.com/sympy/sympy/pull/28075) by [@meatulbisht](https://github.com/meatulbisht) and [@TiloRC](https://github.com/TiloRC))
 
+  * Added type hints to the `Boolean` class interface. ([#29135](https://github.com/sympy/sympy/pull/29135) by [@saikiranp-24](https://github.com/saikiranp-24))
+
+  * Fixed simplify_logic ignoring dontcare argument when input is already in the requested form or is a simple symbol. ([#28842](https://github.com/sympy/sympy/pull/28842) by [@abhiskp](https://github.com/abhiskp))
+
+  * Fixes #28369. ([#28842](https://github.com/sympy/sympy/pull/28842) by [@abhiskp](https://github.com/abhiskp))
+
+  * Fixed Python 3.9 compatibility in `_get_odd_parity_terms` and `_get_even_parity_terms` by replacing `bit_count()` with version aware `_bit_count`. ([#28609](https://github.com/sympy/sympy/pull/28609) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed performance issue where [to_dnf(Xor(...))](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/logic/boolalg.py:1760:0-1797:39) was exponentially slower than [to_cnf(Xor(...))](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/logic/boolalg.py:1718:0-1757:14). Added `form` parameter to [to_nnf](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/logic/boolalg.py:1681:0-1715:43) pipeline to generate optimal normal form directly, improving performance from 100+ seconds to ~0.09 seconds for XOR with 10 variables. ([#28591](https://github.com/sympy/sympy/pull/28591) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+
 * matrices
   * Fixed inverse_GE for noncommutative elements. ([#28294](https://github.com/sympy/sympy/pull/28294) by [@CerebralPaulZ](https://github.com/CerebralPaulZ))
+
+  * Fix how QR decomposition handles rank of matrix with symbols. ([#29040](https://github.com/sympy/sympy/pull/29040) by [@bilichboris](https://github.com/bilichboris))
+
+  * A bug in eigenvals was fixed where it might sometimes compute equivalent but non-identical expressions for a repeated eigenvalue in matrices with block structure. The bug could lead to incorrect results from eigenvects and jordan_form because although the expressions returned are correct eigenvalue expressions the multiplicity was not reognised. ([#28805](https://github.com/sympy/sympy/pull/28805) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Removed the unnecessary and expensive _verify_invertible check from LU inversion, improving performance for large symbolic matrices. ([#28750](https://github.com/sympy/sympy/pull/28750) by [@Prajwal712](https://github.com/Prajwal712))
+
+  * Improve Performance of jordan_form(Rational Matrix). ([#28195](https://github.com/sympy/sympy/pull/28195) by [@vprayag2005](https://github.com/vprayag2005))
+
+  * Optimize eigenvals() for CRootOf eigenvalues. ([#28432](https://github.com/sympy/sympy/pull/28432) by [@vprayag2005](https://github.com/vprayag2005))
+
+
+* ntheory
+  * Fixed logic in _lucas_extrastrong_params to prevent implicit None return. ([#28831](https://github.com/sympy/sympy/pull/28831) by [@tiennguyen2310](https://github.com/tiennguyen2310))
+
+  * Added type annotations to functions in generate module. ([#28813](https://github.com/sympy/sympy/pull/28813) by [@isrqh](https://github.com/isrqh))
+
+  * Added type annotations to `digits`, `count_digits`, and `is_palindromic` functions. ([#28807](https://github.com/sympy/sympy/pull/28807) by [@isrqh](https://github.com/isrqh))
+
+  * We fixed an issue where `factorint` could fail when the `limit` option was specified. ([#28624](https://github.com/sympy/sympy/pull/28624) by [@haru-44](https://github.com/haru-44))
+
+  * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
   * The parse_latex function now raises a more informative error message when it encounters the unsupported LaTeX cases environment. ([#28257](https://github.com/sympy/sympy/pull/28257) by [@kaxuya](https://github.com/kaxuya))
@@ -98,6 +263,19 @@ There are many changes in 1.15.0 (see below).
 
   * `mathematica.parse_mathematica` now automatically converts named characters before
     trying to parse. ([#28155](https://github.com/sympy/sympy/pull/28155) by [@moble](https://github.com/moble) and [@octomaanav](https://github.com/octomaanav))
+
+  * Improved error reporting on mismatched closing parentheses in `implicit_multiplication_assumption`. ([#29167](https://github.com/sympy/sympy/pull/29167) by [@steven-wolfman](https://github.com/steven-wolfman))
+
+  * Fixed a bug where an extra `1` was included in unevaluated fractions. ([#28967](https://github.com/sympy/sympy/pull/28967) by [@SujalKumar06](https://github.com/SujalKumar06))
+
+  * Fixed `parse_latex_lark` so it accepts square-bracket and literal-curly grouped factors in multiplication (for example, `[x+y]z` and `\{x+y\}z`), matching `parse_latex` behavior. ([#28965](https://github.com/sympy/sympy/pull/28965) by [@vedant3642](https://github.com/vedant3642))
+
+  * Fixed `KeyError` when parsing Mathematica `Not` (`!`) operator in `parse_mathematica`. ([#28492](https://github.com/sympy/sympy/pull/28492) by [@utam-1](https://github.com/utam-1))
+
+  * Added proper conversion for postfix factorial (`x!`) to map to SymPy’s `factorial(x)`. ([#28492](https://github.com/sympy/sympy/pull/28492) by [@utam-1](https://github.com/utam-1))
+
+  * Fixed a bug encountered in function `parse_expr` when parsing the Xor operator `^` with `evaluation=False`. ([#27966](https://github.com/sympy/sympy/pull/27966) by [@pasqo](https://github.com/pasqo))
+
 
 * physics.continuum_mechanics
   * Updated the module to make it user friendly and to avoid passing support symbols to solve_for_reaction_loads() ([#28263](https://github.com/sympy/sympy/pull/28263) by [@saiudayagiri](https://github.com/saiudayagiri))
@@ -128,6 +306,9 @@ There are many changes in 1.15.0 (see below).
 
   * Added plotting capabilities for axial force and deflection diagrams, supporting visualization of internal responses along the column. ([#28138](https://github.com/sympy/sympy/pull/28138) by [@lfverlaan](https://github.com/lfverlaan) and [@Tom-van-Woudenberg](https://github.com/Tom-van-Woudenberg))
 
+  * Fixed incorrect handling of reversed loads (when start > end) in `Beam.apply_load`. Now such loads are correctly applied with appropriate load distribution. ([#28185](https://github.com/sympy/sympy/pull/28185) by [@jatingaur18](https://github.com/jatingaur18))
+
+
 * physics.control
   * Fixed a bug with `Series.doit()` in state space objects. ([#28336](https://github.com/sympy/sympy/pull/28336) by [@leomanga](https://github.com/leomanga))
 
@@ -147,6 +328,15 @@ There are many changes in 1.15.0 (see below).
 
   * Introduced a function to retrieve a `physics.control.TransferFunction` in its standard form. ([#27717](https://github.com/sympy/sympy/pull/27717) by [@leomanga](https://github.com/leomanga))
 
+  * fixed an issue in incorrect conversion of transfer function to statespace. ([#27651](https://github.com/sympy/sympy/pull/27651) by [@RaMathuZen](https://github.com/RaMathuZen))
+
+  * Extend `get_asymptotic_stability_conditions` to discrete systems. ([#28429](https://github.com/sympy/sympy/pull/28429) by [@leomanga](https://github.com/leomanga))
+
+  * Added a new class for discrete time state spaces. ([#28326](https://github.com/sympy/sympy/pull/28326) by [@leomanga](https://github.com/leomanga))
+
+  * Added a general method for creating both discrete-time and continuous-time state spaces. ([#28326](https://github.com/sympy/sympy/pull/28326) by [@leomanga](https://github.com/leomanga))
+
+
 * physics.hydrogen
   * Added the spherical harmonic function Y_lm() to sympy.physics.hydrogen.py ([#28188](https://github.com/sympy/sympy/pull/28188) by [@weisscharlesj](https://github.com/weisscharlesj))
 
@@ -159,8 +349,23 @@ There are many changes in 1.15.0 (see below).
 
   * Defined `is_annihilation` attribute on `pauli.SigmaPlus` and `pauli.SigmaMinus`. ([#28063](https://github.com/sympy/sympy/pull/28063) by [@akhmerov](https://github.com/akhmerov))
 
+* physics.units
+  * Fixed incorrect scale factors for multiplied and powered units like ft**2. ([#27821](https://github.com/sympy/sympy/pull/27821) by [@t-sibiraj](https://github.com/t-sibiraj))
+
+* physics.vector
+  * Fixed a bug with vector dyadic printing incorrectly when fractions were involved. ([#28736](https://github.com/sympy/sympy/pull/28736) by [@wonsik99](https://github.com/wonsik99))
+
 * physics.wigner
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
+
+* plotting
+  * Refactored adaptive sampling logic into a reusable generic function. ([#29061](https://github.com/sympy/sympy/pull/29061) by [@akshaytheflash](https://github.com/akshaytheflash))
+
+  * Fixed `NaN` handling in adaptive sampling to robustly handle discontinuities. ([#29061](https://github.com/sympy/sympy/pull/29061) by [@akshaytheflash](https://github.com/akshaytheflash))
+
+  * Enabled adaptive sampling for 3D parametric lines. ([#29061](https://github.com/sympy/sympy/pull/29061) by [@akshaytheflash](https://github.com/akshaytheflash))
+
+  * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
   * Some polys functions such as `dmp_zero`, `dmp_ground`, `dmp_strip`, and `dup_strip` now take a domain argument. For compatibility this parameter is optional but it may become required in future. ([#28355](https://github.com/sympy/sympy/pull/28355) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -217,6 +422,31 @@ There are many changes in 1.15.0 (see below).
 
   * Added functions `gcdex_steps`, `_gcdex_steps_domain`, and `_gcdex_steps_polynomial`. `gcdex_steps(p, q)` returns all intermediate steps of the extended euclidean algorithm for the given `p` and `q`. If $p$ and `q` are convertible to polynomials, then `_gcdex_steps_polynomial` is called and if they are not convertible to polynomials (e.g. if `p` and `q` are integers) then the euclidean algorithm is attempted with`_gcdex_steps_domain`. `gcdex_steps` is used internally by `pade_approximants_gcdex`. ([#27671](https://github.com/sympy/sympy/pull/27671) by [@LylePoley](https://github.com/LylePoley) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+  * degree() function only allows gen to be an int if f is a Poly or is a polynomial expression expressed in a single Atom. ([#29098](https://github.com/sympy/sympy/pull/29098) by [@mdumr4](https://github.com/mdumr4))
+
+  * Correctly annotate optional gmpy/flint imports to fix a mypy type‑checking error (no runtime changes; tests and mypy pass). ([#28887](https://github.com/sympy/sympy/pull/28887) by [@vedantdusane](https://github.com/vedantdusane))
+
+  * The `all_roots` function was made faster for polynomials with algebraic coefficients. ([#28645](https://github.com/sympy/sympy/pull/28645) by [@vprayag2005](https://github.com/vprayag2005))
+
+  * Address some mypy errors on some imports in polys folder. ([#28877](https://github.com/sympy/sympy/pull/28877) by [@ctrl-Alex-Sun](https://github.com/ctrl-Alex-Sun))
+
+  * RootOf now uses an internal dummy symbol so that all instances will display using the symbol "x". This fixes some bugs where code involving RootOf would get confused if mixed with the symbol that was used to create the RootOf. ([#28683](https://github.com/sympy/sympy/pull/28683) by [@vprayag2005](https://github.com/vprayag2005))
+
+  * The nroots function no longer messes with mpmath's global context precision. ([#28764](https://github.com/sympy/sympy/pull/28764) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Some internal polys code now uses `dup_exquo_ground` or `dmp_exquo_ground` instead of `dup_quo_ground` or `dmp_quo_ground` meaning that it checks for errors if a division is inexaxct. ([#28399](https://github.com/sympy/sympy/pull/28399) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * New method for computing schur conditions is added in `Poly`. ([#28429](https://github.com/sympy/sympy/pull/28429) by [@leomanga](https://github.com/leomanga))
+
+  * Computing roots of a polynomial over ZZ_I or QQ_I with real_roots or all_roots now handles the special case of purely real or purely imaginary coefficients more efficiently. ([#28491](https://github.com/sympy/sympy/pull/28491) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
+  * Scalar multiplication for sparse matrices (`SDM`) now correctly computes results involving infinities. Expressions like `0 * oo`, which previously resulted in `0`, now correctly evaluate to `nan`. ([#28454](https://github.com/sympy/sympy/pull/28454) by [@ghost](https://github.com/ghost))
+
+  * Elementwise multiplication for sparce matrices (`SDM`) had bugs which were fixed.. ([#28454](https://github.com/sympy/sympy/pull/28454) by [@ghost](https://github.com/ghost))
+
+  * Scalar multiplication of 0 with domainmatrix now correctly computes results involving infinities. ([#28454](https://github.com/sympy/sympy/pull/28454) by [@ghost](https://github.com/ghost))
+
+
 * printing
   * Fixed handling of assignments from Piecewise expressions in PythonCodePrinter ([#28371](https://github.com/sympy/sympy/pull/28371) by [@ccam80](https://github.com/ccam80))
 
@@ -226,29 +456,136 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug in `PythonCodePrinter` when printing `Indexed` expressions. ([#28251](https://github.com/sympy/sympy/pull/28251) by [@Teskann](https://github.com/Teskann))
 
+  * Implemented `latex` for `FreeGroupElements`. ([#29160](https://github.com/sympy/sympy/pull/29160) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
+  * Added support for Contains(x, S.Integers) in lambdify with the NumPy backend. ([#28993](https://github.com/sympy/sympy/pull/28993) by [@harshgupta2125](https://github.com/harshgupta2125))
+
+  * Fixed a recursion error when printing unevaluated negative powers. ([#28696](https://github.com/sympy/sympy/pull/28696) by [@rishabhc33](https://github.com/rishabhc33))
+
+  * In LaTeX output, parenthesize derivatives of products like `d/dx (f(x) * g(x))` when `mul_symbol` is given. ([#28524](https://github.com/sympy/sympy/pull/28524) by [@joliss](https://github.com/joliss))
+
+  * Added support for llvmlite >= 0.45. ([#28472](https://github.com/sympy/sympy/pull/28472) by [@moorepants](https://github.com/moorepants))
+
+  * Fixed a bug in `rust_code` that generated syntactically incorrect code for expressions involving mixed arithmetic with floats, due to incorrect parenthesization. ([#28467](https://github.com/sympy/sympy/pull/28467) by [@phprestes](https://github.com/phprestes))
+
+  * Enabled pretty-printing for tensor heads. ([#28406](https://github.com/sympy/sympy/pull/28406) by [@phipf](https://github.com/phipf))
+
+
 * series
   * Fixed incorrect result for `limit(2**x, x, -oo)` which previously returned `oo` instead of `0`. ([#28148](https://github.com/sympy/sympy/pull/28148) by [@jatingaur18](https://github.com/jatingaur18))
 
   * Added functions `pade_approximant`, `pade_approximants_gcdex`, and `pade_approximant_gcdex`. `pade_approximant(f, x, x0, m, n)` computes the `[m/n]` pade approximant to the expression `f(x)` around the point `x0`.  `pade_approximant_gcdex` does the same for polynomials and `pade_approximants_gcdex` computes all pade approximants to a certain order for a given polynomial. `pade_approximants_gcdex` is used internally by `pade_approximant_gcdex`, and `pade_approximant_gcdex` is used internally by `pade_approximant`. ([#27671](https://github.com/sympy/sympy/pull/27671) by [@LylePoley](https://github.com/LylePoley) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+  * Fixed the type of `RecursiveSeq.interval`. ([#29029](https://github.com/sympy/sympy/pull/29029) by [@bilichboris](https://github.com/bilichboris))
+
+  * Refactor `SeqPer` multiplication and addition operations to work correctly when two sequences have different variables. ([#29030](https://github.com/sympy/sympy/pull/29030) by [@bilichboris](https://github.com/bilichboris))
+
+  * Fixed direction handling in `pow_heuristics` while evaluating limit of `pow` functions. ([#28978](https://github.com/sympy/sympy/pull/28978) by [@SujalKumar06](https://github.com/SujalKumar06))
+
+  * Fixed a TypeError in [Limit.doit()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/core/expr.py:4119:4-4123:31) where [_eval_nseries()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/core/expr.py:3484:4-3498:22) was called without the required `cdir` parameter in the gruntz algorithm. ([#28562](https://github.com/sympy/sympy/pull/28562) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+
 * sets
   * The `Set.is_subset` handling routine no longer calls `Set.intersect`. Additional direct handlers have been added for `is_subset` to make this not necessary any more. ([#26872](https://github.com/sympy/sympy/pull/26872) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
+  * Fixed `FiniteSet.compare()` to return -1, 0, or 1 instead of raw hash differences, ensuring deterministic ordering in Add expressions with commutative functions wrapping sets. ([#28712](https://github.com/sympy/sympy/pull/28712) by [@adarsh-priydarshi-5646](https://github.com/adarsh-priydarshi-5646))
+
+
 * simplify
   * Fixed nc_simplify() incorrectly simplifying expressions involving powers of adjoint(). ([#28137](https://github.com/sympy/sympy/pull/28137) by [@rosborn](https://github.com/rosborn))
+
+  * Fixed a bug where dummy variables were left over when simplifying hyperbolic expressions. ([#29121](https://github.com/sympy/sympy/pull/29121) by [@musabkas](https://github.com/musabkas))
+
+  * String integers passed to `nsimplify()` no longer arbitrarily result in large, fractional outputs due to raising an Exception in the integer shortcut which wasn't intended for strings. ([#28844](https://github.com/sympy/sympy/pull/28844) by [@rfordyce](https://github.com/rfordyce))
+
+  * Improved hyperexpand g-function documentation by adding links to the corresponding special-function documentation. ([#28761](https://github.com/sympy/sympy/pull/28761) by [@Kiwi-520](https://github.com/Kiwi-520))
+
 
 * solvers
   * Fix simplex method bug causing infinite loops and impossible solutions on some infeasible LPs. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
 
   * Fix bug where `lpmax`/`lpmin` sometimes returned solutions with native Python `int` 0 instead of `S.Zero`. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
 
+  * solveset returns CRootOf object for cubic (casus irreducibilis) polynomials. ([#29085](https://github.com/sympy/sympy/pull/29085) by [@shahid-rahaman](https://github.com/shahid-rahaman))
+
+  * odesimp no longer accepts a list of equations. ([#28981](https://github.com/sympy/sympy/pull/28981) by [@shahid-rahaman](https://github.com/shahid-rahaman))
+
+  * _get_general_solution method of HomogeneousCoeffBest class returns list[Eq] consistently. ([#28981](https://github.com/sympy/sympy/pull/28981) by [@shahid-rahaman](https://github.com/shahid-rahaman))
+
+  * Fixed a bug in nonlinsolve where systems involving functions returning intervals (like sign(x)) would crash with TypeError. Now properly raises NotImplementedError. ([#28985](https://github.com/sympy/sympy/pull/28985) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed [nonlinsolve](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/solvers/solveset.py:3905:0-4138:27) returning incorrect parametric solutions for systems containing `Abs` functions. Now correctly returns concrete solutions when both `Abs` and linear equations are present. ([#28773](https://github.com/sympy/sympy/pull/28773) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed [nonlinsolve](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/solvers/solveset.py:3898:0-4142:27) returning incorrect results for non-zero constant equations. Now correctly returns `EmptySet` for equations like `5 = 0`. ([#28714](https://github.com/sympy/sympy/pull/28714) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed `KeyError` in [nonlinsolve()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/solvers/solveset.py:3898:0-4130:27) when given trivially true equations with multiple variables. Now returns correct solution set. ([#28707](https://github.com/sympy/sympy/pull/28707) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed a bug where nonlinsolve would fail with an exception for some systems of polynomial equations that mix floats and surds. ([#28664](https://github.com/sympy/sympy/pull/28664) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * Fixed TypeError for 2nd-order ODEs with symbolic exponents. Added SecondLinearBesselTransform solver for y'' + Ax^ky = 0 (k symbolic), with Bessel function solutions. ([#28450](https://github.com/sympy/sympy/pull/28450) by [@utam-1](https://github.com/utam-1))
+
+  * Sympy.solve now rewrites Max/Min functions as piecewise functions prior to solving. ([#28435](https://github.com/sympy/sympy/pull/28435) by [@Aydenalv6282](https://github.com/Aydenalv6282))
+
+  * Bug fix: Resolved ```RecursionError``` in ODE solver when using Float coefficients. Equations like Eq(diff(u, x, x) * Float(4000), Float(1)) can now be solved without errors. ([#27686](https://github.com/sympy/sympy/pull/27686) by [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
+
+* stats
+  * Removed XFAIL decorator from test_samplingE in stats/tests/test_rv.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
+
 * tensor
   * Fix incorrect index permutation in tensor contraction with metric ([#28240](https://github.com/sympy/sympy/pull/28240) by [@arkadiusz-trawinski](https://github.com/arkadiusz-trawinski))
+
+  * Fixed the `_op_priority` mechanism for `TensExpr`. ([#28406](https://github.com/sympy/sympy/pull/28406) by [@phipf](https://github.com/phipf))
+
+
+* testing
+  * Added regression test for the Issue #16878. ([#28743](https://github.com/sympy/sympy/pull/28743) by [@leastloris](https://github.com/leastloris))
+
+  * Fixed a bug of tests not working on windows environment. ([#28536](https://github.com/sympy/sympy/pull/28536) by [@luca-berton1](https://github.com/luca-berton1))
 
 * utilities
   * A bug in lambdify for the torch backend was fixed. Previously incorrect code was generated for the Max and Min functions. ([#28079](https://github.com/sympy/sympy/pull/28079) by [@eliegoudout](https://github.com/eliegoudout))
 
+  * Add type annotations to the internal helper function `_iproduct2` This change does not affect runtime behavior. ([#28878](https://github.com/sympy/sympy/pull/28878) by [@vedantdusane](https://github.com/vedantdusane))
+
+  * Add type annotation to `func_name` in `sympy.utilities.misc`. ([#28872](https://github.com/sympy/sympy/pull/28872) by [@vedantdusane](https://github.com/vedantdusane))
+
+  * Fixed infinite recursion in `lambdify` with objects like `JointRandomSymbol` that have `__getitem__` but aren't meant to be iterated over. ([#28846](https://github.com/sympy/sympy/pull/28846) by [@isrqh](https://github.com/isrqh))
+
+  * Added type annotations to `is_palindromic` and `multiset` functions in iterables module. ([#28807](https://github.com/sympy/sympy/pull/28807) by [@isrqh](https://github.com/isrqh))
+
+  * added `umath` and `unumpy` as possible modules value to `lambdify`, which uses a combination of the standard python math package and the `uncertainties.umath/unumpy` package as a backend, when chosen. ([#28032](https://github.com/sympy/sympy/pull/28032) by [@zarstensen](https://github.com/zarstensen))
+
+  * Removed XFAIL decorator from test_printing3 in utilities/tests/test_pickling.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
+
+  * Removed XFAIL decorator from test_N7 in utilities/tests/test_wester.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
+
+
 * other
   - The "show source" link at the top of the documentation now links to GitHub. ([#28288](https://github.com/sympy/sympy/pull/28288) by [@asmeurer](https://github.com/asmeurer))
+
+  * Enabled E711 check in `pyproject.toml` and fixed all violations (comparison to None should be `is None`). ([#28826](https://github.com/sympy/sympy/pull/28826) by [@saikiranp-24](https://github.com/saikiranp-24))
+
+  * Replaced insecure http link for MiniSat with official GitHub repository. ([#28796](https://github.com/sympy/sympy/pull/28796) by [@saikiranp-24](https://github.com/saikiranp-24))
+
+  * Now when run command `isympy -c bpython`, if `bpython` is properly installed, it will run a `bpython` REPR session with predefined symbols and imports included. ([#27376](https://github.com/sympy/sympy/pull/27376) by [@stevenleeS0ht](https://github.com/stevenleeS0ht))
+
+  * And now, instead of boolean `is_ipython` value, it is a `Enum` named `ConsoleBackend`, and in the future more REPL environment can be supported. ([#27376](https://github.com/sympy/sympy/pull/27376) by [@stevenleeS0ht](https://github.com/stevenleeS0ht))
+
+
+* vector
+  * Implemented gradient of a vector field, which allows the correct computation of curl, divergence, laplacian and directional derivatives in curvilinear systems. ([#28946](https://github.com/sympy/sympy/pull/28946) by [@Davide-sd](https://github.com/Davide-sd))
+
+  * Implemented nice latex/pretty rendering of base scalars for curvilinear coordinate system. ([#28869](https://github.com/sympy/sympy/pull/28869) by [@Davide-sd](https://github.com/Davide-sd))
+
+  * Fixed Latex representation of dyadics for them to be rendered by MathJax. ([#28863](https://github.com/sympy/sympy/pull/28863) by [@Davide-sd](https://github.com/Davide-sd))
+
+  * Fixed TypeError when simplifying vector expressions. VectorMul objects are now preserved during simplification. ([#28749](https://github.com/sympy/sympy/pull/28749) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
+  * added support for curvilinear coordinate transformation in the `express` function. ([#28787](https://github.com/sympy/sympy/pull/28787) by [@Davide-sd](https://github.com/Davide-sd))
+
+  * Fixed a bug which caused the computation of wrong transformation equations for a rotated Cartesian system. ([#28771](https://github.com/sympy/sympy/pull/28771) by [@Davide-sd](https://github.com/Davide-sd))
+
+  * Fixed a bug where [simplify()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/core/expr.py:93:8-94:15) on derivatives involving [CoordSys3D](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/vector/coordsysrect.py:24:0-1020:45) coordinates with transformations would incorrectly return 0. ([#28564](https://github.com/sympy/sympy/pull/28564) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 ## Authors
