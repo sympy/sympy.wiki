@@ -28,6 +28,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
+  *  **BREAKING CHANGE**: The deprecated `AskHandler` class and the `add_handler()`/`remove_handler()` functions have been removed. Custom predicates must now be defined by subclassing `Predicate` and registered using the `@Q.predicate.register(Type)` decorator. See the second example in the [documentation page for the Predicate class](https://docs.sympy.org/latest/modules/assumptions/index.html#predicate) for more information for how to define custom predicates the new way. ([#29100](https://github.com/sympy/sympy/pull/29100) by [@TiloRC](https://github.com/TiloRC))
+
   * `ask` can identify some known transcendental expressions. ([#28017](https://github.com/sympy/sympy/pull/28017) by [@NicoSantamaria](https://github.com/NicoSantamaria), [@prady0t](https://github.com/prady0t), and [@TiloRC](https://github.com/TiloRC))
 
   * `ask` now returns `None` for queries about algebraic and transcendental expressions with float arguments. ([#28017](https://github.com/sympy/sympy/pull/28017) by [@NicoSantamaria](https://github.com/NicoSantamaria), [@prady0t](https://github.com/prady0t), and [@TiloRC](https://github.com/TiloRC))
