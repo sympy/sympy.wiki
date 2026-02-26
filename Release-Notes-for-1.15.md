@@ -568,6 +568,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * other
+  * SymPy is now compatible with mpmath 1.4 ([#29250](https://github.com/sympy/sympy/pull/29250) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   - The "show source" link at the top of the documentation now links to GitHub. ([#28288](https://github.com/sympy/sympy/pull/28288) by [@asmeurer](https://github.com/asmeurer))
 
   * Enabled E711 check in `pyproject.toml` and fixed all violations (comparison to None should be `is None`). ([#28826](https://github.com/sympy/sympy/pull/28826) by [@saikiranp-24](https://github.com/saikiranp-24))
