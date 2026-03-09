@@ -64,6 +64,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
+  * Clean up `Permutation.cyclic_form` by removing unnecessary assertions and sorting ([#29365](https://github.com/sympy/sympy/pull/29365) by [@bilichboris](https://github.com/bilichboris))
+
   * Fix data corruption bug in coset_transversal(). ([#28334](https://github.com/sympy/sympy/pull/28334) by [@rbrijder](https://github.com/rbrijder))
 
   * Added Molien series computation for permutation groups. ([#29134](https://github.com/sympy/sympy/pull/29134) by [@bilichboris](https://github.com/bilichboris))
