@@ -382,6 +382,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * A bug in PuiseuxPoly was fixed. Previously some operations might fail with an exception. ([#29370](https://github.com/sympy/sympy/pull/29370) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fix type annotations for python-flint 0.8.0 ([#29127](https://github.com/sympy/sympy/pull/29127) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Some polys functions such as `dmp_zero`, `dmp_ground`, `dmp_strip`, and `dup_strip` now take a domain argument. For compatibility this parameter is optional but it may become required in future. ([#28355](https://github.com/sympy/sympy/pull/28355) by [@oscarbenjamin](https://github.com/oscarbenjamin))
