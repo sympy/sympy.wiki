@@ -524,6 +524,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Removed dead code in reduce_rational_inequalities where `exclude` was always `S.EmptySet`. ([#29379](https://github.com/sympy/sympy/pull/29379) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
   * Fix simplex method bug causing infinite loops and impossible solutions on some infeasible LPs. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
 
   * Fix bug where `lpmax`/`lpmin` sometimes returned solutions with native Python `int` 0 instead of `S.Zero`. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
