@@ -165,6 +165,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Enabled closed-form expressions for the n-th derivatives of `sin`, `cos`, `sinh`, `cosh`, and `log`. ([#29394](https://github.com/sympy/sympy/pull/29394) by [@haru-44](https://github.com/haru-44))
+
   * Fixed a bug where `atanh(tanh(x))` was not simplifying for real number inputs. ([#28382](https://github.com/sympy/sympy/pull/28382) by [@cp50](https://github.com/cp50))
 
   * `atan(zoo)` no longer evaluates to `AccumBounds`. This fixed a bug causing incorrect limit evaluations. ([#28361](https://github.com/sympy/sympy/pull/28361) by [@oscarbenjamin](https://github.com/oscarbenjamin))
