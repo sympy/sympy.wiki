@@ -472,6 +472,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed improper printing of UnevaluatedExpr objects. ([#29400](https://github.com/sympy/sympy/pull/29400) by [@Davide-sd](https://github.com/Davide-sd))
+
   * Fixed handling of assignments from Piecewise expressions in PythonCodePrinter ([#28371](https://github.com/sympy/sympy/pull/28371) by [@ccam80](https://github.com/ccam80))
 
   * Fix a bug where logarithm's base is not correctly printed in Latex. ([#28238](https://github.com/sympy/sympy/pull/28238) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@sskserk](https://github.com/sskserk))
