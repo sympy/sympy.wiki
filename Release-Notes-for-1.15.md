@@ -528,6 +528,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed linprog(c) raising ValueError: must give A and B instead of correct behavior when called without A and B. ([#29369](https://github.com/sympy/sympy/pull/29369) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
   * Removed dead code in reduce_rational_inequalities where `exclude` was always `S.EmptySet`. ([#29379](https://github.com/sympy/sympy/pull/29379) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
   * Fix simplex method bug causing infinite loops and impossible solutions on some infeasible LPs. ([#28105](https://github.com/sympy/sympy/pull/28105) by [@TiloRC](https://github.com/TiloRC))
