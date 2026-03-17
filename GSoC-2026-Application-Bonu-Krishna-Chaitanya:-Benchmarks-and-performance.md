@@ -1,15 +1,15 @@
 About meeeee
 --------------
 
-**Please put this information at the top of your proposal.**
-
 * Bonu Krishna Chaitanya
 
-* Currently pursuing a bachelor's degree.
+* Bio
 
-* Short bio / overview of your background
+  - I am currently pursuing my bachelor's degree in computer science and engineering.
+  - Started my programming career with python and still doing python.
+  - 
 
-* Want to Contact me?
+* Contact
 
   - bonukrishnachaitanya24@gmail.com
   - XChaitanyaX (github)
@@ -21,19 +21,26 @@ Benchmarks and Performance
 Programming Experience
 ----------------------
 
-* I use Visual Studio Code mostly because it is light weight opensource, has many useful extensions. I don't use normal text editors like notepad (yes, I use windows OS) because I don't want to spend most of my time typing and hitting tabs.
+* I use Visual Studio Code mostly because it is light weight opensource, has many useful extensions. I don't use normal text editors like notepad (yes, I use windows OS, planning on installing ubuntu) because I don't want to spend most of my time hitting tabs.
 
-* What is your experience programming? Tell us about something you have
-  created.
+* Programming with python for 4 years. Favourite features in python include indentation as it presents clear what is inside a statement like `if, for etc.` and of course it is cool that we can use any number of spaces as indent. Most advanced feature I have used will be `multiprocessing` as it is built bypassing the python's GIL.
 
-* What is your experience with Python?  What are your favorite features of
-  Python that are lacking in most other common programming languages?  What,
-  in your opinion, is the most advanced Python language feature or standard
-  library functionality that you have used?
+* I have used sympy for latex generation of some mathematical functions as I am not familiar with latex syntax myself. It is also good to see the entire algebra represented in the form of symbols.
+  ```python
+  >>> from sympy import *
+  >>> x = Symbol('x')
+  >>> x
+  x
+  >>> a = sin(x)**2 + cos(x)**2 + 2
+  >>> a
+  sin(x)**2 + cos(x)**2 + 2
+  >>> a.equals(3)
+  True
+  >>> latex(a)
+  '\\sin^{2}{\\left(x \\right)} + \\cos^{2}{\\left(x \\right)} + 2'
+  ```
 
-* What is your favorite feature of SymPy?  Demonstrate it here with a cool example.
-
-* I am familiar with git
+* I am familiar with git version control system.
 
 
 You and your project
