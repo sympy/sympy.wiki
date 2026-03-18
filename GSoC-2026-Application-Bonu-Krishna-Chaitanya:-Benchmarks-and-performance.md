@@ -6,8 +6,7 @@ About meeeee
 * Bio
 
   - I am currently pursuing my bachelor's degree in computer science and engineering.
-  - Started my programming career with python and still doing python.
-  - 
+  - Started my programming career with python and have use many python packages from PyPI like NumPy, pandas, PyTorch, django.
 
 * Contact
 
@@ -22,6 +21,8 @@ Programming Experience
 ----------------------
 
 * I use Visual Studio Code mostly because it is light weight opensource, has many useful extensions. I don't use normal text editors like notepad (yes, I use windows OS, planning on installing ubuntu) because I don't want to spend most of my time hitting tabs.
+* The first thing I used for programming was jupyter notebook from anaconda. It was a great experience as the notebooks were easier to use and can be saved along with outputs of a particular script.
+* I have learnt most of the python's features using the python docs.
 
 * Programming with python for 4 years. Favourite features in python include indentation as it presents clear what is inside a statement like `if, for etc.` and of course it is cool that we can use any number of spaces or tabs as indent. Most advanced feature I have used will be `multiprocessing` as it is built bypassing the python's GIL.
 
