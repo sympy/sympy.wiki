@@ -6,7 +6,7 @@ About meeeee
 * Bio
 
   - I am currently pursuing my bachelor's degree in computer science and engineering.
-  - Started my programming career with python and have use many python packages from PyPI like NumPy, pandas, PyTorch, django.
+  - Started my programming career with python and have use many python packages like NumPy, pandas, PyTorch, django, etc.
 
 * Contact
 
@@ -44,53 +44,22 @@ Programming Experience
 * I am familiar with git version control system.
 
 
-You and your project
+What I propose to do
 --------------------
+* Benching in CI has a major issue i.e. the noise from the cloud systems. This noise mainly comes due to resources and hardware shared b/w the systems, and we can't control it (unless we have a dedicated system of our own).
+* So, we need to setup a new dedicated machine to run the benchmarks. And probably we need to tune the system so that noise becomes negligible.
+* Currently not all the benchmarks reside in the sympy_benchmarks repo, some still exist in the main sympy repo. we need to move them to the benchmarks repo.
+* Add functionality to the current existing bots regarding performance regressions.
+* I don't think using asv is a good idea it is still in its 0.x version. We can use pyperf to make up for it, but I wonder what the community's take is.
 
-Answer the following questions in your proposal:
+Other Ideas
+-----------
+Note: All of these ideas are from blogs/articles.
 
-* What do you want to achieve?
+* Using Linux `perf` command. perf is a tool that provides details of hardware and software events of a program like cache hits, misses, number of instructions executed etc. But unfortunately, GitHub actions runners doesn't support giving perf events.
 
-* What excites you about this project?  Why did you choose it?
+* Using valgrind. valgrind internally provides cachegrind which outputs the instruction count taken by the program to execute completely. But still the above-mentioned perf command gives a much clearer version of the CPU events as the perf command directly interacts with the kernel. cachegrind simulates the cpu rather than taking stats from a real cpu. And valgrind also slows down the program.
 
-* What qualifications do you have to implement your idea?  For example, if you
-  are implementing solvers for partial differential equations, what courses
-  have you taken or books have you read on PDEs?  Why are you suited to work on
-  this project?
-
-* What have other people done on this idea?  Has it been implemented before?
-  (hint: it probably has)  Are there any papers or blog posts about it?
-
-* How much time do you plan to invest in the project before, during, and after
-  the Summer of Code? (we expect ~20h/week during GSoC, but better
-  make this explicit) If you plan to take any vacations over the summer, let
-  us know about it here.
-
-* Please provide a schedule of how this time will be spent on sub-tasks
-  of the project over the period of the summer. While this is only
-  preliminary, we will use it to help monitor your progress throughout
-  the program.  Also understand that during the project you will issue
-  weekly progress reports against that plan on your blog.
-
-* In planning your project, it is good to note where along the way you could
-  formulate a pull request. These would be points where you can have a self
-  contained and well documented and tested piece of functionality. Doing this
-  at several points during the summer helps to keep branch merges reasonable
-  and code reviews manageable. A big code dump at the end of the summer will
-  likely be hard to review and merge before the project deadline.
-
-* Please do not verbatim copy text from the ideas page, or from other people's
-  discussions about your project, but rewrite it in your own words.  If you
-  include any significant text or code from another source in your
-  application, it must be accompanied with a proper citation.  All papers or
-  references that you use or plan to use must also be cited.  Put all this in
-  a "References" section at the bottom of your application. Copying text
-  without citation is plagiarism and will result in your application being
-  rejected.
-
-You do not need to format your application as a question/answer format
-for the above questions, but we expect to see all of the above questions
-answered in your application somewhere.
 
 Patch requirement
 -----------------
