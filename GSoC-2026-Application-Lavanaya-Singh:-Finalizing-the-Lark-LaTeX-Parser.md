@@ -1,10 +1,4 @@
-It looks like your copy-paste got cut off right in the middle of Section 2! Sometimes text boxes have character limits or glitch out when copying large blocks of text.
 
-To make this as easy as possible, I am providing the **entire, complete proposal** from start to finish in one single block below.
-
-Just click the **"Copy code"** button in the top right corner of the box below, go to your GitHub Wiki page, make sure you are in **Markdown** mode, and paste it in!
-
-```markdown
 # Finalizing the Lark LaTeX Parser for SymPy
 
 **GSoC 2026 Application · Medium Project (175 hours)**
@@ -67,7 +61,7 @@ t, k = symbols('t k', positive=True)
 expr = parse_latex(r'\frac{dC}{dt} = -k C')
 print(dsolve(expr)) # C(t) = C1*exp(-k*t)
 
-```
+
 
 ...and get the exact closed-form answer is genuinely useful for me, not just a demo. The fact that the entry point is a raw LaTeX string is what makes it accessible. Any friction in that parser—a construct it can't handle, a silent wrong result—directly affects how useful the tool is. That is the concrete reason I want to improve it.
 
