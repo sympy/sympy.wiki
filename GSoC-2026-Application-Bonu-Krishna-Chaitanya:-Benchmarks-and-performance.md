@@ -140,3 +140,11 @@ To do this:
   requests that are needed to satisfy patch requirements. It is up to you to
   respond to our feedback in a timely enough manner so that your patch gets
   merged before the acceptance deadline.
+
+References
+----------
+
+https://pythonspeed.com/articles/consistent-benchmarking-in-ci/
+
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/monitoring_and_managing_system_status_and_performance/getting-started-with-perf_monitoring-and-managing-system-status-and-performance
+
