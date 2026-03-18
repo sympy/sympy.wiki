@@ -17,7 +17,7 @@
 
 ---
 
-## 1. Personal Information
+> ## 1. Personal Information
 
 * **Name:** Lavanaya Singh
 * **University:** B.Tech (2nd Year), Chemical Engineering — IIT Kanpur (CPI 9.1/10)
@@ -28,7 +28,7 @@
 
 ---
 
-## 2. About Me
+> ## 2. About Me
 
 I am a second-year Chemical Engineering student at IIT Kanpur (CPI 9.1/10). My academic work keeps me close to heavy mathematics, differential equations, Jacobian-based iteration, and thermodynamic models. Over time, I have found that the most interesting problems are the ones that sit right at the boundary between the maths and the code that implements it. That tension is what originally drew me to SymPy's parsing module.
 
@@ -60,23 +60,27 @@ from sympy import symbols, dsolve
 t, k = symbols('t k', positive=True)
 expr = parse_latex(r'\frac{dC}{dt} = -k C')
 print(dsolve(expr)) # C(t) = C1*exp(-k*t)
-```
 
+```
 
 ...and get the exact closed-form answer is genuinely useful for me, not just a demo. The fact that the entry point is a raw LaTeX string is what makes it accessible. Any friction in that parser—a construct it can't handle, a silent wrong result—directly affects how useful the tool is. That is the concrete reason I want to improve it.
 
 ---
 
-## 3. Contributions to SymPy So Far
+> ## 3. Contributions to SymPy So Far
+> 
+> 
 
-* **[[PR #29338](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29338)](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29338) (Open — Reviewed):** Refactors `check_matrix_delimiters()` in `sympy/parsing/latex/__init__.py`. The main changes are: replacing opaque tuple indexing with explicit `_RawSpan` and `_DelimPair` NamedTuples (which also fixes the mypy unpacking error on variable-length tuples), renaming patterns, switching to `.items()` iteration, and adding full type annotations to all three public functions.
-* **[[PR #29347](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29347)](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29347) (Open — Reviewed):** Adds strict return-type annotations to dense matrix generators and numpy conversion helpers. Straightforward but required understanding how SymPy's matrix module is typed.
+* **[[[PR #29338](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29338)](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29338)] (Open — Reviewed):** Refactors `check_matrix_delimiters()` in `sympy/parsing/latex/__init__.py`. The main changes are: replacing opaque tuple indexing with explicit `_RawSpan` and `_DelimPair` NamedTuples (which also fixes the mypy unpacking error on variable-length tuples), renaming patterns, switching to `.items()` iteration, and adding full type annotations to all three public functions.
+* **[[[PR #29347](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29347)](https://www.google.com/search?q=https://github.com/sympy/sympy/pull/29347)] (Open — Reviewed):** Adds strict return-type annotations to dense matrix generators and numpy conversion helpers. Straightforward but required understanding how SymPy's matrix module is typed.
 
 I am grateful to Tirthankar Mazumder (@wermos) and Oscar Benjamin (@oscarbenjamin) for reviewing both PRs and helping me understand the conventions of the codebase.
 
 ---
 
-## 4. The Project
+> ## 4. The Project
+> 
+> 
 
 ### Background
 
@@ -114,7 +118,9 @@ Once parity is confirmed by running the full ANTLR test suite against the Lark b
 
 ---
 
-## 5. What Others Have Done
+> ## 5. What Others Have Done
+> 
+> 
 
 This project builds directly on Tirthankar Mazumder's GSoC 2023 work, which introduced the Lark backend and the `TransformToSymPyExpr` visitor class that I will extend. His GSoC report and blog posts on CFG limitations for mathematical notation were the first thing I read when deciding to apply for this project. The master tracking issue is #25365.
 
@@ -124,7 +130,9 @@ There is some academic literature on mathematical notation parsing (Kohlhase et 
 
 ---
 
-## 6. Schedule
+> ## 6. Schedule
+> 
+> 
 
 I will commit 20–25 hours per week during the GSoC period (May 26 – August 25, 2026). I have no exams, family trips, or other commitments during this window. Weekly progress posts will go on my blog.
 
@@ -150,7 +158,9 @@ I am planning three PRs that can each be reviewed and merged independently:
 
 ---
 
-## 7. References
+> ## 7. References
+> 
+> 
 
 * Mazumder, Tirthankar. *GSoC 2023 Report: A Pure Python LaTeX Parser for SymPy.* Tirthankar's Blog, 2023.
 * SymPy Issues #25365 — *Master tracking issue for Lark LaTeX parser.* [https://github.com/sympy/sympy/issues/25365](https://github.com/sympy/sympy/issues/25365)
