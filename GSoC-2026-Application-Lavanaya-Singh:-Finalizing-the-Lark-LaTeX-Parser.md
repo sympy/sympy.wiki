@@ -60,7 +60,7 @@ from sympy import symbols, dsolve
 t, k = symbols('t k', positive=True)
 expr = parse_latex(r'\frac{dC}{dt} = -k C')
 print(dsolve(expr)) # C(t) = C1*exp(-k*t)
-
+```
 
 
 ...and get the exact closed-form answer is genuinely useful for me, not just a demo. The fact that the entry point is a raw LaTeX string is what makes it accessible. Any friction in that parser—a construct it can't handle, a silent wrong result—directly affects how useful the tool is. That is the concrete reason I want to improve it.
@@ -162,6 +162,3 @@ I am planning three PRs that can each be reviewed and merged independently:
 
 I want to thank Tirthankar Mazumder (@wermos) and Oscar Benjamin (@oscarbenjamin) for the time they spent reviewing PR #29338 and PR #29347. Their feedback taught me a lot about how the codebase is structured and what SymPy's standards look like in practice. I am looking forward to continuing that conversation over the summer.
 
-```
-
-```
