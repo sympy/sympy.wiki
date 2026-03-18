@@ -23,7 +23,7 @@ Programming Experience
 
 * I use Visual Studio Code mostly because it is light weight opensource, has many useful extensions. I don't use normal text editors like notepad (yes, I use windows OS, planning on installing ubuntu) because I don't want to spend most of my time hitting tabs.
 
-* Programming with python for 4 years. Favourite features in python include indentation as it presents clear what is inside a statement like `if, for etc.` and of course it is cool that we can use any number of spaces as indent. Most advanced feature I have used will be `multiprocessing` as it is built bypassing the python's GIL.
+* Programming with python for 4 years. Favourite features in python include indentation as it presents clear what is inside a statement like `if, for etc.` and of course it is cool that we can use any number of spaces or tabs as indent. Most advanced feature I have used will be `multiprocessing` as it is built bypassing the python's GIL.
 
 * I have used sympy for latex generation of some mathematical functions as I am not familiar with latex syntax myself. It is also good to see the entire algebra represented in the form of symbols.
   ```python
