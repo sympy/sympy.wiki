@@ -58,6 +58,7 @@ What I propose to do
 * So, we need to setup a new dedicated machine to run the benchmarks. And probably we need to tune the system so that noise becomes negligible.
 * Currently not all the benchmarks reside in the sympy_benchmarks repo, some still exist in the main sympy repo. we need to move them to the benchmarks repo.
 * Add functionality to the current existing bots regarding performance regressions.
+* Ideally what we want is tracking these benchmarks in a graph and what we want to see is that the graph going down the slope and settling down eventually.
 * **Questions**
   - I don't think using asv is a good idea it is still in its 0.x version. We can use pyperf to make up for it, but I wonder what the community's take is.
 
@@ -65,18 +66,43 @@ Other Ideas
 -----------
 Note: All of these ideas are from blogs/articles.
 
-* Using Linux `perf` command. perf is a tool that provides details of hardware and software events of a program like cache hits, misses, number of instructions executed etc. But unfortunately, GitHub actions runners doesn't support giving perf events.
+* Using Linux `perf` command. perf is a tool that provides details of hardware and software events of a program like cache hits, misses, number of instructions executed etc. But unfortunately, GitHub actions runners doesn't support giving perf events. [2]
 
-* Using valgrind. valgrind internally provides cachegrind which outputs the instruction count taken by the program to execute completely. But still the above-mentioned perf command gives a much clearer version of the CPU events as the perf command directly interacts with the kernel. cachegrind simulates the cpu rather than taking stats from a real cpu. And valgrind also slows down the program.
+* Using valgrind. valgrind internally provides cachegrind which outputs the instruction count taken by the program to execute completely. But still the above-mentioned perf command gives a much clearer version of the CPU events as the perf command directly interacts with the kernel. cachegrind simulates the cpu rather than taking stats from a real cpu. And valgrind also slows down the program. [1]
+ 
+* Using `Cpuset (cset)`. It is a tool which can be used to shield processes. Something similar to what victor stinner had in his [blog](https://vstinner.github.io/journey-to-stable-benchmark-system.html) but in a different way. The docs say the concept behind this is the use of 3 cpusets. the root cpuset, which is the normal cpu, the system cpuset which are used for system tasks, and the user cpuset which are used for important tasks. I neither tested this myself nor have seen anyone test this. [3]
+
+What other people or projects have done in this area
+-----------------------------------------------------
+* SQLite one of the popular and most used opensource databases uses valgrind and they had a very promising results and their benchmarks graph over the years has gone lower and lower.
+
+* NumPy (fundamental package for scientific computing in Python) uses asv.
+
+Articles and blog posts
+-----------------------
+* https://pythonspeed.com/articles/consistent-benchmarking-in-ci/. Talks mainly about achieving consistent benchmarking in CI. also discusses valgrind its disadvantages, and more tools like valgrind including the perf tool mentioned above.
+
+* https://pyperf.readthedocs.io/en/latest/system.html. It talks about how to tune the system for consistent banchmarks.
+
+* https://vstinner.github.io/journey-to-stable-benchmark-system.html
+* https://vstinner.github.io/journey-to-stable-benchmark-deadcode.html
+* https://vstinner.github.io/journey-to-stable-benchmark-average.html
+
+* Above three links are the proofs or say it a journey to achieving the stable system (or a tuned system) for consistent benchmarking.
+
+
+Why me and this project
+-----------------------
+* Benchmarking is a very unique concept. For modern day systems we need the software to be as fast as needed, and the compilers already do that but one needs to make sure that the code that is written is optimal for what it does.
+* I think more of this as an automation than anything. And this project also helps the contributors and maintainers identify the performance regressions more easily rather than having to identify these themselves (which will still be improper as it will include noise).
+* Consistent benchmarking itself is very hard (and even harder in cloud systems), so it would be a great problem to solve. And it is a great way to start my professional career.
 
 Working hours
 -------------
 
 * During GSoC I can work upto 30hrs a week.
 * Before and after GSoC 20-25hrs a week.
-
-* **Questions**
-  - I can work 7-days a week. I would like to take a day off sometimes (not every week but here and there).
+* I can work daily, but I would like to take a day off sometimes (not every week but here and there).
 
 My patches to sympy
 -------------------
@@ -85,7 +111,13 @@ My patches to sympy
 References
 ----------
 
-https://pythonspeed.com/articles/consistent-benchmarking-in-ci/
+1. https://pythonspeed.com/articles/consistent-benchmarking-in-ci/
 
-https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/monitoring_and_managing_system_status_and_performance/getting-started-with-perf_monitoring-and-managing-system-status-and-performance
+2. https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/monitoring_and_managing_system_status_and_performance/getting-started-with-perf_monitoring-and-managing-system-status-and-performance
+
+3. https://sources.debian.org/data/main/c/cpuset/1.6-4.1/doc/tutorial.html
+
+
+
+
 
