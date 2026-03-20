@@ -1,0 +1,201 @@
+## Basics
+
+<hr>
+
+**NOTE** This proposal is not yet finished, I am still working on it.
+
+<hr>
+
+### Introduction
+
+* Full Name: Zehao Zhang
+* Username: [ForeverHaibara](https://github.com/ForeverHaibara)
+* University: Fudan University
+* Bio: Postgraduate in data science and statistics.
+* Email: 1378855363@qq.com
+* Project-Length: 350h
+
+### Programming Experience
+
+I started to code since primary school. I am also interested in mathematics aside from programming, and I often use programming or computer algebra systems (CAS) to solve math problems. Around 4 or 5 years ago I began to use SymPy for symbolic computations because I was familiar with Python and Python provides many packages beyond math so that I can combine symbolic computations with other tasks.
+
+Details to be added.....
+
+## About the Project
+
+### Backgrounds
+
+Details to be added...... Please see the draft at https://groups.google.com/g/sympy/c/B17SASBtbXk temporarily......
+
+I wrote an experimental implementation of Dixon's algorithm in my own GitHub repo:
+
+https://github.com/ForeverHaibara/Triple-SOS/blob/ef263cc5476773b1c78559b416feb5043a80fef0/triples/sdp/wedderburn/dixon.py
+
+The code should be cleaned up to follow SymPy code style and Python's latest type annotation syntax before it is contributed to the project.
+
+### Thoughts and Plans
+
+I wrote a prototype of this project proposal in the mail list and below I am presenting a more detailed version. The proposal is also accessible on the SymPy wiki page so that maintainers of SymPy could get an idea of what is going on in the project.
+
+#### Prerequisite Polys/DomainMatrix Functionalities
+
+Although SymPy has provided many powerful functions regarding domain-specific algebra, there are a few utility functions that are still not implemented. Some of them are useful beyond the group theory and will be functionality enhancement to SymPy.
+
+1. `DomainMatrix.ground_eigenvals` and `DomainMatrix.ground_eigenvects`
+
+Dixon's algorithm requires computing eigenvectors of a matrix over the Fp field. SymPy already has `dom_eigenvects` in `sympy/polys/matrices/eigen.py`, but it is only used by the MutableDenseMatrix. I expect these two methods to be implemented. They are going to be similar to `Poly.ground_roots`.
+
+2. `CyclotomicField` or conductor
+
+The character table matrix always lies in a cyclotomic field. Currently cyclotomic fields can be conveniently built by `QQ.cyclotomic_field(n)`, which returns an AlgebraicField. But it is difficult to access the **conductor** $n$ of a given cyclotomic field object. I refer to it as "conductor" but not "degree" or "order" since the degree of the minpoly is $\varphi(n)$ and the order is the number of elements, $\infty$. A hack is to access the conductor by symbol name if the field is built with `ss=True`:
+```
+>>> int(QQ.cyclotomic_field(5, ss=True).ext.alias.name.lstrip('zeta'))
+5
+```
+In general it is not trivial to access the conductor to the best of my knowledge. To avoid this, we might have:
+```
+class CyclotomicField(AlgebraicField):
+    _conductor: Optional[int]
+    # is_Cyclotomic = True # indicating class == CyclotomicField
+    is_cyclotomic = True # shared with AlgebraicFields whose minpolys are cyclotomic
+    def __init__(self, n, *args, **kwargs): ...
+    @property
+    def conductor(self) -> int: ...
+        # if _conductor not computed, compute it from minpoly
+        # if _conductor is known, return it directly
+
+class Domain(...):
+    def cyclotomic_field(self, n, *args, **kwargs):
+        # replace the old implementation
+        return CyclotomicField(n, *args, **kwargs)
+```
+Most functions of CyclotomicField inherit directly from the AlgebraicField, so I expect that it is easy to implement.
+
+More generally, conductors can be defined for AlgebraicFields with abelian Galois extension of QQ. Relevant materials can be found in SageMath. But I think implementing the conductor for generic AlgebraicFields for SymPy is out of the scope of this project. It requires more things involving Galois theory to be coded as preliminaries. Currently, a workaround is to implement for cyclotomic fields but raise an error for AlgebraicFields:
+```
+class AlgebraicField(...):
+    @property
+    def conductor(self): raise NotImplementedError
+```
+Whether any PR is to be made regarding this topic needs some careful consideration. I might open an issue so that we could discuss.
+
+3. `Domain.conjugate`
+
+This part is not directly related and Dixon's algorithm still works if we do not have `Domain.conjugate`. But it will be harder to manipulate the character table matrix for downstream tasks if we do not have this.
+
+Complex conjugate is important particularly for domain-specific linear algebra. Various domainmatrix algorithms involve complex conjugates (if closed under conjugate) and are to be implemented, e.g., Hermitian LDL decomposition. For character tables, they are columnwise-orthogonal and it is best if we can check it by `(X*X.H).is_diagonal()` when writing unit tests. However, current SymPy does not have a `Domain.conjugate(self, x)` method, which barriers the development of the algorithms and we have to fallback to EXRAW. So I think in the future we will definitely have `Domain.conjugate`. Note that we can not define `.conjugate()` on domainelements because they are sometimes external objects, e.g., fmpz int from python-flint.
+
+The major problem is, for which domain the conjugate is well-defined. Oscar previously discussed this in [#27436](https://github.com/sympy/sympy/issues/27436). The complex conjugate is very well-defined for domains: ZZ, QQ, RR, CC, ZZ_I, QQ_I, EX, EXRAW and CyclotomicField. But when we come to composite domains, e.g., ZZ[x], it is hard to tell whether the symbol should be conjugated. A simple approach is to define for those well-defined domains, and raise NotImplementedError for others. I think this is at low cost and good to start with. Besides, it can also be implemented for general AlgebraicFields:
+```
+K = QQ.algebraic_field(CRootOf(x**2 + 2,0))
+x_conj = K.convert(K.ext.args[0].conjugate()) # precomputing, can be stored as an attr
+def conjugate(K, x):
+    return sum([a * x_conj**i for i, a in enumerate(x.rep[::-1])], start=K.zero)
+elem = K.convert(sqrt(-2)/2 - 3)
+print(conjugate(K, elem), elem)
+```
+If the conjugate of primitive element does not lie in the field, we can raise NotImplementedError or CoercionFailed. I think it is not necessary to cast the conjugate to a new field as `Domain.conjugate` is low-level. Perhaps we can have a `Domain.conjugate_to(K1, x, K2)` method that specifies the new domain if the conjugate is not in the original field, and the naming follow the style of `Domain.convert_from`.
+
+#### Group Theory Functionalities
+
+This subsection focuses on the `sympy/combinatorics` module. The major concern is that SymPy currently computes conjugacy classes via `PermutationGroup.conjugacy_classes()` method, but it returns a list of sets containing all elements from the permutation group. This is expensive in time and space, as it is at least $O(|G|)$. It is common for a group to have a large number of elements but a moderate number of conjugacy classes. For instance, the symmetric group $S_{10}$ have $10!=3628800$ elements but only $42$ conjugacy classes. Hence it is reasonable to store only the class representatives.
+
+1. `PermutationGroup.conjugacy_class_representatives(self): ...`
+
+Returns a list of elements in different conjugacy classes without storing $|G|$ elements.
+
+2. "Abstract conjugacy class" and `PermutationGroup.conjugacy_classes(self, some_kwarg_flag): ...`
+
+This is optional. The each conjugacy classes can be instantiated by a single representative element. And it should look like:
+```
+class ConjugacyClass:
+    def __iter__(self): ... # only one element is required, accessible by next(iter(...))
+    def __len__(self) -> int: ...
+    def __contains__(self, x: Permutation) -> bool: ...
+```
+The above can be also be a Protocol typing annotation for inputs to Dixon's algorithm. I am not sure whether this should be internal or a public API. For Dixon's algorithm, this only need to be internal or a Protocol.
+
+If the abstract conjugacy class is not implemented, we will use the fallback option `set[Permutation]` to represent conjugacy classes for Dixon's algorithm. But it is expensive in space.
+
+#### Character Tables and Algorithms
+
+1. Designing the character table class.
+
+My idea is to have a `sympy/combinatorics/character_table.py` file to contain the character table class and relevant algorithms. Since the character table is a matrix, it can inherit from the MutableDenseMatrix. I think this is standard, since RouthHurwitz also inherits from MutableDenseMatrix. Then I would like to have:
+```
+class CharacterTable(MutableDenseMatrix):
+    @property
+    def conductor(self) -> int: ... # conductor of the cyclotomic field
+    def conjugacy_class_representatives(self) -> list[Permutation]: ...
+    @classmethod
+    def from_perm_group(cls, G: PermutationGroup) -> CharacterTable: ...
+
+class PermutationGroup(...):
+    def character_table(self) -> CharacterTable:
+        from sympy.combinatorics.character_table import CharacterTable
+        return CharacterTable.from_perm_group(self)
+```
+The `conjugacy_class_representatives` method is important so that users can associate each column with the conjugacy class. When instantiate a character table, the class representatives should also be written to the object. I decide not to store the entire conjugacy class because of the complexity issue discussed in the previous subsection.
+
+
+2. Dixon-Schneider Algorithm
+
+Currently I implemented a draft for Dixon's algorithm. And I will try to improve it to Dixon-Schneider algorithm for better performance.
+
+3. Specialized Algorithms for CyclicGroups and SymmetricGroups.
+
+For particular groups, the character table can be computed efficiently without calling Dixon's routine.
+The character table of cyclic groups is simply the discrete Fourier transform (DFT) matrix and is very easy to implement. However, it is more likely that we implement a Vandermonde matrix method and then DFT matrix. These methods are widely used and there are issues (feature requests) for these in the SymPy community. We could possibly have:
+```
+class DomainMatrix(...):
+    @classmethod
+    def vandermonde(cls, elems: list, **options): ...
+    @classmethod
+    def dft_matrix(cls, n: int, root_index = -1): ... # call vandermonde
+class MutableDenseMatrix(...):
+    @classmethod
+    def vandermonde(cls, elems, **options): ... # just a wrapper
+    @classmethod
+    def dft_matrix(cls, n, root_index): ... # just a wrapper
+```
+where options controls the construction of the domain in a similar logic as polys.
+
+For symmetric groups, the character tables are always on the ZZ domain and computable by Murnaghan–Nakayama rule. This saves a lot of time as we do not need to work on large Fp fields or algebraic number fields. To conclude, we can have a function that auto selects the best method:
+```
+def character_table(G):
+    if G.is_cyclic:
+        return cyclic_character_table(G)
+    elif G.is_symmetric:
+        return murnaghan_nakayama_character_table(G.degree)
+    return dixon_schneider_character_table(G.conjugacy_classes())
+```
+
+### Timeline
+
+I am quite free this semester and in the summer vacation, so I expect to spend 30+ hours weekly on the SymPy GSoC project.  The schedule below provides an outline for this project, and the detailed plan of every part is discussed in the previous section.
+
+#### Weeks 1-3
+* Implement prerequisite `DomainMatrix.ground_eigenvals()` and `DomainMatrix.ground_eigenvects()` for SymPy and submits the PR.
+* Discuss whether a CyclotomicField subclass is necessary. Implement it if yes.
+
+#### Weaks 4-6
+* Discuss whether an abstract conjugacy class, or a function regarding conjugacy class
+representatives is required.
+* Implement the character table class.
+* Implement Dixon's algorithm to compute character tables for PermutationGroups.
+* Add a `character_table` public API and `PermutationGroup.character_table` method.
+
+#### Weeks 7-9
+
+* Write docs for the character table method.
+* Extend the methods of the character table class.
+* Discuss whether the domainelement `.conjugate` is necessary. Implement it if yes.
+* Improve Dixon's algorithm to Dixon-Schneider's version.
+
+#### Weeks 10-12
+
+* Implement the DFT matrix for cyclic groups and Murnaghan-Nakayama rule for symmetric groups,
+so that the algorithm switches to the faster method if available.
+* Write a report to conclude the project. Submit final results.
+
+
