@@ -472,6 +472,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed a bug with the LaTeX printer for ordinals. Previously, `omega*2` incorrectly printed as `2 \omega`. ([#29474](https://github.com/sympy/sympy/pull/29474) by [@MajesticSlacks](https://github.com/MajesticSlacks))
+
   * Fixed improper printing of UnevaluatedExpr objects. ([#29400](https://github.com/sympy/sympy/pull/29400) by [@Davide-sd](https://github.com/Davide-sd))
 
   * Fixed handling of assignments from Piecewise expressions in PythonCodePrinter ([#28371](https://github.com/sympy/sympy/pull/28371) by [@ccam80](https://github.com/ccam80))
