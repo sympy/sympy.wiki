@@ -24,7 +24,6 @@ Programming Experience
 
 * I use Visual Studio Code mostly because it is light weight opensource, has many useful extensions. I don't use normal text editors like notepad (yes, I use windows OS, planning on installing ubuntu) because I don't want to spend most of my time hitting tabs.
 * The first thing I used for programming was jupyter notebook from anaconda. It was a great experience as the notebooks were easier to use and can be saved along with outputs of a particular script.
-* I have learnt most of the python's features using the python docs.
 
 * Programming with python for 4 years. Favourite features in python include indentation as it presents clear what is inside a statement like `if, for etc.` and of course it is cool that we can use any number of spaces or tabs as indent. Most advanced feature I have used will be `multiprocessing` as it is built bypassing the python's GIL.
 
@@ -111,22 +110,26 @@ Schedule
 
 - Week 1 & 2 (local tuned system)
   - Try to setup a system and tune it. We need a system with Linux.
-  - Run some benchmarks to verify the tuned system
-  - Apply suggestions and try to run some heavy benchmarks locally.
-  - We probably want to run benchmarks with and without tuning (at least initially to see the difference).
+  - we also probably want to try other ideas like valgrind or cset
+  - we pick which is the cleanest and more suitable to us.
 
-- Week 3
-  -
-- Week 4
-  -
-- Week 5
-  -
-- Week 6
-  -
-- Week 7
-  -
+- Week 3 & 4
+  - Implement the picked idea to the system.
+  - Run benchmarks on the system.
+  - we also want to see the difference between tuned and untuned system and validate that the system works.
+
+* a month of planning above. we want to have is a dedicated system that is completely setup to run benchmarks.
+
+- Week 5, 6, 7
+  - Look at the current bots. Add functionality so that we get the benchmark results. We also need some kind of benchmark tracking thing and we will implement this later.
+  - Here is where the 1st pr comes into picture
+  - We probably want to change some github actions as well.
+  - Also, what we need is the maintainers can themselves call out the bot using commands to invoke running benchmarks.
+  - If we want to replace asv then we must do it before adding the functionality to the bots i.e. immediately after setting up the machine.
+
 - Week 8
-  -
+  - This will be kept as a placeholder as we are doing a lot of things in weeks - 5, 6, 7. Any remaining work will be done here.
+
 - Week 9
   -
 - Week 10
