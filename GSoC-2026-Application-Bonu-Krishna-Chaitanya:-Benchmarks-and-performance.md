@@ -45,7 +45,7 @@ Programming Experience
 
 * I am familiar with git version control system.
 
-* I also have contributed to other open-source projects ([cpython](https://www.github.com/python/cpython) and [django](https://github.com/django/django)) (all the links below are code changes I have not added any documentation prs)
+* I also have contributed to other open-source projects ([cpython](https://www.github.com/python/cpython) and [django](https://github.com/django/django)) (all the links below are code changes, and I haven't added any documentation prs)
   - https://github.com/python/cpython/pull/140945
   - https://github.com/python/cpython/pull/141547
   - https://github.com/python/cpython/pull/140548
@@ -70,7 +70,7 @@ Note: All of these ideas are from blogs/articles.
 
 * Using valgrind. valgrind internally provides cachegrind which outputs the instruction count taken by the program to execute completely. But still the above-mentioned perf command gives a much clearer version of the CPU events as the perf command directly interacts with the kernel. cachegrind simulates the cpu rather than taking stats from a real cpu. And valgrind also slows down the program. [1]
  
-* Using `Cpuset (cset)`. It is a tool which can be used to shield processes. Something similar to what victor stinner had in his [blog](https://vstinner.github.io/journey-to-stable-benchmark-system.html) but in a different way. The docs say the concept behind this is the use of 3 cpusets. the root cpuset, which is the normal cpu, the system cpuset which are used for system tasks, and the user cpuset which are used for important tasks. I neither tested this myself nor have seen anyone test this. [3]
+* Using `Cpuset (cset)`. It is a tool which can be used to shield processes. it does something similar to what victor stinner had in his [blog](https://vstinner.github.io/journey-to-stable-benchmark-system.html) but in a different way. The docs say the concept behind this is the use of 3 cpusets. the root cpuset, which is the normal cpu, the system cpuset which are used for system tasks, and the user cpuset which are used for important tasks. I neither tested this myself nor have seen anyone test this. [3]
 
 What other people or projects have done in this area
 -----------------------------------------------------
@@ -82,7 +82,7 @@ Articles and blog posts
 -----------------------
 * https://pythonspeed.com/articles/consistent-benchmarking-in-ci/. Talks mainly about achieving consistent benchmarking in CI. also discusses valgrind its disadvantages, and more tools like valgrind including the perf tool mentioned above.
 
-* https://pyperf.readthedocs.io/en/latest/system.html. It talks about how to tune the system for consistent banchmarks.
+* https://pyperf.readthedocs.io/en/latest/system.html. It talks about how to tune the system for consistent benchmarks.
 
 * https://vstinner.github.io/journey-to-stable-benchmark-system.html
 * https://vstinner.github.io/journey-to-stable-benchmark-deadcode.html
@@ -103,6 +103,54 @@ Working hours
 * During GSoC I can work upto 30hrs a week.
 * Before and after GSoC 20-25hrs a week.
 * I can work daily, but I would like to take a day off sometimes (not every week but here and there).
+
+
+Schedule
+--------
+350 hrs, so roughly 18 weeks (considering 20hrs a week), consider 2 weeks for minor patches and bug fixes after completion. So, roughly a total of 20 weeks (give or take).
+
+- Week 1 & 2 (local tuned system)
+  - Try to setup a system and tune it. We need a system with Linux.
+  - Run some benchmarks to verify the tuned system
+  - Apply suggestions and try to run some heavy benchmarks locally.
+
+- Week 3
+  -
+- Week 4
+  -
+- Week 5
+  -
+- Week 6
+  -
+- Week 7
+  -
+- Week 8
+  -
+- Week 9
+  -
+- Week 10
+  -
+- Week 11
+  -
+- Week 12
+  -
+- Week 13
+  -
+- Week 14
+  -
+- Week 15
+  -
+- Week 16
+  -
+- Week 17
+  -
+- Week 18
+  -
+- Week 19
+  -
+- Week 20
+  -
+* If there is work to be done after the schedule or after 20 weeks, we will work towards the things that are left behind even if they extend the given proposed time i.e. 350hrs. Either way we will try our best to complete the work on time.
 
 My patches to sympy
 -------------------
