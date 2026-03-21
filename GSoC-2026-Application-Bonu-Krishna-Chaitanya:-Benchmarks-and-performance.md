@@ -113,6 +113,7 @@ Schedule
   - Try to setup a system and tune it. We need a system with Linux.
   - Run some benchmarks to verify the tuned system
   - Apply suggestions and try to run some heavy benchmarks locally.
+  - We probably want to run benchmarks with and without tuning (at least initially to see the difference).
 
 - Week 3
   -
