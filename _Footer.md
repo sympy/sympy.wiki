@@ -1,0 +1,1 @@
+GSoc 2026 Application Ayush Bothra: [Symbolic Control Systems: Implement Z-Transform and PIDController](https://drive.google.com/file/d/132UsUlARgbjSK_Kj3MrAbDjxAerB0ZTH/view?usp=drive_link)
