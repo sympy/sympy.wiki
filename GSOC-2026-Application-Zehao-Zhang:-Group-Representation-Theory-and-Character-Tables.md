@@ -19,19 +19,43 @@
 
 I started to code since primary school. I am also interested in mathematics aside from programming, and I often use programming or computer algebra systems (CAS) to solve math problems. Around 4 or 5 years ago I began to use SymPy for symbolic computations because I was familiar with Python and Python provides many packages beyond math so that I can combine symbolic computations with other tasks.
 
-Details to be added.....
+In 2024, I began to contribute to SymPy and the PRs I made up to now are listed below. All these PRs have been merged successfully:
+* #24094 (Fix roots_quintic)
+* #26720 (Fix radsimp for non-Expr arguments)
+* #27688 (Made solve_triangulated support extension=True for algebraic roots)
+* #27809 (ensure primitive_element returns canonicalized minpoly, fix #27798)
+* #28183 (ANP normalization when init, fix #28182)
+* #29160 (Implement latex printing of FreeGroupElements)
+
+Around 2025 I became increasingly aware of the polys and domainmatrix module in SymPy. I found that this part is very well designed, and I began to develop a deeper understanding of the importance of abstract algebra. In abstract algebra, we look at abstract elements, rather concrete numbers, and define general algebra structures and algorithms. For example, we define matrices over a field K if each entry is an element from K. Then we can define linear algebra for matrices over K as long as elements in K support +-*/ operators, etc. And in Python, these elements are just classes that support the add, sub, mul, truediv operators. Since PEP544, Python (3.8+) began to support the Protocol typing annotation to represent classes equipped with certain methods. SymPy is beginning to use this feature from 1.15 in the polys module. Here is the FieldElement example from `sympy/polys/domains/domain.py`:
+```
+class FieldElement(RingElement, Protocol):
+    def __pos__(self, /) -> Self: ...
+    def __neg__(self, /) -> Self: ...
+    def __add__(self, other: Self | int, /) -> Self: ...
+    def __radd__(self, other: int, /) -> Self: ...
+    def __sub__(self, other: Self | int, /) -> Self: ...
+    def __rsub__(self, other: int, /) -> Self: ...
+    def __mul__(self, other: Self | int, /) -> Self: ...
+    def __rmul__(self, other: int, /) -> Self: ...
+    def __pow__(self, other: int, /) -> Self: ...
+    def __truediv__(self, other: Self | int, /) -> Self: ...
+    def __rtruediv__(self, other: int, /) -> Self: ...
+```
+Functions and algorithms are then highly generalized. For instance, we can solve linear systems on an arbitrarily given field K. The field can be QQ, RR, EXRAW, Fp, algebraic extension or rational function fields. Despite the fields vary, they share exactly the same algorithm and code.
 
 ## About the Project
 
 ### Backgrounds
 
-Details to be added...... Please see the draft at https://groups.google.com/g/sympy/c/B17SASBtbXk temporarily......
+Recently I am working on the group representation theory and I need to compute the character table of a given permutation group. The character table of a finite group is a complex matrix over a cyclotomic field with entries $\chi_i(g_j)$, the values of irreducible characters. However, the current `sympy.combinatorics` module does not have any code to compute the character table. Although there are other softwares or libraries, e.g., GAP (or SageMath, which calls GAP as a backend), to do this, I would like to have things done natively in Python. Then I searched through issues, pull requests and discussions in the SymPy community and notice that there are few topics concerning character tables. Back to year 2012, Aleksandar Makelov made a GSoC project in SymPy that first involved the group theory and the combinatorics module. There he envisioned the feature to compute character tables of finite groups. The SymPy codebase was probably not so mature at that time to, and in many years after there was no progress in the character table implementation. However, in year 2026 SymPy has grown to be much more powerful that it used to be and I think we are ready for representation theory and character tables.
 
-I wrote an experimental implementation of Dixon's algorithm in my own GitHub repo:
+
+The algorithm to efficiently compute the character tables is Dixon's algorithm, which was described in Dixon's 1967 paper. And there was an improvement by Schneider, which is now known as Dixon-Schneider's algorithm. GAP also uses precisely Dixon-Schneider's algorithm as mentioned in its documentation. There is also a simple Julia implementation of Dixon's algorithm in the SymbolicWedderburn.jl package under MIT license. In Dixon's algorithm, the computations are performed on Fp fields to avoid expensive algebraic number computations. SymPy has got extensive algorithms for linear algebra on general fields (the domainmatrix module) and is thus capable of handling the work. Based on the knowledge, recently I wrote an experimental SymPy implementation of Dixon's algorithm in my own GitHub repo:
 
 https://github.com/ForeverHaibara/Triple-SOS/blob/ef263cc5476773b1c78559b416feb5043a80fef0/triples/sdp/wedderburn/dixon.py
 
-The code should be cleaned up to follow SymPy code style and Python's latest type annotation syntax before it is contributed to the project.
+Most of the code exploits the low-level domainmatrix module and is thus efficient and highly structured. The slight difference of the implementation here compared with the original Dixon's algorithm is that it computes a minimal cyclotomic field to contain all the entry values, rather use the large p-th cyclotomic field. It turns out that the experimental implementation here works well and I have also written some unit tests to further ensure correctness. Still, the code needs to be improved and cleaned up to follow SymPy code style and Python's latest type annotation syntax. I prepare to do this and contribute it to SymPy through this GSoC project.
 
 ### Thoughts and Plans
 
@@ -85,7 +109,7 @@ This part is not directly related and Dixon's algorithm still works if we do not
 
 Complex conjugate is important particularly for domain-specific linear algebra. Various domainmatrix algorithms involve complex conjugates (if closed under conjugate) and are to be implemented, e.g., Hermitian LDL decomposition. For character tables, they are columnwise-orthogonal and it is best if we can check it by `(X*X.H).is_diagonal()` when writing unit tests. However, current SymPy does not have a `Domain.conjugate(self, x)` method, which barriers the development of the algorithms and we have to fallback to EXRAW. So I think in the future we will definitely have `Domain.conjugate`. Note that we can not define `.conjugate()` on domainelements because they are sometimes external objects, e.g., fmpz int from python-flint.
 
-The major problem is, for which domain the conjugate is well-defined. Oscar previously discussed this in [#27436](https://github.com/sympy/sympy/issues/27436). The complex conjugate is very well-defined for domains: ZZ, QQ, RR, CC, ZZ_I, QQ_I, EX, EXRAW and CyclotomicField. But when we come to composite domains, e.g., ZZ[x], it is hard to tell whether the symbol should be conjugated. A simple approach is to define for those well-defined domains, and raise NotImplementedError for others. I think this is at low cost and good to start with. Besides, it can also be implemented for general AlgebraicFields:
+The major problem is, for which domain the conjugate is well-defined. Oscar previously discussed this in [#27436](https://github.com/sympy/sympy/issues/27436). The complex conjugate is very well-defined for domains: ZZ, QQ, RR, CC, ZZ_I, QQ_I, EX, EXRAW and CyclotomicField. But when we come to composite domains, e.g., ZZ[x], it is hard to tell whether the symbol should be conjugated. Nevertheless, a simple approach is to define for those well-defined domains, and raise NotImplementedError for others. I think this is at low cost and good to start with. Besides, it can also be implemented for general AlgebraicFields:
 ```
 K = QQ.algebraic_field(CRootOf(x**2 + 2,0))
 x_conj = K.convert(K.ext.args[0].conjugate()) # precomputing, can be stored as an attr
@@ -94,7 +118,7 @@ def conjugate(K, x):
 elem = K.convert(sqrt(-2)/2 - 3)
 print(conjugate(K, elem), elem)
 ```
-If the conjugate of primitive element does not lie in the field, we can raise NotImplementedError or CoercionFailed. I think it is not necessary to cast the conjugate to a new field as `Domain.conjugate` is low-level. Perhaps we can have a `Domain.conjugate_to(K1, x, K2)` method that specifies the new domain if the conjugate is not in the original field, and the naming follow the style of `Domain.convert_from`.
+If the conjugate of primitive element does not lie in the field, we can raise NotImplementedError or CoercionFailed. I think it is not necessary to cast the conjugate to a new field as `Domain.conjugate` is low-level. Perhaps we can have a `Domain.conjugate_from(K2, x, K1)` method that specifies the new domain if the conjugate is not in the original field, and the naming follows the style of `Domain.convert_from`.
 
 #### Group Theory Functionalities
 
@@ -135,30 +159,35 @@ class PermutationGroup(...):
         from sympy.combinatorics.character_table import CharacterTable
         return CharacterTable.from_perm_group(self)
 ```
-The `conjugacy_class_representatives` method is important so that users can associate each column with the conjugacy class. When instantiate a character table, the class representatives should also be written to the object. I decide not to store the entire conjugacy class because of the complexity issue discussed in the previous subsection.
+The `conjugacy_class_representatives` method is important so that users can associate each column with the conjugacy class. When instantiating a character table, the class representatives should also be written to the object. I decide not to store the entire conjugacy class because of the complexity issue discussed in the previous subsection.
 
 
 2. Dixon-Schneider Algorithm
 
-Currently I implemented a draft for Dixon's algorithm. And I will try to improve it to Dixon-Schneider algorithm for better performance.
+Currently I have implemented a draft for Dixon's algorithm. And I will try to improve it to Dixon-Schneider algorithm for better performance.
 
 3. Specialized Algorithms for CyclicGroups and SymmetricGroups.
 
 For particular groups, the character table can be computed efficiently without calling Dixon's routine.
-The character table of cyclic groups is simply the discrete Fourier transform (DFT) matrix and is very easy to implement. However, it is more likely that we implement a Vandermonde matrix method and then DFT matrix. These methods are widely used and there are issues (feature requests) for these in the SymPy community. We could possibly have:
+The character table of cyclic groups is simply the discrete Fourier transform (DFT) matrix and is very easy to implement. I shall note that there is already a DFT matrix API:
+```
+>>> from sympy.matrices.expressions.fourier import DFT
+>>> DFT(3).as_explicit()
+```
+However, the returned matrix is on EXRAW yet we require it to be on AlgebraicField for character tables. Hence I expect to implement a DomainMatrix.dft_matrix method. We may as well have the Vandermonde method. (Remark: the DFT matrix can be computed more efficiently than Vandermonde.) These methods are widely used and there are issues (feature requests) for these in the SymPy community. We could possibly have:
 ```
 class DomainMatrix(...):
     @classmethod
     def vandermonde(cls, elems: list, **options): ...
     @classmethod
-    def dft_matrix(cls, n: int, root_index = -1): ... # call vandermonde
+    def dft_matrix(cls, n: int, root_index = -1): ...
 class MutableDenseMatrix(...):
     @classmethod
     def vandermonde(cls, elems, **options): ... # just a wrapper
     @classmethod
-    def dft_matrix(cls, n, root_index): ... # just a wrapper
+    def dft_matrix(cls, n, root_index = -1): ... # just a wrapper
 ```
-where options controls the construction of the domain in a similar logic as polys.
+where options control the construction of the domain in a similar logic as polys (but be careful of EX and EXRAW).
 
 For symmetric groups, the character tables are always on the ZZ domain and computable by Murnaghan–Nakayama rule. This saves a lot of time as we do not need to work on large Fp fields or algebraic number fields. To conclude, we can have a function that auto selects the best method:
 ```
@@ -199,3 +228,6 @@ so that the algorithm switches to the faster method if available.
 * Write a report to conclude the project. Submit final results.
 
 
+### References
+
+[1]
