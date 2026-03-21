@@ -61,6 +61,7 @@ What I propose to do
 * **Questions**
   - I don't think using asv is a good idea it is still in its 0.x version. We can use pyperf to make up for it, but I wonder what the community's take is.
 
+* **Note**: More detailed manner of this is discussed in the schedule that is in the bottom.
 Other Ideas
 -----------
 Note: All of these ideas are from blogs/articles.
@@ -118,10 +119,10 @@ Schedule
   - Run benchmarks on the system.
   - we also want to see the difference between tuned and untuned system and validate that the system works.
 
-* a month of planning above. we want to have is a dedicated system that is completely setup to run benchmarks.
+* we are 4-weeks in, what we will achieve is a dedicated system that is completely setup to run benchmarks.
 
 - Week 5, 6, 7
-  - Look at the current bots. Add functionality so that we get the benchmark results. We also need some kind of benchmark tracking thing and we will implement this later.
+  - Look at the current bots. Add functionality so that we get the benchmark results. We also need some kind of benchmark tracking thing, and we will implement this later. Ideally we want the community to pull together some important functionality the bot should have and implement them in the later phases of the project.
   - Here is where the 1st pr comes into picture
   - We probably want to change some github actions as well.
   - Also, what we need is the maintainers can themselves call out the bot using commands to invoke running benchmarks.
@@ -129,31 +130,38 @@ Schedule
 
 - Week 8
   - This will be kept as a placeholder as we are doing a lot of things in weeks - 5, 6, 7. Any remaining work will be done here.
+* we are 2 months in. By this time we should have our entire dedicated benchmark running suite and it should be running as expected.
 
 - Week 9
-  -
-- Week 10
-  -
-- Week 11
-  -
-- Week 12
-  -
-- Week 13
-  -
-- Week 14
-  -
-- Week 15
-  -
+  - Find performance issues that are existing currently in the benchmark repo and report them.
+  - validate the issues. We don't want to run the entire bench suite. We might bench each of the modules one by one.
+
+- Week 10, 11, 12
+  - look for suites that are not written properly (we don't want to write new benchmarks here we will do it later, we just redo the bad ones).
+  - rewrite benchmarks for them.
+
+- Week 13, 14, 15
+  - We want to bring the benchmarks from main repo to the benchmark repo.
+  - we want to validate and verify them as well and rewrite them as needed.
+  - Here we will also need to add new benchmarks as needed.
+
 - Week 16
-  -
-- Week 17
-  -
-- Week 18
-  -
-- Week 19
-  -
-- Week 20
-  -
+  - a place holder for tasks that are still to be done.
+
+* we are 4 months in. the main important aspects of the projects should be completed by here.
+
+- Week 17, 18
+  - With the new system we not only need it for benchmarks, we probably want it to do a lot cooler stuff and mostly important stuff.
+  - we need the system to note down benchmarks for each module separately and would ideally plot the benchmarks in a graph.
+  - we should also keep track of the modules or functions that take too much time to run separately and plot them as well.
+  = also have some feedback from the community to ask what functionality the bot should still requires and implement them as well.
+
+- Week 19 & 20
+  - More cleanup stuff will be done here
+
+* Bug fixes will also be done as required. So I have not added them in.
+
+
 * If there is work to be done after the schedule or after 20 weeks, we will work towards the things that are left behind even if they extend the given proposed time i.e. 350hrs. Either way we will try our best to complete the work on time.
 
 My patches to sympy
