@@ -1,7 +1,7 @@
-About meeeee
---------------
+About me
+--------
 
-* Bonu Krishna Chaitanya
+* Name: Bonu Krishna Chaitanya
 
 * Bio
 
@@ -191,7 +191,7 @@ References
 
 8. https://vstinner.github.io/journey-to-stable-benchmark-deadcode.html
 
-9.https://vstinner.github.io/journey-to-stable-benchmark-average.html
+9. https://vstinner.github.io/journey-to-stable-benchmark-average.html
 
 
 
