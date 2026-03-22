@@ -64,6 +64,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
+  * Fixed several aliasing bugs ([#29492](https://github.com/sympy/sympy/pull/29492) by [@bilichboris](https://github.com/bilichboris))
+
   * Kernel computation now works for all group homomorphisms with domain of finite index. ([#29375](https://github.com/sympy/sympy/pull/29375) by [@bilichboris](https://github.com/bilichboris))
 
   * Fixed that `PermutationGroup.is_normal` always returned true for abelian subgroup ([#29366](https://github.com/sympy/sympy/pull/29366) by [@bilichboris](https://github.com/bilichboris))
