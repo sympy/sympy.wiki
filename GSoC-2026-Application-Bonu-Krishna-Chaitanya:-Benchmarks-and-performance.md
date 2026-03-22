@@ -53,11 +53,12 @@ Programming Experience
 
 What I propose to do
 --------------------
-* Benching in CI has a major issue i.e. the noise from the cloud systems. This noise mainly comes due to resources and hardware shared b/w the systems, and we can't control it (unless we have a dedicated system of our own).
+* Benchmarking in CI has a major issue i.e. the noise from the cloud systems. This noise mainly comes due to resources and hardware shared b/w the systems, and we can't control it (unless we have a dedicated system of our own).
 * So, we need to setup a new dedicated machine to run the benchmarks. And probably we need to tune the system so that noise becomes negligible.
 * Currently not all the benchmarks reside in the sympy_benchmarks repo, some still exist in the main sympy repo. we need to move them to the benchmarks repo.
 * Add functionality to the current existing bots regarding performance regressions.
 * Ideally what we want is tracking these benchmarks in a graph and what we want to see is that the graph going down the slope and settling down eventually.
+* We also want the bot to do other things such as tracking the benchmarks overtime. This should give us a clear idea on performance issues.
 * **Questions**
   - I don't think using asv is a good idea it is still in its 0.x version. We can use pyperf to make up for it, but I wonder what the community's take is.
 
