@@ -6,7 +6,7 @@ About meeeee
 * Bio
 
   - I am currently pursuing my bachelor's degree in computer science and engineering.
-  - Started my programming career with python and have use many python packages like NumPy, pandas, PyTorch, django, etc.
+  - Started my programming career with python and have used many python packages like NumPy, pandas, PyTorch, django, etc.
   - Interested in contributing to open-source projects in the python ecosystem.
   - Timezone: UTC+5:30 (IST)
 
@@ -61,10 +61,10 @@ What I propose to do
 * **Questions**
   - I don't think using asv is a good idea it is still in its 0.x version. We can use pyperf to make up for it, but I wonder what the community's take is.
 
-* **Note**: More detailed manner of this is discussed in the schedule that is in the bottom.
+* **Note**: More detailed manner of this is discussed in the schedule that is at the bottom.
+
 Other Ideas
 -----------
-Note: All of these ideas are from blogs/articles.
 
 * Using Linux `perf` command. perf is a tool that provides details of hardware and software events of a program like cache hits, misses, number of instructions executed etc. But unfortunately, GitHub actions runners doesn't support giving perf events. [2]
 
@@ -130,6 +130,7 @@ Schedule
 
 - Week 8
   - This will be kept as a placeholder as we are doing a lot of things in weeks - 5, 6, 7. Any remaining work will be done here.
+
 * we are 2 months in. By this time we should have our entire dedicated benchmark running suite and it should be running as expected.
 
 - Week 9
@@ -139,11 +140,13 @@ Schedule
 - Week 10, 11, 12
   - look for suites that are not written properly (we don't want to write new benchmarks here we will do it later, we just redo the bad ones).
   - rewrite benchmarks for them.
+  - Another pr here.
 
 - Week 13, 14, 15
   - We want to bring the benchmarks from main repo to the benchmark repo.
   - we want to validate and verify them as well and rewrite them as needed.
   - Here we will also need to add new benchmarks as needed.
+  - need a couple of prs here.
 
 - Week 16
   - a place holder for tasks that are still to be done.
@@ -154,7 +157,8 @@ Schedule
   - With the new system we not only need it for benchmarks, we probably want it to do a lot cooler stuff and mostly important stuff.
   - we need the system to note down benchmarks for each module separately and would ideally plot the benchmarks in a graph.
   - we should also keep track of the modules or functions that take too much time to run separately and plot them as well.
-  = also have some feedback from the community to ask what functionality the bot should still requires and implement them as well.
+  - also have some feedback from the community to ask what functionality the bot should still requires and implement them as well.
+  - Another pr here.
 
 - Week 19 & 20
   - More cleanup stuff will be done here
@@ -177,6 +181,17 @@ References
 
 3. https://sources.debian.org/data/main/c/cpuset/1.6-4.1/doc/tutorial.html
 
+4. https://docs.sympy.org/
+
+5. https://pyperf.readthedocs.io/en/latest/system.html
+
+6. https://www.sympy.org/
+
+7. https://vstinner.github.io/journey-to-stable-benchmark-system.html
+
+8. https://vstinner.github.io/journey-to-stable-benchmark-deadcode.html
+
+9.https://vstinner.github.io/journey-to-stable-benchmark-average.html
 
 
 
