@@ -11,3 +11,5 @@ GSoC 2022 Application pages can be found [here](https://github.com/sympy/sympy/w
 GSoC 2026 Application Bonu Krishna Chaitanya: [Benchmarks and performance](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Bonu-Krishna-Chaitanya:-Benchmarks-and-performance)
 
 GSoc 2026 Application Ayush Bothra: [Symbolic Control Systems: Implement Z-Transform and discrete PIDController](https://drive.google.com/file/d/1-RQ0msI-ba-vI16ewkxPEJFvcltshHjC/view?usp=sharing)
+
+GSoC 2026 Application Shaza Allam: [Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Shaza-Allam:-Group-Theory)
