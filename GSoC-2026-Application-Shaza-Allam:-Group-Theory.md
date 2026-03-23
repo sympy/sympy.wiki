@@ -34,12 +34,15 @@ I built different applications:
 - [An AI agent for playing Connect-4 game](https://github.com/ShazaAllam2001/Connect4Game) (Python)
  [Aug, 2021]
 
-### What is your experience with Python? What are your favorite features of Python that are lacking in most other common programming languages? What, in your opinion, is the most advanced Python language feature or standard library functionality that you have used?
+### What is your experience with Python?
 I used Python mostly on building desktop apps and building development tool kits. Also, I've used it to automate repetitive tasks like aggregative calculation or web scraping.
+### What are your favorite features of Python that are lacking in most other common programming languages? 
 What I love about Python is:
 - Simplicity
 - Dynamic Typing
 - Vast support for advanced libraries
+### What, in your opinion, is the most advanced Python language feature or standard library functionality that you have used?
+I also loves its support for multi-paradigm programming as its supports imperative, procedural, functional along with object oriented.
 
 ### What is your favorite feature of SymPy? Demonstrate it here with a cool example.
 One of the cool features that SymPy provides is the Gray Code feature. This feature helped me make full gray code table on the go very easy and quickly.
@@ -52,6 +55,10 @@ list(g.generate_gray())
 
 ### Have you ever used git or another version control system?
 Yes, I worked with version control on almost all of my projects that I worked on before like the one mentioned above.
+
+***
+
+## Patch Requirement
 
 ***
 
