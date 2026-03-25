@@ -13,3 +13,5 @@ GSoC 2026 Application Bonu Krishna Chaitanya: [Benchmarks and performance](https
 GSoc 2026 Application Ayush Bothra: [Symbolic Control Systems: Implement Z-Transform and discrete PIDController](https://drive.google.com/file/d/1-RQ0msI-ba-vI16ewkxPEJFvcltshHjC/view?usp=sharing)
 
 GSoC 2026 Application Shaza Allam: [Group Theory](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Shaza-Allam:-Group-Theory)
+
+GSOC 2026 Application Zehao Zhang: [Group Representation Theory and Character Tables](https://github.com/sympy/sympy/wiki/GSOC-2026-Application-Zehao-Zhang:-Group-Representation-Theory-and-Character-Tables)
