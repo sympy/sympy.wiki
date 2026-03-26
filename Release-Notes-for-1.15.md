@@ -379,6 +379,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed incorrect scale factors for multiplied and powered units like ft**2. ([#27821](https://github.com/sympy/sympy/pull/27821) by [@t-sibiraj](https://github.com/t-sibiraj))
 
 * physics.vector
+  * Dividing Dyadic by an integer no longer casts that integer to float. ([#29532](https://github.com/sympy/sympy/pull/29532) by [@jesseli2002](https://github.com/jesseli2002))
+
   * Fixed a bug with vector dyadic printing incorrectly when fractions were involved. ([#28736](https://github.com/sympy/sympy/pull/28736) by [@wonsik99](https://github.com/wonsik99))
 
 * physics.wigner
