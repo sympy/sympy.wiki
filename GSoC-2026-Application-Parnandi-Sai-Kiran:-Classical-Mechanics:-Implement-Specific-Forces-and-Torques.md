@@ -57,7 +57,7 @@ It avoids unsafe simplifications and only simplifies expressions when enough inf
 As mentioned, I’ve been interested in computer science since high school.
 Later, while preparing for my engineering entrance exams, I ended up spending months studying physics and was specifically drawn towards Classical Mechanics. I really enjoyed solving mechanics problems, but I always wanted to find a practical way to combine this physics knowledge with my programming skills.
 
-This is why I am drawn to the project **Classical Mechanics: Implement Specific Forces and Torques** from the project ideas list. It gives me a direct opportunity to apply my understanding of dynamics and write code that models physical systems.
+This is why I am drawn to the project **"Classical Mechanics: Implement Specific Forces and Torques"** from the project ideas list. It gives me a direct opportunity to apply my understanding of dynamics and write code that models physical systems.
 
 After learning about `sympy.physics.mechanics`, I explored parts of the module and started solving example problems. Based on my exploration, I selected a few force and contact models to implement. These are:
 
