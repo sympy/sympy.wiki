@@ -83,6 +83,7 @@ Based of my current understanding of the module, the suggested models will likel
 - `ActuatorBase` would also be a base class for the mentioned Aerodynamic Models `LinearDragForce`, `QuadraticDragForce`. Since these models are not pathway-based like springs or dampers and compute drag directly from relative velocity and return the resulting Force loads through to_loads().
 
 ## Timeline
+**Project Size: Medium ( 175 hours )**
 
 **Availability**: 
 I expect to spend around 20 hours per week on the project during the coding period. During my semester-end examinations from June 22 to July 4, my availability will reduce to around 10-15 hours per week. I have kept the project within the 175-hour scope, so that enough time is available for implementation, discussions with mentors, revisions, testing and documentation. I am not participating in any other summer programs or internships, so I will be able to dedicate the time to this project without interruptions.
