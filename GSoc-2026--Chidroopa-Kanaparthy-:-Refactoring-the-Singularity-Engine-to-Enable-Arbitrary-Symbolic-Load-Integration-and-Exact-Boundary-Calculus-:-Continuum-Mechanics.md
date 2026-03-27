@@ -34,6 +34,9 @@ I made my very first pull request in Opensourse in the sympy repository and sinc
 * [PR #29411: Enhancing `Solver` Robustness (Open)](https://github.com/sympy/sympy/pull/29411)
   - Key Learning: Working on this helped me understand the solvers module's interaction with physics objects. I learned how to handle symbolic variables like $L/2$ that often cause `Piecewise` evaluation errors.
 
+* [PR #29551: Fixed `SingularityFunction` `fdiff` and generalized the negative exponents, standardized `Beam` naming](https://github.com/sympy/sympy/pull/29551)
+  - Key Learning: While exploring these modules for Gsoc I found some errors in the docstring of `fdiff` and that `fdiff` can't support arbitrary negative integer exponents, it used a hard coded list. In `Beam` module i found some inconsistent internal attribute naming, so i made changes and initialzed them in `Beam.__init__`.
+
 * [PR #29449: Refactoring `Macaulay` and `Singularity` Logic (Open)](https://github.com/sympy/sympy/pull/29449)
   - Key Learning: This PR taught me how `Beam` objects internally store and manipulate load strings. I discovered that hard-coding load types is a major bottleneck for supporting arbitrary symbolic expressions.
 
