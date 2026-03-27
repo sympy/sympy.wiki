@@ -76,27 +76,26 @@ Most of the code leverages the low-level domainmatrix module and is thus efficie
 
 ####  Explanation of Dixon's Algorithm Implementation
 
-Before I introduce my plans in this GSoC project, I will briefly explain my current implementation of Dixon's character table in the above link [9]. The implementation mainly involve these functions:
+Before I introduce my plans in this GSoC project, I will briefly explain my current implementation of Dixon's character table computation at the link above [9]. The implementation mainly involves these functions:
 
-1. `dixon_character_table`: the main entry to accept a list of conjugacy classes as inputs and
+1. `dixon_character_table`: the main entry that accepts a list of conjugacy classes as input and
 returns the resulting character table.
 
-2. `dixon_prime`: determines a prime $p$ such that $p>2\sqrt{|G|}$ and $p\equiv 1(\text{mod }m)$ where $m$ is the exponent of the group. The prime $p$ is required as the modulus of the FiniteField for Dixon's algorithm. See the original paper for its reason [4].
+2. `dixon_prime`: determines a prime $p$ such that $p>2\sqrt{|G|}$ and $p\equiv 1(\text{mod }m)$ where $m$ is the exponent of the group. The prime $p$ is required as the modulus of the FiniteField for Dixon's algorithm. For details, see the original paper [4].
 
-3. `_get_powermap` and `_get_invmap`: computes the correspondence between conjugacy classes: $g_i^k=g_j$. This is currently implemented as a brute-force check to identify the conjugacy class that contains $g_i^k$. If the group is not loo large, it is possible to build a dictionary mapping each group element to the conjugacy class id.
+3. `_get_powermap` and `_get_invmap`: computes the correspondence between conjugacy classes: $g_i^k=g_j$. This is currently implemented as a brute-force check to identify the conjugacy class that contains $g_i^k$. If the group is not too large, it is possible to build a dictionary mapping each group element to the conjugacy class id.
 
 4. `CMMatrix`: a class to compute the class multiplication matrices.
 
-5. `common_esd`: computes a matrix that simultaneously diagonalize a list of matrices (CMMatrix), i.e., finding $Z$ such that $ZM_iZ^{-1}$ is diagonal for a list of $M_i$ over GF(p).
+5. `common_esd`: computes a matrix that simultaneously diagonalizes a list of CMMatrices, i.e., finds $Z$ such that $ZM_iZ^{-1}$ is diagonal for a list of $M_i$ over GF(p).
 Here "esd" stands for "eigenspace decomposition". It is also the matrix formed by common left eigenvectors.
 This function is just doing linear algebra over a finite field.
 
-6. `normalize_fp`: scales the eigenvectors computed from `common_esd` so that the matrix equals to the character table modulo p. This is done by scaling each row by a factor so that $\chi$ satisfies $\sum_{i=1}^n |C_i| \chi(g_{Ci})\chi(g_{Ci}^{-1})=|G| \ (\text{mod }p)$ (properties of characters).
+6. `normalize_fp`: scales the eigenvectors computed from `common_esd` so that the matrix equals the character table modulo p. This is done by scaling each row by a factor so that $\chi$ satisfies $\sum_{i=1}^n |C_i| \chi(g_{C_i})\chi(g_{C_i}^{-1})=|G| \ (\text{mod }p)$.
 
-7. `_get_global_conductor`: computes the cyclotomic field with the minimal conductor to contain all entries of the character table.
+7. `_get_global_conductor`: computes the cyclotomic field with the minimal conductor to contain all entries of the character table. Dixon's algorithm uses $\mathbb Q(\zeta_e)$ to convert the Fp character table to complex, where $e$ is the exponent of the group. However, the table can often be embedded on a smaller cyclotomic field. For instance, the alternating group A4 has exponent $6$ but the character table is actually on $\mathbb Q(\zeta_3)$. To determine the minimal conductor $m$, it suffices to check for all divisors of $e$ that whether the table satisfies $\chi(g)=\sigma(\chi(g))=\chi(\sigma(g))$ where $\sigma$ is the map $\zeta_e\mapsto\zeta_e^a$, an element in $\text{Gal}(\mathbb Q(\zeta_e)/\mathbb Q(\zeta_k)$.
 
-8. `_lift_to_minimal_field`: converts the resulting matrix from GF(p) to $\mathbb Q(\zeta_k)$ where $k$ is the conductor computed in the previous function. We avoid calling the generic `DomainMatrix.convert_to` method because the specific implementation is much faster in the cyclotomic scenario.
-
+8. `_lift_to_minimal_field`: converts the resulting matrix from GF(p) to $\mathbb Q(\zeta_k)$ where $k$ is the conductor computed in the previous function. This step is done by gathering $\chi(g^a)$ and solving a linear system for the coefficients in the cyclotomic field.
 
 ### Thoughts and Plans
 
