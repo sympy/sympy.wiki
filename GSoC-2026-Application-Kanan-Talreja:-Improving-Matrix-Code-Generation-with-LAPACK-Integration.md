@@ -10,7 +10,7 @@ Hello, my name is Kanan Talreja. I am pursuing B.Tech in Computer Science from S
 * Degree: B.Tech, CSE
 * Location: Khandwa, MP
 * Country: India
-* Time-zone: GMT+5:30
+* Time Zone: GMT+5:30
 * Language of Communication: English
 
 ***
