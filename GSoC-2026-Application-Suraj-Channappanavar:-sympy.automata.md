@@ -1,5 +1,4 @@
-View PDF version :[[GSoc_proposal_pdf] https://drive.google.com/file/d/1NyITsb4kaaDsViAN4DK0i-jDMRbRwwLt/view?usp=share_link]
-## About Me
+> 📄 **[View formatted PDF version](https://drive.google.com/file/d/1NyITsb4kaaDsViAN4DK0i-jDMRbRwwLt/view?usp=share_link)**## About Me
 
 I am a junior in Computer Science at Arizona State University. I also work as a Teaching Assistant helping students with C and C++ programming challenges on [[pwn.college](https://pwn.college/)](https://pwn.college), a web-based cybersecurity training platform used in coursework at ASU.
 
