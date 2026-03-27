@@ -336,6 +336,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * physics.control
+  * Improved robustness of Bode magnitude's numerical data generation ([#29550](https://github.com/sympy/sympy/pull/29550) by [@Davide-sd](https://github.com/Davide-sd))
+
   * Fixed a bug with `Series.doit()` in state space objects. ([#28336](https://github.com/sympy/sympy/pull/28336) by [@leomanga](https://github.com/leomanga))
 
   * Added a new class for discrete time transfer functions. ([#28318](https://github.com/sympy/sympy/pull/28318) by [@leomanga](https://github.com/leomanga))
