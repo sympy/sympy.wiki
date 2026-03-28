@@ -10,7 +10,7 @@
 
 ## Personal Background  
 
-I am a Computer Science student at MAIT, Delhi, India. I began programming in the 8th grade as part of my coursework and continued pursuing it due to a growing interest and passion for problem-solving.My university curriculum further encourages consistent engagement with coding and computational thinking. In my second semester, I was introduced to Engineering Mechanics, which sparked my interest in the mathematical modeling of physical systems and led me to explore the beam analysis capabilities in SymPy to practice problems.
+I am a Computer Science student with a cgpa of 9.43/10 at MAIT, Delhi, India. I began programming in the 8th grade as part of my coursework and continued pursuing it due to a growing interest and passion for problem-solving.My university curriculum further encourages consistent engagement with coding and computational thinking. In my second semester, I was introduced to Engineering Mechanics, which sparked my interest in the mathematical modeling of physical systems and led me to explore the beam analysis capabilities in SymPy to practice problems.
 
 I am actively exploring Machine Learning and Data Science through project-based learning, primarily using Python. I also practice data structures and algorithms through platforms like LeetCode to maintain and strengthen my problem-solving skills.
 
