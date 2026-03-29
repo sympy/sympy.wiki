@@ -24,4 +24,4 @@ GSoC 2026 Application Suraj Channappanavar: [sympy.automata: A Symbolic Automata
 
 GSoC 2026 Application Edoardo Matachione: [Enhancing SymPy’s Integral Module:Rationalizing Substitutions and Contour Integration](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Edoardo-Matachione:-Enhancing-SymPy%E2%80%99s-Integral-Module:-Rationalizing-Substitutions-and-Contour-Integration)
 
-GSoC 2026 Application Disha Holmukhe: [Refactoring Fact Extraction and Optimizing the SAT Solver](Refactoring Fact Extraction and Optimizing the SAT Solver · sympy/sympy Wiki)
+GSoC 2026 Application Disha Holmukhe: [Refactoring Fact Extraction and Optimizing the SAT Solver](https://github.com/sympy/sympy/wiki/Refactoring-Fact-Extraction-and-Optimizing-the-SAT-Solver)
