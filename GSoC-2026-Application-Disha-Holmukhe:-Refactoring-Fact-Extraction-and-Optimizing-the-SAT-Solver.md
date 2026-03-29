@@ -22,19 +22,23 @@ Version Control: I am proficient with Git and Github workflow. I have contribute
 3. You and Your Project
 
 What do you want to achieve?
+
 SymPy's new SAT-based assumptions engine is architecturally superior but it has some extraction blind spots and while handling complex nested queries it has few performance bottlenecks. While I was working on issue #25532, I came across two of these major bottlenecks that are (1) The incomplete handler registries and (2) The hidden spots in fact-extraction during complex nested queries. In current implementation the 'extract_predargs' uses the shallow 'key.arguments' search. Due to this when the engine comes across a nested query i.e. nested logic gates e.g. a variable inside a 'AND' or 'OR' clause; it fails to identify the inner variables hence skipping the sathandlers registry completely. This causes the false-positive evaluation or relying on expensive CNF conversions. I want to propose to refactor the engine's fact extraction logic i.e. 'get_all_relevant_facts' and expand the sathandlers registry to natively resolve these nested contradictions without needing to repeatedly rely on the computationally expensive 'satisfiable()' fallbacks. This project will eliminate existing false-positives between matrix and scalar predicates, improve the query execution latency and lower the dependence on the old assumptions engine.
 
 What excites you about this project? Why did you choose it?
+
 I have been exploring SymPy library recently and the SAT-based assumptions engine’s ability to translate mathematical properties into Boolean Satisfiability problems excites me the most. The backend architecture workflow from the ASt variable extraction and CNF conversions to the registry validation has been a fascinating research study process. 
 It feels more like that the project chooses me rather than I choose this project. While research and debugging of [PR #29162](https://github.com/sympy/sympy/pull/29162), I adapted to the reverse-engineering approach. By testing different implementation approaches and taking active feedback from the maintainers I was able to identify the root cause. This led me to discover the shallow AST extraction loop and incomplete handler registers.
 The SAT engine has a massive potential to make SymPy faster and more mathematically robust. As I have already spent a lot of time researching and studying the architecture and internal logic I am excited to give my all to contribute towards the betterment of SymPy.
 
 What qualifications do you have to implement your idea?
+
 My project has 3 main pillars. I am already building the foundation for them through my contributions recently. 
 [PR #29555](https://github.com/sympy/sympy/pull/29555): As per the positive feedback from the maintainers on my initial approach on `acos` `PositivePredicate`, I implemented the missing boundary logic for the entire inverse trigonometric family. This helped me dive deep into the order.py file and learn more about conversion of strict mathematical boundaries into SAT-based facts which indirectly supports and creates the core foundation for project’s Pillar 2.
 [PR #29557](https://github.com/sympy/sympy/pull/29557): I refracted the foundational Pow(exponential) handler for the solution. Following positive feedback and encouragement I replaced overlapping directional rules with clean, bidirectional `Equivalent` logic while explicitly protecting from harsh edge cases.  My proposal requires optimizing how the engine processes logic to avoid expensive CNF conversions and this PR allowed me to study the optimization 
 
 How much time do you plan to invest?
+
 I plan to commit a minimum of 15-20 hours per week during the GSoC coding period. As I graduate in June, I will have no conflicting university obligations or vacations planned, allowing me to dedicate my full focus to SymPy.
 
 
@@ -61,6 +65,7 @@ Week 11: Write technical documentation and docstrings for the newly implemented 
 Week 12: Perform final code cleanup, squashing commits, and submitting final GSOC report.
 
 5. Patch Requirement & Prior Contributions
+
 My journey of contributing to SymPy has enabled me to deeply understand the codebase, from the core logic of assumptions to testing and documentation.
 
 Under Active Review (Core Assumptions Engine)
