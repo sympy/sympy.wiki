@@ -19,3 +19,5 @@ GSoC 2026 Application Shaza Allam: [Group Theory](https://github.com/sympy/sympy
 GSOC 2026 Application Zehao Zhang: [Group Representation Theory and Character Tables](https://github.com/sympy/sympy/wiki/GSOC-2026-Application-Zehao-Zhang:-Group-Representation-Theory-and-Character-Tables)
 
 GSoC 2026 Application Parnandi Sai Kiran: [Classical Mechanics: Implement Specific Forces and Torques](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Parnandi-Sai-Kiran:-Classical-Mechanics:-Implement-Specific-Forces-and-Torques)
+
+GSoC 2026 Application Suraj Channappanavar: [sympy.automata: A Symbolic Automata Theory module For SymPy](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Suraj-Channappanavar:-sympy.automata)
