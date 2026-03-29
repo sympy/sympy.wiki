@@ -3,9 +3,13 @@ Refactoring Fact Extraction and Optimizing the SAT Solver
 1. You the Person
 
 Your full name: Disha Arun Holmukhe
+
 University / current enrollment: Mumbai University (Final-year IT Engineering student, graduating June 2026)
+
 Bio: I am an Information Technology Engineering student with a 9.22 CGPA specializing in Machine Learning and Data science.I have taken various course work in Calculus, Linear Algebra and in progress for Probability. My core interest is in Machine learning, mathematical backend architecture and data pipelines.
+
 Email: dishaholmukhe521@gmail.com
+
 GitHub username: [Kiwi-520](https://github.com/Kiwi-520)
 
 2. You the Programmer
