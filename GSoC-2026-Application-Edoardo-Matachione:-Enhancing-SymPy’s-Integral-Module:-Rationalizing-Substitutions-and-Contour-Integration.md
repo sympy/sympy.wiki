@@ -1,2 +1,2 @@
 
-[proposal_gsoc.pdf](https://github.com/user-attachments/files/26332963/proposal_gsoc.pdf)
+https://drive.google.com/file/d/1kQKe-NPWzNmm_5N6AomfK7S44A1KIaMj/view?usp=sharing
