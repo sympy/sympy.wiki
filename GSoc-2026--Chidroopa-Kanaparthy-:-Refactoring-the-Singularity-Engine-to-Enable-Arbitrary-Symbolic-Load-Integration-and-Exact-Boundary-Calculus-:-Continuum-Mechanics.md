@@ -123,7 +123,7 @@ I have divided the implementation into five major phases, each targeting a speci
 - Extend `_eval_integral` to support arbitrary symbolic expressions.  
 - Implement Piecewise-based integration for non-polynomial loads.  
 - Introduce boundary continuity logic using ($F(x) - F(a)$).  
-- Integrate `piecewise_fold` to simplify symbolic results.
+- Integrate `piecewise_fold` to simplify symbolic results and prevent expression bloat.
 
 ---
   
@@ -137,21 +137,22 @@ I have divided the implementation into five major phases, each targeting a speci
 ---
   
 ### **Phase 3: Solver Compatibility & Stability**
-- Ensure `solve_for_reaction_loads` works with Piecewise expressions.  
-- Maintain static equilibrium conditions under complex loads.  
-- Improve handling of symbolic boundary conditions.  
+- Ensure `solve_for_reaction_loads` works with Piecewise expressions.
+- Use `piecewise_fold` and `simplify` to ensure the equations passed to `linsolve` are structurally sound. 
+- Ensure .subs() correctly evaluates the proper branch of the Piecewise load. 
+- Symbolically verify that $\sum F_y = 0$ and $\sum M = 0$ for transcendental loads.
 
 ---
 
-### **Phase 4: Visualization & Output Improvements**
-- Enhance plotting to support non-polynomial load curves.  
-- Improve readability of symbolic outputs through simplification.  
-- Ensure smooth numerical evaluation of Piecewise expressions.
+### **Phase 4: Numerical Evaluation & Validation**
+- Ensure Piecewise outputs are compatible with `lambdify` for high-performance numerical evaluation.  
+- Support smooth curves for $\sin(x)$ and $\exp(x)$ loads. Focus on plotting accuracy at the points of discontinuity. 
+- Implement `beam.simplify_output()` to reduce nested `Piecewise` structures.
   
 ---
 
 ### **Phase 5: Testing, Validation & Documentation**
-- Develop extensive test cases for transcendental and mixed loads.  
+- Develop extensive test (20+) cases for transcendental and mixed loads.  
 - Perform regression testing to preserve existing functionality.  
 - Create documentation and example notebooks demonstrating new capabilities.  
 
@@ -289,7 +290,7 @@ Expressions such a $x = L/2$ fail due to ordering ambiguities as the present sys
 ---
 
 ## **Phase 3: Solver Compatibility & Stability**
-The enforcement and validation of equilibrium conditions for transcendental and mixed symbolic loads will be implemented in this phase, where the reaction solver is adapted to process Piecewise expressions and ensure physically consistent results.
+The enforcement and validation of equilibrium conditions for transcendental and mixed symbolic loads will be implemented in this phase, where the reaction solver is adapted to process `Piecewise` expressions and ensure physically consistent results.
 
 #### **3.1 Generalizing Load Input**
 `solve_for_reaction_loads()` assumes relatively simple algebraic expressions and doesn't fully support Piecewise outputs generated.
@@ -318,22 +319,21 @@ More complex symbolic expressions may lead to edge cases where solving becomes u
 
 ---
 
-## **Phase 4: Visualization & Output Improvements**
-This phase focuses on improving the result presentation, ensuring that complex symbolic outputs are both visually accurate and easy to interpret.
+## **Phase 4: Numerical Evaluation & Validation**
+This phase ensures that the Exact Symbolic results are actually usable for engineers who need numbers, plots, and clean reports.
 
-#### **4.1 Supporting Smooth Visualization of Non-Polynomial Loads**
-Current plotting utilities are designed primarily for polynomial loads and do not accurately represent non-polynomial distributions such as trigonometric or exponential functions.
+#### **4.1 Bridging Symbolic and Numerical: lambdify Support**
+Symbolic results are only useful if they can be evaluated numerically.
 
 #### **Proposed Solution**
-* Support smooth curves for Non-Polynomial Loads (eg. sin(x), exp(x))
-* ensure stable plotting across discontinuities
-* evaluate Piecewise expressions numerically
+* `lambdify Compatibility`: Ensure that the generated `Piecewise` beam equations (Shear, Moment, Deflection) are optimized for lambdify. This allows users to export their beam solutions to NumPy or SciPy for high-performance engineering analysis.
+* Update the plotting backend to handle non-polynomial curves. Instead of approximations, the plots will use a high-density sampling strategy to correctly represent the curves of trigonometric and exponential load distributions.
 
-#### **4.2 Improve Output Readability**
+#### **4.2 Mitigating Expression Bloaty**
 Piecewise expressions generated from exact symbolic integration can become large and difficult to interpret, reducing usability.
 
 #### **Proposed Solution**
-* Introduce `beam.simplify_output()` to **reduce expression complexity**, **improve readability** and **preserve exactness**.
+* I will introduce `beam.simplify_output()` to **reduce expression complexity**, **improve readability** and **preserve exactness**.
 * Use `piecewise_fold` to prevent the expression explosion that happens when multiple loads are added.
 
 ---
@@ -429,17 +429,17 @@ Refactoring a core class like SingularityFunction involves high-stakes changes t
 ### **Week 5 : `apply_load` Generalization**
 - Refactor `Beam.apply_load` to accept **arbitrary symbolic expressions**
 - Remove polynomial-only assumptions
-- Ensure backward compatibility
+- Ensure backward compatibility for all legacy `Beam` scripts
 
 ### **Week 6 : Integration Pipeline Simplification**
 - Replace manual singularity handling with `integrate(load_expression)`
 - Clean internal logic to rely fully on core engine
 - Test with mixed load scenarios
 
-### **Week 7 : Symbolic Placement Fix**
+### **Week 7 : Symbolic Placement Fix & Multi-Span Prep**
 - Fix issues with symbolic positions like $`L/2`$
-- Implement boundary-aware evaluation using Piecewise
-- Validate ordering logic (before/after points)
+- Implement boundary-aware evaluation using `Piecewise` core
+- Ensure the system can define behavior correctly across multiple span boundaries.
 
 ---
 
@@ -456,30 +456,29 @@ Refactoring a core class like SingularityFunction involves high-stakes changes t
 
 ## **Week 8-9 (July 13st - July 27th): Phase 3 — Solver Adaptation**
 
-### **Week 8 : Solver Compatibility**
+### **Week 8 : Solver Compatibility & Normalization**
 - Update `solve_for_reaction_loads()` to handle Piecewise expressions
-- Ensure correct equation construction
-- Begin equilibrium validation checks
+- Use `piecewise_fold` and `simplify` before passing equations to `linsolve`.
+- Ensure correct branch evaluation during boundary value substitution `(.subs())`.
 
 ### **Week 9 : Solver Stability & Edge Cases**
 - Implement **expression simplification before solving** and **structured equation setup**
-- Add fallback strategies for complex symbolic systems
-- Validate: $∑𝐹𝑦 = 0,∑𝑀 = 0$
+- Handle edge cases where `linsolve` encounters complex transcendental coefficients.
+- Validate: $∑𝐹𝑦 = 0,∑𝑀 = 0$ symbolically for the final solution.
   
 ---
 
 ## **Week 10-11 (July 28th - August 11th): Phase 4 — Visualization & Output**
 
-### **Week 10 : Visualization Enhancements**
-- Update plotting functions to support:
-   - Piecewise outputs
-   - Smooth curves for `sin(x)`, `exp(x)`
-- Improve diagram clarity and correctness
+### **Week 10 : Numerical Evaluation (`lambdify`) & Visualization**
+- Ensure generated `Piecewise` equations are optimized for `lambdify` compatibility (NumPy/SciPy).
+- Update plotting functions to support smooth curves for non-polynomial load distributions.
+- Improve SFD/BMD rendering accuracy at points of discontinuity.
 
 ### **Week 11 : Output Simplification**
-- Implement `beam.simplify_output()`
-- Reduce expression bloat
-- Improve readability of symbolic results
+- Implement `beam.simplify_output()` to reduce expression bloat.
+- Target Zero-Branch removal and redundant condition merging for readable results.
+- Ensure symbolic text outputs clearly mark shear jumps and moment peaks.
 
 ---
 
@@ -488,7 +487,7 @@ Refactoring a core class like SingularityFunction involves high-stakes changes t
 ### Goal: Validation & Usability
 * Add comprehensive test suite:
   - 20+ cases (trigonometric, exponential, mixed loads)
-* Run full regression tests (ensure no breakage)
+* Run full suite to ensure no breakage in `physics.continuum_mechanics`.
 * Create:
   - Jupyter notebooks
   - Real-world engineering examples
@@ -515,22 +514,18 @@ This timeline ensures that the core mathematical engine is stabilized before hig
 
 | Week | Dates                  | Focus Area                     | Key Deliverables                                       |
 |------|------------------------|--------------------------------|---------------------------------------------------------|
-| -    | May 1 - May 24         | Community Bonding              | Engage, identify failure cases, early coding            |
-| 1    | May 25 – May 31        | Stage 0: Core Investigation    | Audit `_eval_integral`, map failures, design strategy   |
-| 2    | June 1 – June 7        | Core Engine (Detection)        |Detection , helper utilities, base tests                |
-| 3    | June 8 – June 14       | Piecewise Integration          | Implement transformation, integrate `piecewise_fold`, test|
-| 4    | June 15 – June 21      | Continuity Logic               | Implement 𝐹(𝑥)−𝐹(𝑎), enforce boundary continuity, validate correctness|
-| 5    | June 22 – June 28      | Core Stability & Testing       | Add recursion guards, handle edge cases, build unit tests|
-| 6    | June 29 – July 5       | Core Finalization (Pre-Midterm)| Final polish of core integration logic, documentation  |
-| mid  | July 6 – July 10       | Midterm Evaluation             | Review, refine,                                        |
-| 7    | July 11 – July 17      | Stage 2: Beam Refactor         | Generalize apply_load, remove polynomial restriction,  |
-| 8    | July 18 – July 24      | Beam Refactor (Part 2)         | Simplify integration pipeline, ensure backward compatibility|
-| 9    | July 25 – July 31      | Stage 3: Solver Compatibility  | Update `solve_for_reaction_loads()`, refine            |
-| 10   | August 1 – August 7    | Solver Stability & Validation  | Handle complex symbolic systems, include               |
-| 11   | August 8 - August 12   | Stage 4: Visualization         | Support smooth plots, improve SFD/BMD rendering        |
-| 12   | August 13 - August 16  | Stage 5: Testing & Documentation| Full test suite, regression testing, documentation    |
-| -    | August 17 - August 24  | Final Submission               | Comprehensive report, wrap-up                          |
-
+| -    | May 1 - May 24         | Community Bonding              | Audit `_eval_integral`, map failures, design strategy, early coding | 
+| 1    | May 25 – May 31        | Core Engine - Detection.       | Implement `Mul` detection for Singularity/Expr, map failure points |
+| 2-3  | June 1 – June 14       | Piecewise Integration          | Implement transformation, integrate `piecewise_fold`, test|
+| 4    | June 15 – June 21      | Continuity Logic & Stability   | Enforce boundary continuity, add recursion guards/Tiered Solver |
+| 5-6  | June 22 – July 5       | Beam Module Refactor           | Generalize `apply_load`, simplify pipeline to rely on core engine|
+| Mid  | July 6 – July 10       | Midterm Evaluation             | Working symbolic core for transcendental loads; passing tests.|
+| 7-8  | July 14 – July 24      | Solver Adaptation              | Normalize `Piecewise` for `linsolve`, fix symbolic placement ($L/2$) |
+| 9    | July 25 – July 31      | Physical Validation            | Enforce Multi-span $C^0/C^1$ continuity and $\sum F=0$ audits|
+| 10   | Aug 1 - Aug 7          | Numerical Reliability          | Optimize for `lambdify`, support smooth plots for `sin(x)/exp(x)`|
+| 11   | Aug 8 - Aug 12         | Output Optimization            | Implement `beam.simplify_output()` |
+| 12   | Aug 13 - Aug 16        | Final Testing                  | 20+ mixed load test cases, regression suite, Jupyter examples |
+| -    | Aug 17 - Aug 24        | Final Submission               | Comprehensive project report, merged PRs, final documentation | 
 
 ## Any Plans/Commitment (During GSoC):-
 *  I do have my semester examinations scheduled from May 22nd to approximately June 10th, which overlaps with the early weeks of the coding phase (Weeks 2–3). However, I have planned for this in advance by starting early the community bonding period and early coding weeks and ramp up to 45+ hours immediately on June 11th to handle the Piecewise integration implementation, ensuring all milestones are met before the midterm evaluation. I will maintain steady progress during the exam period with a reduced but consistent schedule. 
