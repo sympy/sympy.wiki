@@ -8,6 +8,8 @@ GSoC 2022 Application pages can be found [here](https://github.com/sympy/sympy/w
 
 ---
 
+GSoC 2026 Application Borun Li: [Improving Series Expansions & Limit Computations](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Borun-Li:-Improving-Series-Expansions-&-Limit-Computations)
+
 GSoC 2026 Application Bonu Krishna Chaitanya: [Benchmarks and performance](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Bonu-Krishna-Chaitanya:-Benchmarks-and-performance)
 
 GSoC 2026 Application Tharupahan Jayawardana: [Benchmarks and Performance](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Tharupahan-Jayawardana:-Benchmarks-and-Performance)
