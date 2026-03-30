@@ -8,7 +8,6 @@
 - [About Me](#about-me)
   - [Me, the Person](#me-the-person)
   - [Me, the Programmer](#me-the-programmer)
-  - [Me and the Project](#me-and-the-project)
 
 - [Patch Requirement](#patch-requirement)
 
@@ -46,44 +45,63 @@ My favorite Python feature definitely has to be list comprehension because it ma
 
 I am quite new to sympy. I really like how it handles pretty printing of equations. But I also like just how broad it is (I mean you guys have computational group theory!!!)
   
-### Me and the Project
-
-
 ## Patch Requirement
+1. **(Closed)** [PR #29121](https://github.com/sympy/sympy/pull/29121) Fixed failed dummy variable simplification in output of `trigsimplify` on expression with hyperbolics
+2. **(Open)** [PR #29073](https://github.com/sympy/sympy/pull/29073) Fixed Nan on exponentiation of complex number substituted with 0
 
 ## The Project
 
 ### Abstract
 
-The project mainly focuses on further development of Group Theory section of the Combinatorics module.  
-The whole project is divided into 3 phases :
+The project builds upon the work of Divyanshu Thakur in the 2019 GSOC project on Polycyclic groups. Particularly, I will focus on the following, in order:
+1. PCG -> Canonical PCG
+2. Orbit-Stabilizer algorithm for Polycyclic Groups
+3. Hall Subgroups
 
-- Phase 1:
-
-- Phase 2:
-
-- Phase 3:
 
 ### Implementation Details
 
+need to add..
 
 ## Proposed Timeline
 
-### Community Bonding Period (May 06th - May 27th)
+### Community Bonding Period (May 1st - May 24th)
+My exams would end by the 8th. This would give me good time to revise the literature and re-review the codebase if I am selected for the project, and possibly also get an early start on implementation.
 
+#### PCG -> Canonical PCGS
 
-#### Phase-1
+**Week 1, 2 (May 25th - June 6th)**
 
-**Week 1, 2 (May 27th - June 10th)**
+- RREF for PCGs
 
-- Implement composition series and abelian invariants.
-- Extend the functionality of is_cyclic for infinite groups using above abelian invariants.
+**Week 3 (June 8th - June 13th)**
 
+- Orbit Stabilizer core
+
+**Week 4 (June 15th - June 20th)**
+
+- Orbit Stabilizer documenting, testing
+
+**Week 5 (June 22ndth - June 27th)**
+
+- Hall Subgroups base
+
+**Week 6, 7 (June 29th - July 11th)**
+
+- Hall Subgroups core
+
+**Week 8-10 (July 13th - August 1st)**
+
+- Documentation, further testing, report drafting
+
+**End of GSOC (August 3rd - August 24th)**
+
+- Still available for discussion on PRs + Report submission
 
 ## Working Hours
 - Pre-May 18: I will be available for online discussions, though I won't be able to commit more than 8 hours a week.
-- May 18 - July 4th: 10am - 4pm UTC +5:00 from Mon-Sat with a 1 hour lunch break. (210 hours)
-- July 6th - August 25th: 8pm - 11pm UTC +5:00 from Mon-Sat (126 hours).
+- May 18 - July 4th: 10am - 4pm UTC +5:00 from Mon-Sat with a 1 hour lunch break. (Max: 210 hours)
+- July 6th - August 25th: 8pm - 11pm UTC +5:00 from Mon-Sat (Max: 126 hours).
 
 While I do have more than 175 hours available, I may need a week off in between for travel. And I expect to start a full-time job in July so I did not want to go for a large project and risk being unable to complete my proposed targets.
 
