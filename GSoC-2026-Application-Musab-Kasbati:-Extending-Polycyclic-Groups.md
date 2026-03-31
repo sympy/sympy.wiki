@@ -166,7 +166,7 @@ This period will be used to finalize the technical roadmap and demonstrate readi
 
 While I do have more than 175 hours available, I may need a week off in between for travel. And I expect to start a full-time job in July so I did not want to go for a large project and risk being unable to complete my proposed targets.
 
-_Note_: I will be available for meetings between 8pm - 11pm UTC +5:00 with maintainers during all months. If such a time does not work for my mentor, then alternative timings can be discussed.
+_Note_: I will be available for meetings with maintainers during my working hours, and additionally between 8pm - 11pm UTC +5:00. If such a time does not work for my mentor, then alternative timings can be discussed.
 
 ## References
 
