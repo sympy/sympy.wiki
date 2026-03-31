@@ -182,7 +182,7 @@ I’m going to look through `singularity_functions.py` and `beam.py` to see exac
 Fix the integration behavior by strictly following the definite integral rule: V(x) = F(x) - F(a)
 This math anchor fixes two things:
    * Shear Force Starts at Zero: It ensures the shear force (V) is exactly zero at the start of the load (a), which keeps the physics right.
-   * No More Comparison Errors: By treating L and k as fixed values, we stop the Comparison Error ([#26639(https://github.com/sympy/sympy/issues/26639)) from happening during the integration step.
+   * No More Comparison Errors: By treating L and k as fixed values, we stop the Comparison Error ([#26639](https://github.com/sympy/sympy/issues/26639)) from happening during the integration step.
 
 #### **0.3 Setting up the Interfaces** 
 * Deciding how the new API in `sympy.utilities` will look and behave.
@@ -196,7 +196,7 @@ This phase fixes the main math limitation by letting `SingularityFunction` handl
 
 #### **1.1 The Math Dispatcher**
 
-Right now, if you multiply a sine wave by a singularity function ($sin(x) · <x-a>^0$), SymPy just treats it as a generic multiplication and doesn't know how to integrate it.
+Right now, if you multiply a sine wave by a singularity function ($sin(x) · < x - a > ^ 0$), SymPy just treats it as a generic multiplication and doesn't know how to integrate it.
 
 #### **Proposed Solution**
 
@@ -218,7 +218,7 @@ Integrating these loads often adds the wrong constants, which ruins the physics 
 
 #### **Proposed Solution**
 
-I’m going to strictly follow Definite Boundary Calculus ($F(x) - F(a)$). By subtracting the value at the start of the load (a), I can guarantee the shear force starts at zero and the bending moments stay smooth across the whole beam.
+I’m going to strictly follow Definite Boundary Calculus (F(x) - F(a)). By subtracting the value at the start of the load (a), I can guarantee the shear force starts at zero and the bending moments stay smooth across the whole beam.
 
 #### **1.4  Updating the Core (`_eval_integral`)**
 The current `_eval_integral` implementation assumes polynomial expressions, causing failures or incorrect results when handling products with non-polynomial functions.
