@@ -62,6 +62,11 @@ The first three are the primary targets, with the remaining as stretch goals if 
 #### Language of Implementation - C language is the primary focus; we can move towards Fortran if time allows.
 
 ### Project Architecture and Timeline
+#### The current architecture of how codegen handles Matrix expressions:
+
+
+#### The architecture I propose:
+
 
 ### Project Size
 
@@ -78,3 +83,9 @@ When I found this project on the LAPACK code generation for matrix operations to
 ***
 
 ## Patch requirement
+Through my contributions to SymPy, I was able to understand the codebase deeply, along with its workflow from the codegen pipelines to documentation and testing. My prior contributions are:
+
+* [PR #29599](https://github.com/sympy/sympy/pull/29599):
+
+* [PR #29284](https://github.com/sympy/sympy/pull/29284):
+
