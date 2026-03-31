@@ -195,7 +195,7 @@ August 3, 2026 - August 16, 2026
 
 This is the expected timeline, in case of any interruptions to this, I’ll make sure to inform mentors in advance and compensate in before or later weeks. Mostly, there wouldn’t be any disturbances to this timeline and I would be able to spend the mentioned amount of time for this project.
 
-## References
+# References
 1. [GSoC 2025 Proposals on SymPy wiki](https://github.com/sympy/sympy/wiki/GSoC-2025-Current-Applications)
 2. [Learn Multibody Dynamics by Jason Moore](https://moorepants.github.io/learn-multibody-dynamics/)
 3. [Drag Force and Terminal Speed on OpenStax](https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed)
