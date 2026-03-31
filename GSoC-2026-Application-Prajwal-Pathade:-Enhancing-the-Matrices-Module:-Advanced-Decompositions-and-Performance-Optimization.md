@@ -1,4 +1,4 @@
-#Enhancing the Matrices Module: Advanced Decompositions and Performance Optimization
+# Enhancing the Matrices Module: Advanced Decompositions and Performance Optimization
 ## About Me
 ### Bio: 
 Hello I am Prajwal Pathade, a 2nd year B-Tech, Computer Science undergraduate at IIT Jodhpur. I started my programming journey with C/C++ and gradually moved to Python,which I now use extensively for scientific computing and machine learning tasks. While exploring computing, I got interested in symbolic mathematics and discovered SymPy, and since then I’ve been exploring it and contributing along the way. 
