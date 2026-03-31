@@ -7,7 +7,7 @@ GSoC 2023 Application pages can be found [here](https://github.com/sympy/sympy/w
 GSoC 2022 Application pages can be found [here](https://github.com/sympy/sympy/wiki/GSoC-2022-Current-Applications)
 
 ---
-GSoC 2026 Application Dibyanshu Kumar: [Enhancing Limit Computation and Formal Power Series](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Dibyanshu-Kumar:-Enhancing-Limit-Computation-and-Formal-Power-Series-in-SymPy)
+GSoC 2026 Application Dibyanshu Kumar: [Enhancing Limit Computation and Formal Power Series](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Dibyanshu-Kumar:-Enhancing-Limit-Computation-and-Formal-Power-Series)
 
 GSoC 2026 Application Borun Li: [Improving Series Expansions & Limit Computations](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Borun-Li:-Improving-Series-Expansions-&-Limit-Computations)
 
