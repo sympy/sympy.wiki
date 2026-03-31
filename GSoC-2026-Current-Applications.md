@@ -37,3 +37,5 @@ GSoC 2026 Application Musab Kasbati: [Extending Polycyclic Group Functionality](
 
 GSoC 2026 Application Sujal Jayant Kumar: [Enhancing Assumptions via EUF Integration, LRA Robustness,
 and Property-Based Testing](https://drive.google.com/file/d/12sOocdxNUTsieGMxxQY6P34Z-aWrnBst/view?usp=drive_link)
+
+GSoC 2026 Application Prajwal Pathade: [Enhancing the Matrices Module: Advanced Decompositions and Performance Optimization](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Prajwal-Pathade:-Enhancing-the-Matrices-Module:-Advanced-Decompositions-and-Performance-Optimization)
