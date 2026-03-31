@@ -1,4 +1,4 @@
-# GSoC 2026 Application Dibyanshu Kumar: Enhancing Limit Computation and Formal Power Series in SymPy
+# GSoC 2026 Application Dibyanshu Kumar: Enhancing Limit Computation and Formal Power Series
 
 * Full Name : Dibyanshu Kumar
 * University / Current Enrollment: Indian Institute of Technology Madras
