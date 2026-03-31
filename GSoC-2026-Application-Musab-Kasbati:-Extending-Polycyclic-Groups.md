@@ -162,7 +162,7 @@ This period will be used to finalize the technical roadmap and demonstrate readi
 
 - Pre-May 18: I will be available for online discussions, though I won't be able to commit more than 8 hours a week.
 - May 18 - July 4th: 10am - 4pm UTC +5:00 from Mon-Sat with a 1 hour lunch break. (Max: 210 hours)
-- July 6th - August 25th: 8pm - 11pm UTC +5:00 from Mon-Sat (Max: 126 hours).
+- July 6th - August 25th: 8pm - 11pm UTC +5:00 from Mon-Sat (Max: 126 hours) - if needed, as project is intended to be completed before this point.
 
 While I do have more than 175 hours available, I may need a week off in between for travel. And I expect to start a full-time job in July so I did not want to go for a large project and risk being unable to complete my proposed targets.
 
