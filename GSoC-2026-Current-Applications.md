@@ -34,3 +34,6 @@ GSoC 2026 Application Kanan Talreja: [Improving Matrix Code Generation with LAPA
 GSoC 2026 Application Meer Patel: [Improving SymPy's Limits, Series and Solvers](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Meer-Patel:-Improving-SymPy's-Limits,-Series-and-Solvers)
 
 GSoC 2026 Application Musab Kasbati: [Extending Polycyclic Group Functionality](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Musab-Kasbati:-Extending-Polycyclic-Groups)
+
+GSoC 2026 Application Sujal Jayant Kumar: [Enhancing Assumptions via EUF Integration, LRA Robustness,
+and Property-Based Testing](https://drive.google.com/file/d/12sOocdxNUTsieGMxxQY6P34Z-aWrnBst/view?usp=drive_link)
