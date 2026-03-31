@@ -37,19 +37,25 @@ print(sqrt(y**2))  # Output: y
 It avoids unsafe simplifications and only simplifies expressions when enough information is provided. This makes the behavior predictable and gives more control over the expressions, which I find very useful when working with symbolic expressions.
 
 ## Contributions to SymPy
-[#28796: Doc: Replace insecure MiniSat link and register author](https://github.com/sympy/sympy/pull/28796)
+[#28796: Doc: Replace insecure MiniSat link and register author](https://github.com/sympy/sympy/pull/28796) [MERGED]: Fixed a link in the dependencies
+file as my first PR.
 
-[#28820: Doc: Add examples to Permutation.mul_inv](https://github.com/sympy/sympy/pull/28820) 
+[#28820: Doc: Add examples to Permutation.mul_inv](https://github.com/sympy/sympy/pull/28820) [OPEN]: Added an example to Permutation.mul_inv( ) as it
+had none
 
-[#28826: MAINT: Enable E711 globally and autofix violations](https://github.com/sympy/sympy/pull/28826)
+[#28826: MAINT: Enable E711 globally and autofix violations](https://github.com/sympy/sympy/pull/28826) [MERGED]: Enabled PEP-8 E711 linting rule for linters.
 
-[#29111: FIX: Implement C code printing for KroneckerDelta](https://github.com/sympy/sympy/pull/29111)
+[#29111: FIX: Implement C code printing for KroneckerDelta](https://github.com/sympy/sympy/pull/29111) [OPEN]: Added a missing method implementation
+in C code printing to print `KroneckerDelta`.
 
-[#29135: typ: Add type hints to Boolean class interface](https://github.com/sympy/sympy/pull/29135)
+[#29135: typ: Add type hints to Boolean class interface](https://github.com/sympy/sympy/pull/29135) [MERGED]: Implemented a typing protocol for
+covariance in sympy/core/basic.py and added type hints to boolean class in logic module.
 
-[#29283: Add support for \circ in lark LaTeX parsing](https://github.com/sympy/sympy/pull/29283)
+[#29283: Add support for \circ in lark LaTeX parsing](https://github.com/sympy/sympy/pull/29283) [MERGED]: Added a missing implementation where the
+Lark parser raises an exception while parsing `\circ`.
 
-[#29408: Fix system-dependent kinetic energy test in physics.mechanics](https://github.com/sympy/sympy/pull/29408)
+[#29408: Fix system-dependent kinetic energy test in physics.mechanics](https://github.com/sympy/sympy/pull/29408) [OPEN]: Modified a test case to
+resolve a TODO where the result varies on different environments and has a hard-coded check.
 
 
 # The Project
@@ -76,11 +82,11 @@ Optional Extensions:
 
 I am aware that `PointPlaneContact` here is not a contact model, but it will be useful as a piece of reusable contact kinematics abstraction used to calculate penetration, gap, contact normal and relative normal velocity. One or more of these needs to be computed in `LinearNormalContact`, `KelvinVoigtContact` and also in the optional `HuntCrossleyContact`. So, I feel it would be better to implement this, as it can also be used in other Hertz-type contact variants.
 
-Based of my current understanding of the module, the suggested models will likely follow the existing class structure in the following way:
+Based on my current understanding of the module, the suggested models will likely follow the existing class structure in the following way:
 
 - `LinearNormalContact`, `KelvinVoigtContact`, `HuntCrossleyContact` would subclass `ActuatorBase`.
 - `PowerLawDamper` and `QuadraticDamper` would subclass `ForceActuator`.
-- `ActuatorBase` would also be a base class for the mentioned Aerodynamic Models `LinearDragForce`, `QuadraticDragForce`. Since these models are not pathway-based like springs or dampers and compute drag directly from relative velocity and return the resulting Force loads through to_loads().
+- `ActuatorBase` would also be a base class for the mentioned Aerodynamic Models `LinearDragForce`, `QuadraticDragForce`, since these models compute drag directly from relative velocity rather than acting along a pathway like springs and dampers.
 
 ## Timeline
 **Project Size: Medium ( 175 hours )**
@@ -88,9 +94,9 @@ Based of my current understanding of the module, the suggested models will likel
 **Availability**: 
 I expect to spend around 20 hours per week on the project during the coding period. During my semester-end examinations from June 22 to July 4, my availability will reduce to around 10-15 hours per week. I have kept the project within the 175-hour scope, so that enough time is available for implementation, discussions with mentors, revisions, testing and documentation. I am not participating in any other summer programs or internships, so I will be able to dedicate the time to this project without interruptions.
 
-I drafted a timeline for a 175-hour project as follows:
+The timeline I drafted for this project is as follows:
 
-Community Bonding Period: May 1, 2026 - May 24, 2026:
+**Community Bonding Period: May 1, 2026 - May 24, 2026:**
 
 During the community bonding period, I plan to focus on the design and architecture of the models to be implemented by discussing with mentors and the community. I will dive deeper into `sympy.physics.mechanics` architecture, particularly `Force`, `Torque`, `ActuatorBase`, `ForceActuator`, pathways, `System`, and the related tests. I’ll then finalize the API and discuss the pull request plan with mentors.
 
@@ -187,4 +193,10 @@ August 3, 2026 - August 16, 2026
 - Address any last review-driven fixes
 - Ensure the completed work is organized and documented
 
-This is the expected timeline, in case of any interruptions to this, I’ll make sure to inform mentors in advance and compensate in before or later weeks. Mostly, there wouldn’t be any disturbances to this timeline.
+This is the expected timeline, in case of any interruptions to this, I’ll make sure to inform mentors in advance and compensate in before or later weeks. Mostly, there wouldn’t be any disturbances to this timeline and I would be able to spend the mentioned amount of time for this project.
+
+## References
+1. [GSoC 2025 Proposals on SymPy wiki](https://github.com/sympy/sympy/wiki/GSoC-2025-Current-Applications)
+2. [Learn Multibody Dynamics by Jason Moore](https://moorepants.github.io/learn-multibody-dynamics/)
+3. [Drag Force and Terminal Speed on OpenStax](https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed)
+4. [MIT OpenCourseWare Dynamics and Control 1 Lecture notes](https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-spring-2007/pages/lecture-notes/)
