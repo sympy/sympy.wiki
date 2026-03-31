@@ -29,3 +29,5 @@ GSoC 2026 Application Edoardo Matachione: [Enhancing SymPy’s Integral Module:R
 GSoC 2026 Application Disha Holmukhe: [Refactoring Fact Extraction and Optimizing the SAT Solver](https://github.com/sympy/sympy/wiki/Refactoring-Fact-Extraction-and-Optimizing-the-SAT-Solver)
 
 GSoC 2026 Application Kanan Talreja: [Improving Matrix Code Generation with LAPACK Integration](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Kanan-Talreja:-Improving-Matrix-Code-Generation-with-LAPACK-Integration)
+
+GSoC 2026 Application Meer Patel: [Improving SymPy's Limits, Series and Solvers](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Meer-Patel:-Improving-SymPy's-Limits,-Series-and-Solvers)
