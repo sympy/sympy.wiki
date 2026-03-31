@@ -398,6 +398,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed a crash in `ideal.contains()` when the ideal generators included zero. ([#29587](https://github.com/sympy/sympy/pull/29587) by [@megapteranovaeangliae](https://github.com/megapteranovaeangliae))
+
   * A bug in PuiseuxPoly was fixed. Previously some operations might fail with an exception. ([#29370](https://github.com/sympy/sympy/pull/29370) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fix type annotations for python-flint 0.8.0 ([#29127](https://github.com/sympy/sympy/pull/29127) by [@oscarbenjamin](https://github.com/oscarbenjamin))
