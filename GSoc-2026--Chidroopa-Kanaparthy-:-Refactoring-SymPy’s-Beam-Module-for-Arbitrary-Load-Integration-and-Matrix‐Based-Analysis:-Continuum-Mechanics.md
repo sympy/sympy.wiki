@@ -374,15 +374,18 @@ Good code is useless if nobody knows how to use it.
 ---
 
 ## Risk Analysis & Mitigation
-Refactoring a core class like SingularityFunction involves high-stakes changes to SymPy’s symbolic engine. I have identified the following primary risks and the strategies I will use to neutralize them:
 
 |   Technical Risk      | Potential Impact               | Mitigation Strategy                                  |
 |-----------------------|--------------------------------|---------------------------------------------------------|
-| 1. Expression Bloat      | `Piecewise` outputs for multiple complex loads can become highly nested and unreadable. | I will implement a Simplification Pass using `piecewise_fold` and `simplify` only at the end of the integration chain to keep the final output clean. |
-| 2. Integration Failure   | SymPy's core `integrate` may return an unevaluated `Integral` object for highly complex transcendental loads.| I will implement a Tiered Solver which will attempt exact integration first, but provide a `Taylor Series` fallback with a user-defined order to ensure a result is always produced in case of failure.|
-| 3. Boundary Discontinuity| Naive integration of $f(x) \cdot \langle x-a \rangle^0$ can introduce incorrect constants, causing jumps in shear or moment diagrams. | I will explicitly enforce the $F(x) - F(a)$ definite integral logic within `_eval_integral` to ensure physical continuity at every load boundary.|
-| 4. Matrix Singularity    | Solving for reaction loads with `Piecewise` expressions might lead to unsolvable systems in `linsolve`. | I will add a Degree of Freedom (DoF) Validator and utilize `nsimplify` to stabilize the system of equations before passing them to the solver.|
-| 5. Regression Errors     | Changes to the core engine might break existing polynomial-based beam tests or other physics modules. | I will maintain a Continuous Regression Suite, running all existing `continuum_mechanics` and `singularity` tests after every core-level commit.|
+| 1. Heuristic Bloat & Expression Explosion | Nested `Piecewise` outputs for multiple complex loads can lead to $O(2^n)$ complexity, causing `solve()` or `simplify()` to hang.|I will implement a targeted visitor to handle the `Piecewise` results. Instead of running a global `simplify`, which would be too slow. I'll only merge branches that share the same boundaries (like x > a). This keeps the expression tree from exploding while still giving us a clean symbolic output.|
+| 2.Integration Constant Drift | Naive integration of $f(x).<x-a>^0$ introduces constants that violate $C^0$ continuity (shear starting non-zero at $x < a$).| I’m going to use a definite integral approach ( $F(x) - F(a)$ ) inside `_eval_integral`. This is the most reliable way to make sure the shear and moment stay at zero until the load actually starts. It basically kills the constant-of-integration issues that usually lead to non-physical jumps in the diagrams.|
+| 3.Matrix IllConditioning | Inverting the Continuity Matrix ($A.C=B$) with complex `Piecewise` coefficients may lead to unsolvable systems in `linsolve`.|To keep the symbolic math from breaking the solver, I’ll be adding a pre-processing step. By using `nsimplify` to clean up the expressions and checking for linear independence in the rows before they hit the matrix, I can keep the results exact and avoid the `Singular Matrix` errors that usually pop up with these kinds of symbolic loads.|
+| 4.Numerical Singularity in Plotting | `lambdify` often encounters `RuntimeWarning: divide by zero` when evaluating $n < 0$ singularity terms at exact boundary points. I encountered this issue while working on my beam-demo.|To handle the jumps in the SFD/BMD plots, I’m going to use an epsilon offset ($x  ± 10^{-12}$) in the backend. By evaluating just slightly off the singularity and wrapping the call in `np.errstate(divide='ignore'`), I can prevent the plotter from crashing or showing gaps exactly at the load points.|
+| 5.Core Regression & Domain Impact | Changes to `SingularityFunction` might unknowingly alter behavior for other physics modules (e.g., Control Systems) | To avoid bloating the core, I'm moving the transformation logic into a standalone physics utility. The `Beam` module will just call this utility when it needs to. This approach means we can support complex loads while ensuring that the rest of SymPy’s singularity math stays exactly as it is.|
+| 6. Integration Failure | `integrate()` may return an unevaluated Integral object for highly complex, non-elementary transcendental loads. | I’m going to set up a fallback for when the exact integration fails. If `integrate()` returns an unevaluated object, the code will automatically switch to a high-order Taylor expansion. This ensures the beam analysis doesn't just crash or hang, it gives the user a solvable, high-precision result every time. |
+| 7. Inaccurate Jumps in SFD/BMD | Point loads currently look like ramps in the plots because of how the points are sampled. It’s misleading for users who expect a standard engineering diagram. | I’m going to add a discontinuity check to the plotting logic. By finding the exact coordinates of the loads, I can force the plotter to render vertical segments at those jumps so the SFD looks like a real engineering chart. |
+| 8. Sampling Errors in Transcendental Plots | High-frequency loads (e.g., $sin(100x)$ )  can look aliased or jagged if we use a fixed sampling rate in the plotter. | I'll implement an adaptive check that adds more plot points in high-curvature regions. This ensures the visualizer captures the actual wave shape rather than just connecting distant dots. |
+| 9. Floating-point errors at the end of the beam ($x=L$) | If the matrix solver uses floats too early, the deflection might not hit zero at the final support, which breaks the physics. | I’ll use `nsimplify` to keep everything as exact fractions (Rational numbers) throughout the pipeline. By avoiding floats until the very last `lambdify` step, we ensure the boundary conditions stay mathematically perfect.|
 
 ---
 
@@ -391,111 +394,104 @@ Refactoring a core class like SingularityFunction involves high-stakes changes t
 ## **May 1th - May 24th: Community Bonding Period**
 
 ### **Goal: Community Bonding and Initial Improvements**
-- Study `singularity_functions.py` and existing `_eval_integral` behavior
+- A deep-dive into `singularity_functions.py` and `_eval_integral` to map the exact hook points for the Phase 1 Utility.
 - Finalize my existing PRs to prepare a stable working branch
-- Discuss approach and edge cases with mentor
-- Identify all possible failure cases
+- Discuss fallbacks (Taylor Series triggers) with mentors to define the behavior for unsolvable transcendental loads.
+- Draft the initial class structure for the Matrix Assembly Solver to verify linear algebra compatibility with SymPy’s `linsolve`.
 - Begin coding early if prior discussions are complete
 
 ---
 
-## **Week 1-4 (May 25th - June 22th): Phase 1 — Core Engine Development**
+## **Week 1-4 (May 25th - June 21st):Phase 1: Building the Core Math Engine**
 
-### **Week 1 : Detection Layer**
-- Implement **detection** for `Mul(SingularityFunction, Expr)`
-- Add helper functions to identify non-polynomial expressions
-- Create minimal test cases to reproduce current failures
+### **Week 1 : Finding the Problem Loads**
+- Implement a Deterministic Dispatcher in `sympy.utilities` to identify products of SingularityFunction and non-polynomial expressions.
+- Set up a test suite with all the math cases that currently fail such as $sin(x)$ and $e^x$ loads.
 
-### **Week 2 : Piecewise Integration Implementation**
-- Implement **transformation**: $𝑓(𝑥) ⋅ 𝑆(𝑥−𝑎) → Piecewise$
-- Integrate with `piecewise_fold()`
-- Test with `sin(x)`, `exp(x)`
+### **Week 2 : Turning Loads into Piecewise Functions**
+- Implement the Transformer code to convert $f(x) · <x-a>^n$ into exact `Piecewise` forms. 
+- Make sure it works with `piecewise_fold` so the output stays mathematically exact and clean.
 
-### **Week 3 : Boundary Continuity Logic**
-- Implement: $F(x)−F(a)$
-- Ensure shear **starts** from 0 at load boundary and no **artificial jumps** occur.
+### **Week 3 : Boundary Continuity Logic (the "Drift")**
+- Implement: $F(x)−F(a)$ logic
+- Ensure shear starts from exactly 0 at load boundary $a$ and no artificial jumps occur.
 - Validate against beam problems
 
-### **Week 4 : Stability & Core Validation**
-- Add **recursion guards** and handling for non-integrable expressions
-- Write 15–20 unit tests for **Transcendental loads**, **Mixed symbolic expressions**
+### **Week 4 : Finishing the Core PR**
+- Add safety checks to prevent infinite loops and keep the math stable. (recursion guards and  Targeted Visitor Pattern)
+- Write 15–20 unit tests for Transcendental loads, Mixed symbolic expressions
 - Optimize performance for standard polynomial cases
+- Submit PR #1 (The Core Engine)
 
 ----
 
-## **Week 5-7 (June 23th - July 21th): Phase 2 : Beam Module Refactor**
+## **Week 5-7 (June 22nd - July 12th): Phase 2: Fixing the Beam Module & Placement Bugs**
 
 ### **Week 5 : `apply_load` Generalization**
-- Refactor `Beam.apply_load` to accept **arbitrary symbolic expressions**
+- Refactor `Beam.apply_load` to accept arbitrary symbolic expressions
 - Remove polynomial-only assumptions
 - Ensure backward compatibility for all legacy `Beam` scripts
 
 ### **Week 6 : Integration Pipeline Simplification**
-- Replace manual singularity handling with `integrate(load_expression)`
-- Clean internal logic to rely fully on core engine
-- Test with mixed load scenarios
+- Resolve Issue #26639 by implementing the Coordinate Mapper
+- Decouple geometry from calculus by resolving the symbolic positions (e.g., $L/2$ ) into an indexed state before integration
+- This is the primary deliverable for the Midterm
 
-### **Week 7 : Symbolic Placement Fix & Multi-Span Prep**
-- Fix issues with symbolic positions like $`L/2`$
-- Implement boundary-aware evaluation using `Piecewise` core
-- Ensure the system can define behavior correctly across multiple span boundaries.
+### **Week 7 : Mid-Evaluation & Multi-Span Prep**
+- Finalize the Midterm Status Report
+- Ensure the system can define behavior correctly across multiple span boundaries using the new `Piecewise` core
+- Prepare the internal data structures for the Phase 3 Matrix Solver
 
 ---
 
 ## **Mid Evaluation (July 6th - July 10th)**
 
 #### Deliverable:
-* Exact symbolic integration working for:
-   - `sin(x)`
-   - `exp(x)`
-* Stable `_eval_integral` handling non-polynomial loads
-* Passing core-level test suite
+* PR #1 (Merged/Final Review): Exact symbolic integration for transcendental loads
+* PR #2 (Submitted): Resolution of the L/2 placement bug (#26639) and generalized Beam API
+* Verification that existing polynomial beam tests pass with 100% success rate
 
 ---
 
-## **Week 8-9 (July 13st - July 27th): Phase 3 — Solver Adaptation**
+## **Week 8-9 (July 13rd - July 26th): Phase 3: The Matrix Solver ( $A · C = B$ )**
 
-### **Week 8 : Solver Compatibility & Normalization**
-- Update `solve_for_reaction_loads()` to handle Piecewise expressions
-- Use `piecewise_fold` and `simplify` before passing equations to `linsolve`.
-- Ensure correct branch evaluation during boundary value substitution `(.subs())`.
+### **Week 8 : Matrix Assembly( $A · C = B$ )**
+- Code to automatically build the $A · C = B$ Matrix Solver
+- Automate the generation of the Global Coefficient Matrix ( $A$ ) and Result Vector ( $B$ ) based on beam discontinuities
+- Ensure correct branch evaluation during boundary value substitution `(.subs())`
 
-### **Week 9 : Solver Stability & Edge Cases**
-- Implement **expression simplification before solving** and **structured equation setup**
-- Handle edge cases where `linsolve` encounters complex transcendental coefficients.
-- Validate: $∑𝐹𝑦 = 0,∑𝑀 = 0$ symbolically for the final solution.
+### **Week 9 : Checking the Physics Logic**
+- Ensure slope( $C^1$ ) and deflection( $C^0$ ) stay continuous at every joint
+- Add a check to verify that the total forces and moments balance out to zero ( $∑𝐹𝑦 = 0,∑𝑀 = 0$ ) or complex transcendental systems
+- Submit PR #3 (The Matrix Solver)
   
 ---
 
-## **Week 10-11 (July 28th - August 11th): Phase 4 — Visualization & Output**
+## **Week 10-11 (July 27th - August 9th): Phase 4: Plotting & Numerical Checks**
 
-### **Week 10 : Numerical Evaluation (`lambdify`) & Visualization**
-- Ensure generated `Piecewise` equations are optimized for `lambdify` compatibility (NumPy/SciPy).
-- Update plotting functions to support smooth curves for non-polynomial load distributions.
-- Improve SFD/BMD rendering accuracy at points of discontinuity.
+### **Week 10 : Better Plotting & Numerical Fixes**
+- Optimize the `Piecewise` output for `lambdify` (NumPy/SciPy)
+- Make `lambdify` work better by adding an Epsilon offset to avoid divide-by-zero errors
+- Add Discontinuity Detection in the plotting backend to ensure SFD/BMD diagrams render vertical jumps correctly without numerical singularities
 
 ### **Week 11 : Output Simplification**
-- Implement `beam.simplify_output()` to reduce expression bloat.
-- Target Zero-Branch removal and redundant condition merging for readable results.
-- Ensure symbolic text outputs clearly mark shear jumps and moment peaks.
+- Implement `beam.flatten_expressions()` to reduce nested conditions
+- Focus on making the symbolic output easy for an user to read in a report
+- Ensure symbolic text outputs clearly mark shear jumps and moment peaks
+- Submit PR #4 (The Visualization)
 
 ---
 
-## **Week 12 (August 12th - August 18th): Phase 5 — Testing & Documentation**
+## **Week 12 (August 10th - August 16th): Phase 5: Testing & Documentation**
 
 ### Goal: Validation & Usability
-* Add comprehensive test suite:
-  - 20+ cases (trigonometric, exponential, mixed loads)
-* Run full suite to ensure no breakage in `physics.continuum_mechanics`.
-* Create:
-  - Jupyter notebooks
-  - Real-world engineering examples
-  - Hydrostatic loads
-  - Sinusoidal loads
+* Develop a comprehensive suite of 20+ cases (mixed transcendental loads, multi-span hinges)
+* Create the Jupyter Notebook Gallery (Hydrostatic pressure, sinusoidal wind loads, and thermal gradients).
+* Submit PR #5 (Documentation).
 
 ---
 
-## **Week 13 ( August 19th - August 25st): Final Report and Wrap-up**
+## **Week 13 (August 17th - August 24th): Final Report and Wrap-up**
 
 ### **Goal: Project Completion and Documentation**
 - Compile a detailed final report covering:
@@ -503,9 +499,10 @@ Refactoring a core class like SingularityFunction involves high-stakes changes t
   - Implemented methodologies and features.
   - Challenges faced and solutions applied.
   - Future scope and potential improvements.
+- Document how the new "pipeline" works so future contributors can maintain it easily.
 - Ensure all PRs are merged and documentation is complete.
 
-This timeline ensures that the core mathematical engine is stabilized before higher-level modules are refactored, maintaining both architectural integrity and incremental deliverability throughout the project.
+I’ve designed this timeline to get the most important fixes done early. By the midterm (Week 7), the two biggest math issues-complex loads and the L/2 placement bug will already be solved and merged. This gives us a solid base for the second half of the summer, where I can focus on building the full matrix solver and making the diagrams look production worthy.
 
 ---
 
@@ -514,16 +511,17 @@ This timeline ensures that the core mathematical engine is stabilized before hig
 | Week | Dates                  | Focus Area                     | Key Deliverables                                       |
 |------|------------------------|--------------------------------|---------------------------------------------------------|
 | -    | May 1 - May 24         | Community Bonding              | Audit `_eval_integral`, map failures, design strategy, early coding | 
-| 1    | May 25 – May 31        | Core Engine - Detection.       | Implement `Mul` detection for Singularity/Expr, map failure points |
-| 2-3  | June 1 – June 14       | Piecewise Integration          | Implement transformation, integrate `piecewise_fold`, test|
-| 4    | June 15 – June 21      | Continuity Logic & Stability   | Enforce boundary continuity, add recursion guards/Tiered Solver |
-| 5-6  | June 22 – July 5       | Beam Module Refactor           | Generalize `apply_load`, simplify pipeline to rely on core engine|
-| Mid  | July 6 – July 10       | Midterm Evaluation             | Working symbolic core for transcendental loads; passing tests.|
-| 7-8  | July 14 – July 24      | Solver Adaptation              | Normalize `Piecewise` for `linsolve`, fix symbolic placement ($L/2$) |
-| 9    | July 25 – July 31      | Physical Validation            | Enforce Multi-span $C^0/C^1$ continuity and $\sum F=0$ audits|
-| 10   | Aug 1 - Aug 7          | Numerical Reliability          | Optimize for `lambdify`, support smooth plots for `sin(x)/exp(x)`|
-| 11   | Aug 8 - Aug 12         | Output Optimization            | Implement `beam.simplify_output()` |
-| 12   | Aug 13 - Aug 16        | Final Testing                  | 20+ mixed load test cases, regression suite, Jupyter examples |
+| 1    | May 25 – May 31        | Core  Detection                | Deterministic Dispatcher; map transcendental - singularity failures |
+| 2-3  | June 1 – June 14       | Piecewise Integration          | Implement Piecewise Transformer, $F(x)-F(a)$  Calculus |
+| 4    | June 15 – June 21      | Core - PR #1                   | Visitor Pattern; submit PR #1 with 20+ core tests |
+| 5    | June 22 – June 28      | Beam API Refactor              | Generalize `apply_load`for arbitrary symbols; ensure backward compatibility |
+| 6    | June 29 – July 5       | Continuity Logic & Stability   | Visitor Pattern; submit PR #1 with 20+ core tests |
+| Mid  | July 6 – July 10       | Midterm Evaluation             | Coordinate Mapper; decouple geometry from calculus |
+| 8-9  | July 13 – July 26      | Matrix Solver ( $A·C=B$ )      | Working symbolic engine for $L/2$ and $sin(x) . e^x$ loads |
+| 9    | July 27 - Aug 2        | Physical Validation            | Matrix Assembly, $C^0/C^1$ Continuity, PR #3.|
+| 10   | Aug 3 - Aug 9          | Numerical Reliability          | Discontinuity Detection in plots; Epsilon-Offsetting for `lambdify` |
+| 11   | Aug 10 - Aug 16        | Output Optimization            | Implement `beam.flatten_expressions()` and redundant branch merging |
+| 12   | Aug 17 - Aug 24        | Final Testing                  | 20+ mixed load test cases, Jupyter examples |
 | -    | Aug 17 - Aug 24        | Final Submission               | Comprehensive project report, merged PRs, final documentation | 
 
 ## Any Plans/Commitment (During GSoC):-
