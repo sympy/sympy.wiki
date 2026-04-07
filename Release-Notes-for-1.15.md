@@ -276,6 +276,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
+  * Fixed a bug in the Lark LaTeX parser where `\negthinspace`, `\negmedspace`, and `\negthickspace` spacing tokens were incorrectly parsed as the NOT_EQUAL relation (`\ne`/`\neq`) due to greedy prefix matching. ([#29479](https://github.com/sympy/sympy/pull/29479) by [@IronwallxR5](https://github.com/IronwallxR5))
+
   * Added support for `circ` in Lark LaTeX parsing. ([#29283](https://github.com/sympy/sympy/pull/29283) by [@saikiranp-24](https://github.com/saikiranp-24))
 
   * The parse_latex function now raises a more informative error message when it encounters the unsupported LaTeX cases environment. ([#28257](https://github.com/sympy/sympy/pull/28257) by [@kaxuya](https://github.com/kaxuya))
