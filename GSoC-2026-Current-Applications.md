@@ -39,3 +39,5 @@ GSoC 2026 Application Sujal Jayant Kumar: [Enhancing Assumptions via EUF Integra
 and Property-Based Testing](https://drive.google.com/file/d/12sOocdxNUTsieGMxxQY6P34Z-aWrnBst/view?usp=drive_link)
 
 GSoC 2026 Application Prajwal Pathade: [Enhancing the Matrices Module: Advanced Decompositions and Performance Optimization](https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Prajwal-Pathade:-Enhancing-the-Matrices-Module:-Advanced-Decompositions-and-Performance-Optimization)
+
+GS0C 2026 Application Chidroopa Kanaparthy: [Refactoring SymPy’s Beam Module for Arbitrary Load Integration and Matrix‐Based Analysis](https://github.com/sympy/sympy/wiki/GSoc-2026-Application-Chidroopa-Kanaparthy-:-Refactoring-SymPy%E2%80%99s-Beam-Module-for-Arbitrary-Load-Integration-and-Matrix%E2%80%90Based-Analysis:-Continuum-Mechanics)
