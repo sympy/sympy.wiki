@@ -6,7 +6,7 @@ I am a junior in Computer Science at Arizona State University. I also work as a 
 
 My programming journey started with Java, where I learned the fundamentals of object-oriented design and algorithms. I then moved to C++, where I built [[regex-engine-core](https://github.com/suraj5030/regex-engine-core)](https://github.com/suraj5030/regex-engine-core), a regex engine implementing Thompson's construction, ε-closure, NFA simulation, and subset construction. I later rewrote the core in Python as direct preparation for this project.
 
-My Python experience comes from two places. First, working through pwn.college CTF challenges, which are mostly written in Python, gave me strong ability to read and trace Python code. Second, I have built data science projects in Python, including an analysis of the TMDB 5000 Movie Dataset where I engineered features from JSON fields and built a logistic regression model to predict box-office success.
+My Python experience comes from two directions. On the reading side, pwn.college CTF challenges are almost entirely written in Python, which gave me strong ability to read and trace Python code. On the writing side, I have built several data science projects,
 
 **SymPy contributions:**
 
