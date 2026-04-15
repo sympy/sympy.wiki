@@ -10,9 +10,9 @@ My Python experience comes from two directions. On the reading side, pwn.college
 
 **SymPy contributions:**
 
-[[PR #29489] (Merged): Fixed `\left` being parsed as LTE in the LaTeX Lark parser.
+[[PR #29489](https://github.com/sympy/sympy/pull/29489)](https://github.com/sympy/sympy/pull/29489) (Merged): Fixed `\left` being parsed as LTE in the LaTeX Lark parser.
 
-[[PR #29655] (Merged): 
+[[PR #29655](https://github.com/sympy/sympy/pull/29655)](https://github.com/sympy/sympy/pull/29655) (Merged): Added `leqslant` Lark parser test.
 
 [[Issue #29488](https://github.com/sympy/sympy/issues/29488)](https://github.com/sympy/sympy/issues/29488) (closed): Reported the `\left`/LTE prefix conflict in the Lark grammar with a minimal reproducing example.
 
