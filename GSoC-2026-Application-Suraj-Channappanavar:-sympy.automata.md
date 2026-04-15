@@ -6,7 +6,7 @@ I am a junior in Computer Science at Arizona State University. I also work as a 
 
 My programming journey started with Java, where I learned the fundamentals of object-oriented design and algorithms. I then moved to C++, where I built [[regex-engine-core](https://github.com/suraj5030/regex-engine-core)](https://github.com/suraj5030/regex-engine-core), a regex engine implementing Thompson's construction, ε-closure, NFA simulation, and subset construction. I later rewrote the core in Python as direct preparation for this project.
 
-My Python experience comes from two directions. On the reading side, pwn.college CTF challenges are almost entirely written in Python, which gave me strong ability to read and trace Python code. On the writing side, I have built several data science projects,
+My Python experience comes from two directions. On the reading side, pwn.college CTF challenges are almost entirely written in Python, which gave me strong ability to read and trace Python code. On the writing side, I have built several data science projects, i want to mention payroll-gui-testing-framework. It is a GUI testing framework that uses Python’s unittest module.
 
 **SymPy contributions:**
 
