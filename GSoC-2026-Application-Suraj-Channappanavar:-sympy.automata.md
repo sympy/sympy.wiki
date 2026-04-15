@@ -10,11 +10,11 @@ My Python experience comes from two directions. On the reading side, pwn.college
 
 **SymPy contributions:**
 
-[[PR #29489](https://github.com/sympy/sympy/pull/29489)](https://github.com/sympy/sympy/pull/29489) (open): Fixed `\left` being parsed as LTE in the LaTeX Lark parser.
+[[PR #29489](https://github.com/sympy/sympy/pull/29489)](https://github.com/sympy/sympy/pull/29489) (Merged): Fixed `\left` being parsed as LTE in the LaTeX Lark parser.
 
-[[Issue #29488](https://github.com/sympy/sympy/issues/29488)](https://github.com/sympy/sympy/issues/29488) (open): Reported the `\left`/LTE prefix conflict in the Lark grammar with a minimal reproducing example.
+[[Issue #29488](https://github.com/sympy/sympy/issues/29488)](https://github.com/sympy/sympy/issues/29488) (closed): Reported the `\left`/LTE prefix conflict in the Lark grammar with a minimal reproducing example.
 
-[[Issue #29467](https://github.com/sympy/sympy/issues/29467)](https://github.com/sympy/sympy/issues/29467) (open): Reported a separate Lark parser bug with a proposed fix. [[PR #29479](https://github.com/sympy/sympy/pull/29479)](https://github.com/sympy/sympy/pull/29479) was subsequently opened by another contributor confirming the validity of the report.
+[[Issue #29467](https://github.com/sympy/sympy/issues/29467)](https://github.com/sympy/sympy/issues/29467) (closed): Reported a separate Lark parser bug with a proposed fix. [[PR #29479](https://github.com/sympy/sympy/pull/29479)](https://github.com/sympy/sympy/pull/29479) was subsequently opened by another contributor confirming the validity of the report.
 
 [[PR #29539](https://github.com/sympy/sympy/pull/29539)](https://github.com/sympy/sympy/pull/29539) (open): Added `accepts()` and `validate()` to `StateMachine` in `sympy/combinatorics/rewritingsystem_fsm.py`.
 
