@@ -28,6 +28,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
+  * Enable `refine` to perform simplifications of `exp` expressions. ([#29592](https://github.com/sympy/sympy/pull/29592) by [@guaguajinchina-ai](https://github.com/guaguajinchina-ai))
+
   * Fixed `ask` wrongly raising `inconsistent assumptions` when evaluating expressions multiplied by zero (e.g. `0*pi`) ([#29457](https://github.com/sympy/sympy/pull/29457) by [@SujalKumar06](https://github.com/SujalKumar06))
 
   * Added `refine` support for `Heaviside`. ([#29325](https://github.com/sympy/sympy/pull/29325) by [@tharu-jwd](https://github.com/tharu-jwd))
