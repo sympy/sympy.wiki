@@ -42,4 +42,4 @@ GSoC 2026 Application Prajwal Pathade: [Enhancing the Matrices Module: Advanced 
 
 GS0C 2026 Application Chidroopa Kanaparthy: [Refactoring SymPy’s Beam Module for Arbitrary Load Integration and Matrix‐Based Analysis](https://github.com/sympy/sympy/wiki/GSoc-2026-Application-Chidroopa-Kanaparthy-:-Refactoring-SymPy%E2%80%99s-Beam-Module-for-Arbitrary-Load-Integration-and-Matrix%E2%80%90Based-Analysis:-Continuum-Mechanics)
 
-GS0C 2026 Application Ayush Kumar Jha: [Solvers](https://www.overleaf.com/read/xqzdjxngvwwh#c89bf5)
+GS0C 2026 Application Ayush Kumar Jha: [Solvers](https://lingering-haze-364.linkyhost.com)
