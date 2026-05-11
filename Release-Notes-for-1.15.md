@@ -237,6 +237,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * logic
+  * Fixed `IndexError` bug with `satisfiable` when `use_lra_theory` was set to True. ([#29729](https://github.com/sympy/sympy/pull/29729) by [@TiloRC](https://github.com/TiloRC))
+
   - Fixed an issue that `evaluate=False` is not working for `And`, `Or`, `Xor`, `Equivalent`. ([#28062](https://github.com/sympy/sympy/pull/28062) by [@sylee957](https://github.com/sylee957))
 
   * Fixed a bug in `LRASolver.reset_bounds()` where the `upper_from_neg` flag was not being properly reset. ([#28075](https://github.com/sympy/sympy/pull/28075) by [@meatulbisht](https://github.com/meatulbisht) and [@TiloRC](https://github.com/TiloRC))
