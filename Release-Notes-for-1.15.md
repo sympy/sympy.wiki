@@ -136,6 +136,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed a bug on modulo of multiplications. Sometimes the result could be bigger than the modulus. ([#29769](https://github.com/sympy/sympy/pull/29769) by [@JosephMehdiyev](https://github.com/JosephMehdiyev))
+
   * Improved typing of as_coeff_Mul using @overload and Literal, so that calls with rational=True now correctly infer Rational coefficients instead of generic Number. ([#28383](https://github.com/sympy/sympy/pull/28383) by [@merintheres](https://github.com/merintheres))
 
   * Added `__format__` to the Rational class in core. (#28217). This new functionality would only work on Python versions >= 3.12 ([#28235](https://github.com/sympy/sympy/pull/28235) by [@SujalKumar06](https://github.com/SujalKumar06))
