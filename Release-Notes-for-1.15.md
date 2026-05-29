@@ -394,6 +394,8 @@ There are many changes in 1.15.0 (see below).
   * Defined `is_annihilation` attribute on `pauli.SigmaPlus` and `pauli.SigmaMinus`. ([#28063](https://github.com/sympy/sympy/pull/28063) by [@akhmerov](https://github.com/akhmerov))
 
 * physics.units
+  * Print prefixes using their names like `"kilo"` instead of `"Prefix('kilo', 'k', 3)"`. ([#29384](https://github.com/sympy/sympy/pull/29384) by [@joliss](https://github.com/joliss))
+
   * Fixed incorrect scale factors for multiplied and powered units like ft**2. ([#27821](https://github.com/sympy/sympy/pull/27821) by [@t-sibiraj](https://github.com/t-sibiraj))
 
 * physics.vector
