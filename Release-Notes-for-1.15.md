@@ -416,6 +416,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed a `NotInvertible` error when using `nonlinsolve`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
+
   * Fixed bug in `dmp_mul_ground` that caused production of noncanonical zero when
      the multiplier is zero in a FF. ([#29719](https://github.com/sympy/sympy/pull/29719) by [@aasim-maverick](https://github.com/aasim-maverick))
 
