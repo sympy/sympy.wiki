@@ -257,6 +257,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Implemented extraction of a scalar factor from MatMul powers, similar to Mul. ([#29774](https://github.com/sympy/sympy/pull/29774) by [@akhmerov](https://github.com/akhmerov))
+
   * Fixed inverse_GE for noncommutative elements. ([#28294](https://github.com/sympy/sympy/pull/28294) by [@CerebralPaulZ](https://github.com/CerebralPaulZ))
 
   * Fix how QR decomposition handles rank of matrix with symbols. ([#29040](https://github.com/sympy/sympy/pull/29040) by [@bilichboris](https://github.com/bilichboris))
