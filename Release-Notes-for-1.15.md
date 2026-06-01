@@ -551,6 +551,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Invalid comparisons between FiniteSet and non-set objects now follow Python's standard unsupported-comparison behavior. ([#29788](https://github.com/sympy/sympy/pull/29788) by [@bobu-putheeckal](https://github.com/bobu-putheeckal))
+
   * The `Set.is_subset` handling routine no longer calls `Set.intersect`. Additional direct handlers have been added for `is_subset` to make this not necessary any more. ([#26872](https://github.com/sympy/sympy/pull/26872) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed `FiniteSet.compare()` to return -1, 0, or 1 instead of raw hash differences, ensuring deterministic ordering in Add expressions with commutative functions wrapping sets. ([#28712](https://github.com/sympy/sympy/pull/28712) by [@adarsh-priydarshi-5646](https://github.com/adarsh-priydarshi-5646))
