@@ -136,6 +136,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Improved type checker inference for arithmetic and relational operations with Expr and Number types. ([#29822](https://github.com/sympy/sympy/pull/29822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed a bug on modulo of multiplications. Sometimes the result could be bigger than the modulus. ([#29769](https://github.com/sympy/sympy/pull/29769) by [@JosephMehdiyev](https://github.com/JosephMehdiyev))
 
   * Improved typing of as_coeff_Mul using @overload and Literal, so that calls with rational=True now correctly infer Rational coefficients instead of generic Number. ([#28383](https://github.com/sympy/sympy/pull/28383) by [@merintheres](https://github.com/merintheres))
