@@ -243,6 +243,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * logic
+  * Fixed incorrect predicate encoding in the Z3 satisfiability backend that could produce invalid satisfiable models. ([#29858](https://github.com/sympy/sympy/pull/29858) by [@Shubhankar-Joshi2489](https://github.com/Shubhankar-Joshi2489), [@SujalKumar06](https://github.com/SujalKumar06), and [@TiloRC](https://github.com/TiloRC))
+
   * Fixed `IndexError` bug with `satisfiable` when `use_lra_theory` was set to True. ([#29729](https://github.com/sympy/sympy/pull/29729) by [@TiloRC](https://github.com/TiloRC))
 
   - Fixed an issue that `evaluate=False` is not working for `And`, `Or`, `Xor`, `Equivalent`. ([#28062](https://github.com/sympy/sympy/pull/28062) by [@sylee957](https://github.com/sylee957))
