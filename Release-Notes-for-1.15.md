@@ -392,6 +392,15 @@ There are many changes in 1.15.0 (see below).
 * physics.hydrogen
   * Added the spherical harmonic function Y_lm() to sympy.physics.hydrogen.py ([#28188](https://github.com/sympy/sympy/pull/28188) by [@weisscharlesj](https://github.com/weisscharlesj))
 
+* physics.mechanics
+  * Introduced a new `MethodBase` abstract base class (moved from private). ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
+
+  * Added common attributes to all subclasses of `MethodBase`:  frame, holonomic_constraints, nonholomic_constraints, velocity_constraints, acceleration_constraints, bodies, loads, constraints_jacobian ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
+
+  * Deprecated `forcelist` and `bodylist` attributes from `KanesMethod` and `LagrangesMethod`. ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
+
+  * Improved docstring attributes sections of all `Methods` classes. ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
+
 * physics.quantum
   * Fixed a bug in the handling of kinds with tensor products that was causing problems with powers of tensor products. ([#28366](https://github.com/sympy/sympy/pull/28366) by [@ellisonbg](https://github.com/ellisonbg))
 
