@@ -584,6 +584,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Addressed the issue where `dsolve` misses constant solutions. ([#29848](https://github.com/sympy/sympy/pull/29848) by [@haru-44](https://github.com/haru-44))
+
   * Fixed a SympifyError in show_linprog when A_eq is not provided. ([#29577](https://github.com/sympy/sympy/pull/29577) by [@asthapaikacse](https://github.com/asthapaikacse) and [@smichr](https://github.com/smichr))
 
   * Fixed linprog(c) raising ValueError: must give A and B instead of correct behavior when called without A and B. ([#29369](https://github.com/sympy/sympy/pull/29369) by [@jhaayushkumar](https://github.com/jhaayushkumar))
