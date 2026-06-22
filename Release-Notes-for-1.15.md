@@ -130,6 +130,9 @@ There are many changes in 1.15.0 (see below).
 
 
 * concrete
+  * The ``Product`` docstring now describes the product convention using
+    inclusive limit notation, consistent with the ``Sum`` docstring. ([#29916](https://github.com/sympy/sympy/pull/29916) by [@vaibhav-patel](https://github.com/vaibhav-patel))
+
   * Added logic for handling summations of rational functions over the interval [-∞, k] ([#27827](https://github.com/sympy/sympy/pull/27827) by [@oscarbenjamin](https://github.com/oscarbenjamin), [@smichr](https://github.com/smichr), and [@t-sibiraj](https://github.com/t-sibiraj))
 
   * Fixed a bug where matrix summation over a null range returned Zero instead of ZeroMatrix. ([#28738](https://github.com/sympy/sympy/pull/28738) by [@rishabhc33](https://github.com/rishabhc33))
