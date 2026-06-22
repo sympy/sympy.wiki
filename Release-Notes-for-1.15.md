@@ -576,6 +576,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Fixed a bug with fraction of unevaluated negative powers : they were evaluated when strict=True. ([#29915](https://github.com/sympy/sympy/pull/29915) by [@SimonAllais](https://github.com/SimonAllais))
+
   * Fixed nc_simplify() incorrectly simplifying expressions involving powers of adjoint(). ([#28137](https://github.com/sympy/sympy/pull/28137) by [@rosborn](https://github.com/rosborn))
 
   * Fixed a bug where dummy variables were left over when simplifying hyperbolic expressions. ([#29121](https://github.com/sympy/sympy/pull/29121) by [@musabkas](https://github.com/musabkas))
