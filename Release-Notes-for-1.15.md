@@ -210,6 +210,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed a bug where the integration-by-parts rule could swap one special error function for another in the subintegral. ([#29959](https://github.com/sympy/sympy/pull/29959) by [@salastro](https://github.com/salastro))
+
   * Add documentation of design decisions and implementation details of `laplace.py` ([#28938](https://github.com/sympy/sympy/pull/28938) by [@hanspi42](https://github.com/hanspi42))
 
   * Improved Piecewise handling in manualintegrate to avoid redundant branches and simplify results. ([#29329](https://github.com/sympy/sympy/pull/29329) by [@Woodman04](https://github.com/Woodman04))
