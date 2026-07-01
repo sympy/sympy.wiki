@@ -595,6 +595,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed attribute error when calling solve_linear with a plain python int. ([#29996](https://github.com/sympy/sympy/pull/29996) by [@piyush-003](https://github.com/piyush-003))
+
   * Addressed the issue where `dsolve` misses constant solutions. ([#29848](https://github.com/sympy/sympy/pull/29848) by [@haru-44](https://github.com/haru-44))
 
   * Fixed a SympifyError in show_linprog when A_eq is not provided. ([#29577](https://github.com/sympy/sympy/pull/29577) by [@asthapaikacse](https://github.com/asthapaikacse) and [@smichr](https://github.com/smichr))
