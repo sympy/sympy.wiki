@@ -440,6 +440,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Added a `ConjugateDomain` and `Domain.conjugate` method for domains supporting complex conjugation. ([#29877](https://github.com/sympy/sympy/pull/29877) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
   * Fixed a bug in `GroebnerBasis.reduce` that cause 'AttributeError' when raw python integers were passed to the function. ([#29896](https://github.com/sympy/sympy/pull/29896) by [@Prajwal712](https://github.com/Prajwal712))
 
   * Fixed a `NotInvertible` error when using `nonlinsolve`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
