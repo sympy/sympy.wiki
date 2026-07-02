@@ -210,6 +210,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * add support for product of a error special function, an exponential, and a polynomial integrands e.g. `erf(x)*exp(x)*x` ([#29960](https://github.com/sympy/sympy/pull/29960) by [@salastro](https://github.com/salastro))
+
   * Fixed a bug where the integration-by-parts rule could swap one special error function for another in the subintegral. ([#29959](https://github.com/sympy/sympy/pull/29959) by [@salastro](https://github.com/salastro))
 
   * Add documentation of design decisions and implementation details of `laplace.py` ([#28938](https://github.com/sympy/sympy/pull/28938) by [@hanspi42](https://github.com/hanspi42))
