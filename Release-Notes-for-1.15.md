@@ -636,6 +636,8 @@ There are many changes in 1.15.0 (see below).
   * Removed XFAIL decorator from test_samplingE in stats/tests/test_rv.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
 
 * tensor
+  * `TensAdd.doit` now returns `Add` if none of the arguments are `TensExpr`. ([#29573](https://github.com/sympy/sympy/pull/29573) by [@Kishore96in](https://github.com/Kishore96in))
+
   * Fixed issue where `TensMul.doit` would sometimes need to be called twice to obtain a stable form. ([#29575](https://github.com/sympy/sympy/pull/29575) by [@Kishore96in](https://github.com/Kishore96in))
 
   * Fix incorrect index permutation in tensor contraction with metric ([#28240](https://github.com/sympy/sympy/pull/28240) by [@arkadiusz-trawinski](https://github.com/arkadiusz-trawinski))
