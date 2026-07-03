@@ -433,6 +433,8 @@ There are many changes in 1.15.0 (see below).
   * Improve the speed of Clebsch-Gordan coefficients and Wigner symbols. ([#27974](https://github.com/sympy/sympy/pull/27974) by [@0382](https://github.com/0382))
 
 * plotting
+  * Fixed `PygletPlot.__iter__` raising `AttributeError` on Python 3. ([#29886](https://github.com/sympy/sympy/pull/29886) by [@eendebakpt](https://github.com/eendebakpt))
+
   * Refactored adaptive sampling logic into a reusable generic function. ([#29061](https://github.com/sympy/sympy/pull/29061) by [@akshaytheflash](https://github.com/akshaytheflash))
 
   * Fixed `NaN` handling in adaptive sampling to robustly handle discontinuities. ([#29061](https://github.com/sympy/sympy/pull/29061) by [@akshaytheflash](https://github.com/akshaytheflash))
