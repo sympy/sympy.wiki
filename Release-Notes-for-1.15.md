@@ -543,6 +543,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Added new options to `latex` customizing interval delimiters. ([#29953](https://github.com/sympy/sympy/pull/29953) by [@SimonAllais](https://github.com/SimonAllais))
+
+  * Corrected space typographical mistakes in the docstring of `latex`. ([#29953](https://github.com/sympy/sympy/pull/29953) by [@SimonAllais](https://github.com/SimonAllais))
+
   * Fixed compatibility with llvmlite version 0.48 ([#30006](https://github.com/sympy/sympy/pull/30006) by [@musicinmybrain](https://github.com/musicinmybrain))
 
   * Fixed a bug with the LaTeX printer for ordinals. Previously, `omega*2` incorrectly printed as `2 \omega`. ([#29474](https://github.com/sympy/sympy/pull/29474) by [@MajesticSlacks](https://github.com/MajesticSlacks))
