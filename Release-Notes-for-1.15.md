@@ -442,6 +442,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Implemented `ground_eigenvals` and `ground_eigenvects` for `DomainMatrix` to compute the eigenvalues or eigenvectors over the matrix domain. ([#29984](https://github.com/sympy/sympy/pull/29984) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
   * Created new file zippel.py and moved functions used by Zippel's algorithm from modulargcd.py to zippel.py. Added new tests and docstrings to the functions that didn't have any. ([#29936](https://github.com/sympy/sympy/pull/29936) by [@luca-berton1](https://github.com/luca-berton1))
 
   * Added a `ConjugateDomain` and `Domain.conjugate` method for domains supporting complex conjugation. ([#29877](https://github.com/sympy/sympy/pull/29877) by [@ForeverHaibara](https://github.com/ForeverHaibara))
