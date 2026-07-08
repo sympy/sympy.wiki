@@ -141,6 +141,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Added curry() method to Lambda ([#29997](https://github.com/sympy/sympy/pull/29997) by [@JosephMehdiyev](https://github.com/JosephMehdiyev) and [@krishnavbajoria02](https://github.com/krishnavbajoria02))
+
   * Improved type checker inference for arithmetic and relational operations with Expr and Number types. ([#29822](https://github.com/sympy/sympy/pull/29822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed a bug on modulo of multiplications. Sometimes the result could be bigger than the modulus. ([#29769](https://github.com/sympy/sympy/pull/29769) by [@JosephMehdiyev](https://github.com/JosephMehdiyev))
