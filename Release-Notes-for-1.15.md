@@ -212,6 +212,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Improved `manualintegrate` for products of polynomial numerators and negative odd powers of square roots of quadratic polynomials. ([#29798](https://github.com/sympy/sympy/pull/29798) by [@Woodman04](https://github.com/Woodman04))
+
   * add support for product of a error special function, an exponential, and a polynomial integrands e.g. `erf(x)*exp(x)*x` ([#29960](https://github.com/sympy/sympy/pull/29960) by [@salastro](https://github.com/salastro))
 
   * Fixed a bug where the integration-by-parts rule could swap one special error function for another in the subintegral. ([#29959](https://github.com/sympy/sympy/pull/29959) by [@salastro](https://github.com/salastro))
