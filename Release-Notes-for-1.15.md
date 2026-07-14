@@ -452,6 +452,10 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Implemented the CyclotomicField class. Calling `cyclotomic_field` on `ZZ` or `QQ` now returns a CyclotomicField. The order of the defining root of unity can now be accessed via the `zeta_order` property. ([#30011](https://github.com/sympy/sympy/pull/30011) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
+  * Set the paramter `ss` to True by default for the constructor `cyclotomic_field, and removed the `gen` parameter. ([#30011](https://github.com/sympy/sympy/pull/30011) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
   * Fixed `construct_domain` so that `construct_domain([x + oo])` returns `(EX, [EX(x + oo)])`. ([#30015](https://github.com/sympy/sympy/pull/30015) by [@11350613](https://github.com/11350613))
 
   * Implemented `ground_eigenvals` and `ground_eigenvects` for `DomainMatrix` to compute the eigenvalues or eigenvectors over the matrix domain. ([#29984](https://github.com/sympy/sympy/pull/29984) by [@ForeverHaibara](https://github.com/ForeverHaibara))
