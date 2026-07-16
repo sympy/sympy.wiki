@@ -212,6 +212,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Add manual rules debugging ([#30042](https://github.com/sympy/sympy/pull/30042) by [@salastro](https://github.com/salastro))
+
   * Integration by parts can now recognize additional integrands by selecting directly integrable `dv` terms such as `x*exp(-x**2)` and `x*sin(x**2)`. ([#29988](https://github.com/sympy/sympy/pull/29988) by [@salastro](https://github.com/salastro))
 
   * Improved `manualintegrate` to apply integration by parts directly to the special error functions by treating them analogously to logarithmic and inverse trigonometric functions. ([#29963](https://github.com/sympy/sympy/pull/29963) by [@salastro](https://github.com/salastro))
