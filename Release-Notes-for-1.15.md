@@ -309,6 +309,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
+  * Implemented a new lark-based SMT-LIB parser. ([#29928](https://github.com/sympy/sympy/pull/29928) by [@asmeurer](https://github.com/asmeurer) and [@SujalKumar06](https://github.com/SujalKumar06))
+
   * Fixed a bug in the lark LaTeX parser where implicit multiplication
     after a superscript expression raised an UnexpectedCharacters error. ([#29712](https://github.com/sympy/sympy/pull/29712) by [@K1ngHungry](https://github.com/K1ngHungry))
 
