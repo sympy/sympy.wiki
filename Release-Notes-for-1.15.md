@@ -458,6 +458,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `rs_cos_sin` so that `rs_cos_sin(R(0), x, 5)` returns `(1, 0)`. ([#30100](https://github.com/sympy/sympy/pull/30100) by [@11350613](https://github.com/11350613))
+
   * Implemented `conjugate` and `adjoint` for `DDM`, `SDM`, `DFM`, `DomainMatrix`. ([#30012](https://github.com/sympy/sympy/pull/30012) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
   * Implemented the CyclotomicField class. Calling `cyclotomic_field` on `ZZ` or `QQ` now returns a CyclotomicField. The order of the defining root of unity can now be accessed via the `zeta_order` property. ([#30011](https://github.com/sympy/sympy/pull/30011) by [@ForeverHaibara](https://github.com/ForeverHaibara))
