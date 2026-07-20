@@ -458,6 +458,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `rs_cosh_sinh` so that `rs_cosh_sinh(R(0), x, 5)` returns `(1, 0)`. ([#30103](https://github.com/sympy/sympy/pull/30103) by [@11350613](https://github.com/11350613))
+
   * Fixed `rs_cos_sin` so that `rs_cos_sin(R(0), x, 5)` returns `(1, 0)`. ([#30100](https://github.com/sympy/sympy/pull/30100) by [@11350613](https://github.com/11350613))
 
   * Implemented `conjugate` and `adjoint` for `DDM`, `SDM`, `DFM`, `DomainMatrix`. ([#30012](https://github.com/sympy/sympy/pull/30012) by [@ForeverHaibara](https://github.com/ForeverHaibara))
