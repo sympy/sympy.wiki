@@ -212,6 +212,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Improved `manualintegrate` for rational functions with quadratic denominators ([#30037](https://github.com/sympy/sympy/pull/30037) by [@asmeurer](https://github.com/asmeurer) and [@Woodman04](https://github.com/Woodman04))
+
   * Add manual rules debugging ([#30042](https://github.com/sympy/sympy/pull/30042) by [@salastro](https://github.com/salastro))
 
   * Integration by parts can now recognize additional integrands by selecting directly integrable `dv` terms such as `x*exp(-x**2)` and `x*sin(x**2)`. ([#29988](https://github.com/sympy/sympy/pull/29988) by [@salastro](https://github.com/salastro))
