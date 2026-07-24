@@ -103,7 +103,7 @@ Projects / Ideas
 Google Summer of Code
 =====================
 
-* [[GSoC Student Instructions]] -- Starting instructions for for SymPy GSoC applicants.
+* [[GSoC Student Instructions]] -- Starting instructions for SymPy GSoC applicants.
 * [[GSoC Ideas]] -- List of ideas for GSoC project proposals and list of potential mentors which is updated annually.
 * [[GSoC Application Template]] -- Application template (copy into a new page and edit)
 * [[GSoC 2026 Current Applications]]
@@ -114,7 +114,7 @@ License [[SymPy|http://sympy.org]]
 
 Unless stated otherwise, everything on this wiki is licensed under the same
 terms as SymPy, i.e. [[modified BSD|http://www.opensource.org/licenses/bsd-license.php]] license.
-This is so that we can take anything from here and add it to the SymPy tarball as a
+This is so that we can take anything from here and add it to the SymPy tarball as 
 documentation. See [[License choice]] for the motivation and discussion behind
 that choice.
 
