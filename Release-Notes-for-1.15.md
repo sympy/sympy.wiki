@@ -212,6 +212,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Improved `manualintegrate` by using `ratint` as a fallback when partial fraction decomposition cannot proceed further. ([#30144](https://github.com/sympy/sympy/pull/30144) by [@Woodman04](https://github.com/Woodman04))
+
   * Improved `manualintegrate` for rational functions with quadratic denominators ([#30037](https://github.com/sympy/sympy/pull/30037) by [@asmeurer](https://github.com/asmeurer) and [@Woodman04](https://github.com/Woodman04))
 
   * Add manual rules debugging ([#30042](https://github.com/sympy/sympy/pull/30042) by [@salastro](https://github.com/salastro))
