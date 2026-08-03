@@ -422,6 +422,8 @@ There are many changes in 1.15.0 (see below).
   * Added the spherical harmonic function Y_lm() to sympy.physics.hydrogen.py ([#28188](https://github.com/sympy/sympy/pull/28188) by [@weisscharlesj](https://github.com/weisscharlesj))
 
 * physics.mechanics
+  * Improved the computational efficiency of forming the equations of motion in `LagrangesMethod`. ([#29830](https://github.com/sympy/sympy/pull/29830) by [@moorepants](https://github.com/moorepants))
+
   * Introduced a new `MethodBase` abstract base class (moved from private). ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
 
   * Added common attributes to all subclasses of `MethodBase`:  frame, holonomic_constraints, nonholomic_constraints, velocity_constraints, acceleration_constraints, bodies, loads, constraints_jacobian ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
@@ -464,6 +466,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Improve computational efficiency of zero terms in _lin_eq2dict and thus linear_eq_to_matrix. ([#29830](https://github.com/sympy/sympy/pull/29830) by [@moorepants](https://github.com/moorepants))
+
   * Fixed `rs_cosh_sinh` so that `rs_cosh_sinh(R(0), x, 5)` returns `(1, 0)`. ([#30103](https://github.com/sympy/sympy/pull/30103) by [@11350613](https://github.com/11350613))
 
   * Fixed `rs_cos_sin` so that `rs_cos_sin(R(0), x, 5)` returns `(1, 0)`. ([#30100](https://github.com/sympy/sympy/pull/30100) by [@11350613](https://github.com/11350613))
