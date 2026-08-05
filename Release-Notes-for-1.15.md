@@ -468,6 +468,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * The PolyElement and sparse polynomial code was entirely refactored into a functional layer that the existing object oriented interface is now built on top of. ([#30049](https://github.com/sympy/sympy/pull/30049) by [@luca-berton1](https://github.com/luca-berton1))
+
   * Improve computational efficiency of zero terms in _lin_eq2dict and thus linear_eq_to_matrix. ([#29830](https://github.com/sympy/sympy/pull/29830) by [@moorepants](https://github.com/moorepants))
 
   * Fixed `rs_cosh_sinh` so that `rs_cosh_sinh(R(0), x, 5)` returns `(1, 0)`. ([#30103](https://github.com/sympy/sympy/pull/30103) by [@11350613](https://github.com/11350613))
