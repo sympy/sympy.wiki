@@ -212,6 +212,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed a bug where `manualintegrate` could hang indefinitely on integrands combining `exp` with trig/hyperbolic functions having quadratic arguments. ([#30079](https://github.com/sympy/sympy/pull/30079) by [@salastro](https://github.com/salastro))
+
   * Improved `manualintegrate` by adding Euler substitution support for expressions involving quadratic radicals. ([#29829](https://github.com/sympy/sympy/pull/29829) by [@Woodman04](https://github.com/Woodman04))
 
   * Improved `manualintegrate` by using `ratint` as a fallback when partial fraction decomposition cannot proceed further. ([#30144](https://github.com/sympy/sympy/pull/30144) by [@Woodman04](https://github.com/Woodman04))
