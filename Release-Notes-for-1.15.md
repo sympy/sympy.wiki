@@ -184,6 +184,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Sped up Max/Min by pruning the number of pairwise comparisons between arguments ([#30182](https://github.com/sympy/sympy/pull/30182) by [@cckolon](https://github.com/cckolon))
+
   * Fixed a bug where expressions like `asec(-csc(e))` evaluated incorrectly as `asec(csc(e))`. ([#29711](https://github.com/sympy/sympy/pull/29711) by [@mncrftfrcnm](https://github.com/mncrftfrcnm))
 
   * Enabled closed-form expressions for the n-th derivatives of `sin`, `cos`, `sinh`, `cosh`, and `log`. ([#29394](https://github.com/sympy/sympy/pull/29394) by [@haru-44](https://github.com/haru-44))
