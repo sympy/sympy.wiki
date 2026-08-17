@@ -216,6 +216,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Added support for Chebyshev binomial differentials in `manualintegrate`. ([#30161](https://github.com/sympy/sympy/pull/30161) by [@Woodman04](https://github.com/Woodman04))
+
   * Fixed a bug where `manualintegrate` could hang indefinitely on integrands combining `exp` with trig/hyperbolic functions having quadratic arguments. ([#30079](https://github.com/sympy/sympy/pull/30079) by [@salastro](https://github.com/salastro))
 
   * Improved `manualintegrate` by adding Euler substitution support for expressions involving quadratic radicals. ([#29829](https://github.com/sympy/sympy/pull/29829) by [@Woodman04](https://github.com/Woodman04))
