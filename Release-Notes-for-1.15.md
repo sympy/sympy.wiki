@@ -218,6 +218,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Improved manual integration of trigonometric powers and products, including affine arguments and higher powers of tangent and cotangent. ([#30301](https://github.com/sympy/sympy/pull/30301) by [@asmeurer](https://github.com/asmeurer) and [@Woodman04](https://github.com/Woodman04))
+
+  * Fixed incorrect trigonometric rewrites and improved performance for large trigonometric products. ([#30301](https://github.com/sympy/sympy/pull/30301) by [@asmeurer](https://github.com/asmeurer) and [@Woodman04](https://github.com/Woodman04))
+
   - Fix a crash when integrating `diff(exp(1/log(x))/log(x))` ([#30180](https://github.com/sympy/sympy/pull/30180) by [@asmeurer](https://github.com/asmeurer))
 
   * Added support for Chebyshev binomial differentials in `manualintegrate`. ([#30161](https://github.com/sympy/sympy/pull/30161) by [@Woodman04](https://github.com/Woodman04))
