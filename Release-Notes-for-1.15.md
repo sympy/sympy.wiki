@@ -70,6 +70,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
+  * Fixed the order of a PermutationGroup to always return a Python integer instead of a SymPy integer. ([#30267](https://github.com/sympy/sympy/pull/30267) by [@ForeverHaibara](https://github.com/ForeverHaibara))
+
   * Added the `CharacterTable` class and supports for computing character tables of permutation groups using Dixon's algorithm. Permutation groups now have a `character_table` method to return this. ([#30109](https://github.com/sympy/sympy/pull/30109) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
   * Fixed several aliasing bugs ([#29492](https://github.com/sympy/sympy/pull/29492) by [@bilichboris](https://github.com/bilichboris))
