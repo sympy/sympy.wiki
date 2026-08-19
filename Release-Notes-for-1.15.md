@@ -218,6 +218,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  - Fix a crash when integrating `diff(exp(1/log(x))/log(x))` ([#30180](https://github.com/sympy/sympy/pull/30180) by [@asmeurer](https://github.com/asmeurer))
+
   * Added support for Chebyshev binomial differentials in `manualintegrate`. ([#30161](https://github.com/sympy/sympy/pull/30161) by [@Woodman04](https://github.com/Woodman04))
 
   * Fixed a bug where `manualintegrate` could hang indefinitely on integrands combining `exp` with trig/hyperbolic functions having quadratic arguments. ([#30079](https://github.com/sympy/sympy/pull/30079) by [@salastro](https://github.com/salastro))
