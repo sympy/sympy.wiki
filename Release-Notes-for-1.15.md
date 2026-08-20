@@ -220,6 +220,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Add piecewise degenerate cases for special functions. ([#30165](https://github.com/sympy/sympy/pull/30165) by [@salastro](https://github.com/salastro))
+
   * Add integral related to Owen's T function. ([#30143](https://github.com/sympy/sympy/pull/30143) by [@salastro](https://github.com/salastro))
 
   * Improved manual integration of trigonometric powers and products, including affine arguments and higher powers of tangent and cotangent. ([#30301](https://github.com/sympy/sympy/pull/30301) by [@asmeurer](https://github.com/asmeurer) and [@Woodman04](https://github.com/Woodman04))
