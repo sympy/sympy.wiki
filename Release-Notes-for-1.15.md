@@ -343,6 +343,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
+  * Added support for ast.Sub and ast.Pow nodes when EvaluateFalseTransformer visits ast.USub. ([#30296](https://github.com/sympy/sympy/pull/30296) by [@SimonAllais](https://github.com/SimonAllais))
+
   * Implemented a new lark-based SMT-LIB parser. ([#29928](https://github.com/sympy/sympy/pull/29928) by [@asmeurer](https://github.com/asmeurer) and [@SujalKumar06](https://github.com/SujalKumar06))
 
   * Fixed a bug in the lark LaTeX parser where implicit multiplication
