@@ -494,6 +494,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Refactor the prs related methods in rings.py to work on dictionaries rather than on PolyElement objects ([#30237](https://github.com/sympy/sympy/pull/30237) by [@luca-berton1](https://github.com/luca-berton1))
+
   * When `n = 2`, `rs_nth_root` (which usually computes the inverse `n`th root then reciprocates) now multiplies the inverse by the original instead of reciprocating. ([#30288](https://github.com/sympy/sympy/pull/30288) by [@DroneBetter](https://github.com/DroneBetter))
 
   * refactor the heuristicgcd algorithm so that it works on the smp data structure, and not on PolyElement objects ([#30242](https://github.com/sympy/sympy/pull/30242) by [@luca-berton1](https://github.com/luca-berton1))
