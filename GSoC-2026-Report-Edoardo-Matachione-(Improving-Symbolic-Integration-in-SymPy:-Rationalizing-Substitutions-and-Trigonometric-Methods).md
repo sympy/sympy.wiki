@@ -1,6 +1,6 @@
 ## Project Overview
 
-The purpose of this project is to improve the capabilities of SymPy's `manualintegrate` module, with a particular focus on algebraic and trigonometric functions, namely areas where the algorithms currently implemented in SymPy, such as Risch, are weaker. This has made it possible to solve several new families of integrals and, in many cases, to produce simpler outputs more quickly.
+The purpose of this 175-hour project is to improve the capabilities of SymPy's `manualintegrate` module, with a particular focus on algebraic and trigonometric functions, namely areas where the algorithms currently implemented in SymPy, such as Risch, are weaker. This has made it possible to solve several new families of integrals and, in many cases, to produce simpler outputs more quickly.
 
 Initially, the proposal also included the creation of a new module for contour integration. However, together with the mentors, it was decided to keep the work focused on `manualintegrate`. Handling the family of integrals that can be solved symbolically in this way would have required relying on functions such as `solve`, which can become computationally expensive and difficult to handle reliably for general symbolic expressions. It would also have implied changes to the integral dispatching algorithm, which already requires refactoring, as pointed out in various discussions and issues.
 
