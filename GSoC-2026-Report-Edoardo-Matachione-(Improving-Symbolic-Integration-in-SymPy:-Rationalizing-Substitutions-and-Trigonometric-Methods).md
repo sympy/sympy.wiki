@@ -69,6 +69,10 @@ while previously `manualintegrate` mainly handled the case $n=1$. This allows mo
 
 All these changes, together with the Euler substitutions, made it possible to remove and replace the deprecated `trig_substitution_rule` in [PR #30250](https://github.com/sympy/sympy/pull/30250), which, as highlighted in [issue #29895](https://github.com/sympy/sympy/issues/29895), had several problems. This further improved the performance of the `manualintegrate` module, preventing some integrals from getting stuck during integration.
 
+#### 2. Added `ratint` as a fallback in `manualintegrate`
+
+Since `manualintegrate` now includes several rationalizing substitutions, which make it possible to solve integrals that were previously left unevaluated, support for calling `ratint` as a fallback was added in [PR #30144](https://github.com/sympy/sympy/pull/30144). This allows rational integrals produced by these substitutions to be handled directly when the existing manual rules cannot proceed further.
+
 #### 3. Improved `ratint` performance
 
 In [PR #30321](https://github.com/sympy/sympy/pull/30321), a small change was introduced to significantly speed up `ratint` for several rational integrals. In particular, an obsolete option that forced polynomial computations to use the slower `EX` domain was removed, allowing SymPy to rely on its current domain inference instead. This can substantially reduce the integration time for expressions with symbolic coefficients.
