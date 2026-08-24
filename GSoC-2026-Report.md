@@ -15,7 +15,7 @@ Report: link to your final report on the wiki
 
 Application: https://github.com/sympy/sympy/wiki/GSOC-2026-Application-Zehao-Zhang:-Group-Representation-Theory-and-Character-Tables
 
-Blog: 
+Blog: https://foreverhaibara.github.io/#/blog/GSoC-2026-character-table
 
 Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report-Zehao-Zhang:-Group-Representation-Theory-and-Character-Tables
 
