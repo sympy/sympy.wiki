@@ -20,3 +20,12 @@ Blog: https://foreverhaibara.github.io/#/blog/GSoC-2026-character-table
 Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report-Zehao-Zhang:-Group-Representation-Theory-and-Character-Tables
 
 ---
+
+### Edoardo Matachione (Improving Symbolic Integration in SymPy: Rationalizing Substitutions and Trigonometric Methods): Aaron Meurer, Francesco Bonazzi
+
+Application: https://github.com/sympy/sympy/wiki/GSoC-2026-Application-Edoardo-Matachione:-Enhancing-SymPy%E2%80%99s-Integral-Module:-Rationalizing-Substitutions-and-Contour-Integration
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report-Edoardo-Matachione-(Improving-Symbolic-Integration-in-SymPy:-Rationalizing-Substitutions-and-Trigonometric-Methods)
+
+---
+
