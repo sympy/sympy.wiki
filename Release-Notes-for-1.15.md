@@ -222,6 +222,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Added Weierstrass, sine, cosine, and tangent substitutions for integrating rational functions of trigonometric expressions. ([#30172](https://github.com/sympy/sympy/pull/30172) by [@Woodman04](https://github.com/Woodman04))
+
   * Add piecewise degenerate cases for special functions. ([#30165](https://github.com/sympy/sympy/pull/30165) by [@salastro](https://github.com/salastro))
 
   * Add integral related to Owen's T function. ([#30143](https://github.com/sympy/sympy/pull/30143) by [@salastro](https://github.com/salastro))
