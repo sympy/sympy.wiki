@@ -222,6 +222,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Improved ``manualintegrate`` support for rational trigonometric integrals using Bioche substitutions. ([#30323](https://github.com/sympy/sympy/pull/30323) by [@Woodman04](https://github.com/Woodman04))
+
+  * Added support for multiple-angle arguments, commensurable frequencies and phases, and a tangent half-angle fallback. ([#30323](https://github.com/sympy/sympy/pull/30323) by [@Woodman04](https://github.com/Woodman04))
+
   * Added Weierstrass, sine, cosine, and tangent substitutions for integrating rational functions of trigonometric expressions. ([#30172](https://github.com/sympy/sympy/pull/30172) by [@Woodman04](https://github.com/Woodman04))
 
   * Add piecewise degenerate cases for special functions. ([#30165](https://github.com/sympy/sympy/pull/30165) by [@salastro](https://github.com/salastro))
