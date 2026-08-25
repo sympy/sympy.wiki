@@ -500,6 +500,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed a crash (``TypeError: Invalid NaN comparison``) in ``subresultants_pg`` and ``modified_subresultants_pg`` for polynomials having a common factor. ([#30331](https://github.com/sympy/sympy/pull/30331) by [@morluto](https://github.com/morluto))
+
   * Added Zippel's GCD algorithm for sparse polynomials. ([#30227](https://github.com/sympy/sympy/pull/30227) by [@luca-berton1](https://github.com/luca-berton1))
 
   * Refactor the prs related methods in rings.py to work on dictionaries rather than on PolyElement objects ([#30237](https://github.com/sympy/sympy/pull/30237) by [@luca-berton1](https://github.com/luca-berton1))
