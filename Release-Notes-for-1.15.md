@@ -625,6 +625,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  - Fix a crash that could happen printing expressions with `nan`. ([#30344](https://github.com/sympy/sympy/pull/30344) by [@asmeurer](https://github.com/asmeurer))
+
   * Fixed the Mathematica code printer to translate ``lerchphi`` to ``HurwitzLerchPhi`` instead of ``LerchPhi``. ([#29981](https://github.com/sympy/sympy/pull/29981) by [@Sreekant13](https://github.com/Sreekant13))
 
   * Added new options to `latex` customizing interval delimiters. ([#29953](https://github.com/sympy/sympy/pull/29953) by [@SimonAllais](https://github.com/SimonAllais))
