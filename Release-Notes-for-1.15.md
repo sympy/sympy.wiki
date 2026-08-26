@@ -188,6 +188,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Refined numerical calculation for owens_t and Li in cases of strong cancellation where loss of accuracy can become significant. ([#30347](https://github.com/sympy/sympy/pull/30347) by [@kadirb4rut](https://github.com/kadirb4rut))
+
   * Fixed the order of `besseli` in `airyaiprime(z).rewrite(besseli)` for generic arguments (was `-1/3` instead of `-2/3`). ([#30350](https://github.com/sympy/sympy/pull/30350) by [@SaxdaAnhalta](https://github.com/SaxdaAnhalta))
 
   * Add `owens_t` function. ([#30143](https://github.com/sympy/sympy/pull/30143) by [@salastro](https://github.com/salastro))
