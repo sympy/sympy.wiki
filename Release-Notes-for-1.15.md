@@ -639,6 +639,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * `ArrayTensorProduct` and `ArrayAdd` are now printed with tensor-product notation (`A \boxtimes B` in LaTeX, `A⊠B` in unicode pretty printing) instead of raw functional form. ([#30274](https://github.com/sympy/sympy/pull/30274) by [@Upabjojr](https://github.com/Upabjojr))
+
   - Fix a crash that could happen printing expressions with `nan`. ([#30344](https://github.com/sympy/sympy/pull/30344) by [@asmeurer](https://github.com/asmeurer))
 
   * Fixed the Mathematica code printer to translate ``lerchphi`` to ``HurwitzLerchPhi`` instead of ``LerchPhi``. ([#29981](https://github.com/sympy/sympy/pull/29981) by [@Sreekant13](https://github.com/Sreekant13))
