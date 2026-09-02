@@ -750,6 +750,10 @@ There are many changes in 1.15.0 (see below).
   * Removed XFAIL decorator from test_samplingE in stats/tests/test_rv.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
 
 * tensor
+  * Fixed `ArrayTensorProduct` silently computing a wrong shape when an argument was a `Mul` containing an array factor (e.g. `2*ArraySymbol(...)`); such arguments are now split into scalar coefficient and array part. ([#30275](https://github.com/sympy/sympy/pull/30275) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * `ArrayTensorProduct.doit()` now merges scalar (rank-0) arguments into a single leading scalar factor, returning `ZeroArray` for a zero coefficient. ([#30275](https://github.com/sympy/sympy/pull/30275) by [@Upabjojr](https://github.com/Upabjojr))
+
   * `TensAdd.doit` now returns `Add` if none of the arguments are `TensExpr`. ([#29573](https://github.com/sympy/sympy/pull/29573) by [@Kishore96in](https://github.com/Kishore96in))
 
   * Fixed issue where `TensMul.doit` would sometimes need to be called twice to obtain a stable form. ([#29575](https://github.com/sympy/sympy/pull/29575) by [@Kishore96in](https://github.com/Kishore96in))
