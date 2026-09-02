@@ -750,6 +750,10 @@ There are many changes in 1.15.0 (see below).
   * Removed XFAIL decorator from test_samplingE in stats/tests/test_rv.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
 
 * tensor
+  * `ArrayAdd.doit()` now collects addends that are equal up to a scalar coefficient (e.g. `T + T` becomes `2*T`, cancelling terms give `ZeroArray`). ([#30276](https://github.com/sympy/sympy/pull/30276) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added `collect_tensor_products()`, which collects sums of tensor products differing in a single factor by multilinearity (`A⊗B + A⊗C` becomes `A⊗(B + C)`). ([#30276](https://github.com/sympy/sympy/pull/30276) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Fixed `ArrayTensorProduct` silently computing a wrong shape when an argument was a `Mul` containing an array factor (e.g. `2*ArraySymbol(...)`); such arguments are now split into scalar coefficient and array part. ([#30275](https://github.com/sympy/sympy/pull/30275) by [@Upabjojr](https://github.com/Upabjojr))
 
   * `ArrayTensorProduct.doit()` now merges scalar (rank-0) arguments into a single leading scalar factor, returning `ZeroArray` for a zero coefficient. ([#30275](https://github.com/sympy/sympy/pull/30275) by [@Upabjojr](https://github.com/Upabjojr))
