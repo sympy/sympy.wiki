@@ -56,6 +56,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * calculus
+  * Use intermediate value theorem in `function_range`. ([#30371](https://github.com/sympy/sympy/pull/30371) by [@11350613](https://github.com/11350613))
+
   * util.py have additional RootOf object handler. ([#29085](https://github.com/sympy/sympy/pull/29085) by [@shahid-rahaman](https://github.com/shahid-rahaman))
 
   * Fixed [is_monotonic](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/calculus/singularities.py:362:0-430:62) and related functions to verify continuity before checking monotonicity. Functions with poles or discontinuities now correctly return `False`. ([#28590](https://github.com/sympy/sympy/pull/28590) by [@jhaayushkumar](https://github.com/jhaayushkumar))
