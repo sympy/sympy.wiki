@@ -232,6 +232,18 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Add new `max_depth` option to `integral_steps` to cap depth reached in subintegrals steps. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Add new `branch` option to `integral_steps` to toggle the exploration of branching alternatives. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added support for integrals of the forms `p(x)*sin/cos(q(x))` and `p(x)*sin(q(x))*cos(r(x))`; where `p(x)` is a polynomial, and `q(x)` and `r(x)` are polynomial of the second degree. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Fixed a bug where `manualintegrate` could hang indefinitely on integrands combining `exp` with trig/hyperbolic functions having quadratic arguments. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Recognize additional u-substitution opportunities of linear expressions. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
+
+  * Fixed a bug where `manualintegrate` could hang indefinitely on integrands of rational functions of exponentials. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
+
   * Improved ``manualintegrate`` support for rational trigonometric integrals using Bioche substitutions. ([#30323](https://github.com/sympy/sympy/pull/30323) by [@Woodman04](https://github.com/Woodman04))
 
   * Added support for multiple-angle arguments, commensurable frequencies and phases, and a tangent half-angle fallback. ([#30323](https://github.com/sympy/sympy/pull/30323) by [@Woodman04](https://github.com/Woodman04))
