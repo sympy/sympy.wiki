@@ -67,9 +67,9 @@ Experience gained:
 
 Example unresolved integral:
 
-\[
+$$
 \int \frac{\log(x+1)}{x(x+1)} \, dx
-\]
+$$
 
 Related issues:
 
