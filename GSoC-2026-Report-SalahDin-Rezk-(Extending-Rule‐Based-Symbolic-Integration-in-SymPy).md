@@ -263,7 +263,7 @@ $$
 G(z) = F(z)^2 R(z),
 $$
 
-and the proof of
+and the fact that
 
 $$
 \frac{d}{dz} \frac{F(z)\sqrt{R(z)}}{\sqrt{G(z)}} = 0,
