@@ -198,7 +198,7 @@ $$
 
 - Adopting this architecture opened the door to fixing several long-standing bugs at once ([#30223](https://github.com/sympy/sympy/issues/30223), [#30087](https://github.com/sympy/sympy/issues/30087), [#30014](https://github.com/sympy/sympy/issues/30014), [#30064](https://github.com/sympy/sympy/issues/30064), [#30070](https://github.com/sympy/sympy/issues/30070), [#30071](https://github.com/sympy/sympy/issues/30071), [#29999](https://github.com/sympy/sympy/issues/29999)) on the new PR. It took four rounds of review, each improving it ever so slightly, including a differential test against 14,613 RUBI integrals: the new architecture solved them in 6,730 seconds of CPU time against 9,027 seconds on the old one, 1.34x faster, with only one remaining timeout instead of seven. The project's ASV benchmark suite, comparing master (`481e67f7`) against the PR (`406f4e59`), shows the same pattern in more detail:
 
-  | Integral | Order / family | Before | After | Speed factor |
+  | Integral | Order / family | Before | After | Improvement |
   |---|---|---|---|---|
   | $x^n\cos(x)e^{x/4}$ | $n=2$ | 274±3ms | 139±1ms | 1.97x faster |
   | $x^n\cos(x)e^{x/4}$ | $n=3$ | 381±2ms | 173±1ms | 2.20x faster |
@@ -215,7 +215,7 @@ $$
   | $P_n(x)$ | Laguerre | 74.5±0.6μs | 202±4μs | 2.71x slower |
   | $P_n(x)$ | Legendre | 88.3±3μs | 234±2μs | 2.65x slower |
 
-  | Integral | Before | After | Speed factor |
+  | Integral | Before | After | Improvement |
   |---|---|---|---|
   | $\mathrm{Chi}(x)\,\mathrm{Shi}(x)$ | 1.31±0.01s | 522±6ms | 2.51x faster |
   | $\mathrm{Ci}(x)\,\mathrm{Si}(x)$ | 908±3ms | 419±3ms | 2.17x faster |
