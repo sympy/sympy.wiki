@@ -357,3 +357,19 @@ While extending `manualintegrate`, the following gaps and bugs in integration we
 - **The special-function integrals still open.** Several of the issues above (`x/sin(x)`, `1/sqrt(x+1/x)`, loggamma) have a known reduction to a solvable form but no rule implementing it yet.
 
 - **Rule ordering is still probably not optimal.** It could be more useful to use the RUBI survey coverage as a loss function instead of time taken on the test suite for "statical rule reordering".
+
+## References
+
+- Baader, F., & Nipkow, T. (1998). *Term rewriting and all that*. Cambridge University Press.
+
+- Brychkov, Y. A., & Savischenko, N. V. (2015). Some properties of the Owen T-function. *Integral Transforms and Special Functions*. Advance online publication. <https://doi.org/10.1080/10652469.2015.1111889>
+
+- Fitting, M. (1996). *First-order logic and automated theorem proving* (2nd ed.). Springer.
+
+- National Institute of Standards and Technology. (2010). *NIST digital library of mathematical functions*. Retrieved September 5, 2026, from <https://dlmf.nist.gov>
+
+- Ng, E. W., & Geller, M. (1969). A table of integrals of the error functions. *Journal of Research of the National Bureau of Standards, Section B: Mathematical Sciences, 73B*(1). <https://nvlpubs.nist.gov/nistpubs/jres/73b/jresv73bn1p1_a1b.pdf>
+
+- Rich, A., Scheibe, P., & Abbasi, N. M. (2018). Rule-based integration: An extensive system of symbolic integration rules. *Journal of Open Source Software, 3*(32), 1073. <https://doi.org/10.21105/joss.01073>
+
+- Weisstein, E. W. (1999). *Wolfram MathWorld*. Wolfram Research. Retrieved September 5, 2026, from <https://mathworld.wolfram.com>
