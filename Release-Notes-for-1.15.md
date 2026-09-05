@@ -56,6 +56,9 @@ There are many changes in 1.15.0 (see below).
 
 
 * calculus
+  * Fixed apply_finite_diff raising TypeError when x_list or y_list
+    is a map object or other non-list iterable. ([#30385](https://github.com/sympy/sympy/pull/30385) by [@shkusaid](https://github.com/shkusaid))
+
   * Use intermediate value theorem in `function_range`. ([#30371](https://github.com/sympy/sympy/pull/30371) by [@11350613](https://github.com/11350613))
 
   * util.py have additional RootOf object handler. ([#29085](https://github.com/sympy/sympy/pull/29085) by [@shahid-rahaman](https://github.com/shahid-rahaman))
