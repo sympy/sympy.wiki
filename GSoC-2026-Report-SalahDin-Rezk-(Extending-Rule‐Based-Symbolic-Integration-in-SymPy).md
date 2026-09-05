@@ -91,6 +91,11 @@ $$
 have a closed form in terms of Owen's T function, `T(h,a)`, which SymPy did not implement at all. This was solved in two steps:
 
 - [PR #30137](https://github.com/sympy/sympy/pull/30137) added `owens_t` to `sympy.functions.special.error_functions`.
+
+$$
+    T(h, a) = \frac{1}{2\pi} \int_{0}^{a} \frac{e^{-\frac{1}{2}h^2(1+t^2)}}{1+t^2} dt
+$$
+
 - [PR #30143](https://github.com/sympy/sympy/pull/30143), depending on the former, added an `OwenTRule` to `manualintegrate` implementing
 
 $$
