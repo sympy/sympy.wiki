@@ -320,7 +320,7 @@ Out[2]:
    0
 ```
 
-## Side-contributions
+## Side projects
 
 Two personal tools, outside the `sympy/sympy` repository, grew out of debugging needs during this project.
 
