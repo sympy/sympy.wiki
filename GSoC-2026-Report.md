@@ -29,3 +29,15 @@ Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report-Edoardo-Matachione-
 
 ---
 
+
+---
+
+### SalahDin Rezk (Extending Rule-Based Symbolic Integration in SymPy): Aaron Meurer, Francesco Bonazzi
+
+Application: https://github.com/sympy/sympy/wiki/Extending-Rule%E2%80%90Based-Symbolic-Integration-in-SymPy
+
+Blog: https://www.salastro.xyz/focus/gsoc
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report-SalahDin-Rezk-(Extending-Rule%E2%80%90Based-Symbolic-Integration-in-SymPy)
+
+---
