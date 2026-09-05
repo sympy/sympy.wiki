@@ -107,7 +107,7 @@ Google Summer of Code
 * [[GSoC Ideas]] -- List of ideas for GSoC project proposals and list of potential mentors which is updated annually.
 * [[GSoC Application Template]] -- Application template (copy into a new page and edit)
 * [[GSoC 2026 Current Applications]]
-* Reports
+* [GSoC 2026 Current Reports](/sympy/sympy/wiki/GSoC-2026-Report)
 
 License [[SymPy|http://sympy.org]]
 =======
