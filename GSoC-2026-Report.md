@@ -41,3 +41,12 @@ Blog: https://www.salastro.xyz/focus/gsoc
 Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report-SalahDin-Rezk-(Extending-Rule%E2%80%90Based-Symbolic-Integration-in-SymPy)
 
 ---
+
+---
+### Sujal Jayant Kumar (Enhancing Assumptions via EUF Integration, LRA Robustness, and Property‐Based Testing): Tilo Reneau-Cardoso, Aaron Meurer
+
+Application: [Enhancing Assumptions via EUF Integration, LRA Robustness, and Property-Based Testing](https://drive.google.com/file/d/12sOocdxNUTsieGMxxQY6P34Z-aWrnBst/view?usp=drive_link)
+
+Blog: https://sujalkumar06.github.io/blog/
+
+Report: https://github.com/sympy/sympy/wiki/GSoC-2026-Report:-Sujal-Jayant-Kumar-(Enhancing-Assumptions-via-EUF-Integration,-LRA-Robustness,-and-Property%E2%80%90Based-Testing)
