@@ -217,10 +217,10 @@ $$
 
   | Integral | Before | After | Improvement |
   |---|---|---|---|
-  | $\mathrm{Chi}(x)\,\mathrm{Shi}(x)$ | 1.31±0.01s | 522±6ms | 2.51x faster |
-  | $\mathrm{Ci}(x)\,\mathrm{Si}(x)$ | 908±3ms | 419±3ms | 2.17x faster |
-  | $\mathrm{Ei}(x)\,\mathrm{Shi}(x)$ | 9.22±0.04s | 623±7ms | 14.8x faster |
-  | $\mathrm{Ei}(x)\,\mathrm{Si}(x)$ | 43.5±0.03s | 1.08±0.01s | 40.3x faster |
+  | $\mathrm{Chi}(x)\mathrm{Shi}(x)$ | 1.31±0.01s | 522±6ms | 2.51x faster |
+  | $\mathrm{Ci}(x)\mathrm{Si}(x)$ | 908±3ms | 419±3ms | 2.17x faster |
+  | $\mathrm{Ei}(x)\mathrm{Shi}(x)$ | 9.22±0.04s | 623±7ms | 14.8x faster |
+  | $\mathrm{Ei}(x)\mathrm{Si}(x)$ | 43.5±0.03s | 1.08±0.01s | 40.3x faster |
   | $\mathrm{erf}(x)\log(x)$ | 2.16±0.01s | 196±3ms | 11.0x faster |
   | $x(\cos(x^2)+1)e^{\cos(x^2)}\sin(x^2)$ | 854±10ms | 58.7±1ms | 14.5x faster |
   | $x^3(x^4+1)^2 e^{-x^4}$ | 1.28±0.01s | 135±3ms | 9.48x faster |
