@@ -151,10 +151,10 @@ $$
 - Recognizing `W(x)` (`LambertW`) itself as a valid substitution target: `manual_subs` in `substitution_rule` never tried `u=W(x)`, so integrals such as
 
 $$
-\int p(x)W(x)dx, \qquad \int \frac{x^m}{W(x)^n}dx, \qquad \int \frac{x^n}{W(x)+y}dx,
+\int p(x)W(x)dx, \qquad \int \frac{p(x)}{W(x)^n}dx, \qquad \int \frac{p(x)}{W(x)+y}dx,
 $$
 
-  with `p` a polynomial and `m,n` integers, were left unevaluated. [PR #30416](https://github.com/sympy/sympy/pull/30416) extends the substitution search to try it. SymPy's simplifier cannot yet reduce `W(x)*e**W(x)=x`, so some intermediate results come out unsimplified compared to what `heurisch` would give directly, though this doesn't change `integrate()`'s final answer since `heurisch` already runs before `manualintegrate` for these cases while extending solutions to integrals `heurisch` cannot tackle.
+  with `p` a polynomial and `n` is an integer, were left unevaluated. [PR #30416](https://github.com/sympy/sympy/pull/30416) extends the substitution search to try it. SymPy's simplifier cannot yet reduce `W(x)*e**W(x)=x`, so some intermediate results come out unsimplified compared to what `heurisch` would give directly, though this doesn't change `integrate()`'s final answer since `heurisch` already runs before `manualintegrate` for these cases while extending solutions to integrals `heurisch` cannot tackle.
 
 ### `manualintegrate` new stateful solver generator-based architecture
 
@@ -343,7 +343,7 @@ While extending `manualintegrate`, the following gaps and bugs in integration we
 - [#30163](https://github.com/sympy/sympy/issues/30163): `integrate(1/sqrt(-z*sin(x)**2), x)` unevaluated.
 - [#30167](https://github.com/sympy/sympy/issues/30167): `integrate(x/(exp(x)-1), x)` unevaluated.
 - [#30260](https://github.com/sympy/sympy/issues/30260): `integrate(x/sin(x), x)` unevaluated.
-- [#30374](https://github.com/sympy/sympy/issues/30374): `integrate(1/sqrt(x+1/x), x)` unevaluated, even though a substitution reduces it to a solvable form.
+- [#30374](https://github.com/sympy/sympy/issues/30374): `integrate(1/sqrt(x+1/x), x)` unevaluated, even though rationalizing the radicand reduces it to a solvable form.
 
 ## Future work
 
