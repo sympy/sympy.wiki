@@ -194,7 +194,7 @@ $$
 
 <p align="center">
   <img height="600" alt="IntegrationSolver goal-state FSM" src="https://github.com/user-attachments/assets/dfd0c368-840d-4d90-b0de-611aee690992" />
-<\p>
+</p>
 
 - Adopting this architecture opened the door to fixing several long-standing bugs at once ([#30223](https://github.com/sympy/sympy/issues/30223), [#30087](https://github.com/sympy/sympy/issues/30087), [#30014](https://github.com/sympy/sympy/issues/30014), [#30064](https://github.com/sympy/sympy/issues/30064), [#30070](https://github.com/sympy/sympy/issues/30070), [#30071](https://github.com/sympy/sympy/issues/30071), [#29999](https://github.com/sympy/sympy/issues/29999)) on the new PR. It took four rounds of review, each improving it ever so slightly, including a differential test against 14,613 RUBI integrals: the new architecture solved them in 6,730 seconds of CPU time against 9,027 seconds on the old one, 1.34x faster, with only one remaining timeout instead of seven. The project's ASV benchmark suite, comparing master (`481e67f7`) against the PR (`406f4e59`), shows the same pattern in more detail:
 
