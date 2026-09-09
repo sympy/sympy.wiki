@@ -179,7 +179,7 @@ $$
 <img height="500" alt="PartsRule dynamic subgoal expansion for x times sin(x)" src="https://github.com/user-attachments/assets/d34224b9-3ef3-4a70-8d35-17bd3a5f6925" />
 </p>
 
-- The aforementioned architectures were "correct" but insanely invasive. They required deep rewrites of the current conceptual model, can cause regressions, and would make it hard to merge pre-refactor work. So instead Francesco proposed a generator-based architecture that uses `yield` statements to send back the subintegrals to a main manual integrator class that drive steps conditionally. [PR #30311](https://github.com/sympy/sympy/pull/30311) (merged) carried that design through to completion. `manualintegrate` now runs on an explicit `IntegrationSolver` with a bounded `max_depth`, memoization keyed by canonicalized goals, and an opt-in `branch` mode, replacing the old combinator pipeline. Its state is a single small class:
+- The aforementioned architectures were "correct" but insanely invasive. They required deep rewrites of the current conceptual model, can cause regressions, and would make it hard to merge pre-refactor work. So instead Francesco proposed a generator-based architecture that uses `yield` statements to send back the subintegrals to a main manual integrator class that drive steps conditionally. [PR #30311](https://github.com/sympy/sympy/pull/30311) carried that design through to completion. `manualintegrate` now runs on an explicit `IntegrationSolver` with a bounded `max_depth`, memoization keyed by canonicalized goals, and an opt-in `branch` mode, replacing the old combinator pipeline. Its state is a single small class:
 
 <p align="center">
   <img height="400" alt="IntegrationSolver class diagram" src="https://github.com/user-attachments/assets/2460c330-2188-4b0a-8f5e-f5ced83e24ff" />
@@ -232,7 +232,7 @@ $$
 
 - All PRs mentioned had unit tests for the range of cases they cover.
 
-- [PR #129](https://github.com/sympy/sympy_benchmarks/pull/129) on `sympy_benchmarks` (merged) added the `manualintegrate` benchmark suite used for the ASV table above: ten classes, deliberately heavier and more adversarial than the corresponding unit tests, targeting distinct parts of the rule dispatcher (cyclic-parts IBP, high trig powers, symbolic quadratic denominators forcing full `Piecewise` branching, special-function products via nested IBP, all eight orthogonal polynomial families at symbolic degree, substitution-search stress cases, and more), each with a `teardown` that differentiates the result back against the integrand so a fast but wrong answer can't pass without notice.
+- [PR #129](https://github.com/sympy/sympy_benchmarks/pull/129) on `sympy_benchmarks` added the `manualintegrate` benchmark suite used for the ASV table above: ten classes, deliberately heavier and more adversarial than the corresponding unit tests, targeting distinct parts of the rule dispatcher (cyclic-parts IBP, high trig powers, symbolic quadratic denominators forcing full `Piecewise` branching, special-function products via nested IBP, all eight orthogonal polynomial families at symbolic degree, substitution-search stress cases, and more), each with a `teardown` that differentiates the result back against the integrand so a fast but wrong answer can't pass without notice.
 
 - [PR #30042](https://github.com/sympy/sympy/pull/30042) added structured debug tracing through every `AtomicRule` and `RewriteRule`, needed to make sense of deeply nested rule calls once regressions started showing up in the rewrite above.
 
