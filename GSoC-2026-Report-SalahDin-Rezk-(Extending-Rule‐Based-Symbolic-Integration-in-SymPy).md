@@ -58,7 +58,8 @@ $$
 x^n e^{ax^2+b}\ln(x), \qquad x^n\sin(ax^2+b)\ln(x), \qquad x^n\cos(ax^2+b)\ln(x); \qquad n \in \mathbb{Z}
 $$
 
-  were unreachable because `parts_rule` only pattern-matched the whole expression i.e. the exact expression tree, not subexpressions i.e. parts of the expression tree. [PR #29988](https://github.com/sympy/sympy/pull/29988)  adds a `pull_out_dv` rule that, ahead of the ordinary LIATE choice, pulls `x*f(...)` out as `dv` instead of `f(...)` alone, for example `x*exp(-x**2)` instead of `exp(-x**2)`.
+  were unreachable because `parts_rule` only pattern-matched the whole expression i.e. the exact expression tree, not subexpressions i.e. parts of the expression tree. [PR #29988](https://github.com/sympy/sympy/pull/29988)  adds a `pull_out_dv` rule that, ahead of the ordinary LIATE choice, pulls `x*f(...)` out as `dv` instead of `f(...)` alone, for example `x*exp(-x**2)` instead of `exp(-x**2)`. This is helpful because we know in fact how to integrate `x*exp(-x**2)`, which for these cases will result in a terminating integration by parts in contrast to `exp(-x**2)`. As such, this rule only matches for `f(x**2)` instead of generic `f(x)`.
+
 
 - `manualintegrate` had no rule at all for the polygamma function (digamma being `polygamma(0, x)`), so
 
