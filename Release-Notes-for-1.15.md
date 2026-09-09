@@ -193,6 +193,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * The derivative of ``asech(x)`` is now correct for ``x < -1`` and matches the derivative of ``acosh(1/x)``. ([#30454](https://github.com/sympy/sympy/pull/30454) by [@utsab345](https://github.com/utsab345))
+
   - Added Jacobi theta functions with symbolic differentiation and mpmath-backed numerical evaluation. ([#30205](https://github.com/sympy/sympy/pull/30205) by [@HeskethGD](https://github.com/HeskethGD))
 
   * Fixed incorrect signs in ``li(z).rewrite(Shi)``, ``li(z).rewrite(Chi)``, and ``erfi(z).rewrite(expint)``. ([#30353](https://github.com/sympy/sympy/pull/30353) by [@SaxdaAnhalta](https://github.com/SaxdaAnhalta))
