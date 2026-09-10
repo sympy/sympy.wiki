@@ -417,6 +417,9 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug encountered in function `parse_expr` when parsing the Xor operator `^` with `evaluation=False`. ([#27966](https://github.com/sympy/sympy/pull/27966) by [@pasqo](https://github.com/pasqo))
 
 
+* physics.biomechanics
+  * Fixed incorrect rigid tendon dynamics equation when assuming $\alpha_{opt} = 0$ ([#30465](https://github.com/sympy/sympy/pull/30465) by [@chr0nikler](https://github.com/chr0nikler))
+
 * physics.continuum_mechanics
   * Updated the module to make it user friendly and to avoid passing support symbols to solve_for_reaction_loads() ([#28263](https://github.com/sympy/sympy/pull/28263) by [@saiudayagiri](https://github.com/saiudayagiri))
 
