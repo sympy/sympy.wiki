@@ -737,6 +737,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * A bug in dsolve's Riccati solver was fixed. Previously incorrect results might be returned for some degenerate cases of Riccati equations. ([#30512](https://github.com/sympy/sympy/pull/30512) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Removed the deprecated ``sympy.polys.solvers.RawMatrix`` ([#29887](https://github.com/sympy/sympy/pull/29887) by [@eendebakpt](https://github.com/eendebakpt))
 
   * Fixed attribute error when calling solve_linear with a plain python int. ([#29996](https://github.com/sympy/sympy/pull/29996) by [@piyush-003](https://github.com/piyush-003))
