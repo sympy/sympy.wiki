@@ -152,6 +152,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed the algebraicity check for powers with a zero base so that negative powers of zero are no longer incorrectly classified as algebraic. ([#30523](https://github.com/sympy/sympy/pull/30523) by [@Sunt-ing](https://github.com/Sunt-ing))
+
   * Added curry() method to Lambda ([#29997](https://github.com/sympy/sympy/pull/29997) by [@JosephMehdiyev](https://github.com/JosephMehdiyev) and [@krishnavbajoria02](https://github.com/krishnavbajoria02))
 
   * Improved type checker inference for arithmetic and relational operations with Expr and Number types. ([#29822](https://github.com/sympy/sympy/pull/29822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
