@@ -665,6 +665,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * folded function bases in Fortran powers which evaluate to a negative number are now parenthesized ([#30514](https://github.com/sympy/sympy/pull/30514) by [@utsab345](https://github.com/utsab345))
+
   * `ArrayTensorProduct` and `ArrayAdd` are now printed with tensor-product notation (`A \boxtimes B` in LaTeX, `A⊠B` in unicode pretty printing) instead of raw functional form. ([#30274](https://github.com/sympy/sympy/pull/30274) by [@Upabjojr](https://github.com/Upabjojr))
 
   - Fix a crash that could happen printing expressions with `nan`. ([#30344](https://github.com/sympy/sympy/pull/30344) by [@asmeurer](https://github.com/asmeurer))
