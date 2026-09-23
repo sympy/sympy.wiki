@@ -56,6 +56,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * calculus
+  * Corrected `domain` and return type annotations from `Interval` to `Set` in `continuous_domain` and `function_range` docstrings. ([#30525](https://github.com/sympy/sympy/pull/30525) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
+
   * Fixed apply_finite_diff raising TypeError when x_list or y_list
     is a map object or other non-list iterable. ([#30385](https://github.com/sympy/sympy/pull/30385) by [@shkusaid](https://github.com/shkusaid))
 
