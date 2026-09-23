@@ -753,6 +753,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed `nonlinsolve` dropping denominator restrictions from parametric solutions of rational systems. ([#30540](https://github.com/sympy/sympy/pull/30540) by [@paumartin2407](https://github.com/paumartin2407))
+
   * A bug in dsolve's Riccati solver was fixed. Previously incorrect results might be returned for some degenerate cases of Riccati equations. ([#30512](https://github.com/sympy/sympy/pull/30512) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Removed the deprecated ``sympy.polys.solvers.RawMatrix`` ([#29887](https://github.com/sympy/sympy/pull/29887) by [@eendebakpt](https://github.com/eendebakpt))
