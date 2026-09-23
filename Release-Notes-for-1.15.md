@@ -755,6 +755,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * `solve` no longer returns solutions that are outside the domain of a captured denominator, e.g. `solve(x/log(x), x)` now returns `[]` ([#30567](https://github.com/sympy/sympy/pull/30567) by [@5h4d0wn1k](https://github.com/5h4d0wn1k))
+
   * Fixed `nonlinsolve` dropping denominator restrictions from parametric solutions of rational systems. ([#30540](https://github.com/sympy/sympy/pull/30540) by [@paumartin2407](https://github.com/paumartin2407))
 
   * A bug in dsolve's Riccati solver was fixed. Previously incorrect results might be returned for some degenerate cases of Riccati equations. ([#30512](https://github.com/sympy/sympy/pull/30512) by [@oscarbenjamin](https://github.com/oscarbenjamin))
