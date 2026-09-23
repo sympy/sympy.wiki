@@ -675,6 +675,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Elementwise function application of matrix and array expressions is printed as `f` with a ring subscript, e.g. `exp_o(A)`, instead of a lambda. ([#30572](https://github.com/sympy/sympy/pull/30572) by [@Upabjojr](https://github.com/Upabjojr))
+
   * folded function bases in Fortran powers which evaluate to a negative number are now parenthesized ([#30514](https://github.com/sympy/sympy/pull/30514) by [@utsab345](https://github.com/utsab345))
 
   * `ArrayTensorProduct` and `ArrayAdd` are now printed with tensor-product notation (`A \boxtimes B` in LaTeX, `A⊠B` in unicode pretty printing) instead of raw functional form. ([#30274](https://github.com/sympy/sympy/pull/30274) by [@Upabjojr](https://github.com/Upabjojr))
