@@ -195,6 +195,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Fixed a bug where expansion variable was overwritten by argument when calculating series for sinc ([#30562](https://github.com/sympy/sympy/pull/30562) by [@cclaesson](https://github.com/cclaesson))
+
   * Switch Fibonacci polynomials and Tribonacci numbers/polynomials from direct recurrence to polynomial exponentiation by squaring ([#30452](https://github.com/sympy/sympy/pull/30452) by [@DroneBetter](https://github.com/DroneBetter))
 
   * `_bell_poly` (univariate Bell/Touchard polynomial) in `functions.combinatorial.numbers.bell` now performs its recurrence on lists instead of expressions. (This is about 100 times faster for `bell(192,x)`.) ([#30478](https://github.com/sympy/sympy/pull/30478) by [@DroneBetter](https://github.com/DroneBetter))
