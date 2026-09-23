@@ -58,6 +58,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * calculus
+  * Fixed `function_range` hanging for composed functions such as `sin(exp(x))`. ([#30515](https://github.com/sympy/sympy/pull/30515) by [@navya-141811](https://github.com/navya-141811))
+
   * Fixed `function_range` omitting values evaluated at isolated domain points with step discontinuities. ([#30511](https://github.com/sympy/sympy/pull/30511) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
   * Corrected `domain` and return type annotations from `Interval` to `Set` in `continuous_domain` and `function_range` docstrings. ([#30525](https://github.com/sympy/sympy/pull/30525) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
