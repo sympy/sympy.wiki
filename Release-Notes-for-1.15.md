@@ -755,6 +755,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * singularities are properly excluded when using `reduce_inequalities` and `reduce_rational_inequalities` ([#30530](https://github.com/sympy/sympy/pull/30530) by [@smichr](https://github.com/smichr))
+
+  * `solve_univariate_inequality` now handles non-`Symbol` generators consistently ([#30530](https://github.com/sympy/sympy/pull/30530) by [@smichr](https://github.com/smichr))
+
   * `solve` no longer returns solutions that are outside the domain of a captured denominator, e.g. `solve(x/log(x), x)` now returns `[]` ([#30567](https://github.com/sympy/sympy/pull/30567) by [@5h4d0wn1k](https://github.com/5h4d0wn1k))
 
   * Fixed `nonlinsolve` dropping denominator restrictions from parametric solutions of rational systems. ([#30540](https://github.com/sympy/sympy/pull/30540) by [@paumartin2407](https://github.com/paumartin2407))
