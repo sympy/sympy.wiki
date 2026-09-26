@@ -719,6 +719,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * series
+  * Fixed limit evaluation for expressions containing `Min` and `Max`. ([#30569](https://github.com/sympy/sympy/pull/30569) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
+
   * Fixed scaling of Landau `Order` terms under multiplication expansion around non-zero expansion points `x0 != 0`. ([#30575](https://github.com/sympy/sympy/pull/30575) by [@bansal-ishaan](https://github.com/bansal-ishaan) and [@smichr](https://github.com/smichr))
 
   * Fixed incorrect result for `limit(2**x, x, -oo)` which previously returned `oo` instead of `0`. ([#28148](https://github.com/sympy/sympy/pull/28148) by [@jatingaur18](https://github.com/jatingaur18))
