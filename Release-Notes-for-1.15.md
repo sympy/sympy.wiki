@@ -160,6 +160,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed `evalf` of hypergeometric sums (e.g. `Sum(1.9**x/factorial(x), (x, 0, oo))`) giving a wrong value because `hypsum` truncated a non-integral term ratio to an integer. ([#30591](https://github.com/sympy/sympy/pull/30591) by [@logoshopper](https://github.com/logoshopper) and [@Yi-111-a](https://github.com/Yi-111-a))
+
   * Fixed the algebraicity check for powers with a zero base so that negative powers of zero are no longer incorrectly classified as algebraic. ([#30523](https://github.com/sympy/sympy/pull/30523) by [@Sunt-ing](https://github.com/Sunt-ing))
 
   * Added curry() method to Lambda ([#29997](https://github.com/sympy/sympy/pull/29997) by [@JosephMehdiyev](https://github.com/JosephMehdiyev) and [@krishnavbajoria02](https://github.com/krishnavbajoria02))
