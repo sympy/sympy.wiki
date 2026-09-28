@@ -765,6 +765,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed `solveset` handling of relational expressions that are independent of the solving symbol. ([#30596](https://github.com/sympy/sympy/pull/30596) by [@paumartin2407](https://github.com/paumartin2407))
+
   * singularities are properly excluded when using `reduce_inequalities` and `reduce_rational_inequalities` ([#30530](https://github.com/sympy/sympy/pull/30530) by [@smichr](https://github.com/smichr))
 
   * `solve_univariate_inequality` now handles non-`Symbol` generators consistently ([#30530](https://github.com/sympy/sympy/pull/30530) by [@smichr](https://github.com/smichr))
