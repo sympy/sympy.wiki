@@ -825,6 +825,8 @@ There are many changes in 1.15.0 (see below).
   * Removed XFAIL decorator from test_samplingE in stats/tests/test_rv.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
 
 * tensor
+  * `ArrayAdd` no longer accepts scalar arguments. ([#30600](https://github.com/sympy/sympy/pull/30600) by [@Upabjojr](https://github.com/Upabjojr))
+
   * `ArrayTensorProduct` now extracts the scalar coefficients of its `MatrixExpr` arguments into a leading scalar argument, e.g. `ArrayTensorProduct(2*M, N)` becomes `ArrayTensorProduct(2, M, N)`; `convert_array_to_matrix` absorbs such coefficients back into the matrix expressions it recognizes. ([#30392](https://github.com/sympy/sympy/pull/30392) by [@Upabjojr](https://github.com/Upabjojr))
 
   * `ArrayAdd.doit()` now collects addends that are equal up to a scalar coefficient (e.g. `T + T` becomes `2*T`, cancelling terms give `ZeroArray`). ([#30276](https://github.com/sympy/sympy/pull/30276) by [@Upabjojr](https://github.com/Upabjojr))
