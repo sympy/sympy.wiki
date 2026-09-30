@@ -440,6 +440,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * physics.biomechanics
+  * Fixes a bunch of small documentation errors in "Introduction to Biomechanical Modeling" ([#30504](https://github.com/sympy/sympy/pull/30504) by [@chr0nikler](https://github.com/chr0nikler))
+
   * Fixed incorrect rigid tendon dynamics equation when assuming $\alpha_{opt} = 0$ ([#30465](https://github.com/sympy/sympy/pull/30465) by [@chr0nikler](https://github.com/chr0nikler))
 
 * physics.continuum_mechanics
