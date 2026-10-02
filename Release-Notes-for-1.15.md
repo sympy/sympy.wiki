@@ -160,6 +160,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed a bug in `is_eq` function ([#30642](https://github.com/sympy/sympy/pull/30642) by [@ameyakhyati](https://github.com/ameyakhyati))
+
   * ``arity()`` now returns proper sets (``Naturals``, ``Range``) for functions with ``*args`` instead of ``None``. ([#30453](https://github.com/sympy/sympy/pull/30453) by [@utsab345](https://github.com/utsab345))
 
   * Fixed `evalf` of hypergeometric sums (e.g. `Sum(1.9**x/factorial(x), (x, 0, oo))`) giving a wrong value because `hypsum` truncated a non-integral term ratio to an integer. ([#30591](https://github.com/sympy/sympy/pull/30591) by [@logoshopper](https://github.com/logoshopper) and [@Yi-111-a](https://github.com/Yi-111-a))
