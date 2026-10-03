@@ -354,6 +354,10 @@ There are many changes in 1.15.0 (see below).
   * Fixed unapplied `FunctionClass` objects not being recognized by `_can_print` in interactive printing. ([#30471](https://github.com/sympy/sympy/pull/30471) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
 * logic
+  * improved simplification of Relationals whether they are linear or not ([#30589](https://github.com/sympy/sympy/pull/30589) by [@smichr](https://github.com/smichr))
+
+  * preserving potentially indeterminate additive groups during simplification ([#30589](https://github.com/sympy/sympy/pull/30589) by [@smichr](https://github.com/smichr))
+
   * Fixed incorrect predicate encoding in the Z3 satisfiability backend that could produce invalid satisfiable models. ([#29858](https://github.com/sympy/sympy/pull/29858) by [@Shubhankar-Joshi2489](https://github.com/Shubhankar-Joshi2489), [@SujalKumar06](https://github.com/SujalKumar06), and [@TiloRC](https://github.com/TiloRC))
 
   * Fixed `IndexError` bug with `satisfiable` when `use_lra_theory` was set to True. ([#29729](https://github.com/sympy/sympy/pull/29729) by [@TiloRC](https://github.com/TiloRC))
