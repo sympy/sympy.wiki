@@ -350,6 +350,9 @@ There are many changes in 1.15.0 (see below).
   * Some improvements to the Risch algorithm that makes some integrals involving exponentials work now. ([#28428](https://github.com/sympy/sympy/pull/28428) by [@asmeurer](https://github.com/asmeurer))
 
 
+* interactive
+  * Fixed unapplied `FunctionClass` objects not being recognized by `_can_print` in interactive printing. ([#30471](https://github.com/sympy/sympy/pull/30471) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
+
 * logic
   * Fixed incorrect predicate encoding in the Z3 satisfiability backend that could produce invalid satisfiable models. ([#29858](https://github.com/sympy/sympy/pull/29858) by [@Shubhankar-Joshi2489](https://github.com/Shubhankar-Joshi2489), [@SujalKumar06](https://github.com/SujalKumar06), and [@TiloRC](https://github.com/TiloRC))
 
