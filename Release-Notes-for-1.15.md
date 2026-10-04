@@ -160,6 +160,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * improved assumption evaluation for expressions involving signed sums. ([#30636](https://github.com/sympy/sympy/pull/30636) by [@smichr](https://github.com/smichr))
+
   * Fixed a bug in `is_eq` function ([#30642](https://github.com/sympy/sympy/pull/30642) by [@ameyakhyati](https://github.com/ameyakhyati))
 
   * ``arity()`` now returns proper sets (``Naturals``, ``Range``) for functions with ``*args`` instead of ``None``. ([#30453](https://github.com/sympy/sympy/pull/30453) by [@utsab345](https://github.com/utsab345))
