@@ -864,6 +864,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * testing
+  * paths are now normalized when running doctests ([#30693](https://github.com/sympy/sympy/pull/30693) by [@Viranshul-P](https://github.com/Viranshul-P))
+
   * Added regression test for the Issue #16878. ([#28743](https://github.com/sympy/sympy/pull/28743) by [@leastloris](https://github.com/leastloris))
 
   * Fixed a bug of tests not working on windows environment. ([#28536](https://github.com/sympy/sympy/pull/28536) by [@luca-berton1](https://github.com/luca-berton1))
