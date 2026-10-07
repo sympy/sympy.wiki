@@ -263,6 +263,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed an infinite recursion bug in `manualintegrate` when integrating quotients of logarithmic and trigonometric functions. ([#30682](https://github.com/sympy/sympy/pull/30682) by [@ChanchalSh2005](https://github.com/ChanchalSh2005))
+
   * Add new `max_depth` option to `integral_steps` to cap depth reached in subintegrals steps. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
 
   * Add new `branch` option to `integral_steps` to toggle the exploration of branching alternatives. ([#30311](https://github.com/sympy/sympy/pull/30311) by [@salastro](https://github.com/salastro) and [@Upabjojr](https://github.com/Upabjojr))
