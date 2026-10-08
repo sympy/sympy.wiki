@@ -573,6 +573,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `lcm(0, 0)` now returns 0 instead of raising `ZeroDivisionError` with the pure-Python polynomial backend ([#30680](https://github.com/sympy/sympy/pull/30680) by [@Mrun25](https://github.com/Mrun25))
+
   * Poly.nth (via dmp_ground_nth) now strictly enforces the int requirement for N values ([#30673](https://github.com/sympy/sympy/pull/30673) by [@smichr](https://github.com/smichr))
 
   * Poly.nth no longer returns a result when any exponent in N is invalid. ([#30673](https://github.com/sympy/sympy/pull/30673) by [@smichr](https://github.com/smichr))
