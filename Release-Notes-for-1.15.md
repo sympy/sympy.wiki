@@ -577,6 +577,10 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `rs_nth_root` precision handling when the leading power is
+    factored out, so terms below the requested precision are no longer
+    dropped. ([#30699](https://github.com/sympy/sympy/pull/30699) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
+
   * `lcm(0, 0)` now returns 0 instead of raising `ZeroDivisionError` with the pure-Python polynomial backend ([#30680](https://github.com/sympy/sympy/pull/30680) by [@Mrun25](https://github.com/Mrun25))
 
   * Poly.nth (via dmp_ground_nth) now strictly enforces the int requirement for N values ([#30673](https://github.com/sympy/sympy/pull/30673) by [@smichr](https://github.com/smichr))
