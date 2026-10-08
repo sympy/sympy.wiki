@@ -774,6 +774,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * ``trigsimp`` now more actively avoids modifying terms unrelated to its transformations. ([#30605](https://github.com/sympy/sympy/pull/30605) by [@smichr](https://github.com/smichr))
+
   * Avoided constructing large intermediate integer powers when combining logarithms under a rational factor. ([#30534](https://github.com/sympy/sympy/pull/30534) by [@Sunt-ing](https://github.com/Sunt-ing))
 
   * Fixed a bug with fraction of unevaluated negative powers : they were evaluated when strict=True. ([#29915](https://github.com/sympy/sympy/pull/29915) by [@SimonAllais](https://github.com/SimonAllais))
