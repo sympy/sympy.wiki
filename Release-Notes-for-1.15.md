@@ -800,6 +800,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Removed redundant constant solutions from ODE results after applying initial conditions. ([#30702](https://github.com/sympy/sympy/pull/30702) by [@smichr](https://github.com/smichr))
+
   * Fixed `solveset` handling of relational expressions that are independent of the solving symbol. ([#30596](https://github.com/sympy/sympy/pull/30596) by [@paumartin2407](https://github.com/paumartin2407))
 
   * singularities are properly excluded when using `reduce_inequalities` and `reduce_rational_inequalities` ([#30530](https://github.com/sympy/sympy/pull/30530) by [@smichr](https://github.com/smichr))
