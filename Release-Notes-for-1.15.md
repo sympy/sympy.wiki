@@ -579,6 +579,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `rs_pow` precision calculation for negative powers of series with non-zero valuation, ensuring terms below requested precision are retained. ([#30706](https://github.com/sympy/sympy/pull/30706) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
+
   * Fixed `rs_nth_root` precision handling when the leading power is
     factored out, so terms below the requested precision are no longer
     dropped. ([#30699](https://github.com/sympy/sympy/pull/30699) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
