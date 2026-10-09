@@ -160,6 +160,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * as_base_exp output is now literally (self.base, self.exp) ([#26912](https://github.com/sympy/sympy/pull/26912) by [@smichr](https://github.com/smichr))
+
   * Fixed `is_algebraic` returning `False` for an unevaluated `Pow` with an
     infinite base and a negative exponent, such as
     `Pow(Pow(0, -1, evaluate=False), -1, evaluate=False)`. ([#30667](https://github.com/sympy/sympy/pull/30667) by [@Yi-111-a](https://github.com/Yi-111-a))
