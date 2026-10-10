@@ -67,7 +67,7 @@ There are many changes in 1.15.0 (see below).
   * Fixed apply_finite_diff raising TypeError when x_list or y_list
     is a map object or other non-list iterable. ([#30385](https://github.com/sympy/sympy/pull/30385) by [@shkusaid](https://github.com/shkusaid))
 
-  * Use intermediate value theorem in `function_range`. ([#30371](https://github.com/sympy/sympy/pull/30371) by [@11350613](https://github.com/11350613))
+  * Use the intermediate value theorem in `function_range`. ([#30371](https://github.com/sympy/sympy/pull/30371) by [@11350613](https://github.com/11350613))
 
   * util.py have additional RootOf object handler. ([#29085](https://github.com/sympy/sympy/pull/29085) by [@shahid-rahaman](https://github.com/shahid-rahaman))
 
@@ -627,7 +627,7 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug in `GroebnerBasis.reduce` that cause 'AttributeError' when raw python integers were passed to the function. ([#29896](https://github.com/sympy/sympy/pull/29896) by [@Prajwal712](https://github.com/Prajwal712))
 
-  * Fixed crash in `nonlinsolve([2 * s * c - 2 * sqrt(3) * c**2 + sqrt(3) * s - 3 * c, s**2 + c**2 - 1], [s, c])`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
+  * `nonlinsolve([2 * s * c - 2 * sqrt(3) * c**2 + sqrt(3) * s - 3 * c, s**2 + c**2 - 1], [s, c])` now returns `{(-1/2, -sqrt(3)/2), (1/2, -sqrt(3)/2), (-sqrt(3)/2, -1/2), (sqrt(3)/2, 1/2)}`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
 
   * Fixed bug in `dmp_mul_ground` that caused production of noncanonical zero when
      the multiplier is zero in a FF. ([#29719](https://github.com/sympy/sympy/pull/29719) by [@aasim-maverick](https://github.com/aasim-maverick))
