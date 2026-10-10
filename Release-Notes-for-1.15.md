@@ -366,6 +366,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed unapplied `FunctionClass` objects not being recognized by `_can_print` in interactive printing. ([#30471](https://github.com/sympy/sympy/pull/30471) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
 * logic
+  * Fixed handling of Boolean constants in `satisfiable` across SAT backends, preventing incorrect models and ensuring consistent results for trivially true and false expressions. ([#30715](https://github.com/sympy/sympy/pull/30715) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
+
   * improved simplification of Relationals whether they are linear or not ([#30589](https://github.com/sympy/sympy/pull/30589) by [@smichr](https://github.com/smichr))
 
   * preserving potentially indeterminate additive groups during simplification ([#30589](https://github.com/sympy/sympy/pull/30589) by [@smichr](https://github.com/smichr))
