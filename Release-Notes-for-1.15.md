@@ -217,6 +217,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * `bell(n,x)` now uses only `bell(n-1,x)` instead of all `n` preceding outputs; it is about 2^18 times faster at generating the first 512 terms. ([#30687](https://github.com/sympy/sympy/pull/30687) by [@DroneBetter](https://github.com/DroneBetter))
+
   * Fixed `acot(-x)` and `acoth(-x)` being rewritten to `-acot(x)` and `-acoth(x)`, which gave an incorrect result after substituting `x = 0`. ([#30590](https://github.com/sympy/sympy/pull/30590) by [@logoshopper](https://github.com/logoshopper) and [@Yi-111-a](https://github.com/Yi-111-a))
 
   * Fixed a bug where expansion variable was overwritten by argument when calculating series for sinc ([#30562](https://github.com/sympy/sympy/pull/30562) by [@cclaesson](https://github.com/cclaesson))
