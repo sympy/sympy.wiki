@@ -607,9 +607,9 @@ There are many changes in 1.15.0 (see below).
 
   * Improve computational efficiency of zero terms in _lin_eq2dict and thus linear_eq_to_matrix. ([#29830](https://github.com/sympy/sympy/pull/29830) by [@moorepants](https://github.com/moorepants))
 
-  * Fixed `rs_cosh_sinh` so that `rs_cosh_sinh(R(0), x, 5)` returns `(1, 0)`. ([#30103](https://github.com/sympy/sympy/pull/30103) by [@11350613](https://github.com/11350613))
+  * `rs_cosh_sinh(R(0), x, 5)` now returns `(1, 0)`. ([#30103](https://github.com/sympy/sympy/pull/30103) by [@11350613](https://github.com/11350613))
 
-  * Fixed `rs_cos_sin` so that `rs_cos_sin(R(0), x, 5)` returns `(1, 0)`. ([#30100](https://github.com/sympy/sympy/pull/30100) by [@11350613](https://github.com/11350613))
+  * `rs_cos_sin(R(0), x, 5)` now returns `(1, 0)`. ([#30100](https://github.com/sympy/sympy/pull/30100) by [@11350613](https://github.com/11350613))
 
   * Implemented `conjugate` and `adjoint` for `DDM`, `SDM`, `DFM`, `DomainMatrix`. ([#30012](https://github.com/sympy/sympy/pull/30012) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
@@ -617,7 +617,7 @@ There are many changes in 1.15.0 (see below).
 
   * Set the paramter `ss` to True by default for the constructor `cyclotomic_field, and removed the `gen` parameter. ([#30011](https://github.com/sympy/sympy/pull/30011) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
-  * Fixed `construct_domain` so that `construct_domain([x + oo])` returns `(EX, [EX(x + oo)])`. ([#30015](https://github.com/sympy/sympy/pull/30015) by [@11350613](https://github.com/11350613))
+  * `construct_domain([x + oo])` now returns `(EX, [EX(x + oo)])`. ([#30015](https://github.com/sympy/sympy/pull/30015) by [@11350613](https://github.com/11350613))
 
   * Implemented `ground_eigenvals` and `ground_eigenvects` for `DomainMatrix` to compute the eigenvalues or eigenvectors over the matrix domain. ([#29984](https://github.com/sympy/sympy/pull/29984) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
@@ -627,7 +627,7 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug in `GroebnerBasis.reduce` that cause 'AttributeError' when raw python integers were passed to the function. ([#29896](https://github.com/sympy/sympy/pull/29896) by [@Prajwal712](https://github.com/Prajwal712))
 
-  * Fixed a `NotInvertible` error when using `nonlinsolve`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
+  * Fixed crash in `nonlinsolve([2 * s * c - 2 * sqrt(3) * c**2 + sqrt(3) * s - 3 * c, s**2 + c**2 - 1], [s, c])`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
 
   * Fixed bug in `dmp_mul_ground` that caused production of noncanonical zero when
      the multiplier is zero in a FF. ([#29719](https://github.com/sympy/sympy/pull/29719) by [@aasim-maverick](https://github.com/aasim-maverick))
