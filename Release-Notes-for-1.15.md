@@ -722,6 +722,12 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed the C, C++, JavaScript and Python code printers dropping parentheses around `Mod` inside a negated product, so that `-2*Mod(p, q)` generated `-2*p % q` instead of `-2*(p % q)`. ([#30428](https://github.com/sympy/sympy/pull/30428) by [@amannx21](https://github.com/amannx21))
+
+  * Fixed the same printers dropping parentheses around the second argument of `Mod` when it is a reciprocal, so that `Mod(1, 1/x)` generated `1 % 1/x` instead of `1 % (1/x)`. ([#30428](https://github.com/sympy/sympy/pull/30428) by [@amannx21](https://github.com/amannx21))
+
+  * A negated product containing a rational number is now printed with the rational parenthesized, e.g. `-(1.0/2.0)*Z` instead of `-1.0/2.0*Z`, matching how the positive form was already printed. ([#30428](https://github.com/sympy/sympy/pull/30428) by [@amannx21](https://github.com/amannx21))
+
   * Fixed a regression in the NumPy, JAX, TensorFlow and PyTorch printers where assignments of purely scalar expressions were printed with array operators or failed to print when they contained functions. `ArrayElementwiseApplyFunc` is now printable by these printers. ([#30396](https://github.com/sympy/sympy/pull/30396) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Elementwise function application of matrix and array expressions is printed as `f` with a ring subscript, e.g. `exp_o(A)`, instead of a lambda. ([#30572](https://github.com/sympy/sympy/pull/30572) by [@Upabjojr](https://github.com/Upabjojr))
