@@ -255,6 +255,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * Corrected typos and invalid attribute references in Polygon docstrings. ([#30734](https://github.com/sympy/sympy/pull/30734) by [@jhaayushkumar](https://github.com/jhaayushkumar))
+
   * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
 
   * Raised an error when `Plane.equation` would create a symbol clash. ([#29172](https://github.com/sympy/sympy/pull/29172) by [@adityap-codes07](https://github.com/adityap-codes07))
