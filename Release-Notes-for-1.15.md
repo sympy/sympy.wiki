@@ -585,6 +585,10 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `swinnerton_dyer_poly`: the `x` argument is now actually sympified (previously discarded, causing `TypeError` for string inputs) and non-integer `n` raises a `ValueError` instead of `UnboundLocalError`. ([#30748](https://github.com/sympy/sympy/pull/30748) by [@hardik0903](https://github.com/hardik0903) and [@smichr](https://github.com/smichr))
+
+  * `polys=True` now returns a `Poly` when `x` is given and a `PurePoly` otherwise (docstring corrected to match). ([#30748](https://github.com/sympy/sympy/pull/30748) by [@hardik0903](https://github.com/hardik0903) and [@smichr](https://github.com/smichr))
+
   * Fixed `rs_pow` precision calculation for fractional powers of series with non-zero valuation, ensuring terms below the requested precision are retained. ([#30711](https://github.com/sympy/sympy/pull/30711) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
   * Fixed `rs_pow` precision calculation for negative powers of series with non-zero valuation, ensuring terms below requested precision are retained. ([#30706](https://github.com/sympy/sympy/pull/30706) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
