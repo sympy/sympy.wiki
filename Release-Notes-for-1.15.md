@@ -214,6 +214,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * discrete
+  * `convolution()` SymPy Integer inputs now get int processing and avoid numerical artifacts from the FFT fallback ([#29504](https://github.com/sympy/sympy/pull/29504) by [@jmnu4245](https://github.com/jmnu4245) and [@smichr](https://github.com/smichr))
+
   * `convolution` now preserves trailing 0s when Python ints are used ([#30771](https://github.com/sympy/sympy/pull/30771) by [@smichr](https://github.com/smichr))
 
 * external
