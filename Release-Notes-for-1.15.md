@@ -160,6 +160,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Ensure `__floor__`, `__ceil__`, and `__trunc__` return standard Python `int` to conform with PEP 3141. ([#30768](https://github.com/sympy/sympy/pull/30768) by [@rishiiicreates](https://github.com/rishiiicreates))
+
   * as_base_exp output is now literally (self.base, self.exp) ([#26912](https://github.com/sympy/sympy/pull/26912) by [@smichr](https://github.com/smichr))
 
   * Fixed `is_algebraic` returning `False` for an unevaluated `Pow` with an
