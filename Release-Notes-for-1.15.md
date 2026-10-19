@@ -917,6 +917,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * testing
+  * `bin/test` now matches only module-level functions beginning with `def test_` ([#30772](https://github.com/sympy/sympy/pull/30772) by [@smichr](https://github.com/smichr))
+
+  * `bin/test` no longer runs the entire test suite when no functions match ([#30772](https://github.com/sympy/sympy/pull/30772) by [@smichr](https://github.com/smichr))
+
   * Restore biomechanics documentation doctest coverage by correcting outdated paths ([#30701](https://github.com/sympy/sympy/pull/30701) by [@smichr](https://github.com/smichr))
 
   * Normalize test paths across platforms to ensure consistent blacklist handling and test selection. ([#30701](https://github.com/sympy/sympy/pull/30701) by [@smichr](https://github.com/smichr))
