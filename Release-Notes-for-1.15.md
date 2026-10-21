@@ -650,6 +650,8 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed a bug in `GroebnerBasis.reduce` that cause 'AttributeError' when raw python integers were passed to the function. ([#29896](https://github.com/sympy/sympy/pull/29896) by [@Prajwal712](https://github.com/Prajwal712))
 
+  * `invariant_factors(DomainMatrix.zeros((1, 1), QQ.algebraic_field(sqrt(2)))) == (QQ.algebraic_field(sqrt(2)).zero,)` now returns `True`. ([#29859](https://github.com/sympy/sympy/pull/29859) by [@11350613](https://github.com/11350613))
+
   * `nonlinsolve([2 * s * c - 2 * sqrt(3) * c**2 + sqrt(3) * s - 3 * c, s**2 + c**2 - 1], [s, c])` now returns `{(-1/2, -sqrt(3)/2), (1/2, -sqrt(3)/2), (-sqrt(3)/2, -1/2), (sqrt(3)/2, 1/2)}`. ([#29780](https://github.com/sympy/sympy/pull/29780) by [@11350613](https://github.com/11350613))
 
   * Fixed bug in `dmp_mul_ground` that caused production of noncanonical zero when
