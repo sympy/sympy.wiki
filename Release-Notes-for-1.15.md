@@ -745,6 +745,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed crash in `pretty(Add(S.NaN, x, evaluate=False))`. ([#30229](https://github.com/sympy/sympy/pull/30229) by [@11350613](https://github.com/11350613))
+
   * Fixed Heaviside and DiracDelta formatting in mathematica_code. ([#30851](https://github.com/sympy/sympy/pull/30851) by [@saiyam-jain-dev](https://github.com/saiyam-jain-dev))
 
   * Corrected elliptic_f mapping to EllipticF in Mathematica printer. ([#30851](https://github.com/sympy/sympy/pull/30851) by [@saiyam-jain-dev](https://github.com/saiyam-jain-dev))
