@@ -743,6 +743,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed Heaviside and DiracDelta formatting in mathematica_code. ([#30851](https://github.com/sympy/sympy/pull/30851) by [@saiyam-jain-dev](https://github.com/saiyam-jain-dev))
+
+  * Corrected elliptic_f mapping to EllipticF in Mathematica printer. ([#30851](https://github.com/sympy/sympy/pull/30851) by [@saiyam-jain-dev](https://github.com/saiyam-jain-dev))
+
   * Fixed the C, C++, JavaScript and Python code printers dropping parentheses around `Mod` inside a negated product, so that `-2*Mod(p, q)` generated `-2*p % q` instead of `-2*(p % q)`. ([#30428](https://github.com/sympy/sympy/pull/30428) by [@amannx21](https://github.com/amannx21))
 
   * Fixed the same printers dropping parentheses around the second argument of `Mod` when it is a reciprocal, so that `Mod(1, 1/x)` generated `1 % 1/x` instead of `1 % (1/x)`. ([#30428](https://github.com/sympy/sympy/pull/30428) by [@amannx21](https://github.com/amannx21))
