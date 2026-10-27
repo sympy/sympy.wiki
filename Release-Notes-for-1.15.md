@@ -444,6 +444,14 @@ There are many changes in 1.15.0 (see below).
   * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
+  * The Lark LaTeX parser now supports `\operatorname`, chained relations, `x \in \mathbb{R}`, higher order derivatives in Leibniz notation, implicit products after groups, roots, absolute values and factorials, subscripts with several characters and all the Greek letters. `\pi` and `\mathrm{e}` are parsed as the constants. ([#30571](https://github.com/sympy/sympy/pull/30571) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Changed the reading of function arguments in the Lark LaTeX parser: a function command followed by several factors, like `\ln xy`, now returns two readings, the function of all the factors and the function of the first one alone, and an argument in parentheses ends at the closing parenthesis, so `\sin(x) y` is `sin(x)*y`. ([#30571](https://github.com/sympy/sympy/pull/30571) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * Added `parse_latex_lark_all`, returning the list of the readings of an ambiguous input, and the `locals` argument of `parse_latex_lark` and `parse_latex_lark_all` to choose how constants and functions are read. ([#30571](https://github.com/sympy/sympy/pull/30571) by [@Upabjojr](https://github.com/Upabjojr))
+
+  * The Lark LaTeX parser raises `LaTeXParsingError` for every input it does not understand, instead of a Lark exception. Delimited expressions like roots and absolute values can be factors of a function argument, so `\sin 2\sqrt{x}` is `sin(2*sqrt(x))`, and a power after a bare argument belongs to the argument, so `\sin x^2` is `sin(x**2)`. ([#30571](https://github.com/sympy/sympy/pull/30571) by [@Upabjojr](https://github.com/Upabjojr))
+
   * Added support for ast.Sub and ast.Pow nodes when EvaluateFalseTransformer visits ast.USub. ([#30296](https://github.com/sympy/sympy/pull/30296) by [@SimonAllais](https://github.com/SimonAllais))
 
   * Implemented a new lark-based SMT-LIB parser. ([#29928](https://github.com/sympy/sympy/pull/29928) by [@asmeurer](https://github.com/asmeurer) and [@SujalKumar06](https://github.com/SujalKumar06))
