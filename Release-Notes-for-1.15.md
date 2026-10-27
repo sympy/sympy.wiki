@@ -164,6 +164,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `as_terms` correctly accumulates exponents of repeated bases that appear in unevaluated Mul ([#30815](https://github.com/sympy/sympy/pull/30815) by [@smichr](https://github.com/smichr))
+
   * fixed `as_dummy` to preserve variable scoping in nested expressions with bound symbols. ([#30781](https://github.com/sympy/sympy/pull/30781) by [@smichr](https://github.com/smichr))
 
   * Ensure `__floor__`, `__ceil__`, and `__trunc__` return standard Python `int` to conform with PEP 3141. ([#30768](https://github.com/sympy/sympy/pull/30768) by [@rishiiicreates](https://github.com/rishiiicreates))
