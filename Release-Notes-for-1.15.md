@@ -268,6 +268,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * Fixed `Plane.distance()` raising `ValueError` when passed parallel `Segment3D` or `Ray3D` objects. ([#30779](https://github.com/sympy/sympy/pull/30779) by [@knowprasad](https://github.com/knowprasad))
+
   * Corrected typos and invalid attribute references in Polygon docstrings. ([#30734](https://github.com/sympy/sympy/pull/30734) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
   * Fixed incorrect excenter calculations in `Triangle.excenters` by correcting operator precedence, side length assignments, and adding a reference to the correct formula. Updated docstring example to reflect accurate output. ([#28262](https://github.com/sympy/sympy/pull/28262) by [@AcceleratorHTH](https://github.com/AcceleratorHTH))
