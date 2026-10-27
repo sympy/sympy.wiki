@@ -415,6 +415,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * charpoly() no longer supplies the lambda generator; use charpoly('lamda') ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
+
   * Use direct full-rank pseudoinverse formula for row and column vectors in `_pinv_rank_decomposition`, avoiding artificial division-by-zero singularities in symbolic row vectors. ([#30780](https://github.com/sympy/sympy/pull/30780) by [@knowprasad](https://github.com/knowprasad))
 
   * Fixed `combine_kronecker`, which produced mathematically wrong results for sums of Kronecker products by merging every factor at once; sums are now combined only when the factors coincide in all slots except at most one, and scalar multiples of Kronecker products are merged as well. ([#30273](https://github.com/sympy/sympy/pull/30273) by [@Upabjojr](https://github.com/Upabjojr))
@@ -614,6 +616,12 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * PurePoly shows and stores canonical generators for a given input ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
+
+  * PurePoly(x) != Poly(x) ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
+
+  * PurePoly instance with different domains now compare as unequal ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
+
   * Fixed `swinnerton_dyer_poly`: the `x` argument is now actually sympified (previously discarded, causing `TypeError` for string inputs) and non-integer `n` raises a `ValueError` instead of `UnboundLocalError`. ([#30748](https://github.com/sympy/sympy/pull/30748) by [@hardik0903](https://github.com/hardik0903) and [@smichr](https://github.com/smichr))
 
   * `polys=True` now returns a `Poly` when `x` is given and a `PurePoly` otherwise (docstring corrected to match). ([#30748](https://github.com/sympy/sympy/pull/30748) by [@hardik0903](https://github.com/hardik0903) and [@smichr](https://github.com/smichr))
