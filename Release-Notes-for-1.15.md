@@ -767,6 +767,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Added `_print_conjugate` to `PythonCodePrinter` and `NumPyPrinter` so that `sympy.conjugate` can be printed to Python/NumPy code. ([#29763](https://github.com/sympy/sympy/pull/29763) by [@krokosik](https://github.com/krokosik))
+
   * Fixed crash in `pretty(Add(S.NaN, x, evaluate=False))`. ([#30229](https://github.com/sympy/sympy/pull/30229) by [@11350613](https://github.com/11350613))
 
   * Fixed Heaviside and DiracDelta formatting in mathematica_code. ([#30851](https://github.com/sympy/sympy/pull/30851) by [@saiyam-jain-dev](https://github.com/saiyam-jain-dev))
