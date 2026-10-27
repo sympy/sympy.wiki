@@ -976,6 +976,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug of tests not working on windows environment. ([#28536](https://github.com/sympy/sympy/pull/28536) by [@luca-berton1](https://github.com/luca-berton1))
 
 * utilities
+  * Added `__slots__ = ()` to `NotIterable` to prevent unintended `__dict__` creation in slotted subclasses. ([#30809](https://github.com/sympy/sympy/pull/30809) by [@Mitesh-V-Chauhan](https://github.com/Mitesh-V-Chauhan))
+
   * BREAKING: `lambdify(..., modules="scipy")` now returns a SciPy sparse array instead of a sparse matrix when lambdifying a SymPy SparseMatrix or ImmutableSparseMatrix. This follows SciPy’s deprecation of sparse matrix classes in favor of sparse arrays. ([#30204](https://github.com/sympy/sympy/pull/30204) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * A bug in lambdify for the torch backend was fixed. Previously incorrect code was generated for the Max and Min functions. ([#28079](https://github.com/sympy/sympy/pull/28079) by [@eliegoudout](https://github.com/eliegoudout))
