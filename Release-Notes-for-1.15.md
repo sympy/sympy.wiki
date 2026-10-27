@@ -413,6 +413,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Use direct full-rank pseudoinverse formula for row and column vectors in `_pinv_rank_decomposition`, avoiding artificial division-by-zero singularities in symbolic row vectors. ([#30780](https://github.com/sympy/sympy/pull/30780) by [@knowprasad](https://github.com/knowprasad))
+
   * Fixed `combine_kronecker`, which produced mathematically wrong results for sums of Kronecker products by merging every factor at once; sums are now combined only when the factors coincide in all slots except at most one, and scalar multiples of Kronecker products are merged as well. ([#30273](https://github.com/sympy/sympy/pull/30273) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Implemented extraction of a scalar factor from MatMul powers, similar to Mul. ([#29774](https://github.com/sympy/sympy/pull/29774) by [@akhmerov](https://github.com/akhmerov))
