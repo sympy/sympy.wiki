@@ -164,6 +164,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * fixed `as_dummy` to preserve variable scoping in nested expressions with bound symbols. ([#30781](https://github.com/sympy/sympy/pull/30781) by [@smichr](https://github.com/smichr))
+
   * Ensure `__floor__`, `__ceil__`, and `__trunc__` return standard Python `int` to conform with PEP 3141. ([#30768](https://github.com/sympy/sympy/pull/30768) by [@rishiiicreates](https://github.com/rishiiicreates))
 
   * as_base_exp output is now literally (self.base, self.exp) ([#26912](https://github.com/sympy/sympy/pull/26912) by [@smichr](https://github.com/smichr))
