@@ -450,6 +450,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
+  * Remove math and numpy imports from autolev parser output. ([#30797](https://github.com/sympy/sympy/pull/30797) by [@VaishnaviMishra9](https://github.com/VaishnaviMishra9))
+
   * The Lark LaTeX parser now supports `\operatorname`, chained relations, `x \in \mathbb{R}`, higher order derivatives in Leibniz notation, implicit products after groups, roots, absolute values and factorials, subscripts with several characters and all the Greek letters. `\pi` and `\mathrm{e}` are parsed as the constants. ([#30571](https://github.com/sympy/sympy/pull/30571) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Changed the reading of function arguments in the Lark LaTeX parser: a function command followed by several factors, like `\ln xy`, now returns two readings, the function of all the factors and the function of the first one alone, and an argument in parentheses ends at the closing parenthesis, so `\sin(x) y` is `sin(x)*y`. ([#30571](https://github.com/sympy/sympy/pull/30571) by [@Upabjojr](https://github.com/Upabjojr))
