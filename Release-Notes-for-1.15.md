@@ -843,6 +843,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * `solve()` now rejects non-finite candidate factor solutions for product expressions (e.g. `solve(x*log(x))` correctly returns `[1]` instead of `[0, 1]`). ([#30775](https://github.com/sympy/sympy/pull/30775) by [@knowprasad](https://github.com/knowprasad))
+
   * Removed redundant constant solutions from ODE results after applying initial conditions. ([#30702](https://github.com/sympy/sympy/pull/30702) by [@smichr](https://github.com/smichr))
 
   * Fixed `solveset` handling of relational expressions that are independent of the solving symbol. ([#30596](https://github.com/sympy/sympy/pull/30596) by [@paumartin2407](https://github.com/paumartin2407))
