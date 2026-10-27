@@ -288,6 +288,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Added `Integral.reverse_limits` to swap integration limits with a compensating sign change. ([#30776](https://github.com/sympy/sympy/pull/30776) by [@mirajcs](https://github.com/mirajcs) and [@smichr](https://github.com/smichr))
+
   - Improve the code that fixes discontinuities of integrals containing `tan` or `cot`, fixing several definite integral wrong results. ([#30558](https://github.com/sympy/sympy/pull/30558) by [@asmeurer](https://github.com/asmeurer))
 
   * Fixed an infinite recursion bug in `manualintegrate` when integrating quotients of logarithmic and trigonometric functions. ([#30682](https://github.com/sympy/sympy/pull/30682) by [@ChanchalSh2005](https://github.com/ChanchalSh2005))
