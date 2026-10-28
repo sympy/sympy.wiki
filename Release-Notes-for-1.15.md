@@ -25,6 +25,10 @@ There are many changes in 1.15.0 (see below).
 ## Changes
 
 * algebras
+  * `Quaternion.exp()` no longer returns `nan` vector components when vector norm is 0. ([#30141](https://github.com/sympy/sympy/pull/30141) by [@Sanjays2402](https://github.com/Sanjays2402) and [@smichr](https://github.com/smichr))
+
+  * `sinc` is used in the exp() expression so symbolic values replaced with 0 to not produce `nan` ([#30141](https://github.com/sympy/sympy/pull/30141) by [@Sanjays2402](https://github.com/Sanjays2402) and [@smichr](https://github.com/smichr))
+
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
