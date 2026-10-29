@@ -236,6 +236,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * `expand_power_base` no longer treats `exp_polar` factors in a power's base like ordinary non-real factors. ([#30883](https://github.com/sympy/sympy/pull/30883) by [@smichr](https://github.com/smichr))
+
   * Fixed finite binomial sums with symbolic integer parameters. ([#30716](https://github.com/sympy/sympy/pull/30716) by [@tanush78](https://github.com/tanush78))
 
   * Fixed `log(x).is_finite` returning `True` when `x` could be zero. ([#30752](https://github.com/sympy/sympy/pull/30752) by [@utsab345](https://github.com/utsab345))
