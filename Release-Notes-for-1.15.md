@@ -783,6 +783,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed the column spec in the LaTeX output of `Array`, which was built from the number of rows instead of the number of columns. ([#30872](https://github.com/sympy/sympy/pull/30872) by [@Viranshul-P](https://github.com/Viranshul-P))
+
   * Fixed LaTeX printing of `Feedback` when `sys1` is a `Series` and `sys2` is a non-unity `TransferFunction`. ([#30868](https://github.com/sympy/sympy/pull/30868) by [@Swayam-27](https://github.com/Swayam-27))
 
   * Added `_print_conjugate` to `PythonCodePrinter` and `NumPyPrinter` so that `sympy.conjugate` can be printed to Python/NumPy code. ([#29763](https://github.com/sympy/sympy/pull/29763) by [@krokosik](https://github.com/krokosik))
