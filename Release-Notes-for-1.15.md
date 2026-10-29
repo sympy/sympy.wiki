@@ -168,6 +168,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * the constant portion of Add now analyzed in assumptions includes all extended real terms, not only Rational ([#30882](https://github.com/sympy/sympy/pull/30882) by [@smichr](https://github.com/smichr))
+
+  * improved assumption checking for monotonic univariate expressions (like `log(Dummy(odd=True,prime=True))>1`) ([#30882](https://github.com/sympy/sympy/pull/30882) by [@smichr](https://github.com/smichr))
+
   * `as_terms` correctly accumulates exponents of repeated bases that appear in unevaluated Mul ([#30815](https://github.com/sympy/sympy/pull/30815) by [@smichr](https://github.com/smichr))
 
   * fixed `as_dummy` to preserve variable scoping in nested expressions with bound symbols. ([#30781](https://github.com/sympy/sympy/pull/30781) by [@smichr](https://github.com/smichr))
