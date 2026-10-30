@@ -308,6 +308,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed the sign in the frequency-shift rule of `inverse_laplace_transform`. Formerly, `inverse_laplace_transform(F(s - 2), s, t)` for an undefined function `F` incorrectly gave `exp(-2*t)` times the inverse transform of `F(s)` instead of `exp(2*t)`. ([#30888](https://github.com/sympy/sympy/pull/30888) by [@maaz7409](https://github.com/maaz7409))
+
   * Added `Integral.reverse_limits` to swap integration limits with a compensating sign change. ([#30776](https://github.com/sympy/sympy/pull/30776) by [@mirajcs](https://github.com/mirajcs) and [@smichr](https://github.com/smichr))
 
   - Improve the code that fixes discontinuities of integrals containing `tan` or `cot`, fixing several definite integral wrong results. ([#30558](https://github.com/sympy/sympy/pull/30558) by [@asmeurer](https://github.com/asmeurer))
