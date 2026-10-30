@@ -168,6 +168,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * handling of fractions in relationals like `1/pos_int <= 1` is improved ([#30754](https://github.com/sympy/sympy/pull/30754) by [@smichr](https://github.com/smichr))
+
   * the constant portion of Add now analyzed in assumptions includes all extended real terms, not only Rational ([#30882](https://github.com/sympy/sympy/pull/30882) by [@smichr](https://github.com/smichr))
 
   * improved assumption checking for monotonic univariate expressions (like `log(Dummy(odd=True,prime=True))>1`) ([#30882](https://github.com/sympy/sympy/pull/30882) by [@smichr](https://github.com/smichr))
