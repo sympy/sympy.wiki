@@ -909,6 +909,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed an `Invalid NaN comparison` `TypeError` in `checksol` when a candidate solution evaluates to `NaN`. ([#30866](https://github.com/sympy/sympy/pull/30866) by [@Rishiii57](https://github.com/Rishiii57))
+
   * fixed a bug in documentation/doctest pde.py::pde_1st_linear_variable_coeff ([#30892](https://github.com/sympy/sympy/pull/30892) by [@tapir442](https://github.com/tapir442))
 
   * Handled unexpected exceptions(TypeError/KeyError/UnboundLocalError, and hint='default' and hint='all') in `infinitesimals()` for Lie group ODE heuristics. ([#30646](https://github.com/sympy/sympy/pull/30646) by [@ChanchalSh2005](https://github.com/ChanchalSh2005) and [@smichr](https://github.com/smichr))
