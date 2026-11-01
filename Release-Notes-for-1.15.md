@@ -242,6 +242,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * `tribonacci(n)` now uses Karatsuba's method for `n<16384` and Toom-Cook thereafter, reducing multiplications from 9 to 6 and 5 respectively, making it about 1.8× faster for large `n`. ([#30541](https://github.com/sympy/sympy/pull/30541) by [@DroneBetter](https://github.com/DroneBetter) and [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `expand_power_base` no longer treats `exp_polar` factors in a power's base like ordinary non-real factors. ([#30883](https://github.com/sympy/sympy/pull/30883) by [@smichr](https://github.com/smichr))
 
   * Fixed finite binomial sums with symbolic integer parameters. ([#30716](https://github.com/sympy/sympy/pull/30716) by [@tanush78](https://github.com/tanush78))
