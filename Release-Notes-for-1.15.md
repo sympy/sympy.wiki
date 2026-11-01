@@ -648,6 +648,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * AlgebraicField.discriminant is fixed for some cases. Previously it raised an exception for some fields or in some cases might return a wrong result. ([#30726](https://github.com/sympy/sympy/pull/30726) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * `construct_domain([S.Infinity], composite=True)` now returns `(EX, [EX(oo)])` instead of `(ZZ[oo], [oo])`. ([#30765](https://github.com/sympy/sympy/pull/30765) by [@11350613](https://github.com/11350613))
 
   * Fixed infinite recursion in `FracField.from_expr()` when using EXRAW domains with plain integer arguments. ([#30803](https://github.com/sympy/sympy/pull/30803) by [@cklb](https://github.com/cklb) and [@zzy-git](https://github.com/zzy-git))
