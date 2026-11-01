@@ -1043,6 +1043,9 @@ There are many changes in 1.15.0 (see below).
   * Removed XFAIL decorator from test_N7 in utilities/tests/test_wester.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
 
 
+* vector
+  * Fixed `CoordSys3D` so rigid transformations passed as `(rotation_matrix, location)` or `[rotation_matrix, location]` are normalized correctly instead of falling through to the generic transformation path. ([#29651](https://github.com/sympy/sympy/pull/29651) by [@CAIMEOX](https://github.com/CAIMEOX))
+
 * other
   * Fixed Docker HTML documentation build missing logo. ([#30602](https://github.com/sympy/sympy/pull/30602) by [@ChanchalSh2005](https://github.com/ChanchalSh2005))
 
