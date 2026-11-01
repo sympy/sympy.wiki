@@ -646,6 +646,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `construct_domain([S.Infinity], composite=True)` now returns `(EX, [EX(oo)])` instead of `(ZZ[oo], [oo])`. ([#30765](https://github.com/sympy/sympy/pull/30765) by [@11350613](https://github.com/11350613))
+
   * Fixed infinite recursion in `FracField.from_expr()` when using EXRAW domains with plain integer arguments. ([#30803](https://github.com/sympy/sympy/pull/30803) by [@cklb](https://github.com/cklb) and [@zzy-git](https://github.com/zzy-git))
 
   * PurePoly shows and stores canonical generators for a given input ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
