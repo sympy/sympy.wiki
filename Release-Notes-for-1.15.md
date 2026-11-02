@@ -1007,6 +1007,12 @@ There are many changes in 1.15.0 (see below).
 
 
 * testing
+  * runtests_pytest now ignores patterns unless they match file or directory ([#30903](https://github.com/sympy/sympy/pull/30903) by [@smichr](https://github.com/smichr))
+
+  * use explicit UTF-8 encoding for file I/O in `strip_whitespace`, `coverage_doctest.py`, and `ask_update.py` ([#30903](https://github.com/sympy/sympy/pull/30903) by [@smichr](https://github.com/smichr))
+
+  * check executable shebangs as bytes rather than decoding the files ([#30903](https://github.com/sympy/sympy/pull/30903) by [@smichr](https://github.com/smichr))
+
   * `bin/test` now matches only module-level functions beginning with `def test_` ([#30772](https://github.com/sympy/sympy/pull/30772) by [@smichr](https://github.com/smichr))
 
   * `bin/test` no longer runs the entire test suite when no functions match ([#30772](https://github.com/sympy/sympy/pull/30772) by [@smichr](https://github.com/smichr))
