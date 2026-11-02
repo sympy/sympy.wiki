@@ -648,6 +648,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * domains `frac_field` and `poly_ring` are made explicit when necessary to allow copy-paste of string ([#30805](https://github.com/sympy/sympy/pull/30805) by [@smichr](https://github.com/smichr))
+
   * evaluating a PurePoly at one of its roots, expressed as RootOf, yields 0 ([#30807](https://github.com/sympy/sympy/pull/30807) by [@smichr](https://github.com/smichr))
 
   * AlgebraicField.discriminant is fixed for some cases. Previously it raised an exception for some fields or in some cases might return a wrong result. ([#30726](https://github.com/sympy/sympy/pull/30726) by [@oscarbenjamin](https://github.com/oscarbenjamin))
