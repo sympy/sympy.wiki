@@ -702,7 +702,7 @@ There are many changes in 1.15.0 (see below).
 
   * Set the paramter `ss` to True by default for the constructor `cyclotomic_field, and removed the `gen` parameter. ([#30011](https://github.com/sympy/sympy/pull/30011) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
-  * `construct_domain([x + oo])` now returns `(EX, [EX(x + oo)])`. ([#30015](https://github.com/sympy/sympy/pull/30015) by [@11350613](https://github.com/11350613))
+  * `construct_domain([S.Infinity])` now returns `(EX, [EX(oo)])`. ([#30015](https://github.com/sympy/sympy/pull/30015) by [@11350613](https://github.com/11350613))
 
   * Implemented `ground_eigenvals` and `ground_eigenvects` for `DomainMatrix` to compute the eigenvalues or eigenvectors over the matrix domain. ([#29984](https://github.com/sympy/sympy/pull/29984) by [@ForeverHaibara](https://github.com/ForeverHaibara))
 
