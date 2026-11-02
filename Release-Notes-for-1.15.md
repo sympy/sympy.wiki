@@ -648,6 +648,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * evaluating a PurePoly at one of its roots, expressed as RootOf, yields 0 ([#30807](https://github.com/sympy/sympy/pull/30807) by [@smichr](https://github.com/smichr))
+
   * AlgebraicField.discriminant is fixed for some cases. Previously it raised an exception for some fields or in some cases might return a wrong result. ([#30726](https://github.com/sympy/sympy/pull/30726) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `construct_domain([S.Infinity], composite=True)` now returns `(EX, [EX(oo)])`. ([#30765](https://github.com/sympy/sympy/pull/30765) by [@11350613](https://github.com/11350613))
