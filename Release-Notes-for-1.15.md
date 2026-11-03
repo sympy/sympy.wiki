@@ -168,6 +168,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `Lambda.subs` no longer replaces an expression that contains a bound variable. Formerly, `Lambda(x, x**2).subs(x**2, z)` incorrectly gave `Lambda(x, z)`; now it gives the unchanged `Lambda(x, x**2)` ([#30910](https://github.com/sympy/sympy/pull/30910) by [@tqa236](https://github.com/tqa236))
+
   * Fixed `Dummy` equality when `dummy_index` is a SymPy `Integer`, so that `sympify(srepr(expr))` keeps `Dummy` symbols intact. ([#30929](https://github.com/sympy/sympy/pull/30929) by [@Dengzi555](https://github.com/Dengzi555))
 
   * handling of fractions in relationals like `1/pos_int <= 1` is improved ([#30754](https://github.com/sympy/sympy/pull/30754) by [@smichr](https://github.com/smichr))
