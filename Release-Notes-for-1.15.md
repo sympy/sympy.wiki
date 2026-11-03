@@ -875,6 +875,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * series
+  - Added `bound_symbols` property to `Limit`. ([#30914](https://github.com/sympy/sympy/pull/30914) by [@Nabhag2507](https://github.com/Nabhag2507))
+
   * Fixed limit evaluation for expressions containing `Min` and `Max`. ([#30569](https://github.com/sympy/sympy/pull/30569) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
   * Fixed scaling of Landau `Order` terms under multiplication expansion around non-zero expansion points `x0 != 0`. ([#30575](https://github.com/sympy/sympy/pull/30575) by [@bansal-ishaan](https://github.com/bansal-ishaan) and [@smichr](https://github.com/smichr))
