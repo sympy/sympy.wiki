@@ -168,6 +168,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed `Dummy` equality when `dummy_index` is a SymPy `Integer`, so that `sympify(srepr(expr))` keeps `Dummy` symbols intact. ([#30929](https://github.com/sympy/sympy/pull/30929) by [@Dengzi555](https://github.com/Dengzi555))
+
   * handling of fractions in relationals like `1/pos_int <= 1` is improved ([#30754](https://github.com/sympy/sympy/pull/30754) by [@smichr](https://github.com/smichr))
 
   * the constant portion of Add now analyzed in assumptions includes all extended real terms, not only Rational ([#30882](https://github.com/sympy/sympy/pull/30882) by [@smichr](https://github.com/smichr))
