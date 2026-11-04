@@ -168,6 +168,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `count_ops` should be faster since it now relies on structural information and avoids inference ([#30941](https://github.com/sympy/sympy/pull/30941) by [@smichr](https://github.com/smichr))
+
   * `Lambda.subs` no longer replaces an expression that contains a bound variable. Formerly, `Lambda(x, x**2).subs(x**2, z)` incorrectly gave `Lambda(x, z)`; now it gives the unchanged `Lambda(x, x**2)` ([#30910](https://github.com/sympy/sympy/pull/30910) by [@tqa236](https://github.com/tqa236))
 
   * Fixed `Dummy` equality when `dummy_index` is a SymPy `Integer`, so that `sympify(srepr(expr))` keeps `Dummy` symbols intact. ([#30929](https://github.com/sympy/sympy/pull/30929) by [@Dengzi555](https://github.com/Dengzi555))
@@ -907,6 +909,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * `fraction` with the `exact=True` setting interprets an expression structurally, without inference ([#30941](https://github.com/sympy/sympy/pull/30941) by [@smichr](https://github.com/smichr))
+
   * `ratsimp` is now applied to bases and exponents of powers during simplification ([#30854](https://github.com/sympy/sympy/pull/30854) by [@smichr](https://github.com/smichr))
 
   * `exptrigsimp` tries rewrite to sin, not only cos, now ([#30854](https://github.com/sympy/sympy/pull/30854) by [@smichr](https://github.com/smichr))
