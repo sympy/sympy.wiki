@@ -318,6 +318,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed crash when calling `integrate` on products of exponentials with transcendental bases. ([#30886](https://github.com/sympy/sympy/pull/30886) by [@aarav570](https://github.com/aarav570) and [@smichr](https://github.com/smichr))
+
   * Fixed `free_symbols` of unevaluated integral transforms whose transform variable is an expression. Formerly, `LaplaceTransform(f(t), t, 2*s).diff(s)` incorrectly gave `0`, and `inverse_laplace_transform(LaplaceTransform(f(t), t, s - 2), s, t)` incorrectly gave `0`. ([#30895](https://github.com/sympy/sympy/pull/30895) by [@maaz7409](https://github.com/maaz7409))
 
   * Fixed the sign in the frequency-shift rule of `inverse_laplace_transform`. Formerly, `inverse_laplace_transform(F(s - 2), s, t)` for an undefined function `F` incorrectly gave `exp(-2*t)` times the inverse transform of `F(s)` instead of `exp(2*t)`. ([#30888](https://github.com/sympy/sympy/pull/30888) by [@maaz7409](https://github.com/maaz7409))
@@ -937,6 +939,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed `IndexError` in `_solve_system` when solving constant systems with empty `symbols`. ([#30886](https://github.com/sympy/sympy/pull/30886) by [@aarav570](https://github.com/aarav570) and [@smichr](https://github.com/smichr))
+
   * Fixed an `Invalid NaN comparison` `TypeError` in `checksol` when a candidate solution evaluates to `NaN`. ([#30866](https://github.com/sympy/sympy/pull/30866) by [@Rishiii57](https://github.com/Rishiii57))
 
   * fixed a bug in documentation/doctest pde.py::pde_1st_linear_variable_coeff ([#30892](https://github.com/sympy/sympy/pull/30892) by [@tapir442](https://github.com/tapir442))
