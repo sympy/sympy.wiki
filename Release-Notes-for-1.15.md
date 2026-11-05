@@ -817,6 +817,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed `pycode` and `lambdify` with the `math` module giving wrong results for expressions containing `frac`, such as `2*frac(x)`, which was printed as `2*x % 1`. ([#30905](https://github.com/sympy/sympy/pull/30905) by [@Aryapatel-007](https://github.com/Aryapatel-007))
+
   * Added class docstrings to `sympy.printing.llvmjitcode` for Sphinx documentation. ([#30735](https://github.com/sympy/sympy/pull/30735) by [@kumaranurag00748-byte](https://github.com/kumaranurag00748-byte))
 
   * Fixed the column spec in the LaTeX output of `Array`, which was built from the number of rows instead of the number of columns. ([#30872](https://github.com/sympy/sympy/pull/30872) by [@Viranshul-P](https://github.com/Viranshul-P))
