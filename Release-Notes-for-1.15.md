@@ -1068,6 +1068,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * vector
+  * Direct construction of `Vector` now raises a helpful `TypeError` instead of creating an invalid object that can cause infinite recursion during scalar multiplication. ([#30954](https://github.com/sympy/sympy/pull/30954) by [@raman118](https://github.com/raman118))
+
   * Fixed `CoordSys3D` so rigid transformations passed as `(rotation_matrix, location)` or `[rotation_matrix, location]` are normalized correctly instead of falling through to the generic transformation path. ([#29651](https://github.com/sympy/sympy/pull/29651) by [@CAIMEOX](https://github.com/CAIMEOX))
 
 * other
