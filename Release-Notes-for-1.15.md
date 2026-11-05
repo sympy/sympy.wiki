@@ -91,6 +91,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
+  * Fixed `FpSubgroup.to_FpGroup()` raising `TypeError` when converting subgroups of finitely presented groups, with or without a cached coset table. ([#30955](https://github.com/sympy/sympy/pull/30955) by [@raman118](https://github.com/raman118))
+
   * Fixed `get_symmetric_group_sgs(0)` returning empty generators, allowing zero-rank tensor symmetry groups to be used in direct products and `TensorSymmetry` construction. ([#30957](https://github.com/sympy/sympy/pull/30957) by [@raman118](https://github.com/raman118))
 
   * Implemented Murnaghan-Nakayama rule to compute the character table of a symmetric group efficiently. ([#30266](https://github.com/sympy/sympy/pull/30266) by [@ForeverHaibara](https://github.com/ForeverHaibara))
