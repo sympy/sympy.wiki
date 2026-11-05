@@ -449,6 +449,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Annotate `MatrixBase.LUsolve` and declare `MatrixBase.__iter__` for type checkers. ([#30947](https://github.com/sympy/sympy/pull/30947) by [@hunterhogan](https://github.com/hunterhogan))
+
   * charpoly() no longer supplies the lambda generator; use charpoly('lamda') ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
 
   * Use direct full-rank pseudoinverse formula for row and column vectors in `_pinv_rank_decomposition`, avoiding artificial division-by-zero singularities in symbolic row vectors. ([#30780](https://github.com/sympy/sympy/pull/30780) by [@knowprasad](https://github.com/knowprasad))
