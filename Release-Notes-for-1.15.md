@@ -172,6 +172,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * improved accuracy of the evaluation (evalf) of products ([#30924](https://github.com/sympy/sympy/pull/30924) by [@smichr](https://github.com/smichr))
+
+  * eliminated condition that caused recursion error when printing an evaluated expression in an evaluate(False) environment ([#30924](https://github.com/sympy/sympy/pull/30924) by [@smichr](https://github.com/smichr))
+
   * Fixed `.copy()` on symbols and other atoms to return the immutable atom itself instead of failing when reconstructing it from empty arguments. ([#30959](https://github.com/sympy/sympy/pull/30959) by [@raman118](https://github.com/raman118))
 
   * `count_ops` should be faster since it now relies on structural information and avoids inference ([#30941](https://github.com/sympy/sympy/pull/30941) by [@smichr](https://github.com/smichr))
