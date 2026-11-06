@@ -917,6 +917,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Fixed interval addition with positive or negative infinity producing nested singleton sets in `SetExpr`. ([#30961](https://github.com/sympy/sympy/pull/30961) by [@raman118](https://github.com/raman118))
+
   * Invalid comparisons between FiniteSet and non-set objects now follow Python's standard unsupported-comparison behavior. ([#29788](https://github.com/sympy/sympy/pull/29788) by [@bobu-putheeckal](https://github.com/bobu-putheeckal))
 
   * The `Set.is_subset` handling routine no longer calls `Set.intersect`. Additional direct handlers have been added for `is_subset` to make this not necessary any more. ([#26872](https://github.com/sympy/sympy/pull/26872) by [@oscarbenjamin](https://github.com/oscarbenjamin))
