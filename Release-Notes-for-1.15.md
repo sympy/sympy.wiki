@@ -461,6 +461,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed an issue where differentiating a `Transpose` expression with respect to a scalar or matrix element dropped the transpose operation. ([#30966](https://github.com/sympy/sympy/pull/30966) by [@ish1416](https://github.com/ish1416))
+
   * Annotate `MatrixBase.LUsolve` and declare `MatrixBase.__iter__` for type checkers. ([#30947](https://github.com/sympy/sympy/pull/30947) by [@hunterhogan](https://github.com/hunterhogan))
 
   * charpoly() no longer supplies the lambda generator; use charpoly('lamda') ([#30741](https://github.com/sympy/sympy/pull/30741) by [@smichr](https://github.com/smichr))
