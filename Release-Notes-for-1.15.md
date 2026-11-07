@@ -831,6 +831,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed LaTeX rendering of bounded indices in notebook renderers that do not support `\nobreak`. ([#30977](https://github.com/sympy/sympy/pull/30977) by [@raman118](https://github.com/raman118))
+
   * Fixed pretty-printing sequences with symbolic bounds by displaying their constructor notation instead of raising `NotImplementedError`. ([#30972](https://github.com/sympy/sympy/pull/30972) by [@raman118](https://github.com/raman118))
 
   * Fixed `pycode` and `lambdify` with the `math` module giving wrong results for expressions containing `frac`, such as `2*frac(x)`, which was printed as `2*x % 1`. ([#30905](https://github.com/sympy/sympy/pull/30905) by [@Aryapatel-007](https://github.com/Aryapatel-007))
