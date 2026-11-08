@@ -923,6 +923,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * SetExpr operations (addition, multiplication) with scalar and infinite values have been improved ([#30971](https://github.com/sympy/sympy/pull/30971) by [@smichr](https://github.com/smichr))
+
+  * SetExpr now sympifies a passed set ([#30971](https://github.com/sympy/sympy/pull/30971) by [@smichr](https://github.com/smichr))
+
   * Fixed interval addition with positive or negative infinity producing nested singleton sets in `SetExpr`. ([#30961](https://github.com/sympy/sympy/pull/30961) by [@raman118](https://github.com/raman118))
 
   * Invalid comparisons between FiniteSet and non-set objects now follow Python's standard unsupported-comparison behavior. ([#29788](https://github.com/sympy/sympy/pull/29788) by [@bobu-putheeckal](https://github.com/bobu-putheeckal))
