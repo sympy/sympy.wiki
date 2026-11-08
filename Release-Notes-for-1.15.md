@@ -461,6 +461,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Restricted `MatPow._eval_adjoint` and `MatPow._eval_conjugate` to non-negative integer exponents, avoiding invalid evaluation for non-integers on branch cuts and undefined powers of singular matrices. ([#30983](https://github.com/sympy/sympy/pull/30983) by [@ish1416](https://github.com/ish1416))
+
   * Fixed `MatrixSlice.shape` to use `ceiling` instead of `floor` for slices with step > 1. ([#30984](https://github.com/sympy/sympy/pull/30984) by [@ish1416](https://github.com/ish1416) and [@smichr](https://github.com/smichr))
 
   * Fixed an issue where differentiating a `Transpose` expression with respect to a scalar or matrix element dropped the transpose operation. ([#30966](https://github.com/sympy/sympy/pull/30966) by [@ish1416](https://github.com/ish1416))
