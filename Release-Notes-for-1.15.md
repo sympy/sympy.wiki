@@ -1111,6 +1111,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed `CoordSys3D` so rigid transformations passed as `(rotation_matrix, location)` or `[rotation_matrix, location]` are normalized correctly instead of falling through to the generic transformation path. ([#29651](https://github.com/sympy/sympy/pull/29651) by [@CAIMEOX](https://github.com/CAIMEOX))
 
 * other
+  * Fix typo ([#30985](https://github.com/sympy/sympy/pull/30985) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Fixed Docker HTML documentation build missing logo. ([#30602](https://github.com/sympy/sympy/pull/30602) by [@ChanchalSh2005](https://github.com/ChanchalSh2005))
 
   * SymPy is now compatible with mpmath 1.4 ([#29250](https://github.com/sympy/sympy/pull/29250) by [@oscarbenjamin](https://github.com/oscarbenjamin))
