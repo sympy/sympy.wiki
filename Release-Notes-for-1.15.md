@@ -461,6 +461,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `MatrixSlice.shape` to use `ceiling` instead of `floor` for slices with step > 1. ([#30984](https://github.com/sympy/sympy/pull/30984) by [@ish1416](https://github.com/ish1416) and [@smichr](https://github.com/smichr))
+
   * Fixed an issue where differentiating a `Transpose` expression with respect to a scalar or matrix element dropped the transpose operation. ([#30966](https://github.com/sympy/sympy/pull/30966) by [@ish1416](https://github.com/ish1416))
 
   * Annotate `MatrixBase.LUsolve` and declare `MatrixBase.__iter__` for type checkers. ([#30947](https://github.com/sympy/sympy/pull/30947) by [@hunterhogan](https://github.com/hunterhogan))
