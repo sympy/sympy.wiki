@@ -835,6 +835,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed rcode output for For loops, which was missing a closing parenthesis and produced invalid R code. ([#30991](https://github.com/sympy/sympy/pull/30991) by [@Swayam-27](https://github.com/Swayam-27))
+
   * Fixed LaTeX rendering of bounded indices in notebook renderers that do not support `\nobreak`. ([#30977](https://github.com/sympy/sympy/pull/30977) by [@raman118](https://github.com/raman118))
 
   * Fixed pretty-printing sequences with symbolic bounds by displaying their constructor notation instead of raising `NotImplementedError`. ([#30972](https://github.com/sympy/sympy/pull/30972) by [@raman118](https://github.com/raman118))
