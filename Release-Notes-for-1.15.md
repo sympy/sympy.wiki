@@ -1063,6 +1063,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * testing
+  * ellipses can now be used in doctest expectations; if they are, then any visible Floats must match exactly. ([#30997](https://github.com/sympy/sympy/pull/30997) by [@smichr](https://github.com/smichr))
+
+  * Float delimiters in expectations were extended to include `()[]{}` and `:=/`. ([#30997](https://github.com/sympy/sympy/pull/30997) by [@smichr](https://github.com/smichr))
+
   * runtests_pytest now ignores patterns unless they match file or directory ([#30903](https://github.com/sympy/sympy/pull/30903) by [@smichr](https://github.com/smichr))
 
   * use explicit UTF-8 encoding for file I/O in `strip_whitespace`, `coverage_doctest.py`, and `ask_update.py` ([#30903](https://github.com/sympy/sympy/pull/30903) by [@smichr](https://github.com/smichr))
