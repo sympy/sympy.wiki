@@ -172,6 +172,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed recursion when numerically evaluating a complex absolute value with evaluation disabled. ([#30950](https://github.com/sympy/sympy/pull/30950) by [@raman118](https://github.com/raman118) and [@smichr](https://github.com/smichr))
+
   * improved accuracy of the evaluation (evalf) of products ([#30924](https://github.com/sympy/sympy/pull/30924) by [@smichr](https://github.com/smichr))
 
   * eliminated condition that caused recursion error when printing an evaluated expression in an evaluate(False) environment ([#30924](https://github.com/sympy/sympy/pull/30924) by [@smichr](https://github.com/smichr))
