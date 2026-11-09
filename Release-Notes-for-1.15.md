@@ -949,6 +949,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * an inadvertent rebuild of an UnevaluateExpr is now avoided ([#31001](https://github.com/sympy/sympy/pull/31001) by [@smichr](https://github.com/smichr))
+
   * `fraction` with the `exact=True` setting interprets an expression structurally, without inference ([#30941](https://github.com/sympy/sympy/pull/30941) by [@smichr](https://github.com/smichr))
 
   * `ratsimp` is now applied to bases and exponents of powers during simplification ([#30854](https://github.com/sympy/sympy/pull/30854) by [@smichr](https://github.com/smichr))
