@@ -172,6 +172,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * fixed a condition that allowed a hollow multiplication by 1 to remain in a final expression ([#31007](https://github.com/sympy/sympy/pull/31007) by [@smichr](https://github.com/smichr))
+
   * Restricted nonpolynomial sign inference to affine transformations of `exp`, `log`, and `sqrt` with univariate affine arguments and appropriate domain restrictions, while preserving existing polynomial inference. This prevents incorrect sign assumptions for discontinuous expressions over integer domains. ([#30986](https://github.com/sympy/sympy/pull/30986) by [@smichr](https://github.com/smichr))
 
   * Removed workarounds in Basic.xreplace, Basic.subs, Basic.replace, Basic.sort_key, and Basic.doit that allowed non-Basic objects in the args of a Basic instance. Downstream Basic subclasses that have non-Basic args may now raise errors in these methods (they should be fixed so that all args are Basic). ([#30994](https://github.com/sympy/sympy/pull/30994) by [@oscarbenjamin](https://github.com/oscarbenjamin))
