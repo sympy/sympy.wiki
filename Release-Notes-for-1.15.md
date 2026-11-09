@@ -88,6 +88,8 @@ There are many changes in 1.15.0 (see below).
   * Fixes therefore domains of continuity. ([#28402](https://github.com/sympy/sympy/pull/28402) by [@klimanek](https://github.com/klimanek))
 
 * codegen
+  * Fixed numerical evaluation of `log2`, `logaddexp`, `logaddexp2`, `cosm1`, and `powm1` treating binary precision as decimal digits and computing at unnecessarily high precision. ([#30963](https://github.com/sympy/sympy/pull/30963) by [@raman118](https://github.com/raman118))
+
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
