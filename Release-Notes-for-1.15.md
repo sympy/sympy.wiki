@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Improved numerical evaluation of square roots to avoid incorrect branch selection caused by spurious imaginary components. ([#31032](https://github.com/sympy/sympy/pull/31032) by [@smichr](https://github.com/smichr))
+
   * as_terms no longer uses evaluation to order terms by their numerical coefficients ([#30918](https://github.com/sympy/sympy/pull/30918) by [@smichr](https://github.com/smichr))
 
   * fixed a condition that allowed a hollow multiplication by 1 to remain in a final expression ([#31007](https://github.com/sympy/sympy/pull/31007) by [@smichr](https://github.com/smichr))
