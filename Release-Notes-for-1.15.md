@@ -941,6 +941,12 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Improved evaluation of `sin` and `cos` on `SetExpr` intervals. ([#30988](https://github.com/sympy/sympy/pull/30988) by [@smichr](https://github.com/smichr))
+
+  * Corrected endpoint inclusion in interval image calculations. ([#30988](https://github.com/sympy/sympy/pull/30988) by [@smichr](https://github.com/smichr))
+
+  * Prevented enumeration of infinite singularity sets in `imageset`. ([#30988](https://github.com/sympy/sympy/pull/30988) by [@smichr](https://github.com/smichr))
+
   * SetExpr operations (addition, multiplication) with scalar and infinite values have been improved ([#30971](https://github.com/sympy/sympy/pull/30971) by [@smichr](https://github.com/smichr))
 
   * SetExpr now sympifies a passed set ([#30971](https://github.com/sympy/sympy/pull/30971) by [@smichr](https://github.com/smichr))
