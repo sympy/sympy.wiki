@@ -945,6 +945,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * fixed bug where `OrdinalZero` could be incorrectly supplied with args ([#29754](https://github.com/sympy/sympy/pull/29754) by [@MajesticSlacks](https://github.com/MajesticSlacks))
+
   * Improved evaluation of `sin` and `cos` on `SetExpr` intervals. ([#30988](https://github.com/sympy/sympy/pull/30988) by [@smichr](https://github.com/smichr))
 
   * Corrected endpoint inclusion in interval image calculations. ([#30988](https://github.com/sympy/sympy/pull/30988) by [@smichr](https://github.com/smichr))
