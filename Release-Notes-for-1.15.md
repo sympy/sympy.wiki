@@ -849,6 +849,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Parenthesize `Relational` and `Contains` arguments of `Not` in LaTeX, Pretty, and MathML printers. ([#30982](https://github.com/sympy/sympy/pull/30982) by [@knowprasad](https://github.com/knowprasad))
+
   * Fixed rcode output for For loops, which was missing a closing parenthesis and produced invalid R code. ([#30991](https://github.com/sympy/sympy/pull/30991) by [@Swayam-27](https://github.com/Swayam-27))
 
   * Fixed LaTeX rendering of bounded indices in notebook renderers that do not support `\nobreak`. ([#30977](https://github.com/sympy/sympy/pull/30977) by [@raman118](https://github.com/raman118))
