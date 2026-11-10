@@ -473,6 +473,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Implemented complete symbolic formula for `MatrixSlice` supporting negative steps, out-of-bounds clipping, and negative index normalization. However, because symbolic expressions are allowed to handle generic cases, the expression can be complicated for matrix shape for generic matrices without sufficient assumptions. Users are encouraged to use assumptions (such as is_integer, is_positive, is_nonnegative) such that evaluation of shape, or MatrixElement can simplify better. ([#31006](https://github.com/sympy/sympy/pull/31006) by [@ish1416](https://github.com/ish1416))
+
   * Restricted `MatPow._eval_adjoint` and `MatPow._eval_conjugate` to non-negative integer exponents, avoiding invalid evaluation for non-integers on branch cuts and undefined powers of singular matrices. ([#30983](https://github.com/sympy/sympy/pull/30983) by [@ish1416](https://github.com/ish1416))
 
   * Fixed `MatrixSlice.shape` to use `ceiling` instead of `floor` for slices with step > 1. ([#30984](https://github.com/sympy/sympy/pull/30984) by [@ish1416](https://github.com/ish1416) and [@smichr](https://github.com/smichr))
