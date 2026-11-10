@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * as_terms no longer uses evaluation to order terms by their numerical coefficients ([#30918](https://github.com/sympy/sympy/pull/30918) by [@smichr](https://github.com/smichr))
+
   * fixed a condition that allowed a hollow multiplication by 1 to remain in a final expression ([#31007](https://github.com/sympy/sympy/pull/31007) by [@smichr](https://github.com/smichr))
 
   * Restricted nonpolynomial sign inference to affine transformations of `exp`, `log`, and `sqrt` with univariate affine arguments and appropriate domain restrictions, while preserving existing polynomial inference. This prevents incorrect sign assumptions for discontinuous expressions over integer domains. ([#30986](https://github.com/sympy/sympy/pull/30986) by [@smichr](https://github.com/smichr))
@@ -849,6 +851,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * rules for printing 2-term expressions have been improved to favor z - x over -x + z ([#30918](https://github.com/sympy/sympy/pull/30918) by [@smichr](https://github.com/smichr))
+
   * Parenthesize `Relational` and `Contains` arguments of `Not` in LaTeX, Pretty, and MathML printers. ([#30982](https://github.com/sympy/sympy/pull/30982) by [@knowprasad](https://github.com/knowprasad))
 
   * Fixed rcode output for For loops, which was missing a closing parenthesis and produced invalid R code. ([#30991](https://github.com/sympy/sympy/pull/30991) by [@Swayam-27](https://github.com/Swayam-27))
