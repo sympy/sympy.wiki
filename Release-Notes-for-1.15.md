@@ -1143,6 +1143,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed `CoordSys3D` so rigid transformations passed as `(rotation_matrix, location)` or `[rotation_matrix, location]` are normalized correctly instead of falling through to the generic transformation path. ([#29651](https://github.com/sympy/sympy/pull/29651) by [@CAIMEOX](https://github.com/CAIMEOX))
 
 * other
+  * SymPy no longer uses setup.py and now uses pyproject.toml per PEP 517. ([#30940](https://github.com/sympy/sympy/pull/30940) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fix typo ([#30985](https://github.com/sympy/sympy/pull/30985) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Fixed Docker HTML documentation build missing logo. ([#30602](https://github.com/sympy/sympy/pull/30602) by [@ChanchalSh2005](https://github.com/ChanchalSh2005))
