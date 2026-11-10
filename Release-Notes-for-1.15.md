@@ -174,6 +174,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * mul ([#31024](https://github.com/sympy/sympy/pull/31024) by [@hunterhogan](https://github.com/hunterhogan))
+
+  * Add types to 3 Mul attributes ([#31024](https://github.com/sympy/sympy/pull/31024) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Improved numerical evaluation of square roots to avoid incorrect branch selection caused by spurious imaginary components. ([#31032](https://github.com/sympy/sympy/pull/31032) by [@smichr](https://github.com/smichr))
 
   * as_terms no longer uses evaluation to order terms by their numerical coefficients ([#30918](https://github.com/sympy/sympy/pull/30918) by [@smichr](https://github.com/smichr))
