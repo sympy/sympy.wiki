@@ -1005,6 +1005,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed wrong results from `solveset` for `Mod(b**x, m) = r` when `b` shares a factor with `m`; these are now left unevaluated. ([#31016](https://github.com/sympy/sympy/pull/31016) by [@adityaanikam](https://github.com/adityaanikam) and [@smichr](https://github.com/smichr))
+
   * Fixed `IndexError` in `_solve_system` when solving constant systems with empty `symbols`. ([#30886](https://github.com/sympy/sympy/pull/30886) by [@aarav570](https://github.com/aarav570) and [@smichr](https://github.com/smichr))
 
   * Fixed an `Invalid NaN comparison` `TypeError` in `checksol` when a candidate solution evaluates to `NaN`. ([#30866](https://github.com/sympy/sympy/pull/30866) by [@Rishiii57](https://github.com/Rishiii57))
