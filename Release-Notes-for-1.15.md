@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `subs` is faster, up to 5x for substitutions with large dicts, because `Basic.is_same` no longer walks identical or differently typed subtrees. ([#31019](https://github.com/sympy/sympy/pull/31019) by [@deadstrobe5](https://github.com/deadstrobe5) and [@smichr](https://github.com/smichr))
+
   * mul ([#31024](https://github.com/sympy/sympy/pull/31024) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Add types to 3 Mul attributes ([#31024](https://github.com/sympy/sympy/pull/31024) by [@hunterhogan](https://github.com/hunterhogan))
