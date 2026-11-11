@@ -959,6 +959,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Fixed interval measure calculation for symbolic endpoints to use `Max(0, end - start)` instead of returning a negative measure or a complex `Piecewise` expression. ([#31037](https://github.com/sympy/sympy/pull/31037) by [@Hirata-Origami](https://github.com/Hirata-Origami))
+
   * fixed bug where `OrdinalZero` could be incorrectly supplied with args ([#29754](https://github.com/sympy/sympy/pull/29754) by [@MajesticSlacks](https://github.com/MajesticSlacks))
 
   * Improved evaluation of `sin` and `cos` on `SetExpr` intervals. ([#30988](https://github.com/sympy/sympy/pull/30988) by [@smichr](https://github.com/smichr))
