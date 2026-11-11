@@ -270,6 +270,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * discrete
+  * convolution functions no longer return [0] or raise an error when one input is empty. ([#31022](https://github.com/sympy/sympy/pull/31022) by [@smichr](https://github.com/smichr) and [@suchishah2807](https://github.com/suchishah2807))
+
   * Added type annotations to discrete transform functions and their helpers. ([#28817](https://github.com/sympy/sympy/pull/28817) by [@lejonck](https://github.com/lejonck) and [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * `convolution()` SymPy Integer inputs now get int processing and avoid numerical artifacts from the FFT fallback ([#29504](https://github.com/sympy/sympy/pull/29504) by [@jmnu4245](https://github.com/jmnu4245) and [@smichr](https://github.com/smichr))
