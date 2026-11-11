@@ -83,6 +83,7 @@ have any questions about mentoring feel free to email me.)
 * Peter Stahlecker - peter.stahlecker@gmail.com (for `sympy.physics.mechanics` (Kane's method)`)
 * Prakhar Saxena - prakharrsaxena@gmail.com (for `sympy.physics.continuum_mechanics`)
 * Sachin Agarwal - sachinagarwal0499@gmail.com (for `sympy.series`)
+* Sangyub Lee - sylee957@gmail.com
 * Sidharth Mundhra - sidharthmundhra16@gmail.com (for 'sympy.series')
 * Smit Lunagariya - smitplunagariya@gmail.com
 * Sudeep Sidhu - sudeepmanilsidhu@gmail.com (physics.vector/mechanics)
