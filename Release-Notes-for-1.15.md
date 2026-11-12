@@ -489,6 +489,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Added scalar derivative for `Inverse` and safe dispatch in `Trace._eval_derivative`. ([#31004](https://github.com/sympy/sympy/pull/31004) by [@ish1416](https://github.com/ish1416))
+
   * Implemented `Conjugate(MatrixExpr)` for complex matrix conjugation, resolving #16498 and fixing regression #30900. ([#31021](https://github.com/sympy/sympy/pull/31021) by [@ish1416](https://github.com/ish1416))
 
   * Implemented complete symbolic formula for `MatrixSlice` supporting negative steps, out-of-bounds clipping, and negative index normalization. However, because symbolic expressions are allowed to handle generic cases, the expression can be complicated for matrix shape for generic matrices without sufficient assumptions. Users are encouraged to use assumptions (such as is_integer, is_positive, is_nonnegative) such that evaluation of shape, or MatrixElement can simplify better. ([#31006](https://github.com/sympy/sympy/pull/31006) by [@ish1416](https://github.com/ish1416))
