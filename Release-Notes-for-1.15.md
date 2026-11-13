@@ -174,6 +174,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Added type annotations for `xreplace`. ([#30990](https://github.com/sympy/sympy/pull/30990) by [@hunterhogan](https://github.com/hunterhogan))
+
+  * Removed the unused `hack2` keyword argument from `Atom.xreplace`. ([#30990](https://github.com/sympy/sympy/pull/30990) by [@hunterhogan](https://github.com/hunterhogan))
+
   * singleton: Add 8 more types ([#31027](https://github.com/sympy/sympy/pull/31027) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Annotations for `Basic.has`. ([#31068](https://github.com/sympy/sympy/pull/31068) by [@hunterhogan](https://github.com/hunterhogan))
