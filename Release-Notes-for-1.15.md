@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Annotate signatures of Basic.doit, Atom.doit, and Expr.doit ([#31074](https://github.com/sympy/sympy/pull/31074) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Added type annotations for `xreplace`. ([#30990](https://github.com/sympy/sympy/pull/30990) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Removed the unused `hack2` keyword argument from `Atom.xreplace`. ([#30990](https://github.com/sympy/sympy/pull/30990) by [@hunterhogan](https://github.com/hunterhogan))
@@ -1125,6 +1127,8 @@ There are many changes in 1.15.0 (see below).
   * Removed XFAIL decorator from test_samplingE in stats/tests/test_rv.py. ([#27976](https://github.com/sympy/sympy/pull/27976) by [@vprayag2005](https://github.com/vprayag2005))
 
 * tensor
+  * Annotate TensAdd.doit ([#31074](https://github.com/sympy/sympy/pull/31074) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Support `array_derive` for `OneArray`. ([#30973](https://github.com/sympy/sympy/pull/30973) by [@Roshanraj2580](https://github.com/Roshanraj2580))
 
   * Fixed `HadamardProduct` derivatives raising `NotImplementedError` instead of using the generic array-expression fallback. ([#31013](https://github.com/sympy/sympy/pull/31013) by [@rynwang](https://github.com/rynwang))
