@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Annotations for `Basic.has`. ([#31068](https://github.com/sympy/sympy/pull/31068) by [@hunterhogan](https://github.com/hunterhogan))
+
   * mod(a,b) with a/b < 0 now correctly computes value for symbolic a and b (and numeric a/b) ([#31051](https://github.com/sympy/sympy/pull/31051) by [@smichr](https://github.com/smichr))
 
   * `subs` is faster, up to 5x for substitutions with large dicts, because `Basic.is_same` no longer walks identical or differently typed subtrees. ([#31019](https://github.com/sympy/sympy/pull/31019) by [@deadstrobe5](https://github.com/deadstrobe5) and [@smichr](https://github.com/smichr))
