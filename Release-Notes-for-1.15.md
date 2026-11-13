@@ -489,6 +489,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Decoupled `MatrixExpr._eval_derivative` by defining independent derivative methods in `MatAdd` and `MatMul`. ([#31056](https://github.com/sympy/sympy/pull/31056) by [@ish1416](https://github.com/ish1416))
+
   * Fixed `Trace(MatrixUnit(...))` evaluating to 0 for diagonal matrix units larger than 1x1. ([#31010](https://github.com/sympy/sympy/pull/31010) by [@vyassoham](https://github.com/vyassoham))
 
   * Fixed `MatrixUnit.is_square` returning a SymPy boolean atom instead of a Python boolean. ([#31010](https://github.com/sympy/sympy/pull/31010) by [@vyassoham](https://github.com/vyassoham))
