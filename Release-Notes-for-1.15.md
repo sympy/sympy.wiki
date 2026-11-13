@@ -875,6 +875,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Removed duplicate denominator parentheses when printing unevaluated fractions as strings. ([#31061](https://github.com/sympy/sympy/pull/31061) by [@Shakestein](https://github.com/Shakestein))
+
   * rules for printing 2-term expressions have been improved to favor z - x over -x + z ([#30918](https://github.com/sympy/sympy/pull/30918) by [@smichr](https://github.com/smichr))
 
   * Parenthesize `Relational` and `Contains` arguments of `Not` in LaTeX, Pretty, and MathML printers. ([#30982](https://github.com/sympy/sympy/pull/30982) by [@knowprasad](https://github.com/knowprasad))
