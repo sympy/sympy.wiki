@@ -1007,6 +1007,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * radsimp: Add types to `fraction` ([#31025](https://github.com/sympy/sympy/pull/31025) by [@hunterhogan](https://github.com/hunterhogan))
+
   * cse post-processor `cse_to_functions` is now available ([#31003](https://github.com/sympy/sympy/pull/31003) by [@smichr](https://github.com/smichr))
 
   * an inadvertent rebuild of an UnevaluateExpr is now avoided ([#31001](https://github.com/sympy/sympy/pull/31001) by [@smichr](https://github.com/smichr))
