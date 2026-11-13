@@ -877,6 +877,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed ambiguous LaTeX output for derivatives of products by parenthesizing the differentiated expression. ([#31063](https://github.com/sympy/sympy/pull/31063) by [@raman118](https://github.com/raman118))
+
   * Fixed incorrect results for powers and reciprocals of `log2` in generated mpmath code. ([#31066](https://github.com/sympy/sympy/pull/31066) by [@raman118](https://github.com/raman118))
 
   * Removed duplicate denominator parentheses when printing unevaluated fractions as strings. ([#31061](https://github.com/sympy/sympy/pull/31061) by [@Shakestein](https://github.com/Shakestein))
