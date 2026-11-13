@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * singleton: Add 8 more types ([#31027](https://github.com/sympy/sympy/pull/31027) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Annotations for `Basic.has`. ([#31068](https://github.com/sympy/sympy/pull/31068) by [@hunterhogan](https://github.com/hunterhogan))
 
   * mod(a,b) with a/b < 0 now correctly computes value for symbolic a and b (and numeric a/b) ([#31051](https://github.com/sympy/sympy/pull/31051) by [@smichr](https://github.com/smichr))
