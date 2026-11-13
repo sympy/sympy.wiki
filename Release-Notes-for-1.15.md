@@ -875,6 +875,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed incorrect results for powers and reciprocals of `log2` in generated mpmath code. ([#31066](https://github.com/sympy/sympy/pull/31066) by [@raman118](https://github.com/raman118))
+
   * Removed duplicate denominator parentheses when printing unevaluated fractions as strings. ([#31061](https://github.com/sympy/sympy/pull/31061) by [@Shakestein](https://github.com/Shakestein))
 
   * rules for printing 2-term expressions have been improved to favor z - x over -x + z ([#30918](https://github.com/sympy/sympy/pull/30918) by [@smichr](https://github.com/smichr))
