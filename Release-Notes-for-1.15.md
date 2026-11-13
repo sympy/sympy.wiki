@@ -879,6 +879,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed a `RecursionError` when printing floating-point constants with `CmathPrinter`, including when using `lambdify` with the `"cmath"` module. ([#31072](https://github.com/sympy/sympy/pull/31072) by [@raman118](https://github.com/raman118))
+
   * Fixed missing parentheses around additive modulo divisors in pretty printing. ([#31060](https://github.com/sympy/sympy/pull/31060) by [@Shakestein](https://github.com/Shakestein) and [@sylee957](https://github.com/sylee957))
 
   * Fixed ambiguous LaTeX output for derivatives of products by parenthesizing the differentiated expression. ([#31063](https://github.com/sympy/sympy/pull/31063) by [@raman118](https://github.com/raman118))
