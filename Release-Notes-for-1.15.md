@@ -891,6 +891,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed incorrect grouping of nested reciprocals in code printers. ([#31103](https://github.com/sympy/sympy/pull/31103) by [@smichr](https://github.com/smichr))
+
   * `OrdinalZero()` now prints as `"0"` instead of `"ord0"`. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
 
   * Fixed a `RecursionError` when printing floating-point constants with `CmathPrinter`, including when using `lambdify` with the `"cmath"` module. ([#31075](https://github.com/sympy/sympy/pull/31075) by [@raman118](https://github.com/raman118))
