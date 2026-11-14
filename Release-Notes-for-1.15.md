@@ -887,6 +887,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * `OrdinalZero()` now prints as `"0"` instead of `"ord0"`. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
+
   * Fixed a `RecursionError` when printing floating-point constants with `CmathPrinter`, including when using `lambdify` with the `"cmath"` module. ([#31075](https://github.com/sympy/sympy/pull/31075) by [@raman118](https://github.com/raman118))
 
   * Fixed a `RecursionError` when printing floating-point constants with `CmathPrinter`, including when using `lambdify` with the `"cmath"` module. ([#31072](https://github.com/sympy/sympy/pull/31072) by [@raman118](https://github.com/raman118))
@@ -997,6 +999,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  *  `Ordinal()` now returns ord0. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
+
+  * `OrdinalOmega()` can now be imported as `w`. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
+
   * add signatures to methods in `Set` and `Union`. ([#31073](https://github.com/sympy/sympy/pull/31073) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Implement exponentiation for ordinals. ([#29422](https://github.com/sympy/sympy/pull/29422) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@oscarbenjamin](https://github.com/oscarbenjamin))
