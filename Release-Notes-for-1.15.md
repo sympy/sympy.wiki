@@ -1037,6 +1037,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Fixed a `PolificationFailed` error in `trigsimp` when using the `groebner` or `combined` methods on expressions without polynomial generators. ([#31105](https://github.com/sympy/sympy/pull/31105) by [@jiyakaushik26](https://github.com/jiyakaushik26))
+
   * radsimp: Add types to `fraction` ([#31025](https://github.com/sympy/sympy/pull/31025) by [@hunterhogan](https://github.com/hunterhogan))
 
   * cse post-processor `cse_to_functions` is now available ([#31003](https://github.com/sympy/sympy/pull/31003) by [@smichr](https://github.com/smichr))
