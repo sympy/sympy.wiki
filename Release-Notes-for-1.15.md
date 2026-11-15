@@ -501,6 +501,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Refined unitary matrix inverse to `Adjoint` and simplified unitary matrix products with adjoints. ([#31077](https://github.com/sympy/sympy/pull/31077) by [@ish1416](https://github.com/ish1416))
+
   * Fixed `QRsolve` and `A.inv(method='QR')` returning incorrect results for complex matrices by using `Q.H` instead of `Q.T`. ([#31097](https://github.com/sympy/sympy/pull/31097) by [@hardikkaurani](https://github.com/hardikkaurani))
 
   * Decoupled `MatrixExpr._eval_derivative` by defining independent derivative methods in `MatAdd` and `MatMul`. ([#31056](https://github.com/sympy/sympy/pull/31056) by [@ish1416](https://github.com/ish1416))
