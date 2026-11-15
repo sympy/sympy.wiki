@@ -174,6 +174,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * evaluation of Mod upon instantiation has been improved wrt Float and Rational coefficients ([#31042](https://github.com/sympy/sympy/pull/31042) by [@smichr](https://github.com/smichr))
+
   * Fixed unintended free symbols introduced when differentiating undefined functions with composite arguments. ([#31087](https://github.com/sympy/sympy/pull/31087) by [@Cypher-Monarch](https://github.com/Cypher-Monarch))
 
   * Annotate signatures of Basic.doit, Atom.doit, and Expr.doit ([#31074](https://github.com/sympy/sympy/pull/31074) by [@hunterhogan](https://github.com/hunterhogan))
