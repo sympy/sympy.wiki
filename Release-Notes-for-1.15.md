@@ -1071,6 +1071,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * `nsolve` now raises a `TypeError` when an unevaluated SymPy `Expr` (such as `pi` or `E`) is passed as an initial guess instead of a `Number` or Python number ([#31090](https://github.com/sympy/sympy/pull/31090) by [@zorgonk](https://github.com/zorgonk))
+
   * Improved `solveset` for modular powers using cycle detection; handle non-coprime bases and possible exponent expansion. ([#31043](https://github.com/sympy/sympy/pull/31043) by [@smichr](https://github.com/smichr))
 
   * Fixed wrong results from `solveset` for `Mod(b**x, m) = r` when `b` shares a factor with `m`; these are now left unevaluated. ([#31016](https://github.com/sympy/sympy/pull/31016) by [@adityaanikam](https://github.com/adityaanikam) and [@smichr](https://github.com/smichr))
