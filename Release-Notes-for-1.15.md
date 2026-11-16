@@ -25,6 +25,8 @@ There are many changes in 1.15.0 (see below).
 ## Changes
 
 * algebras
+  * Fixed `Quaternion.from_rotation_matrix` returning zero quaternion for 180-degree rotation matrices and eliminated premature branching using algebraic sign selection. ([#31132](https://github.com/sympy/sympy/pull/31132) by [@hardikkaurani](https://github.com/hardikkaurani))
+
   * `Quaternion.exp()` no longer returns `nan` vector components when vector norm is 0. ([#30141](https://github.com/sympy/sympy/pull/30141) by [@Sanjays2402](https://github.com/Sanjays2402) and [@smichr](https://github.com/smichr))
 
   * `sinc` is used in the exp() expression so symbolic values replaced with 0 to not produce `nan` ([#30141](https://github.com/sympy/sympy/pull/30141) by [@Sanjays2402](https://github.com/Sanjays2402) and [@smichr](https://github.com/smichr))
