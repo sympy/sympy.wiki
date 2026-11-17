@@ -906,6 +906,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed duplicated addends in content MathML output for unevaluated sums. ([#31140](https://github.com/sympy/sympy/pull/31140) by [@Ojasva03](https://github.com/Ojasva03))
+
   * Fixed `IndexError` when calling `latex()` or `pretty()` on an `NDimArray` with a zero dimension (e.g. `Array([], (0, 2))`). ([#31148](https://github.com/sympy/sympy/pull/31148) by [@tusharcancodehere](https://github.com/tusharcancodehere))
 
   * Fixed incorrect grouping of nested reciprocals in code printers. ([#31103](https://github.com/sympy/sympy/pull/31103) by [@smichr](https://github.com/smichr))
