@@ -34,6 +34,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
+  * Fixed `AttributeError` when evaluating predicates on radical roots whose symbolic components evaluate to complex expressions. ([#31147](https://github.com/sympy/sympy/pull/31147) by [@pranjal9091](https://github.com/pranjal9091))
+
   * Fixed (b*I).is_real and (b*I).is_integer returning False instead of None when b is a non-real symbol. ([#30808](https://github.com/sympy/sympy/pull/30808) by [@knowprasad](https://github.com/knowprasad))
 
   * Fixed `refine` to simplify `Abs(z)**k` to `(-1)**(k/2) * z**k` for even exponent `k` under `Q.imaginary(z)`. ([#30476](https://github.com/sympy/sympy/pull/30476) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
