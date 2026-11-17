@@ -1015,6 +1015,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Fixed interval unions raising a `TypeError` when one open endpoint is known to belong to the other set but membership of the opposite endpoint is undecidable. ([#31134](https://github.com/sympy/sympy/pull/31134) by [@raman118](https://github.com/raman118))
+
   *  `Ordinal()` now returns ord0. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
 
   * `OrdinalOmega()` can now be imported as `w`. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
