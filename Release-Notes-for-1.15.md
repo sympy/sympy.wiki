@@ -706,6 +706,9 @@ There are many changes in 1.15.0 (see below).
 
   * Improved docstring attributes sections of all `Methods` classes. ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
 
+* physics.optics
+  * Fixed `TWave.__add__` dropping the medium refractive index `n`, which caused chained wave additions to fail. ([#31157](https://github.com/sympy/sympy/pull/31157) by [@hardikkaurani](https://github.com/hardikkaurani))
+
 * physics.quantum
   * BREAKING: Operations in physics.quantum that previously returned SciPy sparse matrices now return SciPy sparse arrays. ([#30204](https://github.com/sympy/sympy/pull/30204) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
