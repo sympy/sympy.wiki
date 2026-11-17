@@ -906,6 +906,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * BREAKING CHANGE: `print_gtk` is deprecated. Use `preview` or `print_mathml(expr, printer='presentation')` instead. ([#31038](https://github.com/sympy/sympy/pull/31038) by [@asmeurer](https://github.com/asmeurer))
+
   * Fixed duplicated addends in content MathML output for unevaluated sums. ([#31140](https://github.com/sympy/sympy/pull/31140) by [@Ojasva03](https://github.com/Ojasva03))
 
   * Fixed `IndexError` when calling `latex()` or `pretty()` on an `NDimArray` with a zero dimension (e.g. `Array([], (0, 2))`). ([#31148](https://github.com/sympy/sympy/pull/31148) by [@tusharcancodehere](https://github.com/tusharcancodehere))
@@ -1221,6 +1223,9 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug of tests not working on windows environment. ([#28536](https://github.com/sympy/sympy/pull/28536) by [@luca-berton1](https://github.com/luca-berton1))
 
 * utilities
+  * BREAKING CHANGE: The functions `c2p`, `apply_xsl`, and `add_mathml_headers` in `sympy.utilities.mathml` are deprecated. Use `mathml(expr, printer='presentation')` to
+  get presentation MathML for a SymPy expression. ([#31038](https://github.com/sympy/sympy/pull/31038) by [@asmeurer](https://github.com/asmeurer))
+
   * Fixed `reshape` to reject negative counts and nonpositive total template sizes with `ValueError`, while supporting nested zero-size groups in templates with a positive total size. ([#30952](https://github.com/sympy/sympy/pull/30952) by [@raman118](https://github.com/raman118))
 
   * Added `__slots__ = ()` to `NotIterable` to prevent unintended `__dict__` creation in slotted subclasses. ([#30809](https://github.com/sympy/sympy/pull/30809) by [@Mitesh-V-Chauhan](https://github.com/Mitesh-V-Chauhan))
