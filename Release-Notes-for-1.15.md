@@ -901,6 +901,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed `IndexError` when calling `latex()` or `pretty()` on an `NDimArray` with a zero dimension (e.g. `Array([], (0, 2))`). ([#31148](https://github.com/sympy/sympy/pull/31148) by [@tusharcancodehere](https://github.com/tusharcancodehere))
+
   * Fixed incorrect grouping of nested reciprocals in code printers. ([#31103](https://github.com/sympy/sympy/pull/31103) by [@smichr](https://github.com/smichr))
 
   * `OrdinalZero()` now prints as `"0"` instead of `"ord0"`. ([#29487](https://github.com/sympy/sympy/pull/29487) by [@MajesticSlacks](https://github.com/MajesticSlacks))
