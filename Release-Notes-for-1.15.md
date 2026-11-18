@@ -908,6 +908,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed JavaScript code generation to use lowercase boolean literals instead of Python boolean names. ([#31172](https://github.com/sympy/sympy/pull/31172) by [@Ojasva03](https://github.com/Ojasva03))
+
   * Fixed invalid LaTeX for fractional powers of floats in scientific notation when `fold_frac_powers=True`. ([#31166](https://github.com/sympy/sympy/pull/31166) by [@Ojasva03](https://github.com/Ojasva03))
 
   * Fixed missing multiplication operators between repeated factors in presentation MathML output. ([#31165](https://github.com/sympy/sympy/pull/31165) by [@Ojasva03](https://github.com/Ojasva03))
