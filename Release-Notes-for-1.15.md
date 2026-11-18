@@ -511,6 +511,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `block_collapse()` silently dropping `Inverse` on `BlockDiagMatrix` (returning `M` instead of `M**(-1)`) in `bc_inverse()`. ([#31182](https://github.com/sympy/sympy/pull/31182) by [@hardikkaurani](https://github.com/hardikkaurani))
+
   * Refined unitary matrix inverse to `Adjoint` and simplified unitary matrix products with adjoints. ([#31077](https://github.com/sympy/sympy/pull/31077) by [@ish1416](https://github.com/ish1416))
 
   * Fixed `QRsolve` and `A.inv(method='QR')` returning incorrect results for complex matrices by using `Q.H` instead of `Q.T`. ([#31097](https://github.com/sympy/sympy/pull/31097) by [@hardikkaurani](https://github.com/hardikkaurani))
