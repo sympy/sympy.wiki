@@ -178,6 +178,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `gcd_terms` and `factor_terms` are faster because `Factors` no longer sympifies its dict argument. ([#31057](https://github.com/sympy/sympy/pull/31057) by [@deadstrobe5](https://github.com/deadstrobe5) and [@smichr](https://github.com/smichr))
+
   * Annotate `Expr.coeff` signature. ([#31091](https://github.com/sympy/sympy/pull/31091) by [@hunterhogan](https://github.com/hunterhogan))
 
   * evaluation of Mod upon instantiation has been improved wrt Float and Rational coefficients ([#31042](https://github.com/sympy/sympy/pull/31042) by [@smichr](https://github.com/smichr))
