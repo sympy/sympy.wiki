@@ -906,6 +906,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed invalid LaTeX for fractional powers of floats in scientific notation when `fold_frac_powers=True`. ([#31166](https://github.com/sympy/sympy/pull/31166) by [@Ojasva03](https://github.com/Ojasva03))
+
   * Fixed missing multiplication operators between repeated factors in presentation MathML output. ([#31165](https://github.com/sympy/sympy/pull/31165) by [@Ojasva03](https://github.com/Ojasva03))
 
   * BREAKING CHANGE: `print_gtk` is deprecated. Use `preview` or `print_mathml(expr, printer='presentation')` instead. ([#31038](https://github.com/sympy/sympy/pull/31038) by [@asmeurer](https://github.com/asmeurer))
