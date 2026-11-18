@@ -910,6 +910,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed malformed presentation MathML XML for strict less-than comparisons. ([#31191](https://github.com/sympy/sympy/pull/31191) by [@Ojasva03](https://github.com/Ojasva03))
+
   * Fixed invalid generated Python for symbols named `async` or `await`. ([#31171](https://github.com/sympy/sympy/pull/31171) by [@Ojasva03](https://github.com/Ojasva03))
 
   * Fixed JavaScript code generation to use lowercase boolean literals instead of Python boolean names. ([#31172](https://github.com/sympy/sympy/pull/31172) by [@Ojasva03](https://github.com/Ojasva03))
