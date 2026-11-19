@@ -561,6 +561,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * Fixed `crt()` silently returning an incorrect residue and modulus (`prod(m)` instead of `lcm(m)`) for non-coprime moduli when `gf_crt()` happened to satisfy all input congruences. ([#31181](https://github.com/sympy/sympy/pull/31181) by [@hardikkaurani](https://github.com/hardikkaurani) and [@smichr](https://github.com/smichr))
+
   * Some function in the ntheory module were made thread-safe. These functions are indirectly used by other top-level sympy functions such as factorial so this change prevents e.g. factorial from returning incorrect results when used under high contention multithreading. ([#28769](https://github.com/sympy/sympy/pull/28769) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed logic in _lucas_extrastrong_params to prevent implicit None return. ([#28831](https://github.com/sympy/sympy/pull/28831) by [@tiennguyen2310](https://github.com/tiennguyen2310))
