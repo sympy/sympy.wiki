@@ -714,6 +714,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed `TWave.__add__` dropping the medium refractive index `n`, which caused chained wave additions to fail. ([#31157](https://github.com/sympy/sympy/pull/31157) by [@hardikkaurani](https://github.com/hardikkaurani))
 
 * physics.quantum
+  * Fixed the str, pretty and LaTeX printing of a `TensorProduct` of a ket or bra with an operator or with a state of the other kind, which left out the tensor product symbol. ([#31189](https://github.com/sympy/sympy/pull/31189) by [@ishan-one8](https://github.com/ishan-one8))
+
   * BREAKING: Operations in physics.quantum that previously returned SciPy sparse matrices now return SciPy sparse arrays. ([#30204](https://github.com/sympy/sympy/pull/30204) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed a bug in the handling of kinds with tensor products that was causing problems with powers of tensor products. ([#28366](https://github.com/sympy/sympy/pull/28366) by [@ellisonbg](https://github.com/ellisonbg))
