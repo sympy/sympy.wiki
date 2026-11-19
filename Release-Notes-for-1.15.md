@@ -916,6 +916,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fix Boolean `Not` printing in `SymPyPrinter` to generate valid Python code and avoid errors in `lambdify` with the `sympy` module. ([#31203](https://github.com/sympy/sympy/pull/31203) by [@ThatKJ](https://github.com/ThatKJ))
+
   * Support printing `nan` as `NaN` in JavaScript code generation. ([#31195](https://github.com/sympy/sympy/pull/31195) by [@ThatKJ](https://github.com/ThatKJ))
 
   * Fixed malformed presentation MathML XML for strict less-than comparisons. ([#31191](https://github.com/sympy/sympy/pull/31191) by [@Ojasva03](https://github.com/Ojasva03))
