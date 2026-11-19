@@ -916,6 +916,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Corrected presentation MathML for higher-order derivatives so denominator powers apply to differentiation variables instead of differential symbols. ([#31175](https://github.com/sympy/sympy/pull/31175) by [@Ojasva03](https://github.com/Ojasva03))
+
   * Fixed the pretty printer printing a nested `Complement` without parentheses. ([#31188](https://github.com/sympy/sympy/pull/31188) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
 
   * Fixed missing parentheses around negated and subtracted sums in presentation MathML output. ([#31167](https://github.com/sympy/sympy/pull/31167) by [@Ojasva03](https://github.com/Ojasva03))
