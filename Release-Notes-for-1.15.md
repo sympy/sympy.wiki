@@ -916,6 +916,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed the pretty printer printing a nested `Complement` without parentheses. ([#31188](https://github.com/sympy/sympy/pull/31188) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
+
   * Fixed missing parentheses around negated and subtracted sums in presentation MathML output. ([#31167](https://github.com/sympy/sympy/pull/31167) by [@Ojasva03](https://github.com/Ojasva03))
 
   * Fix Boolean `Not` printing in `SymPyPrinter` to generate valid Python code and avoid errors in `lambdify` with the `sympy` module. ([#31203](https://github.com/sympy/sympy/pull/31203) by [@ThatKJ](https://github.com/ThatKJ))
