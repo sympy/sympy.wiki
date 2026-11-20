@@ -513,6 +513,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `KroneckerProduct` canonicalization when arguments contain `ZeroMatrix` and added `is_ZeroMatrix` property. ([#31207](https://github.com/sympy/sympy/pull/31207) by [@vyassoham](https://github.com/vyassoham))
+
   * Fixed `block_collapse()` silently dropping `Inverse` on `BlockDiagMatrix` (returning `M` instead of `M**(-1)`) in `bc_inverse()`. ([#31182](https://github.com/sympy/sympy/pull/31182) by [@hardikkaurani](https://github.com/hardikkaurani))
 
   * Refined unitary matrix inverse to `Adjoint` and simplified unitary matrix products with adjoints. ([#31077](https://github.com/sympy/sympy/pull/31077) by [@ish1416](https://github.com/ish1416))
