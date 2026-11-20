@@ -1196,6 +1196,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * stats
+  * Fixed an bug where CTMC limiting distributions were defined by an incorrect equation. ([#30981](https://github.com/sympy/sympy/pull/30981) by [@bwalker1](https://github.com/bwalker1))
+
   * Added the `SkewNormal` distribution, with `pdf` given in terms of
     `erf` and `_cdf` given in terms of Owen's T function (`owens_t`). ([#30304](https://github.com/sympy/sympy/pull/30304) by [@salastro](https://github.com/salastro))
 
