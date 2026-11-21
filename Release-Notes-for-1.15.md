@@ -480,6 +480,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * interactive
+  * Fixed IPython pretty printing of Python-backed modular integers after `init_printing()`. ([#31229](https://github.com/sympy/sympy/pull/31229) by [@Shakestein](https://github.com/Shakestein))
+
   * Fixed `isympy -I` padding the IPython input history with spaces and storing the transformed code instead of the original input. Automatic int to `Integer` conversion now also works in Jupyter. ([#30684](https://github.com/sympy/sympy/pull/30684) by [@Upabjojr](https://github.com/Upabjojr))
 
   * Fixed unapplied `FunctionClass` objects not being recognized by `_can_print` in interactive printing. ([#30471](https://github.com/sympy/sympy/pull/30471) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
