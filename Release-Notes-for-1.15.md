@@ -922,6 +922,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed duplicate minus signs in LaTeX output for polynomials with negative rational constant terms. ([#31223](https://github.com/sympy/sympy/pull/31223) by [@raman118](https://github.com/raman118))
+
   * Fixed the pretty printer dropping the plus sign before a matrix term with a sum as coefficient, e.g. `(1 - x)*A + (1 - y)*B`. ([#31187](https://github.com/sympy/sympy/pull/31187) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
 
   * Fixed Rust code printing for `Max` and `Min` to use `.max()` / `.min()` method calls. ([#31026](https://github.com/sympy/sympy/pull/31026) by [@Roshanraj2580](https://github.com/Roshanraj2580) and [@smichr](https://github.com/smichr))
