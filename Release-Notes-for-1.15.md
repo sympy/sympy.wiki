@@ -1076,6 +1076,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Fixed `ConditionSet._eval_subs` to evaluate `cond` before `base` and return `S.EmptySet` when `cond` is `False`. ([#31215](https://github.com/sympy/sympy/pull/31215) by [@Roshanraj2580](https://github.com/Roshanraj2580))
+
   * ordinals: fixed a bug where `Ordinal` could produce non-canonical outputs. ([#31141](https://github.com/sympy/sympy/pull/31141) by [@MajesticSlacks](https://github.com/MajesticSlacks))
 
   * Fixed interval unions raising a `TypeError` when one open endpoint is known to belong to the other set but membership of the opposite endpoint is undecidable. ([#31134](https://github.com/sympy/sympy/pull/31134) by [@raman118](https://github.com/raman118))
