@@ -515,6 +515,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `SparseMatrix.applyfunc` to apply the function to zero entries when `f(0) != 0`, matching `DenseMatrix.applyfunc`. ([#31226](https://github.com/sympy/sympy/pull/31226) by [@tharunikasriv](https://github.com/tharunikasriv))
+
   * Fixed determinant and inverse evaluation for 0x0 `ZeroMatrix` and `OneMatrix`. ([#31231](https://github.com/sympy/sympy/pull/31231) by [@ish1416](https://github.com/ish1416))
 
   * Fixed `SparseMatrix.solve_least_squares` to use the conjugate transpose (`self.H`) instead of `self.T` for complex matrices. ([#31221](https://github.com/sympy/sympy/pull/31221) by [@tharunikasriv](https://github.com/tharunikasriv))
