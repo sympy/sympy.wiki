@@ -936,6 +936,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Negative products are now parenthesized correctly in LaTeX printing, e.g. `latex(Mod(-x, y))` no longer prints the same as `latex(-Mod(x, y))`. ([#30932](https://github.com/sympy/sympy/pull/30932) by [@Viranshul-P](https://github.com/Viranshul-P))
+
   * Fixed duplicate minus signs in LaTeX output for polynomials with negative rational constant terms. ([#31223](https://github.com/sympy/sympy/pull/31223) by [@raman118](https://github.com/raman118))
 
   * Fixed the pretty printer dropping the plus sign before a matrix term with a sum as coefficient, e.g. `(1 - x)*A + (1 - y)*B`. ([#31187](https://github.com/sympy/sympy/pull/31187) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
