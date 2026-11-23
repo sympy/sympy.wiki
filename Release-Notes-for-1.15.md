@@ -356,6 +356,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * Use \Abs\ in \Ellipse.evolute()\ to ensure valid centers of curvature with negative coordinates evaluate to 0 instead of yielding complex branches. ([#31268](https://github.com/sympy/sympy/pull/31268) by [@Ganesh1729-ui](https://github.com/Ganesh1729-ui) and [@Ganesh172919](https://github.com/Ganesh172919))
+
   * Updated `Plane.distance` to use direct closed-form symbolic formulas for `Point3D`, `LinearEntity3D` (`Segment3D`, `Ray3D`, `Line3D`), and `Plane`, enabling exact evaluation on symbolic coordinates without `Undecidable` errors. ([#30827](https://github.com/sympy/sympy/pull/30827) by [@knowprasad](https://github.com/knowprasad))
 
   * Fixed `Plane.distance()` raising `ValueError` when passed parallel `Segment3D` or `Ray3D` objects. ([#30779](https://github.com/sympy/sympy/pull/30779) by [@knowprasad](https://github.com/knowprasad))
