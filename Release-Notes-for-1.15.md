@@ -378,6 +378,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  - transforms: Two small errors fixed in laplace.py ([#31277](https://github.com/sympy/sympy/pull/31277) by [@hanspi42](https://github.com/hanspi42))
+
   * Fixed crash when calling `integrate` on products of exponentials with transcendental bases. ([#30886](https://github.com/sympy/sympy/pull/30886) by [@aarav570](https://github.com/aarav570) and [@smichr](https://github.com/smichr))
 
   * Fixed `free_symbols` of unevaluated integral transforms whose transform variable is an expression. Formerly, `LaplaceTransform(f(t), t, 2*s).diff(s)` incorrectly gave `0`, and `inverse_laplace_transform(LaplaceTransform(f(t), t, s - 2), s, t)` incorrectly gave `0`. ([#30895](https://github.com/sympy/sympy/pull/30895) by [@maaz7409](https://github.com/maaz7409))
