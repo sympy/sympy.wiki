@@ -519,6 +519,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Implemented `_eval_power` for `KroneckerProduct` to distribute integer powers over square constituent factors. ([#31284](https://github.com/sympy/sympy/pull/31284) by [@vyassoham](https://github.com/vyassoham))
+
   * Add type checker support for comparing all MatrixBase subclasses for equality. ([#31238](https://github.com/sympy/sympy/pull/31238) by [@pallosp](https://github.com/pallosp))
 
   * Fixed `SparseMatrix.applyfunc` to apply the function to zero entries when `f(0) != 0`, matching `DenseMatrix.applyfunc`. ([#31226](https://github.com/sympy/sympy/pull/31226) by [@tharunikasriv](https://github.com/tharunikasriv))
