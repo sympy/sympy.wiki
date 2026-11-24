@@ -34,6 +34,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
+  * Fixed `Q.hermitian` and `Q.antihermitian` on non-square matrices to evaluate to `False` instead of erroneously returning `True` (for tall matrices) or raising `IndexError` (for wide matrices). ([#31303](https://github.com/sympy/sympy/pull/31303) by [@vyassoham](https://github.com/vyassoham))
+
   * Fixed `AttributeError` when evaluating predicates on radical roots whose symbolic components evaluate to complex expressions. ([#31147](https://github.com/sympy/sympy/pull/31147) by [@pranjal9091](https://github.com/pranjal9091))
 
   * Fixed (b*I).is_real and (b*I).is_integer returning False instead of None when b is a non-real symbol. ([#30808](https://github.com/sympy/sympy/pull/30808) by [@knowprasad](https://github.com/knowprasad))
