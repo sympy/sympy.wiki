@@ -525,6 +525,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `DiagMatrix.doit()` returning non-square zero vectors instead of square zero matrices for zero-matrix inputs. ([#31312](https://github.com/sympy/sympy/pull/31312) by [@ish1416](https://github.com/ish1416))
+
   * Fixed transpose evaluation for `HadamardPower` with matrix exponents. ([#31299](https://github.com/sympy/sympy/pull/31299) by [@dearPriyank](https://github.com/dearPriyank))
 
   * Implemented `_eval_power` for `KroneckerProduct` to distribute integer powers over square constituent factors. ([#31284](https://github.com/sympy/sympy/pull/31284) by [@vyassoham](https://github.com/vyassoham))
