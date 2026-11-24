@@ -521,6 +521,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed transpose evaluation for `HadamardPower` with matrix exponents. ([#31299](https://github.com/sympy/sympy/pull/31299) by [@dearPriyank](https://github.com/dearPriyank))
+
   * Implemented `_eval_power` for `KroneckerProduct` to distribute integer powers over square constituent factors. ([#31284](https://github.com/sympy/sympy/pull/31284) by [@vyassoham](https://github.com/vyassoham))
 
   * Add type checker support for comparing all MatrixBase subclasses for equality. ([#31238](https://github.com/sympy/sympy/pull/31238) by [@pallosp](https://github.com/pallosp))
