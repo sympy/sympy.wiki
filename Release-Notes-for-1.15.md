@@ -525,6 +525,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixes incorrect results from the diagonalization-based pseudoinverse for matrices with repeated eigenvalues. ([#31248](https://github.com/sympy/sympy/pull/31248) by [@jiyakaushik26](https://github.com/jiyakaushik26))
+
   * Fixed `PermutationMatrix._eval_power` to return unevaluated `MatPow` for non-integer and symbolic exponents instead of returning `Identity` or raising `TypeError`. ([#31311](https://github.com/sympy/sympy/pull/31311) by [@vyassoham](https://github.com/vyassoham))
 
   * Fixed `DiagMatrix.doit()` returning non-square zero vectors instead of square zero matrices for zero-matrix inputs. ([#31312](https://github.com/sympy/sympy/pull/31312) by [@ish1416](https://github.com/ish1416))
