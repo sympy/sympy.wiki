@@ -525,6 +525,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `PermutationMatrix._eval_power` to return unevaluated `MatPow` for non-integer and symbolic exponents instead of returning `Identity` or raising `TypeError`. ([#31311](https://github.com/sympy/sympy/pull/31311) by [@vyassoham](https://github.com/vyassoham))
+
   * Fixed `DiagMatrix.doit()` returning non-square zero vectors instead of square zero matrices for zero-matrix inputs. ([#31312](https://github.com/sympy/sympy/pull/31312) by [@ish1416](https://github.com/ish1416))
 
   * Fixed transpose evaluation for `HadamardPower` with matrix exponents. ([#31299](https://github.com/sympy/sympy/pull/31299) by [@dearPriyank](https://github.com/dearPriyank))
