@@ -944,6 +944,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Supported multivariable and mixed derivatives in `maple_code`. ([#31308](https://github.com/sympy/sympy/pull/31308) by [@Ojasva03](https://github.com/Ojasva03))
+
   * Negative products are now parenthesized correctly in LaTeX printing, e.g. `latex(Mod(-x, y))` no longer prints the same as `latex(-Mod(x, y))`. ([#30932](https://github.com/sympy/sympy/pull/30932) by [@Viranshul-P](https://github.com/Viranshul-P))
 
   * Fixed duplicate minus signs in LaTeX output for polynomials with negative rational constant terms. ([#31223](https://github.com/sympy/sympy/pull/31223) by [@raman118](https://github.com/raman118))
