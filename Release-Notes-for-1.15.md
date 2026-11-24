@@ -356,6 +356,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * Fix collinear point reduction in \Triangle\ to always return the full segment regardless of vertex order. ([#31270](https://github.com/sympy/sympy/pull/31270) by [@Ganesh1729-ui](https://github.com/Ganesh1729-ui) and [@Ganesh172919](https://github.com/Ganesh172919))
+
   * Use \Abs\ in \Ellipse.evolute()\ to ensure valid centers of curvature with negative coordinates evaluate to 0 instead of yielding complex branches. ([#31268](https://github.com/sympy/sympy/pull/31268) by [@Ganesh1729-ui](https://github.com/Ganesh1729-ui) and [@Ganesh172919](https://github.com/Ganesh172919))
 
   * Updated `Plane.distance` to use direct closed-form symbolic formulas for `Point3D`, `LinearEntity3D` (`Segment3D`, `Ray3D`, `Line3D`), and `Plane`, enabling exact evaluation on symbolic coordinates without `Undecidable` errors. ([#30827](https://github.com/sympy/sympy/pull/30827) by [@knowprasad](https://github.com/knowprasad))
