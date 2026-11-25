@@ -531,6 +531,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Implemented ``kind`` property for ``Trace`` and ``Permanent`` and ``is_commutative`` for ``Permanent``. ([#31339](https://github.com/sympy/sympy/pull/31339) by [@ish1416](https://github.com/ish1416))
+
   * Implemented algebraic evaluation methods (`_eval_trace`, `_eval_determinant`, `_eval_power`, `_eval_inverse`, `_eval_conjugate`, `_eval_adjoint`) for `DiagMatrix` and `DiagonalMatrix`. ([#31317](https://github.com/sympy/sympy/pull/31317) by [@vyassoham](https://github.com/vyassoham))
 
   * Registered `DiagMatrix` and `DiagonalMatrix` in matrix assumption predicates (`symmetric`, `upper_triangular`, `lower_triangular`, `integer_elements`, `real_elements`, `complex_elements`). ([#31317](https://github.com/sympy/sympy/pull/31317) by [@vyassoham](https://github.com/vyassoham))
