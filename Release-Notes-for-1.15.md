@@ -791,6 +791,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Add type annotations to DomainMatrix, DDM, SDM, DFM, and DomainScalar ([#31138](https://github.com/sympy/sympy/pull/31138) by [@hunterhogan](https://github.com/hunterhogan))
+
   * modified factor sorting in `factor_list` and `sqf_list` to accommodate factors non-numeric exponents. ([#31197](https://github.com/sympy/sympy/pull/31197) by [@smichr](https://github.com/smichr))
 
   * domains `frac_field` and `poly_ring` are made explicit when necessary to allow copy-paste of string ([#30805](https://github.com/sympy/sympy/pull/30805) by [@smichr](https://github.com/smichr))
