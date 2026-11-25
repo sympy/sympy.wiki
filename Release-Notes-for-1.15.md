@@ -1162,6 +1162,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Fixed `product_simplify()` dropping factors when combining three or more `Product` terms with shared limits or contiguous bounds. ([#31333](https://github.com/sympy/sympy/pull/31333) by [@hardikkaurani](https://github.com/hardikkaurani) and [@smichr](https://github.com/smichr))
+
   * Add type annotations to `nsimplify` ([#31318](https://github.com/sympy/sympy/pull/31318) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Fixed `hyperexpand` incorrectly returning zero for Meijer G functions at one when the continuity condition is false. ([#31209](https://github.com/sympy/sympy/pull/31209) by [@raman118](https://github.com/raman118))
