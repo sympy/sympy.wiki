@@ -182,6 +182,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Type annotations on `Basic.replace`. ([#31121](https://github.com/sympy/sympy/pull/31121) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Type annotations on `Expr.as_ordered_terms` and `Expr.diff`. ([#31070](https://github.com/sympy/sympy/pull/31070) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Fixed the cache wrapper replacing `TypeError` exceptions with an unrelated `AttributeError` when their messages are not strings. ([#31125](https://github.com/sympy/sympy/pull/31125) by [@raman118](https://github.com/raman118))
