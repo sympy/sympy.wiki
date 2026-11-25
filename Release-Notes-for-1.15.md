@@ -962,6 +962,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Treat JavaScript keywords as reserved words in `jscode` / `JavascriptCodePrinter`. ([#31331](https://github.com/sympy/sympy/pull/31331) by [@Ojasva03](https://github.com/Ojasva03))
+
   * negated UnevaluatedExpr containing Add is now show with surrounding parentheses. ([#31290](https://github.com/sympy/sympy/pull/31290) by [@smichr](https://github.com/smichr))
 
   * Supported multivariable and mixed derivatives in `maple_code`. ([#31308](https://github.com/sympy/sympy/pull/31308) by [@Ojasva03](https://github.com/Ojasva03))
