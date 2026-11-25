@@ -1146,6 +1146,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Add type annotations to `nsimplify` ([#31318](https://github.com/sympy/sympy/pull/31318) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Fixed `hyperexpand` incorrectly returning zero for Meijer G functions at one when the continuity condition is false. ([#31209](https://github.com/sympy/sympy/pull/31209) by [@raman118](https://github.com/raman118))
 
   * Fixed a `PolificationFailed` error in `trigsimp` when using the `groebner` or `combined` methods on expressions without polynomial generators. ([#31105](https://github.com/sympy/sympy/pull/31105) by [@jiyakaushik26](https://github.com/jiyakaushik26))
