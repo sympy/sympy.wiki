@@ -801,6 +801,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `RecursionError` in `horner` when generators are passed via the `gens` keyword argument. ([#31335](https://github.com/sympy/sympy/pull/31335) by [@hardikkaurani](https://github.com/hardikkaurani))
+
   * `overload` annotations on `construct_domain` allow accurate static type checking on the returned `tuple`. ([#31168](https://github.com/sympy/sympy/pull/31168) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Add type annotations to DomainMatrix, DDM, SDM, DFM, and DomainScalar ([#31138](https://github.com/sympy/sympy/pull/31138) by [@hunterhogan](https://github.com/hunterhogan))
