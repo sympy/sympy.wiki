@@ -531,6 +531,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  - Fixed `ImmutableMatrix` and `ImmutableSparseMatrix` returning different hashes for equal matrices. ([#31321](https://github.com/sympy/sympy/pull/31321) by [@mohamedalkon98](https://github.com/mohamedalkon98))
+
   * Raised ``ValueError`` in ``Inverse`` when exponent is not -1. ([#31351](https://github.com/sympy/sympy/pull/31351) by [@ish1416](https://github.com/ish1416))
 
   * Implemented ``kind`` property for ``Trace`` and ``Permanent`` and ``is_commutative`` for ``Permanent``. ([#31339](https://github.com/sympy/sympy/pull/31339) by [@ish1416](https://github.com/ish1416))
