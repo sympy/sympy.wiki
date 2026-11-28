@@ -505,6 +505,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed unapplied `FunctionClass` objects not being recognized by `_can_print` in interactive printing. ([#30471](https://github.com/sympy/sympy/pull/30471) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
 * logic
+  * Fixed a RuntimeError when exhausting the Minisat22 solution generator. ([#31374](https://github.com/sympy/sympy/pull/31374) by [@smichr](https://github.com/smichr))
+
   * Fixed `simplify` giving wrong endpoint inclusion for some univariate boolean conditions, e.g. `simplify(~((x > 2) & (x < 5)))` gave `(x >= 5) | (x < 2)` instead of `(x >= 5) | (x <= 2)`. ([#30885](https://github.com/sympy/sympy/pull/30885) by [@OriRothClassiq](https://github.com/OriRothClassiq))
 
   * Fixed handling of Boolean constants in `satisfiable` across SAT backends, preventing incorrect models and ensuring consistent results for trivially true and false expressions. ([#30715](https://github.com/sympy/sympy/pull/30715) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
