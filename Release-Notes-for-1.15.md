@@ -173,6 +173,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * concrete
+  * `find_simple_recurrence_vector` now uses the Berlekamp-Massey algorithm, reducing from $O(n^2o)$ to $O(no)$ arithmetic operations; in practice, the difference in time is somewhat greater still. ([#31443](https://github.com/sympy/sympy/pull/31443) by [@DroneBetter](https://github.com/DroneBetter))
+
   * The ``Product`` docstring now describes the product convention using
     inclusive limit notation, consistent with the ``Sum`` docstring. ([#29916](https://github.com/sympy/sympy/pull/29916) by [@vaibhav-patel](https://github.com/vaibhav-patel))
 
