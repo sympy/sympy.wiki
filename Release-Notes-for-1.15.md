@@ -182,6 +182,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Improved `equals` to correctly compare series containing equivalent finite parts and identical Order terms. ([#31372](https://github.com/sympy/sympy/pull/31372) by [@smichr](https://github.com/smichr))
+
   * Type annotations on `Basic.replace`. ([#31121](https://github.com/sympy/sympy/pull/31121) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Type annotations on `Expr.as_ordered_terms` and `Expr.diff`. ([#31070](https://github.com/sympy/sympy/pull/31070) by [@hunterhogan](https://github.com/hunterhogan))
