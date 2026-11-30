@@ -986,6 +986,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed Rust code generation for arithmetic involving floor and ceiling by correctly printing floating-point literals. ([#31375](https://github.com/sympy/sympy/pull/31375) by [@smichr](https://github.com/smichr))
+
   * Fixed a typo in `sympy.printing.cxx.reserved['C++98']` so `catch` is treated as a reserved word in C++ code printers. ([#31332](https://github.com/sympy/sympy/pull/31332) by [@Ojasva03](https://github.com/Ojasva03))
 
   * Treat JavaScript keywords as reserved words in `jscode` / `JavascriptCodePrinter`. ([#31331](https://github.com/sympy/sympy/pull/31331) by [@Ojasva03](https://github.com/Ojasva03))
