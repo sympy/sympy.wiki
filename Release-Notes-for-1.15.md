@@ -188,6 +188,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Numerical evaluation of nested products is now faster and less
+    susceptible to premature loss of small factors when using
+    `evalf(chop=True)`. ([#31448](https://github.com/sympy/sympy/pull/31448) by [@smichr](https://github.com/smichr))
+
   * Improved `equals` to correctly compare series containing equivalent finite parts and identical Order terms. ([#31372](https://github.com/sympy/sympy/pull/31372) by [@smichr](https://github.com/smichr))
 
   * Type annotations on `Basic.replace`. ([#31121](https://github.com/sympy/sympy/pull/31121) by [@hunterhogan](https://github.com/hunterhogan))
