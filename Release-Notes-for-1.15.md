@@ -1304,6 +1304,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * stats
+  * Fixed `E` and `variance` of the `Zeta` and `YuleSimon` distributions returning finite values for divergent moments. ([#31440](https://github.com/sympy/sympy/pull/31440) by [@anshurajbisoyi98-ctrl](https://github.com/anshurajbisoyi98-ctrl))
+
   * Improved discrete expectation evaluation by falling back to summation when the moment-generating function cannot be expanded, including cases with divergent moments. ([#31377](https://github.com/sympy/sympy/pull/31377) by [@smichr](https://github.com/smichr))
 
   * Fixed an bug where CTMC limiting distributions were defined by an incorrect equation. ([#30981](https://github.com/sympy/sympy/pull/30981) by [@bwalker1](https://github.com/bwalker1))
