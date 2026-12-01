@@ -823,6 +823,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed: Orthogonal polynomials now raise `ValueError` for non-integer degrees instead of silently truncating them ([#31445](https://github.com/sympy/sympy/pull/31445) by [@TravisSaper](https://github.com/TravisSaper))
+
   * Fixed: Dividing a `DMP` by a number with `/` multiplied instead of divided ([#31432](https://github.com/sympy/sympy/pull/31432) by [@TravisSaper](https://github.com/TravisSaper))
 
   * Fixed `minpoly` returning a reducible polynomial for products such as `2*(-1)**Rational(1, 3)`. ([#31407](https://github.com/sympy/sympy/pull/31407) by [@Zihao-Qi](https://github.com/Zihao-Qi))
