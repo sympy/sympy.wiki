@@ -827,6 +827,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `polys.ring_series.rs_LambertW` now takes 1 fewer `rs_mul`. This makes it between 9% and 17% faster, depending on the ring being operated over. ([#31471](https://github.com/sympy/sympy/pull/31471) by [@DroneBetter](https://github.com/DroneBetter))
+
   * Fixed: `itermonomials` with no variables with `min_degree >= 1` used to return 1 but now it returns nothing ([#31444](https://github.com/sympy/sympy/pull/31444) by [@TravisSaper](https://github.com/TravisSaper))
 
   * Fixed: Orthogonal polynomials now raise `ValueError` for non-integer degrees instead of silently truncating them ([#31445](https://github.com/sympy/sympy/pull/31445) by [@TravisSaper](https://github.com/TravisSaper))
