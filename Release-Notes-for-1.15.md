@@ -190,6 +190,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Stopped ``from sympy import *`` from importing the ``evalf`` and ``release`` modules. ([#31436](https://github.com/sympy/sympy/pull/31436) by [@akashdeep62992-star](https://github.com/akashdeep62992-star))
+
   * Numerical evaluation of nested products is now faster and less
     susceptible to premature loss of small factors when using
     `evalf(chop=True)`. ([#31448](https://github.com/sympy/sympy/pull/31448) by [@smichr](https://github.com/smichr))
