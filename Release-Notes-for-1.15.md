@@ -177,6 +177,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * concrete
+  * Fixed incorrect definite sums in Gosper's algorithm by cancelling removable singularities at summation endpoints. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
+
   * `find_simple_recurrence_vector` now uses the Berlekamp-Massey algorithm, reducing from $O(n^2o)$ to $O(no)$ arithmetic operations; in practice, the difference in time is somewhat greater still. ([#31443](https://github.com/sympy/sympy/pull/31443) by [@DroneBetter](https://github.com/DroneBetter))
 
   * The ``Product`` docstring now describes the product convention using
@@ -1206,6 +1208,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Improved recognition of hypergeometric terms with symbolic exponents and gamma arguments. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
+
   * Fixed `product_simplify()` dropping factors when combining three or more `Product` terms with shared limits or contiguous bounds. ([#31333](https://github.com/sympy/sympy/pull/31333) by [@hardikkaurani](https://github.com/hardikkaurani) and [@smichr](https://github.com/smichr))
 
   * Add type annotations to `nsimplify` ([#31318](https://github.com/sympy/sympy/pull/31318) by [@hunterhogan](https://github.com/hunterhogan))
@@ -1242,6 +1246,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Enabled `rsolve_hyper` to solve additional recurrence equations through improved hypergeometric term recognition. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
+
   * `nsolve` now raises a `TypeError` when an unevaluated SymPy `Expr` (such as `pi` or `E`) is passed as an initial guess instead of a `Number` or Python number ([#31090](https://github.com/sympy/sympy/pull/31090) by [@zorgonk](https://github.com/zorgonk))
 
   * Improved `solveset` for modular powers using cycle detection; handle non-coprime bases and possible exponent expansion. ([#31043](https://github.com/sympy/sympy/pull/31043) by [@smichr](https://github.com/smichr))
