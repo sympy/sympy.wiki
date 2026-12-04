@@ -657,6 +657,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * `quadratic_congruence` and `polynomial_congruence` now return sorted solutions when the leading coefficient vanishes modulo `n`. ([#31539](https://github.com/sympy/sympy/pull/31539) by [@0xeriiic](https://github.com/0xeriiic) and [@smichr](https://github.com/smichr))
+
   * Fixed `multiplicity(1/q, n)` ignoring the numerator of `n`. ([#31532](https://github.com/sympy/sympy/pull/31532) by [@0xeriiic](https://github.com/0xeriiic))
 
   * continued_fraction_convergents now supports generalized continued fractions. ([#31416](https://github.com/sympy/sympy/pull/31416) by [@clsn](https://github.com/clsn))
@@ -855,6 +857,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `linear_congruence` now generates solutions in ascending order. ([#31539](https://github.com/sympy/sympy/pull/31539) by [@0xeriiic](https://github.com/0xeriiic) and [@smichr](https://github.com/smichr))
+
   * Fixed incorrect results in ``RootSum`` caused by internal symbols clashing with user-defined symbols. ([#31500](https://github.com/sympy/sympy/pull/31500) by [@1915rising](https://github.com/1915rising) and [@smichr](https://github.com/smichr))
 
   * Fixed: an empty extension list now raises an OptionError instead of crashing ([#31472](https://github.com/sympy/sympy/pull/31472) by [@TravisSaper](https://github.com/TravisSaper))
