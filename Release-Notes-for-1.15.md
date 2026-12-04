@@ -338,6 +338,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * `riemann_xi` no longer returns `nan` at negative even integers. ([#31528](https://github.com/sympy/sympy/pull/31528) by [@0xeriiic](https://github.com/0xeriiic))
+
   * Fixed the complex conjugate of `hn1` and `hn2`. ([#31529](https://github.com/sympy/sympy/pull/31529) by [@0xeriiic](https://github.com/0xeriiic))
 
   * `mobius` no longer evaluates to a wrong value for products with symbolic factors such as `mobius(2*m)`. ([#31527](https://github.com/sympy/sympy/pull/31527) by [@0xeriiic](https://github.com/0xeriiic))
