@@ -542,6 +542,21 @@ There are many changes in 1.15.0 (see below).
 
   * Fixed unapplied `FunctionClass` objects not being recognized by `_can_print` in interactive printing. ([#30471](https://github.com/sympy/sympy/pull/30471) by [@sonusharma6-dsa](https://github.com/sonusharma6-dsa))
 
+* liealgebras
+  * fixed incorrect simple_roots of CartanType (F4, E6, E7, E8) (ordering did not produce proper Cartan matrix) ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
+  * Fixed incorrect positive roots of G2 ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
+  * Fixed incorrect reflection matrices for Bn and E8 ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
+  * Fixed bugs where Lie groups of rank>9 did not work with `WeylGroup` ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
+  * All roots are returned as `Matrix` ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
+  * BREAKING CHANGE: Positive roots are returns as a` list` rather than a `dict` ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
+  * Added `highest_root` and `fundamental_weight` methods to Cartan types ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
+
 * logic
   * Fixed a RuntimeError when exhausting the Minisat22 solution generator. ([#31374](https://github.com/sympy/sympy/pull/31374) by [@smichr](https://github.com/smichr))
 
