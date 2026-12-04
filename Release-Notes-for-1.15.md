@@ -562,6 +562,8 @@ There are many changes in 1.15.0 (see below).
   * Added `highest_root` and `fundamental_weight` methods to Cartan types ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
 
 * logic
+  * Fixed `AttributeError` in `Xor.simplify()` when simplified arguments collapse `Xor` to a non-`Xor` expression such as a Boolean constant or symbol. ([#31540](https://github.com/sympy/sympy/pull/31540) by [@hardikkaurani](https://github.com/hardikkaurani) and [@smichr](https://github.com/smichr))
+
   * Fixed a RuntimeError when exhausting the Minisat22 solution generator. ([#31374](https://github.com/sympy/sympy/pull/31374) by [@smichr](https://github.com/smichr))
 
   * Fixed `simplify` giving wrong endpoint inclusion for some univariate boolean conditions, e.g. `simplify(~((x > 2) & (x < 5)))` gave `(x >= 5) | (x < 2)` instead of `(x >= 5) | (x <= 2)`. ([#30885](https://github.com/sympy/sympy/pull/30885) by [@OriRothClassiq](https://github.com/OriRothClassiq))
