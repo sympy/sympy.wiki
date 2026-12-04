@@ -653,6 +653,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * Fixed `multiplicity(1/q, n)` ignoring the numerator of `n`. ([#31532](https://github.com/sympy/sympy/pull/31532) by [@0xeriiic](https://github.com/0xeriiic))
+
   * continued_fraction_convergents now supports generalized continued fractions. ([#31416](https://github.com/sympy/sympy/pull/31416) by [@clsn](https://github.com/clsn))
 
   * Fixed `is_fermat_pseudoprime(n, 1)` and `is_euler_jacobi_pseudoprime(n, 1)` to return `False` for `n = 1` and raise `ValueError` for `n < 1`. ([#31379](https://github.com/sympy/sympy/pull/31379) by [@sumitkhond111-del](https://github.com/sumitkhond111-del))
