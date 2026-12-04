@@ -34,6 +34,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
+  * Fixed an `AttributeError` crash in `refine_Pow` when simplifying `(-1)**(...)` evaluates to a non-`Pow` expression. ([#31385](https://github.com/sympy/sympy/pull/31385) by [@mohamedalkon98](https://github.com/mohamedalkon98))
+
   * parity of a power now depends on the base being recognized as integer ([#31446](https://github.com/sympy/sympy/pull/31446) by [@smichr](https://github.com/smichr))
 
   * rationality of irrational base raised to integer exponent is now None for all non-zero exponents except for -1 (in which case it is False) ([#31446](https://github.com/sympy/sympy/pull/31446) by [@smichr](https://github.com/smichr))
