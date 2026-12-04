@@ -338,6 +338,10 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * `mobius` no longer evaluates to a wrong value for products with symbolic factors such as `mobius(2*m)`. ([#31527](https://github.com/sympy/sympy/pull/31527) by [@0xeriiic](https://github.com/0xeriiic))
+
+  * `mobius(n**2)` for a positive integer symbol `n` is no longer evaluated to 0, since it is 1 for n = 1. ([#31527](https://github.com/sympy/sympy/pull/31527) by [@0xeriiic](https://github.com/0xeriiic))
+
   * Fixed `motzkin(n)`, which returned the (n-1)-th Motzkin number. ([#31526](https://github.com/sympy/sympy/pull/31526) by [@0xeriiic](https://github.com/0xeriiic) and [@smichr](https://github.com/smichr))
 
   * Fixed the propagation of series expansion direction to Piecewise branches. ([#31376](https://github.com/sympy/sympy/pull/31376) by [@smichr](https://github.com/smichr))
