@@ -1042,6 +1042,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * `smtlib_code` type inference for symbol-to-symbol equality chains is now order-independent, so generated declarations no longer mix incompatible sorts (e.g. `Real` with `Bool`) that strict SMT solvers reject. ([#31495](https://github.com/sympy/sympy/pull/31495) by [@A2wkiller](https://github.com/A2wkiller) and [@smichr](https://github.com/smichr))
+
   * Fixed Rust code generation for arithmetic involving floor and ceiling by correctly printing floating-point literals. ([#31375](https://github.com/sympy/sympy/pull/31375) by [@smichr](https://github.com/smichr))
 
   * Fixed a typo in `sympy.printing.cxx.reserved['C++98']` so `catch` is treated as a reserved word in C++ code printers. ([#31332](https://github.com/sympy/sympy/pull/31332) by [@Ojasva03](https://github.com/Ojasva03))
