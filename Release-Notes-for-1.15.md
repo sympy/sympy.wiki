@@ -390,6 +390,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * A simpler symbolic form is returned (and more quickly) for the distance from a 2D line to a point. ([#31507](https://github.com/sympy/sympy/pull/31507) by [@smichr](https://github.com/smichr))
+
   * `Polygon.arbitrary_point` now accepts the parameter value 1, returning the polygon's first vertex instead of `nan` ([#31514](https://github.com/sympy/sympy/issues/31514) by [@A2wkiller](https://github.com/A2wkiller)) ([#31517](https://github.com/sympy/sympy/pull/31517) by [@A2wkiller](https://github.com/A2wkiller))
 
   * Fix collinear point reduction in \Triangle\ to always return the full segment regardless of vertex order. ([#31270](https://github.com/sympy/sympy/pull/31270) by [@Ganesh1729-ui](https://github.com/Ganesh1729-ui) and [@Ganesh172919](https://github.com/Ganesh172919))
