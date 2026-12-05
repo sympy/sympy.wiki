@@ -892,6 +892,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Added direct division-free discriminant formulas for degrees 1 to 4 in `dup_discriminant` and `dmp_discriminant`, speeding up `Poly.discriminant()` over exact composite and multivariate domains. ([#31565](https://github.com/sympy/sympy/pull/31565) by [@oscarbenjamin](https://github.com/oscarbenjamin) and [@xiex16070-jpg](https://github.com/xiex16070-jpg))
+
   * `linear_congruence` now generates solutions in ascending order. ([#31539](https://github.com/sympy/sympy/pull/31539) by [@0xeriiic](https://github.com/0xeriiic) and [@smichr](https://github.com/smichr))
 
   * Fixed incorrect results in ``RootSum`` caused by internal symbols clashing with user-defined symbols. ([#31500](https://github.com/sympy/sympy/pull/31500) by [@1915rising](https://github.com/1915rising) and [@smichr](https://github.com/smichr))
