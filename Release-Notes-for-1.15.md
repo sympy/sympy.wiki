@@ -594,6 +594,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Improved the performance of Laplace expansion for matrices containing zeros. ([#31559](https://github.com/sympy/sympy/pull/31559) by [@smichr](https://github.com/smichr))
+
+  * Fixed `inv(method='DMNC')` so that cancellation is not performed. ([#31559](https://github.com/sympy/sympy/pull/31559) by [@smichr](https://github.com/smichr))
+
   - Fixed `ImmutableMatrix` and `ImmutableSparseMatrix` returning different hashes for equal matrices. ([#31321](https://github.com/sympy/sympy/pull/31321) by [@mohamedalkon98](https://github.com/mohamedalkon98))
 
   * Raised ``ValueError`` in ``Inverse`` when exponent is not -1. ([#31351](https://github.com/sympy/sympy/pull/31351) by [@ish1416](https://github.com/ish1416))
@@ -1301,6 +1305,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Corrected the determinant base cases in `det_perm` and `det_minor`, fixing inversion of small symbolic matrices with `inv_quick`. ([#31559](https://github.com/sympy/sympy/pull/31559) by [@smichr](https://github.com/smichr))
+
   * Enabled `rsolve_hyper` to solve additional recurrence equations through improved hypergeometric term recognition. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
 
   * `nsolve` now raises a `TypeError` when an unevaluated SymPy `Expr` (such as `pi` or `E`) is passed as an initial guess instead of a `Number` or Python number ([#31090](https://github.com/sympy/sympy/pull/31090) by [@zorgonk](https://github.com/zorgonk))
