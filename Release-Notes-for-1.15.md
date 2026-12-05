@@ -406,6 +406,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * Distances from points to rays and segments can now be calculated with symbolic coordinates without requiring decidable inequalities. ([#31520](https://github.com/sympy/sympy/pull/31520) by [@smichr](https://github.com/smichr))
+
+  * Ray.distance(Plane) and Segment.distance(Plane) are now implemented. ([#31520](https://github.com/sympy/sympy/pull/31520) by [@smichr](https://github.com/smichr))
+
   * Clarified the signed-area semantics of `centroid()`, including how oppositely oriented polygons can represent holes. ([#31564](https://github.com/sympy/sympy/pull/31564) by [@RFT-SIRM](https://github.com/RFT-SIRM))
 
   * A simpler symbolic form is returned (and more quickly) for the distance from a 2D line to a point. ([#31507](https://github.com/sympy/sympy/pull/31507) by [@smichr](https://github.com/smichr))
