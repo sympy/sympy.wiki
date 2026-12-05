@@ -406,6 +406,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * A simpler symbolic form is returned for the distance from a 3D line to a point. ([#31519](https://github.com/sympy/sympy/pull/31519) by [@smichr](https://github.com/smichr))
+
+  * Distance between two 2D lines is now supported, including cases of symbolically undecidable parallelism. ([#31519](https://github.com/sympy/sympy/pull/31519) by [@smichr](https://github.com/smichr))
+
   * Distances from points to rays and segments can now be calculated with symbolic coordinates without requiring decidable inequalities. ([#31520](https://github.com/sympy/sympy/pull/31520) by [@smichr](https://github.com/smichr))
 
   * Ray.distance(Plane) and Segment.distance(Plane) are now implemented. ([#31520](https://github.com/sympy/sympy/pull/31520) by [@smichr](https://github.com/smichr))
