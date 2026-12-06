@@ -1323,6 +1323,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * `constantsimp` can now absorb radical coefficients into arbitrary constants in ODE solutions, e.g. `sqrt(2)*sqrt(C1 + x)` becomes `sqrt(C1 + 2*x)`. ([#31512](https://github.com/sympy/sympy/pull/31512) by [@smichr](https://github.com/smichr))
+
   * Corrected the determinant base cases in `det_perm` and `det_minor`, fixing inversion of small symbolic matrices with `inv_quick`. ([#31559](https://github.com/sympy/sympy/pull/31559) by [@smichr](https://github.com/smichr))
 
   * Enabled `rsolve_hyper` to solve additional recurrence equations through improved hypergeometric term recognition. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
