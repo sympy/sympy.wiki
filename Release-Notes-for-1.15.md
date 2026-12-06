@@ -406,6 +406,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * `centroid` now accepts `Ellipse` (including `Circle`) objects, alone or mixed with `Polygon`, weighting each by its signed area. ([#31568](https://github.com/sympy/sympy/pull/31568) by [@A2wkiller](https://github.com/A2wkiller))
+
   * A simpler symbolic form is returned for the distance from a 3D line to a point. ([#31519](https://github.com/sympy/sympy/pull/31519) by [@smichr](https://github.com/smichr))
 
   * Distance between two 2D lines is now supported, including cases of symbolically undecidable parallelism. ([#31519](https://github.com/sympy/sympy/pull/31519) by [@smichr](https://github.com/smichr))
