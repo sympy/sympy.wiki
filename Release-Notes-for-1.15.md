@@ -342,6 +342,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Optimise `harmonic.eval(n,m)`; it now computes the sum via binary splitting on each of a sequence of Fenwick trees when `n,m` are both positive integers. ([#30451](https://github.com/sympy/sympy/pull/30451) by [@DroneBetter](https://github.com/DroneBetter))
+
   * Fixed `SingularityFunction._eval_nseries` ignoring the requested series order (the exponent shadowed it), which gave wrong series expansions and could cause a nonterminating leading-term calculation. ([#31583](https://github.com/sympy/sympy/pull/31583) by [@A2wkiller](https://github.com/A2wkiller))
 
   * Corrected Fibonacci and Lucas closed-form rewrites for non-integer real and complex arguments. ([#31563](https://github.com/sympy/sympy/pull/31563) by [@RFT-SIRM](https://github.com/RFT-SIRM))
