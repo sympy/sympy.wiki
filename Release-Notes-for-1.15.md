@@ -696,6 +696,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * `perfect_power` now ignores candidate exponents less than 2 for rational numbers. ([#31534](https://github.com/sympy/sympy/pull/31534) by [@0xeriiic](https://github.com/0xeriiic))
+
   * `quadratic_congruence` and `polynomial_congruence` now return sorted solutions when the leading coefficient vanishes modulo `n`. ([#31539](https://github.com/sympy/sympy/pull/31539) by [@0xeriiic](https://github.com/0xeriiic) and [@smichr](https://github.com/smichr))
 
   * Fixed `multiplicity(1/q, n)` ignoring the numerator of `n`. ([#31532](https://github.com/sympy/sympy/pull/31532) by [@0xeriiic](https://github.com/0xeriiic))
