@@ -181,6 +181,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * concrete
+  * Fixed `guess` using more iterations than requested when extra variables are supplied. ([#31600](https://github.com/sympy/sympy/pull/31600) by [@arnavarya001](https://github.com/arnavarya001) and [@smichr](https://github.com/smichr))
+
   * Fixed incorrect definite sums in Gosper's algorithm by cancelling removable singularities at summation endpoints. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
 
   * `find_simple_recurrence_vector` now uses the Berlekamp-Massey algorithm, reducing from $O(n^2o)$ to $O(no)$ arithmetic operations; in practice, the difference in time is somewhat greater still. ([#31443](https://github.com/sympy/sympy/pull/31443) by [@DroneBetter](https://github.com/DroneBetter))
