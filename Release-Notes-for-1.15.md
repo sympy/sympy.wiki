@@ -1307,6 +1307,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Fixed a sign error in `powsimp` when combining complex exponentials with automatic distribution disabled. ([#31510](https://github.com/sympy/sympy/pull/31510) by [@smichr](https://github.com/smichr))
+
   * `hyper_as_trig` no longer leaks internal dummy variables into the restored expression. ([#31506](https://github.com/sympy/sympy/pull/31506) by [@smichr](https://github.com/smichr))
 
   * Improved recognition of hypergeometric terms with symbolic exponents and gamma arguments. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
