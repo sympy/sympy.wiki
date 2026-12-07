@@ -194,6 +194,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed `zoo**oo` evaluating to `0` instead of `zoo` in `ComplexInfinity._eval_power`. ([#31502](https://github.com/sympy/sympy/pull/31502) by [@jeethgame](https://github.com/jeethgame))
+
   * `_mask_nc` no longer recurses into nodes that are not `Add`/`Mul`/`Pow`, fixing `factor()` silently dropping terms from expressions containing `F(Not(...))`. ([#31411](https://github.com/sympy/sympy/pull/31411) by [@A2wkiller](https://github.com/A2wkiller) and [@smichr](https://github.com/smichr))
 
   * Fixed `Number.__divmod__` and `Integer // Rational` returning an off-by-one quotient and non-zero remainder when the exact quotient is a negative integer. ([#31328](https://github.com/sympy/sympy/pull/31328) by [@anjalimishra-0007](https://github.com/anjalimishra-0007) and [@smichr](https://github.com/smichr))
