@@ -1305,6 +1305,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * `hyper_as_trig` no longer leaks internal dummy variables into the restored expression. ([#31506](https://github.com/sympy/sympy/pull/31506) by [@smichr](https://github.com/smichr))
+
   * Improved recognition of hypergeometric terms with symbolic exponents and gamma arguments. ([#31371](https://github.com/sympy/sympy/pull/31371) by [@smichr](https://github.com/smichr))
 
   * Fixed `product_simplify()` dropping factors when combining three or more `Product` terms with shared limits or contiguous bounds. ([#31333](https://github.com/sympy/sympy/pull/31333) by [@hardikkaurani](https://github.com/hardikkaurani) and [@smichr](https://github.com/smichr))
