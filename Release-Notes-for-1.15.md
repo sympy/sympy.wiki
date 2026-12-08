@@ -914,6 +914,10 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `minimal_polynomial` now handles unevaluated conjugates of `AlgebraicNumber` expressions, fixing conjugation in certain algebraic fields. ([#31504](https://github.com/sympy/sympy/pull/31504) by [@smichr](https://github.com/smichr))
+
+  * `AlgebraicNumber` now evaluates complex conjugation directly. ([#31504](https://github.com/sympy/sympy/pull/31504) by [@smichr](https://github.com/smichr))
+
   * Fixed dense polynomial arithmetic, square-free tests, discriminants, resultants, and finite-field factor sorting. ([#31295](https://github.com/sympy/sympy/pull/31295) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed a prime decomposition hang and several domain conversion and arithmetic bugs. ([#31295](https://github.com/sympy/sympy/pull/31295) by [@oscarbenjamin](https://github.com/oscarbenjamin))
