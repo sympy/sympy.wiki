@@ -924,6 +924,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed `roots(..., multiple=True)` raising `AttributeError` for binomials whose constant term is a power of a sum. ([#31604](https://github.com/sympy/sympy/pull/31604) by [@hunterhogan](https://github.com/hunterhogan))
+
   * `minimal_polynomial` now handles unevaluated conjugates of `AlgebraicNumber` expressions, fixing conjugation in certain algebraic fields. ([#31504](https://github.com/sympy/sympy/pull/31504) by [@smichr](https://github.com/smichr))
 
   * `AlgebraicNumber` now evaluates complex conjugation directly. ([#31504](https://github.com/sympy/sympy/pull/31504) by [@smichr](https://github.com/smichr))
