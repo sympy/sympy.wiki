@@ -196,6 +196,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed `round()` of negative numbers returning a zero Float such as `-0.e-1` when rounding to one significant digit. ([#31612](https://github.com/sympy/sympy/pull/31612) by [@ANIRUDDH-001](https://github.com/ANIRUDDH-001) and [@smichr](https://github.com/smichr))
+
   * Correct handling of bound and free variables in `Subs` by `as_dummy`, `has_free` and `has_xfree`, also correcting results from routines that depend on them. ([#31560](https://github.com/sympy/sympy/pull/31560) by [@smichr](https://github.com/smichr))
 
   * Fixed `zoo**oo` evaluating to `0` instead of `zoo` in `ComplexInfinity._eval_power`. ([#31502](https://github.com/sympy/sympy/pull/31502) by [@jeethgame](https://github.com/jeethgame))
