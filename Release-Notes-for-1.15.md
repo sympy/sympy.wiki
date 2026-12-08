@@ -1267,6 +1267,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * sets
+  * Improved performance of emptiness checks for symbolic Range objects. ([#31508](https://github.com/sympy/sympy/pull/31508) by [@smichr](https://github.com/smichr))
+
   * Fixed `Range.__getitem__` raising `IndexError` on positive indices >= 1 for right-infinite ranges and accepting `i == len(r)` on finite or partially bounded symbolic ranges. ([#31334](https://github.com/sympy/sympy/pull/31334) by [@hardikkaurani](https://github.com/hardikkaurani))
 
   * Fixed `ConditionSet._eval_subs` to evaluate `cond` before `base` and return `S.EmptySet` when `cond` is `False`. ([#31215](https://github.com/sympy/sympy/pull/31215) by [@Roshanraj2580](https://github.com/Roshanraj2580))
