@@ -800,6 +800,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed incorrect rigid tendon dynamics equation when assuming $\alpha_{opt} = 0$ ([#30465](https://github.com/sympy/sympy/pull/30465) by [@chr0nikler](https://github.com/chr0nikler))
 
 * physics.continuum_mechanics
+  * `Beam.max_shear_force()` and `Beam.max_bmoment()` are much faster: extrema are found from polynomial spans instead of restricted `Piecewise` expressions and one-sided limits. ([#31580](https://github.com/sympy/sympy/pull/31580) by [@A2wkiller](https://github.com/A2wkiller) and [@smichr](https://github.com/smichr))
+
   * Updated the module to make it user friendly and to avoid passing support symbols to solve_for_reaction_loads() ([#28263](https://github.com/sympy/sympy/pull/28263) by [@saiudayagiri](https://github.com/saiudayagiri))
 
   * Renamed `deflection()` in the `Column` module to `extension()` to clearly indicate it calculates axial displacement. ([#28304](https://github.com/sympy/sympy/pull/28304) by [@saiudayagiri](https://github.com/saiudayagiri))
