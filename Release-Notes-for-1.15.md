@@ -716,6 +716,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * Fixed `primefactors` returning composite cofactors smaller than the largest returned factor when `limit` stops factorization early. ([#31576](https://github.com/sympy/sympy/pull/31576) by [@SHANNWD](https://github.com/SHANNWD) and [@smichr](https://github.com/smichr))
+
   * Fixed `pollard_pm1` missing factors when a prime power exactly equals the smoothness bound (e.g. `B=243 = 3**5`). ([#31616](https://github.com/sympy/sympy/pull/31616) by [@A2wkiller](https://github.com/A2wkiller) and [@smichr](https://github.com/smichr))
 
   * `perfect_power` now ignores candidate exponents less than 2 for rational numbers. ([#31534](https://github.com/sympy/sympy/pull/31534) by [@0xeriiic](https://github.com/0xeriiic))
