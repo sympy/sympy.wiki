@@ -889,6 +889,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed `TWave.__add__` dropping the medium refractive index `n`, which caused chained wave additions to fail. ([#31157](https://github.com/sympy/sympy/pull/31157) by [@hardikkaurani](https://github.com/hardikkaurani))
 
 * physics.quantum
+  * Fixed cyclic permutation and equality of traces when products simplify to non-Mul expressions. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
+
   * Fixed the str, pretty and LaTeX printing of a `TensorProduct` of a ket or bra with an operator or with a state of the other kind, which left out the tensor product symbol. ([#31189](https://github.com/sympy/sympy/pull/31189) by [@ishan-one8](https://github.com/ishan-one8))
 
   * BREAKING: Operations in physics.quantum that previously returned SciPy sparse matrices now return SciPy sparse arrays. ([#30204](https://github.com/sympy/sympy/pull/30204) by [@oscarbenjamin](https://github.com/oscarbenjamin))
@@ -1327,6 +1329,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Fixed incorrect extraction of common factors from unevaluated products in `cse`. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
+
   * Fixed a sign error in `powsimp` when combining complex exponentials with automatic distribution disabled. ([#31510](https://github.com/sympy/sympy/pull/31510) by [@smichr](https://github.com/smichr))
 
   * `hyper_as_trig` no longer leaks internal dummy variables into the restored expression. ([#31506](https://github.com/sympy/sympy/pull/31506) by [@smichr](https://github.com/smichr))
@@ -1369,6 +1373,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed PDE separation when the substituted expression is not an Add or the divisors cancel. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
+
   * `constantsimp` can now absorb radical coefficients into arbitrary constants in ODE solutions, e.g. `sqrt(2)*sqrt(C1 + x)` becomes `sqrt(C1 + 2*x)`. ([#31512](https://github.com/sympy/sympy/pull/31512) by [@smichr](https://github.com/smichr))
 
   * Corrected the determinant base cases in `det_perm` and `det_minor`, fixing inversion of small symbolic matrices with `inv_quick`. ([#31559](https://github.com/sympy/sympy/pull/31559) by [@smichr](https://github.com/smichr))
@@ -1445,6 +1451,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * stats
+  * Fixed probability calculations for inequalities that evaluate to Boolean values or have empty complementary domains. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
+
   * Fixed `E` and `variance` of the `Zeta` and `YuleSimon` distributions returning finite values for divergent moments. ([#31440](https://github.com/sympy/sympy/pull/31440) by [@anshurajbisoyi98-ctrl](https://github.com/anshurajbisoyi98-ctrl))
 
   * Improved discrete expectation evaluation by falling back to summation when the moment-generating function cannot be expanded, including cases with divergent moments. ([#31377](https://github.com/sympy/sympy/pull/31377) by [@smichr](https://github.com/smichr))
