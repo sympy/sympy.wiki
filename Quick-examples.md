@@ -63,7 +63,7 @@ Expand $\displaystyle (x+y)^2\ (x+1)\ :$
 ```
 
 ### Simplify a formula
-Simplify $\displaystyle \left(\frac{1}{x} + \frac{x\ sin\ x - 1}{x} \right)\ :$
+Simplify $\displaystyle \left(\frac{1}{x} + \frac{x\ \sin\ x - 1}{x} \right)\ :$
 ```py
  >>> a = 1/x + (x*sin(x) - 1)/x
  >>> simplify(a)
