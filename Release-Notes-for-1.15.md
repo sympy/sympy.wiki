@@ -198,6 +198,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed incorrect constancy detection for expressions containing floating-point numbers. ([#31679](https://github.com/sympy/sympy/pull/31679) by [@raman118](https://github.com/raman118))
+
   * Improved the performance of `Expr.expand()` for multinomial powers and products of independent binomials. ([#31343](https://github.com/sympy/sympy/pull/31343) by [@drjamesneiman-eagle](https://github.com/drjamesneiman-eagle))
 
   * Fixed `round()` of negative numbers returning a zero Float such as `-0.e-1` when rounding to one significant digit. ([#31612](https://github.com/sympy/sympy/pull/31612) by [@ANIRUDDH-001](https://github.com/ANIRUDDH-001) and [@smichr](https://github.com/smichr))
