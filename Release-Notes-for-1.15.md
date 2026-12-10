@@ -934,6 +934,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Added type hints to `DomainMatrix.from_list_sympy`, `from_dict_sympy`, `from_Matrix`, `rref` and `rank`. ([#31346](https://github.com/sympy/sympy/pull/31346) by [@hunterhogan](https://github.com/hunterhogan))
+
   * Smith normal decomposition now consistently uses elements of the declared domain when constructing intermediate matrices. ([#31636](https://github.com/sympy/sympy/pull/31636) by [@smichr](https://github.com/smichr))
 
   * Fixed `roots` applying `filter` and `predicate` to temporary Dummy-substituted roots of binomials instead of the restored roots. ([#31622](https://github.com/sympy/sympy/pull/31622) by [@A2wkiller](https://github.com/A2wkiller) and [@smichr](https://github.com/smichr))
