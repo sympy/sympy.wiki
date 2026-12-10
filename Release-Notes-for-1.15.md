@@ -354,6 +354,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Support closed form for `exp(a*x + b).diff((x, n))` when the slope is provably nonzero. ([#31071](https://github.com/sympy/sympy/pull/31071) by [@11350613](https://github.com/11350613))
+
   * Fixed a precision-loss regression in B-spline construction with mixed rational and floating-point knots. ([#31642](https://github.com/sympy/sympy/pull/31642) by [@smichr](https://github.com/smichr))
 
   * Significantly improved B-spline construction performance by performing arithmetic directly on polynomial pieces. ([#31618](https://github.com/sympy/sympy/pull/31618) by [@smichr](https://github.com/smichr))
