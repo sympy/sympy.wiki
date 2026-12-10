@@ -1389,6 +1389,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed `rsolve` returning 0 for recurrences whose solutions need a non-linear factor of the coefficients, e.g. `(n + 1)**2*y(n + 1) - y(n)`. ([#31190](https://github.com/sympy/sympy/pull/31190) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
+
   * Fixed PDE separation when the substituted expression is not an Add or the divisors cancel. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
 
   * `constantsimp` can now absorb radical coefficients into arbitrary constants in ODE solutions, e.g. `sqrt(2)*sqrt(C1 + x)` becomes `sqrt(C1 + 2*x)`. ([#31512](https://github.com/sympy/sympy/pull/31512) by [@smichr](https://github.com/smichr))
