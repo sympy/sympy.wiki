@@ -936,6 +936,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `minimal_polynomial` now supports `sec`, `csc` and `cot` at rational multiples of `pi`. ([#31647](https://github.com/sympy/sympy/pull/31647) by [@raman118](https://github.com/raman118))
+
   * Added type hints to `DomainMatrix.from_list_sympy`, `from_dict_sympy`, `from_Matrix`, `rref` and `rank`. ([#31346](https://github.com/sympy/sympy/pull/31346) by [@hunterhogan](https://github.com/hunterhogan))
 
   * Smith normal decomposition now consistently uses elements of the declared domain when constructing intermediate matrices. ([#31636](https://github.com/sympy/sympy/pull/31636) by [@smichr](https://github.com/smichr))
