@@ -198,6 +198,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed `args_cnc()` misclassifying commutative factors that follow noncommutative factors in unevaluated products. ([#31682](https://github.com/sympy/sympy/pull/31682) by [@raman118](https://github.com/raman118))
+
   * Fixed incorrect constancy detection for expressions containing floating-point numbers. ([#31679](https://github.com/sympy/sympy/pull/31679) by [@raman118](https://github.com/raman118))
 
   * Improved the performance of `Expr.expand()` for multinomial powers and products of independent binomials. ([#31343](https://github.com/sympy/sympy/pull/31343) by [@drjamesneiman-eagle](https://github.com/drjamesneiman-eagle))
