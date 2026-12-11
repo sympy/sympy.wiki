@@ -109,6 +109,9 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
+  * Correct rounding errors in the calculation of the number of
+    Schur subsets. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
+
   * Fixed incorrect equality results after calling `make_confluent()` on finitely presented groups. ([#31297](https://github.com/sympy/sympy/pull/31297) by [@Zihao-Qi](https://github.com/Zihao-Qi))
 
   * Fixed `FpSubgroup.to_FpGroup()` raising `TypeError` when converting subgroups of finitely presented groups, with or without a cached coset table. ([#30955](https://github.com/sympy/sympy/pull/30955) by [@raman118](https://github.com/raman118))
@@ -198,6 +201,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Improve the efficiency and robustness of `integer_log` by correcting floating-point estimates in both directions. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
+
   * Fixed `args_cnc()` misclassifying commutative factors that follow noncommutative factors in unevaluated products. ([#31682](https://github.com/sympy/sympy/pull/31682) by [@raman118](https://github.com/raman118))
 
   * Fixed incorrect constancy detection for expressions containing floating-point numbers. ([#31679](https://github.com/sympy/sympy/pull/31679) by [@raman118](https://github.com/raman118))
@@ -738,6 +743,9 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * Compute the stage-one exponent in elliptic curve factorization
+    using exact integer arithmetic. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
+
   * Fixed a recursion error when computing long Egyptian fraction expansions with the Golomb algorithm. ([#31675](https://github.com/sympy/sympy/pull/31675) by [@raman118](https://github.com/raman118))
 
   * Fixed `symmetric_residue` returning values outside half the modulus for inputs not already reduced mod m. ([#31621](https://github.com/sympy/sympy/pull/31621) by [@A2wkiller](https://github.com/A2wkiller))
@@ -952,6 +960,12 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Use exact integer arithmetic for,
+    polynomial lifting bounds, series inversion iteration counts
+    and inverse totient bounds. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
+
+  * removed ZZ.log ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
+
   * `minimal_polynomial` now supports `sec`, `csc` and `cot` at rational multiples of `pi`. ([#31647](https://github.com/sympy/sympy/pull/31647) by [@raman118](https://github.com/raman118))
 
   * Added type hints to `DomainMatrix.from_list_sympy`, `from_dict_sympy`, `from_Matrix`, `rref` and `rank`. ([#31346](https://github.com/sympy/sympy/pull/31346) by [@hunterhogan](https://github.com/hunterhogan))
