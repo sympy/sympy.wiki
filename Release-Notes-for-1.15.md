@@ -1405,6 +1405,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * `diophantine()` raises `ValueError` when the `syms` argument does not include all free symbols ([#29272](https://github.com/sympy/sympy/pull/29272) by [@IronwallxR5](https://github.com/IronwallxR5) and [@smichr](https://github.com/smichr))
+
   * Fixed `rsolve` returning 0 for recurrences whose solutions need a non-linear factor of the coefficients, e.g. `(n + 1)**2*y(n + 1) - y(n)`. ([#31190](https://github.com/sympy/sympy/pull/31190) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
 
   * Fixed PDE separation when the substituted expression is not an Add or the divisors cancel. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
