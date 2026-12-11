@@ -493,6 +493,11 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Improved generator selection in the heuristic Risch integrator,
+    reducing expensive unsuccessful integration attempts and restoring
+    support for certain integrands involving derivatives of undefined
+    functions. ([#31637](https://github.com/sympy/sympy/pull/31637) by [@smichr](https://github.com/smichr))
+
   - transforms: Two small errors fixed in laplace.py ([#31277](https://github.com/sympy/sympy/pull/31277) by [@hanspi42](https://github.com/hanspi42))
 
   * Fixed crash when calling `integrate` on products of exponentials with transcendental bases. ([#30886](https://github.com/sympy/sympy/pull/30886) by [@aarav570](https://github.com/aarav570) and [@smichr](https://github.com/smichr))
