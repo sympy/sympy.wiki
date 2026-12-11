@@ -734,6 +734,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * ntheory
+  * Fixed a recursion error when computing long Egyptian fraction expansions with the Golomb algorithm. ([#31675](https://github.com/sympy/sympy/pull/31675) by [@raman118](https://github.com/raman118))
+
   * Fixed `symmetric_residue` returning values outside half the modulus for inputs not already reduced mod m. ([#31621](https://github.com/sympy/sympy/pull/31621) by [@A2wkiller](https://github.com/A2wkiller))
 
   * Fixed `primefactors` returning composite cofactors smaller than the largest returned factor when `limit` stops factorization early. ([#31576](https://github.com/sympy/sympy/pull/31576) by [@SHANNWD](https://github.com/SHANNWD) and [@smichr](https://github.com/smichr))
