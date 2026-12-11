@@ -1382,6 +1382,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * fix incorrect results in `lambdify` with `cse=True` where bound variables were extracted from their scope ([#31614](https://github.com/sympy/sympy/pull/31614) by [@smichr](https://github.com/smichr))
+
   * Fixed incorrect extraction of common factors from unevaluated products in `cse`. ([#31617](https://github.com/sympy/sympy/pull/31617) by [@smichr](https://github.com/smichr))
 
   * Fixed a sign error in `powsimp` when combining complex exponentials with automatic distribution disabled. ([#31510](https://github.com/sympy/sympy/pull/31510) by [@smichr](https://github.com/smichr))
