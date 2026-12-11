@@ -1157,6 +1157,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * printing
+  * Fixed invalid LaTeX output when raising a primed symbol to a power. ([#31688](https://github.com/sympy/sympy/pull/31688) by [@raman118](https://github.com/raman118))
+
   * `smtlib_code` type inference for symbol-to-symbol equality chains is now order-independent, so generated declarations no longer mix incompatible sorts (e.g. `Real` with `Bool`) that strict SMT solvers reject. ([#31495](https://github.com/sympy/sympy/pull/31495) by [@A2wkiller](https://github.com/A2wkiller) and [@smichr](https://github.com/smichr))
 
   * Fixed Rust code generation for arithmetic involving floor and ceiling by correctly printing floating-point literals. ([#31375](https://github.com/sympy/sympy/pull/31375) by [@smichr](https://github.com/smichr))
