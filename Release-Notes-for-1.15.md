@@ -1428,6 +1428,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * `solve_linear_system` now raises a `ValueError` with a clear message when the input matrix has an incorrect number of columns. ([#31696](https://github.com/sympy/sympy/pull/31696) by [@akashdeep62992-star](https://github.com/akashdeep62992-star))
+
   * `diophantine()` raises `ValueError` when the `syms` argument does not include all free symbols ([#29272](https://github.com/sympy/sympy/pull/29272) by [@IronwallxR5](https://github.com/IronwallxR5) and [@smichr](https://github.com/smichr))
 
   * Fixed `rsolve` returning 0 for recurrences whose solutions need a non-linear factor of the coefficients, e.g. `(n + 1)**2*y(n + 1) - y(n)`. ([#31190](https://github.com/sympy/sympy/pull/31190) by [@ishan-one8](https://github.com/ishan-one8) and [@smichr](https://github.com/smichr))
