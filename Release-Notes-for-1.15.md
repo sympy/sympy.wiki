@@ -445,6 +445,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * geometry
+  * Fixed `RegularPolygon.vertices` to traverse vertices in the reversed direction when the radius is negative, matching `RegularPolygon.area` and `RegularPolygon.reflect`. ([#31704](https://github.com/sympy/sympy/pull/31704) by [@Hiak-Harsha](https://github.com/Hiak-Harsha))
+
   * Fixed negative triangle inradii and exradii for clockwise vertex order and corrected the side associated with each excenter. ([#31672](https://github.com/sympy/sympy/pull/31672) by [@raman118](https://github.com/raman118))
 
   * Fixed boundary distances for intersecting and nested convex polygons. ([#31672](https://github.com/sympy/sympy/pull/31672) by [@raman118](https://github.com/raman118))
