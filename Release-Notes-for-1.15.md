@@ -109,6 +109,16 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug in the reshape function where the order parameter was incorrectly conditioned on the pad parameter. ([#28081](https://github.com/sympy/sympy/pull/28081) by [@meatulbisht](https://github.com/meatulbisht))
 
 * combinatorics
+  * Improved the efficiency of free-group subword slicing and searching by operating directly on the compressed word representation. ([#31728](https://github.com/sympy/sympy/pull/31728) by [@smichr](https://github.com/smichr))
+
+  * Corrected `eliminate_word` missing inverse occurrences and failing to respect `inverse=False`. ([#31728](https://github.com/sympy/sympy/pull/31728) by [@smichr](https://github.com/smichr))
+
+  * Corrected polycyclic word collection for power relations involving multiple generators. ([#31728](https://github.com/sympy/sympy/pull/31728) by [@smichr](https://github.com/smichr))
+
+  * Fixed a `KeyError` in polycyclic group construction caused by redundant generators in derived subgroups. ([#31728](https://github.com/sympy/sympy/pull/31728) by [@smichr](https://github.com/smichr))
+
+  * increased efficiency of `collected_word` by eliminating a duplicate search ([#31728](https://github.com/sympy/sympy/pull/31728) by [@smichr](https://github.com/smichr))
+
   * Correct rounding errors in the calculation of the number of
     Schur subsets. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
 
