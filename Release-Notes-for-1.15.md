@@ -201,6 +201,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `Tuple` now supports `evalf()` and `n()`, which evaluate each element numerically. ([#31625](https://github.com/sympy/sympy/pull/31625) by [@goul4rt](https://github.com/goul4rt))
+
   * Improve the efficiency and robustness of `integer_log` by correcting floating-point estimates in both directions. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
 
   * Fixed `args_cnc()` misclassifying commutative factors that follow noncommutative factors in unevaluated products. ([#31682](https://github.com/sympy/sympy/pull/31682) by [@raman118](https://github.com/raman118))
