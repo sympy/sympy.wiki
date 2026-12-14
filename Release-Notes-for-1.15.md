@@ -377,6 +377,8 @@ There are many changes in 1.15.0 (see below).
   * In almost all places local mpmath contexts are now used for internal calculations in place of using mpmath's global context (which was previously unsafe if the global context is manipulated as well as not working correctly in multithreaded code). ([#28765](https://github.com/sympy/sympy/pull/28765) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
 * functions
+  * Fixed `Piecewise` restricting a symbol to the reals when simplifying `Eq` and `Ne` conditions, which gave wrong results for e.g. `integrate(y**x, (x, 0, 2))` with `y <= 0`. ([#31192](https://github.com/sympy/sympy/pull/31192) by [@ishan-one8](https://github.com/ishan-one8))
+
   * Improved B-spline basis set construction by sharing intermediate polynomial calculations between adjacent splines. ([#31644](https://github.com/sympy/sympy/pull/31644) by [@smichr](https://github.com/smichr))
 
   * Support closed form for `exp(a*x + b).diff((x, n))` when the slope is provably nonzero. ([#31071](https://github.com/sympy/sympy/pull/31071) by [@11350613](https://github.com/11350613))
