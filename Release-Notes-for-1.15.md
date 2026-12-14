@@ -792,6 +792,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [EllipticCurvePoint.__neg__](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/ntheory/elliptic_curve.py:353:4-356:114) to return canonical infinity point `(0, 1, 0)` instead of `(0, -1, 0)`. ([#28567](https://github.com/sympy/sympy/pull/28567) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * parsing
+  * Updated the Lark LaTeX parser so that `x!!` and `x! !` parse to `factorial2(x)` instead of nested factorials. ([#30550](https://github.com/sympy/sympy/pull/30550) by [@Sunt-ing](https://github.com/Sunt-ing))
+
   - The Lark-based LaTeX parser now parses expressions with `\leqq` and `\geqq`. ([#31100](https://github.com/sympy/sympy/pull/31100) by [@wermos](https://github.com/wermos))
 
   * With `evaluate=False`, sympification now represents fractions as `Rational` objects when possible, and otherwise preserves their unevaluated form and appearance. ([#30800](https://github.com/sympy/sympy/pull/30800) by [@smichr](https://github.com/smichr))
