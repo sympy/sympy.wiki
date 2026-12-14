@@ -1458,6 +1458,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * Fixed `solveset` returning no solutions for rational identities with removable singularities. ([#30744](https://github.com/sympy/sympy/pull/30744) by [@utsab345](https://github.com/utsab345))
+
   * `solve_linear_system` now raises a `ValueError` with a clear message when the input matrix has an incorrect number of columns. ([#31696](https://github.com/sympy/sympy/pull/31696) by [@akashdeep62992-star](https://github.com/akashdeep62992-star))
 
   * `diophantine()` raises `ValueError` when the `syms` argument does not include all free symbols ([#29272](https://github.com/sympy/sympy/pull/29272) by [@IronwallxR5](https://github.com/IronwallxR5) and [@smichr](https://github.com/smichr))
