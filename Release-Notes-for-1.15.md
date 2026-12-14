@@ -201,6 +201,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * `evalf_pow` now discards low-accuracy imaginary parts on symbolically real bases and exponents, preventing spurious imaginary terms and branch-cut sign flips. ([#31658](https://github.com/sympy/sympy/pull/31658) by [@aryan105825](https://github.com/aryan105825))
+
   * `Tuple` now supports `evalf()` and `n()`, which evaluate each element numerically. ([#31625](https://github.com/sympy/sympy/pull/31625) by [@goul4rt](https://github.com/goul4rt))
 
   * Improve the efficiency and robustness of `integer_log` by correcting floating-point estimates in both directions. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
