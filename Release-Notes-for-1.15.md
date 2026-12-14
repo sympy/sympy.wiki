@@ -499,6 +499,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed incorrect results from `polytope_integrate` for factored polynomials and polynomials with symbolic coefficients. ([#31224](https://github.com/sympy/sympy/pull/31224) by [@raman118](https://github.com/raman118) and [@smichr](https://github.com/smichr))
+
   * Improved generator selection in the heuristic Risch integrator,
     reducing expensive unsuccessful integration attempts and restoring
     support for certain integrands involving derivatives of undefined
