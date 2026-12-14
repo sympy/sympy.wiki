@@ -971,6 +971,10 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * `interpolate()` no longer raises a `ValueError` when evaluating at a Float equal to an interpolation node. ([#31700](https://github.com/sympy/sympy/pull/31700) by [@Davda-James](https://github.com/Davda-James) and [@smichr](https://github.com/smichr))
+
+  * `interpolatingpoly` raises a ValueError if any difference in X values is zero ([#31700](https://github.com/sympy/sympy/pull/31700) by [@Davda-James](https://github.com/Davda-James) and [@smichr](https://github.com/smichr))
+
   * Use exact integer arithmetic for,
     polynomial lifting bounds, series inversion iteration counts
     and inverse totient bounds. ([#31626](https://github.com/sympy/sympy/pull/31626) by [@smichr](https://github.com/smichr))
