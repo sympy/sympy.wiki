@@ -648,6 +648,8 @@ There are many changes in 1.15.0 (see below).
   * Added `highest_root` and `fundamental_weight` methods to Cartan types ([#31193](https://github.com/sympy/sympy/pull/31193) by [@MajesticSlacks](https://github.com/MajesticSlacks) and [@npapapietro](https://github.com/npapapietro))
 
 * logic
+  - Fixed exponential blowup in `to_dnf` for negated `Xor` expressions (`Not(Xor(...))`) by honoring `form='dnf'` in `Not.to_nnf`. ([#31765](https://github.com/sympy/sympy/pull/31765) by [@mohamedalkon98](https://github.com/mohamedalkon98))
+
   * conversion of `ITE` expressions to algebraic normal form is available through `to_anf` function or method. ([#31743](https://github.com/sympy/sympy/pull/31743) by [@smichr](https://github.com/smichr))
 
   - Fixed a `KeyError` in `Xor` when three or more relationals have the same or negated canonical form. ([#31435](https://github.com/sympy/sympy/pull/31435) by [@mohamedalkon98](https://github.com/mohamedalkon98) and [@smichr](https://github.com/smichr))
