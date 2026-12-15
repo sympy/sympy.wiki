@@ -213,6 +213,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * core
+  * Fixed incorrect zero remainders in Float modulo operations, e.g. `Float(1e20) % Float(3)` now returns `1.0` instead of zero. ([#31806](https://github.com/sympy/sympy/pull/31806) by [@smichr](https://github.com/smichr))
+
   * `evalf_pow` now discards low-accuracy imaginary parts on symbolically real bases and exponents, preventing spurious imaginary terms and branch-cut sign flips. ([#31658](https://github.com/sympy/sympy/pull/31658) by [@aryan105825](https://github.com/aryan105825))
 
   * `Tuple` now supports `evalf()` and `n()`, which evaluate each element numerically. ([#31625](https://github.com/sympy/sympy/pull/31625) by [@goul4rt](https://github.com/goul4rt))
