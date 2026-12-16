@@ -36,6 +36,8 @@ There are many changes in 1.15.0 (see below).
   * Fixed [Quaternion.log()](cci:1://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:1019:4-1049:37) returning `nan` for purely real quaternions like [Quaternion(1, 0, 0, 0)](cci:2://file:///Users/ayushkumarjha/Desktop/sympy/sympy/algebras/quaternion.py:65:0-1720:30) (#28556 by @jhaayushkumar). ([#28565](https://github.com/sympy/sympy/pull/28565) by [@jhaayushkumar](https://github.com/jhaayushkumar))
 
 * assumptions
+  * Integral.is_zero no longer infers a nonzero result solely fron nonzero integrand involving the integration variable ([#31809](https://github.com/sympy/sympy/pull/31809) by [@smichr](https://github.com/smichr))
+
   * Fixed exponential CNF clause blowup in the `Mul` SAT handler for `Q.imaginary`. ([#31611](https://github.com/sympy/sympy/pull/31611) by [@mohamedalkon98](https://github.com/mohamedalkon98))
 
   * Removed the invalid inference that orthogonal matrices are positive definite. ([#31609](https://github.com/sympy/sympy/pull/31609) by [@arnavarya001](https://github.com/arnavarya001))
