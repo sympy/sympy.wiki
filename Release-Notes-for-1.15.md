@@ -963,6 +963,12 @@ There are many changes in 1.15.0 (see below).
   * Improved docstring attributes sections of all `Methods` classes. ([#29815](https://github.com/sympy/sympy/pull/29815) by [@moorepants](https://github.com/moorepants))
 
 * physics.optics
+  * Fixed expression growth during successive Gaussian beam transformations by using exact intermediate arithmetic. ([#31815](https://github.com/sympy/sympy/pull/31815) by [@smichr](https://github.com/smichr))
+
+  * Added `RayTransferMatrix.apply_beam` with optional precision control, preserving exact results for exact inputs and automatically determining output precision for Float inputs. ([#31815](https://github.com/sympy/sympy/pull/31815) by [@smichr](https://github.com/smichr))
+
+  * The ABCD matrix determinant is used to correctly propagated the refractive index through optical transformations. ([#31815](https://github.com/sympy/sympy/pull/31815) by [@smichr](https://github.com/smichr))
+
   * Fixed `TWave.__add__` dropping the medium refractive index `n`, which caused chained wave additions to fail. ([#31157](https://github.com/sympy/sympy/pull/31157) by [@hardikkaurani](https://github.com/hardikkaurani))
 
 * physics.quantum
