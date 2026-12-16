@@ -517,6 +517,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed polytope_integrate for nonconvex polygons with clockwise=True, polyhedra whose faces begin with collinear vertices, and hyperplane representations supplied with Python integer offsets. ([#31780](https://github.com/sympy/sympy/pull/31780) by [@smichr](https://github.com/smichr))
+
+  * Improved the performance of polynomial integration over polygons and polyhedra by avoiding redundant geometric calculations and simplifying the recursive integration process. ([#31780](https://github.com/sympy/sympy/pull/31780) by [@smichr](https://github.com/smichr))
+
   * Fixed incorrect results from `polytope_integrate` for factored polynomials and polynomials with symbolic coefficients. ([#31224](https://github.com/sympy/sympy/pull/31224) by [@raman118](https://github.com/raman118) and [@smichr](https://github.com/smichr))
 
   * Improved generator selection in the heuristic Risch integrator,
