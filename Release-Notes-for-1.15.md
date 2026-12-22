@@ -1440,6 +1440,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * simplify
+  * Preserved finite terms when expanding convergent hypergeometric series at the principal argument one. ([#30535](https://github.com/sympy/sympy/pull/30535) by [@Sunt-ing](https://github.com/Sunt-ing))
+
   * Preserve noncommutative factor order in combsimp. ([#31764](https://github.com/sympy/sympy/pull/31764) by [@ducnt3](https://github.com/ducnt3))
 
   * Fixed `TR16` calling `TR15` instead of `TR16` for odd powers of `cos`. ([#31796](https://github.com/sympy/sympy/pull/31796) by [@MilindLate](https://github.com/MilindLate))
