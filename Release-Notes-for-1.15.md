@@ -521,6 +521,10 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Fixed incorrect antiderivatives and exceptions arising from partial Risch integration of hyperexponential expressions. ([#31439](https://github.com/sympy/sympy/pull/31439) by [@smichr](https://github.com/smichr))
+
+  * Integration hints are now respected when evaluating nonelementary residuals returned by the Risch algorithm. ([#31439](https://github.com/sympy/sympy/pull/31439) by [@smichr](https://github.com/smichr))
+
   * Fixed polytope_integrate for nonconvex polygons with clockwise=True, polyhedra whose faces begin with collinear vertices, and hyperplane representations supplied with Python integer offsets. ([#31780](https://github.com/sympy/sympy/pull/31780) by [@smichr](https://github.com/smichr))
 
   * Improved the performance of polynomial integration over polygons and polyhedra by avoiding redundant geometric calculations and simplifying the recursive integration process. ([#31780](https://github.com/sympy/sympy/pull/31780) by [@smichr](https://github.com/smichr))
