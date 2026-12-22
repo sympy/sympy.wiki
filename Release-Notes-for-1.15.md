@@ -521,6 +521,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * integrals
+  * Some integrals with piecewise functions having periodic conditions that previously returned wrong results have been fixed so that they either do not evaluate or evaluate correctly. ([#31822](https://github.com/sympy/sympy/pull/31822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed incorrect antiderivatives and exceptions arising from partial Risch integration of hyperexponential expressions. ([#31439](https://github.com/sympy/sympy/pull/31439) by [@smichr](https://github.com/smichr))
 
   * Integration hints are now respected when evaluating nonelementary residuals returned by the Risch algorithm. ([#31439](https://github.com/sympy/sympy/pull/31439) by [@smichr](https://github.com/smichr))
@@ -1488,6 +1490,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * solve_univariate_inequality now rejects inequalities involving periodic trig functions. ([#31822](https://github.com/sympy/sympy/pull/31822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
+
   * Fixed missing/wrong solutions to trigonometric equations when using tangent substitution, which also caused incorrect results from function_range. ([#30655](https://github.com/sympy/sympy/pull/30655) by [@smichr](https://github.com/smichr) and [@thebondo](https://github.com/thebondo))
 
   * Fixed `solveset` returning no solutions for rational identities with removable singularities. ([#30744](https://github.com/sympy/sympy/pull/30744) by [@utsab345](https://github.com/utsab345))
