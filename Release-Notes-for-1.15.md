@@ -704,6 +704,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `inverse_LU` and `inverse_BLOCK` ignoring the `iszerofunc` parameter. ([#31911](https://github.com/sympy/sympy/pull/31911) by [@emrealtindag](https://github.com/emrealtindag))
+
   * Improved Jordan form computation by rationalizing each distinct floating-point value only once. ([#31511](https://github.com/sympy/sympy/pull/31511) by [@smichr](https://github.com/smichr))
 
   * Improved the performance of Laplace expansion for matrices containing zeros. ([#31559](https://github.com/sympy/sympy/pull/31559) by [@smichr](https://github.com/smichr))
