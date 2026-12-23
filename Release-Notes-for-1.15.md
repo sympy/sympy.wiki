@@ -704,6 +704,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * matrices
+  * Fixed `MatrixSet.is_empty` to return `True` for positive-dimension matrix sets over an empty element set. ([#31931](https://github.com/sympy/sympy/pull/31931) by [@emrealtindag](https://github.com/emrealtindag))
+
   * Fixed `inverse_LU` and `inverse_BLOCK` ignoring the `iszerofunc` parameter. ([#31911](https://github.com/sympy/sympy/pull/31911) by [@emrealtindag](https://github.com/emrealtindag))
 
   * Improved Jordan form computation by rationalizing each distinct floating-point value only once. ([#31511](https://github.com/sympy/sympy/pull/31511) by [@smichr](https://github.com/smichr))
