@@ -1653,6 +1653,10 @@ There are many changes in 1.15.0 (see below).
   * Fixed a bug of tests not working on windows environment. ([#28536](https://github.com/sympy/sympy/pull/28536) by [@luca-berton1](https://github.com/luca-berton1))
 
 * utilities
+  * Fixed `replace()` and `translate()` to match longer replacement keys before shorter ones regardless of input order. ([#31940](https://github.com/sympy/sympy/pull/31940) by [@naina-sriv](https://github.com/naina-sriv))
+
+  * `translate()` no longer mutates a passed dictionary ([#31940](https://github.com/sympy/sympy/pull/31940) by [@naina-sriv](https://github.com/naina-sriv))
+
   * `multiset_combinations` now raises `ValueError` for negative `n` instead of returning spurious empty combinations. ([#31733](https://github.com/sympy/sympy/pull/31733) by [@jayaprajapatii](https://github.com/jayaprajapatii))
 
   * BREAKING CHANGE: The functions `c2p`, `apply_xsl`, and `add_mathml_headers` in `sympy.utilities.mathml` are deprecated. Use `mathml(expr, printer='presentation')` to
