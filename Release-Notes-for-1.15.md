@@ -1502,6 +1502,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * solve() now rejects invalid solutions with non-real values for real or imaginary parts and returns an empty list when no valid solutions exist ([#31938](https://github.com/sympy/sympy/pull/31938) by [@smichr](https://github.com/smichr) and [@tanishkakumra](https://github.com/tanishkakumra))
+
   * fixed checks for non evaluated checks so solve function keeps inverse functions solutions.(#31949 by @weedywhy) ([#31949](https://github.com/sympy/sympy/pull/31949) by [@weedywhy](https://github.com/weedywhy))
 
   * solve_univariate_inequality now rejects inequalities involving periodic trig functions. ([#31822](https://github.com/sympy/sympy/pull/31822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
