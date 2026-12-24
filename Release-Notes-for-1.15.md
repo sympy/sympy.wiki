@@ -1025,6 +1025,8 @@ There are many changes in 1.15.0 (see below).
   * Added `Plot` return type annotation to `plot` functions. ([#28733](https://github.com/sympy/sympy/pull/28733) by [@joliss](https://github.com/joliss))
 
 * polys
+  * Fixed incorrect results in `symmetrize()` when input generators collide with the formal symmetric symbols. Replacements now use `xreplace()` to avoid modifying expressions introduced by earlier substitutions. ([#31695](https://github.com/sympy/sympy/pull/31695) by [@Davda-James](https://github.com/Davda-James) and [@smichr](https://github.com/smichr))
+
   * Fixed `sqf_list()` raising `AssertionError` for polynomials that are zero modulo a prime `p`. ([#31946](https://github.com/sympy/sympy/pull/31946) by [@naina-sriv](https://github.com/naina-sriv))
 
   * `interpolate()` no longer raises a `ValueError` when evaluating at a Float equal to an interpolation node. ([#31700](https://github.com/sympy/sympy/pull/31700) by [@Davda-James](https://github.com/Davda-James) and [@smichr](https://github.com/smichr))
