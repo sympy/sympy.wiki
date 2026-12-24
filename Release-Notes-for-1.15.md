@@ -1498,6 +1498,8 @@ There are many changes in 1.15.0 (see below).
 
 
 * solvers
+  * fixed checks for non evaluated checks so solve function keeps inverse functions solutions.(#31949 by @weedywhy) ([#31949](https://github.com/sympy/sympy/pull/31949) by [@weedywhy](https://github.com/weedywhy))
+
   * solve_univariate_inequality now rejects inequalities involving periodic trig functions. ([#31822](https://github.com/sympy/sympy/pull/31822) by [@oscarbenjamin](https://github.com/oscarbenjamin))
 
   * Fixed missing/wrong solutions to trigonometric equations when using tangent substitution, which also caused incorrect results from function_range. ([#30655](https://github.com/sympy/sympy/pull/30655) by [@smichr](https://github.com/smichr) and [@thebondo](https://github.com/thebondo))
