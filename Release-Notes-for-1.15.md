@@ -968,6 +968,8 @@ There are many changes in 1.15.0 (see below).
   * Added the spherical harmonic function Y_lm() to sympy.physics.hydrogen.py ([#28188](https://github.com/sympy/sympy/pull/28188) by [@weisscharlesj](https://github.com/weisscharlesj))
 
 * physics.mechanics
+  * Fixed incorrect reference frame handling in ``Body.kinetic_energy()``. ([#31986](https://github.com/sympy/sympy/pull/31986) by [@Ridima28](https://github.com/Ridima28))
+
   * Added a an explanation why Ars of kane.py may be singular even if the velocity constraints are linearly independent. ([#30337](https://github.com/sympy/sympy/pull/30337) by [@Peter230655](https://github.com/Peter230655))
 
   * Improved the computational efficiency of forming the equations of motion in `LagrangesMethod`. ([#29830](https://github.com/sympy/sympy/pull/29830) by [@moorepants](https://github.com/moorepants))
